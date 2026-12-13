@@ -136,3 +136,4 @@ rs();addEventListener('resize',rs);
 function draw(){cx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle='rgba(232,190,100,'+p.a+')';cx.fill()}if(!document.hidden)requestAnimationFrame(draw);else setTimeout(draw,500)}
 if(!RM)draw();
 </script></body></html>
+<!-- products section added 2026-12-13 -->
