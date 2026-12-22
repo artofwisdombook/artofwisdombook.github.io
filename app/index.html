@@ -234,6 +234,17 @@ html[dir=rtl] .qbtn{text-align:right}
     }
     return x;
   }
+  // Any value that leaves the app as text (canvas, clipboard, title, meta) goes through
+  // here. A {m,f} pair that was never resolved is a bug, not a string.
+  function TXT(x) {
+    var v = g(x);
+    if (v && typeof v === 'object') {
+      if (window.console) console.error('unresolved gendered value', v);
+      return '';
+    }
+    return v === null || v === undefined ? '' : String(v);
+  }
+
   function esc(s) {
     s = g(s);
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -281,9 +292,9 @@ html[dir=rtl] .qbtn{text-align:right}
     var d = t(), u = d.ui;
     document.documentElement.lang = d.lang;
     document.documentElement.dir = d.dir;
-    document.title = g(d.title);
+    document.title = TXT(d.title);
     var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute('content', g(d.desc));
+    if (md) md.setAttribute('content', TXT(d.desc));
     el('brandName').textContent = g(u.brand);
     el('kicker').textContent = g(u.kicker);
     el('introTitle').innerHTML = g(u.title);
@@ -636,45 +647,45 @@ html[dir=rtl] .qbtn{text-align:right}
     for (var i = 0; i < words.length; i++) {
       var test = line ? line + ' ' + words[i] : words[i];
       if (ctx.measureText(test).width > maxW && line) {
-        ctx.fillText(line, x, y);
+        ctx.fillText(TXT(line), x, y);
         line = words[i];
         y += lh;
       } else { line = test; }
     }
-    if (line) ctx.fillText(line, x, y);
+    if (line) ctx.fillText(TXT(line), x, y);
     return y;
   }
 
   function drawCard() {
     var cv = el('shareCanvas');
     if (!cv || !cv.getContext) return;
-    var g = cv.getContext('2d'), W = cv.width, H = cv.height;
+    var ctx = cv.getContext('2d'), W = cv.width, H = cv.height;
     var P = t().primary[state.p];
-    var bg = g.createLinearGradient(0, 0, W, H);
+    var bg = ctx.createLinearGradient(0, 0, W, H);
     bg.addColorStop(0, '#0a1233');
     bg.addColorStop(1, '#16234f');
-    g.fillStyle = bg;
-    g.fillRect(0, 0, W, H);
-    g.strokeStyle = 'rgba(232,190,100,.45)';
-    g.lineWidth = 6;
-    g.strokeRect(44, 44, W - 88, H - 88);
-    g.textAlign = 'center';
-    g.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
-    g.fillStyle = '#e8be64';
-    g.font = '600 38px Georgia, serif';
-    g.fillText(t().ui.brand, W / 2, 190);
-    g.fillStyle = '#f5f5f0';
-    g.font = '700 78px Georgia, serif';
-    var y = wrapText(g, P.title, W / 2, 430, W - 200, 94);
-    g.fillStyle = '#b9c1dc';
-    g.font = '400 44px Georgia, serif';
-    wrapText(g, P.essence, W / 2, y + 130, W - 240, 62);
-    g.fillStyle = '#e8be64';
-    g.font = '600 40px Georgia, serif';
-    g.fillText(state.name, W / 2, H - 200);
-    g.fillStyle = '#8892b8';
-    g.font = '400 26px Georgia, serif';
-    g.fillText('artofwisdombook.github.io/app', W / 2, H - 120);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(232,190,100,.45)';
+    ctx.lineWidth = 6;
+    ctx.strokeRect(44, 44, W - 88, H - 88);
+    ctx.textAlign = 'center';
+    ctx.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
+    ctx.fillStyle = '#e8be64';
+    ctx.font = '600 38px Georgia, serif';
+    ctx.fillText(TXT(t().ui.brand), W / 2, 190);
+    ctx.fillStyle = '#f5f5f0';
+    ctx.font = '700 78px Georgia, serif';
+    var y = wrapText(ctx, TXT(P.title), W / 2, 430, W - 200, 94);
+    ctx.fillStyle = '#b9c1dc';
+    ctx.font = '400 44px Georgia, serif';
+    wrapText(ctx, TXT(P.essence), W / 2, y + 130, W - 240, 62);
+    ctx.fillStyle = '#e8be64';
+    ctx.font = '600 40px Georgia, serif';
+    ctx.fillText(TXT(state.name), W / 2, H - 200);
+    ctx.fillStyle = '#8892b8';
+    ctx.font = '400 26px Georgia, serif';
+    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 120);
   }
 
   function saveCard() {
