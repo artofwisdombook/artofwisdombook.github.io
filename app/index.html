@@ -438,7 +438,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     el('err').textContent = '';
     buildMonths();
     if (!el('sRead').hidden) {
-      state.C = CONTENT_CACHE[lang] || null;
+      state.C = CONTENT_CACHE[cacheKey(lang, state.cyc)] || null;
       if (state.C) render(); else loadReading().then(function () { render(); });
     }
   }
@@ -464,18 +464,30 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
      merge: keyed "<decan id>-<cycle position>", each entry { name, bridge }. */
   var CONTENT_CACHE = {};
 
+  function cacheKey(code, cyc) { return code + '|' + cyc; }
+  function pairFile(code, cyc) { return 'content/' + code + '_m' + ('0' + cyc).slice(-2) + '.json'; }
+
   function loadReading() {
     var code = state.lang;
-    if (CONTENT_CACHE[code]) { state.C = CONTENT_CACHE[code]; return Promise.resolve(state.C); }
+    var cyc = (state.cyc === null || state.cyc === undefined) ? null : state.cyc;
+    var k = cacheKey(code, cyc);
+    if (CONTENT_CACHE[k]) { state.C = CONTENT_CACHE[k]; return Promise.resolve(state.C); }
     state.loading = true;
-    var parts = ['decans', 'animals', 'merge'];
-    return Promise.all(parts.map(function (n) {
+    var jobs = ['decans', 'animals'].map(function (n) {
       return fetch('content/' + code + '_' + n + '.json', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
-    })).then(function (res) {
-      CONTENT_CACHE[code] = { decans: res[0], animals: res[1], merge: res[2] };
-      state.C = CONTENT_CACHE[code];
+    });
+    jobs.push(cyc === null ? Promise.resolve(null) :
+      fetch(pairFile(code, cyc), { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; }));
+    return Promise.all(jobs).then(function (res) {
+      var pair = res[2] || {};
+      var merge = {};
+      Object.keys(pair).forEach(function (d) { merge[d + '-' + cyc] = pair[d]; });
+      CONTENT_CACHE[k] = { decans: res[0], animals: res[1], merge: merge };
+      state.C = CONTENT_CACHE[k];
       state.loading = false;
       return state.C;
     });
@@ -529,7 +541,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     el('sIntro').hidden = true;
     el('sRead').hidden = false;
     window.scrollTo(0, 0);
-    state.C = CONTENT_CACHE[state.lang] || null;
+    state.C = CONTENT_CACHE[cacheKey(state.lang, state.cyc)] || null;
     if (state.C) render();
     else { renderLoading(); loadReading().then(function () { render(); }); }
   }
