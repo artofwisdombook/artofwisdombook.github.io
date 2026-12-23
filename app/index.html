@@ -628,7 +628,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     /* a date reading is written for one gender; a visitor of the other gender gets the
        normal year reading instead of a reading whose wording is for someone else */
     var g = gender === 'female' ? 'f' : (gender === 'male' ? 'm' : gender);
-    if (e.gender && g && e.gender !== g) return null;
+    if (e.gender && e.gender !== 'both' && g && e.gender !== g) return null;
     var r = e[code];
     return (r && r.detail) ? r : null;
   }
