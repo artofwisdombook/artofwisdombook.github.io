@@ -1193,6 +1193,404 @@
    }
   }
  },
+ "1-8-1969": {
+  "arz": {
+   "name": {
+    "m": "قلب المسرح اللي بتاخد طاقتها من الناس",
+    "f": "قلب المسرح اللي بتاخد طاقتها من الناس"
+   },
+   "bridge": {
+    "m": "بتكوني أكتر في وسط الناس من ما انت لوحدك، وده مش تمثيل، ده مكان الشحن. اللي مش باين إن الأيام اللي مفيش فيها حد بتتعبك أكتر من الزحمة، وإنك بتقيسي نفسك بعدد اللي بيبص لك. الخطر إنك تعملي مشكلة عشان يبقى في حاجة، وتسميها إنك بتحبي الحركة.",
+    "f": "بتكوني أكتر في وسط الناس من ما انت لوحدك، وده مش تمثيل، ده مكان الشحن. اللي مش باين إن الأيام اللي مفيش فيها حد بتتعبك أكتر من الزحمة، وإنك بتقيسي نفسك بعدد اللي بيبص لك. الخطر إنك تعملي مشكلة عشان يبقى في حاجة، وتسميها إنك بتحبي الحركة."
+   },
+   "detail": {
+    "image": {
+     "m": "مسرح صغير والضوء على مكان واحد، وكرسي في النص.",
+     "f": "مسرح صغير والضوء على مكان واحد، وكرسي في النص."
+    },
+    "traits": [
+     {
+      "m": "لما حد بيبص عليك، بتفكري أحسن، وبتلاقي كلام جاهز مش موجود وانت لوحدك.",
+      "f": "لما حد بيبص عليك، بتفكري أحسن، وبتلاقي كلام جاهز مش موجود وانت لوحدك."
+     },
+     {
+      "m": "بتاخدي طاقة الأوضة، ولو الأوضة باردة بتفضلي باردة معاها، وبعدها بتزعلي من نفسك.",
+      "f": "بتاخدي طاقة الأوضة، ولو الأوضة باردة بتفضلي باردة معاها، وبعدها بتزعلي من نفسك."
+     },
+     {
+      "m": "بتحبي إن الناس تفتكرك، وبتعملي حاجات عشان تفتكرك، وبتكسفي تقولي ده.",
+      "f": "بتحبي إن الناس تفتكرك، وبتعملي حاجات عشان تفتكرك، وبتكسفي تقولي ده."
+     },
+     {
+      "m": "بتدي دفء بسخا، ومحتاجة ترجعه بكمية باينة.",
+      "f": "بتدي دفء بسخا، ومحتاجة ترجعه بكمية باينة."
+     },
+     {
+      "m": "بتاخدي مكانك من غير ما تحاولي، ومش عارفة انت واخدة قد إيه لحد ما حد يقولك.",
+      "f": "بتاخدي مكانك من غير ما تحاولي، ومش عارفة انت واخدة قد إيه لحد ما حد يقولك."
+     },
+     {
+      "m": "النقد بيوصلك كرفض، وبياخد منك يوم تنسيه.",
+      "f": "النقد بيوصلك كرفض، وبياخد منك يوم تنسيه."
+     },
+     {
+      "m": "بتقراي الأوضة كلها في ثانية، وبتعرفي مين معاك ومين لأ.",
+      "f": "بتقراي الأوضة كلها في ثانية، وبتعرفي مين معاك ومين لأ."
+     },
+     {
+      "m": "بتتكلمي أخير في الاجتماع، وبتحسمي اللي باقي معلق.",
+      "f": "بتتكلمي أخير في الاجتماع، وبتحسمي اللي باقي معلق."
+     },
+     {
+      "m": "بتفضلي الشغل اللي بيتعمل قدام الناس، واللي بيتعمل لوحده بيتعبك.",
+      "f": "بتفضلي الشغل اللي بيتعمل قدام الناس، واللي بيتعمل لوحده بيتعبك."
+     },
+     {
+      "m": "بتعملي حاجات عشان تفرحي حد، وبعدها بتقولي إنك عملتيها لنفسك.",
+      "f": "بتعملي حاجات عشان تفرحي حد، وبعدها بتقولي إنك عملتيها لنفسك."
+     },
+     {
+      "m": "بتحبي الحكاية اللي بتتحكي، وبتحكيها أحسن من اللي حصلت.",
+      "f": "بتحبي الحكاية اللي بتتحكي، وبتحكيها أحسن من اللي حصلت."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتقيسي نفسك بعدد الناس اللي بتبص لك، والعدد بينزل، فبتحسي إنك نزلتي معاه.",
+      "f": "بتقيسي نفسك بعدد الناس اللي بتبص لك، والعدد بينزل، فبتحسي إنك نزلتي معاه."
+     },
+     {
+      "m": "بتدفعي تمن اليوم اللي بعد ما الأوضة تفضى، وبتشليه لوحدك.",
+      "f": "بتدفعي تمن اليوم اللي بعد ما الأوضة تفضى، وبتشليه لوحدك."
+     },
+     {
+      "m": "اللي بيحبوك في هدوء بياخدوا النسخة الباقية، لأن أحسنك بيروح للحضور.",
+      "f": "اللي بيحبوك في هدوء بياخدوا النسخة الباقية، لأن أحسنك بيروح للحضور."
+     },
+     {
+      "m": "بتعملي مشكلة عشان يبقى في حاجة، وبعدها بتزعلي إنك عملتيها.",
+      "f": "بتعملي مشكلة عشان يبقى في حاجة، وبعدها بتزعلي إنك عملتيها."
+     },
+     {
+      "m": "بتفضلي ساكتة عن اللي محتاجاه، لأنك خايفة تبان محتاجة.",
+      "f": "بتفضلي ساكتة عن اللي محتاجاه، لأنك خايفة تبان محتاجة."
+     },
+     {
+      "m": "بتقارني نفسك باللي بياخدوا الضوء أكتر منك، وبتتعب.",
+      "f": "بتقارني نفسك باللي بياخدوا الضوء أكتر منك، وبتتعب."
+     },
+     {
+      "m": "بتوعدي بكلام دافي وانت مش قاصدة، وبيتحسب عليك بعدين.",
+      "f": "بتوعدي بكلام دافي وانت مش قاصدة، وبيتحسب عليك بعدين."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، اقعدي ساعة لوحدك من غير ما تعملي حاجة.",
+      "f": "النهاردة، اقعدي ساعة لوحدك من غير ما تعملي حاجة."
+     },
+     {
+      "m": "قولي لحد واحد إنك محتاجة حد يبص لك، بجملة.",
+      "f": "قولي لحد واحد إنك محتاجة حد يبص لك، بجملة."
+     },
+     {
+      "m": "اعملي حاجة كويسة من غير ما حد يشوفها.",
+      "f": "اعملي حاجة كويسة من غير ما حد يشوفها."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل انت اللي بتعرض الشغل، والاجتماع بيمشي بكلامك، والتنفيذ بيتحسب على حد تاني. خدي يوم في الأسبوع تشتغلي فيه من غير ما حد يشوف.",
+      "f": "في الشغل انت اللي بتعرض الشغل، والاجتماع بيمشي بكلامك، والتنفيذ بيتحسب على حد تاني. خدي يوم في الأسبوع تشتغلي فيه من غير ما حد يشوف."
+     },
+     "love": {
+      "m": "في العلاقة بتحبي حد يفتخر بك قدام الناس، وبتحتاجي كمان حد يقعد معاك في يوم عادي. اطلبي الاتنين بصوت واضح.",
+      "f": "في العلاقة بتحبي حد يفتخر بك قدام الناس، وبتحتاجي كمان حد يقعد معاك في يوم عادي. اطلبي الاتنين بصوت واضح."
+     },
+     "pressure": {
+      "m": "وقت الضغط بتحضري أكتر، والحضور بيديك طاقة، وبعدها بتقفلي وتختفي يومين. قولي: أنا محتاجة يومين، وهكلمك بعدهم.",
+      "f": "وقت الضغط بتحضري أكتر، والحضور بيديك طاقة، وبعدها بتقفلي وتختفي يومين. قولي: أنا محتاجة يومين، وهكلمك بعدهم."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتاخدي الغرفة وبتونسي لما حد يشوفك، واللي بتحتاجيه إنك تبقي موجودة وانت لوحدك.",
+     "f": "بتاخدي الغرفة وبتونسي لما حد يشوفك، واللي بتحتاجيه إنك تبقي موجودة وانت لوحدك."
+    },
+    "step": {
+     "m": "النهاردة، قولي لحد: أنا محتاجة نتكلم، مش محتاجة ناس.",
+     "f": "النهاردة، قولي لحد: أنا محتاجة نتكلم، مش محتاجة ناس."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The Stage Heart Who Charges From the Room",
+    "f": "The Stage Heart Who Charges From the Room"
+   },
+   "bridge": {
+    "m": "You are more yourself among people than alone, and that is not a performance, it is where you charge. What is not visible is that the days with nobody in them tire you more than the crowd, and that you measure yourself by how many are watching. The risk is that you make a problem just so there is something, and call it liking the movement.",
+    "f": "You are more yourself among people than alone, and that is not a performance, it is where you charge. What is not visible is that the days with nobody in them tire you more than the crowd, and that you measure yourself by how many are watching. The risk is that you make a problem just so there is something, and call it liking the movement."
+   },
+   "detail": {
+    "image": {
+     "m": "A small stage with the light on one spot, and a chair in the middle.",
+     "f": "A small stage with the light on one spot, and a chair in the middle."
+    },
+    "traits": [
+     {
+      "m": "When somebody is watching you think better, and the ready sentence is missing when you are alone.",
+      "f": "When somebody is watching you think better, and the ready sentence is missing when you are alone."
+     },
+     {
+      "m": "You take the temperature of the room, and if the room is cold you stay cold with it, then mind yourself for it.",
+      "f": "You take the temperature of the room, and if the room is cold you stay cold with it, then mind yourself for it."
+     },
+     {
+      "m": "You like being remembered, you do things so people will remember you, and you are shy of saying so.",
+      "f": "You like being remembered, you do things so people will remember you, and you are shy of saying so."
+     },
+     {
+      "m": "You give warmth generously and need it back in visible amounts.",
+      "f": "You give warmth generously and need it back in visible amounts."
+     },
+     {
+      "m": "You take up your space without trying, and you do not know how much until somebody tells you.",
+      "f": "You take up your space without trying, and you do not know how much until somebody tells you."
+     },
+     {
+      "m": "Criticism lands on you as rejection, and it takes a day to shake off.",
+      "f": "Criticism lands on you as rejection, and it takes a day to shake off."
+     },
+     {
+      "m": "You read a room in a second and know who is with you and who is not.",
+      "f": "You read a room in a second and know who is with you and who is not."
+     },
+     {
+      "m": "You speak last in the meeting, and settle what was left hanging.",
+      "f": "You speak last in the meeting, and settle what was left hanging."
+     },
+     {
+      "m": "You prefer work done in front of people, and work done alone wears you out.",
+      "f": "You prefer work done in front of people, and work done alone wears you out."
+     },
+     {
+      "m": "You do things to make somebody happy and then say you did them for yourself.",
+      "f": "You do things to make somebody happy and then say you did them for yourself."
+     },
+     {
+      "m": "You love the story that gets told, and you tell it better than it happened.",
+      "f": "You love the story that gets told, and you tell it better than it happened."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You measure yourself by how many are watching, the number drops, and you drop with it.",
+      "f": "You measure yourself by how many are watching, the number drops, and you drop with it."
+     },
+     {
+      "m": "You pay for the day after the room empties, and you carry it alone.",
+      "f": "You pay for the day after the room empties, and you carry it alone."
+     },
+     {
+      "m": "The people who love you quietly get the leftover version, because the best of you went to the audience.",
+      "f": "The people who love you quietly get the leftover version, because the best of you went to the audience."
+     },
+     {
+      "m": "You create a problem so there is something to do, and then mind that you did.",
+      "f": "You create a problem so there is something to do, and then mind that you did."
+     },
+     {
+      "m": "You stay quiet about what you need because you are afraid of looking needy.",
+      "f": "You stay quiet about what you need because you are afraid of looking needy."
+     },
+     {
+      "m": "You compare yourself with whoever takes more of the light, and it wears you down.",
+      "f": "You compare yourself with whoever takes more of the light, and it wears you down."
+     },
+     {
+      "m": "You promise in warm words you do not mean, and it is counted against you later.",
+      "f": "You promise in warm words you do not mean, and it is counted against you later."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, sit alone for an hour and do nothing.",
+      "f": "Today, sit alone for an hour and do nothing."
+     },
+     {
+      "m": "Tell one person you need somebody to look at you, in a sentence.",
+      "f": "Tell one person you need somebody to look at you, in a sentence."
+     },
+     {
+      "m": "Do one good thing where nobody can see it.",
+      "f": "Do one good thing where nobody can see it."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work you present, the meeting moves on your words, and the delivery is counted against somebody else. Take one day a week and work where nobody can see you.",
+      "f": "At work you present, the meeting moves on your words, and the delivery is counted against somebody else. Take one day a week and work where nobody can see you."
+     },
+     "love": {
+      "m": "In a relationship you want somebody proud of you in public, and you also need somebody sitting with you on an ordinary day. Ask for both out loud.",
+      "f": "In a relationship you want somebody proud of you in public, and you also need somebody sitting with you on an ordinary day. Ask for both out loud."
+     },
+     "pressure": {
+      "m": "When the pressure rises you show up more, the showing up gives you energy, and then you shut down and vanish for two days. Say: I need two days, and I will call you after.",
+      "f": "When the pressure rises you show up more, the showing up gives you energy, and then you shut down and vanish for two days. Say: I need two days, and I will call you after."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You take the room and feel real when somebody sees you, and what you need is to be real when you are alone.",
+     "f": "You take the room and feel real when somebody sees you, and what you need is to be real when you are alone."
+    },
+    "step": {
+     "m": "Today, tell somebody: I need to talk, not to be around people.",
+     "f": "Today, tell somebody: I need to talk, not to be around people."
+    }
+   }
+  }
+ },
  "1-9-1997": {
   "arz": {
    "name": {
@@ -3664,8 +4062,8 @@
       "f": "بتفضل تسأل ورا الكلام لحد ما تلاقي مشكلة مش محتاجة."
      },
      {
-      "m": "بتزعلي من نفسك لأنك ما قلتش، وبعدها تسكتي تاني.",
-      "f": "بتزعلي من نفسك لأنك ما قلتش، وبعدها تسكتي تاني."
+      "m": "بتزعل من نفسك لأنك ما قلتش، وبعدها تسكتي تاني.",
+      "f": "بتزعل من نفسك لأنك ما قلتش، وبعدها تسكتي تاني."
      },
      {
       "m": "بتفتح موضوع قديم عشان تفهم الحاضر، وبعدها بتلاقي نفسك في خناقة.",
@@ -3975,6 +4373,404 @@
     "step": {
      "m": "Today, say what you saw at the moment it still matters, once.",
      "f": "Today, say what you saw at the moment it still matters, once."
+    }
+   }
+  }
+ },
+ "20-12-1973": {
+  "arz": {
+   "name": {
+    "m": "المعلّمة اللي بتشرح قبل ما حد يسأل",
+    "f": "المعلّمة اللي بتشرح قبل ما حد يسأل"
+   },
+   "bridge": {
+    "m": "بتشرحي الحاجة قبل ما حد يطلب الشرح، وبتلاقي نفسك بتعلّمي في كل مجلس. اللي مش باين إن التعليم بياخد من وقتك أكتر مما حد شايف، وإن ناس بتيجي تاخد وتمشي. الخطر إنك تفضلي تشرحي لحد ما تلاقي نفسك واقفة في مكانك، واللي علّمتيهم عدّوك.",
+    "f": "بتشرحي الحاجة قبل ما حد يطلب الشرح، وبتلاقي نفسك بتعلّمي في كل مجلس. اللي مش باين إن التعليم بياخد من وقتك أكتر مما حد شايف، وإن ناس بتيجي تاخد وتمشي. الخطر إنك تفضلي تشرحي لحد ما تلاقي نفسك واقفة في مكانك، واللي علّمتيهم عدّوك."
+   },
+   "detail": {
+    "image": {
+     "m": "سبورة عليها خطوتين، وأقلام على الأرض.",
+     "f": "سبورة عليها خطوتين، وأقلام على الأرض."
+    },
+    "traits": [
+     {
+      "m": "بتشرحي الشيء المعقد في كلمتين، وبتلاقي الناس فهمت من أول مرة.",
+      "f": "بتشرحي الشيء المعقد في كلمتين، وبتلاقي الناس فهمت من أول مرة."
+     },
+     {
+      "m": "بتشوفي الغلط اللي بيتكرر، فبتشرحي ليه غلط قبل ما حد يسأل.",
+      "f": "بتشوفي الغلط اللي بيتكرر، فبتشرحي ليه غلط قبل ما حد يسأل."
+     },
+     {
+      "m": "بتفضلي تشرحي على تنفذي، والشرح بيرتاحك أكتر.",
+      "f": "بتفضلي تشرحي على تنفذي، والشرح بيرتاحك أكتر."
+     },
+     {
+      "m": "بتدّي القاعدة مرة واحدة وبتفتكري إن الكل حفظها، وبعدها بتزعلي لما تتكرر الغلطة.",
+      "f": "بتدّي القاعدة مرة واحدة وبتفتكري إن الكل حفظها، وبعدها بتزعلي لما تتكرر الغلطة."
+     },
+     {
+      "m": "بتفرحي لما اللي علّمتيه يبقى أحسن منك، وبتقولي ده بصوت عالي.",
+      "f": "بتفرحي لما اللي علّمتيه يبقى أحسن منك، وبتقولي ده بصوت عالي."
+     },
+     {
+      "m": "بتختاري الكلمة اللي يفهمها المبتدئ، مش الكلمة اللي بتفرح المتخصص.",
+      "f": "بتختاري الكلمة اللي يفهمها المبتدئ، مش الكلمة اللي بتفرح المتخصص."
+     },
+     {
+      "m": "بتكتبي اللي اتعلمتيه، وبتسيبه لمن يجي بعدك.",
+      "f": "بتكتبي اللي اتعلمتيه، وبتسيبه لمن يجي بعدك."
+     },
+     {
+      "m": "بتسيبي حد يجرب بنفسه بعد ما تشرحي، وده بيخليه يتعلم أسرع.",
+      "f": "بتسيبي حد يجرب بنفسه بعد ما تشرحي، وده بيخليه يتعلم أسرع."
+     },
+     {
+      "m": "بتفضلي الشغل اللي فيه ناس بتتعلم، والورق لوحده بيزهقك.",
+      "f": "بتفضلي الشغل اللي فيه ناس بتتعلم، والورق لوحده بيزهقك."
+     },
+     {
+      "m": "بتفتكري مين علّمك حاجة، وبتسميه في المجلس.",
+      "f": "بتفتكري مين علّمك حاجة، وبتسميه في المجلس."
+     },
+     {
+      "m": "بتلاقي الدرس في التجربة العادية، وبتقوله بجملة.",
+      "f": "بتلاقي الدرس في التجربة العادية، وبتقوله بجملة."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتعلّمي من غير ما حد يطلب، والناس بتحس إنك شايفاهم قليلين.",
+      "f": "بتعلّمي من غير ما حد يطلب، والناس بتحس إنك شايفاهم قليلين."
+     },
+     {
+      "m": "بتدخلي تساعدي قبل ما يطلب، وبعدها بيتكسف ويبعد.",
+      "f": "بتدخلي تساعدي قبل ما يطلب، وبعدها بيتكسف ويبعد."
+     },
+     {
+      "m": "بتشرحي في وقت كان حد محتاج فيه حد يسمعه.",
+      "f": "بتشرحي في وقت كان حد محتاج فيه حد يسمعه."
+     },
+     {
+      "m": "بتزعلي لما حد يعيد الغلط اللي شرحته، وبتقوليها في مجلس فيه ناس.",
+      "f": "بتزعلي لما حد يعيد الغلط اللي شرحته، وبتقوليها في مجلس فيه ناس."
+     },
+     {
+      "m": "بتفضلي تشرحي لحد ما يعدّيك اللي علّمتيه.",
+      "f": "بتفضلي تشرحي لحد ما يعدّيك اللي علّمتيه."
+     },
+     {
+      "m": "بتدّي وقت للتعليم، وبتسيبي شغلك انت يتأخر.",
+      "f": "بتدّي وقت للتعليم، وبتسيبي شغلك انت يتأخر."
+     },
+     {
+      "m": "بتفضلي في نفس المكان سنين، والناس بتفتكرك مرجع مش شريك.",
+      "f": "بتفضلي في نفس المكان سنين، والناس بتفتكرك مرجع مش شريك."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، اسكتي لما حد يغلط، وخليه يكمل.",
+      "f": "النهاردة، اسكتي لما حد يغلط، وخليه يكمل."
+     },
+     {
+      "m": "اسألي حد يعلّمك حاجة، وانت مش هتشرحي حاجة النهاردة.",
+      "f": "اسألي حد يعلّمك حاجة، وانت مش هتشرحي حاجة النهاردة."
+     },
+     {
+      "m": "سجّلي اللي علّمتيه في ورقة، باسمك.",
+      "f": "سجّلي اللي علّمتيه في ورقة، باسمك."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل بتعلّمي الفريق، والفريق بيكبر، وبعدها بيتحسب إنه اتعلم لوحده. سجّلي اللي علّمتيه في ملف يفضل باسمك.",
+      "f": "في الشغل بتعلّمي الفريق، والفريق بيكبر، وبعدها بيتحسب إنه اتعلم لوحده. سجّلي اللي علّمتيه في ملف يفضل باسمك."
+     },
+     "love": {
+      "m": "في العلاقة بتحوّلي الخلاف لدرس، واللي معاك محتاج حد يسمعه. اقعدي مرة وانت مش هتعلّمي حاجة.",
+      "f": "في العلاقة بتحوّلي الخلاف لدرس، واللي معاك محتاج حد يسمعه. اقعدي مرة وانت مش هتعلّمي حاجة."
+     },
+     "pressure": {
+      "m": "وقت الضغط بتشرحي أقل وبتعملي أكتر، والناس بتغلط في حاجات انت عارفاها. قولي: النقطة دي حد تاني يعرفها.",
+      "f": "وقت الضغط بتشرحي أقل وبتعملي أكتر، والناس بتغلط في حاجات انت عارفاها. قولي: النقطة دي حد تاني يعرفها."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتعلّمي اللي حواليك بسرعة، واللي بتحتاجيه إن حد يعلّمك انت حاجة من غير ما يخاف عليك.",
+     "f": "بتعلّمي اللي حواليك بسرعة، واللي بتحتاجيه إن حد يعلّمك انت حاجة من غير ما يخاف عليك."
+    },
+    "step": {
+     "m": "النهاردة، قولي لحد: علّمني، وهسمع من غير ما أشرح.",
+     "f": "النهاردة، قولي لحد: علّمني، وهسمع من غير ما أشرح."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The Teacher Who Explains Before She Is Asked",
+    "f": "The Teacher Who Explains Before She Is Asked"
+   },
+   "bridge": {
+    "m": "You explain a thing before anybody asks for the explanation, and you end up teaching in every room. What is not visible is that teaching takes more of your time than anybody sees, and that people come to take and then leave. The risk is that you keep explaining until you find yourself in the same place, passed by the people you taught.",
+    "f": "You explain a thing before anybody asks for the explanation, and you end up teaching in every room. What is not visible is that teaching takes more of your time than anybody sees, and that people come to take and then leave. The risk is that you keep explaining until you find yourself in the same place, passed by the people you taught."
+   },
+   "detail": {
+    "image": {
+     "m": "A board with two steps on it, and pens on the floor.",
+     "f": "A board with two steps on it, and pens on the floor."
+    },
+    "traits": [
+     {
+      "m": "You put a complicated thing into two sentences, and people understand it first time.",
+      "f": "You put a complicated thing into two sentences, and people understand it first time."
+     },
+     {
+      "m": "You see the mistake that keeps repeating, and explain why it is wrong before anybody asks.",
+      "f": "You see the mistake that keeps repeating, and explain why it is wrong before anybody asks."
+     },
+     {
+      "m": "You would rather explain than execute, and explaining rests you more.",
+      "f": "You would rather explain than execute, and explaining rests you more."
+     },
+     {
+      "m": "You state the rule once and assume it was kept, then mind when the mistake comes back.",
+      "f": "You state the rule once and assume it was kept, then mind when the mistake comes back."
+     },
+     {
+      "m": "You are glad when the person you taught becomes better than you, and you say so out loud.",
+      "f": "You are glad when the person you taught becomes better than you, and you say so out loud."
+     },
+     {
+      "m": "You choose the word a beginner can hold, not the word a specialist would enjoy.",
+      "f": "You choose the word a beginner can hold, not the word a specialist would enjoy."
+     },
+     {
+      "m": "You write down what you learned and leave it for whoever comes next.",
+      "f": "You write down what you learned and leave it for whoever comes next."
+     },
+     {
+      "m": "You let somebody try it themselves after you explain, and that makes them learn faster.",
+      "f": "You let somebody try it themselves after you explain, and that makes them learn faster."
+     },
+     {
+      "m": "You prefer work with people learning in it, and paper on its own bores you.",
+      "f": "You prefer work with people learning in it, and paper on its own bores you."
+     },
+     {
+      "m": "You remember who taught you something and name them in the room.",
+      "f": "You remember who taught you something and name them in the room."
+     },
+     {
+      "m": "You find the lesson inside an ordinary experience and put it in one sentence.",
+      "f": "You find the lesson inside an ordinary experience and put it in one sentence."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You teach without being asked, and it makes people feel small.",
+      "f": "You teach without being asked, and it makes people feel small."
+     },
+     {
+      "m": "You step in to help before the request, and then they step back embarrassed.",
+      "f": "You step in to help before the request, and then they step back embarrassed."
+     },
+     {
+      "m": "You explain at the moment somebody needed to be heard.",
+      "f": "You explain at the moment somebody needed to be heard."
+     },
+     {
+      "m": "You mind when somebody repeats the mistake you explained, and you say it in front of others.",
+      "f": "You mind when somebody repeats the mistake you explained, and you say it in front of others."
+     },
+     {
+      "m": "You keep explaining until the person you taught passes you.",
+      "f": "You keep explaining until the person you taught passes you."
+     },
+     {
+      "m": "You give hours to teaching and let your own work run late.",
+      "f": "You give hours to teaching and let your own work run late."
+     },
+     {
+      "m": "You stay in the same place for years, and people treat you as a reference rather than a partner.",
+      "f": "You stay in the same place for years, and people treat you as a reference rather than a partner."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, stay quiet when somebody gets it wrong, and let them finish.",
+      "f": "Today, stay quiet when somebody gets it wrong, and let them finish."
+     },
+     {
+      "m": "Ask somebody to teach you something, and explain nothing today.",
+      "f": "Ask somebody to teach you something, and explain nothing today."
+     },
+     {
+      "m": "Write down what you taught on one page, in your name.",
+      "f": "Write down what you taught on one page, in your name."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work you teach the team, the team grows, and the record says they learned it alone. Keep a file of what you taught, in your name.",
+      "f": "At work you teach the team, the team grows, and the record says they learned it alone. Keep a file of what you taught, in your name."
+     },
+     "love": {
+      "m": "In a relationship you turn an argument into a lesson, and the other person needs to be heard. Sit with them once and teach nothing.",
+      "f": "In a relationship you turn an argument into a lesson, and the other person needs to be heard. Sit with them once and teach nothing."
+     },
+     "pressure": {
+      "m": "When the pressure rises you explain less and do more, and people get wrong what you know. Say: somebody else knows this one.",
+      "f": "When the pressure rises you explain less and do more, and people get wrong what you know. Say: somebody else knows this one."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You teach the people around you quickly, and what you need is somebody teaching you without worrying about you.",
+     "f": "You teach the people around you quickly, and what you need is somebody teaching you without worrying about you."
+    },
+    "step": {
+     "m": "Today, say to somebody: teach me, and I will listen without explaining.",
+     "f": "Today, say to somebody: teach me, and I will listen without explaining."
     }
    }
   }
@@ -4816,8 +5612,8 @@
       "f": "بتشتغل بالكلام والتفاهم، والورق بيتعبك."
      },
      {
-      "m": "بتفضلي الصمت في المجلس اللي كله كلام، والناس بتحس بوجودك.",
-      "f": "بتفضلي الصمت في المجلس اللي كله كلام، والناس بتحس بوجودك."
+      "m": "بتفضل الصمت في المجلس اللي كله كلام، والناس بتحس بوجودك.",
+      "f": "بتفضل الصمت في المجلس اللي كله كلام، والناس بتحس بوجودك."
      },
      {
       "m": "بتفتح مواضيع مع ناس مش بتفتح مع غيرك.",
@@ -4838,20 +5634,20 @@
     ],
     "chals": [
      {
-      "m": "بتشيل حكاية حد وتفضل تفكر فيها أيام، وبعدها بتتعبي.",
-      "f": "بتشيل حكاية حد وتفضل تفكر فيها أيام، وبعدها بتتعبي."
+      "m": "بتشيل حكاية حد وتفضل تفكر فيها أيام، وبعدها بتتعب.",
+      "f": "بتشيل حكاية حد وتفضل تفكر فيها أيام، وبعدها بتتعب."
      },
      {
-      "m": "بتفضلي سامع لحد ما تنسى إن عندك حاجة تقولها.",
-      "f": "بتفضلي سامع لحد ما تنسى إن عندك حاجة تقولها."
+      "m": "بتفضل سامع لحد ما تنسى إن عندك حاجة تقولها.",
+      "f": "بتفضل سامع لحد ما تنسى إن عندك حاجة تقولها."
      },
      {
       "m": "بتدي نصيحة في وقت كان حد محتاج حد يسمعه.",
       "f": "بتدي نصيحة في وقت كان حد محتاج حد يسمعه."
      },
      {
-      "m": "بتسكتي عن اللي محتاجه، والناس بتحسبك مش محتاج حاجة.",
-      "f": "بتسكتي عن اللي محتاجه، والناس بتحسبك مش محتاج حاجة."
+      "m": "بتسكت عن اللي محتاجه، والناس بتحسبك مش محتاج حاجة.",
+      "f": "بتسكت عن اللي محتاجه، والناس بتحسبك مش محتاج حاجة."
      },
      {
       "m": "بتخاف تقول إنك زهقان، لأن حد محتاجك.",
@@ -6363,6 +7159,1598 @@
     "step": {
      "m": "Today, say one thing about yourself, not about somebody else.",
      "f": "Today, say one thing about yourself, not about somebody else."
+    }
+   }
+  }
+ },
+ "25-4-1964": {
+  "arz": {
+   "name": {
+    "m": "الجامع الثابت اللي بيبني بالراحة",
+    "f": "الجامع الثابت اللي بيبني بالراحة"
+   },
+   "bridge": {
+    "m": "بتغتني بالراحة، وانت الوحيد في الأوضة اللي مش مستعجل، والناس بتحسب ده إنك مش طامع. اللي مش باين إن الاستعجال بيضايقك، وإنك بتشمه في الناس قبل ما يبان في أفعالهم. الخطر إنك تفضل تجمع سنين في حاجة مش هتكبر، وتسمي ده أمان.",
+    "f": "بتغتني بالراحة، وانت الوحيد في الأوضة اللي مش مستعجل، والناس بتحسب ده إنك مش طامع. اللي مش باين إن الاستعجال بيضايقك، وإنك بتشمه في الناس قبل ما يبان في أفعالهم. الخطر إنك تفضل تجمع سنين في حاجة مش هتكبر، وتسمي ده أمان."
+   },
+   "detail": {
+    "image": {
+     "m": "برطمان فيه عملات، وكل شهر بيزيد واحدة.",
+     "f": "برطمان فيه عملات، وكل شهر بيزيد واحدة."
+    },
+    "traits": [
+     {
+      "m": "بتفضّل مبلغ صغير كل شهر على مكسب كبير مرة واحدة، وبتعملها في الفلوس والصحة والصحبة.",
+      "f": "بتفضّل مبلغ صغير كل شهر على مكسب كبير مرة واحدة، وبتعملها في الفلوس والصحة والصحبة."
+     },
+     {
+      "m": "بتحب الحاجة اللي بتزيد لوحدها، وبتمل من اللي محتاج وقوف كل يوم.",
+      "f": "بتحب الحاجة اللي بتزيد لوحدها، وبتمل من اللي محتاج وقوف كل يوم."
+     },
+     {
+      "m": "الاستعجال بيضايقك، وبتشمه في الناس قبل ما يبان في أفعالهم، فبتبعد من غير ما تشرح.",
+      "f": "الاستعجال بيضايقك، وبتشمه في الناس قبل ما يبان في أفعالهم، فبتبعد من غير ما تشرح."
+     },
+     {
+      "m": "بتعمل الحاجة الصغيرة كل أسبوع لسنين، وبتستغرب إن حد تاني مش بيعملها.",
+      "f": "بتعمل الحاجة الصغيرة كل أسبوع لسنين، وبتستغرب إن حد تاني مش بيعملها."
+     },
+     {
+      "m": "روتينك هو اللي شايل الأسبوع، ولو اتغير حاجة، الأسبوع كله بيتلخبط.",
+      "f": "روتينك هو اللي شايل الأسبوع، ولو اتغير حاجة، الأسبوع كله بيتلخبط."
+     },
+     {
+      "m": "بتتأخر في الزعل، ولو وصلت مش بتتحرك، والناس بتفتكر المرة الوحيدة دي.",
+      "f": "بتتأخر في الزعل، ولو وصلت مش بتتحرك، والناس بتفتكر المرة الوحيدة دي."
+     },
+     {
+      "m": "بتقرا الورق قبل ما تمضي، وبتسأل عن التمن بعد خمس سنين.",
+      "f": "بتقرا الورق قبل ما تمضي، وبتسأل عن التمن بعد خمس سنين."
+     },
+     {
+      "m": "بتفضل الشغل اللي بيكبر بالوقت، وبتكرهي الشغل اللي بيلمع بسرعة.",
+      "f": "بتفضل الشغل اللي بيكبر بالوقت، وبتكرهي الشغل اللي بيلمع بسرعة."
+     },
+     {
+      "m": "بتدي من غير ما تعلن، وبتفضل إن حد يكتشف بنفسه.",
+      "f": "بتدي من غير ما تعلن، وبتفضل إن حد يكتشف بنفسه."
+     },
+     {
+      "m": "بتختار الأصدقاء بالوقت، ومش بتفتح الباب بسرعة.",
+      "f": "بتختار الأصدقاء بالوقت، ومش بتفتح الباب بسرعة."
+     },
+     {
+      "m": "بتفضل المكان الهادي، والزحمة بتاخد منك أكتر مما بتدي.",
+      "f": "بتفضل المكان الهادي، والزحمة بتاخد منك أكتر مما بتدي."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتدفع تمن سنين في حاجة مش هتكبر، وبعدها بتقول إن التجربة كانت لازم.",
+      "f": "بتدفع تمن سنين في حاجة مش هتكبر، وبعدها بتقول إن التجربة كانت لازم."
+     },
+     {
+      "m": "بتسكت عن اللي عايزه، وبتستنى يجمع لوحده، واللي حواليك مش شايفين الخطة.",
+      "f": "بتسكت عن اللي عايزه، وبتستنى يجمع لوحده، واللي حواليك مش شايفين الخطة."
+     },
+     {
+      "m": "اللي حواليك بيسبقوك في الحاجات اللي بتبان، وبيتحسبوك بطيء.",
+      "f": "اللي حواليك بيسبقوك في الحاجات اللي بتبان، وبيتحسبوك بطيء."
+     },
+     {
+      "m": "بتسيب فرص بتيجي مرة واحدة، وبتقول إنها مش مضمونة.",
+      "f": "بتسيب فرص بتيجي مرة واحدة، وبتقول إنها مش مضمونة."
+     },
+     {
+      "m": "بتزعل في وقت متأخر، وبعدها بتحس إن حد مش فاهمك.",
+      "f": "بتزعل في وقت متأخر، وبعدها بتحس إن حد مش فاهمك."
+     },
+     {
+      "m": "بتفضل تفضل في مكان مضمون، وبتسميه حكمة.",
+      "f": "بتفضل تفضل في مكان مضمون، وبتسميه حكمة."
+     },
+     {
+      "m": "بتشتغل بالحساب في علاقات محتاجة كلام، وبيتحسب عليك برود.",
+      "f": "بتشتغل بالحساب في علاقات محتاجة كلام، وبيتحسب عليك برود."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، ادفع في حاجة مش هترجع بفلوس، مرة واحدة.",
+      "f": "النهاردة، ادفع في حاجة مش هترجع بفلوس، مرة واحدة."
+     },
+     {
+      "m": "قول اللي عايزه بصوت عالي، بدل ما تستنى يجمع.",
+      "f": "قول اللي عايزه بصوت عالي، بدل ما تستنى يجمع."
+     },
+     {
+      "m": "غيّر حاجة صغيرة في روتينك، وشوف الأسبوع بيعمل إيه.",
+      "f": "غيّر حاجة صغيرة في روتينك، وشوف الأسبوع بيعمل إيه."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل انت اللي بتحافظ على الميزانية، والفضل بيروح للي بيجيب الشغل. اكتب في تقرير الشهر كم وفّرت، قبل ما يُقرأ التقرير.",
+      "f": "في الشغل انت اللي بتحافظ على الميزانية، والفضل بيروح للي بيجيب الشغل. اكتب في تقرير الشهر كم وفّرت، قبل ما يُقرأ التقرير."
+     },
+     "love": {
+      "m": "في العلاقة بتحسب اللي ادّيته، والطرف التاني مش شايف الحساب. قول اللي محتاجه بجملة، بدل ما تحسب.",
+      "f": "في العلاقة بتحسب اللي ادّيته، والطرف التاني مش شايف الحساب. قول اللي محتاجه بجملة، بدل ما تحسب."
+     },
+     "pressure": {
+      "m": "لما الضغط بيزيد بتقفل المصروف وبتسكت، والناس بتفتكر إنك زعلان. قول: أنا بشد الحزام شوية، ومش زعلان.",
+      "f": "لما الضغط بيزيد بتقفل المصروف وبتسكت، والناس بتفتكر إنك زعلان. قول: أنا بشد الحزام شوية، ومش زعلان."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتبني بالراحة وبتفضل الصغير المستمر، واللي بتحتاجه إنك تصرف على حاجة مش هترجع بفلوس.",
+     "f": "بتبني بالراحة وبتفضل الصغير المستمر، واللي بتحتاجه إنك تصرف على حاجة مش هترجع بفلوس."
+    },
+    "step": {
+     "m": "النهاردة، قول لحد واحد رقمك، من غير ما تنزّله.",
+     "f": "النهاردة، قول لحد واحد رقمك، من غير ما تنزّله."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The Steady Accumulator Who Builds Slowly",
+    "f": "The Steady Accumulator Who Builds Slowly"
+   },
+   "bridge": {
+    "m": "You get rich slowly and you are the only one in the room who is not in a hurry, and people read that as having no ambition. What is not visible is that hurry irritates you, and that you smell it in people before it shows in what they do. The risk is that you spend years accumulating something that will never grow, and call that safety.",
+    "f": "You get rich slowly and you are the only one in the room who is not in a hurry, and people read that as having no ambition. What is not visible is that hurry irritates you, and that you smell it in people before it shows in what they do. The risk is that you spend years accumulating something that will never grow, and call that safety."
+   },
+   "detail": {
+    "image": {
+     "m": "A jar of coins, and one more added each month.",
+     "f": "A jar of coins, and one more added each month."
+    },
+    "traits": [
+     {
+      "m": "You prefer a small amount every month to one big gain, and you do it with money, health and friendships.",
+      "f": "You prefer a small amount every month to one big gain, and you do it with money, health and friendships."
+     },
+     {
+      "m": "You like what grows on its own, and you tire of what needs standing over every day.",
+      "f": "You like what grows on its own, and you tire of what needs standing over every day."
+     },
+     {
+      "m": "Hurry irritates you, and you smell it in people before it shows in what they do, so you step back without explaining.",
+      "f": "Hurry irritates you, and you smell it in people before it shows in what they do, so you step back without explaining."
+     },
+     {
+      "m": "You do the small thing every week for years, and are quietly surprised that others do not.",
+      "f": "You do the small thing every week for years, and are quietly surprised that others do not."
+     },
+     {
+      "m": "Your routine is what holds the week, and if one piece moves, the whole week wobbles.",
+      "f": "Your routine is what holds the week, and if one piece moves, the whole week wobbles."
+     },
+     {
+      "m": "You are slow to anger and immovable once you arrive, and people remember the one time.",
+      "f": "You are slow to anger and immovable once you arrive, and people remember the one time."
+     },
+     {
+      "m": "You read the document before signing, and ask what it costs in five years.",
+      "f": "You read the document before signing, and ask what it costs in five years."
+     },
+     {
+      "m": "You prefer work that grows with time and dislike work that shines fast.",
+      "f": "You prefer work that grows with time and dislike work that shines fast."
+     },
+     {
+      "m": "You give without announcing it, and would rather somebody found out on their own.",
+      "f": "You give without announcing it, and would rather somebody found out on their own."
+     },
+     {
+      "m": "You choose friends by time, and you do not open the door quickly.",
+      "f": "You choose friends by time, and you do not open the door quickly."
+     },
+     {
+      "m": "You prefer a quiet place, and a crowded one takes more than it gives.",
+      "f": "You prefer a quiet place, and a crowded one takes more than it gives."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You pay years into something that will not grow, and then say the experience was necessary.",
+      "f": "You pay years into something that will not grow, and then say the experience was necessary."
+     },
+     {
+      "m": "You stay quiet about what you want and wait for it to accumulate, and the people around you cannot see the plan.",
+      "f": "You stay quiet about what you want and wait for it to accumulate, and the people around you cannot see the plan."
+     },
+     {
+      "m": "People pass you in the visible things, and they read you as slow.",
+      "f": "People pass you in the visible things, and they read you as slow."
+     },
+     {
+      "m": "You let opportunities that come once go by, and say they were not certain.",
+      "f": "You let opportunities that come once go by, and say they were not certain."
+     },
+     {
+      "m": "You get upset late, and then feel that nobody understands you.",
+      "f": "You get upset late, and then feel that nobody understands you."
+     },
+     {
+      "m": "You would rather stay in a safe place, and you call it good sense.",
+      "f": "You would rather stay in a safe place, and you call it good sense."
+     },
+     {
+      "m": "You bring the account into relationships that need talking, and it reads as coldness.",
+      "f": "You bring the account into relationships that need talking, and it reads as coldness."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, spend on something that will not come back as money, once.",
+      "f": "Today, spend on something that will not come back as money, once."
+     },
+     {
+      "m": "Say what you want out loud, instead of waiting for it to accumulate.",
+      "f": "Say what you want out loud, instead of waiting for it to accumulate."
+     },
+     {
+      "m": "Change one small piece of your routine and watch what the week does.",
+      "f": "Change one small piece of your routine and watch what the week does."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work you protect the budget and the credit goes to whoever brings the work. Write in the monthly report what you saved, before the report is read.",
+      "f": "At work you protect the budget and the credit goes to whoever brings the work. Write in the monthly report what you saved, before the report is read."
+     },
+     "love": {
+      "m": "In a relationship you count what you gave, and the other person cannot see the account. Say what you need in a sentence, instead of counting.",
+      "f": "In a relationship you count what you gave, and the other person cannot see the account. Say what you need in a sentence, instead of counting."
+     },
+     "pressure": {
+      "m": "When the pressure rises you shut the spending and go quiet, and people think you are upset. Say: I am tightening the belt a little, and I am not upset.",
+      "f": "When the pressure rises you shut the spending and go quiet, and people think you are upset. Say: I am tightening the belt a little, and I am not upset."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You build slowly and prefer the small steady thing, and what you need is to spend on something that will not come back as money.",
+     "f": "You build slowly and prefer the small steady thing, and what you need is to spend on something that will not come back as money."
+    },
+    "step": {
+     "m": "Today, say your number to one person, and do not lower it.",
+     "f": "Today, say your number to one person, and do not lower it."
+    }
+   }
+  }
+ },
+ "3-3-2004": {
+  "arz": {
+   "name": {
+    "m": "البيت الآمن اللي بيفتح بابه قبل ما حد يشرح",
+    "f": "البيت الآمن اللي بيفتح بابه قبل ما حد يشرح"
+   },
+   "bridge": {
+    "m": "الناس بتوصلك في نص المشكلة، وبتعملي الأكل وترتبي الأوضة، وبعدها تسألي إيه اللي حصل. اللي مش باين إن البيت بتاعك بيبقى استراحة للناس، وانت آخر واحدة بتاخدي منها. الخطر إنك تفضلي تحلّي مشاكل حد تاني، وتلاقي نفسك مسؤولة عن حاجات مش بتاعتك.",
+    "f": "الناس بتوصلك في نص المشكلة، وبتعملي الأكل وترتبي الأوضة، وبعدها تسألي إيه اللي حصل. اللي مش باين إن البيت بتاعك بيبقى استراحة للناس، وانت آخر واحدة بتاخدي منها. الخطر إنك تفضلي تحلّي مشاكل حد تاني، وتلاقي نفسك مسؤولة عن حاجات مش بتاعتك."
+   },
+   "detail": {
+    "image": {
+     "m": "سرير معمول في أوضة نضيفة، والباب مفتوح على السلم.",
+     "f": "سرير معمول في أوضة نضيفة، والباب مفتوح على السلم."
+    },
+    "traits": [
+     {
+      "m": "أي حد في أزمة بيعرف إنه ممكن ييجي عندك، وانت بتفتحي الباب وبتعملي شاي، وبتنسي إنك كنت تعبانة.",
+      "f": "أي حد في أزمة بيعرف إنه ممكن ييجي عندك، وانت بتفتحي الباب وبتعملي شاي، وبتنسي إنك كنت تعبانة."
+     },
+     {
+      "m": "أول حاجة بتعمليها إنك تحلّي المشكلة العملية: مبيت، أكل، ورقة، وبعدها الكلام.",
+      "f": "أول حاجة بتعمليها إنك تحلّي المشكلة العملية: مبيت، أكل، ورقة، وبعدها الكلام."
+     },
+     {
+      "m": "البيت بتاعك مفتوح أكتر من اللي انت عايزاه، وصعب عليك تقولي لحد لأ، فبتقوليها لنفسك.",
+      "f": "البيت بتاعك مفتوح أكتر من اللي انت عايزاه، وصعب عليك تقولي لحد لأ، فبتقوليها لنفسك."
+     },
+     {
+      "m": "بتفتكري وجع الناس بالتفصيل، وبتجيبي سيرته في الوقت اللي محتاجينه.",
+      "f": "بتفتكري وجع الناس بالتفصيل، وبتجيبي سيرته في الوقت اللي محتاجينه."
+     },
+     {
+      "m": "بتخلي الأوضة تحس إن مفيش حاجة وحشة بتحصل فيها، بحاجات صغيرة.",
+      "f": "بتخلي الأوضة تحس إن مفيش حاجة وحشة بتحصل فيها، بحاجات صغيرة."
+     },
+     {
+      "m": "بتدافعي عن حد مش موجود في المجلس، ومبتقوليش له إنك عملتي كده.",
+      "f": "بتدافعي عن حد مش موجود في المجلس، ومبتقوليش له إنك عملتي كده."
+     },
+     {
+      "m": "بتعرفي احتياج الناس قبل ما يطلبوا، وبتعمليه من غير منّة.",
+      "f": "بتعرفي احتياج الناس قبل ما يطلبوا، وبتعمليه من غير منّة."
+     },
+     {
+      "m": "بتفضلي تشتغلي في الهدوء، والزحمة بتاخد منك أكتر مما بتدي.",
+      "f": "بتفضلي تشتغلي في الهدوء، والزحمة بتاخد منك أكتر مما بتدي."
+     },
+     {
+      "m": "بتفتكري مين ساعدك مرة، وبتجازي بأكتر من اللي أخدتيه.",
+      "f": "بتفتكري مين ساعدك مرة، وبتجازي بأكتر من اللي أخدتيه."
+     },
+     {
+      "m": "بتشتري الحاجة اللي تعيش، وبتفضليها على الحاجة اللي تخلص بسرعة.",
+      "f": "بتشتري الحاجة اللي تعيش، وبتفضليها على الحاجة اللي تخلص بسرعة."
+     },
+     {
+      "m": "بتخافي إن البيت يبقى فاضي، وبتفضلي إن فيه ناس.",
+      "f": "بتخافي إن البيت يبقى فاضي، وبتفضلي إن فيه ناس."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتتحسب عليك الحاجة مسلّمة، وبتدفعي تمنها سنين في هدوء.",
+      "f": "بتتحسب عليك الحاجة مسلّمة، وبتدفعي تمنها سنين في هدوء."
+     },
+     {
+      "m": "مبتقوليش لأ عند الباب، فاللأ بتطلع بعدين على حد مش عمل حاجة، وفي حاجة صغيرة.",
+      "f": "مبتقوليش لأ عند الباب، فاللأ بتطلع بعدين على حد مش عمل حاجة، وفي حاجة صغيرة."
+     },
+     {
+      "m": "بتشلي هم حد بعد ما يمشي، وبعدها بتتعبي من غير سبب واضح.",
+      "f": "بتشلي هم حد بعد ما يمشي، وبعدها بتتعبي من غير سبب واضح."
+     },
+     {
+      "m": "بتزعلي من اللي في البيت، والغريب بيشوفك هادية.",
+      "f": "بتزعلي من اللي في البيت، والغريب بيشوفك هادية."
+     },
+     {
+      "m": "بتدخلي في مشكلة حد لحد ما تلاقي نفسك طرف فيها.",
+      "f": "بتدخلي في مشكلة حد لحد ما تلاقي نفسك طرف فيها."
+     },
+     {
+      "m": "بتفضلي تصلحي في حاجة الناس سابوها، وبعدها بتلوميهم إنهم سابوها.",
+      "f": "بتفضلي تصلحي في حاجة الناس سابوها، وبعدها بتلوميهم إنهم سابوها."
+     },
+     {
+      "m": "بتقولي إنك بخير في وقت انت محتاجة فيه حد يسأل عنك.",
+      "f": "بتقولي إنك بخير في وقت انت محتاجة فيه حد يسأل عنك."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، قولي لأ لحد واحد، من غير ما تدبّري بديل.",
+      "f": "النهاردة، قولي لأ لحد واحد، من غير ما تدبّري بديل."
+     },
+     {
+      "m": "اطلبي حاجة لنفسك من حد في البيت، مرة واحدة.",
+      "f": "اطلبي حاجة لنفسك من حد في البيت، مرة واحدة."
+     },
+     {
+      "m": "اقفلي بابك ساعة، وقولي إنك مش موجودة.",
+      "f": "اقفلي بابك ساعة، وقولي إنك مش موجودة."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل انت اللي بتمسك الشغل لما حد يغيب، وده مش مكتوب في تقييمك. سجّلي الأيام اللي مسكتي فيها، وقوليها في التقييم.",
+      "f": "في الشغل انت اللي بتمسك الشغل لما حد يغيب، وده مش مكتوب في تقييمك. سجّلي الأيام اللي مسكتي فيها، وقوليها في التقييم."
+     },
+     "love": {
+      "m": "في العلاقة بتدي كل حاجة، والطرف التاني اتعوّد. اطلبي حاجة لنفسك بجملة واضحة، مرة في الأسبوع.",
+      "f": "في العلاقة بتدي كل حاجة، والطرف التاني اتعوّد. اطلبي حاجة لنفسك بجملة واضحة، مرة في الأسبوع."
+     },
+     "pressure": {
+      "m": "لما الضغط بيزيد بتفتحي الباب أكتر، وبعدها بتقفليه مرة واحدة. قولي: أنا مش قادرة أستقبل حد الأسبوع ده.",
+      "f": "لما الضغط بيزيد بتفتحي الباب أكتر، وبعدها بتقفليه مرة واحدة. قولي: أنا مش قادرة أستقبل حد الأسبوع ده."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتفتحي الباب لكل حد محتاج وبتدبّري الحاجة العملية، واللي بتحتاجيه إنك تطلبي حاجة لنفسك مرة.",
+     "f": "بتفتحي الباب لكل حد محتاج وبتدبّري الحاجة العملية، واللي بتحتاجيه إنك تطلبي حاجة لنفسك مرة."
+    },
+    "step": {
+     "m": "النهاردة، قولي لحد في البيت: أنا محتاجة ساعة، وبعدها أساعد.",
+     "f": "النهاردة، قولي لحد في البيت: أنا محتاجة ساعة، وبعدها أساعد."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The Safe House Who Opens Before Anyone Explains",
+    "f": "The Safe House Who Opens Before Anyone Explains"
+   },
+   "bridge": {
+    "m": "People reach you in the middle of a crisis, you cook and make up a bed, and only then ask what happened. What is not visible is that your house becomes other people resting place and you are the last to take anything from it. The risk is that you keep solving other people problems until you are responsible for things that are not yours.",
+    "f": "People reach you in the middle of a crisis, you cook and make up a bed, and only then ask what happened. What is not visible is that your house becomes other people resting place and you are the last to take anything from it. The risk is that you keep solving other people problems until you are responsible for things that are not yours."
+   },
+   "detail": {
+    "image": {
+     "m": "A bed made up in a clean room, and the door open onto the stairs.",
+     "f": "A bed made up in a clean room, and the door open onto the stairs."
+    },
+    "traits": [
+     {
+      "m": "Anybody in trouble knows they can come to you, and you open the door, make tea, and forget you were tired.",
+      "f": "Anybody in trouble knows they can come to you, and you open the door, make tea, and forget you were tired."
+     },
+     {
+      "m": "The first thing you do is solve the practical problem: a bed, food, a form, and the talking comes after.",
+      "f": "The first thing you do is solve the practical problem: a bed, food, a form, and the talking comes after."
+     },
+     {
+      "m": "Your house is more open than you want it, and saying no to somebody is hard, so you say it to yourself instead.",
+      "f": "Your house is more open than you want it, and saying no to somebody is hard, so you say it to yourself instead."
+     },
+     {
+      "m": "You remember other people pain in detail, and you bring it up when they need it.",
+      "f": "You remember other people pain in detail, and you bring it up when they need it."
+     },
+     {
+      "m": "You make a room feel like nothing bad can happen in it, with small things.",
+      "f": "You make a room feel like nothing bad can happen in it, with small things."
+     },
+     {
+      "m": "You defend somebody who is not in the room and never tell them you did.",
+      "f": "You defend somebody who is not in the room and never tell them you did."
+     },
+     {
+      "m": "You know what people need before they ask, and you do it without making them owe you.",
+      "f": "You know what people need before they ask, and you do it without making them owe you."
+     },
+     {
+      "m": "You work best in quiet, and a crowded room takes more than it gives.",
+      "f": "You work best in quiet, and a crowded room takes more than it gives."
+     },
+     {
+      "m": "You remember who helped you once and give back more than you took.",
+      "f": "You remember who helped you once and give back more than you took."
+     },
+     {
+      "m": "You buy the thing that lasts and prefer it to the thing that finishes fast.",
+      "f": "You buy the thing that lasts and prefer it to the thing that finishes fast."
+     },
+     {
+      "m": "An empty house makes you uneasy, and you would rather it were full.",
+      "f": "An empty house makes you uneasy, and you would rather it were full."
+     }
+    ],
+    "chals": [
+     {
+      "m": "What you give is taken for granted, and you pay for it quietly for years.",
+      "f": "What you give is taken for granted, and you pay for it quietly for years."
+     },
+     {
+      "m": "You cannot say no at the door, so the no comes out later at somebody who did nothing, over something small.",
+      "f": "You cannot say no at the door, so the no comes out later at somebody who did nothing, over something small."
+     },
+     {
+      "m": "You carry somebody burden after they leave, and then tire for no visible reason.",
+      "f": "You carry somebody burden after they leave, and then tire for no visible reason."
+     },
+     {
+      "m": "You are short with the people at home, and a stranger sees you calm.",
+      "f": "You are short with the people at home, and a stranger sees you calm."
+     },
+     {
+      "m": "You step into somebody problem until you find yourself one of its sides.",
+      "f": "You step into somebody problem until you find yourself one of its sides."
+     },
+     {
+      "m": "You keep repairing what people abandoned, and then blame them for abandoning it.",
+      "f": "You keep repairing what people abandoned, and then blame them for abandoning it."
+     },
+     {
+      "m": "You say you are fine at the moment you need somebody to ask about you.",
+      "f": "You say you are fine at the moment you need somebody to ask about you."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, say no to one person without arranging an alternative.",
+      "f": "Today, say no to one person without arranging an alternative."
+     },
+     {
+      "m": "Ask somebody at home for something you need, once.",
+      "f": "Ask somebody at home for something you need, once."
+     },
+     {
+      "m": "Close your door for an hour and say you are not available.",
+      "f": "Close your door for an hour and say you are not available."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work you carry the load when somebody is away, and it never appears in your review. Log the days you carried, and say them at the review.",
+      "f": "At work you carry the load when somebody is away, and it never appears in your review. Log the days you carried, and say them at the review."
+     },
+     "love": {
+      "m": "In a relationship you give everything and the other person has got used to it. Ask for something you need in one clear sentence, once a week.",
+      "f": "In a relationship you give everything and the other person has got used to it. Ask for something you need in one clear sentence, once a week."
+     },
+     "pressure": {
+      "m": "When the pressure rises you open the door wider, and then shut it all at once. Say: I cannot take anybody in this week.",
+      "f": "When the pressure rises you open the door wider, and then shut it all at once. Say: I cannot take anybody in this week."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You open the door to anybody who needs it and handle the practical thing, and what you need is to ask for something for yourself once.",
+     "f": "You open the door to anybody who needs it and handle the practical thing, and what you need is to ask for something for yourself once."
+    },
+    "step": {
+     "m": "Today, tell somebody at home: I need an hour, then I will help.",
+     "f": "Today, tell somebody at home: I need an hour, then I will help."
+    }
+   }
+  }
+ },
+ "30-3-2003": {
+  "arz": {
+   "name": {
+    "m": "صاحب البداية اللي بيمشي قبل ما الأوضة تقرر",
+    "f": "صاحب البداية اللي بيمشي قبل ما الأوضة تقرر"
+   },
+   "bridge": {
+    "m": "بتكون بدأت والأوضة لسه بتفكر تبدأ، فبتلاقي نفسك ماشي لوحدك في الأول. اللي مش باين إنك بتسيب حاجات كتير في النص، وإن اللي دخل معاك بيسيبها بعدك ويقول انت السبب. الخطر إنك تفضل تفتح حاجات جديدة لحد ما تفقد اللي بدأته مع حد.",
+    "f": "بتكون بدأت والأوضة لسه بتفكر تبدأ، فبتلاقي نفسك ماشي لوحدك في الأول. اللي مش باين إنك بتسيب حاجات كتير في النص، وإن اللي دخل معاك بيسيبها بعدك ويقول انت السبب. الخطر إنك تفضل تفتح حاجات جديدة لحد ما تفقد اللي بدأته مع حد."
+   },
+   "detail": {
+    "image": {
+     "m": "باب مفتوح على شارع، ومفتاح لسه في يده.",
+     "f": "باب مفتوح على شارع، ومفتاح لسه في يده."
+    },
+    "traits": [
+     {
+      "m": "أول ما الفكرة تيجي، بتعمل حاجة صغيرة عليها النهاردة، وبعدين تفكر إزاي تشرحها.",
+      "f": "أول ما الفكرة تيجي، بتعمل حاجة صغيرة عليها النهاردة، وبعدين تفكر إزاي تشرحها."
+     },
+     {
+      "m": "البداية بتريّحك أكتر من الوصول، فلما الحاجة تخلص بتقعد مش عارف تعمل إيه، وبتفتح حاجة جديدة على طول.",
+      "f": "البداية بتريّحك أكتر من الوصول، فلما الحاجة تخلص بتقعد مش عارف تعمل إيه، وبتفتح حاجة جديدة على طول."
+     },
+     {
+      "m": "بتتحرك قبل ما تعرف الطريق كله، وبتتعلم في النص، والناس بتقول عليك مستعجل.",
+      "f": "بتتحرك قبل ما تعرف الطريق كله، وبتتعلم في النص، والناس بتقول عليك مستعجل."
+     },
+     {
+      "m": "السكوت في الاجتماع بتحسه إهانة، فبتملاه قبل ما حد يحس إنه كان فاضي.",
+      "f": "السكوت في الاجتماع بتحسه إهانة، فبتملاه قبل ما حد يحس إنه كان فاضي."
+     },
+     {
+      "m": "بتفضل تعتذر عن بداية غلط على ما تشرح ليه ما بدأتش.",
+      "f": "بتفضل تعتذر عن بداية غلط على ما تشرح ليه ما بدأتش."
+     },
+     {
+      "m": "طاقتك بتوصل قبل حكمك، والناس محتاجة لحظة تلحقك.",
+      "f": "طاقتك بتوصل قبل حكمك، والناس محتاجة لحظة تلحقك."
+     },
+     {
+      "m": "بتختار اللي فيه حركة، والورق بيزهقك.",
+      "f": "بتختار اللي فيه حركة، والورق بيزهقك."
+     },
+     {
+      "m": "بتخلي الناس تمشي معاك من غير ما تطلب، وبتنسى تسألهم عايزين ولا لأ.",
+      "f": "بتخلي الناس تمشي معاك من غير ما تطلب، وبتنسى تسألهم عايزين ولا لأ."
+     },
+     {
+      "m": "بتتعلم بالتجربة، والقراءة لوحدها مش بتقنعك.",
+      "f": "بتتعلم بالتجربة، والقراءة لوحدها مش بتقنعك."
+     },
+     {
+      "m": "بتفتكر أول خطوة في كل حاجة بدأتها، وبتحكي عنها.",
+      "f": "بتفتكر أول خطوة في كل حاجة بدأتها، وبتحكي عنها."
+     },
+     {
+      "m": "بتشتغل بسرعة، وبتراجع بعدين، وده بيمشي في حاجات كتير.",
+      "f": "بتشتغل بسرعة، وبتراجع بعدين، وده بيمشي في حاجات كتير."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتسيب حاجات كتير في النص، والناس بتفتكر إنك مش مكمل.",
+      "f": "بتسيب حاجات كتير في النص، والناس بتفتكر إنك مش مكمل."
+     },
+     {
+      "m": "كل واحد دخل معاك في حاجة سابها بعدك، وبيقولوا انت السبب.",
+      "f": "كل واحد دخل معاك في حاجة سابها بعدك، وبيقولوا انت السبب."
+     },
+     {
+      "m": "بتفتح حاجة جديدة كل مرة تتعب من اللي في إيدك.",
+      "f": "بتفتح حاجة جديدة كل مرة تتعب من اللي في إيدك."
+     },
+     {
+      "m": "بتزعل لما حد يقول لك استنى، وبعدها تبدأ لوحدك.",
+      "f": "بتزعل لما حد يقول لك استنى، وبعدها تبدأ لوحدك."
+     },
+     {
+      "m": "بتسيب المكان قبل ما ينتهي، وبتسميه بحث عن الأحسن.",
+      "f": "بتسيب المكان قبل ما ينتهي، وبتسميه بحث عن الأحسن."
+     },
+     {
+      "m": "بتوعد بحماس وبعدها بتنسى الوعد، والناس بتفتكره.",
+      "f": "بتوعد بحماس وبعدها بتنسى الوعد، والناس بتفتكره."
+     },
+     {
+      "m": "بتشتغل أكتر من الوقت المتفق عليه، وبعدها بتحس إنك لوحدك في الحكاية.",
+      "f": "بتشتغل أكتر من الوقت المتفق عليه، وبعدها بتحس إنك لوحدك في الحكاية."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، خلّص حاجة بدأتها قبل ما تفتح غيرها.",
+      "f": "النهاردة، خلّص حاجة بدأتها قبل ما تفتح غيرها."
+     },
+     {
+      "m": "اسأل واحد قبل ما تبدأ، ولو مش موافق.",
+      "f": "اسأل واحد قبل ما تبدأ، ولو مش موافق."
+     },
+     {
+      "m": "اكتب اسمك على اللي بتبدأه، قبل ما تبدأ.",
+      "f": "اكتب اسمك على اللي بتبدأه، قبل ما تبدأ."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل انت اللي بيفتح المشروع، وبعدها حد تاني بيوصّله. اتفق من الأول على اسمك في المخرجات، وراجع الاتفاق في نص المشروع.",
+      "f": "في الشغل انت اللي بيفتح المشروع، وبعدها حد تاني بيوصّله. اتفق من الأول على اسمك في المخرجات، وراجع الاتفاق في نص المشروع."
+     },
+     "love": {
+      "m": "في العلاقة بتحب البداية، وبتنسى إن العلاقة محتاجة استمرار. قول للطرف التاني إنك ناوي تكمل، ولو مرة.",
+      "f": "في العلاقة بتحب البداية، وبتنسى إن العلاقة محتاجة استمرار. قول للطرف التاني إنك ناوي تكمل، ولو مرة."
+     },
+     "pressure": {
+      "m": "لما الضغط بيزيد بتفتح حاجة جديدة تهرب بيها. قول: أنا مش هبدأ حاجة جديدة الأسبوع ده.",
+      "f": "لما الضغط بيزيد بتفتح حاجة جديدة تهرب بيها. قول: أنا مش هبدأ حاجة جديدة الأسبوع ده."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتفتح أول خيط وبتخلي البداية تريّحك أكتر من النهاية، واللي بتحتاجه إنك تفضل لحد ما تخلص.",
+     "f": "بتفتح أول خيط وبتخلي البداية تريّحك أكتر من النهاية، واللي بتحتاجه إنك تفضل لحد ما تخلص."
+    },
+    "step": {
+     "m": "النهاردة، قول لحد واحد: أنا مكمل في الحاجة دي، ومحتاجك معايا.",
+     "f": "النهاردة، قول لحد واحد: أنا مكمل في الحاجة دي، ومحتاجك معايا."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The First Mover Who Starts Before the Room Decides",
+    "f": "The First Mover Who Starts Before the Room Decides"
+   },
+   "bridge": {
+    "m": "You are already going while the room is still deciding whether to start, so you find yourself walking alone at the beginning. What is not visible is that you leave a lot of things half done, and whoever joined you leaves after you and says it was your fault. The risk is that you keep opening new things until you lose the one you started with somebody.",
+    "f": "You are already going while the room is still deciding whether to start, so you find yourself walking alone at the beginning. What is not visible is that you leave a lot of things half done, and whoever joined you leaves after you and says it was your fault. The risk is that you keep opening new things until you lose the one you started with somebody."
+   },
+   "detail": {
+    "image": {
+     "m": "A door open onto the street, and the key still in his hand.",
+     "f": "A door open onto the street, and the key still in his hand."
+    },
+    "traits": [
+     {
+      "m": "The moment an idea arrives you do a small piece of it today, and work out how to explain it afterwards.",
+      "f": "The moment an idea arrives you do a small piece of it today, and work out how to explain it afterwards."
+     },
+     {
+      "m": "The start rests you more than the arrival, so when a thing ends you sit not knowing what to do, and open something new at once.",
+      "f": "The start rests you more than the arrival, so when a thing ends you sit not knowing what to do, and open something new at once."
+     },
+     {
+      "m": "You move before you know the whole road and learn in the middle, and people call you hasty.",
+      "f": "You move before you know the whole road and learn in the middle, and people call you hasty."
+     },
+     {
+      "m": "Silence in a meeting feels like an insult, so you fill it before anybody notices it was empty.",
+      "f": "Silence in a meeting feels like an insult, so you fill it before anybody notices it was empty."
+     },
+     {
+      "m": "You would rather apologise for a wrong start than explain why you never began.",
+      "f": "You would rather apologise for a wrong start than explain why you never began."
+     },
+     {
+      "m": "Your energy arrives before your judgement, and people need a moment to catch up.",
+      "f": "Your energy arrives before your judgement, and people need a moment to catch up."
+     },
+     {
+      "m": "You choose what has movement in it, and paper bores you.",
+      "f": "You choose what has movement in it, and paper bores you."
+     },
+     {
+      "m": "You get people walking with you without asking, and forget to check whether they wanted to.",
+      "f": "You get people walking with you without asking, and forget to check whether they wanted to."
+     },
+     {
+      "m": "You learn by doing, and reading alone does not convince you.",
+      "f": "You learn by doing, and reading alone does not convince you."
+     },
+     {
+      "m": "You remember the first step of everything you began, and you talk about it.",
+      "f": "You remember the first step of everything you began, and you talk about it."
+     },
+     {
+      "m": "You work fast and review later, and it carries you a long way.",
+      "f": "You work fast and review later, and it carries you a long way."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You leave a lot of things half done, and people decide you do not finish.",
+      "f": "You leave a lot of things half done, and people decide you do not finish."
+     },
+     {
+      "m": "Everybody who joined you on something left after you, and they say you caused it.",
+      "f": "Everybody who joined you on something left after you, and they say you caused it."
+     },
+     {
+      "m": "You open something new every time you tire of what is in your hands.",
+      "f": "You open something new every time you tire of what is in your hands."
+     },
+     {
+      "m": "You are annoyed when somebody says wait, and then you start alone.",
+      "f": "You are annoyed when somebody says wait, and then you start alone."
+     },
+     {
+      "m": "You leave a place before it ends and call it looking for better.",
+      "f": "You leave a place before it ends and call it looking for better."
+     },
+     {
+      "m": "You promise with enthusiasm, forget the promise, and other people remember it.",
+      "f": "You promise with enthusiasm, forget the promise, and other people remember it."
+     },
+     {
+      "m": "You work past the agreed hours and then feel alone in the whole thing.",
+      "f": "You work past the agreed hours and then feel alone in the whole thing."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, finish something you started before you open anything else.",
+      "f": "Today, finish something you started before you open anything else."
+     },
+     {
+      "m": "Ask one person before you start, even if they disagree.",
+      "f": "Ask one person before you start, even if they disagree."
+     },
+     {
+      "m": "Put your name on what you begin, before you begin it.",
+      "f": "Put your name on what you begin, before you begin it."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work you are the one who opens the project, and somebody else delivers it. Agree on your name in the output from the start, and check the agreement halfway.",
+      "f": "At work you are the one who opens the project, and somebody else delivers it. Agree on your name in the output from the start, and check the agreement halfway."
+     },
+     "love": {
+      "m": "In a relationship you love the beginning and forget the relationship needs continuing. Tell the other person you intend to stay, even once.",
+      "f": "In a relationship you love the beginning and forget the relationship needs continuing. Tell the other person you intend to stay, even once."
+     },
+     "pressure": {
+      "m": "When the pressure rises you open something new to escape into. Say: I am not starting anything new this week.",
+      "f": "When the pressure rises you open something new to escape into. Say: I am not starting anything new this week."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You open the first thread and the beginning rests you more than the end, and what you need is to stay until it is finished.",
+     "f": "You open the first thread and the beginning rests you more than the end, and what you need is to stay until it is finished."
+    },
+    "step": {
+     "m": "Today, tell one person: I am staying with this, and I need you in it.",
+     "f": "Today, tell one person: I am staying with this, and I need you in it."
+    }
+   }
+  }
+ },
+ "4-6-1996": {
+  "arz": {
+   "name": {
+    "m": "فاتح القلوب اللي بيخلي الناس تحس إنهم مختارين",
+    "f": "فاتح القلوب اللي بيخلي الناس تحس إنهم مختارين"
+   },
+   "bridge": {
+    "m": "بتخلي الناس تحس إنهم مختارين، وبتعمل ده من غير ما تفكر، وبعدها بتكتشف إنهم فهموا أكتر من اللي انت قاصده. اللي مش باين إن الناس بتفتكر إنك بتحبهم أكتر من ما انت بتحبهم، وإن الوقت اللي بيدخل في الكلام الحلو مش بيرجع. الخطر إنك توعد بحاجات انت مش قاصدها، ويزعلوا لما يعرفوا الحقيقة.",
+    "f": "بتخلي الناس تحس إنهم مختارين، وبتعمل ده من غير ما تفكر، وبعدها بتكتشف إنهم فهموا أكتر من اللي انت قاصده. اللي مش باين إن الناس بتفتكر إنك بتحبهم أكتر من ما انت بتحبهم، وإن الوقت اللي بيدخل في الكلام الحلو مش بيرجع. الخطر إنك توعد بحاجات انت مش قاصدها، ويزعلوا لما يعرفوا الحقيقة."
+   },
+   "detail": {
+    "image": {
+     "m": "ترابيزة معمولة لضيوف، وكرسي زيادة محطوط.",
+     "f": "ترابيزة معمولة لضيوف، وكرسي زيادة محطوط."
+    },
+    "traits": [
+     {
+      "m": "بتفتكر التفاصيل الصغيرة عن الناس، والاسم، واللي قالوه مرة، فبيتحسبوك مهتم أكتر من غيرك.",
+      "f": "بتفتكر التفاصيل الصغيرة عن الناس، والاسم، واللي قالوه مرة، فبيتحسبوك مهتم أكتر من غيرك."
+     },
+     {
+      "m": "الكلام معاك بيمشي بسهولة، والناس بتفتح مواضيع مش بتفتحها مع حد تاني.",
+      "f": "الكلام معاك بيمشي بسهولة، والناس بتفتح مواضيع مش بتفتحها مع حد تاني."
+     },
+     {
+      "m": "لما تحتاج حاجة، بتلاقي الناس بتساعدك من غير ما تسأل كتير، وبتشك في النية.",
+      "f": "لما تحتاج حاجة، بتلاقي الناس بتساعدك من غير ما تسأل كتير، وبتشك في النية."
+     },
+     {
+      "m": "بتعرف تختار الكلمة اللي تخلي الواحد يحس إنه مهم، وبتقولها في وقتها.",
+      "f": "بتعرف تختار الكلمة اللي تخلي الواحد يحس إنه مهم، وبتقولها في وقتها."
+     },
+     {
+      "m": "بتفضل الشغل اللي فيه ناس، والورق لوحده بيزهقك.",
+      "f": "بتفضل الشغل اللي فيه ناس، والورق لوحده بيزهقك."
+     },
+     {
+      "m": "بتلمح لللي مش متقال، وبترد عليه بلطف.",
+      "f": "بتلمح لللي مش متقال، وبترد عليه بلطف."
+     },
+     {
+      "m": "بتخلي الغريب يتكلم في أول عشر دقايق.",
+      "f": "بتخلي الغريب يتكلم في أول عشر دقايق."
+     },
+     {
+      "m": "بتفتكر المناسبة اللي تفرح حد، وبتعملها من غير ما تعلن.",
+      "f": "بتفتكر المناسبة اللي تفرح حد، وبتعملها من غير ما تعلن."
+     },
+     {
+      "m": "بتفضل المجلس اللي فيه ناس بيحبوك، وبتتعب في المجلس اللي فيه خصام.",
+      "f": "بتفضل المجلس اللي فيه ناس بيحبوك، وبتتعب في المجلس اللي فيه خصام."
+     },
+     {
+      "m": "بتشرح الحاجة الصعبة بطريقة تخلي اللي قدامك يسمعها.",
+      "f": "بتشرح الحاجة الصعبة بطريقة تخلي اللي قدامك يسمعها."
+     },
+     {
+      "m": "بتفضل الشغل اللي فيه تفاوض، والصراع المباشر بيكسفك.",
+      "f": "بتفضل الشغل اللي فيه تفاوض، والصراع المباشر بيكسفك."
+     }
+    ],
+    "chals": [
+     {
+      "m": "الناس بتفتكر إنك بتحبهم أكتر من ما انت بتحبهم، وبيزعلوا لما يعرفوا الحقيقة.",
+      "f": "الناس بتفتكر إنك بتحبهم أكتر من ما انت بتحبهم، وبيزعلوا لما يعرفوا الحقيقة."
+     },
+     {
+      "m": "بتوعد بحاجات انت مش قاصداها، وبتدفع تمنها بعدين.",
+      "f": "بتوعد بحاجات انت مش قاصداها، وبتدفع تمنها بعدين."
+     },
+     {
+      "m": "بتدفع وقت كبير في الكلام الحلو اللي مش بيوصل لحاجة.",
+      "f": "بتدفع وقت كبير في الكلام الحلو اللي مش بيوصل لحاجة."
+     },
+     {
+      "m": "بتسكت عن اللي انت عايزه، وبعدها بتزعل إن حد فهم إنك مش عايز حاجة.",
+      "f": "بتسكت عن اللي انت عايزه، وبعدها بتزعل إن حد فهم إنك مش عايز حاجة."
+     },
+     {
+      "m": "بتفضل الهدوء على الوضوح، والقرار بيتأخر.",
+      "f": "بتفضل الهدوء على الوضوح، والقرار بيتأخر."
+     },
+     {
+      "m": "بتخاف تقول لأ، فبتقولها بصيغة تخلي اللي قدامك يفضل مستني.",
+      "f": "بتخاف تقول لأ، فبتقولها بصيغة تخلي اللي قدامك يفضل مستني."
+     },
+     {
+      "m": "بتدخل في خلاف عشان تصلح، وبتلاقي نفسك طرف.",
+      "f": "بتدخل في خلاف عشان تصلح، وبتلاقي نفسك طرف."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، قول حاجة واضحة لحد، ولو مش حلوة.",
+      "f": "النهاردة، قول حاجة واضحة لحد، ولو مش حلوة."
+     },
+     {
+      "m": "قول لأ مرة واحدة من غير ما تدبّر بديل.",
+      "f": "قول لأ مرة واحدة من غير ما تدبّر بديل."
+     },
+     {
+      "m": "اسأل واحد عايز إيه، قبل ما تخمّن.",
+      "f": "اسأل واحد عايز إيه، قبل ما تخمّن."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "في الشغل الناس بتحبك وبتفتح لك أبواب، والحب مش عقد. اكتب الاتفاق مرة واحدة، وقول السعر قبل ما المجاملة تتفاوض.",
+      "f": "في الشغل الناس بتحبك وبتفتح لك أبواب، والحب مش عقد. اكتب الاتفاق مرة واحدة، وقول السعر قبل ما المجاملة تتفاوض."
+     },
+     "love": {
+      "m": "في العلاقة بتدي دفء وبتسيبه مفتوح، والطرف التاني بيبني عليه. قول انت عايز إيه بجملة واحدة.",
+      "f": "في العلاقة بتدي دفء وبتسيبه مفتوح، والطرف التاني بيبني عليه. قول انت عايز إيه بجملة واحدة."
+     },
+     "pressure": {
+      "m": "وقت الضغط بتفضل دافي وبتشيل التمن لوحدك، وبعدها بتغيب أسبوع. قول لحد واحد التمن ده كام.",
+      "f": "وقت الضغط بتفضل دافي وبتشيل التمن لوحدك، وبعدها بتغيب أسبوع. قول لحد واحد التمن ده كام."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتخلي الناس تحس إنهم مختارين، واللي بتحتاجه إنك تقول حدك قبل ما تطيب.",
+     "f": "بتخلي الناس تحس إنهم مختارين، واللي بتحتاجه إنك تقول حدك قبل ما تطيب."
+    },
+    "step": {
+     "m": "النهاردة، قول لحد: أنا مش هقدر أساعد في ده، وده مش زعل.",
+     "f": "النهاردة، قول لحد: أنا مش هقدر أساعد في ده، وده مش زعل."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The Charmer Who Makes People Feel Chosen",
+    "f": "The Charmer Who Makes People Feel Chosen"
+   },
+   "bridge": {
+    "m": "You make people feel chosen and you do it without thinking, and then you find they read more into it than you meant. What is not visible is that people believe you like them more than you do, and that the hours spent on warm talk do not come back. The risk is that you promise things you do not intend, and they are hurt when they learn the truth.",
+    "f": "You make people feel chosen and you do it without thinking, and then you find they read more into it than you meant. What is not visible is that people believe you like them more than you do, and that the hours spent on warm talk do not come back. The risk is that you promise things you do not intend, and they are hurt when they learn the truth."
+   },
+   "detail": {
+    "image": {
+     "m": "A table laid for guests, and one chair too many.",
+     "f": "A table laid for guests, and one chair too many."
+    },
+    "traits": [
+     {
+      "m": "You remember the small details about people, the name, the thing they said once, and they take it as more interest than others show.",
+      "f": "You remember the small details about people, the name, the thing they said once, and they take it as more interest than others show."
+     },
+     {
+      "m": "Talking with you is easy, and people open subjects they do not open with anybody else.",
+      "f": "Talking with you is easy, and people open subjects they do not open with anybody else."
+     },
+     {
+      "m": "When you need something, people help without many questions, and you doubt their motive.",
+      "f": "When you need something, people help without many questions, and you doubt their motive."
+     },
+     {
+      "m": "You know the word that makes a person feel they matter, and you say it at the right moment.",
+      "f": "You know the word that makes a person feel they matter, and you say it at the right moment."
+     },
+     {
+      "m": "You prefer work with people in it, and paper on its own bores you.",
+      "f": "You prefer work with people in it, and paper on its own bores you."
+     },
+     {
+      "m": "You pick up what is not said and answer it gently.",
+      "f": "You pick up what is not said and answer it gently."
+     },
+     {
+      "m": "You get a stranger talking inside ten minutes.",
+      "f": "You get a stranger talking inside ten minutes."
+     },
+     {
+      "m": "You remember the occasion that would please somebody, and arrange it without announcing it.",
+      "f": "You remember the occasion that would please somebody, and arrange it without announcing it."
+     },
+     {
+      "m": "You like a room full of people who like you, and a room with a feud in it wears you out.",
+      "f": "You like a room full of people who like you, and a room with a feud in it wears you out."
+     },
+     {
+      "m": "You explain a hard thing in a way the person can hear.",
+      "f": "You explain a hard thing in a way the person can hear."
+     },
+     {
+      "m": "You prefer work that involves negotiating, and open conflict embarrasses you.",
+      "f": "You prefer work that involves negotiating, and open conflict embarrasses you."
+     }
+    ],
+    "chals": [
+     {
+      "m": "People believe you like them more than you do, and they are hurt when they find out.",
+      "f": "People believe you like them more than you do, and they are hurt when they find out."
+     },
+     {
+      "m": "You promise things you do not mean and pay for them later.",
+      "f": "You promise things you do not mean and pay for them later."
+     },
+     {
+      "m": "You spend hours on warm talk that leads nowhere.",
+      "f": "You spend hours on warm talk that leads nowhere."
+     },
+     {
+      "m": "You stay quiet about what you want, then mind that somebody concluded you wanted nothing.",
+      "f": "You stay quiet about what you want, then mind that somebody concluded you wanted nothing."
+     },
+     {
+      "m": "You prefer calm to clarity, and the decision slips.",
+      "f": "You prefer calm to clarity, and the decision slips."
+     },
+     {
+      "m": "You are afraid to say no, so you say it in a form that leaves the person waiting.",
+      "f": "You are afraid to say no, so you say it in a form that leaves the person waiting."
+     },
+     {
+      "m": "You step into an argument to fix it and end up one of its sides.",
+      "f": "You step into an argument to fix it and end up one of its sides."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, say one clear thing to somebody, even if it is not nice.",
+      "f": "Today, say one clear thing to somebody, even if it is not nice."
+     },
+     {
+      "m": "Say no once without arranging an alternative.",
+      "f": "Say no once without arranging an alternative."
+     },
+     {
+      "m": "Ask somebody what they want before you guess.",
+      "f": "Ask somebody what they want before you guess."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "At work people like you and open doors for you, and liking is not a contract. Write the agreement once, and say the price before politeness negotiates it.",
+      "f": "At work people like you and open doors for you, and liking is not a contract. Write the agreement once, and say the price before politeness negotiates it."
+     },
+     "love": {
+      "m": "In a relationship you give warmth and leave it open, and the other person builds on it. Say what you want in one sentence.",
+      "f": "In a relationship you give warmth and leave it open, and the other person builds on it. Say what you want in one sentence."
+     },
+     "pressure": {
+      "m": "When the pressure rises you stay warm and carry the cost alone, and then disappear for a week. Tell one person what the cost was.",
+      "f": "When the pressure rises you stay warm and carry the cost alone, and then disappear for a week. Tell one person what the cost was."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You make people feel chosen, and what you need is to say where your limit is before you are kind.",
+     "f": "You make people feel chosen, and what you need is to say where your limit is before you are kind."
+    },
+    "step": {
+     "m": "Today, tell somebody: I cannot help with this, and it is not a falling out.",
+     "f": "Today, tell somebody: I cannot help with this, and it is not a falling out."
     }
    }
   }
