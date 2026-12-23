@@ -433,120 +433,138 @@
  },
  "2": {
   "name": {
-   "m": "The Quiet Steady Record Keeper",
-   "f": "The Quiet Steady Record Keeper"
+   "m": "The Quiet Keeper",
+   "f": "The Quiet Recorder"
   },
   "bridge": {
-   "m": "You remember everything and keep the record of the people around you, and your wall protects whoever you are responsible for. People see the paperwork and not the person who wrote it, and you are used to that. The risk is keeping a grudge for years, calling it a principle, when the truth is you are afraid to forgive.",
-   "f": "You keep dates, promises and details, and you keep them accurately, which is why people bring you the version they need confirmed. The record is your protection and it is also the thing that keeps a finished argument open long after everybody else has left it."
+   "m": "You remember dates, numbers and promises. Paper keeps what you are responsible for. People see the order, not who wrote it. The risk is keeping a mistake for years and calling it a principle.",
+   "f": "You remember everything, and keep the dates of people around you. You give a lot inside the wall, and write down what you gave. People see the order, not who made it. The risk is calling an old mistake your good memory."
   },
   "detail": {
    "image": {
-    "m": "A notebook open on the desk, and every page has a date with a name beside it.",
-    "f": "A notebook where each page holds a date and a name, kept where only you look."
+    "m": "A notebook open on the desk, every page with a date and a name.",
+    "f": "A box of old paper, locked, and the key with the one who wrote it."
    },
    "traits": [
     {
-     "m": "You remember the date, the figure and the promise, even when the one who promised has forgotten.",
-     "f": "You remember the promise and the date, even when the person who made it has forgotten both."
+     "name": "",
+     "m": "You remember the date and the promise, even if they forgot.",
+     "f": "You remember the promise and the date, even when they forgot."
     },
     {
-     "m": "When somebody tells a story you were present for, you correct the details and then ask what they remember.",
-     "f": "When somebody tells a story you were there for, you correct the details and wait for them to admit you were right."
+     "name": "",
+     "m": "When someone tells an event, you correct the details.",
+     "f": "When someone tells an event, you fix the details. Then you wait."
     },
     {
-     "m": "Who said it happened that way? The question forms before they finish speaking.",
-     "f": "Who asks about the old story except you? The work comes back to you at an unexpected hour."
+     "name": "",
+     "m": "You doubt the story that has no proof.",
+     "f": "Work comes back to you at a time nobody expects, because you remember."
     },
     {
-     "m": "You keep the paper, the photographs and the messages, because memory on its own lies.",
-     "f": "You keep the photographs and the messages somewhere only you know, in case they are needed."
+     "name": "",
+     "m": "You keep the paper and the photos, because memory betrays.",
+     "f": "You keep the photos and the messages where only you can find them."
     },
     {
-     "m": "You give a great deal to the people inside the wall and count everything you gave.",
-     "f": "You give to the people inside the wall and write down what you gave."
+     "name": "",
+     "m": "You give to those inside the wall, and count everything you gave.",
+     "f": "You give to those inside the wall, and write down what you gave."
     },
     {
-     "m": "In the family you stand in front of whoever is rewriting somebody's story.",
-     "f": "In the family you stand in front of whoever is twisting somebody's story."
+     "name": "",
+     "m": "You stand against anyone who forges another person's story.",
+     "f": "You stand against anyone who twists another person's story."
     },
     {
+     "name": "",
      "m": "Your silence is a notebook, and the notebook grows.",
-     "f": "You stay quiet about what upsets you and then tell exactly one person."
+     "f": "You stay quiet about what upsets you, and tell one person only."
     },
     {
-     "m": "You stay quiet about what upsets you and then find yourself telling one person.",
-     "f": "You say nothing about what upset you, and then it comes out to one friend and nobody else."
+     "name": "",
+     "m": "You say nothing to the one who upset you, then tell one person.",
+     "f": "Your memory is work, not a hobby."
     },
     {
-     "m": "Why do you remember all of it? Because the work runs on the deadline you wrote down.",
-     "f": "Why are you not forgetting? Because the memory is work rather than a hobby."
+     "name": "",
+     "m": "Work with you runs on the date you memorised.",
+     "f": "You work with the details somebody else left behind."
     },
     {
-     "m": "You work with paper and figures and keep the old system that still functions.",
-     "f": "You work through details somebody else left behind."
+     "name": "",
+     "m": "You work on paper, and keep the old system that works.",
+     "f": "You remember who kept the paper, and nobody asks."
     },
     {
-     "m": "Did anybody ask who kept the deadline?",
-     "f": "Did anybody ask who kept the paperwork?"
+     "name": "",
+     "m": "You let someone ask who kept the date, and you do not say.",
+     "f": "You prefer the old order that works to the new one."
     }
    ],
    "chals": [
     {
-     "m": "You want to forgive and you want to remember, so you stay in the middle for years and the relationship goes cold.",
-     "f": "You want to forgive and you want to remember, so you stay in the middle for years and the warmth goes out of it."
+     "name": "",
+     "m": "You want to forgive and to remember, so you stand in the middle.",
+     "f": "You want to forgive and still remember, so you stay in the middle."
     },
     {
+     "name": "",
      "m": "You say you are not upset, and the notebook is open.",
-     "f": "You say you are over it, and the notebook is still open on the desk."
+     "f": "You say you are over it, and the notebook is still open."
     },
     {
-     "m": "When somebody gets it wrong you say nothing for the sake of peace, and months later you say all of it at once.",
-     "f": "When somebody upsets you, you say nothing, and months later the whole account comes out in one evening."
+     "name": "",
+     "m": "When someone wrongs you, you go quiet, then say it all months later.",
+     "f": "When someone upsets you, you go quiet, then tell it all months later."
     },
     {
-     "m": "Your anger arrives late.",
-     "f": "Your anger lands on somebody who did not earn it."
+     "name": "",
+     "m": "Your anger comes late, and lands on someone who did not earn it.",
+     "f": "Your anger lands on someone who did not earn it."
     },
     {
-     "m": "You give without being asked and then hold somebody to an account they never saw.",
-     "f": "You give a great deal and write it down, and then you are upset that nobody asked."
+     "name": "",
+     "m": "You give without asking, then charge someone who did not know.",
+     "f": "You give a lot and write it down, then grieve that nobody asked."
     },
     {
-     "m": "You close your door often. The people inside feel unwanted, and you are only protecting.",
-     "f": "You close your door often, and the people inside feel the distance you are calling protection."
+     "name": "",
+     "m": "You close your door, and those inside feel shut out.",
+     "f": "You close your door, and those inside feel the distance."
     },
     {
-     "m": "At work you take on the follow-up for somebody else so it does not slip.",
-     "f": "At work you take on somebody else's follow-up, and nobody asks what you did."
+     "name": "",
+     "m": "You carry another person's follow-up, and nobody asks what you did.",
+     "f": "You take over the follow-up, and nobody asks who did it."
     }
    ],
    "boosts": [
     {
-     "m": "Today, tear up one entry in the notebook and say nothing about it.",
-     "f": "Before the next correction, let the story be told wrong."
+     "m": "Say one thing you did that someone saw, with a number.",
+     "f": "Name one thing you did that somebody saw, with a number."
     },
     {
-     "m": "Say one old thing out loud to the person it concerns, once.",
-     "f": "Forgive one thing out loud, in one sentence."
+     "m": "Pick one old mistake you carry. Forgive it or leave it.",
+     "f": "Pick one old mistake you are carrying, and forgive it or leave it."
     },
     {
-     "m": "Give one thing today and do not write it down.",
-     "f": "Hand one thing over and cross it off your own list."
+     "m": "Write down one story that deserves to stay.",
+     "f": "Write one story that deserves to be kept."
     }
    ],
    "life": {
     "work": {
-     "m": "You are why the deadline was met and why the record is right, and nobody knows it was you. Say what you kept, once, in front of whoever decides.",
-     "f": "You keep the file straight and the dates true, and it is invisible at review time. Put the keeping on the record, once."
+     "m": "At work you hold the date and the paper, and the work moves with your name off it. Put one thing you kept, with a number, in the report each month.",
+     "f": "At work you hold the dates and the paper. The work moves on without your name. Put one thing you kept in the report each month."
     },
     "love": {
-     "m": "You keep the account of what your partner did and did not do, and they can feel the ledger. Close one entry and say so.",
-     "f": "You remember what was said years ago and the other person has moved on. Say the old thing once, and let it close."
+     "m": "With people close to you, you keep what they said and what they forgot. Ask what they remember about this week.",
+     "f": "With people close to you, you keep every word and every promise. Ask what they remember."
     },
     "pressure": {
-     "m": "Under pressure you say nothing and the notebook fills, and it comes out months later over something small. Say it in the week it happens.",
-     "f": "Under pressure you go quiet and keep the record, and it comes out later at somebody who was not there. Say the first entry out loud."
+     "m": "When the pressure grows, you close and open the notebook. Walk for half an hour before you open it.",
+     "f": "When the pressure grows, you shut the door and open the notebook. Go out for half an hour first."
     }
    },
    "themes": [
@@ -565,7 +583,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -590,7 +608,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -599,8 +617,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -610,7 +628,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -620,12 +638,12 @@
     }
    ],
    "essence": {
-    "m": "You keep every date and every promise and protect the people inside the wall, and the same memory that makes you reliable is what holds a finished argument open.",
-    "f": "You remember what others forget and keep the record, and what you need is to close one entry and let it stay closed."
+    "m": "You remember everything, and write it down so it is not lost.",
+    "f": "You remember everything, and keep the paper that others forgot."
    },
    "step": {
-    "m": "Today, forgive one thing out loud and close the entry.",
-    "f": "Before the next correction, ask whether the record still matters."
+    "m": "Pick one account you carry, and hand it back in one sentence.",
+    "f": "Choose one account you are carrying, and give it back in a sentence."
    }
   }
  },
