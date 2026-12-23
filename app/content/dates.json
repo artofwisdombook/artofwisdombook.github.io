@@ -5186,6 +5186,207 @@
   },
   "gender": "f"
  },
+ "21-2-2000": {
+  "gender": "both",
+  "en": {
+   "name": {
+    "f": "The One Who Hears the Whole Story",
+    "m": "The One Who Lets the Story Finish"
+   },
+   "bridge": {
+    "f": "You hear how something is said before you hear what was said, and people tell you more than they meant to. What is not visible is that you carry everybody's complaint home with you. The risk is that you keep listening and nobody listens to you.",
+    "m": "You hear the way something is said before the words themselves, and people end up telling you more than they planned to. What is not visible is that you listen to the end of everybody's story and then stay quiet about your own. The risk is that you fill up with other people's stories and nobody hears yours."
+   },
+   "detail": {
+    "image": {
+     "f": "Tea on the table, and a woman listening quietly to somebody talking.",
+     "m": "A chair by the window, and a man in it listening to somebody on the phone."
+    },
+    "traits": [
+     {
+      "f": "You hear the tone before the words, and you answer the tone instead of the question.",
+      "m": "You hear the tone before the words, and you answer the tone, not the question."
+     },
+     {
+      "f": "When somebody is telling you something, you let them reach the end, then ask one question that opens it again.",
+      "m": "When somebody is telling you something, you let them get to the end of it, then ask one question that opens it again."
+     },
+     {
+      "f": "You join what was said before to what is being said now, and you put the two in the same place.",
+      "m": "You join what you heard last time to what is being said now."
+     },
+     {
+      "f": "Your silence is not agreement, it is the room you give the person in front of you.",
+      "m": "Your silence is not agreement, it is the space you leave for the man in front of you."
+     },
+     {
+      "f": "You hand people what they need before they ask, and you know what that is before they say it.",
+      "m": "You give what is needed at home before anybody asks, so asking stops being necessary."
+     },
+     {
+      "f": "Once somebody starts telling you something they say more than they meant to, and you open it again later, gently.",
+      "m": "Once somebody starts telling you something they tell you more than they meant to, and it settles them."
+     },
+     {
+      "f": "You hear a wrong explanation out to the end, then say the right one in a single sentence.",
+      "m": "You hear a wrong explanation out to the end, then say the right one in one sentence."
+     },
+     {
+      "f": "When a room turns unfair you go quiet, and afterwards you regret not having said it.",
+      "m": "When a room turns unfair you stay quiet, and later you regret not having spoken."
+     },
+     {
+      "f": "You know what the person in front of you wants before they say it, and at work that helps you.",
+      "m": "You know what the man in front of you wants before he says it, and at work that helps you."
+     },
+     {
+      "f": "You work by talking and explaining, and paperwork makes you late.",
+      "m": "You work by talking and explaining, and paperwork tires you out."
+     },
+     {
+      "f": "You wait for somebody to ask what you want, and the asking never comes.",
+      "m": "You leave it to somebody to ask what you want, and he turns out not to be asking."
+     }
+    ],
+    "chals": [
+     {
+      "f": "You keep listening until somebody forgets to ask you, and then you are hurt in private.",
+      "m": "You keep listening until somebody forgets to ask you, and then you take it badly."
+     },
+     {
+      "f": "You say you are fine while carrying worry that belongs to other people.",
+      "m": "You say you are fine while actually carrying worry that is not yours."
+     },
+     {
+      "f": "When somebody complains you hear them out, then tell your own complaint to one friend.",
+      "m": "When somebody complains you hear them out, and then you say nothing about your own."
+     },
+     {
+      "f": "Your anger comes out after you have listened too long, and it lands on somebody who did nothing.",
+      "m": "Your anger arrives after you have listened too long, and it lands on somebody who did nothing."
+     },
+     {
+      "f": "You hear everybody's complaints and nobody hears yours.",
+      "m": "You hear everybody's complaints and nobody hears yours."
+     },
+     {
+      "f": "You shut your door after hearing too much, and it reads as boredom.",
+      "m": "You shut your door after hearing too much, and it looks like you are fed up."
+     },
+     {
+      "f": "At work you take on somebody else's share so it gets finished, and your own work slips.",
+      "m": "At work you carry somebody else's share so it gets finished, and then your own work runs late."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "Today, say one thing about your day before anybody starts telling you theirs.",
+      "m": "Today, say one thing you have been carrying, once, without asking for a solution."
+     },
+     {
+      "f": "Ask about somebody, not about what they need from you.",
+      "m": "Ask somebody whether they said what they wanted, or not yet."
+     },
+     {
+      "f": "Listen to somebody to the end without cutting in.",
+      "m": "Listen once without offering a solution."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "At work you understand what the client wants before it is said, and the credit goes to whoever talks.",
+      "m": "At work you are the one who understands the client before he speaks, and that sells. Say in the meeting what you understood, before the decision is taken."
+     },
+     "love": {
+      "f": "In a relationship you hear everything and the other person does not know what you want. Say one thing you need.",
+      "m": "In a relationship you hear everything and say little, and the other person feels he does not know you. Tell one thing about yourself."
+     },
+     "pressure": {
+      "f": "When the pressure rises you hear everybody and then shut down, and people read it as boredom. Say that you need an hour.",
+      "m": "When the pressure rises you hear everybody and then close down, and people think you are fed up. Say: I am listening, but I need an hour alone."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "You hear everyone out and stay quiet about yourself, and what you need is to ask somebody to listen.",
+     "m": "You hear the whole story and you get people to open, and what you need is to tell your own once and find somebody listening."
+    },
+    "step": {
+     "f": "Today, tell one person: I need to talk for a while.",
+     "m": "Today, tell one thing about yourself before you ask somebody about their day."
+    }
+   }
+  }
+ },
  "21-8-1999": {
   "arz": {
    "name": {
