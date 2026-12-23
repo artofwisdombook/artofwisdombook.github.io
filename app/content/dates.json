@@ -4406,7 +4406,7 @@
     "traits": [
      {
       "m": "بتدخل مكان فتحس إن في حاجة غلط.",
-      "f": "بتدخلي مكان فتحسي إن في حاجة غلط."
+      "f": "بتدخلي المكان وتحسي إن في حاجة مش مظبوطة."
      },
      {
       "m": "بتشوف اللي بيتعمل، مش اللي بيتقال.",
@@ -4430,7 +4430,7 @@
      },
      {
       "m": "بتفضل سؤال صريح على أسبوع تخمين.",
-      "f": "بتفضلي سؤال صريح على التخمين."
+      "f": "بتسألي سؤال واحد، وبتفهمي من الإجابة كتير."
      },
      {
       "m": "بتفتكر اللي حصل بترتيبه.",
@@ -4456,11 +4456,11 @@
      },
      {
       "m": "الناس بتحسبك بارد.",
-      "f": "الناس بتحسبك باردة."
+      "f": "الناس بتحسبك باردة، وانتي حاسة بالتيار قبلهم."
      },
      {
       "m": "بتسكت لحد ما اللي شفته يحصل.",
-      "f": "بتسكتي لحد ما اللي شفتيه يحصل."
+      "f": "بتسكتي لحد ما اللي شفتيه يحصل، وبعدها بتزعلي."
      },
      {
       "m": "بتشك في الناس قبل ما يدوك سبب.",
@@ -4476,7 +4476,7 @@
      },
      {
       "m": "بتفتح موضوع قديم عشان تفهم الجديد.",
-      "f": "بتفتحي موضوع قديم عشان تفهمي الجديد."
+      "f": "بتفضلي في مكان مش مرتاح عشان تفهمي إيه اللي فيه."
      }
     ],
     "boosts": [
@@ -4496,15 +4496,15 @@
     "life": {
      "work": {
       "m": "بتشوف الخسارة قبل الأرقام. محدش بياخد بكلامك. اكتب التحذير في إيميل بتاريخ.",
-      "f": "بتشوفي الخسارة قبل الأرقام. محدش بياخد بكلامك. اكتبي التحذير في إيميل بتاريخ."
+      "f": "بتشوفي الخسارة قبل ما تبان في الأرقام. محدش بياخد كلامك. اكتبي التحذير في إيميل بتاريخ."
      },
      "love": {
       "m": "مع اللي قريب منك بتحس بالتيار قبل الكلام. اسأل عن اللي انت حاسه، مرة واحدة.",
-      "f": "مع اللي قريب منك بتحسي باللي مش متقال. اسألي سؤال واحد عن اللي جواك."
+      "f": "مع اللي قريب منك بتحسي بالتيار قبل الكلام. اسألي عن اللي انتي حاساه، مرة واحدة."
      },
      "pressure": {
       "m": "وقت الضغط بتحس بكل حاجة في الأوضة. قول: الحكاية دي مش مرتاحة لي.",
-      "f": "وقت الضغط بتحسي بكل حاجة. قولي: أنا مش مرتاحة للحاجة دي."
+      "f": "وقت الضغط بتحسي بكل حاجة في الأوضة. قولي: الحكاية دي مش مرتاحة لي."
      }
     },
     "themes": [
@@ -4628,7 +4628,7 @@
      },
      {
       "m": "You would rather ask one question than guess for a week.",
-      "f": "You would rather ask one question than guess."
+      "f": "You ask one question, and the answer tells you a lot."
      },
      {
       "m": "You remember what happened in order.",
@@ -4650,31 +4650,31 @@
     "chals": [
      {
       "m": "You see something and you cannot say it.",
-      "f": "You see a thing and the words will not come."
+      "f": "You see a thing and you cannot say it."
      },
      {
       "m": "People decide you are cold.",
-      "f": "People read your quiet as coldness."
+      "f": "People think you are cold, and you feel the current before them."
      },
      {
       "m": "You stay quiet until what you saw happens.",
-      "f": "You wait, and what you saw happens."
+      "f": "You stay quiet until what you saw happens, then you mind."
      },
      {
       "m": "You doubt people before they give you a reason.",
-      "f": "You doubt people before they have done anything."
+      "f": "You doubt people before they give you a reason."
      },
      {
       "m": "You dig behind the words until you open a problem.",
-      "f": "You dig behind the words until a problem appears."
+      "f": "You dig behind the talk until you open a problem."
      },
      {
       "m": "You are angry at yourself for not speaking.",
-      "f": "You blame yourself for the sentence you never said."
+      "f": "You are angry at yourself for not saying it."
      },
      {
       "m": "You open an old subject to understand a new one.",
-      "f": "You bring up an old subject to understand a new one."
+      "f": "You stay in a room that feels wrong until you know why."
      }
     ],
     "boosts": [
@@ -4698,7 +4698,7 @@
      },
      "love": {
       "m": "With people close to you, you feel what is not said. Ask one question about what is inside you.",
-      "f": "With people close to you, you feel what is not said. Ask one question about what is inside you."
+      "f": "With people close to you, you feel the current before the words. Ask about your own side, once."
      },
      "pressure": {
       "m": "Under pressure you feel everything. Say: I am not comfortable with this.",
@@ -5280,7 +5280,7 @@
     ],
     "boosts": [
      {
-      "f": "النهاردة، قولي حاجة عن يومك قبل ما حد يحكي.",
+      "f": "النهاردة، احكي حاجة عن نفسك قبل ما حد يحكي.",
       "m": "النهاردة، ابدأ انت الكلام مرة."
      },
      {
@@ -5392,7 +5392,7 @@
     "m": "The One Who Listens and Asks for Nothing"
    },
    "bridge": {
-    "f": "You listen until it is finished. Then you ask one question. People tell you more than they meant to. You carry their words home. The risk is that you hear everybody, and nobody hears you.",
+    "f": "You hear people out. You ask one question that keeps them going. They say more than they planned. You carry it home. The risk: nobody asks about you.",
     "m": "You listen more than you talk. You understand before anybody explains. What you carry sits inside you. The risk: you stay quiet until somebody forgets to ask."
    },
    "detail": {
@@ -5402,105 +5402,105 @@
     },
     "traits": [
      {
-      "f": "You hear the tone under the words.",
+      "f": "You hear the tone under the words before the words land.",
       "m": "You understand the person in front of you before they finish."
      },
      {
-      "f": "You let somebody finish the whole story.",
+      "f": "You let somebody finish, even when you know the end.",
       "m": "You listen to the end, then say one sentence."
      },
      {
-      "f": "You ask one question that reopens it.",
+      "f": "You ask one question that lets them say the real thing.",
       "m": "You ask one question that hands the talk back."
      },
      {
-      "f": "Your silence is not agreement. It is space.",
+      "f": "Your silence is not a yes. It is room.",
       "m": "You go quiet while you weigh it, and people read that as yes."
      },
      {
-      "f": "You know what somebody needs before they say it.",
+      "f": "You know what somebody needs before they ask for it.",
       "m": "You remember the tone more than the words."
      },
      {
-      "f": "You hand over the thing before it is asked for.",
+      "f": "You give the thing before it is asked for, and say nothing.",
       "m": "You hand over the thing before it is asked for, and never say you did."
      },
      {
-      "f": "You bring up what was said before. You put it beside what is said now.",
+      "f": "You put what was said last time beside what is said now.",
       "m": "You carry somebody else's worry and call it being strong."
      },
      {
-      "f": "You let a wrong explanation finish. Then you say the right one, short.",
+      "f": "You let a wrong explanation finish, then correct it in one sentence.",
       "m": "You know what is bothering somebody before they say it."
      },
      {
-      "f": "You go quiet when something unfair happens. Then you regret the quiet.",
+      "f": "You go quiet when something is unfair, and regret it later.",
       "m": "You would rather solve the problem than talk about it."
      },
      {
-      "f": "Your work is talk. Paper slows you.",
+      "f": "You work by talk, and paper slows you down.",
       "m": "You talk more easily to a stranger than to someone close."
      },
      {
-      "f": "You leave it to somebody to ask what you want. Nobody does.",
+      "f": "You wait to be asked what you want, and nobody asks.",
       "m": "You wait to be asked, then say you are fine."
      }
     ],
     "chals": [
      {
-      "f": "You listen so long that nobody thinks to ask you.",
+      "f": "You listen so long that asking you slips everybody's mind.",
       "m": "You listen until you forget that you need something."
      },
      {
-      "f": "You say you are fine. You carry worry that is not yours.",
+      "f": "You say you are fine, and carry worry that is not yours.",
       "m": "You say you are fine while carrying words that are not yours."
      },
      {
-      "f": "Your anger comes out after you have listened too long.",
+      "f": "Your anger arrives after a long evening of listening.",
       "m": "Your anger arrives late, and nobody knows what caused it."
      },
      {
-      "f": "You take in everybody's complaints. Yours waits.",
+      "f": "You take everybody's complaint, and yours waits its turn.",
       "m": "You close the door after hearing too much, and nobody knows why."
      },
      {
-      "f": "You shut your door after hearing too much.",
+      "f": "You shut the door once you have heard enough.",
       "m": "You take what somebody said, then act on it."
      },
      {
-      "f": "You carry somebody else's work. Then your own runs late.",
+      "f": "You carry somebody else's share, and yours runs late.",
       "m": "You stay quiet about yourself, and people think there is nothing there."
      },
      {
-      "f": "You stay quiet about yourself, and people think there is nothing there.",
+      "f": "You stay quiet about yourself, and people decide there is nothing there.",
       "m": "You give an opinion instead of saying you are tired."
      }
     ],
     "boosts": [
      {
-      "f": "Today, say one thing about your day before anybody starts.",
+      "f": "Today, say one thing about your day first.",
       "m": "Today, be the one who starts the talk once."
      },
      {
-      "f": "Ask somebody about themselves, not about what they need from you.",
+      "f": "Ask somebody how they are, not what they need.",
       "m": "Ask somebody a question about themselves, then stay quiet."
      },
      {
-      "f": "Listen to somebody to the end without cutting in.",
+      "f": "Let somebody finish without stepping in.",
       "m": "Today, say a thing you need without being asked."
      }
     ],
     "life": {
      "work": {
-      "f": "You understand the person in front of you before they speak. The credit goes to whoever talks. Say what you understood.",
+      "f": "You know what somebody wants before they say it. The credit goes to whoever talks. Say what you noticed.",
       "m": "At work you are the one who hears what is really said. Say what you heard before it is forgotten."
      },
      "love": {
-      "f": "With people close to you, you hear everything. Say one thing you need.",
+      "f": "With people close to you, you hear everything and say nothing. Ask for one thing.",
       "m": "With the person close to you, you hear everything and say nothing. Say one thing you need."
      },
      "pressure": {
-      "f": "When pressure rises you hear everybody, then close. Say that you need an hour.",
+      "f": "When pressure rises you hear everybody, then go quiet. Say you need an hour.",
       "m": "When pressure rises you hear everybody, then close. Say that you need an hour."
      }
     },
@@ -5575,11 +5575,11 @@
      }
     ],
     "essence": {
-     "f": "You hear everybody out. You stay quiet about yourself. What you need is to ask somebody to listen.",
+     "f": "You hear everybody's day and say nothing of yours. What you need is to be asked once.",
      "m": "You hear everybody out, and what you need is somebody asking what you want."
     },
     "step": {
-     "f": "Today, tell one person: I need to talk for a while.",
+     "f": "Today, say one thing you need before anybody asks.",
      "m": "Today, tell somebody you are tired, and do not ask them to fix it."
     }
    }
@@ -5833,7 +5833,7 @@
      },
      {
       "m": "You remember who taught you something, and you say their name.",
-      "f": "You write down what you learned and leave it for whoever comes next."
+      "f": "You hand the lesson to somebody, not to a page."
      },
      {
       "m": "You ask a question instead of giving an answer.",
@@ -10217,7 +10217,7 @@
      },
      {
       "m": "بتكسر الجو الغريب بسؤال بسيط، والكلام بيمشي بعده.",
-      "f": "بتخلي الغريب يتكلم في أول عشر دقايق."
+      "f": "بتخلي اللي مش من هنا يحس إنه مرتاح، ولو أول مرة."
      },
      {
       "m": "بتفتكر المناسبة اللي تفرح حد، وبتعملها من غير ما تعلن.",
@@ -10676,7 +10676,7 @@
      },
      {
       "m": "اطلبي من حد يشوف الشغل قبل ما يخلص.",
-      "f": "اطلبي من حد يشوف الشغل قبل ما يخلص."
+      "f": "ورّي الشغل لحد قبل ما تخلّصيه."
      }
     ],
     "life": {
@@ -10874,7 +10874,7 @@
      },
      {
       "m": "Ask someone to look at the work before it is finished.",
-      "f": "Ask somebody to look at the work before it is finished."
+      "f": "Show the work to somebody before you finish it."
      }
     ],
     "life": {
