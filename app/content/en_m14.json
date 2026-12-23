@@ -4560,7 +4560,7 @@
   },
   "bridge": {
    "m": "You take the front for a cause that is not yours, if the cause is right. People see the courage and miss the bill, and the risk is that you stay at the front after the cause is finished.",
-   "f": "You put yourself in the open for something you believe is right, and you do not check whether it was yours to carry. The front is where you are useful and where the cost lands, and both happen at once."
+   "f": "You stand with whoever is being treated badly. You do not ask whether it is yours to carry. You pay the price alone. The risk is that you stay standing after it is over."
   },
   "detail": {
    "image": {
@@ -4570,105 +4570,105 @@
    "traits": [
     {
      "m": "You get in beside somebody who is being treated badly and take part of the problem.",
-     "f": "You step in beside somebody who is being treated badly and take a share of the problem."
+     "f": "You stand with whoever is being treated badly."
     },
     {
      "m": "When you see an injustice in front of you, you stand up, even when silence is safer.",
-     "f": "When an injustice happens in front of you, you stand up, and you do not weigh the safety of silence first."
+     "f": "When you see something unfair, you stand, even when silence is safer."
     },
     {
      "m": "Did anybody ask you to stand? Nobody, and you are standing.",
-     "f": "Nobody asked you to stand up for them, and you were standing before the question arrived."
+     "f": "Nobody asked you to stand. You are already up."
     },
     {
      "m": "You know the right thing the first time, you decide fast, and the loose details tire you afterwards.",
-     "f": "You know what is right on the first pass and decide quickly, and the details you skipped come back to tire you later."
+     "f": "You know what is right on the first pass. The details tire you later."
     },
     {
      "m": "You defend somebody in front of people who like them less than you do.",
-     "f": "You defend somebody in front of people who like them less than you do, and you lose a few of them."
+     "f": "You say what you think in front of people who do not like it, and you lose some of them."
     },
     {
      "m": "When people bring you a problem, they leave it with you.",
-     "f": "When people bring you a problem they hand it over and go, and you keep it."
+     "f": "When somebody brings you a problem, you keep carrying it."
     },
     {
      "m": "You take the public position, and you explain to yourself afterwards why you took it.",
-     "f": "You take the public position first and work out your reasons afterwards."
+     "f": "You take the position first. You work out the reason afterwards."
     },
     {
      "m": "You give your time to a cause that is not yours, and then the time is not your own.",
-     "f": "You give your time to a cause that is not yours, and the week stops belonging to you."
+     "f": "You give your time to something that is not yours. Then your time is not yours."
     },
     {
      "m": "Are you a party to this argument? No, and you are in the middle of it.",
-     "f": "You were never a party to this argument, and you are standing in the middle of it."
+     "f": "You end up in the middle of something that was never yours."
     },
     {
      "m": "You work fast when there is a problem that has to be solved.",
-     "f": "You work fast when there is a problem that has to be solved today."
+     "f": "You work fast when something has to be fixed today."
     },
     {
      "m": "Is this risk in proportion to the position?",
-     "f": "Is this risk in proportion to what the position is worth?"
+     "f": "You ask yourself whether the risk is worth the position."
     }
    ],
    "chals": [
     {
      "m": "You want to solve everybody's problem, and you forget the one at your own address.",
-     "f": "You want to solve everybody's problem and forget the one waiting at your own address."
+     "f": "You solve everybody's problem. Your own is still waiting."
     },
     {
      "m": "You say you are not upset, and you stay standing in the same place.",
-     "f": "You say you are not upset, and you stay standing in the same place for another month."
+     "f": "You say you are not upset. You stay standing in the same place."
     },
     {
      "m": "When somebody hurts you, you go quiet so you do not look weak, and then you explode at the wrong people.",
-     "f": "When somebody hurts you, you stay quiet so you do not look weak, and the anger lands on whoever is nearest."
+     "f": "When somebody hurts you, you go quiet so you do not look weak. Then it lands on whoever is nearest."
     },
     {
      "m": "You pay the price alone.",
-     "f": "You pay the price on your own, and nobody asks what it was."
+     "f": "The cost lands on you alone, and nobody asks what it was."
     },
     {
      "m": "You get into somebody else's argument, and then you have lost somebody you love.",
-     "f": "You step into somebody else's argument and come out having lost somebody you love."
+     "f": "You step into something that is not yours. Then you lose somebody close."
     },
     {
      "m": "You defend the person you are with in front of your family. That loads you with a problem you are not a party to.",
-     "f": "You defend your partner in front of your family, and the problem lands on you as if it were yours."
+     "f": "You defend other people. The problem comes back to you."
     },
     {
      "m": "At work you take a position against your manager in a meeting.",
-     "f": "At work you take a position against your manager in the meeting, in front of everybody."
+     "f": "At work you take a position in the meeting."
     }
    ],
    "boosts": [
     {
      "m": "Today, ask whether the cause is yours before you take the front.",
-     "f": "Before the next stand, ask who asked you to take it."
+     "f": "Before you step in, ask whether anybody asked you."
     },
     {
      "m": "Say one sentence about the cost of the position, out loud, to somebody who can share it.",
-     "f": "Tell one person what the stand is costing you."
+     "f": "Pick one thing this month. Leave the rest."
     },
     {
      "m": "Let one injustice be handled by somebody else today.",
-     "f": "Stay out of one argument this week and see what happens."
+     "f": "Tell one person you need somebody standing with you."
     }
    ],
    "life": {
     "work": {
      "m": "You are the one who says the unpopular true thing in the meeting, and it is worth having you there. Say it once, in writing, so the record carries it and you do not have to.",
-     "f": "You take the position against the room and pay for it afterwards in the quiet. Put the position in writing so it survives the meeting."
+     "f": "You step into things that are not yours. You carry the result. Write down whose job it was to lead."
     },
     "love": {
      "m": "You defend your partner in front of your family and then carry the fallout alone. Tell your partner what it cost, and let them handle their own family.",
-     "f": "You fight your partner's battles and end up with the grudge in your own house. Ask them whether they want you to fight this one."
+     "f": "With people close to you, you defend them more than they defend themselves. Ask once whether they want you to."
     },
     "pressure": {
      "m": "Under pressure you keep standing and say nothing about the cost, and then it comes out at the wrong person. Name the price to somebody who can carry part of it.",
-     "f": "Under pressure you stay at the front and pay quietly, and the payment comes out later as anger. Say the cost before it collects."
+     "f": "Under pressure you take positions faster. Wait a day before you say anything in public."
     }
    },
    "themes": [
@@ -4743,11 +4743,11 @@
    ],
    "essence": {
     "m": "You take the front for what is right and pay for it alone, and the same courage that makes you the one who stands is why the bill never gets shared.",
-    "f": "You stand up where it costs something and keep the cost to yourself, and what you need is to let somebody stand with you."
+    "f": "You stand up for other people. You pay alone. Nobody asks about you."
    },
    "step": {
     "m": "Today, ask one person to stand with you instead of standing alone.",
-    "f": "Before the next stand, tell somebody what it will cost."
+    "f": "Pick one thing you are standing in. Name the last day."
    }
   }
  },
