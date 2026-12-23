@@ -1027,7 +1027,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var MRG2 = (state.C && state.C.merge && state.C.merge[state.dec + '-' + state.cyc]) || null;
     var D2 = MRG2 && MRG2.detail;
     var gp = function (x) { return x && typeof x === 'object' && ('m' in x || 'f' in x) ? (state.gender === 'female' ? (x.f || x.m) : (x.m || x.f)) : x; };
-    var nm = (MRG2 && MRG2.name) ? MRG2.name : TXT(P.title);
+    var nm = (MRG2 && MRG2.name) ? String(gp(MRG2.name)) : TXT(P.title);
     var es = (D2 && D2.essence) ? gp(D2.essence) : TXT(P.essence);
     var three = [];
     if (D2 && D2.traits) {
