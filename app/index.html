@@ -778,23 +778,24 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       var pr = state.partner;
       var ui = '<p class="sub">' + esc(u.partnerSub) + '</p>';
       if (!pr) {
-        ui += '<input class="field" id="pName" maxlength="24" placeholder="' + esc(u.partnerNamePh) + '" aria-label="' + esc(u.partnerName) + '">' +
+        var pf = state.pf;
+        ui += '<input class="field" id="pName" maxlength="24" value="' + esc(pf.name) + '" placeholder="' + esc(u.partnerNamePh) + '" aria-label="' + esc(u.partnerName) + '">' +
           '<div class="pform">' +
-          '<input class="field" id="pDay" inputmode="numeric" maxlength="2" placeholder="' + esc(u.day) + '" aria-label="' + esc(u.day) + '">' +
+          '<input class="field" id="pDay" inputmode="numeric" maxlength="2" value="' + esc(pf.d) + '" placeholder="' + esc(u.day) + '" aria-label="' + esc(u.day) + '">' +
           '<select class="field" id="pMonth" aria-label="' + esc(u.month) + '">' + u.months.map(function (m, i) {
-            return '<option value="' + (i + 1) + '">' + esc(m) + '</option>';
+            return '<option value="' + (i + 1) + '"' + (String(pf.m) === String(i + 1) ? ' selected' : '') + '>' + esc(m) + '</option>';
           }).join('') + '</select>' +
-          '<input class="field" id="pYear" inputmode="numeric" maxlength="4" placeholder="' + esc(u.year) + '" aria-label="' + esc(u.year) + '">' +
+          '<input class="field" id="pYear" inputmode="numeric" maxlength="4" value="' + esc(pf.y) + '" placeholder="' + esc(u.year) + '" aria-label="' + esc(u.year) + '">' +
           '</div>' +
           '<div class="opts pgender" id="pGender">' +
           '<button type="button" class="opt" data-g="male" aria-pressed="' + (state.partnerGender === 'male') + '">' + esc(u.male) + '</button>' +
           '<button type="button" class="opt" data-g="female" aria-pressed="' + (state.partnerGender === 'female') + '">' + esc(u.female) + '</button>' +
           '</div>' +
           '<select class="field" id="pRel" aria-label="' + esc(u.partnerRel) + '">' +
-          '<option value="partner">' + esc(u.relPartner) + '</option>' +
-          '<option value="friend">' + esc(u.relFriend) + '</option>' +
-          '<option value="colleague">' + esc(u.relColleague) + '</option>' +
-          '<option value="sibling">' + esc(u.relSibling) + '</option>' +
+          ['partner', 'friend', 'colleague', 'sibling'].map(function (k) {
+            return '<option value="' + k + '"' + (pf.rel === k ? ' selected' : '') + '>' +
+              esc(u['rel' + k.charAt(0).toUpperCase() + k.slice(1)]) + '</option>';
+          }).join('') +
           '</select>' +
           '<div class="two"><button type="button" class="btn" id="pBtn">' + esc(u.partnerBtn) + '</button></div>' +
           '<p class="thanks" id="pErr"></p>';
@@ -927,9 +928,31 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     }
     if (kind === 'partner') {
       if (el('pBtn')) el('pBtn').addEventListener('click', partnerGo);
+      ['pName', 'pDay', 'pYear'].forEach(function (id) {
+        if (el(id)) el(id).addEventListener('input', function () {
+          if (id === 'pName') state.pf.name = this.value;
+          if (id === 'pDay') state.pf.d = this.value;
+          if (id === 'pYear') state.pf.y = this.value;
+        });
+      });
+      ['pMonth', 'pRel'].forEach(function (id) {
+        if (el(id)) el(id).addEventListener('change', function () {
+          if (id === 'pMonth') state.pf.m = this.value;
+          if (id === 'pRel') state.pf.rel = this.value;
+        });
+      });
       if (el('pGender')) el('pGender').addEventListener('click', function (ev) {
         var b = ev.target.closest ? ev.target.closest('.opt') : null;
         if (!b) return;
+        ['pName', 'pDay', 'pMonth', 'pYear', 'pRel'].forEach(function (id) {
+          var f = el(id);
+          if (!f) return;
+          if (id === 'pName') state.pf.name = f.value;
+          if (id === 'pDay') state.pf.d = f.value;
+          if (id === 'pMonth') state.pf.m = f.value;
+          if (id === 'pYear') state.pf.y = f.value;
+          if (id === 'pRel') state.pf.rel = f.value;
+        });
         state.partnerGender = b.getAttribute('data-g');
         render();
       });
@@ -1217,6 +1240,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
   }
 
   /* ---------- partner ---------- */
+  state.pf = state.pf || { name: '', d: '', m: '', y: '', rel: 'partner' };
   function partnerGo() {
     var u = t().ui;
     var d = parseInt(el('pDay').value, 10);
@@ -1227,8 +1251,8 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     if (!y || y < 1920 || y > thisYear) err = g(u.errYear);
     else if (!d || !m || d < 1 || d > daysIn(y, m)) err = g(u.err);
     if (err) { el('pErr').textContent = err; return; }
-    var nm = (el('pName') && el('pName').value || '').trim().slice(0, 24);
-    var rel = (el('pRel') && el('pRel').value) || 'partner';
+    var nm = ((el('pName') && el('pName').value) || state.pf.name || '').trim().slice(0, 24);
+    var rel = (el('pRel') && el('pRel').value) || state.pf.rel || 'partner';
     var pg = state.partnerGender || 'male';
     var pd = decanIndex(m, d), pc = cycleIndex(y);
     state.partner = { p: primaryIndex(m, d), s: secondaryIndex(y), t: TEMPER_OF[primaryIndex(m, d)],
