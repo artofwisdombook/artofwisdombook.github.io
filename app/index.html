@@ -628,6 +628,13 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
   function hasDateOverride() {
     return !!dateOverride(state.dkey, state.lang);
   }
+  function loadDates() {
+    if (CONTENT_CACHE.dates) return Promise.resolve(CONTENT_CACHE.dates);
+    return fetch('content/dates.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (j) { CONTENT_CACHE.dates = j || null; return CONTENT_CACHE.dates; });
+  }
 
   /* ---------- years that are still being written ---------- */
   function yearOfCycle(cyc) {
@@ -878,6 +885,8 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         var PP = d.primary[pr.p];
         var PC = state.PC || null;
         var PM = (PC && PC.merge && PC.merge[pr.dec + '-' + pr.cyc]) || null;
+        var PMov = dateOverride(pr.d + '-' + pr.m + '-' + pr.y, state.lang);
+        if (PMov && PMov.detail) PM = PMov;
         var pg = pr.gender === 'female' ? 'f' : 'm';
         var pName = pr.name ? pr.name : u.partnerOther;
         var pick2 = function (it) { return (it && (it[pg] || it.m)) || ''; };
@@ -1398,6 +1407,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     state.partner = { p: primaryIndex(m, d), s: secondaryIndex(y), t: TEMPER_OF[primaryIndex(m, d)],
       name: nm, rel: rel, gender: pg, y: y, m: m, d: d, dec: pd, cyc: pc };
     state.PC = null;
+    loadDates();
     fetch(pairFile(state.lang, pc), { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
