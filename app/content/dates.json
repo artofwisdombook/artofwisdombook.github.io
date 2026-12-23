@@ -2393,6 +2393,347 @@
   },
   "gender": "both"
  },
+ "12-8-1971": {
+  "gender": "f",
+  "arz": {
+   "name": {
+    "f": "اللي بتسأل السؤال اللي حد بيخاف منه"
+   },
+   "bridge": {
+    "f": "بتسألي السؤال اللي الناس بتلف حواليه. بتفضلي تسألي لحد ما تلاقي جواب حقيقي. الخطر إنك تسألي في وقت محدش مستعد فيه."
+   },
+   "detail": {
+    "image": {
+     "f": "باب مفتوح، واللي جوه لسه بيفكر يفتحه."
+    },
+    "traits": [
+     {
+      "f": "بتسألي السؤال اللي حد بيخاف منه."
+     },
+     {
+      "f": "بتعرفي الجواب من شكل اللي قدامك."
+     },
+     {
+      "f": "بتفضلي تسألي لحد ما تلاقي حاجة حقيقية."
+     },
+     {
+      "f": "بتقفي على التفصيلة اللي حد عدّاها."
+     },
+     {
+      "f": "بتسمعي الجواب اللي حد مش عايز يقوله."
+     },
+     {
+      "f": "بتسألي حد عن نفسه، مش عن شغله."
+     },
+     {
+      "f": "بتفضلي الجواب الصعب على المجاملة."
+     },
+     {
+      "f": "بتعرفي تسألي بالطريقة اللي تخلي حد يحكي."
+     },
+     {
+      "f": "بتسكتي بعد السؤال، وبتستني."
+     },
+     {
+      "f": "بتفتكري الجواب اللي حد قاله مرة."
+     },
+     {
+      "f": "بتفرقي بين اللي عايز يحكي واللي عايز يخلص."
+     }
+    ],
+    "chals": [
+     {
+      "f": "بتسألي في وقت محدش مستعد فيه."
+     },
+     {
+      "f": "بتفضلي تسألي، والناس بتحس إنها متحاصرة."
+     },
+     {
+      "f": "بتعرفي الجواب، وبتسألي تاني للتأكيد."
+     },
+     {
+      "f": "بتسكتي بعد السؤال، والناس بتحسبه حكم."
+     },
+     {
+      "f": "بتفضلي الجواب الحقيقي، ولو زعّل حد."
+     },
+     {
+      "f": "بتسألي عن حاجة حد سابها من زمان."
+     },
+     {
+      "f": "بتستني حد يسألك، ومحدش بيسأل."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "النهاردة، اسكتي بعد السؤال وخدي الجواب."
+     },
+     {
+      "f": "اسألي حد عن حاجة تخصه، مش تخصك."
+     },
+     {
+      "f": "النهاردة، متسأليش عن حاجة حد سابها."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "في الشغل بتسألي السؤال اللي بيوقف الكلام. اكتبي الجواب في سطر."
+     },
+     "love": {
+      "f": "مع اللي قريب منك بتسألي عن اللي هو مش عايز يقوله. اسألي في وقت هادي."
+     },
+     "pressure": {
+      "f": "وقت الضغط بتسألي أكتر. اختاري سؤال واحد، وسيبي الباقي."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "بتسألي السؤال اللي حد بيخاف منه، ومحتاج إن حد يسألك انتي كمان."
+    },
+    "step": {
+     "f": "النهاردة، اسألي سؤال واحد صعب، وبعدها اسكتي."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "f": "The One Who Asks the Question People Avoid"
+   },
+   "bridge": {
+    "f": "You ask the question people talk around. You keep asking until an answer is real. The risk: you ask at a moment nobody is ready for."
+   },
+   "detail": {
+    "image": {
+     "f": "An open door, and somebody inside still deciding to come out."
+    },
+    "traits": [
+     {
+      "f": "You ask the question people are afraid of."
+     },
+     {
+      "f": "You read the answer off the face in front of you."
+     },
+     {
+      "f": "You keep asking until you reach something true."
+     },
+     {
+      "f": "You stop on the detail somebody walked past."
+     },
+     {
+      "f": "You hear the answer somebody did not want to give."
+     },
+     {
+      "f": "You ask about the person, not about their work."
+     },
+     {
+      "f": "You take the hard answer over being polite."
+     },
+     {
+      "f": "You know how to ask so that somebody talks."
+     },
+     {
+      "f": "You go quiet after the question, and wait."
+     },
+     {
+      "f": "You remember an answer somebody gave once."
+     },
+     {
+      "f": "You tell who wants to talk from who wants it over."
+     }
+    ],
+    "chals": [
+     {
+      "f": "You ask at a moment nobody is ready for."
+     },
+     {
+      "f": "You keep asking, and people feel cornered."
+     },
+     {
+      "f": "You already know the answer, and ask again to be sure."
+     },
+     {
+      "f": "You go quiet after the question, and it reads as a verdict."
+     },
+     {
+      "f": "You want the true answer, even when it lands hard."
+     },
+     {
+      "f": "You ask about something somebody left long ago."
+     },
+     {
+      "f": "You wait for somebody to ask you, and nobody does."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "Today, stay quiet after the question and take the answer."
+     },
+     {
+      "f": "Ask somebody about something of theirs, not yours."
+     },
+     {
+      "f": "Today, do not ask about the thing somebody left."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "At work you ask the question that stops the room. Put the answer in one line."
+     },
+     "love": {
+      "f": "With the person close to you, you ask about what they are not saying. Ask at a quiet hour."
+     },
+     "pressure": {
+      "f": "Under pressure you ask more. Pick one question, and leave the rest."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "You ask the question people avoid, and what you need is somebody asking you one."
+    },
+    "step": {
+     "f": "Today, ask one hard question, then stay quiet."
+    }
+   }
+  }
+ },
  "12-8-2000": {
   "gender": "m",
   "arz": {
@@ -4387,6 +4728,347 @@
    }
   },
   "gender": "m"
+ },
+ "18-12-1977": {
+  "gender": "f",
+  "arz": {
+   "name": {
+    "f": "اللي بتمسك الخطة"
+   },
+   "bridge": {
+    "f": "بتعملي الخطة قبل ما حد يطلب. وبتمسك الناس على الخطوة اللي اتفقوا عليها. الناس بتشوف الترتيب، ومش بتشوف اللي سيبته عشانه. الخطر إنك تمسكي الخطة بدل ما تمسكي الناس."
+   },
+   "detail": {
+    "image": {
+     "f": "ورقة فيها جدول مكتوب بالقلم، وجنبها كوباية شاي."
+    },
+    "traits": [
+     {
+      "f": "بتعملي الخطة قبل ما حد يطلب."
+     },
+     {
+      "f": "بتمسك الناس على الخطوة اللي اتفقوا عليها."
+     },
+     {
+      "f": "بتفتكري الميعاد قبل ما حد يفكر فيه."
+     },
+     {
+      "f": "بتفضلي الترتيب على السرعة."
+     },
+     {
+      "f": "بتقسمي الشغل الكبير لخطوات صغيرة."
+     },
+     {
+      "f": "بتعرفي مين هيتأخر قبل ما يتأخر."
+     },
+     {
+      "f": "بتكتبي اللي اتفقوا عليه."
+     },
+     {
+      "f": "بتفضلي تقولي الحقيقة في وقتها."
+     },
+     {
+      "f": "بتخلصي اللي قدامك قبل ما تبدأي الجديد."
+     },
+     {
+      "f": "بتسندي اللي بيتأخر بدل ما تلوميه."
+     },
+     {
+      "f": "بتستني حد يسأل عن الخطة، ومحدش بيسأل."
+     }
+    ],
+    "chals": [
+     {
+      "f": "بتمسك الخطة بدل ما تمسكي الناس."
+     },
+     {
+      "f": "بتزعلي لما حد يخرج عن الترتيب."
+     },
+     {
+      "f": "بتقولي إنك مرنة، والخطة في دماغك ثابتة."
+     },
+     {
+      "f": "بتفضلي ترتبي بدل ما ترتاحي."
+     },
+     {
+      "f": "بتشيل خطوة حد تاني عشان تخلص."
+     },
+     {
+      "f": "بتنسي حاجتك في وسط الجدول."
+     },
+     {
+      "f": "بتستني حد يشكرك على الترتيب، ومحدش بيشكر."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "النهاردة، سيب خطوة واحدة من غير ترتيب."
+     },
+     {
+      "f": "اسألي حد هو عايز إيه قبل ما تحطي الخطة."
+     },
+     {
+      "f": "اكتبي اسمك على حاجة عملتيها."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "في الشغل بتمسك الخطة، والشغل بيمشي واسمك مش عليها. اكتبي اسمك على الخطة."
+     },
+     "love": {
+      "f": "مع اللي قريب منك بترتبي كل حاجة. اسأليه هو عايز إيه، وقولي انتي عايزة إيه."
+     },
+     "pressure": {
+      "f": "وقت الضغط بترتبي أكتر. اقفلي الجدول نص ساعة."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "بتمسك الخطة، ومحتاج إن حد يسألك انتي عايزة إيه."
+    },
+    "step": {
+     "f": "النهاردة، اسألي حد هو عايز إيه قبل ما ترتبي."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "f": "The One Who Holds the Plan"
+   },
+   "bridge": {
+    "f": "You make the plan before anybody asks. You hold people to the step they agreed on. People see the order, and not what you gave up for it. The risk: you hold the plan instead of the people."
+   },
+   "detail": {
+    "image": {
+     "f": "A page with a written schedule, and a cup of tea beside it."
+    },
+    "traits": [
+     {
+      "f": "You make the plan before anybody asks."
+     },
+     {
+      "f": "You hold people to the step they agreed on."
+     },
+     {
+      "f": "You remember the date before anybody thinks of it."
+     },
+     {
+      "f": "You take order over speed."
+     },
+     {
+      "f": "You break the big work into small steps."
+     },
+     {
+      "f": "You know who will be late before they are."
+     },
+     {
+      "f": "You write down what people agreed to."
+     },
+     {
+      "f": "You would rather say the truth at the right time."
+     },
+     {
+      "f": "You finish what is in front of you before starting new."
+     },
+     {
+      "f": "You prop up whoever is late instead of blaming them."
+     },
+     {
+      "f": "You wait for somebody to ask about the plan, and nobody does."
+     }
+    ],
+    "chals": [
+     {
+      "f": "You hold the plan instead of the people."
+     },
+     {
+      "f": "You mind when somebody steps out of the order."
+     },
+     {
+      "f": "You say you are flexible, and the plan in your head is fixed."
+     },
+     {
+      "f": "You would rather arrange than rest."
+     },
+     {
+      "f": "You carry somebody else's step so it gets done."
+     },
+     {
+      "f": "You lose your own need in the middle of the schedule."
+     },
+     {
+      "f": "You wait to be thanked for the order, and nobody thanks you."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "Today, leave one step unarranged."
+     },
+     {
+      "f": "Ask somebody what they want before you make the plan."
+     },
+     {
+      "f": "Put your name on something you did."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "At work you hold the plan, and the work moves with your name off it. Put your name on the plan."
+     },
+     "love": {
+      "f": "With the person close to you, you arrange everything. Ask what they want, and say what you want."
+     },
+     "pressure": {
+      "f": "Under pressure you arrange more. Close the schedule for half an hour."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "You hold the plan, and what you need is somebody asking what you want."
+    },
+    "step": {
+     "f": "Today, ask somebody what they want before you arrange."
+    }
+   }
+  }
  },
  "18-3-2009": {
   "arz": {
@@ -8578,6 +9260,347 @@
    }
   },
   "gender": "m"
+ },
+ "25-7-1971": {
+  "gender": "f",
+  "arz": {
+   "name": {
+    "f": "اللي بتثبت وقت الزنقة"
+   },
+   "bridge": {
+    "f": "لما الحاجة تضيق، بتفضلي هادية والناس بتتلف حوليك. بتشيل الحل بدل اللي مش قادر يشيله. الخطر إنك تفضلي ثابتة لحد ما حد ينسى إنك تعبانة."
+   },
+   "detail": {
+    "image": {
+     "f": "طاولة اتقلبت، وفنجان لسه واقف مكانه."
+    },
+    "traits": [
+     {
+      "f": "لما الحاجة تضيق، صوتك بيهدى."
+     },
+     {
+      "f": "بتلاقي الحل قبل ما حد يطلب منك."
+     },
+     {
+      "f": "بتشيل الحاجة التقيلة بدل اللي مش قادر."
+     },
+     {
+      "f": "بتفضلي هادية وانتي متعبة."
+     },
+     {
+      "f": "بتعرفي مين محتاج يسند، وبتسنديه من غير كلام."
+     },
+     {
+      "f": "بتفكري في الخطوة الجاية، مش في اللي حصل."
+     },
+     {
+      "f": "بتفضلي تشتغلي بإيدك لما الكلام يبقى كتير."
+     },
+     {
+      "f": "بتخبي الخضة لحد ما الموضوع يخلص."
+     },
+     {
+      "f": "بتفضلي تخلصي المشكلة بدل ما تحكي عنها."
+     },
+     {
+      "f": "بتستني حد يسألك انتي عاملة إيه."
+     },
+     {
+      "f": "بتفرقي بين اللي محتاج مساعدة واللي محتاج حد يسمعه."
+     }
+    ],
+    "chals": [
+     {
+      "f": "بتفضلي هادية، والناس بتحسبك مش متأثرة."
+     },
+     {
+      "f": "بتشيل حاجة حد تاني، وبعدها بتقعي لوحدك."
+     },
+     {
+      "f": "بتخبي الخضة، والجسم بيفتكرها بعدين."
+     },
+     {
+      "f": "لما حد ينهار، بتنسي نفسك."
+     },
+     {
+      "f": "بتقولي إنك تمام، والناس بتصدق."
+     },
+     {
+      "f": "بتشتغلي أكتر وقت الزنقة، وبعدها بتفضلي مش قادرة."
+     },
+     {
+      "f": "بتستني حد يسأل، ومحدش بيسأل."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "النهاردة، سيب حد يشيل حاجة بدالك."
+     },
+     {
+      "f": "قولي حاجة واحدة عن اللي انتي حاساه."
+     },
+     {
+      "f": "خدي نص ساعة قبل ما تردي على أي حد."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "في الشغل بتحلي المشكلة بهدوء، والفضل بيروح لمين اتكلم. اكتبي اللي عملتيه."
+     },
+     "love": {
+      "f": "مع اللي قريب منك بتشيل عنه، ومش بتقولي إنك تعبانة. قولي مرة واحدة."
+     },
+     "pressure": {
+      "f": "وقت الضغط بتفضلي هادية أكتر. قولي: أنا تعبانة، ومحتاجة ساعة."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "بتفضلي هادية وقت الزنقة، ومحتاج إن حد يشوف إن ده تعب."
+    },
+    "step": {
+     "f": "النهاردة، قولي لحد إنك تعبانة قبل ما يسأل."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "f": "The One Who Holds Steady When It Tightens"
+   },
+   "bridge": {
+    "f": "When things tighten you stay calm, and people gather round you. You carry the answer instead of whoever cannot carry it. The risk: you stay steady until somebody forgets you are tired."
+   },
+   "detail": {
+    "image": {
+     "f": "A table turned over, and a cup still standing where it was."
+    },
+    "traits": [
+     {
+      "f": "When things tighten, your voice goes quieter."
+     },
+     {
+      "f": "You find the answer before anybody asks you for it."
+     },
+     {
+      "f": "You carry the heavy thing instead of whoever cannot."
+     },
+     {
+      "f": "You stay calm while you are tired."
+     },
+     {
+      "f": "You know who needs propping up, and you do it silently."
+     },
+     {
+      "f": "You think about the next step, not what happened."
+     },
+     {
+      "f": "You would rather work with your hands when talk gets loud."
+     },
+     {
+      "f": "You hide the fright until the thing is over."
+     },
+     {
+      "f": "You finish the problem instead of talking about it."
+     },
+     {
+      "f": "You wait for somebody to ask how you are."
+     },
+     {
+      "f": "You tell who needs help from who needs somebody to listen."
+     }
+    ],
+    "chals": [
+     {
+      "f": "You stay calm, and people think nothing touched you."
+     },
+     {
+      "f": "You carry somebody else's thing, then fall on your own."
+     },
+     {
+      "f": "You hide the fright, and the body remembers it later."
+     },
+     {
+      "f": "When somebody breaks down, you forget yourself."
+     },
+     {
+      "f": "You say you are fine, and people believe it."
+     },
+     {
+      "f": "You work harder in the tight hour, then cannot move after."
+     },
+     {
+      "f": "You wait for somebody to ask, and nobody does."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "Today, let somebody carry one thing for you."
+     },
+     {
+      "f": "Say one thing about what you are feeling."
+     },
+     {
+      "f": "Take half an hour before you answer anybody."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "At work you solve the problem quietly, and the credit goes to whoever talked. Write down what you did."
+     },
+     "love": {
+      "f": "With the person close to you, you carry their side and never say you are tired. Say it once."
+     },
+     "pressure": {
+      "f": "Under pressure you go calmer still. Say: I am tired, and I need an hour."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "You stay calm when it tightens, and what you need is somebody seeing that it costs you."
+    },
+    "step": {
+     "f": "Today, tell somebody you are tired before they ask."
+    }
+   }
+  }
  },
  "3-3-2004": {
   "arz": {
