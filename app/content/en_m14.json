@@ -3871,120 +3871,138 @@
  },
  "17": {
   "name": {
-   "m": "The Quiet Steady Translator",
-   "f": "The Quiet Steady Translator"
+   "m": "The One Who Translates",
+   "f": "The One Who Speaks for Others"
   },
   "bridge": {
-   "m": "You hear what is behind the words before it is explained. You carry it to people in their own words. They see the fairness and miss the tiredness. The risk is that you explain everyone, and nobody explains you.",
-   "f": "You hear what is behind the words. You carry it to people in their words. You stop at your own line. People trust the fairness, and then forget you. The risk is that you explain everybody, and nobody explains you."
+   "m": "You understand what is behind the words before the speaker explains it. You pass it on in their own words. People see the fairness, not the cost. The risk is explaining for everyone, and nobody explaining for you.",
+   "f": "You understand what is behind the words. You hand it on in their own words. People love you, and then they forget you. The risk is explaining for everyone while nobody explains for you."
   },
   "detail": {
    "image": {
-    "m": "An interpreter at the table with the call still connected.",
-    "f": "A phone left open on the table after both sides have gone quiet."
+    "m": "An interpreter on the table, and the call still open.",
+    "f": "A room with two people talking in two languages, and one silent between them."
    },
    "traits": [
     {
-     "m": "You hear what is behind the words before it is said.",
-     "f": "You hear what is behind the words before anybody explains it."
+     "name": "",
+     "m": "You understand what is behind the words before the speaker says it.",
+     "f": "You hear what is behind the words before anyone explains it."
     },
     {
-     "m": "You speak for people who cannot. Then you find you never said your own part.",
-     "f": "You speak for whoever cannot. Then you find your own part unsaid."
+     "name": "",
+     "m": "You speak for the people who cannot say it.",
+     "f": "You speak for people who cannot say it."
     },
     {
-     "m": "You know what the person means before they explain.",
-     "f": "You know what somebody means from the tone."
+     "name": "",
+     "m": "Afterwards you find you did not say what you needed.",
+     "f": "Afterwards you forget your own need."
     },
     {
-     "m": "You get the intention before the word. So you let things pass too fast.",
-     "f": "The intention reaches you before the sentence. So you forgive too fast."
+     "name": "",
+     "m": "You know what the person in front of you means before they explain.",
+     "f": "You know what someone means from their tone."
     },
     {
-     "m": "You give your time to people who need to be understood. You forget your time is counted.",
-     "f": "Your time goes to people who need to be understood. Your own time is not counted."
+     "name": "",
+     "m": "The intention reaches you before the word, so you let things pass fast.",
+     "f": "The intention reaches you before the sentence, so you forgive fast."
     },
     {
-     "m": "When somebody brings you a hard thing, you carry it with them.",
-     "f": "When somebody brings you a hard thing, you carry it home with them."
+     "name": "",
+     "m": "You give your time to people who need to be understood.",
+     "f": "Your time goes to people who need to be understood."
     },
     {
-     "m": "You let what is said about you pass. Later you go back and count it.",
-     "f": "You leave the talk about you alone. Later you wish you had answered."
+     "name": "",
+     "m": "When someone tells you a hard story, you carry it with them.",
+     "f": "When someone tells you a hard story, you carry it home."
     },
     {
-     "m": "You let what is not yours walk away. It reads as coldness.",
-     "f": "You step back from what is not yours. To them it looks like coldness."
+     "name": "",
+     "m": "You let what is said about you pass, and then you count it.",
+     "f": "You let what is said about you pass, and then you regret it."
     },
     {
-     "m": "You remember who said what to whom. So you doubt the messenger.",
-     "f": "You remember every word and who said it. So the messenger loses your trust."
+     "name": "",
+     "m": "You let what is not yours go, and it is read as coldness.",
+     "f": "What is not yours, you let go, and it reads as coldness."
     },
     {
-     "m": "You work by explaining and understanding. Paper tires you.",
-     "f": "Your work is explaining and understanding. Forms and paper wear you down."
+     "name": "",
+     "m": "You work with explaining and understanding, and paper tires you.",
+     "f": "All your work is explaining and understanding, and paper tires you."
     },
     {
-     "m": "You pass the message on correctly. Nobody knows it was you.",
-     "f": "You connect people correctly, and nobody sees your hand in it."
+     "name": "",
+     "m": "You pass the words on right, and nobody knows you did.",
+     "f": "You pass the words on right, and nobody knows you did it."
     }
    ],
    "chals": [
     {
-     "m": "You explain everybody, and nobody explains you.",
-     "f": "You explain everybody. Nobody explains you."
+     "name": "",
+     "m": "You explain for everyone, and nobody explains for you.",
+     "f": "Everyone gets explained for, and nobody explains for you."
     },
     {
-     "m": "You call neutrality wisdom. Some of it is fear.",
-     "f": "You call your neutrality wisdom. A part of it is fear."
+     "name": "",
+     "m": "You call the fairness wisdom, and some of it is fear.",
+     "f": "You call the fairness wisdom, and some of it is escape from choosing."
     },
     {
+     "name": "",
      "m": "You are upset and nobody knows.",
-     "f": "You are upset, and nobody can tell."
+     "f": "You are upset, and no one knows."
     },
     {
-     "m": "Your anger comes out as silence.",
-     "f": "Your anger shows up as quiet."
+     "name": "",
+     "m": "Your upset comes out in silence.",
+     "f": "Your upset shows in your silence."
     },
     {
-     "m": "You promise to pass the message. Then you are responsible for it.",
-     "f": "You agree to pass it on. Then it is yours to carry."
+     "name": "",
+     "m": "You promise to pass the words on, and then you are responsible.",
+     "f": "You promise to pass the words on, and the responsibility lands on you."
     },
     {
-     "m": "You let what is said about you go without asking.",
-     "f": "You leave what is said about you unanswered."
+     "name": "",
+     "m": "You let what is said about you pass without asking.",
+     "f": "You let what is said about you pass, and you do not ask."
     },
     {
-     "m": "You stay in the middle, and your work is credited to somebody else.",
-     "f": "You stay in the middle, and the credit goes elsewhere."
+     "name": "",
+     "m": "You stay in the middle, and your work counts for someone else.",
+     "f": "You stay in the middle, and the work counts for another name."
     }
    ],
    "boosts": [
     {
-     "m": "When you find yourself in the middle, say your own position first.",
-     "f": "When you find yourself in the middle, say where you stand."
+     "m": "When you find yourself in the middle, say your position first.",
+     "f": "When you are in the middle, give your position first."
     },
     {
      "m": "Tell one person one thing you need.",
-     "f": "Tell one person one thing that you need for yourself."
+     "f": "Tell one person one thing you need from them."
     },
     {
-     "m": "Put your name on what you did.",
-     "f": "Write your name on what you did."
+     "m": "Put your name on what you made.",
+     "f": "Write your name on what you made."
     }
    ],
    "life": {
     "work": {
-     "m": "You pass the message between people. The credit goes to whoever spoke. Put your name on what you passed on.",
-     "f": "You carry the message between people. The person who spoke gets the credit. Say what you passed on."
+     "m": "At work you pass words between people, and the credit goes to whoever spoke. Put your name on what you passed on.",
+     "f": "At work the words pass through you, and the credit goes to whoever spoke. Put your name on what you handed over."
     },
     "love": {
-     "m": "With people close to you, you explain everyone. You forget to ask for your own. Talk about yourself once a week.",
-     "f": "With people close to you, you explain everyone else. Your own want goes unsaid. Give yourself one evening a week to talk."
+     "m": "With people close to you, you explain for everyone, and forget to ask for your own. Talk about yourself once a week.",
+     "f": "With people close to you, you explain for everyone, and you forget to say what you want. Talk about yourself once a week, out loud."
     },
     "pressure": {
-     "m": "Under pressure you carry everybody's words home. Leave the phone outside the room for half an hour.",
-     "f": "Under pressure the words of other people come home with you. Leave the phone outside the room for an hour."
+     "m": "When the pressure grows, you carry other people's words with you. Leave the phone outside the room for half an hour.",
+     "f": "When the pressure grows, you carry other people's words home. Keep the phone outside the room for half an hour."
     }
    },
    "themes": [
@@ -4003,7 +4021,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -4028,7 +4046,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -4037,8 +4055,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -4048,7 +4066,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -4058,131 +4076,149 @@
     }
    ],
    "essence": {
-    "m": "You hear what is behind the words. What you need is to say what you want.",
-    "f": "What is behind the words reaches you first. What you need is to name what you want."
+    "m": "You understand what is behind the words, and you need someone to understand what you want.",
+    "f": "You understand what is behind the words, and you need to be understood too."
    },
    "step": {
-    "m": "Before you explain somebody's position, write what you want in one line.",
-    "f": "Before you explain somebody else's position, put your own want in one line."
+    "m": "Before you explain someone's position, write what you want in one sentence.",
+    "f": "Before explaining someone's position, write your own want in one sentence."
    }
   }
  },
  "18": {
   "name": {
    "m": "The One Who Stands in Front",
-   "f": "The One Who Stands in Front"
+   "f": "The One Who Shields Them All"
   },
   "bridge": {
-   "m": "You step in front of people before anybody asks you to, and you stop at your own line. People see the standing and not the price, and the risk is that you take on a responsibility that was never yours and call it loyalty.",
-   "f": "You put yourself between somebody and the trouble heading for them, and you keep your own terms while doing it. People rely on the standing and never count what it costs, and the cost lands on you quietly."
+   "m": "You stand in front of people before anyone asks. You stop at your line. People see the stand, not the price. The risk is carrying responsibility that is not yours and calling it loyalty.",
+   "f": "You stand in front of people before anyone asks, and you keep your line. People think you are strong, and you cannot let anyone go. The risk is carrying responsibility that is not yours."
   },
   "detail": {
    "image": {
-    "m": "A shadow standing in the sun while everyone else sits in it.",
-    "f": "A coat held out for somebody else in the rain."
+    "m": "A shadow standing in the sun, and people sitting in the shade.",
+    "f": "An open door on a corridor, and one woman standing in the middle."
    },
    "traits": [
     {
-     "m": "When somebody is treated badly in front of you, you step in before you count the price.",
-     "f": "When somebody is treated badly in front of you, you are in it before you have weighed what it costs you."
+     "name": "",
+     "m": "When someone is wronged in front of you, you step in before you count the price.",
+     "f": "When someone is wronged in front of you, you step in before you think of the price."
     },
     {
-     "m": "You carry more responsibility than your share, and people let you.",
-     "f": "You end up with more than your share of the weight because you do not put it down."
+     "name": "",
+     "m": "You carry more responsibility than your share.",
+     "f": "You carry more responsibility than your share, and people leave it to you."
     },
     {
-     "m": "Did anybody ask you to stand? No, and you are standing.",
-     "f": "Nobody asked you to stand up for them, and you did it anyway."
+     "name": "",
+     "m": "Nobody asked you to stand, and you stand.",
+     "f": "Nobody asked you to stand up, and you stand up."
     },
     {
-     "m": "Standing up in public costs you people you love, and you still do it.",
-     "f": "Standing up in public costs you friends, and you stand up in public anyway."
+     "name": "",
+     "m": "Injustice in a public place costs you people, and you stand anyway.",
+     "f": "Injustice in a public place costs you people you love."
     },
     {
-     "m": "You give your time to whoever needs protecting.",
-     "f": "You give your time to whoever needs protecting, and you are the last to think about yourself."
+     "name": "",
+     "m": "You give your time to people who need protection.",
+     "f": "You give your time to people who need protection, and you think of yourself last."
     },
     {
-     "m": "When somebody uses you in order to be protected, you stay anyway.",
-     "f": "When somebody uses your protection, you stay in place and say nothing about it."
+     "name": "",
+     "m": "When someone uses you to be protected, you keep standing.",
+     "f": "When someone uses you for protection, you stay standing."
     },
     {
-     "m": "You stand beside the person who wore you out.",
-     "f": "You stand beside the person who wore you out, and then you are upset on your own."
+     "name": "",
+     "m": "You stand beside whoever tired you out.",
+     "f": "Whoever tired you out, you stand beside them, and then you are upset alone."
     },
     {
-     "m": "You close the door on yourself after protecting everyone, which protects you from the next request.",
-     "f": "You close the door on yourself once everyone is safe, and it keeps the next request outside."
+     "name": "",
+     "m": "You close the door on yourself after protecting everyone.",
+     "f": "After protecting everyone, you shut the door on yourself."
     },
     {
-     "m": "Who kept the team from a bad decision?",
-     "f": "Who kept the team from the bad decision, and who got the credit for carrying it out?"
+     "name": "",
+     "m": "You work with initiative and standing up, and paper tires you.",
+     "f": "You work by stepping forward, and paper wears you out."
     },
     {
-     "m": "You work by stepping in, and paperwork tires you.",
-     "f": "Stepping in is where you work, and paperwork wears you out."
+     "name": "",
+     "m": "You let someone take credit for a stand you made.",
+     "f": "You stay quiet about the stand you made."
     },
     {
-     "m": "Does anybody know who stood up?",
-     "f": "Does anybody ask who protected the team?"
+     "name": "",
+     "m": "You prefer the stand to the words.",
+     "f": "You prefer the stand to the words, and the words stay missing."
     }
    ],
    "chals": [
     {
-     "m": "You take on somebody else's responsibility, and then you are hurt that they did not notice.",
-     "f": "You pick up somebody else's responsibility and then resent that they never saw you do it."
+     "name": "",
+     "m": "You carry someone else's responsibility, and then you are upset that they did not see.",
+     "f": "Another person's responsibility gets carried, and you are upset they never saw."
     },
     {
-     "m": "You call the standing loyalty, and some of it is fear.",
-     "f": "The standing gets called loyalty, and part of it is fear of being left."
+     "name": "",
+     "m": "You call the stand loyalty, and some of it is fear.",
+     "f": "You call the stand loyalty, and some of it is fear that someone walks away."
     },
     {
-     "m": "When somebody will not protect themselves, you get upset and call it carelessness.",
-     "f": "When somebody will not protect themselves you are upset with them, and they are still learning how."
+     "name": "",
+     "m": "When someone does not protect themselves, you are upset, and you call it neglect.",
+     "f": "People who do not protect themselves upset you, and you call it neglect."
     },
     {
-     "m": "Your anger comes out as tiredness.",
-     "f": "Your anger comes out as exhaustion, and people feel you far away."
+     "name": "",
+     "m": "Your upset comes out in tiredness.",
+     "f": "Your upset comes out in tiredness, and people feel you go far away."
     },
     {
-     "m": "You promise to stand with somebody, and then you are inside a fight that is not yours.",
-     "f": "You promise to stand with somebody and end up inside a disagreement that had nothing to do with you."
+     "name": "",
+     "m": "You promise to stand with someone, and end up in an argument that is not yours.",
+     "f": "You promise to stand with someone, and land in an argument that is not yours."
     },
     {
-     "m": "You close the door on people who used you once. That loses people who needed you.",
-     "f": "The door closes on the person who used you once, and they were the one who needed you most that month."
+     "name": "",
+     "m": "You close the door on whoever used you once, and lose people who needed you.",
+     "f": "You shut the door on whoever used you once, and lose people who needed help."
     },
     {
-     "m": "At work you protect the team from a bad decision.",
-     "f": "At work you protect the team from a bad decision and then carry its consequences."
+     "name": "",
+     "m": "You protect the team from a wrong decision, and carry the result.",
+     "f": "You shield the team from a wrong decision, and carry what follows."
     }
    ],
    "boosts": [
     {
-     "m": "Today, ask one person whether they asked for the help before you give it.",
-     "f": "Before the next rescue, ask whether you were invited into it."
+     "m": "One person you carry responsibility for, and should not: give it back this week.",
+     "f": "Think of one responsibility that is not yours, and hand it back this week."
     },
     {
-     "m": "Let one person handle their own problem while you watch.",
-     "f": "Let one problem stay with its owner today."
+     "m": "Tell one person you need help, and name the thing.",
+     "f": "Tell one person you need help, and name what it is."
     },
     {
-     "m": "Say one thing you carried for somebody, without blaming them for it.",
-     "f": "Name one thing you carried, once, to the person who handed it over."
+     "m": "In one situation, ask before you step in whether they asked you to.",
+     "f": "Before you step into one situation, ask whether they asked you."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who stops a bad decision reaching the team, and the credit goes to whoever executed the better plan. Say what you prevented, in the meeting, in one sentence.",
-     "f": "You block the bad decision and take the fallout for it, and the credit moves to whoever presented the result. Put your part on the record once."
+     "m": "At work you protect the team from a wrong decision, and then carry the result. Ask who should carry that decision.",
+     "f": "At work the team gets protected from a wrong decision, and you carry the result. Ask who should carry that decision instead."
     },
     "love": {
-     "m": "You protect the person you love before they ask, and they start to feel managed rather than held. Ask what they want before you step in.",
-     "f": "You stand in front of your partner's problems and they stop learning to handle them. Ask first, and let one problem stay theirs."
+     "m": "With people close to you, you protect from everything, and then you feel alone. Let them handle one thing.",
+     "f": "In a close relationship you protect your person from everything, and then you feel alone. Let them handle one thing alone."
     },
     "pressure": {
-     "m": "Under pressure you take the whole weight and go quiet, and the quiet is read as coldness. Say what you are carrying, out loud, to one person.",
-     "f": "Under pressure you shoulder everything and disappear from the conversation. Say the weight out loud before it takes you away."
+     "m": "When the pressure grows, you stand in place and take it. Ask one person to stand in your place for a day.",
+     "f": "When the pressure grows, you stay in place and take it. Ask one person to take your place for a day."
     }
    },
    "themes": [
@@ -4201,7 +4237,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -4226,7 +4262,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -4235,8 +4271,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -4246,7 +4282,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -4256,12 +4292,12 @@
     }
    ],
    "essence": {
-    "m": "You step in front of people before you are asked and pay the price quietly, and the same loyalty that makes you dependable keeps you carrying what was never yours.",
-    "f": "You put yourself between people and their trouble, and what you need is to ask whether the trouble was yours to take."
+    "m": "You stand in front of people before anyone asks, and you stop at your line.",
+    "f": "You stand in front of people before anyone asks, and you hold your line."
    },
    "step": {
-    "m": "Today, before you step in, ask one question: did you want help with this?",
-    "f": "Before the next rescue, wait for somebody to ask."
+    "m": "Pick one thing you stand in alone, and ask someone to carry part of it.",
+    "f": "Choose one thing you stand in alone, and ask for part of it to be shared."
    }
   }
  },
