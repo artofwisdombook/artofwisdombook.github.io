@@ -962,7 +962,7 @@
     },
     {
      "name": "",
-     "m": "You close the door, and outside it reads as refusal.",
+     "m": "The door closes, and outside it is read as refusal.",
      "f": "You shut the door, and outside it looks like a refusal."
     },
     {
@@ -2053,7 +2053,7 @@
    ],
    "boosts": [
     {
-     "m": "Say one thing you saw early, on the same day.",
+     "m": "Say one thing you saw early, that same day.",
      "f": "Tell one thing you saw early, on the same day."
     },
     {
@@ -2076,7 +2076,7 @@
     },
     "pressure": {
      "m": "When the pressure grows, you close and listen alone. Walk half an hour before you close.",
-     "f": "When the pressure grows, you go quiet and listen alone. Go out for half an hour before you close."
+     "f": "When the pressure grows, you close and listen alone. Go out for half an hour before you shut it."
     }
    },
    "themes": [
@@ -3112,7 +3112,7 @@
     },
     {
      "name": "",
-     "m": "Your upset lands on whoever works with you.",
+     "m": "Your upset lands on whoever works beside you.",
      "f": "Your upset lands on whoever works with you, and they call it pride."
     },
     {
@@ -3461,7 +3461,7 @@
    "f": "The One Who Understands First"
   },
   "bridge": {
-   "m": "You understand before someone finishes talking. You stop at your line, whatever the speed. People see the understanding, not the doing. The risk is understanding everything and finishing one thing.",
+   "m": "You understand before someone finishes talking. You hold your line, whatever the speed. People see the understanding, not the doing. The risk is understanding everything and finishing one thing.",
    "f": "You understand before the sentence ends, and you stop at your line. People think you do not finish, and you understood long ago. The risk is opening many subjects and leaving each one half done."
   },
   "detail": {
@@ -4109,7 +4109,7 @@
    "f": "The One Who Shields Them All"
   },
   "bridge": {
-   "m": "You stand in front of people before anyone asks. You stop at your line. People see the stand, not the price. The risk is carrying responsibility that is not yours and calling it loyalty.",
+   "m": "You stand in front of people before anyone asks. You hold your line. People see the stand, not the price. The risk is carrying responsibility that is not yours and calling it loyalty.",
    "f": "You stand in front of people before anyone asks, and you keep your line. People think you are strong, and you cannot let anyone go. The risk is carrying responsibility that is not yours."
   },
   "detail": {
@@ -4165,7 +4165,7 @@
     },
     {
      "name": "",
-     "m": "You let someone take credit for a stand you made.",
+     "m": "You let someone take the credit for a stand you took.",
      "f": "You stay quiet about the stand you made."
     },
     {
@@ -4994,7 +4994,7 @@
     },
     {
      "name": "",
-     "m": "Nobody asked you to stand, and you stand.",
+     "m": "Nobody asked you to take a stand, and you take one.",
      "f": "Nobody asked you to stand, and you are standing."
     },
     {
@@ -5523,8 +5523,8 @@
    ],
    "life": {
     "work": {
-     "m": "At work you hold the standard, and nobody counts your time. Decide before you start what is enough.",
-     "f": "At work you hold the standard, and nobody asks about the time. Decide before you start what counts as enough."
+     "m": "At work you hold the standard, and nobody counts your time. Settle before you start what is enough.",
+     "f": "At work you hold the standard, and nobody asks about the time. Decide before you start what is good enough."
     },
     "love": {
      "m": "With people close to you, you review their words like paper, and they are not paper. Tell them once you are listening, not reviewing.",
