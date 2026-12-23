@@ -6466,7 +6466,21 @@
     "Answer the next how-are-you with the true answer, before you have worked out what the person can handle.",
     "Keep one room, one hour or one decision that does not get renegotiated because somebody was upset.",
     "Let one person see the work before it is finished, so what you are holding has a witness and a second pair of eyes."
-   ]
+   ],
+   "life": {
+    "work": {
+     "m": "At work you do best when there is one thing nobody else is allowed to touch. You take the job nobody wants, you finish before the deadline, and nobody sees the hours.",
+     "f": "At work you are the one who absorbs the room and still delivers. You take the difficult client, you keep the team calm, and the credit goes to whoever described the work in the meeting."
+    },
+    "love": {
+     "m": "In close relationships you are the one who asks first and reassures second. You remember the details, you turn up, and you stay. It goes wrong when you need something and cannot find the words, because you have always been the one doing the reassuring.",
+     "f": "In close relationships you are the one who keeps everybody steady. You remember the dates, you notice the mood, you make the evening work. The trouble is that being needed starts to feel like being loved, and you stop asking for the other thing."
+    },
+    "pressure": {
+     "m": "Under pressure you go quiet and steady, which makes people lean harder. When it passes, the ones who leaned go back to their lives and you sit with what it did to your body.",
+     "f": "Under pressure you are calm and useful, and everybody assumes you are fine. Afterwards you are the only one still carrying it, and you do not mention that either."
+    }
+   }
   }
  }
 }
