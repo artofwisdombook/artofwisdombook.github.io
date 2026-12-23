@@ -4970,119 +4970,137 @@
  "23": {
   "name": {
    "m": "The One Who Carries the Flag",
-   "f": "The One Who Carries the Flag"
+   "f": "The One Who Stands With the Wronged"
   },
   "bridge": {
-   "m": "You take the front for a cause that is not yours, if the cause is right. People see the courage and miss the bill, and the risk is that you stay at the front after the cause is finished.",
-   "f": "You stand with whoever is being treated badly. You do not ask whether it is yours to carry. You pay the price alone. The risk is that you stay standing after it is over."
+   "m": "You stand at the front for a cause that is not yours, if the cause is right. The risk is staying at the front after it is over.",
+   "f": "You stand with whoever has lost their right. You pay the price alone. The risk is staying standing after the matter is finished."
   },
   "detail": {
    "image": {
-    "m": "A flag in your hand, standing among people who do not know your name.",
-    "f": "A flag held up in a crowd that will not remember who held it."
+    "m": "A flag in your hand, and you standing among people who do not know you.",
+    "f": "A flag in your hand, and people walking behind you, and you alone at the front."
    },
    "traits": [
     {
-     "m": "You get in beside somebody who is being treated badly and take part of the problem.",
-     "f": "You stand with whoever is being treated badly."
+     "name": "",
+     "m": "You step in with someone wronged and carry part of the problem.",
+     "f": "You stand with whoever has lost their right."
     },
     {
-     "m": "When you see an injustice in front of you, you stand up, even when silence is safer.",
-     "f": "When you see something unfair, you stand, even when silence is safer."
+     "name": "",
+     "m": "When you see unfairness in front of you, you stand, even if silence is safer.",
+     "f": "When you see unfairness, you stand, even if silence is safer."
     },
     {
-     "m": "Did anybody ask you to stand? Nobody, and you are standing.",
-     "f": "Nobody asked you to stand. You are already up."
+     "name": "",
+     "m": "Nobody asked you to stand, and you stand.",
+     "f": "Nobody asked you to stand, and you are standing."
     },
     {
-     "m": "You know the right thing the first time, you decide fast, and the loose details tire you afterwards.",
-     "f": "You know what is right on the first pass. The details tire you later."
+     "name": "",
+     "m": "You know the right from the first time, and you decide fast.",
+     "f": "You know the right from the first time, and the details tire you later."
     },
     {
-     "m": "You defend somebody in front of people who like them less than you do.",
-     "f": "You say what you think in front of people who do not like it, and you lose some of them."
+     "name": "",
+     "m": "You say your view in front of people who do not like it.",
+     "f": "Your view gets said in front of people who dislike it."
     },
     {
-     "m": "When people bring you a problem, they leave it with you.",
-     "f": "When somebody brings you a problem, you keep carrying it."
+     "name": "",
+     "m": "When someone brings you a problem, you keep it.",
+     "f": "When someone brings you a problem, you keep carrying it."
     },
     {
-     "m": "You take the public position, and you explain to yourself afterwards why you took it.",
-     "f": "You take the position first. You work out the reason afterwards."
+     "name": "",
+     "m": "You take the position first, then explain to yourself why.",
+     "f": "You take the position first, and explain to yourself later."
     },
     {
-     "m": "You give your time to a cause that is not yours, and then the time is not your own.",
-     "f": "You give your time to something that is not yours. Then your time is not yours."
+     "name": "",
+     "m": "You give your time to something that is not yours.",
+     "f": "You give your time to something that is not yours, and then your time is not yours."
     },
     {
-     "m": "Are you a party to this argument? No, and you are in the middle of it.",
-     "f": "You end up in the middle of something that was never yours."
+     "name": "",
+     "m": "You end up in the middle of something that is not yours.",
+     "f": "You find yourself in the middle of a story that is not yours."
     },
     {
-     "m": "You work fast when there is a problem that has to be solved.",
-     "f": "You work fast when something has to be fixed today."
+     "name": "",
+     "m": "You work fast when something has to be settled.",
+     "f": "Something that must be settled makes you work fast."
     },
     {
-     "m": "Is this risk in proportion to the position?",
-     "f": "You ask yourself whether the risk is worth the position."
+     "name": "",
+     "m": "You know how big the risk should be for the moment.",
+     "f": "You ask yourself if the risk fits the moment."
     }
    ],
    "chals": [
     {
-     "m": "You want to solve everybody's problem, and you forget the one at your own address.",
-     "f": "You solve everybody's problem. Your own is still waiting."
+     "name": "",
+     "m": "You want to fix everyone's problem, and you forget one of your own.",
+     "f": "You step into everyone's problem, and your own is waiting."
     },
     {
+     "name": "",
      "m": "You say you are not upset, and you stay standing in the same place.",
-     "f": "You say you are not upset. You stay standing in the same place."
+     "f": "You say you are not upset, and you keep standing in the same spot."
     },
     {
-     "m": "When somebody hurts you, you go quiet so you do not look weak, and then you explode at the wrong people.",
-     "f": "When somebody hurts you, you go quiet so you do not look weak. Then it lands on whoever is nearest."
+     "name": "",
+     "m": "When someone wounds you, you go quiet, then explode in their face.",
+     "f": "When someone wounds you, you go quiet, then it explodes at them."
     },
     {
+     "name": "",
      "m": "You pay the price alone.",
-     "f": "The cost lands on you alone, and nobody asks what it was."
+     "f": "You pay the price alone, and nobody asks the cost."
     },
     {
-     "m": "You get into somebody else's argument, and then you have lost somebody you love.",
-     "f": "You step into something that is not yours. Then you lose somebody close."
+     "name": "",
+     "m": "You step into someone else's fight, and then you lose someone you love.",
+     "f": "You step into something that is not yours, and then lose someone close."
     },
     {
-     "m": "You defend the person you are with in front of your family. That loads you with a problem you are not a party to.",
-     "f": "You defend other people. The problem comes back to you."
+     "name": "",
+     "m": "You defend others, and the problem lands on you.",
+     "f": "You defend other people, and the trouble comes to you."
     },
     {
-     "m": "At work you take a position against your manager in a meeting.",
-     "f": "At work you take a position in the meeting."
+     "name": "",
+     "m": "At work you take a position and nobody stands with you.",
+     "f": "At work a position gets taken, and nobody stands beside you."
     }
    ],
    "boosts": [
     {
-     "m": "Today, ask whether the cause is yours before you take the front.",
-     "f": "Before you step in, ask whether anybody asked you."
+     "m": "Before you step into someone's problem, ask if they asked you.",
+     "f": "Before you step into something, ask if they asked you."
     },
     {
-     "m": "Say one sentence about the cost of the position, out loud, to somebody who can share it.",
-     "f": "Pick one thing this month. Leave the rest."
+     "m": "Pick one cause this month, and leave the rest.",
+     "f": "Pick one thing this month, and leave the rest."
     },
     {
-     "m": "Let one injustice be handled by somebody else today.",
-     "f": "Tell one person you need somebody standing with you."
+     "m": "Tell one person you stand with that you need someone to stand with you.",
+     "f": "Tell one person you need someone to stand with you."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who says the unpopular true thing in the meeting, and it is worth having you there. Say it once, in writing, so the record carries it and you do not have to.",
-     "f": "You step into things that are not yours. You carry the result. Write down whose job it was to lead."
+     "m": "At work you step into fights that are not yours, and then carry the result. Before any fight, write who should lead it.",
+     "f": "At work you step into things that are not yours, and carry the result. Write who should lead it."
     },
     "love": {
-     "m": "You defend your partner in front of your family and then carry the fallout alone. Tell your partner what it cost, and let them handle their own family.",
-     "f": "With people close to you, you defend them more than they defend themselves. Ask once whether they want you to."
+     "m": "With people close to you, you defend them more than they defend themselves. Ask once whether they want you to stand.",
+     "f": "In a close relationship you defend your person more than they defend themselves. Ask once if they want you to stand."
     },
     "pressure": {
-     "m": "Under pressure you keep standing and say nothing about the cost, and then it comes out at the wrong person. Name the price to somebody who can carry part of it.",
-     "f": "Under pressure you take positions faster. Wait a day before you say anything in public."
+     "m": "When the pressure grows, you take positions faster. Wait a full day before any public word.",
+     "f": "When the pressure grows, your positions come faster. Wait a day before any public word."
     }
    },
    "themes": [
@@ -5101,7 +5119,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -5126,7 +5144,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -5135,8 +5153,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -5146,7 +5164,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -5156,131 +5174,149 @@
     }
    ],
    "essence": {
-    "m": "You take the front for what is right and pay for it alone, and the same courage that makes you the one who stands is why the bill never gets shared.",
-    "f": "You stand up for other people. You pay alone. Nobody asks about you."
+    "m": "You stand with someone who is not yours, and then you pay the price alone.",
+    "f": "You stand with others, and you carry the price alone."
    },
    "step": {
-    "m": "Today, ask one person to stand with you instead of standing alone.",
-    "f": "Pick one thing you are standing in. Name the last day."
+    "m": "Pick one cause you stand in, and set the last day you stand.",
+    "f": "Pick one thing you stand in, and set the last day."
    }
   }
  },
  "24": {
   "name": {
    "m": "The One With the Sharp Eye",
-   "f": "The One With the Sharp Eye"
+   "f": "The One Who Checks Every Line"
   },
   "bridge": {
-   "m": "You see the mistake before you see the whole thing, and you cannot let it pass. People see the care and miss the delay, and the risk is that you stay at the detail until the work is late.",
-   "f": "The small error arrives before the overall shape of the work does, and once you have seen it the work is not finished. That is why what you deliver holds up and why it arrives after everybody else's."
+   "m": "You see the mistake before you see the whole thing, and you cannot pass it. The risk is staying at the detail until the work is late.",
+   "f": "You see the mistake before the whole thing, and you cannot let it pass. The risk is staying on one detail until the work is late."
   },
   "detail": {
    "image": {
-    "m": "One word underlined on a page that is covered in underlines.",
-    "f": "A page with a single line under one word, and the pen still in your hand."
+    "m": "A line under one word, and the page full of lines.",
+    "f": "A ruler on the paper, and your eye on one line only."
    },
    "traits": [
     {
-     "m": "You see the small mistake before the whole of the work.",
-     "f": "You see the small mistake before the whole of the work, and then you sit with it."
+     "name": "",
+     "m": "You see the small mistake before the whole work.",
+     "f": "The small mistake reaches you before the whole work."
     },
     {
-     "m": "When somebody explains something with a wrong detail in it, you stop there and cannot continue.",
-     "f": "When an explanation has a wrong detail in it, you stop at the detail and stay there."
+     "name": "",
+     "m": "When someone explains something with one wrong detail, you stop there.",
+     "f": "When someone explains something with one wrong detail, you stay standing there."
     },
     {
-     "m": "Is this correct? That question comes before anything else.",
-     "f": "Is this correct? You check before you write a single word."
+     "name": "",
+     "m": "You ask if the thing is right before any other word.",
+     "f": "You check if the thing is right before you write a word."
     },
     {
-     "m": "The high standard shows in your work, and your old work embarrasses you.",
-     "f": "The standard shows in the work, and your older work embarrasses you now."
+     "name": "",
+     "m": "The high standard shows on you, and you are embarrassed by your old work.",
+     "f": "The high standard is visible on you, and old work embarrasses you."
     },
     {
-     "m": "You decide on evidence, and you stop at the detail.",
-     "f": "Evidence decides it for you, and talk does not move you."
+     "name": "",
+     "m": "You decide by evidence, and talk does not work on you.",
+     "f": "Evidence decides for you, and talk does not move you."
     },
     {
-     "m": "When somebody shows you their work, they ask what you see.",
-     "f": "When somebody shows you their work, they wait for your answer before anything else."
+     "name": "",
+     "m": "When someone shows you their work, they wait for your view.",
+     "f": "When someone shows you their work, they wait for your view before anything."
     },
     {
-     "m": "You tell the truth about the work without softening it.",
-     "f": "You say the true thing about the work without softening it, and then you watch the face."
+     "name": "",
+     "m": "You say the truth about the work without softening it.",
+     "f": "The truth about the work gets said without softening."
     },
     {
-     "m": "You keep the company of people who respect the standard, and your circle gets smaller.",
-     "f": "You stay with people who respect the standard, and the circle gets smaller each year."
+     "name": "",
+     "m": "You stay with people who respect the standard.",
+     "f": "People who respect the standard are the ones you stay with."
     },
     {
-     "m": "Is delivery more important than the detail? You have the answer: the detail.",
-     "f": "Is this enough, or is a detail missing? You check the answer twice."
+     "name": "",
+     "m": "The detail matters more than the delivery to you.",
+     "f": "You choose the detail over the delivery."
     },
     {
-     "m": "You spot the error in somebody else's work and fix it.",
-     "f": "You spot the error in somebody else's work and say it out loud."
+     "name": "",
+     "m": "You notice the fault in someone else's work and fix it.",
+     "f": "You notice the fault in someone else's work and say it."
     },
     {
-     "m": "Is this file finished, or is it correct?",
-     "f": "Is this file finished, or does it still need something?"
+     "name": "",
+     "m": "You ask if the work is done or still missing something.",
+     "f": "You ask whether the work is finished or missing a piece."
     }
    ],
    "chals": [
     {
-     "m": "You want it right the first time, and you redo it until it is late.",
-     "f": "You want it right first time and redo it until the deadline has gone."
+     "name": "",
+     "m": "You want the work right the first time, and you redo it until it is late.",
+     "f": "The work must be right the first time, and redoing makes it late."
     },
     {
-     "m": "You say you care about quality, and you use it so you do not have to deliver.",
-     "f": "Quality gets named as the reason, and the real reason is not wanting to hand it over."
+     "name": "",
+     "m": "You say you love quality so you do not deliver.",
+     "f": "You say quality matters, and delivery waits."
     },
     {
-     "m": "When you say nothing about what you dislike, it all comes out at once.",
-     "f": "When you keep quiet about what is wrong, all of it comes out in one go."
+     "name": "",
+     "m": "When you stay quiet about what you dislike, all the faults come out at once.",
+     "f": "What you dislike stays quiet, until every fault comes out at once."
     },
     {
+     "name": "",
      "m": "Pressure makes you slower, not faster.",
-     "f": "Pressure makes you slower rather than quicker, and the deadline does not move with you."
+     "f": "Pressure slows you down instead of speeding you up."
     },
     {
-     "m": "You lose people because you said the true thing at the wrong time.",
-     "f": "You lose people because the true thing was said at the wrong moment."
+     "name": "",
+     "m": "You lose people because you told the truth at the wrong time.",
+     "f": "Truth told at the wrong time costs you people."
     },
     {
-     "m": "You notice one small thing about your partner and it stays for a week.",
-     "f": "You notice one small thing about your partner and it sits there for a week."
+     "name": "",
+     "m": "You notice a small thing in the person with you, and you keep seeing it for a week.",
+     "f": "You notice a small thing in the person with you, and keep seeing it for a week."
     },
     {
+     "name": "",
      "m": "At work you fail a project over one detail.",
-     "f": "At work a whole project fails over one detail."
+     "f": "At work one detail can sink a whole project for you."
     }
    ],
    "boosts": [
     {
-     "m": "Today, deliver one thing at good enough and say so out loud.",
-     "f": "Before the next redo, decide which detail the reader will actually see."
+     "m": "Deliver one thing today at 80 percent, and tell yourself it is enough.",
+     "f": "Deliver one thing today at 80 percent, and call it enough."
     },
     {
-     "m": "Say the true thing about somebody's work with one kind sentence in front of it.",
-     "f": "Before the correction, name one thing that works."
+     "m": "Before you point out someone's mistake, ask if they want your view.",
+     "f": "Before pointing out a mistake, ask whether your view is wanted."
     },
     {
-     "m": "Give a finishing time before you start, and keep it.",
-     "f": "Set a timer on the review and stop when it goes."
+     "m": "Pick one detail in your work to leave uncorrected this week.",
+     "f": "Choose one detail to leave uncorrected this week."
     }
    ],
    "life": {
     "work": {
-     "m": "Your review is why nothing embarrassing ships, and the person who delivered on time gets the credit. Set the deadline first and review inside it, then hand it over.",
-     "f": "You catch what ten people missed and the credit goes to whoever submitted first. Set the review window before the work starts, and hand it over when it closes."
+     "m": "At work the standard you set makes you late. Decide before you start what is enough.",
+     "f": "At work your standard is what makes you late. Decide before you start what counts as enough."
     },
     "love": {
-     "m": "You audit what your partner says and they feel they are at work. Ask the question instead of noting the error.",
-     "f": "You notice the small thing and keep it, and the house starts to feel like an office. Say the small thing once, then let it go."
+     "m": "With people close to you, you see the mistake and think saying it is a duty. Ask first if they wanted your view.",
+     "f": "In a close relationship you see the mistake and think saying it is a duty. Ask first whether your view was wanted."
     },
     "pressure": {
-     "m": "Under pressure you slow down and go quiet, and the silence reads as a verdict. Say what you are checking and when you will stop.",
-     "f": "Under pressure the checking takes longer and the talking stops, and people read the quiet as disapproval. Say what you are looking for and when you will finish."
+     "m": "When the pressure grows, you redo the work from the start. Set a final time and tell someone you will deliver then.",
+     "f": "When the pressure grows, the work gets redone from the start. Set a final time and say when you will deliver."
     }
    },
    "themes": [
@@ -5299,7 +5335,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -5324,7 +5360,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -5333,8 +5369,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -5344,7 +5380,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -5354,12 +5390,12 @@
     }
    ],
    "essence": {
-    "m": "You see the flaw before the whole and you cannot walk past it, and the same eye that makes your work hold up is why it arrives late.",
-    "f": "You catch what everybody missed and hold the standard alone, and what you need is a deadline you actually keep."
+    "m": "You see the mistake before the whole thing, and then you are late fixing it.",
+    "f": "You see the mistake before the whole thing, and you stay on it until the work is late."
    },
    "step": {
-    "m": "Today, hand one thing over at good enough and do not take it back.",
-    "f": "Before the next check, decide what would count as finished."
+    "m": "Pick one thing you are stuck on, and deliver it as it is this week.",
+    "f": "Choose one thing you are stuck on, and hand it over as it is."
    }
   }
  },
