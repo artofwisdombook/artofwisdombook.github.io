@@ -1711,120 +1711,138 @@
  },
  "7": {
   "name": {
-   "m": "The Steady Quiet Shelter",
-   "f": "The Steady Quiet Shelter"
+   "m": "The One With the Open Door",
+   "f": "The One Who Feeds the House"
   },
   "bridge": {
-   "m": "People reach you in the middle of their trouble and find the door open and the bed made. You open for whoever needs it and you protect the ones already inside. The risk is that the door stays open to everybody and the house becomes a stopover where nobody asks about you.",
-   "f": "People reach you mid-trouble, and the door opens and the food gets made and you forget that you were tired. The risk is that you keep taking everybody in until the house empties you out."
+   "m": "People reach you in the middle of a problem, and the door is open. You open it to whoever needs it, and you protect those inside. The risk is the house becoming a rest stop, and nobody asking about you.",
+   "f": "People reach you in the middle of a problem, and you open the door and cook. You forget that you were tired. The risk is taking in everyone until the house takes all of you."
   },
   "detail": {
    "image": {
-    "m": "A bed made up in a clean room, and the door not locked.",
-    "f": "A room with tea on the stove, and somebody's travel bag on the floor."
+    "m": "A made bed in a clean room, and the door not locked.",
+    "f": "A room with tea on the fire, and a travel bag on the floor."
    },
    "traits": [
     {
-     "m": "Anybody in a crisis knows they can come to you.",
-     "f": "A crisis arrives, and the person knows there is a place at your table."
+     "name": "",
+     "m": "Anyone in a crisis knows they can come to you.",
+     "f": "Anyone in a crisis knows they will find a place with you."
     },
     {
-     "m": "When somebody falls, you solve the practical thing first: a bed, food, money, and the talking comes after.",
-     "f": "The practical part gets handled first, and the talking waits its turn."
+     "name": "",
+     "m": "When someone falls, you fix the practical thing first.",
+     "f": "When someone falls, you deal with the practical thing first. The talk comes later."
     },
     {
-     "m": "Who deserves to come in? You know from the first time.",
-     "f": "The first meeting is enough for you to decide who comes in."
+     "name": "",
+     "m": "You know who deserves to come in from the first time.",
+     "f": "You know who deserves to come in, and you decide fast."
     },
     {
+     "name": "",
      "m": "The door is open, and the key is in your hand.",
-     "f": "An open door and a key that never leaves your hand."
+     "f": "The door is open, and you know when to close it."
     },
     {
-     "m": "You give inside the wall without keeping count.",
-     "f": "Giving inside the wall has no ledger, and you defend them if they get it wrong."
+     "name": "",
+     "m": "You give to those inside without counting.",
+     "f": "You give to those inside without counting, and you defend them when they are wrong."
     },
     {
-     "m": "When people take a great deal from you, you stay quiet.",
-     "f": "The taking repeats itself, and the silence repeats with it."
+     "name": "",
+     "m": "When people take too much, you stay quiet.",
+     "f": "When people take too much from you, you stay quiet."
     },
     {
-     "m": "The request you cannot manage is the one you agree to first.",
-     "f": "A request you cannot carry still gets a yes before it gets a thought."
+     "name": "",
+     "m": "A request you cannot carry, you agree to first.",
+     "f": "A request you cannot carry, you say yes to first."
     },
     {
-     "m": "You would rather solve other people's problems and postpone your own year after year.",
-     "f": "Their problems get solved and yours stay postponed, year after year."
+     "name": "",
+     "m": "You put your own thing off year after year.",
+     "f": "Your own thing waits, one year after another."
     },
     {
-     "m": "Who holds the team if you get tired? Work says nobody.",
-     "f": "Who holds the house if you get tired? Usually nobody."
+     "name": "",
+     "m": "You work with care and order, and numbers bore you.",
+     "f": "You work by caring and arranging, and numbers bore you."
     },
     {
-     "m": "You work through care and order, and numbers wear you out.",
-     "f": "Care and order are your craft, and the numbers exhaust you."
+     "name": "",
+     "m": "You pick up the work someone left, and you do not say.",
+     "f": "You pick up the work someone left, and nobody asks who did it."
     },
     {
-     "m": "Has anyone asked who gathered the work?",
-     "f": "Has anyone asked who held all of it together?"
+     "name": "",
+     "m": "You wait for someone to ask who did the work, and nobody asks.",
+     "f": "You cook before anyone asks, and then you forget yourself."
     }
    ],
    "chals": [
     {
-     "m": "You want the door shut and you want it left open.",
-     "f": "The door needs closing and you cannot close it."
+     "name": "",
+     "m": "You want to close the door and to leave it open.",
+     "f": "You want to close the door and to stay open."
     },
     {
-     "m": "You say you need nothing while needing something.",
-     "f": "Nothing is what you say you need, and the need is real."
+     "name": "",
+     "m": "You say you do not need anything, and you need.",
+     "f": "You say you need nothing, and you need a lot."
     },
     {
-     "m": "When somebody asks, you agree, and then you find a way.",
-     "f": "A yes comes first and the figuring out comes after."
+     "name": "",
+     "m": "When someone asks, you agree, and then you find a way.",
+     "f": "When someone asks, you say yes, then you work it out."
     },
     {
-     "m": "Anger arrives once the house empties.",
-     "f": "Anger shows up after the house empties, and it lands on the nearest person."
+     "name": "",
+     "m": "Your anger comes out after the house empties.",
+     "f": "Your anger comes out after the house empties, and it lands on the nearest one."
     },
     {
-     "m": "You give everything, and nobody asks what you would like.",
-     "f": "Everything gets given, and it gets counted as your nature."
+     "name": "",
+     "m": "You give everything, and nobody asks what you want.",
+     "f": "You give everything, and they call it your nature."
     },
     {
-     "m": "Is your house a rest stop for people, with you the last to take from it?",
-     "f": "The house is a rest stop, and you take from it last."
+     "name": "",
+     "m": "Your house is a rest stop for people, and you take from it last.",
+     "f": "Your house is a rest stop for people, and you are last to take from it."
     },
     {
-     "m": "At work you take on the team's work after hours.",
-     "f": "At work the team's work arrives after hours, and nobody sees it."
+     "name": "",
+     "m": "You take on someone else's work after your time is gone.",
+     "f": "You take in the team's work, and nobody sees it."
     }
    ],
    "boosts": [
     {
-     "m": "Pick one day a week when the house is closed, and tell everyone who comes.",
-     "f": "Name one closed day in the week, and say it out loud to the people who come."
+     "m": "Pick one day a week when the house is closed, and tell people.",
+     "f": "Name one day a week when the house is closed, and say it out loud."
     },
     {
-     "m": "Tell one person today: I need something, and name it.",
-     "f": "Say the need out loud to one person, and give it a name."
+     "m": "Tell one person today: I need something. Then name it.",
+     "f": "Tell one person today that you need something, and name it."
     },
     {
-     "m": "Choose one thing of your own that is postponed, and do it today before anybody asks.",
-     "f": "Take one postponed thing of yours and finish it today, before the next request."
+     "m": "Do one thing of your own that you put off, before anyone asks.",
+     "f": "Finish one thing of your own that you put off, before anyone asks you for anything."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you gather what somebody left, and nobody asks who did it. Once a month, put one thing you gathered into the report, with the result.",
-     "f": "At work the leftovers end up with you, and the asking never comes. Once a month, write down one thing you gathered, and the result."
+     "m": "At work you pick up what someone left, and nobody asks who did it. Put one thing you picked up, with the result, in the report each month.",
+     "f": "At work the work someone left reaches your desk, and nobody asks who did it. Put one thing you picked up in the report each month."
     },
     "love": {
-     "m": "In a relationship you are the one doing everything, and you assume love needs no asking. Ask for one thing you want this week.",
-     "f": "In a relationship everything gets done by you, and the assumption is that love needs no request. Make one request this week."
+     "m": "With people close to you, you do everything, and think love needs no asking. Ask for one thing you want.",
+     "f": "In a close relationship you do everything, and you think love needs no asking. Ask for one thing you would like."
     },
     "pressure": {
-     "m": "When pressure rises you close down and finish alone, and people think you are fine. Walk for half an hour before opening the door to anyone.",
-     "f": "When pressure rises the door shuts and the work continues alone. Take half an hour outside before opening up."
+     "m": "When the pressure grows, you close and finish alone. Walk half an hour before you open the door.",
+     "f": "When the pressure grows, you go quiet and finish alone. Go out for half an hour before you open the door."
     }
    },
    "themes": [
@@ -1843,7 +1861,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -1868,7 +1886,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -1877,8 +1895,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -1888,7 +1906,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -1898,131 +1916,149 @@
     }
    ],
    "essence": {
-    "m": "People reach you mid-trouble and find the door open, and you are the last to take from it.",
-    "f": "The door opens and the food gets made, and nobody asks whether you wanted company."
+    "m": "People reach you in the middle of a problem, and the door is open.",
+    "f": "People reach you in the middle of a problem, and you open the door and cook."
    },
    "step": {
-    "m": "Write down one thing you need, and send it to one person today.",
-    "f": "Put one need in writing and send it to one person today."
+    "m": "Write one thing you need, and send it to one person today.",
+    "f": "Write down one thing you need, and send it today to one person."
    }
   }
  },
  "8": {
   "name": {
-   "m": "The Steady Quiet Current",
-   "f": "The Steady Quiet Current"
+   "m": "The One Who Reads the Current",
+   "f": "The One Who Sees Under the Words"
   },
   "bridge": {
-   "m": "You know what runs under the talking and you protect the wall before anyone crosses it. People see the calm and never see what you saw. The risk is that you keep seeing and keep quiet, and call it wisdom when it is a fear of being called wrong.",
-   "f": "You know what runs under the talking and you stand at the line before anyone crosses it. People read you as cold while you are seeing what they are not. The risk is that the silence outlasts the moment when the words would have worked."
+   "m": "You know what is happening under the words. You see what is done, not what is said. People see your calm, not what you see. The risk is seeing and staying quiet.",
+   "f": "You know what is happening under the words, and you stop at the line. People read you as cold, and you see what they do not. The risk is staying quiet until the time for words has gone."
   },
   "detail": {
    "image": {
-    "m": "Still water on the surface, and nothing still underneath.",
-    "f": "A curtain open a hand's width, and everything outside visible from inside."
+    "m": "Still water on the outside, and underneath it is not still.",
+    "f": "A curtain open a hand's width. Whoever is inside sees the whole street."
    },
    "traits": [
     {
-     "m": "You sit in a meeting and feel that something is not as described.",
-     "f": "A meeting begins and the something underneath reaches you before it is said."
+     "name": "",
+     "m": "You sit in a place and feel that something is not as they say.",
+     "f": "You walk into a place and feel that something is not as they say."
     },
     {
-     "m": "When the official story is all good news, you watch what gets done, and a week later you are proved right.",
-     "f": "Good news everywhere, and the thing being done shows itself a week later."
+     "name": "",
+     "m": "When the official talk is perfect, you watch what is done.",
+     "f": "When the talk is perfect, you look at what is done."
     },
     {
-     "m": "Who is preparing to cross the line? You know before they move.",
-     "f": "The one who will cross the line is known to you from a look."
+     "name": "",
+     "m": "A week later you turn out right, and nobody remembers you said it.",
+     "f": "A week later you turn out right, and they call it gloom."
     },
     {
-     "m": "The tension in a room reaches you before you know its source, and you go back over what you said.",
-     "f": "A room tightens and it lands in your body, and then you replay your own words."
+     "name": "",
+     "m": "The tension of a room reaches you, and you do not know from where.",
+     "f": "The tension of a place reaches you, and you go over your words."
     },
     {
-     "m": "You give inside the wall before the asking starts.",
-     "f": "Giving comes first, and the need is known before it is spoken."
+     "name": "",
+     "m": "You give to those inside before they say a word.",
+     "f": "You give to those inside before they ask for anything."
     },
     {
-     "m": "When somebody lies, you feel it before you know the detail.",
-     "f": "A lie is smelt early, before the reason is clear."
+     "name": "",
+     "m": "When someone lies, you feel it before the detail.",
+     "f": "When someone lies, you smell it before you know why."
     },
     {
-     "m": "Information you cannot use sits with you and gets heavy.",
-     "f": "What you cannot act on stays in your hands longer than it should."
+     "name": "",
+     "m": "Information you do not use stays with you and weighs you down.",
+     "f": "Information you cannot use stays with you."
     },
     {
-     "m": "You stay quiet about what you see and tell yourself the timing is wrong.",
-     "f": "The seeing happens, the saying does not, and the timing is always the excuse."
+     "name": "",
+     "m": "You stay quiet about what you see, and tell yourself it is not the time.",
+     "f": "You stay quiet, and tell yourself the time is not right."
     },
     {
-     "m": "What do you see? The answer is there before the numbers show it.",
-     "f": "The answer arrives early, and the numbers catch up later."
+     "name": "",
+     "m": "The answer reaches you before the numbers show.",
+     "f": "The answer reaches you early, and you wait for someone to ask."
     },
     {
-     "m": "You work by reading and analysis, and long meetings wear you out.",
-     "f": "Reading and analysis are your ground, and the long meetings drain it."
+     "name": "",
+     "m": "You work with reading and analysis, and long meetings tire you.",
+     "f": "You work by reading and analysis, and long meetings wear you out."
     },
     {
-     "m": "Has anyone worked out that you knew?",
-     "f": "Has anyone asked whether you already knew?"
+     "name": "",
+     "m": "You let someone say they saw it first.",
+     "f": "You see what is under the words, and you do not say."
     }
    ],
    "chals": [
     {
-     "m": "You want to say it and you want to stay quiet, so the moment passes.",
-     "f": "The saying and the silence pull against each other, and the moment goes."
+     "name": "",
+     "m": "You want to speak and to stay quiet, so the time passes.",
+     "f": "You want to say it and to stay quiet, so the time passes."
     },
     {
-     "m": "You see something you would rather not see, and carry it alone.",
-     "f": "Seeing what you would rather not, and holding it without help."
+     "name": "",
+     "m": "You see something you do not want to see, and carry it alone.",
+     "f": "You see something you would rather not see, and carry it alone."
     },
     {
-     "m": "When you see what is coming, you stay quiet, and later get blamed for not saying.",
-     "f": "The quiet lasts, and the blame for it arrives afterwards."
+     "name": "",
+     "m": "When you see what will happen, you stay quiet. Later you are blamed for not saying.",
+     "f": "When you see what will happen, you stay quiet, and then you answer for it."
     },
     {
-     "m": "Anger arrives late, and people do not understand it.",
-     "f": "Anger comes late and gets read as instability."
+     "name": "",
+     "m": "Your anger comes late, and people do not understand.",
+     "f": "Your anger comes late, and they call it moodiness."
     },
     {
-     "m": "You watch what is happening and do not say it, and the problem stays where it was.",
-     "f": "The watching happens without the telling, and the problem keeps its place."
+     "name": "",
+     "m": "You see what is happening and do not say, and people stay in the problem.",
+     "f": "You see what is happening, and you let people find it themselves."
     },
     {
-     "m": "Do you close the door on what you saw early? It looks like not wanting to interfere.",
-     "f": "The door closes on early knowledge, and it reads as distance."
+     "name": "",
+     "m": "You close your door, and it looks like you do not want to get involved.",
+     "f": "You close your door, and it looks like you do not want to step in."
     },
     {
-     "m": "At work you see the meeting before it starts, and nobody hears you.",
-     "f": "At work the shape of the meeting is clear to you first, and the hearing never comes."
+     "name": "",
+     "m": "You see the problem before it starts, and nobody hears you.",
+     "f": "You see the problem before it starts, and they call it worry."
     }
    ],
    "boosts": [
     {
-     "m": "This week, say one thing you saw early, on the day you saw it.",
-     "f": "Say one early thing on the day itself, not the week after."
+     "m": "Say one thing you saw early, on the same day.",
+     "f": "Tell one thing you saw early, on the same day."
     },
     {
-     "m": "When you sense somebody is about to cross a line, close the door with one sentence before they do.",
-     "f": "Put one sentence at the line before the crossing happens."
+     "m": "When you feel someone will cross your line, close the door with one word.",
+     "f": "When someone is about to cross your line, close the door with one word."
     },
     {
-     "m": "Pick one room where you always stay quiet, and say your view there once.",
-     "f": "Choose the room you always stay quiet in, and speak once in it."
+     "m": "Say your view once in a place where you always stay quiet.",
+     "f": "Give your view once in a place where you always keep quiet."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you read the paper before the meeting and see the problem in it. Once a month, put one thing you saw early into the report, with the result.",
-     "f": "At work the paper gets read before anyone else arrives, and the problem in it is yours to spot. Once a month, write down one early thing and what came of it."
+     "m": "At work you read the papers before you start, and you see the problem in them. Put one thing you saw early in the report each month.",
+     "f": "At work the papers reach you before you start, and you see the problem in them. Note one thing you saw early in the report each month."
     },
     "love": {
-     "m": "In a relationship you know something is off before it is said, and you stay quiet. Write down what you see and say it the same day.",
-     "f": "In a relationship the something is felt before it is spoken, and the quiet lasts. Say one sentence about it on the day."
+     "m": "With people close to you, you know something before it is said. Write what you see, and say it the same day.",
+     "f": "In a close relationship you know something before it is said. Put down what you see, and say it the same day."
     },
     "pressure": {
-     "m": "When pressure rises you close up and listen alone. Walk for half an hour before shutting the door.",
-     "f": "When pressure rises the door closes and the listening happens alone. Take half an hour outside before it shuts."
+     "m": "When the pressure grows, you close and listen alone. Walk half an hour before you close.",
+     "f": "When the pressure grows, you go quiet and listen alone. Go out for half an hour before you close."
     }
    },
    "themes": [
@@ -2041,7 +2077,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -2066,7 +2102,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -2075,8 +2111,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -2086,7 +2122,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -2096,12 +2132,12 @@
     }
    ],
    "essence": {
-    "m": "You know what runs under the talking, and the saying stays with you.",
-    "f": "You see what sits under the words, and the wall is guarded before anybody reaches it."
+    "m": "You know what is happening under the words, and you see what is done.",
+    "f": "You know what is happening under the words, and you stop at the line."
    },
    "step": {
-    "m": "Next time you sense something, say it to the person the same day, in one sentence.",
-    "f": "The next time something lands, give it one sentence, on the day."
+    "m": "Next time you feel something, say it the same day.",
+    "f": "Next time you feel something, write it down and say it the same day."
    }
   }
  },
