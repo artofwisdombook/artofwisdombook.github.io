@@ -847,6 +847,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         var bestPair = function (as, akind, bs, bkind, avoidSame) {
           var A = (akind === 'c' ? (as && as.chals) : (as && as.traits)) || [];
           var B = (bkind === 'c' ? (bs && bs.chals) : (bs && bs.traits)) || [];
+          if (!A.length || !B.length) return [A.length ? A[0] : '', B.length ? B[0] : ''];
           var bi = 0, bj = 0, bs2 = -1;
           for (var i = 0; i < A.length; i++) {
             for (var j = 0; j < B.length; j++) {
@@ -873,12 +874,18 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
           '<p>' + esc(PM && PM.detail && PM.detail.essence ? pick2(PM.detail.essence) : PP.essence) + '</p>' +
           block(pName, pickLine(youRel, 't', 0)) + '</div>';
         ui += '<div class="blk"><h3 class="sect">' + esc(u.pairTitle) + '</h3>' +
-          '<h4 class="sect2">' + esc(u.pairSupport) + '</h4>' +
-          (function () { var pr2 = bestPair(meRel, 't', youRel, 't', true); return block(youLabel, pr2[0]) + block(pName, pr2[1]); })() +
-          '<h4 class="sect2">' + esc(u.pairClash) + '</h4>' +
-          (function () { var pr2 = bestPair(meRel, 't', youRel, 'c', false); return block(youLabel, pr2[0]) + block(pName, pr2[1]); })() +
-          '<h4 class="sect2">' + esc(u.pairNeed) + '</h4>' +
-          (function () { var pr2 = bestPair(meRel, 'c', youRel, 'c', true); return block(youLabel, pr2[0]) + block(pName, pr2[1]); })() +
+          (function () {
+            var sec = function (title, pair2) {
+              var a = pair2[0], bb = pair2[1];
+              if (!a && !bb) return '';
+              return '<h4 class="sect2">' + esc(title) + '</h4>' +
+                (a ? block(youLabel, a) : '') + (bb ? block(pName, bb) : '');
+            };
+            var support = bestPair(meRel, 't', youRel, 't', true);
+            var clash = bestPair(meRel, 't', youRel, 'c', false);
+            var need = bestPair(meRel, 'c', youRel, 'c', true);
+            return sec(u.pairSupport, support) + sec(u.pairClash, clash) + sec(u.pairNeed, need);
+          })() +
           '</div>';
         var relKey = 'pair_' + (pr.rel || 'partner');
         ui += '<div class="blk"><h3 class="sect">' + esc(u.partnerMethod) + '</h3><p>' + esc(u[relKey] || u.pair_partner) + '</p></div>';
