@@ -991,12 +991,200 @@
  },
  "5": {
   "name": {
-   "m": "The Bold Clear Arbiter",
-   "f": "The Bold Clear Arbiter"
+   "f": "The One Who Stays in the Middle",
+   "m": "The One Who Hears Both Sides"
   },
   "bridge": {
-   "m": "You will name the unfairness in front of the person who benefited from it, and you will do it without heat, and the calm is what makes it land. That is a rare kind of courage. It is also why the person who benefited does not invite you back.",
-   "f": "You will name the unfairness in front of the person who benefited, without heat, and the calm is what makes it land. Rare courage, and the reason that person does not invite you back."
+   "f": "You listen without taking a side, and people respect that. What is not visible is that staying in the middle costs you time and nerves. The risk is that you stay in the middle until everybody else has moved on, and then you are on your own.",
+   "m": "You hear every side out before you judge, and people come to you when they need somebody to listen. What is not visible is that the neutrality is tiring, and the one standing in the middle has nobody listening to him. The risk is that you stand in the middle for years, call it fairness, and are afraid to choose."
+  },
+  "detail": {
+   "image": {
+    "f": "A small scale on the table, and a woman putting two words into it.",
+    "m": "A table with two chairs pulled up to it, and a man standing between them."
+   },
+   "traits": [
+    {
+     "f": "You separate what happened from what you would like to be true, and it is counted against you as coldness.",
+     "m": "You separate what happened from what you would like to be true, and it upsets the people who are close to you."
+    },
+    {
+     "f": "When somebody goes wrong in front of you, you say what made them do it, and people decide you are defending them.",
+     "m": "When somebody goes wrong in front of you, you name the reason behind it, and people decide you are taking their side."
+    },
+    {
+     "f": "You ask how it started before you hear the rest of it.",
+     "m": "You ask where it started before you hear the rest of it."
+    },
+    {
+     "f": "You judge by paper and by what happened, and a loud voice does not move you.",
+     "m": "You judge by paper and by the record, and enthusiasm does not enter the calculation."
+    },
+    {
+     "f": "You know how to stay silent at the moment everybody wants somebody to speak, and then you speak.",
+     "m": "You stay silent at the moment everybody is waiting for a word, and then you speak once."
+    },
+    {
+     "f": "You hear one side to the end, then the other, and then you say one sentence.",
+     "m": "You hear one side out fully and then the other fully, and then you talk."
+    },
+    {
+     "f": "Unfairness hurts you, and it is why you step into things that are not yours.",
+     "m": "Unfairness hurts you more than loss does, and it pulls you into things that are not yours."
+    },
+    {
+     "f": "You judge by what you saw yourself and refuse to judge by what you were told.",
+     "m": "You judge by what you saw with your own eyes and refuse to judge by talk."
+    },
+    {
+     "f": "You work by the written rule, and an old fair rule is the one you keep.",
+     "m": "You work by the written rule, and you like an old rule that was fair."
+    },
+    {
+     "f": "When somebody brings you something to settle, you listen and then give your opinion, and the opinion upsets somebody.",
+     "m": "When somebody asks your opinion, you listen and then give it, and the opinion upsets somebody."
+    },
+    {
+     "f": "Nobody thanks you for a fair call, and it does not stop you making one.",
+     "m": "Nobody thanks you for a fair call, and that does not stop you making one."
+    }
+   ],
+   "chals": [
+    {
+     "f": "You stay in the middle for years, call it fair, and it is the fear of somebody being upset with you.",
+     "m": "You stand in the middle for years and call it fair, when it is the fear of somebody being upset with you."
+    },
+    {
+     "f": "You say you are not biased while you are afraid of losing somebody.",
+     "m": "You call yourself neutral while what you are really afraid of is losing somebody."
+    },
+    {
+     "f": "When you see something unfair you keep quiet for the sake of the room, and afterwards you feel like a partner to it.",
+     "m": "When you see something unfair you keep quiet for the sake of the room, and afterwards you feel you were part of it."
+    },
+    {
+     "f": "Your anger lands on somebody who did nothing, and you apologize badly.",
+     "m": "Your anger comes out at whoever is nearest, and your apology comes late and short."
+    },
+    {
+     "f": "You give the person in front of you their full due, and then find that your own was the part that got lost.",
+     "m": "You give the other man his full due and forget your own, and then you are hurt on your own."
+    },
+    {
+     "f": "You shut your door on the people inside, and it looks like you took the other side.",
+     "m": "You close your door on the people inside, and it looks like you are standing with the other side."
+    },
+    {
+     "f": "You work in the middle of something that is not yours, and you pay for it in your own time.",
+     "m": "You work in the middle of something that is not yours, and you pay for it in your time."
+    }
+   ],
+   "boosts": [
+    {
+     "f": "Today, say which side you are on, once.",
+     "m": "Today, take one side in something you have heard both sides of."
+    },
+    {
+     "f": "Ask before you give an opinion, once.",
+     "m": "Ask somebody whether they want your opinion or want to talk."
+    },
+    {
+     "f": "Leave one thing that is not yours alone.",
+     "m": "Let one thing that is not yours carry on without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "f": "At work you are the one who brings people back together, and nobody gives you credit. Write in the message that the agreement came from you, once.",
+     "m": "At work you are the one who brings people back together, and the credit goes to whoever signed the paper. Say in the meeting that the agreement came from you, once."
+    },
+    "love": {
+     "f": "With the people close to you, keeping the peace means they do not know what you want. Say where you stand, in one sentence.",
+     "m": "With the people close to you, you keep the calm and say nothing, and they end up guessing where you stand. Tell them once, plainly."
+    },
+    "pressure": {
+     "f": "When the pressure rises you listen to everybody and forget yourself, and then you shut down. Say: I need to speak too.",
+     "m": "When the pressure rises you hear every side and forget yourself, and then you close down. Say: I have an opinion too, and I am going to say it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "f": "You hear everyone out and stay in the middle, and what you need is to say where you are.",
+    "m": "You hear both sides and stand in the middle, and what you need is to choose once and say what you chose."
+   },
+   "step": {
+    "f": "Today, ask somebody whether they want your opinion or just to talk.",
+    "m": "Today, say where you stand, once."
+   }
   }
  }
 }
