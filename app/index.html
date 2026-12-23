@@ -155,6 +155,8 @@ footer p{margin:0}
 .card h3.sect{margin:24px 0 6px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);opacity:.78;font-weight:700}
 html[lang^="ar"] .card h3.theme{font-size:21px;line-height:1.5}
 html[lang^="ar"] .card h3.sect{font-size:13.5px;letter-spacing:.02em;opacity:.85}
+.card h2,.card h3,.card p,.card li{overflow-wrap:anywhere;word-break:break-word;hyphens:auto}
+.card h2,.card h3.theme,.card h3.sect{overflow-wrap:anywhere}
 .card .blk{margin:0 0 6px}
 .card .blk p{margin:0}
 .card .blocks{margin-bottom:6px}
@@ -639,6 +641,37 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       loadReading().then(function () { render(); });
     });
     el('card').className = 'card show';
+    fitCard();
+  }
+
+
+  /* keep every line inside the card: wrap long tokens, then step the size down */
+  function cardOverflows(n, cr) {
+    var rg = document.createRange();
+    try { rg.selectNodeContents(n); } catch (e) { return false; }
+    var rects = rg.getClientRects();
+    for (var i = 0; i < rects.length; i++) {
+      if (rects[i].width && (rects[i].right > cr.right - 1 || rects[i].left < cr.left + 1)) return true;
+    }
+    return n.scrollWidth > n.clientWidth + 1;
+  }
+  function fitCard() {
+    var card = el('card');
+    if (!card || !card.offsetParent) return;
+    var cr = card.getBoundingClientRect();
+    if (!cr.width) return;
+    var nodes = card.querySelectorAll('h2, h3, p, li, .who, .name, .body');
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (!n.offsetParent || !n.textContent.trim()) continue;
+      n.style.fontSize = '';
+      var fs = parseFloat(window.getComputedStyle(n).fontSize) || 16;
+      var guard = 0;
+      while (fs > 11 && cardOverflows(n, cr) && guard++ < 44) {
+        fs -= 0.5;
+        n.style.fontSize = fs + 'px';
+      }
+    }
   }
 
   function render() {
@@ -940,6 +973,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     c.classList.remove('in');
     void c.offsetWidth;
     c.classList.add('in');
+    fitCard();
     el('progBar').style.width = (((state.step + 1) / state.steps.length) * 100) + '%';
     paintSlot();
 
@@ -1208,6 +1242,22 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     return y;
   }
 
+  function fitLine(ctx, text, x, y, maxW, size, weight, color, lh) {
+    var fs = size;
+    ctx.fillStyle = color;
+    while (fs > 16) {
+      ctx.font = weight + ' ' + fs + 'px Georgia, serif';
+      if (ctx.measureText(TXT(text)).width <= maxW) break;
+      fs -= 2;
+    }
+    ctx.font = weight + ' ' + fs + 'px Georgia, serif';
+    if (ctx.measureText(TXT(text)).width <= maxW) {
+      ctx.fillText(TXT(text), x, y);
+      return y;
+    }
+    return wrapText(ctx, text, x, y, maxW, lh || (fs + 12));
+  }
+
   function drawCard() {
     var cv = el('shareCanvas');
     if (!cv || !cv.getContext) return;
@@ -1255,14 +1305,11 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var step = Math.min(95, Math.max(50, Math.floor((H - 260 - by) / Math.max(1, lines.length))));
     ctx.font = '400 33px Georgia, serif';
     lines.forEach(function (t2) {
-      ctx.fillStyle = '#e8be64';
-      ctx.font = '600 33px Georgia, serif';
-      ctx.fillText(t2, W / 2, by);
-      by += step;
+      if (by > H - 250) return;
+      var y2 = fitLine(ctx, t2, W / 2, by, W - 210, 33, '600', '#e8be64', 44);
+      by = Math.max(by + step, y2 + step);
     });
-    ctx.fillStyle = '#e8be64';
-    ctx.font = '600 40px Georgia, serif';
-    ctx.fillText(TXT(state.name), W / 2, H - 175);
+    fitLine(ctx, state.name, W / 2, H - 175, W - 220, 40, '600', '#e8be64', 46);
     ctx.fillStyle = '#8892b8';
     ctx.font = '400 26px Georgia, serif';
     ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 100);
