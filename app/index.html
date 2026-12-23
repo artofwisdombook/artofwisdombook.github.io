@@ -762,8 +762,8 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     } else if (kind === 'traits') {
       var DT = MRG && MRG.detail;
       if (DT && DT.traits) {
-        html = card(u.goodAt, '', themed(DT.traits, DT.themes));
-      } else { html = card(u.goodAt, '', '<p class="note">' + esc(u.notInLang) + '</p>'); }
+        html = card(u.strengthsLabel || u.goodAt, '', themed(DT.traits, DT.themes));
+      } else { html = card(u.strengthsLabel || u.goodAt, '', '<p class="note">' + esc(u.notInLang) + '</p>'); }
 
     } else if (kind === 'chals') {
       var DC = MRG && MRG.detail;
