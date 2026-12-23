@@ -561,7 +561,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var pick = function (it) { return it[state.gender === 'female' ? 'f' : 'm'] || it.m || it; };
     var item = function (it) {
       var lines = pick(it);
-      return '<h3 class="sect">' + esc(it.name) + '</h3><div class="body">' +
+      return (it.name ? '<h3 class="sect">' + esc(it.name) + '</h3>' : '') + '<div class="body">' +
         (Array.isArray(lines) ? lines : [lines]).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') + '</div>';
     };
     var themed = function (list, groups, fallback) {
