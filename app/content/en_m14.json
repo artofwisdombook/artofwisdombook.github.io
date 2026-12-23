@@ -1,120 +1,138 @@
 {
  "0": {
   "name": {
-   "m": "The Quiet Steady Builder",
-   "f": "The Quiet Steady Builder"
+   "m": "The Steady Builder",
+   "f": "The Quiet Builder"
   },
   "bridge": {
-   "m": "You build on your own and then protect what you built. Your limit is not talk, it is a place you actually stop, and inside that limit you are generous to the furthest edge. People see the wall and not the person who laid it, and you have got used to that. The risk is sitting at the same limit for years to be safe, and finding out later that what you were protecting needed one more step.",
-   "f": "You build quietly and hold the line where you put it, and the generosity inside that line is real. What people see is the wall, and what they miss is that the wall was never the point. The trouble is that the same caution which keeps the work standing can keep it standing exactly where it is."
+   "m": "You build alone, and you open the door to few. People see the wall, not who built it. The risk is staying at the same limit for years.",
+   "f": "You build something that lasts, and you guard it from people. You open the door to one or two, and give them a lot. The risk is calling the limit wisdom."
   },
   "detail": {
    "image": {
-    "m": "A brick wall built by one pair of hands, and the door left wide open.",
-    "f": "A wall that went up one brick at a time, and a gate in it that opens both ways."
+    "m": "A brick wall built by one hand, and a door left open.",
+    "f": "A high wall and an open door, and the key in her pocket."
    },
    "traits": [
     {
-     "m": "You finish the step in front of you today and postpone the one after it.",
-     "f": "You finish what is in front of you and postpone the bigger plan until it forces itself on you."
+     "name": "",
+     "m": "You build the base nobody sees.",
+     "f": "You build something that lasts, and your name stays off it."
     },
     {
-     "m": "When you meet something large, you break it into small steps and start on the first.",
-     "f": "A large thing gets broken into small steps, and you start with the one you like best."
+     "name": "",
+     "m": "You finish the step in front of you, and delay the rest.",
+     "f": "You finish what is in front of you, and delay the big plan."
     },
     {
-     "m": "Who pays for the expansion in a few years? That question arrives before the enthusiasm does.",
-     "f": "Who asked what you wanted? People take from you and assume you were willing."
+     "name": "",
+     "m": "When a thing grows, you split it into small steps.",
+     "f": "You split the big thing into small steps."
     },
     {
-     "m": "You work to the standard you set, not the one people talk about, and it slows the work and keeps it alive.",
-     "f": "You work to a standard you set yourself, and you redo what does not meet it while nobody else sees the difference."
+     "name": "",
+     "m": "You work to your own standard, and slow is fine.",
+     "f": "You redo work that does not please you, and nobody sees the difference."
     },
     {
-     "m": "There is generosity in you to the furthest edge, and at the limit you stop.",
-     "f": "The generosity goes a long way, and at the limit you are standing still."
+     "name": "",
+     "m": "You choose what lasts, not what shines for a year.",
+     "f": "You mark what is yours, and you write it down."
     },
     {
-     "m": "You give quietly and are surprised that nobody saw.",
-     "f": "You give without announcing it and are upset about it in private."
+     "name": "",
+     "m": "You buy the good thing once, and keep it.",
+     "f": "You wait for the good thing, and buy it once."
     },
     {
-     "m": "Do you not need anybody? That is what people assume, and you do need them and do not ask.",
-     "f": "You mark what is yours precisely and write it down, and it gets read as a love of locks."
+     "name": "",
+     "m": "You open the door to few, and give them a lot.",
+     "f": "You give to the few inside, and count nothing you gave."
     },
     {
-     "m": "At work you protect your people from the outside and hold them to a high standard inside.",
-     "f": "At work you are exact about the details inside the team and you shield it from the outside."
+     "name": "",
+     "m": "At the limit you stop, and say no without a reason.",
+     "f": "You give without announcing, and grieve in private."
     },
     {
-     "m": "You choose the work that lasts, and the thing that shines for a year does not attract you.",
-     "f": "You choose one long project over five that shine quickly."
+     "name": "",
+     "m": "You work in quiet, and crowds take from you.",
+     "f": "You check the details inside, and guard yourself outside."
     },
     {
-     "m": "You buy the good one once, and you count the difference as an investment.",
-     "f": "The good thing is worth waiting for, and you buy it once."
+     "name": "",
+     "m": "You let the work speak instead of you.",
+     "f": "You let the work speak, and someone else takes the credit."
     },
     {
-     "m": "You let the work speak for you, always.",
-     "f": "You let the work speak, and the credit goes to somebody else."
+     "name": "",
+     "m": "You protect what is inside, even when it costs you.",
+     "f": "You choose the long project over the one that shows fast."
     }
    ],
    "chals": [
     {
-     "m": "You want to expand and you want to keep, so you sit at the same limit for years.",
-     "f": "You want to grow and you want to keep everything, so you stay in a small place for years."
+     "name": "",
+     "m": "You want to expand and to keep, so you stand still for years.",
+     "f": "You want to grow and to keep, so you stay in a small place."
     },
     {
-     "m": "You say you are content and stay quiet about something that wants more.",
-     "f": "You say you are satisfied, and something in you wants more than this."
+     "name": "",
+     "m": "You say you are fine, and stay quiet about wanting more.",
+     "f": "You say you are content, and something in you wants more."
     },
     {
-     "m": "When somebody gets it wrong you say nothing for the sake of peace, and months later it comes out over something small.",
-     "f": "When somebody is upset with you, you say nothing, and a week later it comes out over something trivial."
+     "name": "",
+     "m": "When someone wrongs you, you wait months, then burst over something small.",
+     "f": "When someone upsets you, you go quiet, then burst a week later."
     },
     {
-     "m": "Your anger arrives late, so it lands on the nearest person.",
-     "f": "Your anger arrives late, and it lands on whoever is closest."
+     "name": "",
+     "m": "Your anger comes late, and lands on the nearest person.",
+     "f": "Your anger comes after the moment, and nobody knows why."
     },
     {
-     "m": "You give a lot and then hold somebody to an account they did not know existed.",
-     "f": "You give a lot and keep the account in your head, and nobody around you knows it is running."
+     "name": "",
+     "m": "You give a lot, then charge someone who never saw a bill.",
+     "f": "You give a lot, and count it in private, and nobody knows."
     },
     {
-     "m": "You are afraid to let somebody inside, so you meet them from the outside, and they stop trying.",
-     "f": "You are afraid to open the door, so you meet people at it and never past it."
+     "name": "",
+     "m": "You meet people from a distance, and they stop trying.",
+     "f": "You meet people from a distance, then grieve that nobody came close."
     },
     {
-     "m": "At work you take on somebody else's job so it finishes on time.",
-     "f": "At work you take somebody else's work and stay in the same place yourself."
+     "name": "",
+     "m": "You carry someone else's work, and your own falls behind.",
+     "f": "You carry someone else's work, and stay where you are."
     }
    ],
    "boosts": [
     {
-     "m": "Today, take one step past your usual limit and say nothing about it.",
-     "f": "Before the next no, ask what the limit is protecting now."
+     "m": "Today, tell the person who decides one thing you did, with a number.",
+     "f": "Today, say what you did, with a number, to the person who decides."
     },
     {
-     "m": "Say one thing you want out loud, to the person who could give it.",
-     "f": "Tell one person what you gave, once, without apologising for mentioning it."
+     "m": "Write your limit in one line.",
+     "f": "Put your limit in one written line."
     },
     {
-     "m": "Open the door to one person today and let them see the inside.",
-     "f": "Let one person help you with something small."
+     "m": "Today, widen one small thing you were afraid to widen.",
+     "f": "Today, open one small thing you kept closed."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one whose work is still standing five years later, and the person who talked got the title. Put the finished thing in front of whoever decides, once, with your name on it.",
-     "f": "You build what lasts and the credit goes to whoever announced it. Show the work to the person who decides, before it is finished."
+     "m": "At work you build the base, and the work moves on without your name. Say what you did, with a number, once a month.",
+     "f": "At work you build the base, and people lean on you while your name stays out. Put what you did in the report, with numbers, once a month."
     },
     "love": {
-     "m": "You give steadily and keep the account in your head, and the other person never learns the balance. Say the sentence: this is what I need back.",
-     "f": "You give a great deal and then go quiet about what is missing, and the quiet is read as distance. Say what you need, once, in plain words."
+     "m": "With people close to you, you give and think words are not needed. Ask once a week what they want.",
+     "f": "With people close to you, you give and wait for them to understand. Ask what they want, and say what you want."
     },
     "pressure": {
-     "m": "Under pressure you say nothing to keep the peace, and the peace costs you the evening. Say it while it is small, before it becomes the thing you explode about.",
-     "f": "Under pressure you keep it in for the sake of the room, and the room is fine and you are not. Say one sentence about it before the week ends."
+     "m": "When the pressure grows, you close on yourself. Walk for half an hour alone before you close on everyone.",
+     "f": "When the pressure grows, you shut the door on yourself. Go out for half an hour before you close on everyone."
     }
    },
    "themes": [
@@ -133,7 +151,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -158,7 +176,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -167,8 +185,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -178,7 +196,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -188,131 +206,149 @@
     }
    ],
    "essence": {
-    "m": "You build alone, hold the limit and keep the door open, and the same caution that makes the work stand is what keeps you at the same wall.",
-    "f": "You build steadily and give quietly, and what you need is to take one step past the limit you set years ago."
+    "m": "You build the base nobody sees. You need someone to see it with you.",
+    "f": "You build something that lasts. You need someone to ask what you want."
    },
    "step": {
-    "m": "Today, take one step past the limit you usually stop at.",
-    "f": "Before the next yes, ask what you want from it."
+    "m": "Today, let someone you protect act alone.",
+    "f": "Today, let the person you protect choose for themselves."
    }
   }
  },
  "1": {
   "name": {
-   "m": "The Quiet Steady Investor",
-   "f": "The Quiet Steady Investor"
+   "m": "The Patient Investor",
+   "f": "The Careful Investor"
   },
   "bridge": {
-   "m": "You wait for the right price and you keep what is in your hand, and your fence is organisation rather than fear. People see the limit and not what is inside it, and you are used to that. The risk is waiting for years while the right price goes past and you are still comparing.",
-   "f": "You know what a thing costs before anybody quotes you, and you keep what you have until the numbers work. The patience is a skill and it has a cost, because the years spent comparing do not come back either."
+   "m": "You wait for the right price, and keep what is in your hand. The wall you build is order, not fear. People see the limit, not what is inside. The risk is waiting years while the chance passes.",
+   "f": "You wait for the right price, and hold what you have. You open the door to people you know, and give them a lot. People read you as closed, and you are guarding. The risk is calling the waiting wisdom."
   },
   "detail": {
    "image": {
-    "m": "One walled plot of land, being built on year after year.",
-    "f": "A fenced plot with a foundation poured and the second year's work waiting."
+    "m": "One fenced piece of land, and something built on it year by year.",
+    "f": "A piece of land with a wall around it, and one well everyone drinks from."
    },
    "traits": [
     {
-     "m": "You work out what a thing costs before you buy it, including what it costs to keep.",
-     "f": "You know what a thing costs before the price is mentioned, and what it will cost you in five years."
+     "name": "",
+     "m": "You count the price before you buy.",
+     "f": "You know the price before anyone says it."
     },
     {
-     "m": "When something needs standing over every day, you get bored of it and leave it for what grows by itself.",
-     "f": "When something needs standing over every day you lose interest and let it go quickly."
+     "name": "",
+     "m": "You count the upkeep too, not only the price.",
+     "f": "You know what a thing will cost you years from now."
     },
     {
-     "m": "Is your fence around the land or around people? You have had the answer for years: around the land.",
-     "f": "Is the waiting wisdom or fear? The question arrives late, and you answer it honestly."
+     "name": "",
+     "m": "Anything that needs watching every day tires you.",
+     "f": "Anything that needs you every day wears you out."
     },
     {
-     "m": "Hurry bothers you, and you smell it on people before it shows in their money.",
-     "f": "Hurry bothers you, and you can smell it on somebody before it reaches their account."
+     "name": "",
+     "m": "You let what grows by itself grow.",
+     "f": "You drop it fast, and look for what grows by itself."
     },
     {
-     "m": "There is generosity in you, and it reaches the people inside the fence.",
-     "f": "The generosity reaches the people inside the fence, and it stops there."
+     "name": "",
+     "m": "Your wall is around the land, not around people.",
+     "f": "Your generosity reaches only those inside the wall."
     },
     {
-     "m": "You remember what you gave and what you took, and you do the arithmetic in private.",
-     "f": "You remember what you gave and what you were given, and you say nothing about the balance."
+     "name": "",
+     "m": "Hurry irritates you, and you smell it on people.",
+     "f": "You remember what you gave and took, and stay quiet."
     },
     {
-     "m": "Before any request you ask what it will take from you, and people read that as unhelpful.",
-     "f": "Before any request you ask what happens if you say no, and then you say no quietly."
+     "name": "",
+     "m": "Your generosity reaches only those inside the wall.",
+     "f": "Before you say no, you work out what will happen."
     },
     {
-     "m": "At work you build assets that outlast you.",
-     "f": "At work you build things that keep working after you have gone."
+     "name": "",
+     "m": "You remember what you gave and took, and stay quiet.",
+     "f": "You say no quietly, and let someone be upset."
     },
     {
-     "m": "You prefer one good thing, and the difference shows in years and nobody thanks you for it.",
-     "f": "You prefer one good thing and put up with the repeated question: why not more?"
+     "name": "",
+     "m": "Before any request, you work out what it will take.",
+     "f": "At work you build assets, and work that runs without you stays."
     },
     {
-     "m": "You buy the good one once and count the difference as an investment rather than a cost.",
-     "f": "The good one gets bought once, and you explain to the people around you why."
+     "name": "",
+     "m": "You buy the good thing once, and count it an investment.",
+     "f": "You keep one good thing, and nobody thanks you for the difference."
     },
     {
-     "m": "You let the work speak and stay quiet about your share.",
-     "f": "You let the work speak, the credit goes elsewhere, and you are upset about it privately."
+     "name": "",
+     "m": "You let the work speak for you.",
+     "f": "You count what is in your hand, and not what you give."
     }
    ],
    "chals": [
     {
-     "m": "You want to grow and you want to keep, so you stay on the same ground for years.",
-     "f": "You want to grow and you want to hold on, so you stay in the same place."
+     "name": "",
+     "m": "You want to grow and to keep, so you stand on the same land.",
+     "f": "You want to grow and to keep, so you stay in the same place."
     },
     {
-     "m": "You call holding on loyalty, and years later you are paying for something that finished.",
-     "f": "Holding on gets called loyalty, and part of what you are holding finished long ago and you are still paying for it."
+     "name": "",
+     "m": "You call holding on loyalty, and pay for it years later.",
+     "f": "You call holding on loyalty, and what you hold is finished."
     },
     {
-     "m": "When somebody upsets you, you say nothing, and a year later it comes out over something small.",
-     "f": "When somebody asks you for something you think about it, and two days later the answer is no."
+     "name": "",
+     "m": "When someone upsets you, you go quiet, then talk a year later about something else.",
+     "f": "When someone asks you for something, you think, and say no two days later."
     },
     {
-     "m": "Your anger comes out after you have counted the numbers twice.",
-     "f": "Your anger comes out after you have counted the figures twice."
+     "name": "",
+     "m": "Your anger comes after you count the numbers twice.",
+     "f": "Your anger comes after you count the numbers twice."
     },
     {
-     "m": "You give without announcing it and then hold somebody to an account they never saw.",
-     "f": "You give quietly and keep the account in private, and the people around you cannot see it."
+     "name": "",
+     "m": "You give without announcing, then charge someone who did not know.",
+     "f": "You give without announcing, and count in private."
     },
     {
-     "m": "You close the door often. The people inside read it as rejection and you call it protection.",
-     "f": "You wait for the opportunity to pass, and afterwards you say the timing was wrong."
+     "name": "",
+     "m": "You close the door and call it protection, and those inside read it as refusal.",
+     "f": "You wait for the chance to pass, then say the time was wrong."
     },
     {
-     "m": "At work you take on somebody else's job and nobody sees it at the end of the year.",
-     "f": "At work you take the work of whoever left, and nobody counts it in your review."
+     "name": "",
+     "m": "You carry someone else's work, and nobody counts it.",
+     "f": "You carry the work of someone who left, and nobody counts it."
     }
    ],
    "boosts": [
     {
-     "m": "Today, spend on one thing you have been comparing for a year.",
-     "f": "Before the next comparison, decide the price you would actually pay and pay it."
+     "m": "Count the price of one thing you keep out of habit, then decide.",
+     "f": "Count what one habit costs you, then decide."
     },
     {
-     "m": "Say your number out loud once, without softening it.",
-     "f": "Name what you are owed, once, to the person who owes it."
+     "m": "Set a price and a date for the thing you are waiting for.",
+     "f": "Name a price and a date for what you are waiting for."
     },
     {
-     "m": "Give one thing away today without keeping the account.",
-     "f": "Do one thing that will not pay you back."
+     "m": "Give something small to someone outside the wall, with no count.",
+     "f": "Give something small to someone outside the wall, with no count."
     }
    ],
    "life": {
     "work": {
-     "m": "You build things that keep working after you leave, and the file does not show it. Put the asset on the record once, with the number attached.",
-     "f": "You build what outlasts you and the credit goes to whoever presented it. Put your name on the asset, once, in writing."
+     "m": "At work you build something that runs without you, and it grows with your name off it. Send two things you did, with numbers, every three months.",
+     "f": "At work you build assets, and people lean on you while you are out of the count. Put two things you did, with numbers, every three months."
     },
     "love": {
-     "m": "You hold the account in your head and your partner cannot see it, so your generosity arrives with a debt attached. Say the balance out loud, once.",
-     "f": "You wait for the right moment to say the thing and the moment keeps moving. Say it now, without the arithmetic."
+     "m": "With people close to you, you keep the promise and the details, and think that is enough. Ask what they expect from you.",
+     "f": "With people close to you, you keep everything, and wait for them to notice. Ask what they expect, and say what you want."
     },
     "pressure": {
-     "m": "Under pressure you compare and delay, and the delay looks like refusal. Say the number you are waiting for.",
-     "f": "Under pressure you go quiet and count, and the counting looks like coldness. Say what you are working out."
+     "m": "When the pressure grows, you count the numbers alone twice. Walk for half an hour before you count again.",
+     "f": "When the pressure grows, you count the numbers alone. Go out for half an hour before you count again."
     }
    },
    "themes": [
@@ -331,7 +367,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -356,7 +392,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -365,8 +401,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -376,7 +412,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -386,12 +422,12 @@
     }
    ],
    "essence": {
-    "m": "You wait for the right price and keep what is yours, and the same patience that protects the money is what spends the years.",
-    "f": "You know the cost of everything before you commit, and what you need is to spend something on the year you are in."
+    "m": "You wait for the right price, and keep what is in your hand.",
+    "f": "You wait for the right price, and open the wall to those you know."
    },
    "step": {
-    "m": "Today, decide one thing at the price you would actually pay.",
-    "f": "Before the next wait, name the number that would make it a yes."
+    "m": "Before you pay for anything this month, write its price in five years.",
+    "f": "Before you pay for anything this month, write what it costs in five years."
    }
   }
  },
