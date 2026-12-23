@@ -793,12 +793,200 @@
  },
  "4": {
   "name": {
-   "m": "The Bold Clear Scout",
-   "f": "The Bold Clear Scout"
+   "f": "The One Who Feels the Room First",
+   "m": "The One Who Knows Before the Door Opens"
   },
   "bridge": {
-   "m": "You will say the thing you have heard, plainly, in the room where it matters, and you will take the consequences. That takes nerve. What it costs is the trust of whoever told you, and you have paid that price more than once and considered it worth it.",
-   "f": "You will say what you have heard, plainly, in the room where it matters, and take the consequences. That takes nerve. What it costs is the trust of whoever told you, and you have paid that price more than once and thought it worth it."
+   "f": "You walk into a place and sense who is upset and who is putting it on, and people like sitting with you. What is not visible is that you carry the worry of the people around you home with you. The risk is that you stay quiet and people take your silence for agreement.",
+   "m": "You walk into a place and feel that something is off before anybody says it, and it serves you at work and at home. What is not visible is that you carry what you felt on your own and count it as your responsibility. The risk is that you keep sensing and saying nothing and call that manners, when it is the fear that somebody will tell you that you are imagining it."
+  },
+  "detail": {
+   "image": {
+    "f": "A room with people talking, and a woman standing outside it listening to the tone.",
+    "m": "A hand on a door handle, and a face changing before the door opens."
+   },
+   "traits": [
+    {
+     "f": "You know something is wrong before anybody speaks, and you stay quiet while people decide you were not paying attention.",
+     "m": "You know something is wrong before anybody speaks, and you stay quiet until you are sure."
+    },
+    {
+     "f": "When somebody is upset you know before it reaches their face, and you give them room.",
+     "m": "When somebody is upset you know before it shows on their face, and you leave them alone."
+    },
+    {
+     "f": "What is not said reaches you more clearly than what is said, and you act on it.",
+     "m": "What was never said reaches you more clearly than what was said."
+    },
+    {
+     "f": "You know who is going to cross a line before they do, and you stay where you are until it happens.",
+     "m": "You know who is going to cross a line before they cross it, and you stay where you are."
+    },
+    {
+     "f": "You give the people at home what they need before they ask, and you know what it is before they say it.",
+     "m": "You give the people in the house what they need before they ask, and it makes them feel you read their mind."
+    },
+    {
+     "f": "You smell a lie before you know its details, and you say your opinion at the wrong moment.",
+     "m": "You smell a lie before you know what it is about, and you move away from people without explaining."
+    },
+    {
+     "f": "You carry the worry of the people around you home, and nobody asks what you are carrying.",
+     "m": "The worry of the people around you comes home with you, and nobody asks what you are carrying."
+    },
+    {
+     "f": "At work you smell the loss before it shows in the numbers, and you fix it quietly.",
+     "m": "At work you smell the loss before it shows in the numbers, and you repair it quietly."
+    },
+    {
+     "f": "You work from what you know, and you say half of it and keep the rest.",
+     "m": "You work from the information you have, and you keep part of it for yourself."
+    },
+    {
+     "f": "When somebody talks to you, you hear the tone before the words, and you answer the tone, not the question.",
+     "m": "When somebody talks to you, you hear the tone before the words."
+    },
+    {
+     "f": "You see what people are hiding, and nobody knows you saw it.",
+     "m": "You notice what people keep hidden, and you never let on that you noticed."
+    }
+   ],
+   "chals": [
+    {
+     "f": "You say you are not sure, then act as if you were, and people are left confused.",
+     "m": "You say you are not certain, then act as if you were, and people cannot follow you."
+    },
+    {
+     "f": "You take on somebody's worry they never handed you, and then you are hurt that they never asked.",
+     "m": "You carry somebody's worry they never asked you to, and then you are hurt that they never asked about yours."
+    },
+    {
+     "f": "You stay quiet about what you felt, and it comes out at the wrong time.",
+     "m": "You say nothing about what you felt, and it turns up at the wrong time."
+    },
+    {
+     "f": "Your anger comes out at home, and the person who caused it is somewhere else feeling nothing.",
+     "m": "Your anger lands on the person closest to you, and the one who caused it leaves the room comfortable."
+    },
+    {
+     "f": "You read people's intentions and act on the reading, then find out you had it wrong.",
+     "m": "You read people's intentions and act on the reading, then discover you were wrong."
+    },
+    {
+     "f": "You shut the door before anybody crosses it, and people read it as rejection.",
+     "m": "You close the door before anybody crosses it, and people take it as rejection."
+    },
+    {
+     "f": "You see the loss early and nobody listens, and then you stop saying anything at all.",
+     "m": "You see the loss early, nobody listens, and then you go completely quiet."
+    }
+   ],
+   "boosts": [
+    {
+     "f": "Today, say what you felt once, and then leave it.",
+     "m": "Today, say what you felt once, without explaining it."
+    },
+    {
+     "f": "Ask one clear question instead of reading the intention, once.",
+     "m": "Ask one clear question instead of reading the intention."
+    },
+    {
+     "f": "Leave somebody's worry with them on your way home.",
+     "m": "Leave somebody's worry with them and go home without it."
+    }
+   ],
+   "life": {
+    "work": {
+     "f": "At work you see the loss before the numbers do, and nobody gives you credit for it. Write down what you saw and let the paper speak.",
+     "m": "At work you are the one who feels the project heading into a wall, and you repair it without telling anyone. Say what you saw in an email, with a date on it, before it happens."
+    },
+    "love": {
+     "f": "In a relationship you feel everything and stay quiet, and the other person is caught out. Say what you felt in one sentence.",
+     "m": "In a relationship you feel that the other person is not comfortable and stay quiet, while they wait for you to ask. Ask one clear question instead of reading it."
+    },
+    "pressure": {
+     "f": "When the pressure rises you leave the room and come back carrying everything. Say: I need an hour to myself, and I will call you.",
+     "m": "When the pressure rises you go quiet and carry everybody's worry, and then you close down. Say one sentence: I cannot carry more than this."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "f": "You read people before they speak, and what you need is to ask instead of assuming.",
+    "m": "You feel it before it happens and carry it alone, and what you need is to say what you felt instead of acting on it."
+   },
+   "step": {
+    "f": "Today, say one sentence about what you felt.",
+    "m": "Today, ask one clear question instead of reading somebody's intention."
+   }
   }
  },
  "5": {
