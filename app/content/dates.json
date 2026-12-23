@@ -406,7 +406,7 @@
    },
    "bridge": {
     "m": "بتعرف الحاجة قبل الأوضة، وبتشوف تفاصيل صغيرة محدش واخد باله منها، وده بيخلي ناس تتحفظ منك. اللي مش باين إنك بتشوف حاجات مش عايز تشوفها وبتشيلها لوحدك. الخطر إنك تسكت على اللي شفته لحد ما يحصل، وساعتها يتحسب عليك إنك كنت عارف.",
-    "f": "بتعرفي الحاجة قبل الأوضة، وبتشوفي تفاصيل صغيرة محدش واخد باله منها، وده بيرعب ناس كتير. اللي مش باين إنك بتشوفي حاجات مش عايزة تشوفيها وبتشليها لوحدك. الخطر إنك تسكتي على اللي شوفتيه لحد ما يحصل، وساعتها يتحسب عليكي إنك كنت عارفة."
+    "f": "بتعرفي الحاجة قبل الأوضة. بتشوفي تفاصيل صغيرة محدش واخد باله منها. ده بيرعب ناس. اللي مش باين إنك بتشلي اللي شوفتيه لوحدك. الخطر إنك تسكتي لحد ما يحصل."
    },
    "detail": {
     "image": {
@@ -416,87 +416,87 @@
     "traits": [
      {
       "m": "بتدخل مكان فبتلمح الحاجة الغلط في أول دقيقة، وبعدين تقعد تفكر فيها أسبوعين.",
-      "f": "بتدخلي مكان فتحسي إن في حاجة، وبتفضل الحكاية في دماغك أسبوعين، وبعدين تلاقي إحساسك كان صح وانتي ساكتة."
+      "f": "بتدخلي مكان فتحسي إن في حاجة غلط."
      },
      {
       "m": "بتقرا الوش قبل الكلام، فبتعرف اللي جاي قبل ما حد يقوله، وده بيخليك تجهز رد قبل ما تسمع.",
-      "f": "بتقراي الوش والحركة أسرع من الكلام، فبتعملي حسابك من الأول، وبيبان إنك بتتوقعي الأسوأ."
+      "f": "بتقراي الوش أسرع من الكلام."
      },
      {
       "m": "الكلام اللي حد سكت عنه بيوصلك أوضح من اللي قاله، فبتسأل عليه في وقت مش وقته.",
-      "f": "الكلام اللي حد مش قايله بيوصلك بصوت أعلى من اللي قاله، وبتسألي عليه، فبيتهرب وانتي بتفهمي أكتر."
+      "f": "اللي مش متقال بيوصلك أوضح من اللي اتقال."
      },
      {
       "m": "بتعرف مين مش مرتاح في المجلس من قعدته، ومحدش بيصدقك لما تقول.",
-      "f": "بتعرفي مين مش مرتاح في المجلس قبل ما يتكلم."
+      "f": "بتعرفي مين مش مرتاح قبل ما يتكلم."
      },
      {
       "m": "بتفضل سؤال واحد صريح على أسبوع تخمين، وبعد ما تسأله بتستغرب إن حد زعل.",
-      "f": "بتفضلي تسألي سؤال واحد صريح على ما تفضلي تخمني أسبوع."
+      "f": "بتفضلي سؤال صريح على أسبوع تخمين."
      },
      {
       "m": "بتشوف النمط في تصرفات حد بعد سنتين، وبتقوله في وشه في وقت الناس بتضحك.",
-      "f": "بتشوفي النمط في تصرفات حد بعد سنين، وبتقوليه في وقت ممكن حد يزعل منه."
+      "f": "بتشوفي النمط بعد سنين، وبتقوليه في وقت غلط."
      },
      {
       "m": "بتفتكر اللي اتقال بلفظه، وبتستغرب إن اللي قاله نسي.",
-      "f": "بتفتكري اللي اتقال بلفظه، وبتستغربي إن حد نسي."
+      "f": "بتفتكري اللي اتقال بلفظه."
      },
      {
       "m": "بتخاف على الناس قبل ما يحسوا بالخطر، وده بيتحسب عليك تدخل في اللي مش شغلك.",
-      "f": "بتخافي على الناس قبل ما يحسوا بالخطر، وده بيتحسب عليكي تدخل."
+      "f": "بتخافي على الناس قبل ما يحسوا بالخطر."
      },
      {
       "m": "بتشتغل على التفصيلة اللي حد عدّاها، فبتحل المشكلة قبل ما حد يشوفها.",
-      "f": "بتشتغلي بالتفصيلة اللي حد عدّاها، وبتحل مشكلة قبل ما تظهر."
+      "f": "بتشتغلي على التفصيلة اللي حد عدّاها."
      },
      {
       "m": "بتقرا النبرة قبل الكلمة، وبترد على النبرة مش على السؤال.",
-      "f": "بتقراي النبرة قبل الكلمة، وبتردي على النبرة مش على السؤال."
+      "f": "بتقراي النبرة قبل الكلمة."
      },
      {
       "m": "بتحب الأماكن اللي تعرف فيها مين داخل ومين خارج، وبتقعد في المكان اللي شايف منه الباب.",
-      "f": "بتحبي الأماكن اللي تعرفي فيها مين داخل ومين خارج."
+      "f": "بتحبي الأماكن اللي تعرفي فيها مين داخل."
      }
     ],
     "chals": [
      {
       "m": "بتشوف حاجات مش عايز تشوفها، وبتشيلها لوحدك بدل ما تحذر حد.",
-      "f": "بتشوفي حاجات مش عايزة تشوفيها، وبتشليها لوحدك."
+      "f": "بتشوفي حاجات مش عايزة تشوفيها."
      },
      {
       "m": "الناس بتحسبك شاكك فيهم، وانت مش قادر تثبت حاجة لأن اللي شفته مش دليل.",
-      "f": "الناس بتحسبك متشككة أو بتفتري، وانتي مش بتقدري تثبتي حاجة."
+      "f": "الناس بتحسبك متشككة، وانتي مش بتقدري تثبتي حاجة."
      },
      {
       "m": "بتسكت على اللي شفته، ولما يحصل بيسألوك ليه ما قلتش.",
-      "f": "بتسكتي على اللي شوفتيه، وبعدها بيتحسب عليكي إنك كنت عارفة."
+      "f": "بتسكتي، وبعدين يقولوا كنتي عارفة."
      },
      {
       "m": "بتزعل من اللي حواليك لما يقولوا إنك بتتوقع الأسوأ، وبعدين تطلع انت الصح.",
-      "f": "بتزعلي من اللي حواليكي لما يقولوا إنك بتتوقعي الأسوأ، وبعدين تطلعي صح."
+      "f": "بتزعلي لما يقولوا إنك بتتوقعي الأسوأ، وبعدين تطلعي صح."
      },
      {
       "m": "بتفتش ورا الكلام لحد ما تلاقي اللي مش مكتوب، وده بيعمل مشكلة في وقت مش محتاجها.",
-      "f": "بتفتشي ورا الكلام لحد ما تلاقي اللي مش مكتوب، وده بيعمل مشاكل مش محتاجة."
+      "f": "بتفتشي ورا الكلام لحد ما تلاقي مشكلة."
      },
      {
       "m": "بتفضل تحس بدل ما تسأل، وبعدها تلوم نفسك على اللي سكتت عليه.",
-      "f": "بتفضلي تحسي بدل ما تسألي، وبعدها بتلومي نفسك على اللي سكتتي عليه."
+      "f": "بتفضلي تحسي بدل ما تسألي."
      },
      {
       "m": "بتفتح موضوع قديم عشان تفهم الجديد، وبعدها بتلاقي نفسك في خناقة عن الماضي.",
-      "f": "بتفتحي موضوع قديم عشان تفهمي الحاضر، وبعدها بتلاقي نفسك في خناقة عن الماضي."
+      "f": "بتفتحي موضوع قديم عشان تفهمي الجديد."
      }
     ],
     "boosts": [
      {
       "m": "النهاردة، اسأل السؤال اللي خايف منه، مرة واحدة.",
-      "f": "النهاردة، اسألي السؤال اللي انتي خايفة منه، مرة واحدة."
+      "f": "النهاردة، اسألي السؤال اللي خايفة منه."
      },
      {
       "m": "قول اللي شفته في وقته، قبل ما يحصل.",
-      "f": "قولي اللي شوفتيه في وقته، قبل ما يحصل."
+      "f": "قولي اللي شوفتيه في وقته."
      },
      {
       "m": "سيب حاجة واحدة من غير ما تفتش وراها.",
@@ -506,15 +506,15 @@
     "life": {
      "work": {
       "m": "في الشغل بتشوف الخسارة قبل الأرقام، ومحدش بياخد كلامك. اكتب التحذير في إيميل بتاريخ، قبل ما يحصل.",
-      "f": "في الشغل بتشوفي الخسارة قبل الأرقام، ومحدش بياخد بكلامك. اكتبي التحذير في إيميل بتاريخ، قبل ما يحصل."
+      "f": "بتشوفي الخسارة قبل الأرقام. محدش بياخد بكلامك. اكتبي التحذير في إيميل بتاريخ."
      },
      "love": {
       "m": "في العلاقة بتحس باللي مش متقال وبتفضل ساكت. اسأل سؤال واحد عن اللي جواك، بدل ما تفضل تحس.",
-      "f": "في العلاقة بتحسي باللي مش متقال وبتفضلي مستنية. اسألي سؤال واحد عن اللي جواك، بدل ما تفضلي تحسي."
+      "f": "مع اللي قريب منك بتحسي باللي مش متقال. اسألي سؤال واحد عن اللي جواك."
      },
      "pressure": {
       "m": "وقت الضغط بتحس بكل حاجة ومحدش بيسألك. قول: أنا مش مرتاح للحاجة دي، ومش عارف ليه.",
-      "f": "وقت الضغط بتحسي بكل حاجة ومحدش بيسألك. قولي: أنا مش مرتاحة للحاجة دي، ومش عارفة ليه."
+      "f": "وقت الضغط بتحسي بكل حاجة. قولي: أنا مش مرتاحة للحاجة دي."
      }
     },
     "themes": [
@@ -589,11 +589,11 @@
     ],
     "essence": {
      "m": "بتعرف قبل الأوضة، واللي بتحتاجه إن حد يصدقك قبل ما تتأكد.",
-     "f": "بتعرفي قبل الأوضة، واللي بتحتاجيه إن حد يصدقك قبل ما تتأكدي."
+     "f": "بتعرفي قبل الأوضة. واللي بتحتاجيه إن حد يصدقك."
     },
     "step": {
      "m": "النهاردة، قول حاجة واحدة شوفتها قبل ما حد يسألك.",
-     "f": "النهاردة، قولي حاجة واحدة شوفتيها قبل ما حد يسألك."
+     "f": "النهاردة، قولي حاجة واحدة شوفتيها."
     }
    }
   },
@@ -604,7 +604,7 @@
    },
    "bridge": {
     "m": "You catch what a room is hiding before anyone says a word, and small details stick with you that others walk past, and it makes people careful around you. What is not visible is that you notice things you would rather not notice and keep them to yourself. The risk is that you hold what you saw until it happens, and then it is counted against you that you knew.",
-    "f": "You know things before the room does, and you catch the small detail nobody noticed, and it unsettles people. What is not visible is that you see things you would rather not see and carry them alone. The risk is that you stay quiet about what you saw until it happens, and then it is counted against you that you knew."
+    "f": "You know a thing before the room does. You catch small details nobody else sees. It unsettles people. What is not visible is that you carry what you see alone. The risk is that you stay quiet until it happens."
    },
    "detail": {
     "image": {
@@ -614,105 +614,105 @@
     "traits": [
      {
       "m": "You walk into a place and pick out what is off in the first minute, then turn it over for two weeks before you say anything.",
-      "f": "You walk into a place and feel that something is there, keep the story in your head for two weeks, and then find your sense was right and you said nothing."
+      "f": "You walk into a place and feel that something is wrong."
      },
      {
       "m": "You read a face faster than the words that follow it, so you have an answer ready before the person finishes.",
-      "f": "You read a face and a movement faster than words, so you plan for the worst early, and it shows."
+      "f": "You read a face faster than the words."
      },
      {
       "m": "What somebody leaves out reaches you louder than what they said, so you ask about it at the wrong moment.",
-      "f": "What somebody does not say reaches you louder than what they said, you ask about it, and they step back while you understand more."
+      "f": "What is not said reaches you louder than what was said."
      },
      {
       "m": "You can tell who in the room is uncomfortable from how they sit, and nobody believes you when you say so.",
-      "f": "You know who in the room is uncomfortable before they speak."
+      "f": "You know who is uncomfortable before they speak."
      },
      {
       "m": "You would rather ask one blunt question than guess for a week, and you are surprised when the answer lands badly.",
-      "f": "You would rather ask one direct question than guess for a week."
+      "f": "You would rather ask one plain question than guess for a week."
      },
      {
       "m": "You see the pattern in somebody's behaviour two years before they do, and you say it to their face when the room is laughing.",
-      "f": "You see the pattern in somebody's behaviour years before they do, and you say it at a time when it can be taken badly."
+      "f": "You see the pattern years later, and you say it at the wrong time."
      },
      {
       "m": "You keep what was said word for word, and you cannot believe the person who said it has forgotten.",
-      "f": "You remember what was said word for word and are surprised that others forgot."
+      "f": "You remember what was said, word for word."
      },
      {
       "m": "You worry about people before they feel the danger, and it is counted as you interfering in something that is not yours.",
-      "f": "You worry about people before they feel the danger, and it is counted as interference."
+      "f": "You worry about people before they feel the danger."
      },
      {
       "m": "You work on the detail everyone stepped over, so the problem is solved before anybody sees it was there.",
-      "f": "You work from the detail others walked past, and you solve the problem before it appears."
+      "f": "You work on the detail everybody stepped over."
      },
      {
       "m": "You answer how something was said before you answer what was said, and people think you dodged the question.",
-      "f": "You hear the tone before the words, and you answer the tone rather than the question."
+      "f": "You hear the tone before the word."
      },
      {
       "m": "You like places where you can tell who is coming in and who is leaving, and you sit where you can see the door.",
-      "f": "You like places where you can tell who is coming in and who is leaving."
+      "f": "You like places where you can tell who is coming in."
      }
     ],
     "chals": [
      {
       "m": "You see things you would rather not see, and you carry them instead of warning anyone.",
-      "f": "You see things you would rather not see, and you carry them alone."
+      "f": "You see things you would rather not see."
      },
      {
       "m": "People decide you are suspicious of them, and you cannot prove a thing because what you saw is not evidence.",
-      "f": "People think you are suspicious or imagining it, and you cannot prove a thing."
+      "f": "People decide you are suspicious, and you cannot prove a thing."
      },
      {
       "m": "You keep quiet about what you saw, and when it happens they ask why you never said.",
-      "f": "You stay quiet about what you saw, and later it is counted against you that you knew."
+      "f": "You stay quiet, and later they say you knew."
      },
      {
       "m": "You take it badly when the people around you say you expect the worst, and then you turn out to be right.",
-      "f": "You are hurt when the people around you say you expect the worst, and then you turn out right."
+      "f": "You are hurt when they say you expect the worst. Then you turn out right."
      },
      {
       "m": "You dig behind the words until you find what was never written, and it starts a fight nobody needed.",
-      "f": "You dig behind the words until you find what was not written, and it starts trouble that was not needed."
+      "f": "You dig behind the words until you find a problem."
      },
      {
       "m": "You trust the read over the question, and afterwards you blame yourself for the thing you never asked.",
-      "f": "You would rather sense than ask, and then blame yourself for what you kept quiet about."
+      "f": "You would rather feel it than ask."
      },
      {
       "m": "You open an old subject to understand a new one, and end up in a fight about the past.",
-      "f": "You open an old subject to understand the present, and end up in a fight about the past."
+      "f": "You open an old subject to understand a new one."
      }
     ],
     "boosts": [
      {
       "m": "Today, ask the question you are avoiding, once.",
-      "f": "Today, ask the question you are avoiding, once."
+      "f": "Today, ask the question you are afraid of."
      },
      {
       "m": "Say what you saw while it still counts.",
-      "f": "Say what you saw while it can still be used."
+      "f": "Say what you saw while it still counts."
      },
      {
       "m": "Leave one thing alone without checking behind it.",
-      "f": "Leave one thing unexamined."
+      "f": "Leave one thing alone without checking behind it."
      }
     ],
     "life": {
      "work": {
       "m": "At work you see the loss before the numbers do, and nobody takes your word for it. Put the warning in an email with a date on it, before it happens.",
-      "f": "At work you see the loss before the numbers do, and nobody takes your word. Put the warning in an email with a date on it, before it happens."
+      "f": "You see the loss before the numbers. Nobody takes your word. Put the warning in an email with a date."
      },
      "love": {
       "m": "In a relationship you feel what is not said and stay quiet about it. Ask one question about what is inside you instead of feeling it out.",
-      "f": "In a relationship you feel what is not said and keep waiting. Ask one question about what is inside you instead of feeling it out."
+      "f": "With people close to you, you feel what is not said. Ask one question about what is inside you."
      },
      "pressure": {
       "m": "When the pressure rises you feel all of it and nobody asks. Say: I am not comfortable with this, and I do not know why.",
-      "f": "When the pressure rises you feel everything and nobody asks. Say: I am not comfortable with this, and I do not know why."
+      "f": "Under pressure you feel everything. Say: I am not comfortable with this."
      }
     },
     "themes": [
@@ -787,11 +787,11 @@
     ],
     "essence": {
      "m": "You know before the room does, and what you need is somebody to believe you before the proof arrives.",
-     "f": "You know before the room does, and what you need is somebody to believe you before you have proof."
+     "f": "You know before the room does. What you need is somebody to believe you."
     },
     "step": {
      "m": "Today, say one thing you noticed before anybody asks you.",
-     "f": "Today, say one thing you noticed before anybody asks you."
+     "f": "Today, say one thing you saw."
     }
    }
   },
