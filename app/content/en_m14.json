@@ -4538,119 +4538,137 @@
  "21": {
   "name": {
    "m": "The One Who Holds the Room",
-   "f": "The One Who Holds the Room"
+   "f": "The One Who Lights the Stage"
   },
   "bridge": {
-   "m": "You are more yourself in front of people, and that is not a performance. People see the ease and miss the effort, and the risk is that you keep giving to the room until nothing is left that belongs to you.",
-   "f": "A room changes when you walk into it, and you do that without announcing it. The same skill that opens doors means people keep asking for more of you than you meant to give."
+   "m": "You are more in front of people, and it is not acting. You open your door, and close one room nobody enters. The risk is giving until nothing is left for you.",
+   "f": "You are more yourself in front of people, and it is not acting. You open your door, and close one room nobody enters but you. The risk is giving until no room is left for you."
   },
   "detail": {
    "image": {
-    "m": "A light on a face in a photograph, and the house behind you locked.",
-    "f": "A room lit from the middle, and the switch kept in your pocket."
+    "m": "Light on your face in a photo, and the house behind you closed.",
+    "f": "A laugh in a photo, and the room behind it locked with a key only you have."
    },
    "traits": [
     {
-     "m": "When somebody is watching you, you think faster.",
-     "f": "When somebody is watching you, your thinking sharpens and your answers arrive quicker."
+     "name": "",
+     "m": "When someone looks at you, you think faster.",
+     "f": "When someone is watching you, your thinking speeds up."
     },
     {
-     "m": "When the room goes cold you go cold with it, and you cannot think.",
-     "f": "When the room goes cold you go cold with it, and nobody can read it on your face."
+     "name": "",
+     "m": "When the room turns cold, you stay cold with it.",
+     "f": "When a room goes cold, you match its cold."
     },
     {
-     "m": "Do you think better alone? No, you think better when you are felt.",
-     "f": "Thinking alone does not suit you. You think best in the middle of people."
+     "name": "",
+     "m": "You think better when you are seen.",
+     "f": "You think better in the middle of people."
     },
     {
-     "m": "The line between what people see and what you keep for yourself protects you, and you hold it.",
-     "f": "There is a line between what people see and what you keep, and you hold it firmly."
+     "name": "",
+     "m": "The line between what people see and what you keep protects you.",
+     "f": "What people see and what you keep apart is a line that protects you."
     },
     {
-     "m": "You know how to move a room.",
-     "f": "You can move a room, and you are embarrassed to say that you want to."
+     "name": "",
+     "m": "You know how to get a room moving.",
+     "f": "You know how to get a room moving, and you are shy to say you want it."
     },
     {
-     "m": "When people remember you, doors open.",
-     "f": "When people remember you the doors open, and then the questions come that you do not want to answer."
+     "name": "",
+     "m": "When people remember you, doors open for you.",
+     "f": "When people remember you, doors open, and then the questions come."
     },
     {
-     "m": "You fix the atmosphere before anybody asks.",
-     "f": "You fix the atmosphere before anybody asks, and nobody asks whether you were comfortable."
+     "name": "",
+     "m": "You fix the mood before anyone asks.",
+     "f": "You set the mood right before anyone asks."
     },
     {
-     "m": "You open your door to the people you love, and then you lock the room with your own things in it.",
-     "f": "You open your door to the people you love, and then you close the room where your own things are kept."
+     "name": "",
+     "m": "You open your door to people, then close your own room.",
+     "f": "You open your door to people, then close the room with your own things in it."
     },
     {
-     "m": "Who saw you in the meeting? People did, and the paperwork is still waiting.",
-     "f": "People saw you in the meeting, and the paperwork has been waiting since Tuesday."
+     "name": "",
+     "m": "You work better when you are seen, and work nobody sees gets late.",
+     "f": "Being seen makes your work better. The work nobody sees waits."
     },
     {
-     "m": "You work better when you are seen, and the work nobody sees gets late.",
-     "f": "You work better when you are seen, and the work nobody sees falls behind."
+     "name": "",
+     "m": "You leave your name off the work you did.",
+     "f": "You stay quiet about your name on the work."
     },
     {
-     "m": "Is your name on this work?",
-     "f": "Is your name on this work, or just your face?"
+     "name": "",
+     "m": "You give people who know you from far more room than they have.",
+     "f": "You give people who know you from far more room, then you are upset."
     }
    ],
    "chals": [
     {
-     "m": "You want to look strong in front of people, and it makes you hide the tiredness.",
-     "f": "You want to look strong in front of people, and the tiredness gets hidden until the evening ends."
+     "name": "",
+     "m": "You want to look strong in front of people, so you hide the tiredness.",
+     "f": "You want to look strong in front of people, so the tiredness stays hidden."
     },
     {
-     "m": "You agree to a lot in the moment and then find you cannot leave the house.",
-     "f": "You agree to a lot in the moment and then find you cannot leave the house for a week."
+     "name": "",
+     "m": "You agree to a lot in the moment, and then you cannot leave the room.",
+     "f": "You say yes to a lot in the moment, and then you cannot leave."
     },
     {
-     "m": "When you hear a lot about yourself you go quiet, and then it all comes out at once.",
-     "f": "When you hear a lot said about yourself you say nothing, and then it comes out in one piece."
+     "name": "",
+     "m": "When you hear a lot about yourself, you go quiet, then it all comes out at once.",
+     "f": "A lot of talk about you makes you quiet, then everything comes out at once."
     },
     {
-     "m": "Disappearing for a week has become your answer when you do not feel seen.",
-     "f": "Disappearing for a week is your answer when you do not feel seen, and people fill the gap with the wrong explanation."
+     "name": "",
+     "m": "Disappearing for a week became your answer when you feel unseen.",
+     "f": "A week of disappearing is your answer when you feel unseen."
     },
     {
-     "m": "You give people who barely know you more room than they should have, and then you are annoyed.",
-     "f": "You give people who barely know you more room than they earned, and then you are annoyed when they use it."
+     "name": "",
+     "m": "You close when the person with you learns something about you.",
+     "f": "When someone close learns something about you, the door closes."
     },
     {
-     "m": "You close down when somebody close to you learns something about you. That makes them feel shut out.",
-     "f": "You close when somebody close learns something about you, and they feel shut out rather than trusted."
+     "name": "",
+     "m": "You take the confrontation that someone else ran from.",
+     "f": "You take on the confrontation that someone else ran from."
     },
     {
-     "m": "At work you take the confrontation somebody else ran from.",
-     "f": "At work you take the confrontation somebody else ran from, and nobody sees you do it."
+     "name": "",
+     "m": "You stay seen from far, and nobody is close.",
+     "f": "You stay seen from far, and it counts against you as distance."
     }
    ],
    "boosts": [
     {
-     "m": "Today, say one thing about yourself in a room where you are the one being asked.",
-     "f": "Before the next performance, tell one person you are tired."
+     "m": "Before you agree to something in front of people, ask whether you want it or want to look good.",
+     "f": "Before you agree in front of people, ask if you want it or want to look good."
     },
     {
-     "m": "Leave one evening free and do not fill it when the invitation comes.",
-     "f": "Keep one evening unbooked this week and refuse the invitation that lands on it."
+     "m": "Tell someone close that you are tired, without the details.",
+     "f": "Tell someone close you are tired, and skip the details."
     },
     {
-     "m": "Say what you want in one sentence, before the room decides for you.",
-     "f": "Ask for one thing out loud today, in plain words."
+     "m": "Leave one day a week when nobody knows where you are.",
+     "f": "Take one day a week when nobody knows where you are."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the person people want in the room, and the visible work is where your advantage is. Put your name on the quiet work too, once, in writing.",
-     "f": "You do your best work in front of people and the unseen work goes late, so the file arrives without your name on it. Write your name on it."
+     "m": "At work you are better in front of people, and paper goes late. Set two hours a week for the work nobody sees.",
+     "f": "At work the front of people suits you, and paper goes late. Keep two hours a week for the work nobody sees."
     },
     "love": {
-     "m": "You perform being fine for the person you love, and then you are hurt that they did not notice. Say the tiredness out loud before the evening starts.",
-     "f": "You keep the room warm and hide the tiredness, and then you resent being unread. Tell them the true version once."
+     "m": "With people close to you, you like being seen, and then you close. Say what you need before you close, not after.",
+     "f": "In a close relationship you like being seen, and then you close. Say what you need before the door closes, not after."
     },
     "pressure": {
-     "m": "Under pressure you keep the room up and then vanish for a week, and the vanishing hurts more than the truth would. Say one sentence before you go quiet.",
-     "f": "Under pressure you hold the room together and then disappear, and the disappearance lands as rejection. Say what is happening before you go."
+     "m": "When the pressure grows, you disappear from people. Pick one person who gets a reply, and reply.",
+     "f": "When the pressure grows, you close yourself off. Pick one person who gets an answer, and answer."
     }
    },
    "themes": [
@@ -4669,7 +4687,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -4694,7 +4712,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -4703,8 +4721,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -4714,7 +4732,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -4724,131 +4742,149 @@
     }
    ],
    "essence": {
-    "m": "You are more yourself in front of people and you give the room everything, and the same presence that opens doors leaves you with nothing kept for yourself.",
-    "f": "You hold a room without effort and pay for it afterwards, and what you need is to keep one thing that is only yours."
+    "m": "You are more in the middle of people, and you close one room nobody enters.",
+    "f": "You are more in the middle of people, and you close one room nobody enters but you."
    },
    "step": {
-    "m": "Today, keep one hour that nobody in the room knows about.",
-    "f": "Before the next room, decide what you are not giving tonight."
+    "m": "Pick one thing you agreed to in order to be seen. Take it back in one word.",
+    "f": "Choose one thing you agreed to just to be seen, and take it back."
    }
   }
  },
  "22": {
   "name": {
    "m": "The One Who Raises Others",
-   "f": "The One Who Raises Others"
+   "f": "The One Who Lifts People Up"
   },
   "bridge": {
-   "m": "You make the people around you bigger, and you do it for real. People see the help and not the cost, and the risk is that you keep lifting people until you find yourself standing where you started.",
-   "f": "You see what somebody could become and you put them in front of it, and you do it without being asked. The trouble is that the lifting takes the hours you needed for your own work."
+   "m": "You make the people around you bigger, and it really happens. The risk is raising people until you find yourself standing in place.",
+   "f": "You make the people around you bigger, and it truly happens. The risk is lifting people until you find yourself standing still."
   },
   "detail": {
    "image": {
-    "m": "A ladder held steady by somebody standing underneath.",
-    "f": "A hand on the ladder, and the person at the top has forgotten who is holding it."
+    "m": "A ladder in the hand of someone climbing, and you standing below.",
+    "f": "Carrying someone else's bag, and you standing on the pavement."
    },
    "traits": [
     {
-     "m": "You explain something you know and you are glad when they understand it.",
-     "f": "You explain something you know, and you are happiest when they end up better at it than you."
+     "name": "",
+     "m": "You explain something you know, and you are happy when they get it.",
+     "f": "You explain something you know, and you are glad when they understand."
     },
     {
-     "m": "When you see an opportunity for somebody, you connect them to it and forget yourself.",
-     "f": "When you see an opportunity for somebody you connect them to it, and afterwards you notice you are behind."
+     "name": "",
+     "m": "When you find a chance for someone, you pass it on, and then you forget yourself.",
+     "f": "When you find a chance for someone, you pass it on, and then you feel late."
     },
     {
-     "m": "Where do you place yourself in the ranking? The placing makes you see your position wrong.",
-     "f": "Where do you place yourself? The placing usually makes you smaller than you are."
+     "name": "",
+     "m": "You count your place smaller than it is.",
+     "f": "Your place gets counted smaller than it really is."
     },
     {
-     "m": "You say the good thing about somebody when they are not in the room, and you say it to them later.",
-     "f": "The good thing about somebody gets said when they are absent, and you stay quiet when they are there."
+     "name": "",
+     "m": "You say the good word about someone when they are not there.",
+     "f": "The good word about someone gets said while they are absent."
     },
     {
-     "m": "You are genuinely glad when somebody else succeeds.",
-     "f": "Somebody else's success gives you real pleasure, and no part of you is keeping score."
+     "name": "",
+     "m": "You are happy for someone else's success, with no envy.",
+     "f": "You are genuinely happy for another person's success."
     },
     {
+     "name": "",
      "m": "When you open doors for people, nobody opens one for you.",
-     "f": "You open doors for people and nobody opens one for you, because you never ask."
+     "f": "When you open doors for people, nobody opens one for you, and you do not ask."
     },
     {
-     "m": "People like sitting with you because you make them bigger, and you are the last to talk about yourself.",
-     "f": "People like sitting with you because you make them bigger, and you leave without having said anything about yourself."
+     "name": "",
+     "m": "People like sitting with you because you make them bigger.",
+     "f": "People like your company, because they leave bigger."
     },
     {
-     "m": "You take somebody else's work so it gets finished, and then your own is late.",
-     "f": "You take somebody else's work so it gets done, and your own is late by the end of the week."
+     "name": "",
+     "m": "You carry someone else's work, and then your own is late.",
+     "f": "Someone else's work gets carried, and your own goes late."
     },
     {
-     "m": "Whose name is on this work? Somebody else's, and you did it.",
-     "f": "Whose name is on the work? Somebody else's, and yours was the pair of hands."
+     "name": "",
+     "m": "The work you did counts under someone else's name.",
+     "f": "Your work counts under another person's name."
     },
     {
-     "m": "You work better when somebody is growing in front of you.",
-     "f": "You work best when somebody is growing because of you."
+     "name": "",
+     "m": "You work better when someone near you grows.",
+     "f": "You work better when someone in front of you grows."
     },
     {
-     "m": "Did you keep anything for yourself?",
-     "f": "Did you keep anything for yourself, or did the week go to everybody else?"
+     "name": "",
+     "m": "You leave the last thing for yourself.",
+     "f": "The last thing is what you keep for yourself."
     }
    ],
    "chals": [
     {
-     "m": "You want to move up and you cannot ask, so you wait to be noticed.",
-     "f": "You want to move up and you cannot ask for it, so you wait for somebody to notice, and they do not."
+     "name": "",
+     "m": "You want to move forward and you do not know how to ask.",
+     "f": "You want to move forward, and asking is not something you know."
     },
     {
-     "m": "You say you are happy for other people's success, and then you sit and work out where you are.",
-     "f": "You say you are happy for their success, and then you spend the evening counting where you are."
+     "name": "",
+     "m": "You say you are happy for another's success, and then you count where you are.",
+     "f": "You say another's success makes you happy, then you count your own place."
     },
     {
-     "m": "When your due is late you go quiet, and then a hardness comes out at once.",
-     "f": "When what you are owed is late you say nothing, and then a coldness arrives all at once."
+     "name": "",
+     "m": "When your right is late, you go quiet, then the harshness comes out once.",
+     "f": "When your right comes late, you go quiet, and the hardness shows once."
     },
     {
+     "name": "",
      "m": "Your patience runs out suddenly.",
-     "f": "Your patience runs out without warning, and people are surprised by who you become."
+     "f": "Your patience runs out suddenly, and people are surprised by you."
     },
     {
-     "m": "You give somebody more than they were ready to give, and then you are upset.",
-     "f": "You give more than the other person was prepared to give, and then you are upset without saying why."
+     "name": "",
+     "m": "You give more than anyone is ready to give, and then you are upset.",
+     "f": "You give more than anyone is ready to give, and then you are upset without saying."
     },
     {
-     "m": "You make the person beside you bigger and forget to say what you want. That makes you invisible.",
-     "f": "You build the person beside you up and never say what you want, and then you are surprised to be overlooked."
+     "name": "",
+     "m": "You make the person with you bigger and forget to ask for yourself.",
+     "f": "You make the person beside you bigger, and forget to ask for anything."
     },
     {
-     "m": "At work you work in a place nobody sees.",
-     "f": "At work you work where nobody looks, and the credit goes to whoever was standing in the light."
+     "name": "",
+     "m": "At work you work where nobody sees.",
+     "f": "At work your effort disappears where nobody sees."
     }
    ],
    "boosts": [
     {
-     "m": "Today, ask for one thing you have been waiting to be offered.",
-     "f": "Before the next favour, say what you want in return."
+     "m": "Write one thing you did this month that nobody saw, and tell one person.",
+     "f": "Write down one thing you did this month that nobody saw, and say it."
     },
     {
-     "m": "Put your name on one piece of work that was mostly yours.",
-     "f": "Tell one person what you did this week, without crediting anybody else for it."
+     "m": "Ask for one small thing for yourself today, with no justification.",
+     "f": "Ask for one small thing for yourself today, and explain nothing."
     },
     {
-     "m": "Say the good thing about somebody to their face.",
-     "f": "Say the compliment while they are in the room."
+     "m": "At work, set one thing that stays under your name.",
+     "f": "At work, make sure one thing stays under your name."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the reason several people got promoted, and your own file is thin. Write down what you did this quarter and put it in front of the person who decides.",
-     "f": "You do the work that gets somebody else promoted, and your own record stays empty. Write your quarter down and take it to the person who decides."
+     "m": "At work you build people, and then you feel you stopped. Every three months, write one thing you did for yourself.",
+     "f": "At work people get built, and you feel you stood still. Every three months, list one thing you did for yourself."
     },
     "love": {
-     "m": "You build your partner up and never state what you need, and then you feel unseen. Say one need this week in plain words.",
-     "f": "You give more than you are given and keep quiet about the difference, and then the quiet turns into resentment. Say the difference out loud once."
+     "m": "With people close to you, you make them bigger and then feel you are missing. Say your ask at the start of the week, not the end.",
+     "f": "In a close relationship you make the other bigger and then feel missing. Say your ask at the start of the week, before the end."
     },
     "pressure": {
-     "m": "Under pressure you keep carrying other people's work and go quiet, and the patience ends all at once. Say what you are carrying before it runs out.",
-     "f": "Under pressure you take on more and say less, and then the patience ends suddenly. Say the load out loud while you can still carry it."
+     "m": "When the pressure grows, you take extra work to please people. Before you agree, ask if it will delay your own work.",
+     "f": "When the pressure grows, extra work gets taken to please people. Before you agree, ask if it delays your own work."
     }
    },
    "themes": [
@@ -4867,7 +4903,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -4892,7 +4928,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -4901,8 +4937,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -4912,7 +4948,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -4922,12 +4958,12 @@
     }
    ],
    "essence": {
-    "m": "You make the people around you bigger and you do it honestly, and the same generosity that people count on is why your own name is missing from the work.",
-    "f": "You lift people and forget to ask for anything, and what you need is to say what you want before you give again."
+    "m": "You make the people around you bigger, and then you ask where you are.",
+    "f": "You make the people around you bigger, and you forget to ask for a door."
    },
    "step": {
-    "m": "Today, say what you want once, to somebody who can give it.",
-    "f": "Before the next favour, ask for one thing for yourself."
+    "m": "Pick one thing you want, and ask someone who can do it this week.",
+    "f": "Pick one thing you want, and ask the person who can do it."
    }
   }
  },
