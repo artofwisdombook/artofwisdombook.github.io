@@ -500,10 +500,18 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       fetch('content/complete.json', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; }));
+    /* exact-date readings: a few dates carry a hand-written reading that wins over the year */
+    jobs.push(CONTENT_CACHE.dates ? Promise.resolve(CONTENT_CACHE.dates) :
+      fetch('content/dates.json', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; }));
     return Promise.all(jobs).then(function (res) {
       var pair = res[2] || {};
       var merge = {};
       Object.keys(pair).forEach(function (d) { merge[d + '-' + cyc] = pair[d]; });
+      CONTENT_CACHE.dates = res[5] || null;
+      var ov = dateOverride(state.dkey, code);
+      if (ov && ov.detail) merge[state.dec + '-' + cyc] = ov;
       CONTENT_CACHE.rel = res[3] || null;
       CONTENT_CACHE.complete = res[4] || null;
       CONTENT_CACHE[k] = { decans: res[0], animals: res[1], merge: merge };
@@ -553,6 +561,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     state.dec = decanIndex(m, d);
     state.cyc = cycleIndex(y);
     state.year = y;
+    state.dkey = d + '-' + m + '-' + y;
     state.altAccepted = false;
     state.t = TEMPER_OF[state.p];
     state.ph = phaseIndex(y, m, d);
@@ -605,6 +614,21 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     return { traits: t, chals: c || [] };
   }
 
+  /* ---------- exact-date readings ----------
+     content/dates.json is keyed "<day>-<month>-<full year>" with leading zeros dropped,
+     e.g. "21-2-2000", and holds one reading per language under "arz" and "en". A date in
+     that file wins over the year for the language the visitor picked; every other date
+     and every other language is untouched. */
+  function dateOverride(key, code) {
+    if (!key || !CONTENT_CACHE.dates) return null;
+    var e = CONTENT_CACHE.dates[key];
+    var r = e && e[code];
+    return (r && r.detail) ? r : null;
+  }
+  function hasDateOverride() {
+    return !!dateOverride(state.dkey, state.lang);
+  }
+
   /* ---------- years that are still being written ---------- */
   function yearOfCycle(cyc) {
     var now = new Date().getFullYear(), y = cyc + 4;
@@ -621,6 +645,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     return best;
   }
   function yearPending() {
+    if (hasDateOverride()) return false;
     var C = state.C, comp = CONTENT_CACHE.complete;
     if (!C || !C.merge || !comp) return false;
     var list = comp[state.lang] || [];
