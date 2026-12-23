@@ -1081,120 +1081,138 @@
  },
  "5": {
   "name": {
-   "m": "The Quiet Steady Witness",
-   "f": "The Quiet Steady Witness"
+   "m": "The Quiet Judge",
+   "f": "The Fair Witness"
   },
   "bridge": {
-   "m": "You see the right of it from both sides and you stop at the line. People see the fairness and not the work fairness costs. The risk is staying in the middle for years, calling it justice, when the truth is you are afraid to choose.",
-   "f": "You hear both accounts before you form a view, and the view you form is careful. People take the fairness for granted and nobody counts what holding both sides costs you."
+   "m": "You see the right on both sides, and you stop at the line. People see the fairness, not the cost of it. The risk is staying in the middle for years and calling it justice.",
+   "f": "You see the right on both sides, and you say it. You give a lot inside the wall, and people think you are with the other side. The risk is staying in the middle and losing your own right."
   },
   "detail": {
    "image": {
-    "m": "Scales on a table with both pans still moving.",
-    "f": "Scales on a table, and the two pans settling at last."
+    "m": "A scale on a table, and both pans still moving.",
+    "f": "A room with two equal chairs, and nobody sitting in either."
    },
    "traits": [
     {
-     "m": "You separate what happened from what you would like to be true.",
-     "f": "You separate what happened from what you would prefer to be true."
+     "name": "",
+     "m": "You separate what happened from what you want to be true.",
+     "f": "You separate what happened from what you would like to be true."
     },
     {
-     "m": "When somebody insults somebody in front of you, you explain what made the other person do it, and you get accused of taking their side.",
-     "f": "When somebody insults somebody in front of you, you give the reason the other one acted, and it sounds like a defence."
+     "name": "",
+     "m": "When someone insults someone in front of you, you say the reason.",
+     "f": "You say why the other person acted that way. It reads as defending them."
     },
     {
-     "m": "Who started it? You like the answer before any judgement is passed.",
-     "f": "Who started it? That question comes to you before any verdict."
+     "name": "",
+     "m": "You ask who started before you judge.",
+     "f": "You ask who started before you pass a judgment."
     },
     {
-     "m": "You judge by the paperwork and the facts, and enthusiasm does not enter the calculation.",
-     "f": "Paperwork and facts are what you judge by, and the loudest voice in the room does not move you."
+     "name": "",
+     "m": "You judge by papers and facts, and excitement does not enter.",
+     "f": "You judge by papers and facts, and the voice does not move you."
     },
     {
-     "m": "You know how to be silent at the moment when everybody wishes somebody would speak.",
-     "f": "You can hold a silence at the moment when everybody wishes somebody would speak."
+     "name": "",
+     "m": "You stay quiet at the moment people wish someone would speak.",
+     "f": "You know how to stay quiet when people want someone to speak."
     },
     {
-     "m": "When people are fighting, you hear both sides before you say a word.",
-     "f": "When people are fighting you hear both sides before you say anything."
+     "name": "",
+     "m": "When people argue, you hear both sides before a word.",
+     "f": "When people argue, you hear both out before you speak."
     },
     {
-     "m": "Injustice hurts you more than loss does.",
-     "f": "Injustice hurts you, and you pay part of its price as well."
+     "name": "",
+     "m": "Being unfair hurts you more than losing.",
+     "f": "Unfairness hurts you, and you pay for it too."
     },
     {
-     "m": "You judge by what you saw yourself, and you refuse to judge by what you were told.",
-     "f": "You judge by what you saw with your own eyes, and you refuse to judge by talk."
+     "name": "",
+     "m": "You judge by what you saw with your own eyes.",
+     "f": "You judge by what your own eyes saw, not by talk."
     },
     {
-     "m": "Has anybody ever thanked you for a fair decision? Probably not.",
-     "f": "Has anybody asked your opinion on a fight? Usually after it is over."
+     "name": "",
+     "m": "You work by written rules, and you prefer the old fair rule.",
+     "f": "You prefer an old fair rule, and you work with it."
     },
     {
-     "m": "You work by the written rule and you keep the old rule that was fair.",
-     "f": "You work by the written rules, and you keep the old fair one that still holds."
+     "name": "",
+     "m": "You let someone take credit for a stand you made.",
+     "f": "You give others more than their right, and say it is nothing."
     },
     {
-     "m": "Did anybody know it was you who stopped the injustice?",
-     "f": "Did anybody learn that you were the one who stopped it?"
+     "name": "",
+     "m": "You stand in the middle, and say your view last.",
+     "f": "You stay in the middle, and later you are upset that nobody saw."
     }
    ],
    "chals": [
     {
-     "m": "You want to choose and you want to be fair, so you stay in the middle, and the middle is not a place to live.",
-     "f": "You want to choose and you want to be fair, so you stay in the middle for years."
+     "name": "",
+     "m": "You want to choose and to be fair, so you stay in the middle.",
+     "f": "You want to choose and to be fair, so you stay in the middle for years."
     },
     {
-     "m": "You say you are not biased while you are afraid of losing somebody.",
-     "f": "You say you are not taking a side, and you are afraid of losing somebody."
+     "name": "",
+     "m": "You say you are not biased, and you are afraid of losing someone.",
+     "f": "You say you take no side, and you are afraid of losing someone."
     },
     {
-     "m": "When you see injustice you keep quiet for the sake of the room, and afterwards you feel you were part of it.",
-     "f": "When you see injustice you keep quiet for the sake of the room, and afterwards you feel complicit in it."
+     "name": "",
+     "m": "When you see unfairness, you stay quiet for the room. Later you feel like a partner.",
+     "f": "When you see unfairness, you keep quiet for the room. Then you feel you took part."
     },
     {
-     "m": "Your anger comes out on somebody who did nothing.",
-     "f": "Your anger lands on somebody who did nothing, and the apology comes hard."
+     "name": "",
+     "m": "Your anger lands on someone who did nothing.",
+     "f": "Your anger lands on someone who did nothing, and an apology comes hard."
     },
     {
-     "m": "You give other people their due beyond your own, and then you are upset that nobody saw.",
-     "f": "You give other people more than their due and say it does not matter."
+     "name": "",
+     "m": "You give others more than your right, and then feel unseen.",
+     "f": "You stay quiet about your right, and people think you are fine with it."
     },
     {
-     "m": "You close your door on the people inside. It reads as taking the other side.",
-     "f": "You close your door on the people inside, and it reads as taking the other side."
+     "name": "",
+     "m": "You close your door, and it reads as taking the other side.",
+     "f": "You close your door, and it looks like you took the other side."
     },
     {
-     "m": "At work you judge between people and nobody thanks you.",
-     "f": "At work you judge between people, and nobody thanks you for it."
+     "name": "",
+     "m": "You judge between people, and nobody thanks you.",
+     "f": "You settle things between people, and no one thanks you."
     }
    ],
    "boosts": [
     {
-     "m": "Today, take one side out loud and stay on it.",
-     "f": "Before the next judgement, say which side you are on."
+     "m": "Say your view today in an argument where you see both sides.",
+     "f": "Give your view today in an argument you see both sides of."
     },
     {
-     "m": "Say one thing you are owed, in plain words, to the person who owes it.",
-     "f": "Ask for your own share once today."
+     "m": "Ask for your right in one argument. Correct it if you were wrong.",
+     "f": "Claim your right in one argument. Say sorry if you were wrong."
     },
     {
-     "m": "Let one injustice be somebody else's to answer.",
-     "f": "Stay out of one argument this week."
+     "m": "Tell the person in the argument you will only listen.",
+     "f": "Tell whoever is arguing that you will just listen."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who settles the dispute without taking a side, and the settlement is credited to whoever announced it. Say the fair position once, in the room, with your name on it.",
-     "f": "You hold the middle between two teams and the middle is invisible at review time. Put your position in writing once, so it is on the record."
+     "m": "At work you settle arguments quietly, and nobody thanks you. Put one thing you settled, with the result, in the report each month.",
+     "f": "At work the arguments reach you, and you settle them quietly. Put one thing you settled in the report each month."
     },
     "love": {
-     "m": "You stay fair with your partner and fairness is not what they asked for. Take a side, once, and let it be theirs.",
-     "f": "You keep the balance and your partner cannot find you in it. Say where you stand, plainly."
+     "m": "With people close to you, you see their right even in a fight, and stay quiet about your own. Ask what they need from you.",
+     "f": "In a close relationship you see the other person's right even in a fight. Say what you need too."
     },
     "pressure": {
-     "m": "Under pressure you keep the balance and say nothing, and the silence looks like a verdict for the other side. Say your position before the meeting ends.",
-     "f": "Under pressure you hold both versions and say neither, and the silence gets counted as agreement. Say the disagreement while it can still be used."
+     "m": "When the pressure grows, you close and judge inside your head. Walk for half an hour before you judge anything.",
+     "f": "When the pressure grows, you go quiet and judge inside your head. Go out for half an hour before any judgment."
     }
    },
    "themes": [
@@ -1213,7 +1231,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -1238,7 +1256,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -1247,8 +1265,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -1258,7 +1276,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -1268,12 +1286,12 @@
     }
    ],
    "essence": {
-    "m": "You see the right of it from both sides and hold the middle, and the same fairness people rely on is why nobody knows where you stand.",
-    "f": "You weigh both sides and keep your own out of it, and what you need is to choose once and say so."
+    "m": "You see the right on both sides, and you stop at the line.",
+    "f": "You see the right on both sides, you say it, and you stop at the line."
    },
    "step": {
-    "m": "Today, take one side out loud and stay with it.",
-    "f": "Before the next fair answer, say which side you are on."
+    "m": "Write one sentence about your view in the first argument, then stay quiet.",
+    "f": "Write one sentence about your view in the first argument. Then stay quiet."
    }
   }
  },
@@ -1477,120 +1495,138 @@
  },
  "6": {
   "name": {
-   "m": "The Steady Quiet Listener",
-   "f": "The Steady Quiet Listener"
+   "m": "The Quiet Listener",
+   "f": "The Quiet Confidante"
   },
   "bridge": {
-   "m": "You hear past the words, and you keep the people inside the wall. People see the silence and never see what you are carrying. The risk is that you listen to everyone and forget that someone should be listening to you.",
-   "f": "You hear past the words and give a great deal inside the wall, and you carry the worry of everyone near you. People read the silence and never count what it costs. The risk is that you keep listening to all of them and nobody listens to you."
+   "m": "You hear further than the words, and you understand before anyone explains. People see your silence, not what you carry. The risk is hearing everyone and forgetting that someone should hear you.",
+   "f": "You hear further than the words, and you give a lot inside the wall. You carry the worry of the people around you, and they read you as quiet. The risk is hearing everyone and nobody hearing you."
   },
   "detail": {
    "image": {
-    "m": "A chair at the edge of the room that only gets used by whoever wants to talk.",
-    "f": "A door open onto an empty room, and whoever is inside hears everything."
+    "m": "A chair at the edge of the room. Only someone who needs to talk sits there.",
+    "f": "An open door on an empty room, and whoever is inside hears everything."
    },
    "traits": [
     {
-     "m": "You hear how somebody says a thing, not only what they said.",
-     "f": "The tone reaches you before the sentence is finished."
+     "name": "",
+     "m": "You hear the way before the words.",
+     "f": "You hear how someone talks before you hear what they said."
     },
     {
-     "m": "When somebody talks, you let them finish and then ask the question that keeps them going.",
-     "f": "A question lands at the right moment, and the story opens further than they planned."
+     "name": "",
+     "m": "When someone talks, you let them finish, then ask one question.",
+     "f": "When someone talks, you let them finish, then ask about what they left out."
     },
     {
-     "m": "Has this story been told before? You connect it to what is being said today.",
-     "f": "Old stories get remembered and laid next to today's, and the pattern shows."
+     "name": "",
+     "m": "You connect what they say today to an old story.",
+     "f": "You remember the old story, and connect it to today."
     },
     {
-     "m": "Your silence is not agreement; it is room for the person in front of you.",
-     "f": "Silence here gets read as space, and nobody mistakes it for a yes."
+     "name": "",
+     "m": "Your silence is not agreement, it is space.",
+     "f": "Your silence is space, and nobody reads it as agreement."
     },
     {
-     "m": "You give to the people inside the wall before anyone asks.",
-     "f": "Giving starts before the asking, and their worry ends up on your side of the table."
+     "name": "",
+     "m": "You give to the people inside before they ask.",
+     "f": "You give to the people inside before they ask, and you carry their worry."
     },
     {
-     "m": "When somebody begins to talk, they say more than they meant to.",
-     "f": "People say more than they planned, and then they are tired."
+     "name": "",
+     "m": "When someone starts talking, they say more than they meant.",
+     "f": "When someone starts talking, they say more than they meant, then feel tired."
     },
     {
-     "m": "You hear an explanation of a mistake all the way to the end.",
-     "f": "The full explanation gets heard, and forgiveness comes faster than it does for other people."
+     "name": "",
+     "m": "You hear the whole explanation of a mistake.",
+     "f": "You hear the whole explanation of a mistake, and forgive faster than others."
     },
     {
-     "m": "You stay quiet in a room where something unfair is happening, and regret it alone afterwards.",
-     "f": "Quiet stays in the room, and the regret arrives later with nobody to hear it."
+     "name": "",
+     "m": "You stay quiet in a room where someone is treated badly. You regret it later.",
+     "f": "You keep quiet in a room where someone is treated badly. Then you blame yourself."
     },
     {
-     "m": "What does the client actually want? You know before they say it.",
-     "f": "The client's want arrives to you early, and nobody sees how it got there."
+     "name": "",
+     "m": "You know what the person in front of you wants before they say it.",
+     "f": "You know what someone wants before they say it, and nobody sees how."
     },
     {
-     "m": "You work through talking and understanding, and paperwork wears you down.",
-     "f": "Talking and understanding are the work; the paper is what costs you."
+     "name": "",
+     "m": "You work with words and understanding, and paper tires you.",
+     "f": "You work by talking and understanding, and paper wears you out."
     },
     {
-     "m": "Has anyone asked what you want?",
-     "f": "Has anyone asked what you would like?"
+     "name": "",
+     "m": "You wait for someone to ask what you want.",
+     "f": "You wait for someone to ask what you would like."
     }
    ],
    "chals": [
     {
-     "m": "You want to talk and you want to listen, so you keep listening until somebody forgets to ask.",
-     "f": "The talking and the listening pull against each other, and the listening wins most days."
+     "name": "",
+     "m": "You want to talk and to listen, so you listen. Then someone forgets to ask.",
+     "f": "You want to talk and to listen, so the listening wins."
     },
     {
-     "m": "You say you are fine while carrying worry that is not yours.",
-     "f": "Fine is the word you use, and the load belongs to other people."
+     "name": "",
+     "m": "You say you are fine, and you carry worry that is not yours.",
+     "f": "You say you are well, and you carry worries that are not yours."
     },
     {
-     "m": "When somebody complains, you hear it to the end and then stay quiet about your own.",
-     "f": "Their complaint gets the whole hearing, and yours never gets said."
+     "name": "",
+     "m": "When someone complains, you hear it to the end. Then you say nothing of yours.",
+     "f": "When someone complains, you hear the end of it. Then your own complaint stays inside."
     },
     {
-     "m": "Anger arrives in you after a long stretch of listening.",
-     "f": "Anger shows up late, after too much has been taken in."
+     "name": "",
+     "m": "Your anger comes after you have listened a lot.",
+     "f": "Your anger comes after a long time of listening."
     },
     {
-     "m": "You hear everyone's complaints and nobody hears yours.",
-     "f": "The complaints of others get carried, and yours settle into your body."
+     "name": "",
+     "m": "You hear everyone's complaints, and nobody hears yours.",
+     "f": "You hear everyone's complaints, and the worry shows in your body."
     },
     {
-     "m": "Do you close the door after hearing too much? It looks like boredom; you are only resting.",
-     "f": "The door closes after a long day of hearing, and it reads as distance."
+     "name": "",
+     "m": "You close the door after a lot of listening. People read it as boredom.",
+     "f": "You shut the door after a lot of listening, and they call it boredom."
     },
     {
-     "m": "At work you take on somebody else's job so it gets finished.",
-     "f": "At work somebody else's work ends up in your hands, and nobody asks what you did."
+     "name": "",
+     "m": "You carry someone else's work so it gets done.",
+     "f": "You carry someone else's work, and nobody asks what you did."
     }
    ],
    "boosts": [
     {
-     "m": "Next time somebody starts talking, ask first: do you want my opinion, or do you want to be heard?",
-     "f": "Before the story begins, ask whether they want an opinion or a listener."
+     "m": "Next time someone talks, ask if they want an opinion or a listener.",
+     "f": "Next time someone talks, ask if they want an opinion or an ear."
     },
     {
-     "m": "Tell one person today something you are carrying, without waiting to be asked.",
-     "f": "Say one thing you have been holding, to one person, before they ask."
+     "m": "Tell one person today something you have been carrying.",
+     "f": "Say one thing you have been carrying to a person you trust."
     },
     {
-     "m": "Give each person who talks to you a time, and let them finish inside it.",
-     "f": "Put a time on the conversation and hold to it kindly."
+     "m": "Set a time for each person who talks to you. Let them finish in it.",
+     "f": "Set a time for each person who talks to you, and keep to it."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you understand the person in front of you and pass it to the team, and the credit goes to whoever executed. Once a month, put one thing you understood early into the report.",
-     "f": "At work the reading of people is yours, and the credit goes to whoever executed. Once a month, write down one thing you understood before anyone else did."
+     "m": "At work you understand the person in front of you and tell the team. The credit goes to whoever acted.",
+     "f": "At work you read the person in front of you and tell the team. Note one thing you understood early in the report each month."
     },
     "love": {
-     "m": "In a relationship you listen a great deal and say very little. Write a short message with one thing you want, and send it.",
-     "f": "In a relationship the listening is constant and the asking is rare. Write one thing you would like, in one line, and send it."
+     "m": "With people close to you, you listen a lot and say little. Write a short message with one thing you want.",
+     "f": "In a close relationship you listen a lot and say little. Send a short message with one thing you want."
     },
     "pressure": {
-     "m": "When pressure rises you close down and keep hearing complaints you cannot carry. Walk for half an hour alone.",
-     "f": "When pressure rises the door shuts and the complaints keep arriving anyway. Take half an hour outside."
+     "m": "When the pressure grows, you close and listen to people's complaints. Walk half an hour alone.",
+     "f": "When the pressure grows, you go quiet and take in people's complaints. Go out for half an hour alone."
     }
    },
    "themes": [
@@ -1609,7 +1645,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -1634,7 +1670,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -1643,8 +1679,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -1654,7 +1690,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -1664,12 +1700,12 @@
     }
    ],
    "essence": {
-    "m": "You hear past the words and keep the people inside the wall, and the cost stays yours.",
-    "f": "You hear past the words and give inside the wall, and the asking rarely comes back to you."
+    "m": "You hear further than the words, and you understand before anyone explains.",
+    "f": "You hear further than the words, and you carry the worry of those around you."
    },
    "step": {
-    "m": "Choose one person you always listen to, and ask them to listen to you today.",
-    "f": "Pick the person you always hear out, and ask for the same today."
+    "m": "Pick one person you always listen to, and ask them to hear you today.",
+    "f": "Choose one person you always listen to, and ask to be heard today."
    }
   }
  },
