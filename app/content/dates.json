@@ -5186,6 +5186,405 @@
   },
   "gender": "both"
  },
+ "20-2-1991": {
+  "gender": "f",
+  "arz": {
+   "name": {
+    "f": "اللي بتسمع أكتر مما بتتكلم",
+    "m": "اللي بتسمع أكتر مما بتتكلم"
+   },
+   "bridge": {
+    "f": "بتسمعي لحد ما يخلص. بعدها بتسألي سؤال واحد. الناس بتحكي لك أكتر من اللي ناويين. وانتي بتشيلي الكلام معاكي. الخطر إنك تسمعي الكل، ومحدش يسمعك.",
+    "m": "بتسمعي لحد ما يخلص. بعدها بتسألي سؤال واحد. الناس بتحكي لك أكتر من اللي ناويين. وانتي بتشيلي الكلام معاكي. الخطر إنك تسمعي الكل، ومحدش يسمعك."
+   },
+   "detail": {
+    "image": {
+     "f": "كرسي جنب الشباك، وواحدة قاعدة بتسمع.",
+     "m": "كرسي جنب الشباك، وواحدة قاعدة بتسمع."
+    },
+    "traits": [
+     {
+      "f": "بتسمعي النبرة قبل الكلمة.",
+      "m": "بتسمعي النبرة قبل الكلمة."
+     },
+     {
+      "f": "بتسيبي اللي بيحكي يوصل لآخره.",
+      "m": "بتسيبي اللي بيحكي يوصل لآخره."
+     },
+     {
+      "f": "بتسألي سؤال واحد يفتح الكلام تاني.",
+      "m": "بتسألي سؤال واحد يفتح الكلام تاني."
+     },
+     {
+      "f": "سكوتك مش موافقة. ده مساحة.",
+      "m": "سكوتك مش موافقة. ده مساحة."
+     },
+     {
+      "f": "بتعرفي اللي قدامك محتاج إيه قبل ما يقول.",
+      "m": "بتعرفي اللي قدامك محتاج إيه قبل ما يقول."
+     },
+     {
+      "f": "بتدي الحاجة قبل ما حد يطلب.",
+      "m": "بتدي الحاجة قبل ما حد يطلب."
+     },
+     {
+      "f": "بتفتكري اللي اتقال المرة اللي فاتت. وبتوصليه باللي بيتقال دلوقتي.",
+      "m": "بتفتكري اللي اتقال المرة اللي فاتت. وبتوصليه باللي بيتقال دلوقتي."
+     },
+     {
+      "f": "بتسمعي التفسير الغلط للآخر. وبعدين تقولي الصح في جملة.",
+      "m": "بتسمعي التفسير الغلط للآخر. وبعدين تقولي الصح في جملة."
+     },
+     {
+      "f": "بتسكتي في الوقت اللي فيه ظلم. وبعدها بتندمي.",
+      "m": "بتسكتي في الوقت اللي فيه ظلم. وبعدها بتندمي."
+     },
+     {
+      "f": "بتشتغلي بالكلام. والورق بيتعبك.",
+      "m": "بتشتغلي بالكلام. والورق بيتعبك."
+     },
+     {
+      "f": "بتستني حد يسألك انتي عايزة إيه. ومحدش بيسأل.",
+      "m": "بتستني حد يسألك انتي عايزة إيه. ومحدش بيسأل."
+     }
+    ],
+    "chals": [
+     {
+      "f": "بتفضلي سامعة لحد ما حد ينسى يسألك.",
+      "m": "بتفضلي سامعة لحد ما حد ينسى يسألك."
+     },
+     {
+      "f": "بتقولي إنك كويسة. وانتي شايلة همّ مش بتاعك.",
+      "m": "بتقولي إنك كويسة. وانتي شايلة همّ مش بتاعك."
+     },
+     {
+      "f": "غضبك بيطلع بعد ما تسمعي كتير.",
+      "m": "غضبك بيطلع بعد ما تسمعي كتير."
+     },
+     {
+      "f": "بتسمعي شكاوى الكل. ومحدش بيسمع شكواك.",
+      "m": "بتسمعي شكاوى الكل. ومحدش بيسمع شكواك."
+     },
+     {
+      "f": "بتقفلي بابك بعد ما تسمعي كتير.",
+      "m": "بتقفلي بابك بعد ما تسمعي كتير."
+     },
+     {
+      "f": "بتشلي شغل حد تاني. وبعدها بتتأخري في شغلك.",
+      "m": "بتشلي شغل حد تاني. وبعدها بتتأخري في شغلك."
+     },
+     {
+      "f": "بتفضلي ساكتة عن نفسك، والناس بتفتكر إن مفيش حاجة عندك.",
+      "m": "بتفضلي ساكتة عن نفسك، والناس بتفتكر إن مفيش حاجة عندك."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "النهاردة، قولي حاجة عن يومك قبل ما حد يحكي.",
+      "m": "النهاردة، قولي حاجة عن يومك قبل ما حد يحكي."
+     },
+     {
+      "f": "اسألي حد عن حاجة تخصه، مش عن اللي محتاجه منك.",
+      "m": "اسألي حد عن حاجة تخصه، مش عن اللي محتاجه منك."
+     },
+     {
+      "f": "اسمعي لحد يخلص من غير ما تقاطعي.",
+      "m": "اسمعي لحد يخلص من غير ما تقاطعي."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "بتفهمي اللي قدامك قبل ما يتكلم. والفضل بيروح للي بيتكلم. قولي اللي فهمتيه.",
+      "m": "بتفهمي اللي قدامك قبل ما يتكلم. والفضل بيروح للي بيتكلم. قولي اللي فهمتيه."
+     },
+     "love": {
+      "f": "مع اللي قريب منك بتسمعي كل حاجة. قولي حاجة انتي محتاجاها.",
+      "m": "مع اللي قريب منك بتسمعي كل حاجة. قولي حاجة انتي محتاجاها."
+     },
+     "pressure": {
+      "f": "لما الضغط بيزيد بتسمعي الكل، وبعدها بتقفلي. قولي إنك محتاجة ساعة.",
+      "m": "لما الضغط بيزيد بتسمعي الكل، وبعدها بتقفلي. قولي إنك محتاجة ساعة."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "بتسمعي الكل. وبتسكتي عن نفسك. واللي بتحتاجيه إنك تطلبي حد يسمعك.",
+     "m": "بتسمعي الكل. وبتسكتي عن نفسك. واللي بتحتاجيه إنك تطلبي حد يسمعك."
+    },
+    "step": {
+     "f": "النهاردة، قولي لحد واحد: أنا محتاجة أتكلم شوية.",
+     "m": "النهاردة، قولي لحد واحد: أنا محتاجة أتكلم شوية."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "f": "The One Who Listens More Than She Speaks",
+    "m": "The One Who Listens More Than She Speaks"
+   },
+   "bridge": {
+    "f": "You listen until it is finished. Then you ask one question. People tell you more than they meant to. You carry their words home. The risk is that you hear everybody, and nobody hears you.",
+    "m": "You listen until it is finished. Then you ask one question. People tell you more than they meant to. You carry their words home. The risk is that you hear everybody, and nobody hears you."
+   },
+   "detail": {
+    "image": {
+     "f": "A chair by the window, and a woman sitting in it listening.",
+     "m": "A chair by the window, and a woman sitting in it listening."
+    },
+    "traits": [
+     {
+      "f": "You hear the tone under the words.",
+      "m": "You hear the tone under the words."
+     },
+     {
+      "f": "You let somebody finish the whole story.",
+      "m": "You let somebody finish the whole story."
+     },
+     {
+      "f": "You ask one question that reopens it.",
+      "m": "You ask one question that reopens it."
+     },
+     {
+      "f": "Your silence is not agreement. It is space.",
+      "m": "Your silence is not agreement. It is space."
+     },
+     {
+      "f": "You know what somebody needs before they say it.",
+      "m": "You know what somebody needs before they say it."
+     },
+     {
+      "f": "You hand over the thing before it is asked for.",
+      "m": "You hand over the thing before it is asked for."
+     },
+     {
+      "f": "You bring up what was said before. You put it beside what is said now.",
+      "m": "You bring up what was said before. You put it beside what is said now."
+     },
+     {
+      "f": "You let a wrong explanation finish. Then you say the right one, short.",
+      "m": "You let a wrong explanation finish. Then you say the right one, short."
+     },
+     {
+      "f": "You go quiet when something unfair happens. Then you regret the quiet.",
+      "m": "You go quiet when something unfair happens. Then you regret the quiet."
+     },
+     {
+      "f": "Your work is talk. Paper slows you.",
+      "m": "Your work is talk. Paper slows you."
+     },
+     {
+      "f": "You leave it to somebody to ask what you want. Nobody does.",
+      "m": "You leave it to somebody to ask what you want. Nobody does."
+     }
+    ],
+    "chals": [
+     {
+      "f": "You listen so long that nobody thinks to ask you.",
+      "m": "You listen so long that nobody thinks to ask you."
+     },
+     {
+      "f": "You say you are fine. You carry worry that is not yours.",
+      "m": "You say you are fine. You carry worry that is not yours."
+     },
+     {
+      "f": "Your anger comes out after you have listened too long.",
+      "m": "Your anger comes out after you have listened too long."
+     },
+     {
+      "f": "You take in everybody's complaints. Yours waits.",
+      "m": "You take in everybody's complaints. Yours waits."
+     },
+     {
+      "f": "You shut your door after hearing too much.",
+      "m": "You shut your door after hearing too much."
+     },
+     {
+      "f": "You carry somebody else's work. Then your own runs late.",
+      "m": "You carry somebody else's work. Then your own runs late."
+     },
+     {
+      "f": "You stay quiet about yourself, and people think there is nothing there.",
+      "m": "You stay quiet about yourself, and people think there is nothing there."
+     }
+    ],
+    "boosts": [
+     {
+      "f": "Today, say one thing about your day before anybody starts.",
+      "m": "Today, say one thing about your day before anybody starts."
+     },
+     {
+      "f": "Ask somebody about themselves, not about what they need from you.",
+      "m": "Ask somebody about themselves, not about what they need from you."
+     },
+     {
+      "f": "Listen to somebody to the end without cutting in.",
+      "m": "Listen to somebody to the end without cutting in."
+     }
+    ],
+    "life": {
+     "work": {
+      "f": "You understand the person in front of you before they speak. The credit goes to whoever talks. Say what you understood.",
+      "m": "You understand the person in front of you before they speak. The credit goes to whoever talks. Say what you understood."
+     },
+     "love": {
+      "f": "With people close to you, you hear everything. Say one thing you need.",
+      "m": "With people close to you, you hear everything. Say one thing you need."
+     },
+     "pressure": {
+      "f": "When pressure rises you hear everybody, then close. Say that you need an hour.",
+      "m": "When pressure rises you hear everybody, then close. Say that you need an hour."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "f": "You hear everybody out. You stay quiet about yourself. What you need is to ask somebody to listen.",
+     "m": "You hear everybody out. You stay quiet about yourself. What you need is to ask somebody to listen."
+    },
+    "step": {
+     "f": "Today, tell one person: I need to talk for a while.",
+     "m": "Today, tell one person: I need to talk for a while."
+    }
+   }
+  }
+ },
  "21-12-1975": {
   "arz": {
    "name": {
