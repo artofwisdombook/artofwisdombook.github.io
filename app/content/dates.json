@@ -2885,29 +2885,29 @@
     ],
     "boosts": [
      {
-      "m": "النهاردة، قولي لحد إنك محتاجة مساعدته في حاجة.",
+      "m": "النهاردة، اطلب من حد يخلّص لك حاجة صغيرة.",
       "f": "النهاردة، قولي لحد إنك محتاجة مساعدته في حاجة."
      },
      {
-      "m": "سجّلي اللي عملتيه، وابعتي التحديث قبل ما تسلمي.",
+      "m": "اكتب اللي عملته قبل ما تسلّم الحاجة.",
       "f": "سجّلي اللي عملتيه، وابعتي التحديث قبل ما تسلمي."
      },
      {
-      "m": "سيبي حاجة مكسورة من غير ما تصلحيها النهاردة.",
+      "m": "النهاردة، اختار حاجة واحدة تصلّحها وسيب الباقي.",
       "f": "سيبي حاجة مكسورة من غير ما تصلحيها النهاردة."
      }
     ],
     "life": {
      "work": {
-      "m": "في الشغل بتاخدي المشروع المهدود، وبعدها بيتحسب على اللي استلمه. سجّلي اللي عملتيه، وابعتي التحديث قبل ما تسلمي.",
+      "m": "في الشغل بتاخد الحاجة اللي وقفت، وبتصلّحها في وقت مش بتاعك. قول إيه اللي هيتأخر قبل ما تبدأ.",
       "f": "في الشغل بتاخدي المشروع المهدود، وبعدها بيتحسب على اللي استلمه. سجّلي اللي عملتيه، وابعتي التحديث قبل ما تسلمي."
      },
      "love": {
-      "m": "في العلاقة بتصلحي خلاف مش بتاعك، وبعدها بتقفي في النص لوحدك. اسألي الطرفين عايزين إيه قبل ما تبدئي.",
+      "m": "مع اللي قريب منك بتصلّح على طول، وبعدها بتلاقي إنك فهمت غلط. اسأل الأول إيه اللي حصل.",
       "f": "في العلاقة بتصلحي خلاف مش بتاعك، وبعدها بتقفي في النص لوحدك. اسألي الطرفين عايزين إيه قبل ما تبدئي."
      },
      "pressure": {
-      "m": "وقت الضغط بتصلحي أسرع وبتغلطي أكتر، والتصليح الغلط بيكلّف ضعف الوقت. قولي: هقف وأراجع قبل ما أفك حاجة.",
+      "m": "وقت الضغط بتشتغل بإيدك بدل ما تفكر، والغلط بيكلّف ضعف الوقت. قول: هقف أراجع قبل ما أفك حاجة.",
       "f": "وقت الضغط بتصلحي أسرع وبتغلطي أكتر، والتصليح الغلط بيكلّف ضعف الوقت. قولي: هقف وأراجع قبل ما أفك حاجة."
      }
     },
@@ -2982,11 +2982,11 @@
      }
     ],
     "essence": {
-     "m": "بتصلحي اللي الناس سابته، واللي بتحتاجيه إن حد يصلح لك انتي حاجة مرة.",
+     "m": "بتصلّح اللي الناس سابته، ومحتاج إن حد يصلّح لك حاجة مرة.",
      "f": "بتصلحي اللي الناس سابته، واللي بتحتاجيه إن حد يصلح لك انتي حاجة مرة."
     },
     "step": {
-     "m": "النهاردة، سيبي حاجة مكسورة في حالها، وامشي.",
+     "m": "النهاردة، متصلّحش حاجة محدش طلبها، وسيبها.",
      "f": "النهاردة، سيبي حاجة مكسورة في حالها، وامشي."
     }
    }
@@ -3083,29 +3083,29 @@
     ],
     "boosts": [
      {
-      "m": "Today, tell somebody you need their help with something.",
+      "m": "Today, ask somebody to finish one small thing for you.",
       "f": "Today, tell somebody you need their help with something."
      },
      {
-      "m": "Write down what you did, and send the update before you hand over.",
+      "m": "Write down what you did before you hand the thing over.",
       "f": "Write down what you did, and send the update before you hand over."
      },
      {
-      "m": "Leave one broken thing unfixed today.",
+      "m": "Today, pick one thing to fix and leave the rest.",
       "f": "Leave one broken thing unfixed today."
      }
     ],
     "life": {
      "work": {
-      "m": "At work you take the project that collapsed, and then it is counted against whoever took it. Write down what you did, and send the update before you hand over.",
+      "m": "At work you take the thing that stopped, and you fix it on time that is not yours. Say what will slip before you start.",
       "f": "At work you take the project that collapsed, and then it is counted against whoever took it. Write down what you did, and send the update before you hand over."
      },
      "love": {
-      "m": "In a relationship you fix an argument that is not yours, and then stand in the middle alone. Ask both sides what they want before you start.",
+      "m": "With the person close to you, you fix it straight away, then find you read it wrong. Ask what happened first.",
       "f": "In a relationship you fix an argument that is not yours, and then stand in the middle alone. Ask both sides what they want before you start."
      },
      "pressure": {
-      "m": "When the pressure rises you repair faster and get it wrong more, and a wrong repair costs double the hours. Say: I will stop and check before I take anything apart.",
+      "m": "Under pressure you work with your hands instead of thinking, and the wrong move costs double the hours. Say: I will stop and check before I take anything apart.",
       "f": "When the pressure rises you repair faster and get it wrong more, and a wrong repair costs double the hours. Say: I will stop and check before I take anything apart."
      }
     },
@@ -3180,11 +3180,11 @@
      }
     ],
     "essence": {
-     "m": "You fix what people left behind, and what you need is somebody repairing something for you once.",
+     "m": "You fix what people left behind, and you need somebody to fix one thing for you once.",
      "f": "You fix what people left behind, and what you need is somebody repairing something for you once."
     },
     "step": {
-     "m": "Today, leave one broken thing where it is, and walk away.",
+     "m": "Today, do not fix anything nobody asked for. Leave it.",
      "f": "Today, leave one broken thing where it is, and walk away."
     }
    }
