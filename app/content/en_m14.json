@@ -1193,7 +1193,7 @@
    "f": "The Gentle Steady Protector"
   },
   "bridge": {
-   "m": "You read a room before anyone speaks, and you act on what you read. You take on the worry of people around you before they ask, and you fix what breaks without telling anyone. The result is that people rely on you, you reach the end of the day tired and nobody knows, and you get upset about something nobody can name. What you need is two things: say what you need in plain words, and let some things that are not yours get solved without you.",
+   "m": "You read people before they speak. You act on what you read. You take on the worry of people around you before they ask. You fix what breaks alone. People lean on you. You reach the end of the day tired, and nobody knows. What you need is two things: say what you need in plain words, and let what is not yours get solved without you.",
    "f": "You read a room before anyone speaks, and you act on it. You take on the worry of everyone near you before they ask, and the fixing gets done quietly. People come to rely on that, and you reach the end of the day worn out with nobody the wiser, and the upset arrives with no explanation attached. Two things would help: saying what you need out loud, and leaving some things that are not yours to be handled by somebody else."
   },
   "detail": {
@@ -1203,87 +1203,87 @@
    },
    "traits": [
     {
-     "m": "You read people without being told: the shift in mood, the sentence that hides something, the moment a joke is covering a fact.",
+     "m": "You understand people before they speak.",
      "f": "People arrive and their state is already clear to you, and you know which of their sentences is real and which is politeness."
     },
     {
-     "m": "You are realistic and you think before you move. No step gets taken until you can see where it lands, which is why you are the calmest person in the room when a decision is being made.",
+     "m": "You are practical. You think before you move.",
      "f": "You see the result of a decision before you make it, so you take your time, and people read the time as hesitation while you are watching something they cannot see."
     },
     {
-     "m": "You keep your plans and your secrets to yourself and let the result speak, which is what gives your word weight when you finally use it.",
+     "m": "You keep things to yourself. You do not tell people your plans.",
      "f": "What is yours stays yours, and people feel the distance it creates even while they trust you with their own."
     },
     {
-     "m": "Your memory for detail is exact: the occasion, the sentence, who did what. Favours get returned, and the people who hurt you are remembered.",
+     "m": "Your memory for detail is strong. You remember the word and the moment.",
      "f": "You remember what was said and what was done, you repay what was good, and sometimes you carry an incident longer than the people in it did."
     },
     {
-     "m": "You protect the people you love in the practical sense: you are the one standing behind them, carrying the responsibility, not only the warmth.",
+     "m": "You protect the people you love. You stand behind them.",
      "f": "Love, for you, is work rather than words. You keep asking whether they are all right, and you stop saying what you need in return."
     },
     {
-     "m": "Loyalty is not cheap with you. Anyone inside the circle stays inside, and betrayal or a hit at your dignity is a red line.",
+     "m": "Your loyalty is not cheap. Whoever is inside your circle stays.",
      "f": "Anyone who gets into your life tends to stay, which is why some relationships outlast their usefulness by years."
     },
     {
-     "m": "The circle is small on purpose. You know plenty of people and trust very few, because caution is your default.",
+     "m": "Your circle is small on purpose. The ones you trust are few.",
      "f": "You know a lot of people and trust a handful, and the reason is that you were burned once and are not volunteering for it again."
     },
     {
-     "m": "People come to you to complain. You know how to hold someone and how to advise them, which is why the closest ones bring you their problems.",
+     "m": "People come to you to complain. You can hold them and advise.",
      "f": "People come to tell you things and complain, and you listen and advise and end up carrying the problem, and nobody asks how you are."
     },
     {
-     "m": "You lead without raising your voice. Authority, for you, comes from steadiness and from doing what you said you would do.",
+     "m": "You lead without raising your voice. Your weight comes from being steady.",
      "f": "You work without raising your voice and let the work speak, and the result is that whoever is louder takes the credit for what you did."
     },
     {
-     "m": "You have a long patience. Things get built step by step, and the projects that take years do better with you than the ones that finish in a month.",
+     "m": "You have a long breath. You build a thing step by step.",
      "f": "Your ambition is long and it gets worked on quietly. Years go into one thing, and people see the result once and assume it was quick."
     },
     {
-     "m": "Unusual ideas get turned into something you can touch. A thought does not stay in your head; it comes down and gets used.",
+     "m": "You turn ideas into something you can hold. You bring them down and use them.",
      "f": "You take an unconventional idea and put it on the ground, and the part you have not solved is getting anyone to notice it was yours."
     }
    ],
    "chals": [
     {
-     "m": "You want to settle and you want to change at the same time. Part of you wants the quiet and the safety, part wants the routine broken, and the argument between them shows up as hesitation in decisions that matter.",
+     "m": "You want to settle and you want to change. So you hesitate.",
      "f": "Settling and changing pull against each other, so you stay for years in a place you are not comfortable in and tell yourself it is temporary."
     },
     {
-     "m": "You keep it inside. Showing weakness feels like being smaller, so the pain stays unspoken and help is not requested, even from the closest people.",
+     "m": "You keep it inside. Showing weakness makes you smaller.",
      "f": "You read complaining as weakness, so you say nothing and carry it until you have convinced yourself you do not need anyone."
     },
     {
-     "m": "Your mood changes without notice. You withdraw to rest, and people take the withdrawal as being angry with them.",
+     "m": "Your mood turns without warning. You withdraw to rest.",
      "f": "A long silence ends in an explosion at the nearest person over something small, and whoever catches it did not cause it, and you apologise for the tone only."
     },
     {
-     "m": "You put up with a great deal and then end everything at once. If a line is crossed, the reaction is hard and final, and years of a relationship can end in an hour.",
+     "m": "You are patient a long time, then you end everything at once.",
      "f": "Your anger comes out as tiredness, and people read the tiredness as distance, so nothing gets said at all."
     },
     {
-     "m": "Holding your position makes you stubborn. Once you are convinced, giving ground is hard, and admitting a mistake is harder than living with it.",
+     "m": "Once you are convinced, it is hard to give ground.",
      "f": "Once you are convinced, negotiation closes. Conceding looks like losing, and the apology comes later than it should, if it comes."
     },
     {
-     "m": "You carry more than you can hold. The sense of responsibility puts everyone's worry on your side of the table, and it costs you where nobody can see it.",
+     "m": "You carry more than you can hold. You take everybody's worry alone.",
      "f": "The house, the job and everyone's trouble all get carried, and nobody sees it, and you ask for help after it has already gone too far."
     },
     {
-     "m": "Caution turns into suspicion. A strong read on people becomes an expectation of the worst, and new people take longer to trust than they should, at work and in relationships.",
+     "m": "Your caution turns into suspicion. So you are slow to trust.",
      "f": "You build predictions out of small details, and trust arrives late, and at first you read as cold."
     }
    ],
    "boosts": [
     {
-     "m": "Today, say no to one request in a full sentence and give no reason after it.",
+     "m": "Today, before you agree to anything, ask yourself: do I want this, or do I want to please the person in front of me?",
      "f": "Before the next favour, give the honest answer once: not this week."
     },
     {
-     "m": "Keep one hour a week for yourself and tell people it is taken.",
+     "m": "Keep one hour a week for yourself, and tell people it is taken.",
      "f": "Put one hour a week in the diary as taken, and say so out loud."
     },
     {
@@ -1293,15 +1293,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work you take the job nobody wants and finish it on time, so people lean on you. The leaning does not turn into money or a promotion, because nobody can see the work. Once a month, tell your manager one thing you did, with the number.",
+     "m": "You take the work nobody wants, and you finish it on time. People lean on you. The leaning does not turn into money or a promotion. Once a month, put one thing you did in the report, with the number.",
      "f": "At work the unwanted jobs end up with you and they get finished on time. What gets measured is what gets said, so the reliance builds and your name stays out of it. Once a month, put one thing you did in writing, with the number."
     },
     "love": {
-     "m": "In a relationship you are the one who asks first and checks in, and you remember the details. The other person gets used to you running it, and then you are hurt that nobody asks about you. Ask for one thing a week, in one clear sentence: I need this.",
+     "m": "With people close to you, you ask first and you remember the details. They get used to you running it. Then you are hurt that nobody asks about you. Ask for one thing a week: I need this.",
      "f": "In a relationship the checking in starts with you and the details are yours. The other person learns to let you run it, and the hurt comes from nobody asking in return. One request a week, said plainly."
     },
     "pressure": {
-     "m": "When pressure rises you go quiet and keep going, and everyone assumes you are fine. Everything gets finished by someone who is exhausted and alone, and later it comes out over something small. Tell the people around you: I am under pressure, and I need this.",
+     "m": "When pressure rises you go quiet and keep going. Everyone assumes you are fine. You finish everything alone and tired. Then it comes out over something small. Say: I am under pressure, and I need this.",
      "f": "When pressure rises the silence starts and the work continues, and it reads as fine. The finish line gets reached alone, and the explosion comes later over something minor. Say it while it is happening: I am under pressure, and I need this."
     }
    },
@@ -1376,7 +1376,7 @@
     }
    ],
    "essence": {
-    "m": "You read people before they speak, carry their worry before they ask, and hold your position after somebody objects, and the cost of all three lands on you.",
+    "m": "You read people before they speak. You carry their worry before they ask. People lean on you, and you get tired alone. What you need is to say what you need in plain words.",
     "f": "You read the room early and carry the worry of everyone in it, and what you need is to say the need out loud and let the rest go."
    },
    "step": {
