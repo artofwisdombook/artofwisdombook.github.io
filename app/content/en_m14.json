@@ -7130,119 +7130,137 @@
  "33": {
   "name": {
    "m": "The One Who Sees Five Years Out",
-   "f": "The One Who Sees Five Years Out"
+   "f": "The One Who Plans Five Years Ahead"
   },
   "bridge": {
-   "m": "You live in the version of your life that is five years away. People see the direction and miss the day, and the risk is that you leave the ground you are standing on and keep waiting for what comes next.",
-   "f": "You can see the line from here to five years out, and you make decisions against it. The same distance that makes your plans hold is why the week you are in keeps getting postponed."
+   "m": "You live in a version of your life five years from now. The risk is leaving the ground you are standing on.",
+   "f": "Your life five years from now is where you live. The risk is leaving the ground under your feet."
   },
   "detail": {
    "image": {
-    "m": "A map on the wall with one long line on it that only you can see.",
-    "f": "A calendar five years ahead with one date circled."
+    "m": "A map on the wall with a long line on it, and nobody sees the line but you.",
+    "f": "A notebook with a timeline drawn by hand, and small marks along it."
    },
    "traits": [
     {
-     "m": "You plan five years ahead and you do not know what you are eating tomorrow.",
-     "f": "You plan five years ahead, and what you are eating tomorrow is still undecided."
+     "name": "",
+     "m": "You plan five years ahead and you do not know what you eat tomorrow.",
+     "f": "You plan five years ahead, and tomorrow's meal is not on the map."
     },
     {
-     "m": "When something looks small you leave it, and then it turns out to be what built the large thing.",
-     "f": "When something looks small you skip it, and it turns out the small thing was holding the plan up."
+     "name": "",
+     "m": "When a thing looks small, you drop it, then find it was building the big thing.",
+     "f": "A small thing gets dropped, and later you see it was building the big one."
     },
     {
-     "m": "Does this serve the goal? You are bored by what does not.",
-     "f": "You ask whether a thing serves the goal, and the answer decides how much of you it gets."
+     "name": "",
+     "m": "You are bored by anything that does not serve the goal.",
+     "f": "Anything that does not serve the goal bores you."
     },
     {
-     "m": "You see the line other people cannot see, and you decide on it.",
-     "f": "You see the line nobody else sees, and you decide on it alone."
+     "name": "",
+     "m": "You see the line nobody else sees, and you decide on it.",
+     "f": "The line nobody sees is visible to you, and your decisions rest on it."
     },
     {
-     "m": "You are patient with somebody for the sake of a distant goal.",
-     "f": "You are patient with somebody for a distant goal, and you forget to ask whether they want to come."
+     "name": "",
+     "m": "You are patient with someone for a far goal.",
+     "f": "Patience with someone comes easy when the goal is far."
     },
     {
-     "m": "When a meeting has no direction, you feel it was wasted.",
-     "f": "When a meeting has no direction you are upset, and nobody understands what upset you."
+     "name": "",
+     "m": "When there is no direction, the time feels wasted to you.",
+     "f": "No direction makes you upset, and nobody understands the upset."
     },
     {
-     "m": "You tell the people around you where you are going.",
-     "f": "You tell the people around you where you are going, and then find yourself walking there alone."
+     "name": "",
+     "m": "You tell the people around you where they are going.",
+     "f": "The people around you hear where they are going from you."
     },
     {
-     "m": "You measure everything against a distant goal, so you are bored by work that does not serve it.",
-     "f": "You measure everything against a distant goal and the unmeasured work gets done badly."
+     "name": "",
+     "m": "You measure everything against a far goal, so work that does not serve it bores you.",
+     "f": "Everything gets measured against a far goal, and work outside it bores you."
     },
     {
-     "m": "Who holds the plan? You do, and the others carry it out.",
-     "f": "Who holds the plan? You do, and the others carry it out without seeing it."
+     "name": "",
+     "m": "You hold the plan, and people carry it out.",
+     "f": "The plan sits in your hands, and people carry it out."
     },
     {
-     "m": "You work best on a long project.",
-     "f": "You work best on a long project, and work with no end wears you out."
+     "name": "",
+     "m": "You work better on a long project.",
+     "f": "A long project suits your work."
     },
     {
-     "m": "Is this stage finished, or is something still missing?",
-     "f": "Is this stage finished, or is there still something in it?"
+     "name": "",
+     "m": "You feel this stage is not finished, even when it is.",
+     "f": "This stage feels unfinished, even when it is done."
     }
    ],
    "chals": [
     {
-     "m": "You want to live in the present and you cannot stop thinking about what is coming.",
-     "f": "You want to live in the present and the thinking about next year will not stop."
+     "name": "",
+     "m": "You want to live now, and you cannot stop thinking about what comes.",
+     "f": "You want to live now, and the thinking about later will not stop."
     },
     {
-     "m": "You say you are happy with the plan and then you are annoyed that nobody is following it.",
-     "f": "You say you are content with the plan and then you are annoyed that nobody walks it."
+     "name": "",
+     "m": "You say you are happy with the plan, and you are upset that nobody follows it.",
+     "f": "You say the plan makes you happy, and nobody following it upsets you."
     },
     {
-     "m": "When you say nothing about what bothers you, for the sake of the plan, it all comes out at once.",
-     "f": "When you keep quiet about what bothers you for the sake of the plan, all of it arrives in one go."
+     "name": "",
+     "m": "When you stay quiet about what you dislike for the plan, it all comes out at once.",
+     "f": "What you dislike stays quiet for the plan, then comes out all at once."
     },
     {
-     "m": "The goal changes and you stay where you are.",
-     "f": "The goal moves and you are still standing where you were, and nobody checks."
+     "name": "",
+     "m": "The goal changes while you stand in place.",
+     "f": "The goal changes while you stay where you are."
     },
     {
-     "m": "You lose somebody close because you weigh everything against five years.",
-     "f": "You lose somebody close because everything gets weighed against five years."
+     "name": "",
+     "m": "You lose someone close because you count everything against five years.",
+     "f": "Counting everything against five years costs you someone close."
     },
     {
-     "m": "You plan for what is coming. The person beside you wants to live this month.",
-     "f": "You plan for what is coming, and the person beside you wants to live this month."
+     "name": "",
+     "m": "You plan what comes, and the person with you wants to live this week.",
+     "f": "You plan what comes, and the person close to you wants this month."
     },
     {
+     "name": "",
      "m": "At work you leave the small details.",
-     "f": "At work the small details get left, and they are what stops the project."
+     "f": "At work the small details get left behind."
     }
    ],
    "boosts": [
     {
-     "m": "Today, do one small thing with no plan attached to it.",
-     "f": "Before the next plan, spend one hour in the week you are in."
+     "m": "Do one small thing today that has nothing to do with any plan.",
+     "f": "Do one small thing today that belongs to no plan."
     },
     {
-     "m": "Ask the person beside you what they want from this month.",
-     "f": "Say the five-year plan out loud once, so somebody can answer it."
+     "m": "Write what you will do tomorrow in detail, not next year.",
+     "f": "Write tomorrow in detail, not next year."
     },
     {
-     "m": "Finish one small detail you would normally leave.",
-     "f": "Pick one small task and do it now rather than later."
+     "m": "Ask one person close to you how they see these five years.",
+     "f": "Ask one person close how they see these five years."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who can see where this goes in three years, and the plan is worth having. Put the next ninety days in front of the team, so the plan has something they can do this week.",
-     "f": "You hold the long view and the team cannot see it, so they follow whoever is clearer. Give them the next ninety days in writing."
+     "m": "At work your plan is clear and the doing is late. Pick one small task for tomorrow, and leave the plan on the wall.",
+     "f": "At work the plan is clear and the doing is late. Write the first step only, and do it today."
     },
     "love": {
-     "m": "You are patient for a future together and you forget to ask whether they want that future. Ask the question, and hear the answer.",
-     "f": "You plan the years and forget to ask what they want from this one. Ask them, and let the answer change the plan."
+     "m": "With people close to you, you plan both futures, and they ask about this month. Set one small thing for this month, not the year.",
+     "f": "In a close relationship you plan both futures, and they ask about this month. Set one small thing for this month."
     },
     "pressure": {
-     "m": "Under pressure you retreat into the plan and the present gets postponed. Say one thing that is true about this week.",
-     "f": "Under pressure the planning tightens and the week disappears, and the people around you feel postponed. Say what you are doing and when you will be back in the room."
+     "m": "When the pressure grows, you plan more. Close the plan for two days and look at the people around you.",
+     "f": "When the pressure grows, the planning grows. Close the plan for two days and look around you."
     }
    },
    "themes": [
@@ -7261,7 +7279,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -7286,7 +7304,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -7295,8 +7313,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -7306,7 +7324,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -7316,131 +7334,149 @@
     }
    ],
    "essence": {
-    "m": "You see the line five years out and decide against it, and the same distance that makes the plan hold is why the week keeps waiting.",
-    "f": "You plan far and live there, and what you need is to spend some of the plan on the month you are in."
+    "m": "You see what comes before people do, and then you leave what is under your feet.",
+    "f": "You see what comes before people, and you leave the ground under your feet."
    },
    "step": {
-    "m": "Today, do one thing that only matters this week.",
-    "f": "Before the next plan, ask somebody what they want from this month."
+    "m": "Pick one decision you put off for five years, and take one small step this week.",
+    "f": "Choose one decision delayed for five years, and take one small step this week."
    }
   }
  },
  "34": {
   "name": {
    "m": "The One Who Says It Before Thinking",
-   "f": "The One Who Says It Before Thinking"
+   "f": "The One Whose Word Runs Ahead"
   },
   "bridge": {
-   "m": "You say the thing before you have decided whether to say it. People see the honesty and miss the fallout, and the risk is that a word of yours crosses somebody's ground and you are the one who carries it.",
-   "f": "The sentence is out before you have weighed it, and the room has heard it, and there is no version of the evening where it goes back. The same speed that makes you the most alive person in the room is what costs you the room."
+   "m": "You say the thing before you decide whether to say it. The risk is a word that crosses someone's ground.",
+   "f": "The word comes out of you before you decide whether to say it. The risk is a word crossing someone's ground."
   },
   "detail": {
    "image": {
-    "m": "Talk in a room, and the door open onto people listening.",
-    "f": "A sentence already in the air, and the pause that comes after it."
+    "m": "Talk in a room, and the door open on people listening.",
+    "f": "A sentence said in the middle of talk, and everyone went quiet after it."
    },
    "traits": [
     {
-     "m": "The word comes out before you have thought.",
-     "f": "The word is out before the thought has finished forming."
+     "name": "",
+     "m": "The word comes out before you think.",
+     "f": "A word comes out before the thinking does."
     },
     {
-     "m": "When the room goes quiet, you are the one who opens the subject, and you get the blame for the trouble.",
-     "f": "When the room goes quiet you open the subject, and the trouble gets laid at your door."
+     "name": "",
+     "m": "When the silence gets long, you open the subject.",
+     "f": "A long silence, and you are the one who opens the subject."
     },
     {
-     "m": "Did you mean that? You ask yourself after the word has landed.",
-     "f": "Did you mean that? You ask yourself once it is too late to take back."
+     "name": "",
+     "m": "You ask yourself after the word comes out if you meant it.",
+     "f": "After the word comes out, you ask yourself if you meant it."
     },
     {
-     "m": "You say the true thing fast, other people forget it, and you remember it for a week.",
-     "f": "You say the true thing fast, they forget it, and you are still turning it over a week later."
+     "name": "",
+     "m": "You say the truth fast, people forget it, and you remember it for a week.",
+     "f": "The truth comes out fast, people forget it, and it stays with you a week."
     },
     {
-     "m": "You make a room laugh with one sentence.",
-     "f": "You make a room laugh with one sentence, and then hurt somebody with the next one."
+     "name": "",
+     "m": "You make people laugh with one word.",
+     "f": "One word from you makes people laugh."
     },
     {
-     "m": "When somebody is upset by what you said, you get upset too.",
-     "f": "When somebody is upset by what you said, you get upset and say something bigger."
+     "name": "",
+     "m": "When someone is upset by your word, you are upset too.",
+     "f": "Your word upsets someone, and the upset reaches you too."
     },
     {
-     "m": "You say what nobody else will say.",
-     "f": "What nobody else will say is what comes out of you."
+     "name": "",
+     "m": "You say what nobody says.",
+     "f": "What nobody says gets said by you."
     },
     {
-     "m": "You are direct with the people closest to you, and then they talk to you carefully.",
-     "f": "You are direct with the people closest to you, and afterwards they measure their words with you."
+     "name": "",
+     "m": "You stay plain with the people close to you, and then they talk to you carefully.",
+     "f": "You stay plain with people close to you, and they talk to you carefully after."
     },
     {
-     "m": "Will this meeting remember the sentence? You will forget it, and it will not.",
-     "f": "The meeting will remember the sentence and you will have forgotten it by Thursday."
+     "name": "",
+     "m": "The word stays in people's minds longer than in yours.",
+     "f": "The word lives in people's minds longer than in yours."
     },
     {
-     "m": "You work best in a job that needs talk.",
-     "f": "You work best where talking is the work, and silence in a job tires you."
+     "name": "",
+     "m": "You work better in work that needs talking.",
+     "f": "Work that needs talking suits you better."
     },
     {
-     "m": "Is this agreement resting on a sentence you said in the moment?",
-     "f": "Is this agreement standing on one sentence you let out in the moment?"
+     "name": "",
+     "m": "An agreement rests on a word you said in the moment.",
+     "f": "An agreement can rest on a word you let out."
     }
    ],
    "chals": [
     {
-     "m": "You want to be quiet and you cannot.",
-     "f": "You want to stay quiet and the sentence arrives anyway."
+     "name": "",
+     "m": "You want to stay quiet, and you cannot.",
+     "f": "Staying quiet is what you want, and it will not happen."
     },
     {
-     "m": "You say you did not mean it, and you say the same thing again a week later.",
-     "f": "You say you did not mean it, and the same sentence comes back a week later."
+     "name": "",
+     "m": "You say you did not mean it, and you say the same word a week later.",
+     "f": "You say it was not meant, and the same word comes back a week later."
     },
     {
-     "m": "When you are quiet at home, you say everything somewhere there are people.",
-     "f": "When you are quiet at home, everything gets said somewhere with an audience."
+     "name": "",
+     "m": "When you stay quiet at first, you say everything at once at the end.",
+     "f": "You stay quiet at first, and everything comes out at the end."
     },
     {
-     "m": "Being upset by your own sentence makes you say a bigger one.",
-     "f": "Being upset about your own sentence makes you say a larger one."
+     "name": "",
+     "m": "Being upset by your word makes you say a bigger one.",
+     "f": "Your own word upsets you, and a bigger word follows."
     },
     {
-     "m": "You lose a friendship over one sentence in one evening, and you remember it for years.",
-     "f": "You lose a friendship over one sentence in one evening, and it stays with you for years."
+     "name": "",
+     "m": "You lose a friendship over one word, and remember it for years.",
+     "f": "One word costs you a friendship, and you remember it for years."
     },
     {
-     "m": "You tell the whole truth. The person beside you saves it for a moment that suits them.",
-     "f": "You tell the whole truth, and the person beside you keeps it for a moment that suits them."
+     "name": "",
+     "m": "You say the whole truth, and the person with you remembers it at the wrong time.",
+     "f": "You say the whole truth, and the person close to you remembers it at the wrong time."
     },
     {
-     "m": "At work you give your opinion on somebody who is not in the room.",
-     "f": "At work you give your opinion on somebody who is not in the room, and the room remembers."
+     "name": "",
+     "m": "At work you say your view on someone who is not there.",
+     "f": "At work your view on an absent person gets said."
     }
    ],
    "boosts": [
     {
-     "m": "Today, count to three before the sentence that matters.",
-     "f": "Before the sentence that matters, take one breath and let somebody else speak."
+     "m": "Before you say something, count to ten. If the word goes, let it go.",
+     "f": "Count to ten before you speak. If the word passes, let it pass."
     },
     {
-     "m": "Say the good version of the true thing once.",
-     "f": "Say one hard thing to the person alone."
+     "m": "Pick one day to stay quiet about your view, and write it down.",
+     "f": "Choose one day to keep your view quiet, and write it down."
     },
     {
-     "m": "Let one silence stay a silence today.",
-     "f": "Stay out of one conversation today and let it stay quiet."
+     "m": "Apologise to whoever your word hurt, with no explaining.",
+     "f": "Say sorry to whoever your word hurt, and explain nothing."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who says the thing in the meeting that everybody was avoiding, and it is useful. Put the useful version in writing, once, so it lands without the tone.",
-     "f": "You say it in the room and the room remembers the tone rather than the point. Put the point in writing and keep the tone out of it."
+     "m": "At work one word stays with you for months. Before you speak, ask who will pay for it.",
+     "f": "At work a single word leaves a mark for months. Before you speak, ask who pays for it."
     },
     "love": {
-     "m": "You say the thing in the moment and your partner keeps it for a week. Say the same thing with the thought finished first.",
-     "f": "You say it before you have decided whether you mean it, and your partner holds you to it. Say it once, later, when you have decided."
+     "m": "With people close to you, you talk fast and they remember. Count to ten before the reply, not after the word.",
+     "f": "In a close relationship you say what is in your head fast, and they remember. Count to ten before the reply, not after."
     },
     "pressure": {
-     "m": "Under pressure the sentences come faster and shorter, and they land harder than you meant. Say one sentence and stop talking.",
-     "f": "Under pressure the words come out unedited and the fallout takes the evening. Say less, and say it once."
+     "m": "When the pressure grows, the word comes out faster. Write on paper instead of saying it, even for two minutes.",
+     "f": "When the pressure grows, your words run ahead of you. Put it on paper instead of saying it, even for two minutes."
     }
    },
    "themes": [
@@ -7459,7 +7495,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -7484,7 +7520,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -7493,8 +7529,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -7504,7 +7540,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -7514,131 +7550,149 @@
     }
    ],
    "essence": {
-    "m": "You say it before you have decided to, and the same speed that makes you the liveliest person in the room is what costs you the room.",
-    "f": "You speak before the thought finishes and pay for the sentence, and what you need is the three seconds before it."
+    "m": "You say it before you decide, and then you keep explaining.",
+    "f": "You say it before you decide, and you keep explaining."
    },
    "step": {
-    "m": "Today, take one breath before the sentence that matters.",
-    "f": "Before the next hard sentence, decide whether you mean it."
+    "m": "Pick one word you said that hurt, and tell the person today that you know it hurt.",
+    "f": "Choose one word you said that hurt, and tell the person today that you know."
    }
   }
  },
  "35": {
   "name": {
    "m": "The One Who Hands It On",
-   "f": "The One Who Hands It On"
+   "f": "The One Who Passes On What She Knows"
   },
   "bridge": {
-   "m": "You take what happened to you and turn it into something you can hand to somebody else. People see the generosity and miss the drain, and the risk is that you keep teaching people who take and leave, and forget that your own ground needs somebody planting in it too.",
-   "f": "Whatever you go through comes out the other side as a lesson, and the lesson is for whoever needs it next. The same instinct that makes you the one people learn from is why nobody ever teaches you anything back."
+   "m": "You turn what you went through into something you hand to someone. The risk is teaching people who take and leave.",
+   "f": "You turn what you went through into something you hand on. The risk is teaching people who take and walk away."
   },
   "detail": {
    "image": {
-    "m": "Two chairs, one person explaining and one taking notes.",
-    "f": "A notebook passed across a table with the pages already written."
+    "m": "Two chairs, and one explaining, and the other taking notes.",
+    "f": "A paper with steps written by hand, and someone reading it after you."
    },
    "traits": [
     {
-     "m": "When you learn something, you explain it to somebody.",
-     "f": "When you learn something, it gets explained to somebody before the week ends."
+     "name": "",
+     "m": "When you learn something, you explain it to someone.",
+     "f": "Something you learn gets explained to someone."
     },
     {
-     "m": "When you see the mistake, you explain why it is a mistake, whether or not anybody asked.",
-     "f": "When you see the mistake you explain why it is one, and the explanation arrives uninvited."
+     "name": "",
+     "m": "When you see the mistake, you explain why it is wrong, even unasked.",
+     "f": "A mistake gets explained, even when nobody asked why."
     },
     {
-     "m": "Did anybody ask you to teach them? You get involved anyway.",
-     "f": "Nobody asked you to teach them, and you were already halfway through the explanation."
+     "name": "",
+     "m": "You step in to teach even when nobody asked.",
+     "f": "Teaching starts from you before anyone asks."
     },
     {
-     "m": "You find the lesson in anything that happened, and you keep explaining it until somebody says enough.",
-     "f": "You find the lesson in everything that happened, and you keep going until somebody says enough."
+     "name": "",
+     "m": "You find the lesson in anything that happened, and you keep explaining it.",
+     "f": "The lesson appears in anything that happened, and you keep explaining it."
     },
     {
-     "m": "You give away everything you know.",
-     "f": "You give away everything you know, and then somebody else puts their name on it."
+     "name": "",
+     "m": "You give everything you know.",
+     "f": "Everything you know gets given away."
     },
     {
-     "m": "When people come to learn, they leave and do not come back to say how far they got.",
-     "f": "When people come to learn they leave and do not report back, so you are the one who asks."
+     "name": "",
+     "m": "When people come to learn, they leave and never say where they got.",
+     "f": "People come to learn, leave, and nobody tells you where they got."
     },
     {
-     "m": "You are worn out by people who want it finished fast.",
-     "f": "People who want it finished fast wear you out, and you stay with the one who wants to learn."
+     "name": "",
+     "m": "You are tired by whoever wants to finish fast.",
+     "f": "Whoever wants to finish fast tires you."
     },
     {
-     "m": "You tell the people around you what they need to know, whether or not they asked.",
-     "f": "You tell the people around you what they need to know, asked or not."
+     "name": "",
+     "m": "You tell the people around you what they need to know, even unasked.",
+     "f": "The people around you hear what they need to know, even unasked."
     },
     {
-     "m": "Who taught the person who carried it out?",
-     "f": "Who taught the person who carried it out after you?"
+     "name": "",
+     "m": "You taught the one who carried it out.",
+     "f": "The one who carried it out was taught by you."
     },
     {
-     "m": "You work best in a job that has teaching in it.",
-     "f": "A job with teaching in it is where you work best, and a job with no teaching drains you."
+     "name": "",
+     "m": "You work better in work that includes teaching.",
+     "f": "Work that includes teaching suits you better."
     },
     {
-     "m": "Will this work survive you?",
-     "f": "Will the work survive you, or does it leave with the next person?"
+     "name": "",
+     "m": "You leave work that stays after you.",
+     "f": "Work that stays after you is what you leave."
     }
    ],
    "chals": [
     {
-     "m": "You want to teach everybody and you need somebody to teach you.",
-     "f": "You want to teach everybody and you need somebody to teach you something."
+     "name": "",
+     "m": "You want to teach everyone, and you need someone to teach you.",
+     "f": "Teaching everyone is what you want, and someone should teach you."
     },
     {
-     "m": "You say you are helping, and you stay responsible for somebody who never asked.",
-     "f": "You say you are helping, and you stay responsible for somebody who never asked for it."
+     "name": "",
+     "m": "You say you are helping, and you stay responsible for someone who did not ask.",
+     "f": "You say you help, and the responsibility for someone unasked stays with you."
     },
     {
-     "m": "When you say nothing about what you need, you explain to somebody else how they could help you.",
-     "f": "When you say nothing about what you need, you explain to a third person how they could help."
+     "name": "",
+     "m": "When you stay quiet about what you need, you explain to someone else how to help you.",
+     "f": "Your need stays quiet, and you explain to another person how to help."
     },
     {
-     "m": "The one who takes and leaves gets counted against you, and then you close the lesson to everybody.",
-     "f": "The one who took and left gets counted against you, and the lesson closes for everybody after them."
+     "name": "",
+     "m": "What people take and leave counts against you, and then you close the lesson on everyone.",
+     "f": "People who take and leave count against you, and the lesson closes for everyone."
     },
     {
-     "m": "You lose somebody close because you taught them and forgot to ask.",
-     "f": "You lose somebody close because you taught and forgot to ask what they wanted."
+     "name": "",
+     "m": "You lose someone close because you taught them and forgot to ask.",
+     "f": "Someone close gets taught, and asking them never happens, so they go."
     },
     {
-     "m": "You stay the teacher. The person beside you wants to be a partner.",
-     "f": "You stay the teacher, and the person beside you wanted to be a partner."
+     "name": "",
+     "m": "You stay the teacher, and the person with you wants a partner.",
+     "f": "You stay the teacher, and the person close to you wants a partner."
     },
     {
-     "m": "At work you do somebody else's job so it gets finished.",
-     "f": "At work you do somebody else's job so it gets finished, and yours waits."
+     "name": "",
+     "m": "At work you do someone else's work so it gets finished.",
+     "f": "At work someone else's work gets done by you so it finishes."
     }
    ],
    "boosts": [
     {
-     "m": "Today, ask somebody to teach you one thing.",
-     "f": "Before the next explanation, ask whether they want it."
+     "m": "Ask one person before you explain whether they want to know or want it solved.",
+     "f": "Before explaining, ask if they want to know or want it solved."
     },
     {
-     "m": "Hand one thing over without checking it afterwards.",
-     "f": "Let one person do it their own way and say nothing."
+     "m": "Let one person be wrong today, without saying anything.",
+     "f": "Let one person be wrong today, and say nothing."
     },
     {
-     "m": "Say one thing you need, in plain words, to the person who could give it.",
-     "f": "Ask for help once today, and let it arrive."
+     "m": "Tell one person you learned something from them, and name it.",
+     "f": "Tell one person the thing you learned from them."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the reason three people can do the job now, and your own file does not show it. Put the teaching on the record, once, where it gets counted.",
-     "f": "You train the people who get promoted past you, and the training is invisible in your file. Write it down and put it in front of whoever decides."
+     "m": "At work you teach people and forget yourself. Set one hour a week to learn, and tell someone about it.",
+     "f": "At work people get taught and you forget yourself. Set one hour a week to learn, and tell someone."
     },
     "love": {
-     "m": "You teach your partner instead of asking them what they want, and they feel like a student. Ask one question and let them answer it.",
-     "f": "You explain and correct, and your partner stops offering an opinion. Ask what they think before you tell them."
+     "m": "With people close to you, you stay the teacher, and they want a partner. Ask one question you do not know the answer to, and listen.",
+     "f": "In a close relationship you stay the teacher, and they want a partner. Ask one question you cannot answer, and listen."
     },
     "pressure": {
-     "m": "Under pressure you keep teaching and take on the work of the people you taught, and the week goes. Say what you are carrying and what you are not doing.",
-     "f": "Under pressure you finish other people's work and say nothing about it, and the exhaustion arrives as coldness. Say what you took on and what you are dropping."
+     "m": "When the pressure grows, you explain more. Close the explaining and let the person in front of you do it.",
+     "f": "When the pressure grows, the explaining grows. Close it and let the person in front of you do it."
     }
    },
    "themes": [
@@ -7657,7 +7711,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -7682,7 +7736,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -7691,8 +7745,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -7702,7 +7756,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -7712,12 +7766,12 @@
     }
    ],
    "essence": {
-    "m": "You turn what happened to you into something you can hand on, and the same generosity that makes you the one people learn from is why nobody teaches you back.",
-    "f": "You give the knowledge away and keep nothing for your own ground, and what you need is to be the student sometimes."
+    "m": "You teach what you know, and then you see people walking with what you handed over.",
+    "f": "You teach what you know, and people walk on with what you gave."
    },
    "step": {
-    "m": "Today, ask one person to teach you something you do not know.",
-    "f": "Before the next lesson, ask whether it was wanted."
+    "m": "Pick one thing you know that nobody knows you know, and teach it to one person this week.",
+    "f": "Choose one thing you know, and teach it to one person this week."
    }
   }
  }
