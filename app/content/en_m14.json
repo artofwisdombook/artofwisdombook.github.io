@@ -2575,120 +2575,138 @@
  },
  "11": {
   "name": {
-   "m": "The Steady Quiet Horizon",
-   "f": "The Steady Quiet Horizon"
+   "m": "The One Who Needs the Horizon",
+   "f": "The One Who Keeps the Road Open"
   },
   "bridge": {
-   "m": "You need to see the horizon ahead, and you stop at your line however wide the space gets. People see the movement and never see the fear of being closed in. The risk is that you leave something good because it started to feel narrow.",
-   "f": "You need the horizon in front of you, and you stop at your line. People read you as unsettled while you are avoiding a closing door. The risk is leaving something good the moment it feels tight."
+   "m": "You need the horizon in front of you. You stop at your line, however wide the place. People see the movement, not the fear of being closed in. The risk is leaving something good because it felt narrow.",
+   "f": "You need to see the horizon, and you stop at your line. People think you do not settle, and you are afraid of being locked in. The risk is leaving something good because it became narrow."
   },
   "detail": {
    "image": {
-    "m": "A window open on the sea, and the chair inside the room.",
-    "f": "A long road ahead, and a car parked at the side with the key in it."
+    "m": "An open window on the sea, and the chair inside the room.",
+    "f": "A long road in front of you, and a car at the side."
    },
    "traits": [
     {
-     "m": "You sit in a closed place and have to stand up to breathe.",
-     "f": "A closed room gets to you, and the standing up happens before the thinking."
+     "name": "",
+     "m": "You sit in a closed place and have to get up to breathe.",
+     "f": "You sit in a closed place and have to stand up to breathe."
     },
     {
-     "m": "When routine gets too comfortable, you change the road and feel alive.",
-     "f": "Comfort that lasts too long gets broken, and the breaking feels like air."
+     "name": "",
+     "m": "When the routine gets too comfortable, you change the road.",
+     "f": "When a routine gets too easy, you change the road."
     },
     {
-     "m": "You do not like commitment? Long promises frighten you, nothing more.",
-     "f": "Long promises frighten you, and the excuse is that the timing is wrong."
+     "name": "",
+     "m": "A long promise scares you, and you tell yourself it is not the time.",
+     "f": "A long promise scares you, and you say it is not the time."
     },
     {
-     "m": "You prefer the place with an open door, even when there is more safety behind a closed one.",
-     "f": "An open door beats a safer closed one, every time."
+     "name": "",
+     "m": "You prefer the place with an open door.",
+     "f": "You prefer the place with an open door, even with less safety."
     },
     {
-     "m": "You give people around you more freedom than you get back.",
-     "f": "Freedom gets handed to others generously, and the hurt comes when nobody takes it."
+     "name": "",
+     "m": "You give freedom to people more than you take it.",
+     "f": "You give freedom more than you take it. Then nobody takes it."
     },
     {
-     "m": "When somebody sits with you, they leave space.",
-     "f": "Sitting with you leaves room, and takes time."
+     "name": "",
+     "m": "You move a step outward when someone tries to hold you.",
+     "f": "You step outward when someone tries to hold you."
     },
     {
-     "m": "You move an inch outward when somebody tries to hold you.",
-     "f": "Being held gets answered with an inch of distance."
+     "name": "",
+     "m": "You close the door on yourself at unexpected times.",
+     "f": "You close the door on yourself, and people call it mood."
     },
     {
-     "m": "You close the door on yourself at unexpected times, and people call it mood.",
-     "f": "The door shuts on yourself without warning, and it gets read as temperament."
+     "name": "",
+     "m": "You ask yourself if this place will hold another year.",
+     "f": "You ask yourself every summer if the steady job will hold."
     },
     {
-     "m": "Will this steady job last another year?",
-     "f": "Every summer the same question about the steady job."
+     "name": "",
+     "m": "You work with movement and trying, and paper tires you.",
+     "f": "You work by movement and trying, and paper wears you out."
     },
     {
-     "m": "You work through movement and experiment, and paperwork wears you down.",
-     "f": "Movement and experiment are the work, and the paper is the cost."
+     "name": "",
+     "m": "You let someone take the name of the road, and do not say.",
+     "f": "You open the road for someone, and leave your name off it."
     },
     {
-     "m": "Has anyone asked when you opened the road?",
-     "f": "Has anyone asked when you opened the way?"
+     "name": "",
+     "m": "You change the shape before you change the heart of it.",
+     "f": "You change the shape, then understand what should have changed."
     }
    ],
    "chals": [
     {
-     "m": "You leave good things when they start to feel narrow, and regret it a year later.",
-     "f": "Good things get left at the first tightness, and the regret comes later."
+     "name": "",
+     "m": "You leave good things when they feel narrow, and a year later you regret it.",
+     "f": "Good things go when they feel narrow, and a year later you regret it."
     },
     {
-     "m": "You call the closing safety, and then find yourself in a place you did not choose.",
-     "f": "Closed gets renamed safe, and the room turns out to be somebody else's choice."
+     "name": "",
+     "m": "You call the lock safety, and end up in a place you did not choose.",
+     "f": "You call the lock safety. Months later you are in a place you did not choose."
     },
     {
-     "m": "When somebody tries to hold you, you get upset and call it suffocation.",
-     "f": "Being held reads as suffocation, and the person only wanted to be near."
+     "name": "",
+     "m": "When someone tries to hold you, you are upset, and you call it choking.",
+     "f": "When someone tries to hold you, you are upset, and you say it is choking."
     },
     {
-     "m": "The upset lands on whoever stays put.",
-     "f": "Hurt lands on the one who stays still, and gets read as slowness."
+     "name": "",
+     "m": "Your upset lands on whoever stays in one place.",
+     "f": "Your upset lands on whoever stands still, and they call it slowness."
     },
     {
-     "m": "You promise things and forget that a promise is itself a closing.",
-     "f": "Promises get made, and each one closes something quietly."
+     "name": "",
+     "m": "You promise things, and forget that a promise is also a lock.",
+     "f": "You promise things and forget that a promise is a lock."
     },
     {
-     "m": "Do you close the door on people who want to stay? It costs you the ones who were waiting.",
-     "f": "The door shuts on people who wanted to stay, and the waiting ends."
+     "name": "",
+     "m": "You close the door on whoever wants to stay with you.",
+     "f": "You shut the door on the person who wants to stay near."
     },
     {
-     "m": "At work you leave the project in the middle when it bores you.",
-     "f": "At work the project gets dropped at the boring part."
+     "name": "",
+     "m": "You leave the project in the middle when you are bored.",
+     "f": "You leave the work in the middle, and then look for something new."
     }
    ],
    "boosts": [
     {
-     "m": "Pick one place that feels closed to you, and open an inch in it today.",
-     "f": "Find the place that feels shut, and open an inch of it today."
+     "m": "Pick one place that feels closed, and open it a little.",
+     "f": "Choose one place that feels closed, and open it a little."
     },
     {
-     "m": "Before you leave something this week, write the reason, and if the reason is boredom keep it a month.",
-     "f": "Write the reason before leaving anything, and give boredom one month."
+     "m": "Before you leave something, write the reason. If it is boredom, give it a month.",
+     "f": "Before you go, write the reason. If it is boredom, wait a month."
     },
     {
-     "m": "Tell one person you love that you need to see them regularly.",
-     "f": "Say out loud that regular company is what you need."
+     "m": "Tell one person you love that you need to see them steadily.",
+     "f": "Tell someone you love that you need to see them steadily."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you choose variety, and after a year you feel you built nothing. Take one long project and put it beside the variety, not in place of it.",
-     "f": "At work the variety gets chosen and the building stays undone. One long project, alongside the variety."
+     "m": "At work you choose variety, and a year later you feel you built nothing. Take one long project, and keep it beside the variety.",
+     "f": "At work variety wins, and a year later nothing is built. Take one long project beside the variety."
     },
     "love": {
-     "m": "In a relationship you love the start and the space, and later something goes unsaid. Ask the person with you for one clear thing.",
-     "f": "In a relationship the start and the space are easy, and the unsaid arrives later. One clear request, made out loud."
+     "m": "With people close to you, you love the beginning and the space. Ask for one clear thing.",
+     "f": "In a close relationship you love the beginning and the space, and later something is unsaid. Ask for one thing, plainly."
     },
     "pressure": {
-     "m": "When pressure rises you look for a new place instead of solving the one you are in. Stay where you are for a full week.",
-     "f": "When pressure rises a new place looks like the answer. A week in the current one, before any move."
+     "m": "When the pressure grows, you look for a new place. Stay where you are for a week.",
+     "f": "When the pressure grows, you hunt for a new place. Sit in the same place for a week."
     }
    },
    "themes": [
@@ -2707,7 +2725,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -2732,7 +2750,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -2741,8 +2759,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -2752,7 +2770,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -2762,131 +2780,149 @@
     }
    ],
    "essence": {
-    "m": "You need the horizon, and you stop at your line, and you leave what narrows before you understand why.",
-    "f": "You need the horizon, and the fear of being closed in moves you more than ambition."
+    "m": "You need the horizon in front of you, and you stop at your line.",
+    "f": "You need to see the horizon, and you stop at your line."
    },
    "step": {
-    "m": "Before you leave a place or a job this month, write down what you like about it.",
-    "f": "Write what you like about it before you leave it."
+    "m": "Before you leave a place this month, write what you love about it.",
+    "f": "Before you leave a place this month, list what you love in it."
    }
   }
  },
  "12": {
   "name": {
-   "m": "The Quiet Steady Gatherer",
-   "f": "The Quiet Steady Keeper"
+   "m": "The One Who Gathers Slowly",
+   "f": "The One Who Builds Year by Year"
   },
   "bridge": {
-   "m": "You get richer quietly and you stop at your own line whatever the gain is. People see the slowness and miss the arithmetic, and the risk is that you keep adding to something that finished years ago and call that safety.",
-   "f": "You build up without announcing it and you refuse the quick gain that costs you your terms. What people read as caution is a calculation, and the danger is that the caution outlives the reason for it."
+   "m": "You gather slowly, and you stop at your line whatever the gain. People see the slowness, not the counting. The risk is gathering in something finished and calling it safety.",
+   "f": "You gather slowly, and you stop at your line. People think you want little, and you know that what grows over years does not show in a month. The risk is gathering in something finished."
   },
   "detail": {
    "image": {
-    "m": "A jar of coins, and one more added every month.",
-    "f": "A jar that fills slowly, and nobody is told how full it is."
+    "m": "A jar with coins in it, and every month one more.",
+    "f": "A small planted plot, and every year one more tree."
    },
    "traits": [
     {
-     "m": "You would rather take a small amount every month than one big win once.",
-     "f": "A small amount every month beats one large sum once, and you would say so out loud."
+     "name": "",
+     "m": "You prefer a small amount every month to one big gain.",
+     "f": "You prefer a small amount every month, and the big one makes you uneasy."
     },
     {
-     "m": "When something needs standing over every day, you do the standing. You prefer what grows on its own.",
-     "f": "You lose interest in anything that needs daily pushing and put your effort where it compounds by itself."
+     "name": "",
+     "m": "You prefer the thing that grows on its own.",
+     "f": "When a thing needs attention every day, you work hard at it."
     },
     {
-     "m": "What will this cost in five years? You know before you buy it.",
-     "f": "The five-year cost is clear to you before you pay for anything, and you usually say no on that basis."
+     "name": "",
+     "m": "You know what a thing will cost in five years before you buy it.",
+     "f": "Before you buy, you know what it costs in five years."
     },
     {
-     "m": "Fast spending bothers you, and you see it in people before it shows in their account.",
-     "f": "Quick spending on other people bothers you, and you can spot it before the money is gone."
+     "name": "",
+     "m": "Fast spending bothers you, and you smell it in people.",
+     "f": "Fast spending bothers you, and you see it in people."
     },
     {
+     "name": "",
      "m": "You give without announcing it.",
-     "f": "You give and then watch what it did, sometimes for years."
+     "f": "You give without announcing it, and you look at the effect years later."
     },
     {
-     "m": "When money comes in, you account for every pound of it.",
-     "f": "Money coming in gets counted, and then nothing is said about it."
+     "name": "",
+     "m": "You remember every pound that came in, and you stay quiet.",
+     "f": "You remember every pound, and stay quiet."
     },
     {
-     "m": "With a fast project you ask what it costs in two years.",
-     "f": "The fast project gets one question from you: what does it cost in two years? The person selling it does not enjoy the question."
+     "name": "",
+     "m": "You ask what a fast project costs two years later.",
+     "f": "You ask what a fast project costs two years later, and people tire of it."
     },
     {
-     "m": "You close the door on extra spending, which protects the house and gets called stinginess.",
-     "f": "You close the door on extra spending, which protects the house, and it gets called coldness."
+     "name": "",
+     "m": "You close the door on extra spending, and it is read as stinginess.",
+     "f": "You shut the door on extra spending, and they call it stinginess."
     },
     {
-     "m": "Will the thing that shines now still be there?",
-     "f": "The thing that shines right now usually is not there later, and you say so before anyone invests."
+     "name": "",
+     "m": "You ask if what shines fast will stay.",
+     "f": "You ask whether what shines fast will stay."
     },
     {
-     "m": "You work with arithmetic and patience and you tire of pressure for a fast result.",
-     "f": "You work with arithmetic and patience, and pressure for a fast result wears you down."
+     "name": "",
+     "m": "You work with counting and patience, and a fast result tires you.",
+     "f": "You work with counting and patience, and pressure for a fast result tires you."
     },
     {
-     "m": "Has anyone seen what you built?",
-     "f": "Who saw what you built, and did they see it while you were building it?"
+     "name": "",
+     "m": "You let someone ask what you gathered, and you do not say.",
+     "f": "You stay quiet about what you have gathered."
     }
    ],
    "chals": [
     {
-     "m": "You keep adding to something that finished, and years later the savings are not useful.",
-     "f": "You keep the account growing past the point where it helps, and the years spent doing it do not come back."
+     "name": "",
+     "m": "You gather in something finished, and years later what you gathered is useless.",
+     "f": "You gather in something finished, and years later it is no use."
     },
     {
+     "name": "",
      "m": "You call slowness wisdom, and some of it is fear.",
-     "f": "Slowness gets called wisdom, and part of it is fear of losing what you have."
+     "f": "You call slowness wisdom, and some of it is fear of loss."
     },
     {
-     "m": "When someone spends on themselves you get upset and call it waste.",
-     "f": "When someone spends on themselves your face changes before you speak, and they hear it as a judgement."
+     "name": "",
+     "m": "When someone spends on themselves, you are upset, and you call it waste.",
+     "f": "Someone spending on themselves upsets you, and you call it waste."
     },
     {
-     "m": "Your anger comes out in the account.",
-     "f": "Your anger shows up in the account, and people conclude that money matters to you more than they do."
+     "name": "",
+     "m": "Your upset comes out in the counting.",
+     "f": "Your upset comes out in the counting, and it reads as loving money more than people."
     },
     {
-     "m": "You promise small things and deliver them, and the small promises eat the time.",
-     "f": "Small promises get made and kept, and after a few years the promises have taken the time."
+     "name": "",
+     "m": "You promise small things and keep them, and promises steal the time.",
+     "f": "You promise small things and keep them, and years later the promises took the time."
     },
     {
-     "m": "You close the door on people asking for money. That loses you people who needed it.",
-     "f": "The door closes when money is asked for, and some of the people behind it were not trying it on."
+     "name": "",
+     "m": "You close the door on whoever asks, and you lose people who needed it.",
+     "f": "You close the door on requests, and lose people who needed help."
     },
     {
-     "m": "At work you stay where the money is safe.",
-     "f": "At work you stay in the safe place and let the risk go to somebody else."
+     "name": "",
+     "m": "You stay in a place that is safe, and give up the risk.",
+     "f": "You stay in the safe place, and later regret not moving."
     }
    ],
    "boosts": [
     {
-     "m": "Today, before you say no to a price, work out what the thing is worth to you in a year.",
-     "f": "Before the next no, ask what the thing would be worth to you in a year."
+     "m": "Pick something you gathered years ago that is no use, and decide about it today.",
+     "f": "Choose something gathered years ago that is no use, and settle it today."
     },
     {
-     "m": "Put one payment on something you will use for ten years rather than three.",
-     "f": "Buy the version that lasts, once, and skip the cheap replacement."
+     "m": "Work out what a thing you call luxury costs, and what it takes from.",
+     "f": "Work out what a luxury costs you, and what it takes from."
     },
     {
-     "m": "Tell one person one number you are proud of, without explaining it away.",
-     "f": "Say one number out loud that you usually keep quiet about."
+     "m": "Say in numbers what you are gathering for, and for whom.",
+     "f": "Say in numbers what you save for, and who it is for."
     }
    ],
    "life": {
     "work": {
-     "m": "You take the steady work and finish it on time, and you are the person whose numbers hold. The problem is that nobody sees the arithmetic, so the credit goes to whoever spoke loudest. Once a month, put the numbers in front of the person who decides.",
-     "f": "You do the work that keeps the numbers steady and you do not announce it, so the loud ones get the promotion. Once a month, put your numbers in front of the person who decides."
+     "m": "At work you choose what grows over years, and two years later nobody sees you. Say in numbers what you did each month.",
+     "f": "At work you choose what grows over years, and two years later you are not seen. Put your work in numbers every month."
     },
     "love": {
-     "m": "You show care with money and practical help, and the other person reads it as control. Say the sentence you mean: this is what I want for us.",
-     "f": "You show love by making things safe, and the other person feels managed rather than loved. Say the plain sentence once: this is what I want from you."
+     "m": "With people close to you, you keep the home and the promise, and forget the talking. Write one thing you see in them.",
+     "f": "In a close relationship you keep the home and the promise, and you forget the talking. Write down one thing you see in them."
     },
     "pressure": {
-     "m": "Under pressure you cut everything extra and go quiet, and the people around you think you are angry. Tell them what you are doing: I am tightening things for a while, and it is not about you.",
-     "f": "Under pressure the spending stops and the talking stops with it, and everyone reads the silence as a verdict on them. Say what the silence is: I am tightening things, and it is not about you."
+     "m": "When the pressure grows, you count numbers in your head at night. Write them on paper, close it, and sleep.",
+     "f": "When the pressure grows, numbers run in your head at night. Put the numbers on paper, then close it and sleep."
     }
    },
    "themes": [
@@ -2905,7 +2941,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -2930,7 +2966,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -2939,8 +2975,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -2950,7 +2986,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -2960,12 +2996,12 @@
     }
    ],
    "essence": {
-    "m": "You build quietly, hold your terms and refuse the fast gain, and the same patience that protects you keeps you in places that ended.",
-    "f": "You save what can be saved and count what is spent, and what you need is to spend some of it on the years you are living now."
+    "m": "You gather slowly, and you stop at your line whatever the gain.",
+    "f": "You gather slowly, and you hold your line whatever the gain."
    },
    "step": {
-    "m": "Today, put one number in writing where the person who decides can see it.",
-    "f": "Before the next yes, write the number down and look at it for a minute."
+    "m": "Put everything you own on one page, and the yearly cost beside it.",
+    "f": "List everything you own on one page, with the yearly cost beside it."
    }
   }
  },
