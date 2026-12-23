@@ -1029,12 +1029,12 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var gp = function (x) { return x && typeof x === 'object' && ('m' in x || 'f' in x) ? (state.gender === 'female' ? (x.f || x.m) : (x.m || x.f)) : x; };
     var nm = (MRG2 && MRG2.name) ? String(gp(MRG2.name)) : TXT(P.title);
     var es = (D2 && D2.essence) ? gp(D2.essence) : TXT(P.essence);
-    var three = [];
+    var six = [];
     if (D2 && D2.traits) {
-      D2.traits.slice(0, 3).forEach(function (it) {
+      D2.traits.slice(0, 8).forEach(function (it) {
         var v = gp(it);
         var line = Array.isArray(v) ? v[0] : v;
-        if (line) three.push(String(line).split('. ')[0].replace(/\.$/, '') + '.');
+        if (line) six.push(String(line).split('. ')[0].replace(/\.$/, '') + '.');
       });
     }
     var bg = ctx.createLinearGradient(0, 0, W, H);
@@ -1049,32 +1049,34 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     ctx.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
     ctx.fillStyle = '#e8be64';
     ctx.font = '600 34px Georgia, serif';
-    ctx.fillText(TXT(t().ui.brand), W / 2, 150);
+    ctx.fillText(TXT(t().ui.brand), W / 2, 140);
     ctx.fillStyle = '#f5f5f0';
-    ctx.font = '700 74px Georgia, serif';
-    var y = wrapText(ctx, nm, W / 2, 320, W - 180, 90);
+    ctx.font = '700 72px Georgia, serif';
+    var y = wrapText(ctx, nm, W / 2, 280, W - 180, 88);
     ctx.fillStyle = '#b9c1dc';
-    ctx.font = '400 38px Georgia, serif';
-    y = wrapText(ctx, es, W / 2, y + 80, W - 200, 54);
-    ctx.textAlign = t().dir === 'rtl' ? 'right' : 'left';
+    ctx.font = '400 34px Georgia, serif';
+    y = wrapText(ctx, es, W / 2, y + 70, W - 200, 48);
+    var by = y + 60;
+    ctx.fillStyle = '#e8be64';
+    ctx.font = '600 36px Georgia, serif';
+    var avail = H - 330 - by;
+    var lines = [];
+    six.forEach(function (t2) { lines.push(t2); });
+    var perLine = Math.max(1, Math.min(8, lines.length));
+    var step = Math.min(76, Math.max(48, Math.floor(avail / perLine)));
+    ctx.font = '400 33px Georgia, serif';
+    lines.forEach(function (t2) {
+      ctx.fillStyle = '#e8be64';
+      ctx.font = '600 33px Georgia, serif';
+      ctx.fillText('\u2022  ' + t2, W / 2, by);
+      by += step;
+    });
     ctx.fillStyle = '#e8be64';
     ctx.font = '600 40px Georgia, serif';
-    var ty = y + 120;
-    three.forEach(function (line) {
-      ctx.fillStyle = '#e8be64';
-      ctx.fillText('\u2022', t().dir === 'rtl' ? W - 110 : 110, ty);
-      ctx.fillStyle = '#f5f5f0';
-      ctx.font = '400 36px Georgia, serif';
-      ty = wrapText(ctx, line, t().dir === 'rtl' ? W - 150 : 150, ty, W - 300, 50, t().dir === 'rtl' ? 'right' : 'left') + 40;
-      ctx.font = '600 40px Georgia, serif';
-    });
-    ctx.textAlign = 'center';
-    ctx.fillStyle = '#e8be64';
-    ctx.font = '600 38px Georgia, serif';
-    ctx.fillText(TXT(state.name), W / 2, H - 190);
+    ctx.fillText(TXT(state.name), W / 2, H - 175);
     ctx.fillStyle = '#8892b8';
     ctx.font = '400 26px Georgia, serif';
-    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 110);
+    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 100);
   }
 
   function shareCard() {
