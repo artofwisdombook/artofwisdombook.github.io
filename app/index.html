@@ -574,13 +574,17 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
     if (!state.C) { renderLoading(); return; }
 
+    if ((kind === 'use' || kind === 'cost' || kind === 'step') && MRG && MRG.detail && MRG.detail.traits) {
+      if (state.step < state.steps.length - 1) { state.step += 1; render(); return; }
+    }
     if (kind === 'core') {
+      var MERGED = !!(MRG && MRG.detail && MRG.detail.traits);
       html = card(u.eyebrowCore, MRG && MRG.name ? MRG.name : DECNAME,
-        (MRG && MRG.name ? '<p class="decanName">' + esc(DECNAME) + '</p>' : '') +
+        (MERGED ? '' : (MRG && MRG.name ? '<p class="decanName">' + esc(DECNAME) + '</p>' : '')) +
         (MRG && MRG.detail && MRG.detail.image ? '<p class="image">' + esc(pick(MRG.detail.image)) + '</p>' : '') +
         '<p class="hello">' + esc(g(u.hello).replace('{name}', state.name)) + '</p>' +
-        '<p class="essence">' + esc(DEC ? DEC.essence : P.essence) + '</p>' +
-        '<ul class="traits">' + (DEC ? DEC.traits : P.traits).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>');
+        '<p class="essence">' + esc(MRG && MRG.detail && MRG.detail.essence ? pick(MRG.detail.essence) : (DEC ? DEC.essence : P.essence)) + '</p>' +
+        (MERGED ? '' : '<ul class="traits">' + (DEC ? DEC.traits : P.traits).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'));
 
     } else if (kind === 'use') {
       html = card(u.eyebrowUse, '', '<div class="body"><p class="strong">' + esc(DEC ? DEC.use : P.use) + '</p></div>');
