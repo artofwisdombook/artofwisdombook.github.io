@@ -6698,119 +6698,137 @@
  "31": {
   "name": {
    "m": "The One Who Keeps What Is Told",
-   "f": "The One Who Keeps What Is Told"
+   "f": "The One Who Holds the Secret"
   },
   "bridge": {
-   "m": "People tell you what they hide, and they cannot say why. People see the trust and miss the weight, and the risk is that you become the safe for stories that are not yours and carry them alone.",
-   "f": "Something in the way you listen makes people hand over the thing they have not said out loud. The trust is real and so is the weight, and the weight stays with you after they have gone home lighter."
+   "m": "People tell you what they hide, and they do not know why. The risk is becoming a safe for stories that are not yours.",
+   "f": "People tell you what they hide, and they could not say why. The risk is staying a safe for stories that are not yours."
   },
   "detail": {
    "image": {
     "m": "A locked drawer in a room nobody enters, and the key in your pocket.",
-    "f": "A drawer that is always locked, and only you know what is in it."
+    "f": "A small box on the cupboard, and you are the one who puts in what people said."
    },
    "traits": [
     {
-     "m": "You sit with somebody for half an hour and they tell you something they have told nobody.",
-     "f": "You sit with somebody for half an hour and they tell you something they have told nobody, then ask you to keep it."
+     "name": "",
+     "m": "You sit with someone half an hour, and they tell you what they told nobody.",
+     "f": "Half an hour with you, and they tell what they told nobody."
     },
     {
-     "m": "When people know you do not gossip, they tell you what they tell nobody else.",
-     "f": "When people know you do not gossip, they tell you what they tell nobody else, and then leave it with you."
+     "name": "",
+     "m": "When people know you do not tell, they say things they tell nobody else.",
+     "f": "When people know you do not tell, they tell you what they hide."
     },
     {
-     "m": "Whose secret is this? You know before you take it on.",
-     "f": "Whose secret is this? You know before you agree to hold it."
+     "name": "",
+     "m": "You know whose secret it is before you carry it.",
+     "f": "Before you carry a secret, you know whose it is."
     },
     {
-     "m": "The weight of a secret arrives at an unexpected hour, and nobody asks how you are.",
-     "f": "The weight arrives at an unexpected hour, and nobody thinks to ask how you are carrying it."
+     "name": "",
+     "m": "The weight of a secret reaches you at an unexpected time, and nobody asks how you are.",
+     "f": "A secret's weight lands on you at an odd hour, and nobody asks how you are."
     },
     {
+     "name": "",
      "m": "You know who deserves to know.",
-     "f": "You know who deserves to know, and you decide before anybody asks you to promise."
+     "f": "You know who deserves to know, and you decide before anyone asks you to promise."
     },
     {
-     "m": "When somebody asks for another person's secret, you say no.",
-     "f": "When somebody asks for another person's secret, the answer is no."
+     "name": "",
+     "m": "When someone asks for another person's secret, you say no.",
+     "f": "Another person's secret gets asked for, and the answer is no."
     },
     {
-     "m": "The secrets of two people who are fighting both reach you.",
-     "f": "The secrets of two people who are fighting both reach you, and you stand in the middle holding both."
+     "name": "",
+     "m": "People's secrets reach you without asking.",
+     "f": "Secrets arrive at your door uninvited."
     },
     {
-     "m": "You are good at silence, and the people around you talk more.",
-     "f": "You are good at silence, and the people around you fill it."
+     "name": "",
+     "m": "You stay a quiet friend, and the people around you talk more.",
+     "f": "You are the quiet friend, and people around you talk more."
     },
     {
-     "m": "Who holds the sensitive file? You do, and you carry the responsibility for it.",
-     "f": "The sensitive file is in your hands, and the responsibility came attached to it."
+     "name": "",
+     "m": "You hold the sensitive file, and you carry its responsibility.",
+     "f": "The sensitive file sits with you, and its responsibility too."
     },
     {
-     "m": "You work best where discretion is needed.",
-     "f": "You work best where discretion is needed, and it gets read as coldness."
+     "name": "",
+     "m": "You work better in a place that needs silence.",
+     "f": "You work better in a place that needs silence, and it reads as coldness."
     },
     {
-     "m": "Did anybody ask what you are carrying?",
-     "f": "Has anybody asked what you are carrying, or does nobody think to?"
+     "name": "",
+     "m": "You carry what you carry, and nobody sees the weight.",
+     "f": "What you carry stays unseen, and its weight is yours."
     }
    ],
    "chals": [
     {
-     "m": "You want to tell somebody something you are holding, because it has become heavy.",
-     "f": "You want to tell somebody the thing you are holding, because it has got heavy."
+     "name": "",
+     "m": "You want to tell something you are holding, because it got heavy.",
+     "f": "Something you hold wants telling, because it got heavy."
     },
     {
-     "m": "You say you are fine and then you are tired at an hour nobody expects.",
-     "f": "You say you are fine and then the tiredness arrives at an hour nobody expects."
+     "name": "",
+     "m": "You say you are fine, and you tire at an unexpected time.",
+     "f": "You say you are fine, and the tiredness comes at odd hours."
     },
     {
-     "m": "When you say nothing about what bothers you, to protect the person who told you, you end up alone with it.",
-     "f": "When you keep quiet about what bothers you in order to protect the person who told you, you end up alone with it."
+     "name": "",
+     "m": "When you stay quiet about what bothers you to protect the teller, you end up alone.",
+     "f": "What bothers you stays quiet to protect the teller, and you end up alone."
     },
     {
+     "name": "",
      "m": "Your explosion brings out one thing too many.",
-     "f": "Your explosion brings out one thing more than it should, and the cost is higher."
+     "f": "Your explosion brings out one thing too many, and it tires you more."
     },
     {
-     "m": "You hold a story about somebody close in order to protect somebody else, and then you lose both.",
-     "f": "You hold a story about somebody close to protect a third person, and then you lose both of them."
+     "name": "",
+     "m": "You hold a story about someone close to protect another, and then you lose both.",
+     "f": "A story about someone close gets held to protect another, and both are lost."
     },
     {
-     "m": "You hide things that are not yours from your partner. That builds a wall between you.",
-     "f": "You keep other people's secrets from your partner, and the wall goes up with you on the wrong side of it."
+     "name": "",
+     "m": "You hide things that are not yours, and it builds a wall between you and people.",
+     "f": "You hide other people's secrets, and it builds a wall between you and people."
     },
     {
-     "m": "At work you take the blame for somebody else by saying nothing.",
-     "f": "At work you absorb somebody else's mistake by saying nothing about it."
+     "name": "",
+     "m": "At work you take the blame for someone else by staying quiet.",
+     "f": "At work the blame for someone else lands on you through silence."
     }
    ],
    "boosts": [
     {
-     "m": "Today, tell one person that you are carrying something, without telling them what it is.",
-     "f": "Before the next secret, ask whether you are the right person to hold it."
+     "m": "Tell one person today: I am carrying something heavy, and I will not tell it, but someone should know.",
+     "f": "Tell one person today that you carry something heavy, and will not tell it."
     },
     {
-     "m": "Write down one thing you are holding and put it somewhere that is not your head.",
-     "f": "Hand one story back to the person who owns it, in words."
+     "m": "Pick one secret you carry more than you should, and put it down.",
+     "f": "Choose one secret you carry too long, and put it down."
     },
     {
-     "m": "Ask one person how they are, and stay for the answer.",
-     "f": "Let somebody ask you the question for once."
+     "m": "Ask the person telling you what you should do with the story.",
+     "f": "Ask the person telling you what you are meant to do with it."
     }
    ],
    "life": {
     "work": {
-     "m": "You hold the file nobody else should see, and the holding is invisible and unpaid. Say once that you are the one holding it, so the responsibility is on the record.",
-     "f": "You keep the sensitive material and absorb the blame in silence, and nobody knows it was yours to carry. Put your name on the responsibility, once."
+     "m": "At work you guard information that is not yours, and it loads you past your job. Ask the teller to say who knows what.",
+     "f": "At work the information you guard is not yours, and it loads you past your job. Ask who knows what."
     },
     "love": {
-     "m": "You keep other people's secrets from your partner and the gap fills with suspicion. Say that there is something you cannot share, and that it is not about them.",
-     "f": "You carry what others told you and say nothing, and your partner reads the silence as distance. Say that the silence is not theirs to explain."
+     "m": "With people close to you, you protect other people's secrets, and they feel something is hidden. Tell them: this is not mine, and not about you.",
+     "f": "In a close relationship you protect other people's secrets, and it feels hidden. Tell them: this is not about you."
     },
     "pressure": {
-     "m": "Under pressure you go quiet to protect the person who confided in you, and the quiet isolates you. Tell one person that you are carrying something heavy, without the details.",
-     "f": "Under pressure the secrecy tightens and you disappear into it, and it looks like coldness. Say that you are carrying something, and that you cannot say what."
+     "m": "When the pressure grows, you close more. Talk to one person outside the circle of secrets, even once.",
+     "f": "When the pressure grows, the closing grows. Talk to one person outside the circle of secrets."
     }
    },
    "themes": [
@@ -6829,7 +6847,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -6854,7 +6872,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -6863,8 +6881,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -6874,7 +6892,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -6884,131 +6902,149 @@
     }
    ],
    "essence": {
-    "m": "People hand you what they hide and you keep it, and the same discretion they trust is why you end up alone with the weight of it.",
-    "f": "You hold what you are told and say nothing, and what you need is one person you can tell that you are holding something."
+    "m": "You carry a story that is not yours, and then you carry it for years alone.",
+    "f": "You carry a story that is not yours, and you hold it for years."
    },
    "step": {
-    "m": "Today, tell one person that you are carrying something heavy, without the details.",
-    "f": "Before you accept the next secret, ask whether you should be the one holding it."
+    "m": "Pick one secret you carry, decide who else should know, and tell them.",
+    "f": "Choose one secret you carry, and say who else should know it."
    }
   }
  },
  "32": {
   "name": {
    "m": "The One Who Guards the Door",
-   "f": "The One Who Guards the Door"
+   "f": "The One Who Chooses Who Enters"
   },
   "bridge": {
-   "m": "You decide who comes in, and fast, and your judgement is usually right. People see the boundary and miss the loneliness, and the risk is that you shut out somebody you needed and stand guarding a door nobody came near.",
-   "f": "You read a person in the first minute and you act on the reading, and you are right more often than not. The cost is that the door stays shut for years after the reason for shutting it has gone."
+   "m": "You decide who enters fast, and your judgment mostly turns out right. The risk is closing the door on someone you need.",
+   "f": "You decide who enters fast, and your judgment usually turns out right. The risk is shutting the door on someone you need."
   },
   "detail": {
    "image": {
-    "m": "A door with a new lock on it, and one key in one pocket.",
-    "f": "A door with a fresh lock and the key kept where only one person can find it."
+    "m": "A door with a new lock, and a key in your pocket alone.",
+    "f": "The house door, and someone standing outside asking, and you thinking."
    },
    "traits": [
     {
-     "m": "You feel in the first minute whether somebody belongs in your life.",
-     "f": "You feel in the first minute whether somebody belongs in your life, and you are usually right."
+     "name": "",
+     "m": "You feel in the first minute if this person enters your life.",
+     "f": "In the first minute you feel if this person belongs in your life."
     },
     {
-     "m": "When the door is shut, the people around you are few and chosen.",
-     "f": "When the door is shut the people around you are few and chosen, and it gets read as pride."
+     "name": "",
+     "m": "When the door is closed, the people around you are few and chosen.",
+     "f": "A closed door leaves you with few people, and chosen ones."
     },
     {
-     "m": "Does this one want to come in, or only pass through? You know in the first minute.",
-     "f": "Does this one want to come in? One look tells you, and you decide on the spot."
+     "name": "",
+     "m": "You know the difference between who wants to enter and who wants to pass.",
+     "f": "Who wants to enter and who wants to pass is clear to you."
     },
     {
-     "m": "You know the difference between somebody who enters and somebody who passes, and you decide on it.",
-     "f": "You know the difference between entering and passing through, and you decide on that difference."
+     "name": "",
+     "m": "You decide on that difference between who enters and who passes.",
+     "f": "The difference between who enters and who passes decides for you."
     },
     {
-     "m": "You keep a small number of people.",
-     "f": "You keep a small number of people, and you protect that number more than they protect you."
+     "name": "",
+     "m": "You prefer a small number of people.",
+     "f": "You prefer a small number of people, and you guard them more than they guard you."
     },
     {
-     "m": "When somebody comes in without permission, you close the door.",
-     "f": "When somebody walks in without permission the door closes behind them."
+     "name": "",
+     "m": "When someone enters without permission, you close the door.",
+     "f": "Someone entering without permission gets the door closed."
     },
     {
-     "m": "You close permanently on whoever gets it wrong once.",
-     "f": "Whoever gets it wrong once is closed out for good, and afterwards you decide you were right."
+     "name": "",
+     "m": "You close for good on whoever is wrong once.",
+     "f": "Whoever is wrong once gets closed on for good."
     },
     {
-     "m": "You defend the people inside the door against anybody, including their own family.",
-     "f": "You defend the people inside the door against anybody, including their family."
+     "name": "",
+     "m": "You defend the people inside the door against anyone.",
+     "f": "The people inside the door get defended against anyone."
     },
     {
-     "m": "Is entry an honour with you? People try harder because of it.",
-     "f": "Getting inside your circle counts as an honour, and people work harder for it without being asked."
+     "name": "",
+     "m": "Entering is an honour with you, and people try harder for it.",
+     "f": "Entering is an honour with you, and it makes people try harder."
     },
     {
-     "m": "You work best with a small team you know.",
-     "f": "You work best with a small team you know by name."
+     "name": "",
+     "m": "You work better with a small team you know.",
+     "f": "A small team you know makes your work better."
     },
     {
-     "m": "Does the locked door protect the work or hold it back?",
-     "f": "Does the locked door protect the work, or is it what holds it back?"
+     "name": "",
+     "m": "The closed door protects you, and it keeps a lot from you.",
+     "f": "The closed door protects you, and much stays outside."
     }
    ],
    "chals": [
     {
-     "m": "You want new people in and you cannot open the door.",
-     "f": "You want new people in your life and the door will not open."
+     "name": "",
+     "m": "You want new people to enter, and you cannot open.",
+     "f": "New people should enter, and the door will not open."
     },
     {
-     "m": "You say you are happy with the people around you and then shut out somebody you needed.",
-     "f": "You say you are content with the people around you, and then shut out the one you needed."
+     "name": "",
+     "m": "You say you are happy with the people around you, and you close on someone you need.",
+     "f": "You say the people around you are enough, and close on someone you need."
     },
     {
-     "m": "When somebody inside upsets you, you say nothing and then close them out for good.",
-     "f": "When somebody inside upsets you, you say nothing, and then they are outside permanently."
+     "name": "",
+     "m": "When someone inside upsets you, you go quiet, then shut them out for good.",
+     "f": "When someone inside upsets you, silence comes first, then the door for good."
     },
     {
-     "m": "Your patience runs out by locking everybody out.",
-     "f": "Your patience ends by locking the door on everybody, and you carry the loss alone."
+     "name": "",
+     "m": "Your patience ends with a lock on everyone.",
+     "f": "Your patience ends with a lock on everyone, and you carry the loss."
     },
     {
-     "m": "You keep protecting somebody inside until they become the one who hurts you.",
-     "f": "You keep protecting somebody inside until they are the one doing the damage."
+     "name": "",
+     "m": "You keep protecting someone inside until they are the one hurting you.",
+     "f": "Someone inside gets protected until they are the one who hurts you."
     },
     {
-     "m": "You let in one person only. All the love goes to one place.",
-     "f": "You let in one person only, and when they are late the door closes."
+     "name": "",
+     "m": "You let one person in, and all the love goes to one person.",
+     "f": "One person comes in, and all the love goes there."
     },
     {
-     "m": "At work you close your team off.",
-     "f": "At work you close the team off, and people take it for arrogance."
+     "name": "",
+     "m": "At work you close your team on itself.",
+     "f": "At work you close your team on itself, and people read it as pride."
     }
    ],
    "boosts": [
     {
-     "m": "Today, open one door a crack and leave it open for an hour.",
-     "f": "Before the next no, ask whether the reason is still true."
+     "m": "Open the door today to one person you are standing at the door because of.",
+     "f": "Open the door today to one person you keep standing at the door for."
     },
     {
-     "m": "Tell one person why the door is shut, instead of just shutting it.",
-     "f": "Say one limit out loud instead of enforcing it silently."
+     "m": "Ask one person inside if they feel inside or outside.",
+     "f": "Ask one person inside where they feel they stand with you."
     },
     {
-     "m": "Let one person in on something small today.",
-     "f": "Give one new person a small thing to hold."
+     "m": "Tell one person outside the door what they need to do to enter.",
+     "f": "Tell one person outside what it would take to come in."
     }
    ],
    "life": {
     "work": {
-     "m": "You build a small trusted team and it performs, and the wider organisation reads the closed door as arrogance. Open the door once a month to somebody outside it.",
-     "f": "You protect the team by keeping it small, and the smallness becomes the ceiling. Let one outsider in on one project."
+     "m": "At work you protect the team with a closed door, and chances come from outside. Open the door to one new project this month.",
+     "f": "At work the closed door protects the team and traps the chances. Open one new project's door this month."
     },
     "love": {
-     "m": "You let one person in and everything goes there, so a late reply feels like the whole door. Say what you need instead of closing the door.",
-     "f": "You give the whole of your affection to one person, and a small delay closes the door. Say the sentence instead of shutting it."
+     "m": "With people close to you, you protect those inside hard, and those outside feel unwanted. Tell them what made you open the door.",
+     "f": "In a close relationship you protect those inside hard, and those outside ask about their place. Open one detail without being asked."
     },
     "pressure": {
-     "m": "Under pressure you close the door on everybody and call it protecting them. Tell one person what is happening before the door shuts.",
-     "f": "Under pressure the door shuts on everybody and it looks like coldness. Say one sentence before it closes."
+     "m": "When the pressure grows, you close the door on everyone. Pick one person to open it for.",
+     "f": "When the pressure grows, the door closes on everyone. Choose one person to open it for."
     }
    },
    "themes": [
@@ -7027,7 +7063,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -7052,7 +7088,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -7061,8 +7097,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -7072,7 +7108,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -7082,12 +7118,12 @@
     }
    ],
    "essence": {
-    "m": "You decide who enters and guard the door well, and the same judgement that protects you is why you stand guard at a door nobody is knocking on.",
-    "f": "You keep the circle small and hold it tight, and what you need is to leave one door open for somebody you have not met."
+    "m": "You decide who enters, and then you guard the door more than the people inside.",
+    "f": "You decide who enters, and you stand guard at the door."
    },
    "step": {
-    "m": "Today, leave one door open that you would normally close.",
-    "f": "Before the next lock, check whether the reason still holds."
+    "m": "Pick one person you have closed the door on, and send them a short message.",
+    "f": "Choose one person you closed the door on, and send a short message."
    }
   }
  },
