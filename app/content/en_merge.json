@@ -6350,7 +6350,7 @@
      ]
     },
     {
-     "name": "You give before you are asked",
+     "name": "You give more than asked",
      "m": [
       "You give your time, your money and your food before anyone asks. People get used to it and stop counting it.",
       "You help without being asked, so you become the first person people call. Your time gets taken without anyone asking whether you had any."
@@ -6429,7 +6429,7 @@
    ],
    "chals": [
     {
-     "name": "You agree when you do not want to",
+     "name": "You say yes when you mean no",
      "m": [
       "You agree to things you do not want so that nobody is upset. The person who ends up upset is you.",
       "You say yes while you are unhappy, then do the thing while resenting the person who asked. Saying no at the time is cheaper."
@@ -6587,6 +6587,10 @@
    "essence": {
     "m": "You read how people are doing before they speak, take on their problems before they ask, and hold your position after someone objects. The result is that people depend on you and you are tired on your own. What helps is saying what you need in plain words and leaving what is not yours alone.",
     "f": "You know how people are doing before they speak, you take their troubles before they offer them, and you hold your ground after someone objects. The result is that people lean on you and you are worn out on your own. What helps is saying what you need in plain words and leaving what is not yours alone."
+   },
+   "step": {
+    "m": "This week, before you agree to anything, ask yourself: do I want this, or do I want the person in front of me to be comfortable? If the answer is that you do not want it, say no at the time.",
+    "f": "This week, before you agree to anything, ask yourself: do I want this, or do I want the person in front of me to be comfortable? If the answer is that you do not want it, decline at the moment you are asked."
    }
   }
  }
