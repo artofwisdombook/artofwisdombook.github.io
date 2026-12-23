@@ -510,7 +510,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       var merge = {};
       Object.keys(pair).forEach(function (d) { merge[d + '-' + cyc] = pair[d]; });
       CONTENT_CACHE.dates = res[5] || null;
-      var ov = dateOverride(state.dkey, code);
+      var ov = dateOverride(state.dkey, code, state.gender);
       if (ov && ov.detail) merge[state.dec + '-' + cyc] = ov;
       CONTENT_CACHE.rel = res[3] || null;
       CONTENT_CACHE.complete = res[4] || null;
@@ -528,6 +528,8 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
   /* ---------- form ---------- */
   function setGender(g) {
+    /* the exact-date reading depends on gender, so a cached reading must be rebuilt */
+    if (g && g !== state.gender) { CONTENT_CACHE[state.lang] = null; state.C = null; }
     state.gender = g;
     el('pickM').setAttribute('aria-pressed', g === 'male');
     el('pickF').setAttribute('aria-pressed', g === 'female');
@@ -619,14 +621,18 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
      e.g. "21-2-2000", and holds one reading per language under "arz" and "en". A date in
      that file wins over the year for the language the visitor picked; every other date
      and every other language is untouched. */
-  function dateOverride(key, code) {
+  function dateOverride(key, code, gender) {
     if (!key || !CONTENT_CACHE.dates) return null;
     var e = CONTENT_CACHE.dates[key];
-    var r = e && e[code];
+    if (!e) return null;
+    /* a date reading is written for one gender; a visitor of the other gender gets the
+       normal year reading instead of a reading whose wording is for someone else */
+    if (e.gender && gender && e.gender !== gender) return null;
+    var r = e[code];
     return (r && r.detail) ? r : null;
   }
   function hasDateOverride() {
-    return !!dateOverride(state.dkey, state.lang);
+    return !!dateOverride(state.dkey, state.lang, state.gender);
   }
   function loadDates() {
     if (CONTENT_CACHE.dates) return Promise.resolve(CONTENT_CACHE.dates);
@@ -885,7 +891,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         var PP = d.primary[pr.p];
         var PC = state.PC || null;
         var PM = (PC && PC.merge && PC.merge[pr.dec + '-' + pr.cyc]) || null;
-        var PMov = dateOverride(pr.d + '-' + pr.m + '-' + pr.y, state.lang);
+        var PMov = dateOverride(pr.d + '-' + pr.m + '-' + pr.y, state.lang, pr.gender);
         if (PMov && PMov.detail) PM = PMov;
         var pg = pr.gender === 'female' ? 'f' : 'm';
         var pName = pr.name ? pr.name : u.partnerOther;
