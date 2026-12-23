@@ -5834,119 +5834,137 @@
  "27": {
   "name": {
    "m": "The One Who Keeps the Share Even",
-   "f": "The One Who Keeps the Share Even"
+   "f": "The One Who Watches the Share"
   },
   "bridge": {
-   "m": "You feel the imbalance before anybody speaks, and you correct it without being asked. People see the fairness and miss the toll, and the risk is that you become responsible for a justice that was never yours to run.",
-   "f": "You notice who got more than their share before the room notices, and you go and fix it. The same instinct that makes you trusted is why you end up holding a ledger nobody asked you to keep."
+   "m": "You feel the imbalance before anyone speaks, and you fix it without being asked. The risk is becoming responsible for a fairness that is not yours.",
+   "f": "The imbalance reaches you before anyone speaks, and you fix it unasked. The risk is staying responsible for a fairness that is not yours."
   },
   "detail": {
    "image": {
-    "m": "A table with chairs around it, and somebody standing so the chairs come out equal.",
-    "f": "A table set for six, and the plates counted twice before anyone sits."
+    "m": "A table with chairs, and one man standing so the chairs are equal.",
+    "f": "Plates on the table, and you are the one who knows what each person is missing."
    },
    "traits": [
     {
-     "m": "When somebody takes more than their share, you feel it in your body.",
-     "f": "When somebody takes more than their share, you feel it before anybody says a word."
+     "name": "",
+     "m": "When someone takes more than their share, you feel it in your body.",
+     "f": "When a share is taken unfairly, your body feels it."
     },
     {
-     "m": "When you divide your time you calculate, and people read the calculation as coldness rather than care.",
-     "f": "When you divide your time you count, and it gets read as coldness rather than care."
+     "name": "",
+     "m": "When you divide your time, you count, and people read the counting as order, not love.",
+     "f": "When you divide your time, you count, and it reads as order, not love."
     },
     {
-     "m": "Is this too much? You cut it back even when it is good.",
-     "f": "Is this too much? You reduce it even when it was going well."
+     "name": "",
+     "m": "You cut the thing down even when it is good, if it feels too much.",
+     "f": "You cut a thing down even when it is good, if it feels too much."
     },
     {
-     "m": "You know what a thing is worth before you know the price, which makes you hard to bargain with.",
-     "f": "You know the value before the price, and it makes you difficult to bargain with."
+     "name": "",
+     "m": "You know what a thing is worth before the price.",
+     "f": "The worth of a thing reaches you before the price."
     },
     {
-     "m": "You step into the middle of an argument and hand out what is fair.",
-     "f": "You step into the middle of an argument and hand out what is fair, and both sides are annoyed with you."
+     "name": "",
+     "m": "You share the right between people, even if they are upset.",
+     "f": "The right gets shared between people, even when they are upset."
     },
     {
-     "m": "When a meeting has no fairness in it, you feel the meeting is wasted.",
-     "f": "When a meeting has no fairness in it you are upset, and nobody understands what upset you."
+     "name": "",
+     "m": "When the split is uneven, the day feels wasted to you.",
+     "f": "When the split is uneven, you are upset and nobody understands it."
     },
     {
-     "m": "You give each person what they earned, and they feel audited.",
-     "f": "You give each person exactly what they earned, and it feels like being audited."
+     "name": "",
+     "m": "You give each person what they deserve, and people feel you are counting them.",
+     "f": "You give each person what they deserve, and it reads as counting them."
     },
     {
-     "m": "You carry somebody else's share when you think they will not get it, and then you are the one responsible.",
-     "f": "You take on somebody else's share because you can see they will not get it, and then it is yours."
+     "name": "",
+     "m": "You carry someone else's share if you feel they will not get it.",
+     "f": "A share someone will not get ends up carried by you."
     },
     {
-     "m": "Who divided the work fairly?",
-     "f": "The work got divided fairly, and everybody knows who did the dividing."
+     "name": "",
+     "m": "You are the one who divides the work fairly.",
+     "f": "The work gets divided fairly because of you."
     },
     {
-     "m": "You work best where the accounting is clear.",
-     "f": "You work best where the accounting is clear and the rules are written down."
+     "name": "",
+     "m": "You work better where the counting is clear.",
+     "f": "A place with clear counting suits your work."
     },
     {
-     "m": "Did anybody open the accounts at the end of the month except you?",
-     "f": "Did anybody else open the accounts at the end of the month?"
+     "name": "",
+     "m": "You feel the missing share before anyone counts.",
+     "f": "The missing share reaches you before the counting."
     }
    ],
    "chals": [
     {
-     "m": "You want perfect fairness and you know no place has it.",
-     "f": "You want fairness to be complete and you know no place delivers it."
+     "name": "",
+     "m": "You want complete fairness, and you know no place has it.",
+     "f": "Complete fairness is what you want, and no place has it."
     },
     {
-     "m": "You say you are not upset and then divide things in a way that shows you are.",
-     "f": "You say you are not upset and then hand out the shares in a way that shows it."
+     "name": "",
+     "m": "You say you are not upset, and you divide in a way that shows it.",
+     "f": "You say you are not upset, and the way you divide shows it."
     },
     {
-     "m": "When you say nothing about your share, you ask for everything at once later.",
-     "f": "When you stay quiet about your share, you ask for all of it later in one go."
+     "name": "",
+     "m": "When you stay quiet about your share, you ask for everything at once later.",
+     "f": "Your share stays quiet, and later you ask for everything at once."
     },
     {
-     "m": "You tolerate a small imbalance until it becomes large.",
-     "f": "You put up with a small imbalance until it is a large one, and then you turn the place over."
+     "name": "",
+     "m": "You carry a small imbalance until it becomes big.",
+     "f": "You carry a small imbalance until it becomes big, and then you turn the place over."
     },
     {
-     "m": "You divide your love fairly, and people want love rather than fairness.",
-     "f": "You hand out affection in fair portions, and people wanted affection rather than fairness."
+     "name": "",
+     "m": "You share your love fairly, and people want love, not fairness.",
+     "f": "You share your love fairly, and they feel you are counting them."
     },
     {
-     "m": "You keep count of who did what, and the house becomes a ledger instead of a rest.",
-     "f": "You keep count of who did what, and the house turns into a ledger with you as the tired accountant."
+     "name": "",
+     "m": "You keep counting who did what.",
+     "f": "Who did what keeps being counted by you."
     },
     {
-     "m": "At work you step into an argument that is not yours.",
-     "f": "At work you step into an argument that has nothing to do with you."
+     "name": "",
+     "m": "At work you step in to divide a right that is not yours.",
+     "f": "At work you walk in and divide a right that is not yours."
     }
    ],
    "boosts": [
     {
-     "m": "Today, let one imbalance stand and say nothing about it.",
-     "f": "Before the next correction, ask whether you were asked to fix it."
+     "m": "Say one thing today without counting it.",
+     "f": "Say one thing today, and count nothing."
     },
     {
-     "m": "Ask for your own share once, in plain words, before it builds.",
-     "f": "Say what your share is before you start resenting the split."
+     "m": "Ask one person if they see the share as fair, and leave them the answer.",
+     "f": "Ask one person if the share feels fair, and leave the answer with them."
     },
     {
-     "m": "Give one person more than they earned today and do not mention it.",
-     "f": "Let one thing be unfair in somebody's favour today."
+     "m": "Pick one case where you give more than your share, to let the counting go.",
+     "f": "Choose one case to give more than your share, and drop the counting."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who notices that the work is unevenly spread, and the fixing takes your evening. Say the imbalance in the meeting, once, and let the person who assigns work do the dividing.",
-     "f": "You rebalance the team's load and it costs you your own, and the credit goes to whoever announced the plan. Name the imbalance out loud, once, and leave the dividing to whoever owns it."
+     "m": "At work you fix the split, and the credit goes to whoever carried it out. Each month, name one thing you fixed.",
+     "f": "At work the split gets fixed by you, and the credit goes to whoever carried it out. Each month, say one thing you set right."
     },
     "love": {
-     "m": "You divide care fairly and your partner wants to be chosen rather than allocated. Give one thing unevenly, on purpose, and say why.",
-     "f": "You keep the relationship even and the evenness reads as distance. Give something unevenly once, and let them see it was a choice."
+     "m": "With people close to you, you count who did what, and they do not want counting. Let them do one thing their way for a week.",
+     "f": "In a close relationship you count who did what, and they do not want counting. Let them do one thing their own way for a week."
     },
     "pressure": {
-     "m": "Under pressure you keep the count and go quiet, and the quiet comes out later as a list of what everybody owes. Say the imbalance while it is still small.",
-     "f": "Under pressure the counting tightens and the words stop, and the resentment arrives with a ledger attached. Say the first imbalance out loud."
+     "m": "When the pressure grows, you divide everything again from the start. Pick one thing to set right.",
+     "f": "When the pressure grows, everything gets divided again from the start. Pick one thing and set it right."
     }
    },
    "themes": [
@@ -5965,7 +5983,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -5990,7 +6008,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -5999,8 +6017,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -6010,7 +6028,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -6020,131 +6038,149 @@
     }
    ],
    "essence": {
-    "m": "You feel the imbalance before anyone speaks and correct it alone, and the same fairness people rely on is the reason you carry a ledger that was never yours.",
-    "f": "You keep the shares even and pay for it quietly, and what you need is to ask for your own share instead of balancing everybody else's."
+    "m": "You feel the imbalance, and then you carry the fairness alone.",
+    "f": "You feel the imbalance, and you fix it without being asked."
    },
    "step": {
-    "m": "Today, ask for one thing that is your share and do not explain the arithmetic.",
-    "f": "Before the next correction, name your own share first."
+    "m": "Write one situation where you see an imbalance, and say one word in it.",
+    "f": "Write down one situation with an imbalance, and say one word in it."
    }
   }
  },
  "28": {
   "name": {
    "m": "The One Who Says What Is Right",
-   "f": "The One Who Says What Is Right"
+   "f": "The One Who Decides Out Loud"
   },
   "bridge": {
-   "m": "You stop the fight and say what is right in front of everybody. People see the certainty and miss the isolation, and the risk is that you rule on something you have no standing in, and carry the result alone.",
-   "f": "You decide out loud and the room settles, because somebody had to. The same certainty that ends the argument is what makes you the only one paying for it afterwards."
+   "m": "You say the truth in front of everyone, and you stay standing on it. The risk is judging something that is not yours, and carrying the result alone.",
+   "f": "You say the truth in front of everyone, and you keep standing on it. The risk is deciding something that is not yours, and carrying the result alone."
   },
   "detail": {
    "image": {
-    "m": "A room of people arguing, and you standing in the middle of it.",
-    "f": "A room that goes quiet when you stand up, and the quiet kept afterwards."
+    "m": "A hall with people arguing, and you standing in the middle.",
+    "f": "The yard of the house, and two people talking loudly, and you in the middle."
    },
    "traits": [
     {
+     "name": "",
      "m": "You say this is wrong and this is right.",
-     "f": "You say this is wrong and this is right, and people listen."
+     "f": "This is wrong and that is right, you say."
     },
     {
-     "m": "When somebody drags out a point they already know, you are annoyed and decide quickly.",
-     "f": "When somebody drags out a point they already know, you are annoyed and you cut across them."
+     "name": "",
+     "m": "When someone draws out the talk and knows the truth, you are upset and decide fast.",
+     "f": "Long talk from someone who knows the truth upsets you, and you decide fast."
     },
     {
-     "m": "Is this fair? You decide before the person has finished.",
-     "f": "Is this fair? You have the answer before they finish the sentence."
+     "name": "",
+     "m": "You decide before someone finishes.",
+     "f": "The decision comes before they finish."
     },
     {
-     "m": "You decide on the little you heard, and then you hold that position.",
-     "f": "You decide on the little you heard, and afterwards you hold the position."
+     "name": "",
+     "m": "You decide on the little you heard, and then you stay standing on it.",
+     "f": "You decide on the little you heard, and stay standing on it."
     },
     {
-     "m": "You defend whoever was treated badly in front of everybody.",
-     "f": "You defend whoever was treated badly in front of the room, and the room remembers."
+     "name": "",
+     "m": "You defend someone wronged in front of everyone.",
+     "f": "Someone wronged gets defended by you in front of everyone."
     },
     {
-     "m": "When people bring you their arguments, you rule on them.",
-     "f": "When people bring you their arguments, you rule on them whether or not they asked."
+     "name": "",
+     "m": "When people bring you their problems, you judge.",
+     "f": "People bring their problems, and a judgment comes back."
     },
     {
-     "m": "People who talk in circles annoy you.",
-     "f": "People who talk in circles waste your time, and you tell them so."
+     "name": "",
+     "m": "You are upset by whoever talks around the point.",
+     "f": "Talk that goes around the point upsets you."
     },
     {
-     "m": "You give your opinion on a decision that is not yours, and it leaves a mark longer than you expected.",
-     "f": "You give your opinion on a decision that is not yours, and the mark it leaves outlasts the week."
+     "name": "",
+     "m": "You say your view on a decision that is not yours, and it leaves a longer mark than you expected.",
+     "f": "Your view lands on a decision that is not yours, and the mark lasts longer than you thought."
     },
     {
-     "m": "Who settled the argument? You did, and both sides are working with you.",
-     "f": "Who settled the argument? You did, and now both sides are watching how you treat the other."
+     "name": "",
+     "m": "You are the one who settles it at the end, and both sides work with you.",
+     "f": "At the end you settle it, and both sides work with you."
     },
     {
-     "m": "You work best when a decision has to be made.",
-     "f": "You work best when a decision has to be made and somebody has to make it."
+     "name": "",
+     "m": "You work better when a decision has to be made.",
+     "f": "A decision that must be made makes your work better."
     },
     {
-     "m": "Is this firmness cruelty, or is it timing?",
-     "f": "Is this firmness cruelty, or is it just speed?"
+     "name": "",
+     "m": "You settle fast, then wonder if the settling was harsh.",
+     "f": "You settle fast, and then you wonder about harshness."
     }
    ],
    "chals": [
     {
-     "m": "You want to rule on everything and you know some things are not yours.",
-     "f": "You want to rule on everything and you know some things are not yours to rule on."
+     "name": "",
+     "m": "You want to judge everything, and you know some things are not yours.",
+     "f": "You want to decide everything, and some things are not yours."
     },
     {
-     "m": "You decide fast and then explain to yourself why.",
-     "f": "You decide quickly and then sit and explain the decision to yourself."
+     "name": "",
+     "m": "You decide fast and then sit explaining to yourself why.",
+     "f": "A fast decision, then you sit and explain it to yourself."
     },
     {
-     "m": "When you say nothing about being upset, you pass judgement on the whole month at once.",
-     "f": "When you say nothing about being upset, you pass judgement on everything that happened that month."
+     "name": "",
+     "m": "When you stay quiet about your upset, you judge everything that happened in the month.",
+     "f": "Your upset stays quiet, and then you judge the whole month."
     },
     {
-     "m": "The price of the ruling is paid by whoever made it, and nobody carries it with you.",
-     "f": "You pay the price of the ruling alone, and somebody else says you were right."
+     "name": "",
+     "m": "The price is paid by whoever judged, and nobody carries it with you.",
+     "f": "You pay the price alone, and someone else says you were right."
     },
     {
-     "m": "You lose somebody you love because you ruled in their argument with somebody else.",
-     "f": "You lose somebody you love because you ruled in their argument with a third person."
+     "name": "",
+     "m": "You lose someone you love because you judged something that is not yours.",
+     "f": "A judgment about something not yours costs you someone you love."
     },
     {
-     "m": "You separate your partner from their family, and then you are outside both.",
-     "f": "You separate your partner from their family, and afterwards both of them keep their distance from you."
+     "name": "",
+     "m": "You settle between people, and then you are outside both.",
+     "f": "After you settle between people, both of them are outside you."
     },
     {
-     "m": "At work you announce the decision in front of the team.",
-     "f": "At work you announce the decision in front of the team, and the team remembers who said it."
+     "name": "",
+     "m": "At work you say the decision and nobody changes it.",
+     "f": "At work the decision is yours to say, and nobody changes it."
     }
    ],
    "boosts": [
     {
-     "m": "Today, let one argument go unsettled and say nothing in it.",
-     "f": "Before the next ruling, ask whether the decision is yours."
+     "m": "Before you judge, ask both sides one question and then wait.",
+     "f": "Before judging, ask both sides what they want from you."
     },
     {
-     "m": "Ask one question before you decide what is fair.",
-     "f": "Hear one person to the end before you rule."
+     "m": "Pick one situation today and stay out, and say you are not a party.",
+     "f": "Stay out of one situation today, and say you are not a party."
     },
     {
-     "m": "Say the decision in one sentence and stop explaining it.",
-     "f": "Give the reason once and do not repeat it."
+     "m": "Say the judgment to each person alone before you say it in front of people.",
+     "f": "Say the judgment to each person alone, before the public word."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who ends the deadlock, and the deadlock gets remembered as your decision rather than the team's. Make the call once and put it in writing so it can be revisited.",
-     "f": "You make the call the room was avoiding and the room holds it against you later. Put the decision in writing with the reason attached."
+     "m": "At work you settle things that are not yours, and the decision keeps your name. Before you judge, ask who is responsible.",
+     "f": "At work the things that are not yours get settled by you, and the decision keeps your name. Ask who is responsible first."
     },
     "love": {
-     "m": "You rule on your partner's arguments with other people and lose your place beside them. Ask whether they want a verdict or a listener.",
-     "f": "You settle your partner's disputes and end up outside both sides. Ask which one they want from you before you speak."
+     "m": "With people close to you, you judge fast to end it, and they need to talk. Listen ten minutes before any judgment.",
+     "f": "In a close relationship you judge fast to end it, and they need to talk. Listen for ten minutes before any judgment."
     },
     "pressure": {
-     "m": "Under pressure you decide faster and explain less, and the speed gets read as harshness. Say the reason once, plainly, before the decision lands.",
-     "f": "Under pressure the decisions come quicker and the reasons come later, and it reads as coldness. Give the reason first."
+     "m": "When the pressure grows, you take decisions faster. Tell yourself the decision can wait until tomorrow.",
+     "f": "When the pressure grows, decisions come faster. Tell yourself the decision can wait for tomorrow."
     }
    },
    "themes": [
@@ -6163,7 +6199,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -6188,7 +6224,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -6197,8 +6233,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -6208,7 +6244,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -6218,12 +6254,12 @@
     }
    ],
    "essence": {
-    "m": "You end the argument and say what is right in front of everyone, and the same certainty that settles the room is why the cost comes to your address.",
-    "f": "You rule where somebody had to, and what you need is to ask whether the ruling was yours before you give it."
+    "m": "You say the right, and then you carry the result of the judgment alone.",
+    "f": "You say the right, and you carry the result of the judgment alone."
    },
    "step": {
-    "m": "Today, ask one question before you say what is fair.",
-    "f": "Before the next verdict, find out whether you were asked for one."
+    "m": "Pick one case you judged, and go back to the person and apologise.",
+    "f": "Choose one case you judged, and go back and apologise."
    }
   }
  },
