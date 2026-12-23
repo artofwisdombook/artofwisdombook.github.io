@@ -1063,7 +1063,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var lines = [];
     six.forEach(function (t2) { lines.push(t2); });
     var perLine = Math.max(1, Math.min(8, lines.length));
-    var step = Math.min(76, Math.max(48, Math.floor(avail / perLine)));
+    var step = Math.min(95, Math.max(50, Math.floor((H - 260 - by) / Math.max(1, lines.length))));
     ctx.font = '400 33px Georgia, serif';
     lines.forEach(function (t2) {
       ctx.fillStyle = '#e8be64';
