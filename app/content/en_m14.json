@@ -6266,119 +6266,137 @@
  "29": {
   "name": {
    "m": "The One Who Leaves the Door Open",
-   "f": "The One Who Leaves the Door Open"
+   "f": "The One Who Says It Gently"
   },
   "bridge": {
-   "m": "You can say the hard thing and leave the door open at the same time. People see the ease and miss the cost, and the risk is that you keep the door open until somebody walks through it onto your ground.",
-   "f": "You find the version of the hard sentence that a person can actually hear, and you say it without closing anything. The same skill that keeps the peace is what lets people cross a line you never actually drew."
+   "m": "You know how to say the hard thing and leave the door open. The risk is leaving it open until someone walks over your ground.",
+   "f": "You know how to say the hard thing and keep the door open. The risk is keeping it open until someone walks over your ground."
   },
   "detail": {
    "image": {
-    "m": "A door held open between two rooms, and you standing in the gap.",
-    "f": "A door left open behind you, and the draught nobody else notices."
+    "m": "An open door on a room, and you standing in the middle between them.",
+    "f": "Tea on the table, and the hard words still not said."
    },
    "traits": [
     {
+     "name": "",
      "m": "You find the wording that works before you speak.",
-     "f": "You find the wording that will land before you open your mouth."
+     "f": "The wording that works arrives before you speak."
     },
     {
-     "m": "When you choose calm, people like you and the work goes late.",
-     "f": "When you choose calm, people like you and the work slides."
+     "name": "",
+     "m": "When you choose calm, people like you and the work gets late.",
+     "f": "Choosing calm makes people like you, and the work goes late."
     },
     {
-     "m": "Is this wrong, or half wrong? You say it in a way that sounds half.",
-     "f": "Wrong or half wrong? You phrase it so it could be either."
+     "name": "",
+     "m": "You say the mistake in a way that sounds like half a mistake.",
+     "f": "The mistake gets said so it sounds like half a mistake."
     },
     {
-     "m": "You know what each person can hear, and you choose your words on that basis.",
-     "f": "You know what each person can hear, and the words are chosen for them, not for you."
+     "name": "",
+     "m": "You know what each person can hear, and you pick your words on that.",
+     "f": "What each person can hear is clear to you, and your words follow it."
     },
     {
-     "m": "You make the person in front of you hear it without feeling attacked.",
-     "f": "You make the person in front of you hear it without feeling attacked, and they leave thinking it was their idea."
+     "name": "",
+     "m": "You make the person in front of you listen without attacking them.",
+     "f": "You make the person in front of you listen without feeling attacked."
     },
     {
-     "m": "When somebody does you wrong, you say it in a way that sounds half wrong.",
-     "f": "When somebody does you wrong you say it softly, and it lands as half of what you meant."
+     "name": "",
+     "m": "When someone wrongs you, you say it in a way that sounds like half a wrong.",
+     "f": "A wrong done to you gets told so it sounds like half a wrong."
     },
     {
+     "name": "",
      "m": "You keep the warmth between people going.",
-     "f": "You keep the warmth between people going, even at the cost of your own ground."
+     "f": "You keep the warmth between people, even at the cost of your right."
     },
     {
-     "m": "You hide your view in the meeting so nobody loses face, and then tell the truth to whoever is beside you.",
-     "f": "You keep your view out of the meeting so nobody loses face, and then give it to whoever sits next to you."
+     "name": "",
+     "m": "You hide your view so you do not break someone, then tell the truth to whoever is beside you.",
+     "f": "Your view stays hidden so nobody breaks, and the truth goes to whoever sits beside you."
     },
     {
-     "m": "Is this agreement clear? You close it in flexible words, and it reopens a month later.",
-     "f": "Is this agreement clear? You close it in flexible words and it opens again a month later."
+     "name": "",
+     "m": "You close the deal with flexible words, and it opens again in a month.",
+     "f": "You close the deal with flexible words, and it opens again."
     },
     {
-     "m": "You work best with people who are respectful.",
-     "f": "You work best with people who are respectful, and people who weigh every word tire you."
+     "name": "",
+     "m": "You work better with people who are respectful.",
+     "f": "You work better with people who are respectful, and people who weigh every word tire you."
     },
     {
-     "m": "Did anybody understand that you were objecting?",
-     "f": "Did anybody understand you were objecting?"
+     "name": "",
+     "m": "You feel your objection passed and nobody noticed.",
+     "f": "Your objection passes, and nobody takes notice."
     }
    ],
    "chals": [
     {
-     "m": "You want to say the whole truth and you are afraid of breaking somebody.",
-     "f": "You want the whole truth said and you are afraid of breaking somebody with it."
+     "name": "",
+     "m": "You want to say the whole truth and you are afraid of breaking someone.",
+     "f": "The whole truth is what you want, and you fear breaking someone."
     },
     {
-     "m": "You say everything is fine and then you are upset that nobody saw.",
-     "f": "You say it is all fine and then you are upset that nobody noticed it was not."
+     "name": "",
+     "m": "You say everything is fine, and you are upset that nobody saw.",
+     "f": "You say it is all fine, and nobody noticing upsets you."
     },
     {
-     "m": "When you give up your ground for the sake of the atmosphere, you become somebody else.",
-     "f": "When you give up your ground to keep the atmosphere, you turn into somebody you do not recognise."
+     "name": "",
+     "m": "When you stay quiet about your right for the sake of the mood, you turn into someone else.",
+     "f": "Your right goes quiet for the mood, and you turn into someone else."
     },
     {
-     "m": "Talking around the point takes longer than the truth would.",
-     "f": "Talking around the point takes longer than the truth and costs you more energy."
+     "name": "",
+     "m": "Talking around the point takes longer than the truth.",
+     "f": "Talking around the point takes longer than the truth, and it tires you."
     },
     {
+     "name": "",
      "m": "You keep giving chances to people who crossed the line, and then the line is gone.",
-     "f": "You keep giving chances to people who crossed the line, and then there is no line left to cross."
+     "f": "Chances keep going to people who crossed the line, until the line is gone."
     },
     {
-     "m": "You hide what you dislike so nobody is upset, and then you are the one who is.",
-     "f": "You hide what bothers you so nobody is upset, and then you are the one carrying it."
+     "name": "",
+     "m": "You hide what you dislike so nobody is upset, and then you are upset.",
+     "f": "What you dislike gets hidden so nobody is upset, and the upset lands on you."
     },
     {
-     "m": "At work you deliver a decision you dislike in a way that sounds like agreement.",
-     "f": "At work you pass on a decision you disagree with in a way that sounds like you agree."
+     "name": "",
+     "m": "At work you pass on a decision you dislike in a way that sounds like agreement.",
+     "f": "At work a decision you dislike gets passed on as if you agree."
     }
    ],
    "boosts": [
     {
-     "m": "Today, say one hard thing without a softener in front of it.",
-     "f": "Before the next soft version, say the plain one once."
+     "m": "Say one clear sentence today, with no softening.",
+     "f": "Say one clear sentence today, and soften nothing."
     },
     {
-     "m": "Say your objection in the meeting, in one sentence, and stay in the room.",
-     "f": "Put the disagreement in the room before you put it in a message afterwards."
+     "m": "Pick one person to tell no today.",
+     "f": "Pick one person, and tell them no today."
     },
     {
-     "m": "Draw one line out loud and hold it for a week.",
-     "f": "Name one limit and do not explain it twice."
+     "m": "Write what you want word for word, and send it to one person as it is.",
+     "f": "Write what you want word for word, and send it unchanged."
     }
    ],
    "life": {
     "work": {
-     "m": "You deliver bad news in a way that keeps the room intact, and the decision stays as unclear as it started. Say the objection once, in the meeting, and let the record show it.",
-     "f": "You soften the decision you disagree with and the softness reads as agreement. Put your objection in writing while it can still change something."
+     "m": "At work your flexible words open a door and leave things open. After each discussion, write one line on what we agreed.",
+     "f": "At work the flexible words leave things open. After each discussion, write one line on what was agreed."
     },
     "love": {
-     "m": "You keep the peace and lose your own position in it, and your partner cannot find you. Say the plain sentence once, and let the evening be uncomfortable.",
-     "f": "You protect your partner from the hard sentence and the hard sentence comes out later as distance. Say it while it is small."
+     "m": "With people close to you, you hide the upset for the warmth, and it costs you. Once, word for word: this does not suit me.",
+     "f": "In a close relationship the upset gets swallowed for the warmth, and it costs you. Say once: this does not suit me."
     },
     "pressure": {
-     "m": "Under pressure you keep the atmosphere up and the truth down, and the cost shows up as tiredness. Say the one thing you have been keeping out of the room.",
-     "f": "Under pressure you keep everyone comfortable and swallow the rest, and the swallowed part comes out as exhaustion. Say it once, plainly, before the week ends."
+     "m": "When the pressure grows, you go around the words more. Pick one sentence, say it, and leave it.",
+     "f": "When the pressure grows, the words go around more. Pick one sentence, say it, and stop."
     }
    },
    "themes": [
@@ -6397,7 +6415,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -6422,7 +6440,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -6431,8 +6449,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -6442,7 +6460,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -6452,131 +6470,149 @@
     }
    ],
    "essence": {
-    "m": "You say the hard thing without closing a door, and the same care with words is why your own objections never quite land.",
-    "f": "You keep the peace and lose the ground, and what you need is one sentence said plainly, with nothing wrapped around it."
+    "m": "You say the hard thing in a way that opens a door, and then the door opens too far.",
+    "f": "You say the hard thing gently, and the door opens too far."
    },
    "step": {
-    "m": "Today, say one thing plainly and do not soften it afterwards.",
-    "f": "Before the next meeting, decide the one sentence you will not wrap."
+    "m": "Pick one case where you will agree in a clear word, and keep the agreement this week.",
+    "f": "Choose one case to agree in a clear word, and keep it this week."
    }
   }
  },
  "30": {
   "name": {
    "m": "The One Who Says It Plainly",
-   "f": "The One Who Says It Plainly"
+   "f": "The One Who Tells the Truth Early"
   },
   "bridge": {
-   "m": "You say the true thing early, because the alternative is worse to you. People see the honesty and miss the timing, and the risk is that you say it when nobody is ready to hear it and lose ground you needed.",
-   "f": "The truth arrives from you before anybody has prepared for it, and it arrives in the plainest words you have. The same directness that people trust is what costs you the room on the days the timing is wrong."
+   "m": "You say the truth early, because the alternative is worse to you. The risk is saying it when nobody is ready to hear it.",
+   "f": "The truth comes out of you early, because the alternative is worse. The risk is saying it while nobody is ready to hear it."
   },
   "detail": {
    "image": {
-    "m": "One line written in ink on a page, with nothing crossed out.",
-    "f": "A page with one sentence on it and no corrections in the margin."
+    "m": "A paper with one line in pen, and no crossings out.",
+    "f": "Words on the table with no introduction, and the person in front of you still drinking tea."
    },
    "traits": [
     {
-     "m": "When somebody asks your opinion, you give them the true one.",
-     "f": "When somebody asks your opinion, the true one comes out before you have chosen it."
+     "name": "",
+     "m": "When someone asks your view, you say the truth.",
+     "f": "Your view comes out as the truth when someone asks."
     },
     {
-     "m": "When the talk starts going in circles, you cut in and ask what it actually means.",
-     "f": "When the talk starts going in circles you interrupt and ask what it actually means."
+     "name": "",
+     "m": "When the talk goes in circles, you ask what it means exactly.",
+     "f": "When the talk circles, you ask what it means exactly."
     },
     {
-     "m": "Is this worth winning with a lie?",
-     "f": "Winning with a lie has never once looked worth it to you."
+     "name": "",
+     "m": "You do not win someone with a lie, even when the lie is easier.",
+     "f": "A lie does not win anyone for you, even when it is easier."
     },
     {
-     "m": "The line is clear with you: what you see gets said, and the rest gets a shorter version.",
-     "f": "Your line is clear: what you see gets said, and the rest gets a shorter version."
+     "name": "",
+     "m": "Your line is clear: what you see, you say.",
+     "f": "The line is clear: what you see gets said."
     },
     {
-     "m": "You would rather lose somebody honestly than keep them with a lie.",
-     "f": "You would rather lose somebody honestly than keep them by telling them what they want."
+     "name": "",
+     "m": "You would rather lose someone with plainness than win them with a lie.",
+     "f": "Losing someone with plainness is better than winning them with a lie."
     },
     {
-     "m": "When people ask you, you answer without decorating it.",
-     "f": "When people ask you, the answer comes without decoration."
+     "name": "",
+     "m": "When people ask you, you answer without flattery.",
+     "f": "People ask, and the answer comes with no flattery."
     },
     {
-     "m": "You pick the friends who tell you the truth.",
-     "f": "You choose the friends who tell you the truth, and you keep few of the others."
+     "name": "",
+     "m": "You pick the friends who say the truth.",
+     "f": "The friends you keep are the ones who say the truth."
     },
     {
-     "m": "You carry the consequence of a word you said, even when the word was right, and you do not take it back.",
-     "f": "You carry the consequence of a word you said, even when it was right, and you do not withdraw it."
+     "name": "",
+     "m": "You carry the result of a word you said, even when it was right.",
+     "f": "A word you said gets carried by you, even when it was right."
     },
     {
-     "m": "Did anybody ask your opinion? You give it anyway.",
-     "f": "Nobody asked for your opinion, and it arrived in the room anyway."
+     "name": "",
+     "m": "You say your view even when nobody asked.",
+     "f": "Your view gets said even when nobody asks."
     },
     {
-     "m": "You work best with people who tell the truth.",
-     "f": "You work best with people who tell the truth, and a room full of politeness tires you."
+     "name": "",
+     "m": "You work better with people who say the truth.",
+     "f": "People who say the truth make your work better."
     },
     {
-     "m": "Is this agreement clear, or is it still a hope?",
-     "f": "Is the agreement clear, or is it still only a hope? You can hear the difference in the wording."
+     "name": "",
+     "m": "You close an agreement with clear words, not with hope.",
+     "f": "An agreement gets closed with clear words, not with hope."
     }
    ],
    "chals": [
     {
-     "m": "You want to say everything and you know some things have a time that is not now.",
-     "f": "You want everything said and you know some things have a time that is not this one."
+     "name": "",
+     "m": "You want to say everything, and you know some things have a time that is not now.",
+     "f": "Everything wants saying, and you know some things have another time."
     },
     {
-     "m": "You say you are direct, and you use the directness so you do not have to explain.",
-     "f": "Being direct gets named as the reason, and the explanation does not get given."
+     "name": "",
+     "m": "You say you are plain so you do not have to explain.",
+     "f": "You call yourself plain, and skip the explaining."
     },
     {
-     "m": "When you say nothing about what is inside you, it explodes at somebody who did not earn it.",
-     "f": "When you keep quiet about what is inside you, it lands on somebody who did nothing."
+     "name": "",
+     "m": "When you stay quiet about what is inside, it explodes at someone who did not deserve it.",
+     "f": "What is inside stays quiet, then explodes at someone innocent."
     },
     {
-     "m": "Your extra clarity adds to the fire.",
-     "f": "Too much clarity from you adds to the fire, and everybody feels the heat."
+     "name": "",
+     "m": "Too much clarity adds to the fire.",
+     "f": "Too much clarity adds to the fire, and people feel it."
     },
     {
-     "m": "You lose somebody close because you said the truth in front of other people.",
-     "f": "You lose somebody close because the truth was said in front of other people."
+     "name": "",
+     "m": "You lose someone close because you said the truth in front of people.",
+     "f": "A truth said in front of people costs you someone close."
     },
     {
-     "m": "You say everything. The person in front of you needs time before they can hear it.",
-     "f": "You say everything, and the person in front of you needed a night before they could hear it."
+     "name": "",
+     "m": "You say everything before the person with you has time to hear it.",
+     "f": "Everything gets said before your person has time to hear it."
     },
     {
-     "m": "At work you give your opinion in a meeting your manager is in.",
-     "f": "At work you give your opinion in the meeting your manager is sitting in."
+     "name": "",
+     "m": "At work you say your view and nobody is ready to hear it.",
+     "f": "At work your view gets said, and nobody is ready for it."
     }
    ],
    "boosts": [
     {
-     "m": "Today, hold one true thing back and say it tomorrow.",
-     "f": "Before the next truth, ask whether this is the day for it."
+     "m": "Ask first if they want to know, then talk about one thing today.",
+     "f": "Ask first if they want to know, then say one thing."
     },
     {
-     "m": "Say the hard thing to the person alone, not in front of the others.",
-     "f": "Take one person aside instead of saying it in the room."
+     "m": "Pick one case where you stay quiet, and tell yourself it is not the time.",
+     "f": "Choose one case to stay quiet in, and call it not the time."
     },
     {
-     "m": "Ask one question before you tell somebody what you think of their plan.",
-     "f": "Let one plan run without your verdict on it."
+     "m": "Say the truth once, kindly, and do not repeat it.",
+     "f": "Say the truth once, gently, and leave it there."
     }
    ],
    "life": {
     "work": {
-     "m": "You say what everybody is thinking and the room is better for it, and the room remembers who said it. Say it once, in writing, so the record carries it and you do not have to repeat it.",
-     "f": "You give the honest assessment in the meeting and it costs you the relationship with whoever owns the plan. Put it in writing, once, and let the document take the weight."
+     "m": "At work your clear words open problems faster than they close them. Write your view before you say it, and say it once.",
+     "f": "At work the clear words open problems faster than they close them. Put your view on paper first, and say it once."
     },
     "love": {
-     "m": "You tell your partner the plain truth and the plainness lands as bluntness. Say the same thing with one sentence of context in front of it.",
-     "f": "You give the whole truth at once and your partner hears the tone rather than the content. Say it in two parts, on two days."
+     "m": "With people close to you, you say everything so nothing hangs. They need time to take it in. Ask if they want it now or later.",
+     "f": "In a close relationship everything gets said so nothing hangs, and they need time. Ask whether now suits them or later."
     },
     "pressure": {
-     "m": "Under pressure the truth comes out faster and harder, and it costs you ground you needed. Say one thing and stop, rather than everything at once.",
-     "f": "Under pressure you say all of it, and the timing costs you more than the honesty gains. Say the one sentence that matters and leave the rest."
+     "m": "When the pressure grows, you get plainer. Write what you want to say, and read it again before you say it.",
+     "f": "When the pressure grows, your plainness grows and you do not feel it. Write what you want to say, and read it again."
     }
    },
    "themes": [
@@ -6595,7 +6631,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -6620,7 +6656,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -6629,8 +6665,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -6640,7 +6676,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -6650,12 +6686,12 @@
     }
    ],
    "essence": {
-    "m": "You say the true thing early and plainly and take the consequence, and the same honesty that people rely on is why you lose rooms you needed.",
-    "f": "You give the plain answer and pay for the timing, and what you need is to choose the day as carefully as the words."
+    "m": "You say the truth early, and then you stand on it alone.",
+    "f": "You say the truth early, and you stand on it alone."
    },
    "step": {
-    "m": "Today, ask one question before you give your opinion.",
-    "f": "Before the next plain truth, check whether the person is ready for it."
+    "m": "Pick one truth you have delayed, and apologise for staying quiet on it.",
+    "f": "Choose one delayed truth, and apologise for staying quiet on it."
    }
   }
  },
