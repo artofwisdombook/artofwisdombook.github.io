@@ -5402,119 +5402,137 @@
  "25": {
   "name": {
    "m": "The One Who Checks the Numbers",
-   "f": "The One Who Checks the Numbers"
+   "f": "The One Who Checks the Paper"
   },
   "bridge": {
-   "m": "You ask the question nobody wants to answer, and you stop at the number. People see the caution and miss the cost, and the risk is that you keep auditing something nobody is going to act on.",
-   "f": "You find the figure that does not add up and you stay with it while the room moves on. The same habit that keeps the work honest is what makes you the last to leave the meeting."
+   "m": "You ask the question nobody wants to answer, and you stay standing at the number. The risk is reviewing something nobody will act on.",
+   "f": "You ask the question nobody wants to answer, and the number keeps you standing. The risk is reviewing what nobody will act on."
   },
   "detail": {
    "image": {
-    "m": "A page on the table covered in pencil marks, and nobody looks at it but you.",
-    "f": "A column of figures with one circled, and the circle drawn twice."
+    "m": "A paper on the table full of pen marks, and nobody looks at it but you.",
+    "f": "A small notebook in your bag with numbers in it, and you are the one who opens it."
    },
    "traits": [
     {
-     "m": "You ask where the number came from.",
-     "f": "Where did the number come from? It is the first question you ask."
+     "name": "",
+     "m": "You ask where that number came from.",
+     "f": "The first question is where that number came from."
     },
     {
-     "m": "When the talk gets big, you price it and wait for the evidence.",
-     "f": "When the talk gets big, it gets priced, and the evidence is what you wait for."
+     "name": "",
+     "m": "When the talk gets big, you count it in paper and wait for proof.",
+     "f": "Big talk gets counted in paper, and you wait for proof."
     },
     {
-     "m": "Who did this pass through? You ask before you agree to anything.",
-     "f": "Who signed this off? You ask before you put your name near it."
+     "name": "",
+     "m": "You ask who went over it before you agree.",
+     "f": "Before you agree, you ask who went over it."
     },
     {
-     "m": "You decide the line you can sign, and you refuse the rest even when everybody agreed.",
-     "f": "You draw the line you are willing to sign and refuse everything past it, whatever the room decided."
+     "name": "",
+     "m": "The line you are ready to sign, you write yourself.",
+     "f": "The line you will sign gets written by your own hand."
     },
     {
-     "m": "You find the error in paperwork that ten people passed.",
-     "f": "You find the error in paperwork that ten people passed, and you say so while it still matters."
+     "name": "",
+     "m": "You find the mistake in paper that passed ten people.",
+     "f": "You find the mistake in paper that passed ten people, and you say it."
     },
     {
-     "m": "When somebody brings you an incomplete file, they know you will find the gap.",
-     "f": "When somebody brings you an incomplete file, they already know you will find the gap."
+     "name": "",
+     "m": "When someone brings you paper with a gap, they know you will see it.",
+     "f": "Paper with a gap gets spotted, and the person knows it."
     },
     {
-     "m": "A meeting that is all politeness annoys you.",
-     "f": "A meeting that is all politeness annoys you, and you sit through it saying nothing."
+     "name": "",
+     "m": "Flattery in talk bothers you.",
+     "f": "Flattery in talk bothers you, and you stay quiet."
     },
     {
-     "m": "You give your view on the paperwork in front of the person who wrote it, which helps the work and costs you friendships.",
-     "f": "You give your view on the paperwork in front of the person who wrote it, and it costs you the friendship."
+     "name": "",
+     "m": "You say your view on the paper in front of its owner.",
+     "f": "Your view on the paper gets said in front of its owner."
     },
     {
-     "m": "Who holds the quality here? You do, and the credit goes to whoever submitted fast.",
-     "f": "The quality in this file is yours, and the credit will go to whoever submitted before you did."
+     "name": "",
+     "m": "You hold the quality, and the credit goes to whoever delivered fast.",
+     "f": "Quality is yours to hold, and the credit goes to whoever was fast."
     },
     {
-     "m": "You work best with a number and a deadline.",
-     "f": "A number and a deadline are where you work best, and pressure for a fast result tires you."
+     "name": "",
+     "m": "You work better with a number and a date.",
+     "f": "You work better with a number and a date, and pressure for a fast result tires you."
     },
     {
-     "m": "Is this file done, or are the numbers still open?",
-     "f": "Is this file done, or does it need another pass?"
+     "name": "",
+     "m": "You stay at the numbers until you feel safe.",
+     "f": "The numbers keep you there until you feel safe."
     }
    ],
    "chals": [
     {
-     "m": "You want to deliver fast and you cannot hand over something that is not right.",
-     "f": "You want to deliver quickly and you cannot hand over something that is wrong, so the file waits."
+     "name": "",
+     "m": "You want to deliver fast, and you cannot deliver something that is not right.",
+     "f": "You want to deliver fast, and nothing wrong can leave your hands."
     },
     {
-     "m": "You say you are protecting the work, and you use it so you do not have to decide.",
-     "f": "Protecting the work gets named as the reason, and the decision stays open."
+     "name": "",
+     "m": "You say you are protecting the work so you do not decide.",
+     "f": "You say the work needs protecting, and the decision waits."
     },
     {
-     "m": "When you say nothing in the meeting, all the notes come out at once afterwards.",
-     "f": "When you say nothing in the meeting, every note comes out afterwards in one go."
+     "name": "",
+     "m": "When you stay quiet, all the notes come out at once.",
+     "f": "The notes wait while you are quiet, then all come out."
     },
     {
-     "m": "You are sharpest when somebody is upset with you, and it reads as revenge by paperwork.",
-     "f": "You are sharpest when somebody has upset you, and it is read as revenge by paperwork."
+     "name": "",
+     "m": "The accuracy comes out when someone upsets you, and people feel you take revenge in paper.",
+     "f": "The accuracy comes out when someone upsets you, and it counts as revenge in paper."
     },
     {
+     "name": "",
      "m": "You lose people because you said the number at the wrong time.",
-     "f": "You lose people because the number was said at the wrong moment."
+     "f": "A number said at the wrong time costs you people."
     },
     {
-     "m": "You audit what your partner says, and the house turns into work.",
-     "f": "You check what your partner says, and the house becomes a workplace they want to leave."
+     "name": "",
+     "m": "You review what the person with you says, and it counts against you.",
+     "f": "You check what your person says, and it counts against you."
     },
     {
-     "m": "At work you stop everything over one number that is wrong.",
-     "f": "At work everything stops over one figure that does not add up."
+     "name": "",
+     "m": "At work you stop everything over one wrong number.",
+     "f": "At work one wrong number stops all the work."
     }
    ],
    "boosts": [
     {
-     "m": "Today, raise one concern in the meeting where it belongs.",
-     "f": "Before the meeting ends, say the one thing you would normally send afterwards."
+     "m": "Say one note today without asking for a change.",
+     "f": "Say one note today, and ask for no change."
     },
     {
-     "m": "Decide one thing on the evidence you already have.",
-     "f": "Close one open question with the information in front of you."
+     "m": "Before any review, ask who will act on the result. If nobody, leave it.",
+     "f": "Before a review, ask who acts on it. If nobody does, leave it."
     },
     {
-     "m": "Say one number out loud before it becomes an objection.",
-     "f": "Ask the question in the room, once, politely."
+     "m": "Pick one thing to deliver with the number you have, not the perfect one.",
+     "f": "Choose one thing to deliver with the number you have, not a perfect one."
     }
    ],
    "life": {
     "work": {
-     "m": "You are why the numbers in the deck survive the questions, and the credit goes to whoever presented. Say your finding in the meeting, in one sentence, and let it be on the record.",
-     "f": "You catch what the room approved without reading and the approval still goes to somebody else. Say the finding out loud while it can still change the decision."
+     "m": "At work you hold the standard, and nobody counts your time. Decide before you start what is enough.",
+     "f": "At work you hold the standard, and nobody asks about the time. Decide before you start what counts as enough."
     },
     "love": {
-     "m": "You check what your partner tells you and they feel cross-examined. Ask once, plainly, and then believe the answer.",
-     "f": "You audit the story you are told and the house starts to feel like an office. Ask the question once and accept the answer."
+     "m": "With people close to you, you review their words like paper, and they are not paper. Tell them once you are listening, not reviewing.",
+     "f": "In a close relationship you review your person's words like paper, and they are not paper. Tell them once you listen, not review."
     },
     "pressure": {
-     "m": "Under pressure you get slower and more exact, and the silence comes out later as a list. Say the concern while it is still small.",
-     "f": "Under pressure the checking tightens and the words stop, and the notes arrive after the meeting. Say the first concern out loud."
+     "m": "When the pressure grows, you open old files to review. Close the work and walk for ten minutes.",
+     "f": "When the pressure grows, old files get opened for review. Shut the work and walk for ten minutes."
     }
    },
    "themes": [
@@ -5533,7 +5551,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -5558,7 +5576,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -5567,8 +5585,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -5578,7 +5596,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -5588,131 +5606,149 @@
     }
    ],
    "essence": {
-    "m": "You ask the question the room avoids and stay with the figure, and the same precision that keeps the work honest is why you are always the last to leave.",
-    "f": "You find what others approved without reading, and what you need is to say it in the room rather than after it."
+    "m": "You ask about the number, and you stay at the line you drew.",
+    "f": "You ask about the number, and you stand at the line you drew."
    },
    "step": {
-    "m": "Today, say the awkward number in the meeting where it belongs.",
-    "f": "Before the file goes out, say your one objection out loud."
+    "m": "Pick one file you are stuck on, set the number that is enough, and sign it this week.",
+    "f": "Choose one file you are stuck on, set the enough number, and sign it."
    }
   }
  },
  "26": {
   "name": {
    "m": "The One Who Takes the Broken Thing",
-   "f": "The One Who Takes the Broken Thing"
+   "f": "The One Who Fixes What Is Broken"
   },
   "bridge": {
-   "m": "You see that a thing can still work and you take it on. People see the skill and miss the load, and the risk is that you become responsible for everything broken in the house and the office, and nobody asks.",
-   "f": "The thing everybody gave up on still looks possible to you, so it ends up on your table. That is the same instinct that makes you useful and the reason your evenings belong to other people's problems."
+   "m": "You see that a thing still works, and you take it. The risk is becoming responsible for everything broken around you.",
+   "f": "You see that a thing still works, and it comes home with you. The risk is staying responsible for everything broken around you."
   },
   "detail": {
    "image": {
-    "m": "An open device on the table with the small parts laid out in order.",
-    "f": "A table with the pieces of something laid out in the order they will go back."
+    "m": "A machine open on the table, and small parts lined up in order.",
+    "f": "A drawer with broken things in it, and you know what each one needs."
    },
    "traits": [
     {
-     "m": "You look at what people called finished and see that it still works.",
-     "f": "You look at what people called finished and see that it still works, and then you take it home."
+     "name": "",
+     "m": "You look at what people called finished, and see it still works.",
+     "f": "What people call finished, you look at and see it still works."
     },
     {
-     "m": "Once you start fixing something you stay in that stage, and it interests you more than the result.",
-     "f": "Once you start fixing something you stay in the middle of it, and the middle interests you more than the end."
+     "name": "",
+     "m": "When you start repairing, the middle gives you more pleasure than the result.",
+     "f": "Once the repair starts, the middle pleases you more than the end."
     },
     {
-     "m": "What is missing here? You see it before anybody asks.",
-     "f": "What is missing here? You see it before anybody asks the question."
+     "name": "",
+     "m": "You see the missing piece before anyone asks.",
+     "f": "The missing piece shows itself to you before anyone asks."
     },
     {
-     "m": "The stage where a thing gets repaired pulls you more than the result, and you stay in it too long.",
-     "f": "The repair itself pulls you more than the result, so you take longer than the job needed."
+     "name": "",
+     "m": "The stage of repair pulls you more than the result.",
+     "f": "The stage of repair pulls you more than the result, so you are late."
     },
     {
-     "m": "You think with your hands, not with somebody's explanation.",
-     "f": "Your hands do the thinking, not somebody's instructions."
+     "name": "",
+     "m": "You think with your hands, not with someone's explanation.",
+     "f": "Your hands do the thinking, not someone's explanation."
     },
     {
-     "m": "When somebody brings you something broken, you take it.",
-     "f": "When somebody brings you something broken you take it, and nobody asks whether you wanted to."
+     "name": "",
+     "m": "When someone brings you something broken, you take it.",
+     "f": "Something broken arrives, and it is yours to take."
     },
     {
-     "m": "You give the practical answer, and it upsets people sometimes.",
-     "f": "The practical answer comes out of you, and it upsets people sometimes."
+     "name": "",
+     "m": "You say the practical fix, and people are upset by it sometimes.",
+     "f": "The practical fix gets said, and it upsets people sometimes."
     },
     {
-     "m": "You fix things between two people who fell out, without being asked, and then you are in the middle.",
-     "f": "You mend things between two people who fell out, and you end up standing in the middle of it."
+     "name": "",
+     "m": "You take it on yourself to fix things between people, then end up in the middle.",
+     "f": "Fixing things between people becomes your job, and you end in the middle."
     },
     {
-     "m": "Who takes on the project somebody abandoned? You do.",
-     "f": "The project somebody abandoned in the middle: who takes it? You do."
+     "name": "",
+     "m": "A project someone left half done is the one you pick up.",
+     "f": "The project someone left half done is the one that lands on you."
     },
     {
-     "m": "You work best when the problem is clear.",
-     "f": "You work best when the problem is clear and the parts are on the table."
+     "name": "",
+     "m": "You work better when there is a clear problem.",
+     "f": "A clear problem makes your work better."
     },
     {
-     "m": "Has anybody seen the work you finished?",
-     "f": "Has anybody seen what you finished, or only what broke?"
+     "name": "",
+     "m": "You finish the work and nobody sees it.",
+     "f": "The work gets finished, and nobody sees it."
     }
    ],
    "chals": [
     {
-     "m": "You want to leave the broken thing and you cannot, because leaving it means it is gone.",
-     "f": "You want to leave the broken thing alone and you cannot, because leaving it means it is gone."
+     "name": "",
+     "m": "You want to leave the broken thing, and you cannot.",
+     "f": "You want to leave the broken thing, and your hands will not."
     },
     {
-     "m": "You say you will fix it tomorrow, and tomorrow goes by.",
-     "f": "You say it will be fixed tomorrow, and a year of tomorrows goes past."
+     "name": "",
+     "m": "You say you will fix it tomorrow, and tomorrow goes.",
+     "f": "You say tomorrow for the fix, and tomorrow goes by."
     },
     {
-     "m": "When you say nothing about what bothers you, the door closes all at once.",
-     "f": "When you say nothing about what bothers you, the door shuts in one movement."
+     "name": "",
+     "m": "When you stay quiet about what you dislike, you close the door once.",
+     "f": "What you dislike stays quiet, and then the door closes once."
     },
     {
-     "m": "Your upset gets repaired, not spoken.",
-     "f": "Your upset gets repaired instead of said, and people think you are fine."
+     "name": "",
+     "m": "Your upset gets repaired, not said.",
+     "f": "Your upset gets repaired, not said, and people think you are fine."
     },
     {
-     "m": "You stay responsible for something somebody else abandoned, and then you are hurt when they say it is not their business.",
-     "f": "You stay responsible for what somebody else abandoned, and then you are hurt when they say it is not their problem."
+     "name": "",
+     "m": "You stay responsible for something someone else left.",
+     "f": "Something someone else left stays your responsibility."
     },
     {
-     "m": "You fix the person you are with instead of saying you are tired. The sentence gets delayed for years.",
-     "f": "You fix things for your partner instead of saying you are worn out, and the sentence waits years."
+     "name": "",
+     "m": "You fix the person with you instead of saying you are tired.",
+     "f": "You fix things for your person instead of saying you are tired."
     },
     {
-     "m": "At work you take over the job of somebody who left.",
-     "f": "At work you take the job of somebody who left, and nobody asks where you were."
+     "name": "",
+     "m": "At work you take the work of whoever left.",
+     "f": "At work the work of whoever left comes to you."
     }
    ],
    "boosts": [
     {
-     "m": "Today, leave one broken thing broken and say why.",
-     "f": "Before the next repair, ask who it belongs to."
+     "m": "Pick one broken thing and throw it out today, without fixing it.",
+     "f": "Choose one broken thing and throw it out today, unfixed."
     },
     {
-     "m": "Say out loud that you are tired before you fix anything else.",
-     "f": "Say the tired sentence first, then decide about the repair."
+     "m": "Tell one person you are carrying something for them, and they take it tomorrow.",
+     "f": "Tell one person you carry something for them, and it goes back tomorrow."
     },
     {
-     "m": "Hand one finished repair to somebody else to deliver.",
-     "f": "Let one person collect the thing you fixed."
+     "m": "Leave someone's problem unsolved for one day.",
+     "f": "Leave one person's problem unsolved for a day."
     }
    ],
    "life": {
     "work": {
-     "m": "You inherit what everybody abandoned and the project ships without your name on it. Say what you took over, once, to the person who assigns the work.",
-     "f": "You pick up the project somebody dropped and the credit goes to whoever restarts it officially. Say what you took over, in writing."
+     "m": "At work you take what someone left. Each month, list what you carry that is not yours, and give one back.",
+     "f": "At work what someone left becomes yours. Each month, list what you carry that is not yours, and hand one back."
     },
     "love": {
-     "m": "You repair the relationship instead of saying what is wrong, and the wrong thing stays. Say the sentence, and let one thing stay broken.",
-     "f": "You fix around the problem instead of naming it, and the problem outlasts the fixing. Name it once, plainly."
+     "m": "With people close to you, you fix instead of talking, and they end up knowing nothing. Say one sentence about what you need, today.",
+     "f": "In a close relationship you fix instead of talking, and they end up knowing nothing. Say one sentence about what you need, today, out loud."
     },
     "pressure": {
-     "m": "Under pressure you go quiet and take on more broken things, and the door shuts later without warning. Say what you have taken on before it fills the week.",
-     "f": "Under pressure you take on more and say less, and the shut door surprises everybody. Say the load out loud."
+     "m": "When the pressure grows, you open things to fix. Pick one only, and leave the rest.",
+     "f": "When the pressure grows, things get opened to fix. Pick one only, and let the rest wait."
     }
    },
    "themes": [
@@ -5731,7 +5767,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -5756,7 +5792,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -5765,8 +5801,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -5776,7 +5812,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -5786,12 +5822,12 @@
     }
    ],
    "essence": {
-    "m": "You see what can still work and take it on, and the same hands that fix everything are the reason nobody asks what you needed.",
-    "f": "You take in what others abandoned and make it work, and what you need is to ask whether it was yours to take."
+    "m": "You see that a thing still works, and then you carry it alone.",
+    "f": "You see that a thing still works, and you carry it alone."
    },
    "step": {
-    "m": "Today, put one broken thing down and leave it there.",
-    "f": "Before the next repair, say what you are tired of fixing."
+    "m": "Write the name of one thing you carry to fix, and set the day you drop it.",
+    "f": "Write down one thing you carry to fix, and the day you drop it."
    }
   }
  },
