@@ -1384,5 +1384,203 @@
     "m": "Today, tell one thing about yourself before you ask somebody about their day."
    }
   }
+ },
+ "7": {
+  "name": {
+   "f": "The One Who Makes Room",
+   "m": "The One Who Arrives Before He Is Asked"
+  },
+  "bridge": {
+   "f": "You make a place ready for whoever needs one, and you sort the practical thing before any talking. What is not visible is that you stay quiet while you give, and then you are hurt on your own. The risk is that you keep giving until you are empty.",
+   "m": "Anybody who needs something knows they can come to you, and you deal with the practical part first. What is not visible is that an open door tires you at a time nobody sees. The risk is that you keep the door open until you are the last person taking anything from your own house."
+  },
+  "detail": {
+   "image": {
+    "f": "A room with one extra chair in it, and a door that is not shut.",
+    "m": "A bed made up in a clean room, and the door open onto the stairs."
+   },
+   "traits": [
+    {
+     "f": "Anybody who needs something knows they can come to you, and you open the door before they knock.",
+     "m": "Anybody who needs something knows they can come to you, and it is written nowhere."
+    },
+    {
+     "f": "When somebody asks, you deal with the practical part first and hear the whole story after.",
+     "m": "When somebody asks, you start with the practical thing, and hear the story after."
+    },
+    {
+     "f": "You know who deserves to come in from the first time, and you decide without asking anybody.",
+     "m": "You know who deserves to come in from the first time, and nobody argues with you about it."
+    },
+    {
+     "f": "The door is open and the key is in your hand, and you decide when it closes.",
+     "m": "The door is open and the key is in your hand, and that makes the difference."
+    },
+    {
+     "f": "You give the people in your house without counting, and you stay quiet about the price.",
+     "m": "You give the people in your house without counting, and nobody knows the price."
+    },
+    {
+     "f": "When people take a lot from you, you stay quiet, and then you close the door all at once.",
+     "m": "When people take a lot from you, you stay quiet, and then you shut the door once."
+    },
+    {
+     "f": "A request you cannot manage, you agree to first and sort out afterwards.",
+     "m": "A request you cannot manage, you agree to first and work out afterwards."
+    },
+    {
+     "f": "You keep solving other people's problems and put your own off.",
+     "m": "You keep solving other people's problems, and your own need waits year after year."
+    },
+    {
+     "f": "You work by care and organizing, and you leave the numbers to somebody else.",
+     "m": "You work by care and order, and numbers bore you."
+    },
+    {
+     "f": "If you get tired, nobody picks up the work, and you know it.",
+     "m": "If you get tired there is nobody to hand the work to, and you have known that for years."
+    },
+    {
+     "f": "You leave it to somebody to ask who held the work together, and nobody asks.",
+     "m": "You let it be somebody's job to ask who held it together, and nobody asks."
+    }
+   ],
+   "chals": [
+    {
+     "f": "You want the door shut and you want it open, so you stay in the middle of the two.",
+     "m": "You want the door shut and you want it open, so you end up in the middle."
+    },
+    {
+     "f": "You say you need nothing while you need something, and people keep taking.",
+     "m": "You say you need nothing while you need something, and people take as a matter of course."
+    },
+    {
+     "f": "When somebody asks, you agree and then work it out, and people think it was easy.",
+     "m": "When somebody asks, you agree first and sort it out later, and it looks easy from outside."
+    },
+    {
+     "f": "Your anger comes out after the house empties, and it lands on somebody who did nothing.",
+     "m": "Your anger arrives after the house empties, and it lands on somebody who did nothing."
+    },
+    {
+     "f": "You give everything you have, and nobody asks what you want out of the world.",
+     "m": "You give everything you have, and nobody asks what you want from the world."
+    },
+    {
+     "f": "Your house is a resting place for people, and you are the last one to take from it.",
+     "m": "Your house is where people rest, and you are the last one to take anything from it."
+    },
+    {
+     "f": "At work the requests arrive after the deadline, and you are the one who takes them.",
+     "m": "At work the requests come in after the deadline, and you are the one who receives them."
+    }
+   ],
+   "boosts": [
+    {
+     "f": "Today, say no to one request without arranging a replacement.",
+     "m": "Today, refuse one request and leave the arranging to somebody else."
+    },
+    {
+     "f": "Ask somebody for something you need, once.",
+     "m": "Ask somebody for something you need, once, and do not soften it."
+    },
+    {
+     "f": "Close the door for two hours while you are at home, and say you are not available.",
+     "m": "Shut the door for two hours while you are at home, and tell people you are not there."
+    }
+   ],
+   "life": {
+    "work": {
+     "f": "At work you gather the work somebody left behind, and nobody counts it. Write it in an email, once, with the dates.",
+     "m": "At work you are the one who holds the work when somebody is away, and it never shows in your review. Write down the days you held it, and say them in the review."
+    },
+    "love": {
+     "f": "With the people close to you, you give everything and they are used to it. Ask for one thing in a clear sentence.",
+     "m": "With the people close to you, you give everything and they have got used to it. Ask for one thing in a clear sentence, once a week."
+    },
+    "pressure": {
+     "f": "When the pressure rises you open the door wider and then close it. Say: I have no room for anybody this week.",
+     "m": "When the pressure rises you open the door wider, and then you shut it once. Say: I cannot take anybody on this week."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "f": "You make a place for anybody who needs one, and what you need is to find a place for yourself.",
+    "m": "You open the door to anybody who needs it and you sort the practical thing, and what you need is to ask for something for yourself once."
+   },
+   "step": {
+    "f": "Today, refuse one request without arranging a replacement for it.",
+    "m": "Today, ask somebody for something you need, once."
+   }
+  }
  }
 }
