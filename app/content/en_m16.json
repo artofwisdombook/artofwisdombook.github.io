@@ -1780,5 +1780,203 @@
     "m": "Today, say what you saw while it still counts."
    }
   }
+ },
+ "9": {
+  "name": {
+   "f": "The One Who Opens the First Thread",
+   "m": "The One Who Starts the Thing"
+  },
+  "bridge": {
+   "f": "An idea starts with you the same day it comes. People follow that. What is not visible is that you like the first thread more than the last one. You leave when it turns into routine.",
+   "m": "An idea starts with you the same day it comes. People follow that. What is not visible is that starting rests you more than finishing. You leave the thing half done."
+  },
+  "detail": {
+   "image": {
+    "f": "A small rope tied to something that is not built yet.",
+    "m": "A new water channel in dry ground, and the first line still being cut."
+   },
+   "traits": [
+    {
+     "f": "An idea turns into something small the same day.",
+     "m": "A new idea becomes something small the same day."
+    },
+    {
+     "f": "When a thing ends you feel empty, and you start another.",
+     "m": "When a thing ends you feel empty. You need a new start at once."
+    },
+    {
+     "f": "You ask whether the next thing is better than what you hold.",
+     "m": "You ask whether the next thing beats what you hold, and you decide on that."
+    },
+    {
+     "f": "You pick the ground before you measure all of it.",
+     "m": "You pick the ground before you measure it, and you build where it is free."
+    },
+    {
+     "f": "You give a first chance to people who have not tried yet.",
+     "m": "You give the first chance to people who have not tried, and people remember you."
+    },
+    {
+     "f": "You look flexible until the moment you say no.",
+     "m": "You look easy until you stop, and then people are surprised."
+    },
+    {
+     "f": "You hear one piece of advice and move.",
+     "m": "You take one piece of advice and move, so the decision comes fast."
+    },
+    {
+     "f": "You open doors for yourself and close them quietly.",
+     "m": "You open a door for yourself, and close it quietly behind you."
+    },
+    {
+     "f": "You work by ideas and movement. Paper slows you down.",
+     "m": "Your work is ideas and movement. Paper holds you back."
+    },
+    {
+     "f": "You ask whether the start will keep your name.",
+     "m": "You ask whether this start will stay in your name, and you choose partners carefully."
+    },
+    {
+     "f": "You open the new thing before you close the old one.",
+     "m": "You open the new thing before you close the old one, and then you are in two places."
+    }
+   ],
+   "chals": [
+    {
+     "f": "You want the new thing and you want to keep what you have. So you open both.",
+     "m": "You want to start and you want to keep what you have, so you open both at once."
+    },
+    {
+     "f": "You say it is finished. It still needs two months of work.",
+     "m": "You say you are done. What you started needs two more months."
+    },
+    {
+     "f": "When somebody blocks you, you are upset. You say they are stalling.",
+     "m": "When somebody stands in your way you are upset, and you call it stalling."
+    },
+    {
+     "f": "Your anger shows in the middle of the work, and people feel it.",
+     "m": "Your anger comes out in the middle of the work, and people feel it without being told."
+    },
+    {
+     "f": "You open things for people, then leave them when you get bored.",
+     "m": "You open things for people, leave them when you are bored, and count it as help."
+    },
+    {
+     "f": "You shut the door on anyone who moves slowly.",
+     "m": "You close the door on anybody who moves slowly, and it costs you the ones who think first."
+    },
+    {
+     "f": "At work you hand over the project before it ends. Somebody else takes the credit.",
+     "m": "At work you hand the project over before it is done, and somebody else takes the credit."
+    }
+   ],
+   "boosts": [
+    {
+     "f": "Today, close one open thing before you open a new one.",
+     "m": "Today, finish something you started a month ago before you start a new thing."
+    },
+    {
+     "f": "Tell one person: I am leaving this project, and I will not finish it.",
+     "m": "Tell one person: I need to drop this project, and I will not finish it."
+    },
+    {
+     "f": "Write the first step of a new thing, and leave it a day.",
+     "m": "Write the first step of a new thing on paper, and leave it for a day."
+    }
+   ],
+   "life": {
+    "work": {
+     "f": "You open the project, and somebody else delivers it. Fix your name in the output first.",
+     "m": "At work you open the project and somebody else delivers it. Agree on your name in the output first."
+    },
+    "love": {
+     "f": "With people close to you, the beginning is the part you love. Say once that you mean to stay.",
+     "m": "With people close to you, you like the start. Tell them once that you mean to stay."
+    },
+    "pressure": {
+     "f": "Under pressure you start something new to get away. Say: nothing new this week.",
+     "m": "Under pressure you open something new to escape into. Say: I am not starting anything new this week."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "f": "You start fast and you love the beginning. What you need is to stay to the end.",
+    "m": "You open the first thread and the start rests you more than the end. What you need is to stay until it is done."
+   },
+   "step": {
+    "f": "Today, say no to one new thing until you close an open one.",
+    "m": "Today, finish something you started before you open anything new."
+   }
+  }
  }
 }
