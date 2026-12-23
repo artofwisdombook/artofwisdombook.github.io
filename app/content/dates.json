@@ -2397,93 +2397,120 @@
   "gender": "f",
   "arz": {
    "name": {
-    "f": "اللي بتسأل السؤال اللي حد بيخاف منه"
+    "f": "اللي بتسأل السؤال اللي حد بيخاف منه",
+    "m": "اللي بتسأل السؤال اللي حد بيخاف منه"
    },
    "bridge": {
-    "f": "بتسألي السؤال اللي الناس بتلف حواليه. بتفضلي تسألي لحد ما تلاقي جواب حقيقي. الخطر إنك تسألي في وقت محدش مستعد فيه."
+    "f": "بتسألي السؤال اللي الناس بتلف حواليه. بتفضلي تسألي لحد ما تلاقي جواب حقيقي. الخطر إنك تسألي في وقت محدش مستعد فيه.",
+    "m": "بتسألي السؤال اللي الناس بتلف حواليه. بتفضلي تسألي لحد ما تلاقي جواب حقيقي. الخطر إنك تسألي في وقت محدش مستعد فيه."
    },
    "detail": {
     "image": {
-     "f": "باب مفتوح، واللي جوه لسه بيفكر يفتحه."
+     "f": "باب مفتوح، واللي جوه لسه بيفكر يفتحه.",
+     "m": "باب مفتوح، واللي جوه لسه بيفكر يفتحه."
     },
     "traits": [
      {
-      "f": "بتسألي السؤال اللي حد بيخاف منه."
+      "f": "بتسألي السؤال اللي حد بيخاف منه.",
+      "m": "بتسألي السؤال اللي حد بيخاف منه."
      },
      {
-      "f": "بتعرفي الجواب من شكل اللي قدامك."
+      "f": "بتعرفي الجواب من شكل اللي قدامك.",
+      "m": "بتعرفي الجواب من شكل اللي قدامك."
      },
      {
-      "f": "بتفضلي تسألي لحد ما تلاقي حاجة حقيقية."
+      "f": "بتفضلي تسألي لحد ما تلاقي حاجة حقيقية.",
+      "m": "بتفضلي تسألي لحد ما تلاقي حاجة حقيقية."
      },
      {
-      "f": "بتقفي على التفصيلة اللي حد عدّاها."
+      "f": "بتقفي على التفصيلة اللي حد عدّاها.",
+      "m": "بتقفي على التفصيلة اللي حد عدّاها."
      },
      {
-      "f": "بتسمعي الجواب اللي حد مش عايز يقوله."
+      "f": "بتسمعي الجواب اللي حد مش عايز يقوله.",
+      "m": "بتسمعي الجواب اللي حد مش عايز يقوله."
      },
      {
-      "f": "بتسألي حد عن نفسه، مش عن شغله."
+      "f": "بتسألي حد عن نفسه، مش عن شغله.",
+      "m": "بتسألي حد عن نفسه، مش عن شغله."
      },
      {
-      "f": "بتفضلي الجواب الصعب على المجاملة."
+      "f": "بتفضلي الجواب الصعب على المجاملة.",
+      "m": "بتفضلي الجواب الصعب على المجاملة."
      },
      {
-      "f": "بتعرفي تسألي بالطريقة اللي تخلي حد يحكي."
+      "f": "بتعرفي تسألي بالطريقة اللي تخلي حد يحكي.",
+      "m": "بتعرفي تسألي بالطريقة اللي تخلي حد يحكي."
      },
      {
-      "f": "بتسكتي بعد السؤال، وبتستني."
+      "f": "بتسكتي بعد السؤال، وبتستني.",
+      "m": "بتسكتي بعد السؤال، وبتستني."
      },
      {
-      "f": "بتفتكري الجواب اللي حد قاله مرة."
+      "f": "بتفتكري الجواب اللي حد قاله مرة.",
+      "m": "بتفتكري الجواب اللي حد قاله مرة."
      },
      {
-      "f": "بتفرقي بين اللي عايز يحكي واللي عايز يخلص."
+      "f": "بتفرقي بين اللي عايز يحكي واللي عايز يخلص.",
+      "m": "بتفرقي بين اللي عايز يحكي واللي عايز يخلص."
      }
     ],
     "chals": [
      {
-      "f": "بتسألي في وقت محدش مستعد فيه."
+      "f": "بتسألي في وقت محدش مستعد فيه.",
+      "m": "بتسألي في وقت محدش مستعد فيه."
      },
      {
-      "f": "بتفضلي تسألي، والناس بتحس إنها متحاصرة."
+      "f": "بتفضلي تسألي، والناس بتحس إنها متحاصرة.",
+      "m": "بتفضلي تسألي، والناس بتحس إنها متحاصرة."
      },
      {
-      "f": "بتعرفي الجواب، وبتسألي تاني للتأكيد."
+      "f": "بتعرفي الجواب، وبتسألي تاني للتأكيد.",
+      "m": "بتعرفي الجواب، وبتسألي تاني للتأكيد."
      },
      {
-      "f": "بتسكتي بعد السؤال، والناس بتحسبه حكم."
+      "f": "بتسكتي بعد السؤال، والناس بتحسبه حكم.",
+      "m": "بتسكتي بعد السؤال، والناس بتحسبه حكم."
      },
      {
-      "f": "بتفضلي الجواب الحقيقي، ولو زعّل حد."
+      "f": "بتفضلي الجواب الحقيقي، ولو زعّل حد.",
+      "m": "بتفضلي الجواب الحقيقي، ولو زعّل حد."
      },
      {
-      "f": "بتسألي عن حاجة حد سابها من زمان."
+      "f": "بتسألي عن حاجة حد سابها من زمان.",
+      "m": "بتسألي عن حاجة حد سابها من زمان."
      },
      {
-      "f": "بتستني حد يسألك، ومحدش بيسأل."
+      "f": "بتستني حد يسألك، ومحدش بيسأل.",
+      "m": "بتستني حد يسألك، ومحدش بيسأل."
      }
     ],
     "boosts": [
      {
-      "f": "النهاردة، اسكتي بعد السؤال وخدي الجواب."
+      "f": "النهاردة، اسكتي بعد السؤال وخدي الجواب.",
+      "m": "النهاردة، اسكتي بعد السؤال وخدي الجواب."
      },
      {
-      "f": "اسألي حد عن حاجة تخصه، مش تخصك."
+      "f": "اسألي حد عن حاجة تخصه، مش تخصك.",
+      "m": "اسألي حد عن حاجة تخصه، مش تخصك."
      },
      {
-      "f": "النهاردة، متسأليش عن حاجة حد سابها."
+      "f": "النهاردة، متسأليش عن حاجة حد سابها.",
+      "m": "النهاردة، متسأليش عن حاجة حد سابها."
      }
     ],
     "life": {
      "work": {
-      "f": "في الشغل بتسألي السؤال اللي بيوقف الكلام. اكتبي الجواب في سطر."
+      "f": "في الشغل بتسألي السؤال اللي بيوقف الكلام. اكتبي الجواب في سطر.",
+      "m": "في الشغل بتسألي السؤال اللي بيوقف الكلام. اكتبي الجواب في سطر."
      },
      "love": {
-      "f": "مع اللي قريب منك بتسألي عن اللي هو مش عايز يقوله. اسألي في وقت هادي."
+      "f": "مع اللي قريب منك بتسألي عن اللي هو مش عايز يقوله. اسألي في وقت هادي.",
+      "m": "مع اللي قريب منك بتسألي عن اللي هو مش عايز يقوله. اسألي في وقت هادي."
      },
      "pressure": {
-      "f": "وقت الضغط بتسألي أكتر. اختاري سؤال واحد، وسيبي الباقي."
+      "f": "وقت الضغط بتسألي أكتر. اختاري سؤال واحد، وسيبي الباقي.",
+      "m": "وقت الضغط بتسألي أكتر. اختاري سؤال واحد، وسيبي الباقي."
      }
     },
     "themes": [
@@ -2557,102 +2584,131 @@
      }
     ],
     "essence": {
-     "f": "بتسألي السؤال اللي حد بيخاف منه، ومحتاج إن حد يسألك انتي كمان."
+     "f": "بتسألي السؤال اللي حد بيخاف منه، ومحتاج إن حد يسألك انتي كمان.",
+     "m": "بتسألي السؤال اللي حد بيخاف منه، ومحتاج إن حد يسألك انتي كمان."
     },
     "step": {
-     "f": "النهاردة، اسألي سؤال واحد صعب، وبعدها اسكتي."
+     "f": "النهاردة، اسألي سؤال واحد صعب، وبعدها اسكتي.",
+     "m": "النهاردة، اسألي سؤال واحد صعب، وبعدها اسكتي."
     }
    }
   },
   "en": {
    "name": {
-    "f": "The One Who Asks the Question People Avoid"
+    "f": "The One Who Asks the Question People Avoid",
+    "m": "The One Who Asks the Question People Avoid"
    },
    "bridge": {
-    "f": "You ask the question people talk around. You keep asking until an answer is real. The risk: you ask at a moment nobody is ready for."
+    "f": "You ask the question people talk around. You keep asking until an answer is real. The risk: you ask at a moment nobody is ready for.",
+    "m": "You ask the question people talk around. You keep asking until an answer is real. The risk: you ask at a moment nobody is ready for."
    },
    "detail": {
     "image": {
-     "f": "An open door, and somebody inside still deciding to come out."
+     "f": "An open door, and somebody inside still deciding to come out.",
+     "m": "An open door, and somebody inside still deciding to come out."
     },
     "traits": [
      {
-      "f": "You ask the question people are afraid of."
+      "f": "You ask the question people are afraid of.",
+      "m": "You ask the question people are afraid of."
      },
      {
-      "f": "You read the answer off the face in front of you."
+      "f": "You read the answer off the face in front of you.",
+      "m": "You read the answer off the face in front of you."
      },
      {
-      "f": "You keep asking until you reach something true."
+      "f": "You keep asking until you reach something true.",
+      "m": "You keep asking until you reach something true."
      },
      {
-      "f": "You stop on the detail somebody walked past."
+      "f": "You stop on the detail somebody walked past.",
+      "m": "You stop on the detail somebody walked past."
      },
      {
-      "f": "You hear the answer somebody did not want to give."
+      "f": "You hear the answer somebody did not want to give.",
+      "m": "You hear the answer somebody did not want to give."
      },
      {
-      "f": "You ask about the person, not about their work."
+      "f": "You ask about the person, not about their work.",
+      "m": "You ask about the person, not about their work."
      },
      {
-      "f": "You take the hard answer over being polite."
+      "f": "You take the hard answer over being polite.",
+      "m": "You take the hard answer over being polite."
      },
      {
-      "f": "You know how to ask so that somebody talks."
+      "f": "You know how to ask so that somebody talks.",
+      "m": "You know how to ask so that somebody talks."
      },
      {
-      "f": "You go quiet after the question, and wait."
+      "f": "You go quiet after the question, and wait.",
+      "m": "You go quiet after the question, and wait."
      },
      {
-      "f": "You remember an answer somebody gave once."
+      "f": "You remember an answer somebody gave once.",
+      "m": "You remember an answer somebody gave once."
      },
      {
-      "f": "You tell who wants to talk from who wants it over."
+      "f": "You tell who wants to talk from who wants it over.",
+      "m": "You tell who wants to talk from who wants it over."
      }
     ],
     "chals": [
      {
-      "f": "You ask at a moment nobody is ready for."
+      "f": "You ask at a moment nobody is ready for.",
+      "m": "You ask at a moment nobody is ready for."
      },
      {
-      "f": "You keep asking, and people feel cornered."
+      "f": "You keep asking, and people feel cornered.",
+      "m": "You keep asking, and people feel cornered."
      },
      {
-      "f": "You already know the answer, and ask again to be sure."
+      "f": "You already know the answer, and ask again to be sure.",
+      "m": "You already know the answer, and ask again to be sure."
      },
      {
-      "f": "You go quiet after the question, and it reads as a verdict."
+      "f": "You go quiet after the question, and it reads as a verdict.",
+      "m": "You go quiet after the question, and it reads as a verdict."
      },
      {
-      "f": "You want the true answer, even when it lands hard."
+      "f": "You want the true answer, even when it lands hard.",
+      "m": "You want the true answer, even when it lands hard."
      },
      {
-      "f": "You ask about something somebody left long ago."
+      "f": "You ask about something somebody left long ago.",
+      "m": "You ask about something somebody left long ago."
      },
      {
-      "f": "You wait for somebody to ask you, and nobody does."
+      "f": "You wait for somebody to ask you, and nobody does.",
+      "m": "You wait for somebody to ask you, and nobody does."
      }
     ],
     "boosts": [
      {
-      "f": "Today, stay quiet after the question and take the answer."
+      "f": "Today, stay quiet after the question and take the answer.",
+      "m": "Today, stay quiet after the question and take the answer."
      },
      {
-      "f": "Ask somebody about something of theirs, not yours."
+      "f": "Ask somebody about something of theirs, not yours.",
+      "m": "Ask somebody about something of theirs, not yours."
      },
      {
-      "f": "Today, do not ask about the thing somebody left."
+      "f": "Today, do not ask about the thing somebody left.",
+      "m": "Today, do not ask about the thing somebody left."
      }
     ],
     "life": {
      "work": {
-      "f": "At work you ask the question that stops the room. Put the answer in one line."
+      "f": "At work you ask the question that stops the room. Put the answer in one line.",
+      "m": "At work you ask the question that stops the room. Put the answer in one line."
      },
      "love": {
-      "f": "With the person close to you, you ask about what they are not saying. Ask at a quiet hour."
+      "f": "With the person close to you, you ask about what they are not saying. Ask at a quiet hour.",
+      "m": "With the person close to you, you ask about what they are not saying. Ask at a quiet hour."
      },
      "pressure": {
-      "f": "Under pressure you ask more. Pick one question, and leave the rest."
+      "f": "Under pressure you ask more. Pick one question, and leave the rest.",
+      "m": "Under pressure you ask more. Pick one question, and leave the rest."
      }
     },
     "themes": [
@@ -2726,10 +2782,12 @@
      }
     ],
     "essence": {
-     "f": "You ask the question people avoid, and what you need is somebody asking you one."
+     "f": "You ask the question people avoid, and what you need is somebody asking you one.",
+     "m": "You ask the question people avoid, and what you need is somebody asking you one."
     },
     "step": {
-     "f": "Today, ask one hard question, then stay quiet."
+     "f": "Today, ask one hard question, then stay quiet.",
+     "m": "Today, ask one hard question, then stay quiet."
     }
    }
   }
@@ -4733,93 +4791,120 @@
   "gender": "f",
   "arz": {
    "name": {
-    "f": "اللي بتمسك الخطة"
+    "f": "اللي بتمسك الخطة",
+    "m": "اللي بتمسك الخطة"
    },
    "bridge": {
-    "f": "بتعملي الخطة قبل ما حد يطلب. وبتمسك الناس على الخطوة اللي اتفقوا عليها. الناس بتشوف الترتيب، ومش بتشوف اللي سيبته عشانه. الخطر إنك تمسكي الخطة بدل ما تمسكي الناس."
+    "f": "بتعملي الخطة قبل ما حد يطلب. وبتمسك الناس على الخطوة اللي اتفقوا عليها. الناس بتشوف الترتيب، ومش بتشوف اللي سيبته عشانه. الخطر إنك تمسكي الخطة بدل ما تمسكي الناس.",
+    "m": "بتعملي الخطة قبل ما حد يطلب. وبتمسك الناس على الخطوة اللي اتفقوا عليها. الناس بتشوف الترتيب، ومش بتشوف اللي سيبته عشانه. الخطر إنك تمسكي الخطة بدل ما تمسكي الناس."
    },
    "detail": {
     "image": {
-     "f": "ورقة فيها جدول مكتوب بالقلم، وجنبها كوباية شاي."
+     "f": "ورقة فيها جدول مكتوب بالقلم، وجنبها كوباية شاي.",
+     "m": "ورقة فيها جدول مكتوب بالقلم، وجنبها كوباية شاي."
     },
     "traits": [
      {
-      "f": "بتعملي الخطة قبل ما حد يطلب."
+      "f": "بتعملي الخطة قبل ما حد يطلب.",
+      "m": "بتعملي الخطة قبل ما حد يطلب."
      },
      {
-      "f": "بتمسك الناس على الخطوة اللي اتفقوا عليها."
+      "f": "بتمسك الناس على الخطوة اللي اتفقوا عليها.",
+      "m": "بتمسك الناس على الخطوة اللي اتفقوا عليها."
      },
      {
-      "f": "بتفتكري الميعاد قبل ما حد يفكر فيه."
+      "f": "بتفتكري الميعاد قبل ما حد يفكر فيه.",
+      "m": "بتفتكري الميعاد قبل ما حد يفكر فيه."
      },
      {
-      "f": "بتفضلي الترتيب على السرعة."
+      "f": "بتفضلي الترتيب على السرعة.",
+      "m": "بتفضلي الترتيب على السرعة."
      },
      {
-      "f": "بتقسمي الشغل الكبير لخطوات صغيرة."
+      "f": "بتقسمي الشغل الكبير لخطوات صغيرة.",
+      "m": "بتقسمي الشغل الكبير لخطوات صغيرة."
      },
      {
-      "f": "بتعرفي مين هيتأخر قبل ما يتأخر."
+      "f": "بتعرفي مين هيتأخر قبل ما يتأخر.",
+      "m": "بتعرفي مين هيتأخر قبل ما يتأخر."
      },
      {
-      "f": "بتكتبي اللي اتفقوا عليه."
+      "f": "بتكتبي اللي اتفقوا عليه.",
+      "m": "بتكتبي اللي اتفقوا عليه."
      },
      {
-      "f": "بتفضلي تقولي الحقيقة في وقتها."
+      "f": "بتفضلي تقولي الحقيقة في وقتها.",
+      "m": "بتفضلي تقولي الحقيقة في وقتها."
      },
      {
-      "f": "بتخلصي اللي قدامك قبل ما تبدأي الجديد."
+      "f": "بتخلصي اللي قدامك قبل ما تبدأي الجديد.",
+      "m": "بتخلصي اللي قدامك قبل ما تبدأي الجديد."
      },
      {
-      "f": "بتسندي اللي بيتأخر بدل ما تلوميه."
+      "f": "بتسندي اللي بيتأخر بدل ما تلوميه.",
+      "m": "بتسندي اللي بيتأخر بدل ما تلوميه."
      },
      {
-      "f": "بتستني حد يسأل عن الخطة، ومحدش بيسأل."
+      "f": "بتستني حد يسأل عن الخطة، ومحدش بيسأل.",
+      "m": "بتستني حد يسأل عن الخطة، ومحدش بيسأل."
      }
     ],
     "chals": [
      {
-      "f": "بتمسك الخطة بدل ما تمسكي الناس."
+      "f": "بتمسك الخطة بدل ما تمسكي الناس.",
+      "m": "بتمسك الخطة بدل ما تمسكي الناس."
      },
      {
-      "f": "بتزعلي لما حد يخرج عن الترتيب."
+      "f": "بتزعلي لما حد يخرج عن الترتيب.",
+      "m": "بتزعلي لما حد يخرج عن الترتيب."
      },
      {
-      "f": "بتقولي إنك مرنة، والخطة في دماغك ثابتة."
+      "f": "بتقولي إنك مرنة، والخطة في دماغك ثابتة.",
+      "m": "بتقولي إنك مرنة، والخطة في دماغك ثابتة."
      },
      {
-      "f": "بتفضلي ترتبي بدل ما ترتاحي."
+      "f": "بتفضلي ترتبي بدل ما ترتاحي.",
+      "m": "بتفضلي ترتبي بدل ما ترتاحي."
      },
      {
-      "f": "بتشيل خطوة حد تاني عشان تخلص."
+      "f": "بتشيل خطوة حد تاني عشان تخلص.",
+      "m": "بتشيل خطوة حد تاني عشان تخلص."
      },
      {
-      "f": "بتنسي حاجتك في وسط الجدول."
+      "f": "بتنسي حاجتك في وسط الجدول.",
+      "m": "بتنسي حاجتك في وسط الجدول."
      },
      {
-      "f": "بتستني حد يشكرك على الترتيب، ومحدش بيشكر."
+      "f": "بتستني حد يشكرك على الترتيب، ومحدش بيشكر.",
+      "m": "بتستني حد يشكرك على الترتيب، ومحدش بيشكر."
      }
     ],
     "boosts": [
      {
-      "f": "النهاردة، سيب خطوة واحدة من غير ترتيب."
+      "f": "النهاردة، سيب خطوة واحدة من غير ترتيب.",
+      "m": "النهاردة، سيب خطوة واحدة من غير ترتيب."
      },
      {
-      "f": "اسألي حد هو عايز إيه قبل ما تحطي الخطة."
+      "f": "اسألي حد هو عايز إيه قبل ما تحطي الخطة.",
+      "m": "اسألي حد هو عايز إيه قبل ما تحطي الخطة."
      },
      {
-      "f": "اكتبي اسمك على حاجة عملتيها."
+      "f": "اكتبي اسمك على حاجة عملتيها.",
+      "m": "اكتبي اسمك على حاجة عملتيها."
      }
     ],
     "life": {
      "work": {
-      "f": "في الشغل بتمسك الخطة، والشغل بيمشي واسمك مش عليها. اكتبي اسمك على الخطة."
+      "f": "في الشغل بتمسك الخطة، والشغل بيمشي واسمك مش عليها. اكتبي اسمك على الخطة.",
+      "m": "في الشغل بتمسك الخطة، والشغل بيمشي واسمك مش عليها. اكتبي اسمك على الخطة."
      },
      "love": {
-      "f": "مع اللي قريب منك بترتبي كل حاجة. اسأليه هو عايز إيه، وقولي انتي عايزة إيه."
+      "f": "مع اللي قريب منك بترتبي كل حاجة. اسأليه هو عايز إيه، وقولي انتي عايزة إيه.",
+      "m": "مع اللي قريب منك بترتبي كل حاجة. اسأليه هو عايز إيه، وقولي انتي عايزة إيه."
      },
      "pressure": {
-      "f": "وقت الضغط بترتبي أكتر. اقفلي الجدول نص ساعة."
+      "f": "وقت الضغط بترتبي أكتر. اقفلي الجدول نص ساعة.",
+      "m": "وقت الضغط بترتبي أكتر. اقفلي الجدول نص ساعة."
      }
     },
     "themes": [
@@ -4893,102 +4978,131 @@
      }
     ],
     "essence": {
-     "f": "بتمسك الخطة، ومحتاج إن حد يسألك انتي عايزة إيه."
+     "f": "بتمسك الخطة، ومحتاج إن حد يسألك انتي عايزة إيه.",
+     "m": "بتمسك الخطة، ومحتاج إن حد يسألك انتي عايزة إيه."
     },
     "step": {
-     "f": "النهاردة، اسألي حد هو عايز إيه قبل ما ترتبي."
+     "f": "النهاردة، اسألي حد هو عايز إيه قبل ما ترتبي.",
+     "m": "النهاردة، اسألي حد هو عايز إيه قبل ما ترتبي."
     }
    }
   },
   "en": {
    "name": {
-    "f": "The One Who Holds the Plan"
+    "f": "The One Who Holds the Plan",
+    "m": "The One Who Holds the Plan"
    },
    "bridge": {
-    "f": "You make the plan before anybody asks. You hold people to the step they agreed on. People see the order, and not what you gave up for it. The risk: you hold the plan instead of the people."
+    "f": "You make the plan before anybody asks. You hold people to the step they agreed on. People see the order, and not what you gave up for it. The risk: you hold the plan instead of the people.",
+    "m": "You make the plan before anybody asks. You hold people to the step they agreed on. People see the order, and not what you gave up for it. The risk: you hold the plan instead of the people."
    },
    "detail": {
     "image": {
-     "f": "A page with a written schedule, and a cup of tea beside it."
+     "f": "A page with a written schedule, and a cup of tea beside it.",
+     "m": "A page with a written schedule, and a cup of tea beside it."
     },
     "traits": [
      {
-      "f": "You make the plan before anybody asks."
+      "f": "You make the plan before anybody asks.",
+      "m": "You make the plan before anybody asks."
      },
      {
-      "f": "You hold people to the step they agreed on."
+      "f": "You hold people to the step they agreed on.",
+      "m": "You hold people to the step they agreed on."
      },
      {
-      "f": "You remember the date before anybody thinks of it."
+      "f": "You remember the date before anybody thinks of it.",
+      "m": "You remember the date before anybody thinks of it."
      },
      {
-      "f": "You take order over speed."
+      "f": "You take order over speed.",
+      "m": "You take order over speed."
      },
      {
-      "f": "You break the big work into small steps."
+      "f": "You break the big work into small steps.",
+      "m": "You break the big work into small steps."
      },
      {
-      "f": "You know who will be late before they are."
+      "f": "You know who will be late before they are.",
+      "m": "You know who will be late before they are."
      },
      {
-      "f": "You write down what people agreed to."
+      "f": "You write down what people agreed to.",
+      "m": "You write down what people agreed to."
      },
      {
-      "f": "You would rather say the truth at the right time."
+      "f": "You would rather say the truth at the right time.",
+      "m": "You would rather say the truth at the right time."
      },
      {
-      "f": "You finish what is in front of you before starting new."
+      "f": "You finish what is in front of you before starting new.",
+      "m": "You finish what is in front of you before starting new."
      },
      {
-      "f": "You prop up whoever is late instead of blaming them."
+      "f": "You prop up whoever is late instead of blaming them.",
+      "m": "You prop up whoever is late instead of blaming them."
      },
      {
-      "f": "You wait for somebody to ask about the plan, and nobody does."
+      "f": "You wait for somebody to ask about the plan, and nobody does.",
+      "m": "You wait for somebody to ask about the plan, and nobody does."
      }
     ],
     "chals": [
      {
-      "f": "You hold the plan instead of the people."
+      "f": "You hold the plan instead of the people.",
+      "m": "You hold the plan instead of the people."
      },
      {
-      "f": "You mind when somebody steps out of the order."
+      "f": "You mind when somebody steps out of the order.",
+      "m": "You mind when somebody steps out of the order."
      },
      {
-      "f": "You say you are flexible, and the plan in your head is fixed."
+      "f": "You say you are flexible, and the plan in your head is fixed.",
+      "m": "You say you are flexible, and the plan in your head is fixed."
      },
      {
-      "f": "You would rather arrange than rest."
+      "f": "You would rather arrange than rest.",
+      "m": "You would rather arrange than rest."
      },
      {
-      "f": "You carry somebody else's step so it gets done."
+      "f": "You carry somebody else's step so it gets done.",
+      "m": "You carry somebody else's step so it gets done."
      },
      {
-      "f": "You lose your own need in the middle of the schedule."
+      "f": "You lose your own need in the middle of the schedule.",
+      "m": "You lose your own need in the middle of the schedule."
      },
      {
-      "f": "You wait to be thanked for the order, and nobody thanks you."
+      "f": "You wait to be thanked for the order, and nobody thanks you.",
+      "m": "You wait to be thanked for the order, and nobody thanks you."
      }
     ],
     "boosts": [
      {
-      "f": "Today, leave one step unarranged."
+      "f": "Today, leave one step unarranged.",
+      "m": "Today, leave one step unarranged."
      },
      {
-      "f": "Ask somebody what they want before you make the plan."
+      "f": "Ask somebody what they want before you make the plan.",
+      "m": "Ask somebody what they want before you make the plan."
      },
      {
-      "f": "Put your name on something you did."
+      "f": "Put your name on something you did.",
+      "m": "Put your name on something you did."
      }
     ],
     "life": {
      "work": {
-      "f": "At work you hold the plan, and the work moves with your name off it. Put your name on the plan."
+      "f": "At work you hold the plan, and the work moves with your name off it. Put your name on the plan.",
+      "m": "At work you hold the plan, and the work moves with your name off it. Put your name on the plan."
      },
      "love": {
-      "f": "With the person close to you, you arrange everything. Ask what they want, and say what you want."
+      "f": "With the person close to you, you arrange everything. Ask what they want, and say what you want.",
+      "m": "With the person close to you, you arrange everything. Ask what they want, and say what you want."
      },
      "pressure": {
-      "f": "Under pressure you arrange more. Close the schedule for half an hour."
+      "f": "Under pressure you arrange more. Close the schedule for half an hour.",
+      "m": "Under pressure you arrange more. Close the schedule for half an hour."
      }
     },
     "themes": [
@@ -5062,10 +5176,12 @@
      }
     ],
     "essence": {
-     "f": "You hold the plan, and what you need is somebody asking what you want."
+     "f": "You hold the plan, and what you need is somebody asking what you want.",
+     "m": "You hold the plan, and what you need is somebody asking what you want."
     },
     "step": {
-     "f": "Today, ask somebody what they want before you arrange."
+     "f": "Today, ask somebody what they want before you arrange.",
+     "m": "Today, ask somebody what they want before you arrange."
     }
    }
   }
@@ -9265,93 +9381,120 @@
   "gender": "f",
   "arz": {
    "name": {
-    "f": "اللي بتثبت وقت الزنقة"
+    "f": "اللي بتثبت وقت الزنقة",
+    "m": "اللي بتثبت وقت الزنقة"
    },
    "bridge": {
-    "f": "لما الحاجة تضيق، بتفضلي هادية والناس بتتلف حوليك. بتشيل الحل بدل اللي مش قادر يشيله. الخطر إنك تفضلي ثابتة لحد ما حد ينسى إنك تعبانة."
+    "f": "لما الحاجة تضيق، بتفضلي هادية والناس بتتلف حوليك. بتشيل الحل بدل اللي مش قادر يشيله. الخطر إنك تفضلي ثابتة لحد ما حد ينسى إنك تعبانة.",
+    "m": "لما الحاجة تضيق، بتفضلي هادية والناس بتتلف حوليك. بتشيل الحل بدل اللي مش قادر يشيله. الخطر إنك تفضلي ثابتة لحد ما حد ينسى إنك تعبانة."
    },
    "detail": {
     "image": {
-     "f": "طاولة اتقلبت، وفنجان لسه واقف مكانه."
+     "f": "طاولة اتقلبت، وفنجان لسه واقف مكانه.",
+     "m": "طاولة اتقلبت، وفنجان لسه واقف مكانه."
     },
     "traits": [
      {
-      "f": "لما الحاجة تضيق، صوتك بيهدى."
+      "f": "لما الحاجة تضيق، صوتك بيهدى.",
+      "m": "لما الحاجة تضيق، صوتك بيهدى."
      },
      {
-      "f": "بتلاقي الحل قبل ما حد يطلب منك."
+      "f": "بتلاقي الحل قبل ما حد يطلب منك.",
+      "m": "بتلاقي الحل قبل ما حد يطلب منك."
      },
      {
-      "f": "بتشيل الحاجة التقيلة بدل اللي مش قادر."
+      "f": "بتشيل الحاجة التقيلة بدل اللي مش قادر.",
+      "m": "بتشيل الحاجة التقيلة بدل اللي مش قادر."
      },
      {
-      "f": "بتفضلي هادية وانتي متعبة."
+      "f": "بتفضلي هادية وانتي متعبة.",
+      "m": "بتفضلي هادية وانتي متعبة."
      },
      {
-      "f": "بتعرفي مين محتاج يسند، وبتسنديه من غير كلام."
+      "f": "بتعرفي مين محتاج يسند، وبتسنديه من غير كلام.",
+      "m": "بتعرفي مين محتاج يسند، وبتسنديه من غير كلام."
      },
      {
-      "f": "بتفكري في الخطوة الجاية، مش في اللي حصل."
+      "f": "بتفكري في الخطوة الجاية، مش في اللي حصل.",
+      "m": "بتفكري في الخطوة الجاية، مش في اللي حصل."
      },
      {
-      "f": "بتفضلي تشتغلي بإيدك لما الكلام يبقى كتير."
+      "f": "بتفضلي تشتغلي بإيدك لما الكلام يبقى كتير.",
+      "m": "بتفضلي تشتغلي بإيدك لما الكلام يبقى كتير."
      },
      {
-      "f": "بتخبي الخضة لحد ما الموضوع يخلص."
+      "f": "بتخبي الخضة لحد ما الموضوع يخلص.",
+      "m": "بتخبي الخضة لحد ما الموضوع يخلص."
      },
      {
-      "f": "بتفضلي تخلصي المشكلة بدل ما تحكي عنها."
+      "f": "بتفضلي تخلصي المشكلة بدل ما تحكي عنها.",
+      "m": "بتفضلي تخلصي المشكلة بدل ما تحكي عنها."
      },
      {
-      "f": "بتستني حد يسألك انتي عاملة إيه."
+      "f": "بتستني حد يسألك انتي عاملة إيه.",
+      "m": "بتستني حد يسألك انتي عاملة إيه."
      },
      {
-      "f": "بتفرقي بين اللي محتاج مساعدة واللي محتاج حد يسمعه."
+      "f": "بتفرقي بين اللي محتاج مساعدة واللي محتاج حد يسمعه.",
+      "m": "بتفرقي بين اللي محتاج مساعدة واللي محتاج حد يسمعه."
      }
     ],
     "chals": [
      {
-      "f": "بتفضلي هادية، والناس بتحسبك مش متأثرة."
+      "f": "بتفضلي هادية، والناس بتحسبك مش متأثرة.",
+      "m": "بتفضلي هادية، والناس بتحسبك مش متأثرة."
      },
      {
-      "f": "بتشيل حاجة حد تاني، وبعدها بتقعي لوحدك."
+      "f": "بتشيل حاجة حد تاني، وبعدها بتقعي لوحدك.",
+      "m": "بتشيل حاجة حد تاني، وبعدها بتقعي لوحدك."
      },
      {
-      "f": "بتخبي الخضة، والجسم بيفتكرها بعدين."
+      "f": "بتخبي الخضة، والجسم بيفتكرها بعدين.",
+      "m": "بتخبي الخضة، والجسم بيفتكرها بعدين."
      },
      {
-      "f": "لما حد ينهار، بتنسي نفسك."
+      "f": "لما حد ينهار، بتنسي نفسك.",
+      "m": "لما حد ينهار، بتنسي نفسك."
      },
      {
-      "f": "بتقولي إنك تمام، والناس بتصدق."
+      "f": "بتقولي إنك تمام، والناس بتصدق.",
+      "m": "بتقولي إنك تمام، والناس بتصدق."
      },
      {
-      "f": "بتشتغلي أكتر وقت الزنقة، وبعدها بتفضلي مش قادرة."
+      "f": "بتشتغلي أكتر وقت الزنقة، وبعدها بتفضلي مش قادرة.",
+      "m": "بتشتغلي أكتر وقت الزنقة، وبعدها بتفضلي مش قادرة."
      },
      {
-      "f": "بتستني حد يسأل، ومحدش بيسأل."
+      "f": "بتستني حد يسأل، ومحدش بيسأل.",
+      "m": "بتستني حد يسأل، ومحدش بيسأل."
      }
     ],
     "boosts": [
      {
-      "f": "النهاردة، سيب حد يشيل حاجة بدالك."
+      "f": "النهاردة، سيب حد يشيل حاجة بدالك.",
+      "m": "النهاردة، سيب حد يشيل حاجة بدالك."
      },
      {
-      "f": "قولي حاجة واحدة عن اللي انتي حاساه."
+      "f": "قولي حاجة واحدة عن اللي انتي حاساه.",
+      "m": "قولي حاجة واحدة عن اللي انتي حاساه."
      },
      {
-      "f": "خدي نص ساعة قبل ما تردي على أي حد."
+      "f": "خدي نص ساعة قبل ما تردي على أي حد.",
+      "m": "خدي نص ساعة قبل ما تردي على أي حد."
      }
     ],
     "life": {
      "work": {
-      "f": "في الشغل بتحلي المشكلة بهدوء، والفضل بيروح لمين اتكلم. اكتبي اللي عملتيه."
+      "f": "في الشغل بتحلي المشكلة بهدوء، والفضل بيروح لمين اتكلم. اكتبي اللي عملتيه.",
+      "m": "في الشغل بتحلي المشكلة بهدوء، والفضل بيروح لمين اتكلم. اكتبي اللي عملتيه."
      },
      "love": {
-      "f": "مع اللي قريب منك بتشيل عنه، ومش بتقولي إنك تعبانة. قولي مرة واحدة."
+      "f": "مع اللي قريب منك بتشيل عنه، ومش بتقولي إنك تعبانة. قولي مرة واحدة.",
+      "m": "مع اللي قريب منك بتشيل عنه، ومش بتقولي إنك تعبانة. قولي مرة واحدة."
      },
      "pressure": {
-      "f": "وقت الضغط بتفضلي هادية أكتر. قولي: أنا تعبانة، ومحتاجة ساعة."
+      "f": "وقت الضغط بتفضلي هادية أكتر. قولي: أنا تعبانة، ومحتاجة ساعة.",
+      "m": "وقت الضغط بتفضلي هادية أكتر. قولي: أنا تعبانة، ومحتاجة ساعة."
      }
     },
     "themes": [
@@ -9425,102 +9568,131 @@
      }
     ],
     "essence": {
-     "f": "بتفضلي هادية وقت الزنقة، ومحتاج إن حد يشوف إن ده تعب."
+     "f": "بتفضلي هادية وقت الزنقة، ومحتاج إن حد يشوف إن ده تعب.",
+     "m": "بتفضلي هادية وقت الزنقة، ومحتاج إن حد يشوف إن ده تعب."
     },
     "step": {
-     "f": "النهاردة، قولي لحد إنك تعبانة قبل ما يسأل."
+     "f": "النهاردة، قولي لحد إنك تعبانة قبل ما يسأل.",
+     "m": "النهاردة، قولي لحد إنك تعبانة قبل ما يسأل."
     }
    }
   },
   "en": {
    "name": {
-    "f": "The One Who Holds Steady When It Tightens"
+    "f": "The One Who Holds Steady When It Tightens",
+    "m": "The One Who Holds Steady When It Tightens"
    },
    "bridge": {
-    "f": "When things tighten you stay calm, and people gather round you. You carry the answer instead of whoever cannot carry it. The risk: you stay steady until somebody forgets you are tired."
+    "f": "When things tighten you stay calm, and people gather round you. You carry the answer instead of whoever cannot carry it. The risk: you stay steady until somebody forgets you are tired.",
+    "m": "When things tighten you stay calm, and people gather round you. You carry the answer instead of whoever cannot carry it. The risk: you stay steady until somebody forgets you are tired."
    },
    "detail": {
     "image": {
-     "f": "A table turned over, and a cup still standing where it was."
+     "f": "A table turned over, and a cup still standing where it was.",
+     "m": "A table turned over, and a cup still standing where it was."
     },
     "traits": [
      {
-      "f": "When things tighten, your voice goes quieter."
+      "f": "When things tighten, your voice goes quieter.",
+      "m": "When things tighten, your voice goes quieter."
      },
      {
-      "f": "You find the answer before anybody asks you for it."
+      "f": "You find the answer before anybody asks you for it.",
+      "m": "You find the answer before anybody asks you for it."
      },
      {
-      "f": "You carry the heavy thing instead of whoever cannot."
+      "f": "You carry the heavy thing instead of whoever cannot.",
+      "m": "You carry the heavy thing instead of whoever cannot."
      },
      {
-      "f": "You stay calm while you are tired."
+      "f": "You stay calm while you are tired.",
+      "m": "You stay calm while you are tired."
      },
      {
-      "f": "You know who needs propping up, and you do it silently."
+      "f": "You know who needs propping up, and you do it silently.",
+      "m": "You know who needs propping up, and you do it silently."
      },
      {
-      "f": "You think about the next step, not what happened."
+      "f": "You think about the next step, not what happened.",
+      "m": "You think about the next step, not what happened."
      },
      {
-      "f": "You would rather work with your hands when talk gets loud."
+      "f": "You would rather work with your hands when talk gets loud.",
+      "m": "You would rather work with your hands when talk gets loud."
      },
      {
-      "f": "You hide the fright until the thing is over."
+      "f": "You hide the fright until the thing is over.",
+      "m": "You hide the fright until the thing is over."
      },
      {
-      "f": "You finish the problem instead of talking about it."
+      "f": "You finish the problem instead of talking about it.",
+      "m": "You finish the problem instead of talking about it."
      },
      {
-      "f": "You wait for somebody to ask how you are."
+      "f": "You wait for somebody to ask how you are.",
+      "m": "You wait for somebody to ask how you are."
      },
      {
-      "f": "You tell who needs help from who needs somebody to listen."
+      "f": "You tell who needs help from who needs somebody to listen.",
+      "m": "You tell who needs help from who needs somebody to listen."
      }
     ],
     "chals": [
      {
-      "f": "You stay calm, and people think nothing touched you."
+      "f": "You stay calm, and people think nothing touched you.",
+      "m": "You stay calm, and people think nothing touched you."
      },
      {
-      "f": "You carry somebody else's thing, then fall on your own."
+      "f": "You carry somebody else's thing, then fall on your own.",
+      "m": "You carry somebody else's thing, then fall on your own."
      },
      {
-      "f": "You hide the fright, and the body remembers it later."
+      "f": "You hide the fright, and the body remembers it later.",
+      "m": "You hide the fright, and the body remembers it later."
      },
      {
-      "f": "When somebody breaks down, you forget yourself."
+      "f": "When somebody breaks down, you forget yourself.",
+      "m": "When somebody breaks down, you forget yourself."
      },
      {
-      "f": "You say you are fine, and people believe it."
+      "f": "You say you are fine, and people believe it.",
+      "m": "You say you are fine, and people believe it."
      },
      {
-      "f": "You work harder in the tight hour, then cannot move after."
+      "f": "You work harder in the tight hour, then cannot move after.",
+      "m": "You work harder in the tight hour, then cannot move after."
      },
      {
-      "f": "You wait for somebody to ask, and nobody does."
+      "f": "You wait for somebody to ask, and nobody does.",
+      "m": "You wait for somebody to ask, and nobody does."
      }
     ],
     "boosts": [
      {
-      "f": "Today, let somebody carry one thing for you."
+      "f": "Today, let somebody carry one thing for you.",
+      "m": "Today, let somebody carry one thing for you."
      },
      {
-      "f": "Say one thing about what you are feeling."
+      "f": "Say one thing about what you are feeling.",
+      "m": "Say one thing about what you are feeling."
      },
      {
-      "f": "Take half an hour before you answer anybody."
+      "f": "Take half an hour before you answer anybody.",
+      "m": "Take half an hour before you answer anybody."
      }
     ],
     "life": {
      "work": {
-      "f": "At work you solve the problem quietly, and the credit goes to whoever talked. Write down what you did."
+      "f": "At work you solve the problem quietly, and the credit goes to whoever talked. Write down what you did.",
+      "m": "At work you solve the problem quietly, and the credit goes to whoever talked. Write down what you did."
      },
      "love": {
-      "f": "With the person close to you, you carry their side and never say you are tired. Say it once."
+      "f": "With the person close to you, you carry their side and never say you are tired. Say it once.",
+      "m": "With the person close to you, you carry their side and never say you are tired. Say it once."
      },
      "pressure": {
-      "f": "Under pressure you go calmer still. Say: I am tired, and I need an hour."
+      "f": "Under pressure you go calmer still. Say: I am tired, and I need an hour.",
+      "m": "Under pressure you go calmer still. Say: I am tired, and I need an hour."
      }
     },
     "themes": [
@@ -9594,10 +9766,12 @@
      }
     ],
     "essence": {
-     "f": "You stay calm when it tightens, and what you need is somebody seeing that it costs you."
+     "f": "You stay calm when it tightens, and what you need is somebody seeing that it costs you.",
+     "m": "You stay calm when it tightens, and what you need is somebody seeing that it costs you."
     },
     "step": {
-     "f": "Today, tell somebody you are tired before they ask."
+     "f": "Today, tell somebody you are tired before they ask.",
+     "m": "Today, tell somebody you are tired before they ask."
     }
    }
   }
