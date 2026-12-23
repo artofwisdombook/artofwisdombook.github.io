@@ -3007,120 +3007,138 @@
  },
  "13": {
   "name": {
-   "m": "The Quiet Steady Craftsman",
-   "f": "The Quiet Steady Craftswoman"
+   "m": "The One Who Works by Hand",
+   "f": "The One Who Sews and Repairs"
   },
   "bridge": {
-   "m": "You can tell good work from work that is nearly good at a glance, and you stop at your own line whatever anyone pays. People see the price and miss the difference, and the risk is that you redo the job until the customer leaves.",
-   "f": "You judge work by your own standard and not by what the buyer will notice, and that standard is why people come back. The cost is that the standard and the deadline are usually in a fight."
+   "m": "You know good work from near it at a glance. You stop at your line, whatever the price. People see the cost, not the difference. The risk is redoing work until the one who asked walks away.",
+   "f": "You know good work from near it, and you stop at your line, and people call you expensive. The risk is redoing the work more than needed."
   },
   "detail": {
    "image": {
-    "m": "A workbench, and one screw not set right while the whole job waits on it.",
-    "f": "A workbench with the tools in order and the work left where you can find it tomorrow."
+    "m": "A carpentry bench, and one nail not straight. The whole job waits on it.",
+    "f": "Scissors and thread, and an old quilt made new in one hand."
    },
    "traits": [
     {
-     "m": "You work with your hands and to a standard not everyone likes.",
-     "f": "You work to a standard not everyone can see, and you do not lower it to be liked."
+     "name": "",
+     "m": "You work by hand and by a standard not everyone likes.",
+     "f": "You work by hand, to a standard most people do not share."
     },
     {
-     "m": "When the mistake is yours it hurts, and you spot it in other people's work immediately.",
-     "f": "A mistake of yours stays with you, and you see the same one in someone else's work at a glance."
+     "name": "",
+     "m": "When the mistake is in your work, it hurts.",
+     "f": "When the mistake is in your work, it hurts, and you see it in other people's work."
     },
     {
-     "m": "Are you convinced by talk? No, not until you have done it yourself.",
-     "f": "Talk does not convince you. Doing the thing once does."
+     "name": "",
+     "m": "You see the fault in someone else's work before anyone says.",
+     "f": "You know if a piece of work deserves to continue at first glance."
     },
     {
-     "m": "You prefer the thing that lasts ten years, even if it sells for less today.",
-     "f": "The thing that lasts ten years is the one you want to make, and you will sell fewer of them."
+     "name": "",
+     "m": "Words do not convince you until your own hands do it.",
+     "f": "You prefer the thing that lasts ten years, even if it sells less."
     },
     {
-     "m": "You pass on what you know to the people learning.",
-     "f": "You teach the people learning, and you do not hold the trick back."
+     "name": "",
+     "m": "You prefer the thing that lasts ten years.",
+     "f": "You teach what you know to whoever is learning, and hide nothing."
     },
     {
-     "m": "When someone brings you a hard job, it takes you longer than you estimated.",
-     "f": "A hard job takes you longer than you told them, and you absorb the difference quietly."
+     "name": "",
+     "m": "You teach what you know to whoever is learning.",
+     "f": "A hard thing takes you longer than you counted."
     },
     {
-     "m": "The words good enough make you carry on a bit more.",
-     "f": "Good enough gets you to keep going a while longer, and the hour goes with it."
+     "name": "",
+     "m": "A hard thing takes more of your time than you counted.",
+     "f": "The word enough makes you go a bit further, and they call it stubbornness."
     },
     {
-     "m": "You close the door on cheap work, which protects your standard.",
-     "f": "You refuse the cheap work, and it protects the standard and costs you the month."
+     "name": "",
+     "m": "The word enough makes you go a little further.",
+     "f": "You shut the door on cheap work."
     },
     {
-     "m": "Who ended up managing while you were still working with your hands?",
-     "f": "Who moved up while you were still making the thing yourself?"
+     "name": "",
+     "m": "You close the door on cheap work.",
+     "f": "You work by detail, and long talking wears you out."
     },
     {
-     "m": "You work through detail and you are bored by meetings.",
-     "f": "Detail is where you are comfortable, and long meetings leave you tired and behind."
+     "name": "",
+     "m": "You work with detail, and long talking tires you.",
+     "f": "You stay quiet about what you made."
     },
     {
-     "m": "Does anyone know who did this work?",
-     "f": "Does anyone know the work was yours, or does it just look well made?"
+     "name": "",
+     "m": "You let someone ask who did the work, and you do not say.",
+     "f": "You ask yourself if this work will outlast you."
     }
    ],
    "chals": [
     {
-     "m": "You redo work more than it needs, and you lose time that was making money.",
-     "f": "You redo work that was already good, and the time goes into something nobody will see."
+     "name": "",
+     "m": "You redo the work too many times, and lose time that was paying.",
+     "f": "You redo the work too many times, and then lose time that was paying."
     },
     {
-     "m": "You call your standard a principle, and some of it is fear of criticism.",
-     "f": "The standard gets called a principle, and part of it is not wanting to be corrected."
+     "name": "",
+     "m": "You call the standard a principle, and some of it is fear of criticism.",
+     "f": "You call the standard a principle. At times it is fear of criticism."
     },
     {
-     "m": "When someone hurries you, you get upset and call it disrespect for the work.",
-     "f": "When someone hurries you it lands as disrespect, and you say so in a tone that ends the conversation."
+     "name": "",
+     "m": "When someone hurries you, you are upset, and you call it disrespect for the work.",
+     "f": "When someone rushes you, you are upset, and you call it no respect for the work."
     },
     {
-     "m": "Your anger comes out on whoever is working next to you.",
-     "f": "Your anger lands on the person working beside you, and they read it as looking down on them."
+     "name": "",
+     "m": "Your upset lands on whoever works with you.",
+     "f": "Your upset lands on whoever works with you, and they call it pride."
     },
     {
-     "m": "You promise a date you cannot hit in order to please, and then you work at night.",
-     "f": "You agree to a date to keep the peace, and then you pay for it at night."
+     "name": "",
+     "m": "You promise a deadline that is not real to please them, then work at night.",
+     "f": "To please them you promise a deadline that is not real, then work at night."
     },
     {
-     "m": "You close the door on people who pay less. That loses you work that opens doors.",
-     "f": "You turn away the smaller job, and the smaller job was the one that led somewhere."
+     "name": "",
+     "m": "You close the door on whoever pays less, and lose work that opens doors.",
+     "f": "You close the door on whoever pays less, and it costs you work that opens doors."
     },
     {
-     "m": "At work you keep your own hand on the work.",
-     "f": "At work you keep your hand on the work and you do not let anyone learn it."
+     "name": "",
+     "m": "You keep your own hands on it, and teach nobody.",
+     "f": "Your own hands must do it, and you teach no one."
     }
    ],
    "boosts": [
     {
-     "m": "Today, hand one small thing to somebody else and let their version stand.",
-     "f": "Before the next redo, ask whether anyone would notice the difference."
+     "m": "Pick something you redo often, and set one standard only.",
+     "f": "Choose something you redo often, and keep one standard only."
     },
     {
-     "m": "Say your price once, in one sentence, and do not discount it in the same breath.",
-     "f": "Name your price and then stay quiet for a moment."
+     "m": "Tell one person how long your work takes, without apologising.",
+     "f": "Tell one person how long the work takes you, and do not apologise."
     },
     {
-     "m": "Show one finished thing to the person who pays for it.",
-     "f": "Photograph one finished piece and send it to somebody who might buy it."
+     "m": "Teach one person a piece of your craft, and let them do it.",
+     "f": "Show one person a piece of your craft, and let their hands do it."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one whose output holds up, and the person who talks gets the title. Show the work once a month to somebody who decides things, and put a price on the standard.",
-     "f": "You finish what others abandon and you do not put the work where it can be seen. Once a month, show it to somebody who decides, and name your price."
+     "m": "At work your hands carry it, and the credit goes to someone else. Teach one person one piece of your craft this year.",
+     "f": "At work your hands carry it, and someone else takes the credit. Show one person one piece of your craft this year."
     },
     "love": {
-     "m": "You show love by fixing things, and the other person wants the sentence instead. Say the sentence, and let one thing stay broken.",
-     "f": "You show love by doing, and the doing gets read as distance. Say the plain thing once, before you fix anything."
+     "m": "With people close to you, you give a lot of work, and think that is what makes you loved. Ask if they need time or one certain thing.",
+     "f": "In a close relationship you give a lot of work, and think that is what makes you loved. Ask what they need from you: time or something exact."
     },
     "pressure": {
-     "m": "Under pressure you take the work home and go quiet, and the people there get the leftover version of you. Say the number out loud: this is what I have to finish, and this is when.",
-     "f": "Under pressure the workshop takes the night and the people at home get the tired end of it. Say the deadline out loud so they can plan around it."
+     "m": "When the pressure grows, you work more and sleep less. Set an hour when the work stops, even unfinished.",
+     "f": "When the pressure grows, you work more and sleep too little. Name the hour when the work stops."
     }
    },
    "themes": [
@@ -3139,7 +3157,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -3164,7 +3182,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -3173,8 +3191,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -3184,7 +3202,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -3194,131 +3212,149 @@
     }
    ],
    "essence": {
-    "m": "You make things that last and hold a standard nobody asked for, and the same stubbornness that makes the work good keeps you at the bench while others move.",
-    "f": "You do the work properly and quietly, and what you need is to charge for the standard instead of absorbing its cost."
+    "m": "You know good work from near it at a glance, and you stop at your line.",
+    "f": "You know good work from near it, and you stop at your line."
    },
    "step": {
-    "m": "Today, write the honest finishing time on one job and work to it.",
-    "f": "Before the next job, say the realistic date out loud once."
+    "m": "Pick one thing in your work and set its standard, and say it before you start.",
+    "f": "Pick one thing in your work, set its standard, and say it before you start."
    }
   }
  },
  "14": {
   "name": {
-   "m": "The Quiet Keeper of Keys",
-   "f": "The Quiet Keeper of Keys"
+   "m": "The One Who Keeps the Keys",
+   "f": "The One Who Locks Her Own Door"
   },
   "bridge": {
-   "m": "You know where your limits are and you keep the keys yourself, and you open the door for people who earned it. People see the lock and not what is behind it, and the risk is that you lock yourself in while telling yourself you are protecting something.",
-   "f": "You decide who comes inside and you keep that decision to yourself. It is not cruelty, it is a boundary drawn after being let down, and the trouble starts when the boundary does work a conversation should be doing."
+   "m": "You know where your limits are, and you keep the keys in your hand. You open the door to whoever deserves it. People see the lock, not what is inside. The risk is locking yourself in and thinking you are protecting.",
+   "f": "You know your limits, and you keep the keys in your hand. You open to whoever deserves it. People think you are closed, and you know who deserves it. The risk is locking yourself in while thinking you protect."
   },
   "detail": {
    "image": {
-    "m": "A door with two locks, one key in your pocket and one at your mother's.",
-    "f": "A locked door with the key kept where only you can reach it."
+    "m": "A door locked with two keys. One is in your pocket.",
+    "f": "A small bag of keys, and every key has a mark on it."
    },
    "traits": [
     {
-     "m": "You say no without a long explanation.",
-     "f": "You say no early and you do not soften it with reasons."
+     "name": "",
+     "m": "You say no without explaining a lot.",
+     "f": "You say no, and you do not explain much."
     },
     {
-     "m": "When someone takes something without asking, you are upset at the principle and it shows on your face.",
-     "f": "When something of yours is taken without asking, you say it to their face, and the room changes."
+     "name": "",
+     "m": "When someone takes something without asking, you are upset at the principle.",
+     "f": "When someone takes something without asking, the principle upsets you."
     },
     {
-     "m": "Is this yours or theirs? You know the answer before anyone asks.",
-     "f": "One look tells you what belongs to whom, and you act on it before anyone asks."
+     "name": "",
+     "m": "You know what is yours and what is theirs before anyone asks.",
+     "f": "You know the answer at first glance."
     },
     {
-     "m": "You decide in the first week who gets into your life, and the rest you close the door on quietly.",
-     "f": "The first week decides who stays, and after that the door does not reopen easily."
+     "name": "",
+     "m": "You decide who enters your life in the first week.",
+     "f": "In the first week you decide who enters your life."
     },
     {
-     "m": "You give a great deal to the people inside the door.",
-     "f": "You give a great deal to the people inside, and then you check whether they were worth it."
+     "name": "",
+     "m": "You give a lot to the people inside the door.",
+     "f": "You give a lot to the people inside the door, and you ask if they deserve it."
     },
     {
+     "name": "",
      "m": "When someone crosses one of your lines, you close the door for a month.",
-     "f": "When a line is crossed, the door closes for a month and the person is not told which line it was."
+     "f": "When someone crosses your line, you close the door for a month."
     },
     {
-     "m": "Your silence piles up, and then it comes out all at once.",
-     "f": "Your silence piles up and comes out at somebody who did not cause it."
+     "name": "",
+     "m": "Your silence piles up, then comes out once.",
+     "f": "Your silence piles up, and it lands on someone who does not deserve it."
     },
     {
-     "m": "You shut the door on yourself when you need somebody, and people read that as rejection.",
-     "f": "You shut the door on yourself in the weeks you need somebody, and they read it as a refusal."
+     "name": "",
+     "m": "You close the door on yourself at times when you need someone.",
+     "f": "At times when you need someone, you shut the door on yourself."
     },
     {
-     "m": "Who gets what at work? You settle it precisely.",
-     "f": "You settle who gets what at work, precisely, and you explain the reason once."
+     "name": "",
+     "m": "You work with limits and rules, and extra flexibility scares you.",
+     "f": "You work by limits and rules, and too much flexibility scares you."
     },
     {
-     "m": "You work with limits and rules, and too much flexibility makes you uneasy.",
-     "f": "You work with limits and rules, and open-ended flexibility makes you uneasy."
+     "name": "",
+     "m": "You let someone ask who protected the thing, and you do not say.",
+     "f": "You stay quiet about who protected the thing."
     },
     {
-     "m": "Does anyone know who protected this?",
-     "f": "Does anyone know who kept this from falling apart?"
+     "name": "",
+     "m": "You prefer the clear lock to the open door.",
+     "f": "You prefer the lock you know."
     }
    ],
    "chals": [
     {
-     "m": "You lock yourself in at the moment you need somebody, and you call it independence.",
-     "f": "You lock yourself in exactly when you need help, and you call the lock independence."
+     "name": "",
+     "m": "You lock yourself in when you need someone, and call it independence.",
+     "f": "You shut yourself in when you need someone, and call it independence."
     },
     {
-     "m": "You mix up a boundary with a verdict, and you judge the intention behind the act.",
-     "f": "A boundary and a verdict get mixed up in your head, and you stay quiet instead of asking which one it was."
+     "name": "",
+     "m": "You mix up a limit with a judgment, and you judge the intention.",
+     "f": "The limit and the judgment mix in you, and you stay quiet instead of asking."
     },
     {
-     "m": "When someone crosses the line you get upset, and then you explode at something small.",
-     "f": "When a line is crossed you go quiet, and the explosion arrives later over something trivial."
+     "name": "",
+     "m": "When someone crosses the line, you are upset, then burst over something small.",
+     "f": "When a line is crossed, the upset comes out later on something small."
     },
     {
-     "m": "Your anger comes out in the lock.",
-     "f": "Your anger shows up as a locked door, and people feel the door and never learn why."
+     "name": "",
+     "m": "Your upset comes out in the lock, and people feel the door.",
+     "f": "Your upset comes out in the lock, and people do not know why."
     },
     {
-     "m": "You set a boundary once, and then you let it be crossed.",
-     "f": "You set the boundary once and then let it be crossed, and the boundary stops counting."
+     "name": "",
+     "m": "You set a limit once, and then let it be crossed.",
+     "f": "You name a limit once, then let it be crossed."
     },
     {
-     "m": "You close the door on people who got it wrong once. That loses a relationship that would have recovered.",
-     "f": "You close the door on people who got it wrong once, and some of them would have understood if told."
+     "name": "",
+     "m": "You close the door on people who were wrong once, and lose a relationship that would have healed.",
+     "f": "You shut the door on people who were wrong once. A relationship that would heal is lost."
     },
     {
-     "m": "At work you let everything pass through you.",
-     "f": "At work everything ends up passing through you, so nothing moves while you are away."
+     "name": "",
+     "m": "You let everything pass over you at work, and stay where you are.",
+     "f": "You let everything pass over you, so you stay in place."
     }
    ],
    "boosts": [
     {
-     "m": "Today, tell one person where the line is instead of closing the door on them later.",
-     "f": "Before the next lock, say the limit out loud once."
+     "m": "One person you locked out long ago: ask if they were wrong, or you judged fast.",
+     "f": "Think of one person you locked out. Ask whether they were wrong or you judged fast."
     },
     {
-     "m": "Ask one question instead of deciding what somebody meant.",
-     "f": "Ask the question you usually answer for them in your head."
+     "m": "Say one of your limits out loud to one person.",
+     "f": "Say one of your limits out loud, to one person you trust."
     },
     {
-     "m": "Let one person help you with something small today.",
-     "f": "Accept the offer of help once today, without a reason to refuse it."
+     "m": "Ask someone you love for something. That is not weakness.",
+     "f": "Ask the person you love for something. That is not a weakness."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who holds the line on what is acceptable, and the line is worth having. The trouble is that nobody is told where it is, so the first they hear of it is the door closing. Say the limit out loud before you enforce it.",
-     "f": "You keep the standard and you enforce it, and the enforcement arrives without the explanation. Say the limit out loud once, early, before the door closes."
+     "m": "At work you know who takes what, and you close the limits precisely. Explain the reason once to each person.",
+     "f": "At work you see who takes what, and the limits get closed precisely. Give the reason once, to each person."
     },
     "love": {
-     "m": "You protect the people you love and you never tell them what you need back. Say one need out loud this week, in plain words.",
-     "f": "You guard the relationship and never state the terms, then feel unseen when they are not met. State one term this week, plainly."
+     "m": "With people close to you, you protect yourself with a lock, and they read it as refusal. Say: I need space.",
+     "f": "In a close relationship the lock protects you, and the person with you reads it as refusal. Say out loud that you need space."
     },
     "pressure": {
-     "m": "Under pressure you take the keys and handle it alone, and the people close to you find out afterwards. Tell one of them while it is happening.",
-     "f": "Under pressure you close the door and manage it alone, and the people closest find out when it is over. Say it while it is still happening."
+     "m": "When the pressure grows, you close on everyone, and then you are alone. Open the door to one person today.",
+     "f": "When the pressure grows, you close on everyone and end up alone. Open the door for one person today."
     }
    },
    "themes": [
@@ -3337,7 +3373,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -3362,7 +3398,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -3371,8 +3407,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -3382,7 +3418,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -3392,12 +3428,12 @@
     }
    ],
    "essence": {
-    "m": "You draw the line, keep the keys and hold the door, and the same wall that keeps the wrong people out keeps the right ones from reaching you.",
-    "f": "You decide who is inside and you keep the terms to yourself, and what you need is to say the term before you enforce it."
+    "m": "You know where your limits are, and you keep the keys in your hand.",
+    "f": "You know your limits, and you keep the keys in your hand."
    },
    "step": {
-    "m": "Today, name the line to one person before they cross it.",
-    "f": "Before the next silence, ask the question instead of assuming the answer."
+    "m": "Pick one person you have locked out, and write them the reason.",
+    "f": "Pick one person you locked out, and write down the reason for them."
    }
   }
  },
