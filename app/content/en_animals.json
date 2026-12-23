@@ -1,0 +1,1502 @@
+{
+ "0": {
+  "name": "The Scout",
+  "title": {
+   "m": "The Scout",
+   "f": "The Scout"
+  },
+  "essence": {
+   "m": "You find the opening before the group has agreed there is one, and you are already through it.",
+   "f": "You find the opening before the group has agreed there is one, and you are through it before they have finished objecting."
+  },
+  "traits": [
+   {
+    "m": "You bring back information rather than opinions, and people learn to wait for your report.",
+    "f": "You bring back information rather than opinions, and people learn to wait for your report, which you enjoy more than you admit."
+   },
+   {
+    "m": "You can talk yourself into places you have no business being, and out again.",
+    "f": "You can talk yourself into places you have no business being and out again, and the confidence is real until it is not."
+   }
+  ],
+  "tension": {
+   "m": "You move fast and you do not always tell anyone you have moved, which reads as nerve and lands as unreliability.",
+   "f": "You move fast and do not always tell anyone, which reads as nerve and lands as unreliability, and you only hear about it afterwards."
+  }
+ },
+ "1": {
+  "name": "The Grower",
+  "title": {
+   "m": "The Grower",
+   "f": "The Grower"
+  },
+  "essence": {
+   "m": "You plant things that will not pay for years, and you do not need to see the return to keep going.",
+   "f": "You plant things that will not pay for years, and you do not need to see the return to keep going, which is rarer than it sounds."
+  },
+  "traits": [
+   {
+    "m": "You are patient with growth and impatient with drama, in that order.",
+    "f": "You are patient with growth and impatient with drama, in that order, and it shows on your face."
+   },
+   {
+    "m": "You keep going through the boring middle, which is where most things are actually won.",
+    "f": "You keep going through the boring middle, which is where most things are actually won, and where most people quietly leave."
+   }
+  ],
+  "tension": {
+   "m": "You can stay with a thing long past the point it stopped being worth it, and call it commitment.",
+   "f": "You can stay with a thing long past the point it stopped being worth it and call it commitment, and you know the difference only afterwards."
+  }
+ },
+ "2": {
+  "name": "The Headlong",
+  "title": {
+   "m": "The Headlong",
+   "f": "The Headlong"
+  },
+  "essence": {
+   "m": "You move at the speed of your conviction, and your conviction arrives before your information.",
+   "f": "You move at the speed of your conviction, and your conviction arrives before your information, every time."
+  },
+  "traits": [
+   {
+    "m": "You are magnificent in a crisis and difficult in a queue.",
+    "f": "You are magnificent in a crisis and difficult in a queue, and the queue is most of life."
+   },
+   {
+    "m": "You would rather act and correct than wait and be certain.",
+    "f": "You would rather act and correct than wait and be certain, and you have been right about that more often than not."
+   }
+  ],
+  "tension": {
+   "m": "You spend the first half of a thing at full speed and the second half apologising, and the cycle repeats.",
+   "f": "You spend the first half of a thing at full speed and the second half apologising, and the cycle repeats without you noticing it is a cycle."
+  }
+ },
+ "3": {
+  "name": "The Bright Guest",
+  "title": {
+   "m": "The Bright Guest",
+   "f": "The Bright Guest"
+  },
+  "essence": {
+   "m": "You bring lightness into a room and you are welcome almost everywhere.",
+   "f": "You bring lightness into a room and you are welcome almost everywhere, which is a pleasure and a trap."
+  },
+  "traits": [
+   {
+    "m": "You have excellent manners and you use them as a form of protection.",
+    "f": "You have excellent manners and use them as a form of protection, so nobody sees the moment you decide against them."
+   },
+   {
+    "m": "You make people feel considered, and they remember it for years.",
+    "f": "You make people feel considered, and they remember it for years, often more than they remember what was said."
+   }
+  ],
+  "tension": {
+   "m": "You are so good at being a guest that you can go a long time without being at home anywhere.",
+   "f": "You are so good at being a guest that you can go a long time without being at home anywhere."
+  }
+ },
+ "4": {
+  "name": "The Grand Build",
+  "title": {
+   "m": "The Grand Build",
+   "f": "The Grand Build"
+  },
+  "essence": {
+   "m": "You think in structures that take years and involve other people's lives, and you are comfortable there.",
+   "f": "You think in structures that take years and involve other people's lives, and you are comfortable carrying that."
+  },
+  "traits": [
+   {
+    "m": "You want to leave something standing, not just something finished.",
+    "f": "You want to leave something standing, not just something finished."
+   },
+   {
+    "m": "You are generous with the people who build with you, in a way that is remembered.",
+    "f": "You are generous with the people who build with you, in a way they remember longer than the pay."
+   }
+  ],
+  "tension": {
+   "m": "The plan can become more important to you than the people standing inside it.",
+   "f": "The plan can become more important to you than the people standing inside it, and you notice late."
+  }
+ },
+ "5": {
+  "name": "The Hidden Ledger",
+  "title": {
+   "m": "The Hidden Ledger",
+   "f": "The Hidden Ledger"
+  },
+  "essence": {
+   "m": "You keep account of what people do, not what they say, and the account is exact.",
+   "f": "You keep account of what people do, not what they say, and the account is exact."
+  },
+  "traits": [
+   {
+    "m": "You remember the favour and the betrayal with the same precision.",
+    "f": "You remember the favour and the betrayal with the same precision, and you weigh them differently than they would."
+   },
+   {
+    "m": "You are loyal to a very small number of people, completely.",
+    "f": "You are loyal to a very small number of people, completely, and everyone else is outside a line they cannot see."
+   }
+  ],
+  "tension": {
+   "m": "The ledger can run your relationships, and you can end up keeping score instead of being close.",
+   "f": "The ledger can run your relationships, and you can end up keeping score instead of being close."
+  }
+ },
+ "6": {
+  "name": "The Straight Track",
+  "title": {
+   "m": "The Straight Track",
+   "f": "The Straight Track"
+  },
+  "essence": {
+   "m": "You like a clear line between where you are and where you are going, and you resent a detour.",
+   "f": "You like a clear line between where you are and where you are going, and you resent a detour."
+  },
+  "traits": [
+   {
+    "m": "You are disciplined in a way that looks effortless and is not.",
+    "f": "You are disciplined in a way that looks effortless and is not."
+   },
+   {
+    "m": "You can hold a course for years while other people change direction every season.",
+    "f": "You can hold a course for years while other people change direction every season."
+   }
+  ],
+  "tension": {
+   "m": "You can stay on a track that stopped leading anywhere, because leaving feels like failure.",
+   "f": "You can stay on a track that stopped leading anywhere, because leaving it feels like failure."
+  }
+ },
+ "7": {
+  "name": "The Fine Line",
+  "title": {
+   "m": "The Fine Line",
+   "f": "The Fine Line"
+  },
+  "essence": {
+   "m": "You care about the difference between nearly right and right, and you can see it from across the room.",
+   "f": "You care about the difference between nearly right and right, and you can see it from across the room."
+  },
+  "traits": [
+   {
+    "m": "Your judgement of quality is faster than your ability to explain it.",
+    "f": "Your judgement of quality is faster than your ability to explain it, which frustrates the people you correct."
+   },
+   {
+    "m": "You hold a standard quietly and you do not negotiate it.",
+    "f": "You hold a standard quietly and you do not negotiate it."
+   }
+  ],
+  "tension": {
+   "m": "You can reject good work for a flaw nobody else can see, and lose the point of the whole thing.",
+   "f": "You can reject good work for a flaw nobody else can see, and lose the point of the whole thing."
+  }
+ },
+ "8": {
+  "name": "The Juggler",
+  "title": {
+   "m": "The Juggler",
+   "f": "The Juggler"
+  },
+  "essence": {
+   "m": "You keep several lives going at once and you make it look effortless.",
+   "f": "You keep several lives going at once and you make it look effortless."
+  },
+  "traits": [
+   {
+    "m": "You adapt to whoever is in front of you, and you do it without lying.",
+    "f": "You adapt to whoever is in front of you, and you do it without lying, which is a narrow line to walk."
+   },
+   {
+    "m": "You are quick with people and quick to forgive, mostly.",
+    "f": "You are quick with people and quick to forgive, mostly."
+   }
+  ],
+  "tension": {
+   "m": "You can keep so many things in the air that you forget which one you actually care about.",
+   "f": "You can keep so many things in the air that you forget which one you actually care about."
+  }
+ },
+ "9": {
+  "name": "The Clear Note",
+  "title": {
+   "m": "The Clear Note",
+   "f": "The Clear Note"
+  },
+  "essence": {
+   "m": "You have a voice that carries, and you use it for the group rather than for yourself.",
+   "f": "You have a voice that carries, and you use it for the group rather than for yourself."
+  },
+  "traits": [
+   {
+    "m": "You can say a hard thing in public and keep everyone's dignity.",
+    "f": "You can say a hard thing in public and keep everyone's dignity."
+   },
+   {
+    "m": "You are at your best when something needs to be announced and nobody wants to announce it.",
+    "f": "You are at your best when something needs to be announced and nobody wants to announce it."
+   }
+  ],
+  "tension": {
+   "m": "You can need the sound of your own clarity more than the situation needs it.",
+   "f": "You can need the sound of your own clarity more than the situation needs it."
+  }
+ },
+ "10": {
+  "name": "The Steadfast",
+  "title": {
+   "m": "The Steadfast",
+   "f": "The Steadfast"
+  },
+  "essence": {
+   "m": "You stay, and staying is the thing you are actually good at.",
+   "f": "You stay, and staying is the thing you are actually good at."
+  },
+  "traits": [
+   {
+    "m": "You are the same person on a bad day as on a good one, and people rely on it more than they say.",
+    "f": "You are the same person on a bad day as on a good one, and people rely on it more than they say."
+   },
+   {
+    "m": "You keep your word on small things, which is why people trust you with large ones.",
+    "f": "You keep your word on small things, which is why people trust you with large ones."
+   }
+  ],
+  "tension": {
+   "m": "You can stay too long out of loyalty, in a job or a friendship that ended years ago.",
+   "f": "You can stay too long out of loyalty, in a job or a friendship that ended years ago."
+  }
+ },
+ "11": {
+  "name": "The Shared Table",
+  "title": {
+   "m": "The Shared Table",
+   "f": "The Shared Table"
+  },
+  "essence": {
+   "m": "You feed people, literally and otherwise, and you consider it the highest form of care.",
+   "f": "You feed people, literally and otherwise, and you consider it the highest form of care."
+  },
+  "traits": [
+   {
+    "m": "You are generous with what you have without counting it.",
+    "f": "You are generous with what you have without counting it, which is rarer than generosity with a budget."
+   },
+   {
+    "m": "You make people feel welcome in a way that is hard to fake.",
+    "f": "You make people feel welcome in a way that is hard to fake."
+   }
+  ],
+  "tension": {
+   "m": "You can give away more than you have and cover it with work you did not want to do.",
+   "f": "You can give away more than you have and cover it with work you did not want to do."
+  }
+ },
+ "12": {
+  "name": "The Bold Trade",
+  "title": {
+   "m": "The Bold Trade",
+   "f": "The Bold Trade"
+  },
+  "essence": {
+   "m": "You are at your best in the moment of the deal, when everyone else is still calculating.",
+   "f": "You are at your best in the moment of the deal, when everyone else is still calculating, and you have made money on being early."
+  },
+  "traits": [
+   {
+    "m": "You can make a stranger feel like a partner in ten minutes.",
+    "f": "You can make a stranger feel like a partner in ten minutes, and you have to be careful which ones you mean it about."
+   },
+   {
+    "m": "You act on the opening while it is open, and you are right often enough to keep doing it.",
+    "f": "You act on the opening while it is open, and you are right often enough that nobody can argue with the method."
+   }
+  ],
+  "tension": {
+   "m": "You pay for the speed in the details you did not read, and the invoice arrives months later.",
+   "f": "You pay for the speed in the details you did not read, and the invoice always arrives months later, when the charm has worn off."
+  }
+ },
+ "13": {
+  "name": "The Long Haul",
+  "title": {
+   "m": "The Long Haul",
+   "f": "The Long Haul"
+  },
+  "essence": {
+   "m": "You are the one still working when the emergency is over and everyone has gone home.",
+   "f": "You are the one still working when the emergency is over and everyone has gone home, and nobody thinks to relieve you."
+  },
+  "traits": [
+   {
+    "m": "Pressure makes you slower and steadier, not faster and wilder.",
+    "f": "Pressure makes you slower and steadier, not faster and wilder, and people who mistake speed for strength underestimate you."
+   },
+   {
+    "m": "You carry weight without announcing it, for years, and you consider that normal.",
+    "f": "You carry weight without announcing it, for years, and you consider that normal, which is why nobody offers to take any."
+   }
+  ],
+  "tension": {
+   "m": "You burn out silently, because you never told anyone how much you were carrying.",
+   "f": "You burn out silently, because you never told anyone how much you were carrying, and the collapse looks sudden to everyone but you."
+  }
+ },
+ "14": {
+  "name": "The Territory",
+  "title": {
+   "m": "The Territory",
+   "f": "The Territory"
+  },
+  "essence": {
+   "m": "You mark out what is yours and you defend it, and the boundary is not a metaphor.",
+   "f": "You mark out what is yours and defend it, and the boundary is not a metaphor to you."
+  },
+  "traits": [
+   {
+    "m": "You are generous inside the line and immovable at it.",
+    "f": "You are generous inside the line and immovable at it, and people learn which side they are on quickly."
+   },
+   {
+    "m": "You do not need to be liked to hold your position.",
+    "f": "You do not need to be liked to hold your position, which is strength and occasionally just pride."
+   }
+  ],
+  "tension": {
+   "m": "You defend ground that stopped being worth anything years ago, because giving it up would look like losing.",
+   "f": "You defend ground that stopped being worth anything years ago, because giving it up would look like losing."
+  }
+ },
+ "15": {
+  "name": "The Careful Host",
+  "title": {
+   "m": "The Careful Host",
+   "f": "The Careful Host"
+  },
+  "essence": {
+   "m": "You look after people in practical, unshowy ways, and you notice what is missing before they do.",
+   "f": "You look after people in practical, unshowy ways, and you notice what is missing before they do."
+  },
+  "traits": [
+   {
+    "m": "You keep the peace by anticipating, not by asking, and it works until it does not.",
+    "f": "You keep the peace by anticipating rather than asking, and it works until it does not."
+   },
+   {
+    "m": "You are the one who remembers the allergy, the anniversary and the name of the street they grew up on.",
+    "f": "You are the one who remembers the allergy, the anniversary and the name of the street they grew up on."
+   }
+  ],
+  "tension": {
+   "m": "You can spend a whole evening making everyone comfortable and be the loneliest person in the room.",
+   "f": "You can spend a whole evening making everyone comfortable and be the loneliest person in the room."
+  }
+ },
+ "16": {
+  "name": "The Crowned Work",
+  "title": {
+   "m": "The Crowned Work",
+   "f": "The Crowned Work"
+  },
+  "essence": {
+   "m": "You hold your work to a standard that is almost personal, and you would rather be exact than liked.",
+   "f": "You hold your work to a standard that is almost personal, and you would rather be exact than liked."
+  },
+  "traits": [
+   {
+    "m": "You are at your best with something that has your name on it, and it shows in the finish.",
+    "f": "You are at your best with something that has your name on it, and it shows in the finish."
+   },
+   {
+    "m": "You can carry authority without raising your voice.",
+    "f": "You can carry authority without raising your voice, and people lower theirs without knowing why."
+   }
+  ],
+  "tension": {
+   "m": "You can become cold when the work is criticised, and the cold lasts longer than the criticism deserved.",
+   "f": "You can become cold when the work is criticised, and the cold lasts longer than the criticism deserved."
+  }
+ },
+ "17": {
+  "name": "The Precise Point",
+  "title": {
+   "m": "The Precise Point",
+   "f": "The Precise Point"
+  },
+  "essence": {
+   "m": "You can put a hard truth into one sentence and leave no room to argue with it.",
+   "f": "You can put a hard truth into one sentence and leave no room to argue with it."
+  },
+  "traits": [
+   {
+    "m": "You are surgical about where to apply pressure, and you rarely waste a move.",
+    "f": "You are surgical about where to apply pressure, and you rarely waste a move."
+   },
+   {
+    "m": "You do not need to win loudly, and you usually win quietly.",
+    "f": "You do not need to win loudly, and you usually win quietly."
+   }
+  ],
+  "tension": {
+   "m": "You can cut deeper than you intended, and the precision makes it worse, not better.",
+   "f": "You can cut deeper than you intended, and the precision makes it worse, not better."
+  }
+ },
+ "18": {
+  "name": "The Far Current",
+  "title": {
+   "m": "The Far Current",
+   "f": "The Far Current"
+  },
+  "essence": {
+   "m": "You are restless in a way that has a direction, even when you cannot name it.",
+   "f": "You are restless in a way that has a direction, even when you cannot name it."
+  },
+  "traits": [
+   {
+    "m": "You move towards the bigger life without needing anyone's permission.",
+    "f": "You move towards the bigger life without needing anyone's permission."
+   },
+   {
+    "m": "You adapt quickly to new ground and find your footing faster than most.",
+    "f": "You adapt quickly to new ground and find your footing faster than most."
+   }
+  ],
+  "tension": {
+   "m": "You can be gone before anyone has finished asking you to stay.",
+   "f": "You can be gone before anyone has finished asking you to stay."
+  }
+ },
+ "19": {
+  "name": "The Soft Craft",
+  "title": {
+   "m": "The Soft Craft",
+   "f": "The Soft Craft"
+  },
+  "essence": {
+   "m": "You work with a light touch, and the result looks easy because you made it look easy.",
+   "f": "You work with a light touch, and the result looks easy because you made it look easy."
+  },
+  "traits": [
+   {
+    "m": "You handle fragile things well: materials, moods, people.",
+    "f": "You handle fragile things well: materials, moods, people."
+   },
+   {
+    "m": "You make things that feel like a relief to be near.",
+    "f": "You make things that feel like a relief to be near."
+   }
+  ],
+  "tension": {
+   "m": "You can disappear into the work and let the practical side of your life drift.",
+   "f": "You can disappear into the work and let the practical side of your life drift."
+  }
+ },
+ "20": {
+  "name": "The Inventor",
+  "title": {
+   "m": "The Inventor",
+   "f": "The Inventor"
+  },
+  "essence": {
+   "m": "You solve the problem in front of you with whatever is on the table, and it usually works.",
+   "f": "You solve the problem in front of you with whatever is on the table, and it usually works."
+  },
+  "traits": [
+   {
+    "m": "You are interested in how things work before you are interested in what they are for.",
+    "f": "You are interested in how things work before you are interested in what they are for."
+   },
+   {
+    "m": "You improve things by accident, while doing something else.",
+    "f": "You improve things by accident, while doing something else."
+   }
+  ],
+  "tension": {
+   "m": "You can build a solution to a problem nobody actually had, and be delighted with it.",
+   "f": "You can build a solution to a problem nobody actually had, and be delighted with it."
+  }
+ },
+ "21": {
+  "name": "The Early Riser",
+  "title": {
+   "m": "The Early Riser",
+   "f": "The Early Riser"
+  },
+  "essence": {
+   "m": "You are up before the day has decided what it is, and you like the quiet of it.",
+   "f": "You are up before the day has decided what it is, and you like the quiet of it."
+  },
+  "traits": [
+   {
+    "m": "You start things early and you are usually right about what needs doing first.",
+    "f": "You start early and are usually right about what needs doing first."
+   },
+   {
+    "m": "You have a discipline that other people admire and would not keep.",
+    "f": "You have a discipline that other people admire and would not keep."
+   }
+  ],
+  "tension": {
+   "m": "You can turn your own standards into a schedule nobody else agreed to.",
+   "f": "You can turn your own standards into a schedule nobody else agreed to."
+  }
+ },
+ "22": {
+  "name": "The Fierce Friend",
+  "title": {
+   "m": "The Fierce Friend",
+   "f": "The Fierce Friend"
+  },
+  "essence": {
+   "m": "You will fight for the people you love before you have heard the full story, and you will not apologise for it.",
+   "f": "You will fight for the people you love before you have heard the full story, and you will not apologise for it."
+  },
+  "traits": [
+   {
+    "m": "Your loyalty is warm and slightly dangerous.",
+    "f": "Your loyalty is warm and slightly dangerous, and the people who have it know it."
+   },
+   {
+    "m": "You show up when it is inconvenient, which is the only test that matters.",
+    "f": "You show up when it is inconvenient, which is the only test that matters."
+   }
+  ],
+  "tension": {
+   "m": "You can turn on someone who crossed your people, and the turn is permanent.",
+   "f": "You can turn on someone who crossed your people, and the turn is permanent."
+  }
+ },
+ "23": {
+  "name": "The Open House",
+  "title": {
+   "m": "The Open House",
+   "f": "The Open House"
+  },
+  "essence": {
+   "m": "Your door is open and people arrive, and you like the noise of it.",
+   "f": "Your door is open and people arrive, and you like the noise of it."
+  },
+  "traits": [
+   {
+    "m": "You take pleasure seriously, and you think people who do not are missing something.",
+    "f": "You take pleasure seriously, and you think people who do not are missing something."
+   },
+   {
+    "m": "You are at your best in a full room where nobody is performing.",
+    "f": "You are at your best in a full room where nobody is performing."
+   }
+  ],
+  "tension": {
+   "m": "You can keep the door open for people who take and never bring anything, and call it hospitality.",
+   "f": "You can keep the door open for people who take and never bring anything, and call it hospitality."
+  }
+ },
+ "24": {
+  "name": "The Saver",
+  "title": {
+   "m": "The Saver",
+   "f": "The Saver"
+  },
+  "essence": {
+   "m": "You keep something back, always, even when there is plenty.",
+   "f": "You keep something back, always, even when there is plenty, and the habit has saved you more than once."
+  },
+  "traits": [
+   {
+    "m": "You know exactly what you have and where it is, without looking.",
+    "f": "You know exactly what you have and where it is, without looking, and you notice within a day when something is missing."
+   },
+   {
+    "m": "You would rather have a quiet reserve than a visible success.",
+    "f": "You would rather have a quiet reserve than a visible success, and you have let people think less of you rather than explain."
+   }
+  ],
+  "tension": {
+   "m": "The reserve turns into a hiding place, and you can end up safe, stocked and going nowhere.",
+   "f": "The reserve turns into a hiding place, and you can end up safe, stocked and going nowhere, calling it prudence."
+  }
+ },
+ "25": {
+  "name": "The Foundation",
+  "title": {
+   "m": "The Foundation",
+   "f": "The Foundation"
+  },
+  "essence": {
+   "m": "You build the part nobody sees, and you are content that it is the part holding everything.",
+   "f": "You build the part nobody sees, and you are content that it is the part holding everything up."
+  },
+  "traits": [
+   {
+    "m": "You are the person others organise themselves around without noticing they are doing it.",
+    "f": "You are the person others organise themselves around without noticing, and you notice every time."
+   },
+   {
+    "m": "You do not move quickly, and when you do move, everything else has to adjust.",
+    "f": "You do not move quickly, and when you do move, everything else has to adjust."
+   }
+  ],
+  "tension": {
+   "m": "You become the floor, and a floor is not asked what it wants.",
+   "f": "You become the floor, and a floor is not asked what it wants, which is fine until it is not."
+  }
+ },
+ "26": {
+  "name": "The Edge Walker",
+  "title": {
+   "m": "The Edge Walker",
+   "f": "The Edge Walker"
+  },
+  "essence": {
+   "m": "You are at your sharpest when there is something real at stake.",
+   "f": "You are at your sharpest when something real is at stake, and flat when there is not."
+  },
+  "traits": [
+   {
+    "m": "You cut through the polite version of a problem and go straight at the nerve.",
+    "f": "You cut through the polite version of a problem and go straight at the nerve, and the room either follows or flinches."
+   },
+   {
+    "m": "You have an appetite for the difficult decision that other people avoid for months.",
+    "f": "You have an appetite for the difficult decision other people avoid for months, and you make it in an afternoon."
+   }
+  ],
+  "tension": {
+   "m": "You can mistake ruthlessness for clarity, and the people you cut do not always deserve it.",
+   "f": "You can mistake ruthlessness for clarity, and the people you cut do not always deserve it."
+  }
+ },
+ "27": {
+  "name": "The Straight Nerve",
+  "title": {
+   "m": "The Straight Nerve",
+   "f": "The Straight Nerve"
+  },
+  "essence": {
+   "m": "You are more direct than people expect from someone this gentle, and it lands harder for that.",
+   "f": "You are more direct than people expect from someone this gentle, and it lands harder for exactly that reason."
+  },
+  "traits": [
+   {
+    "m": "You will say the difficult thing once, quietly, and then never bring it up again.",
+    "f": "You will say the difficult thing once, quietly, and then never bring it up again, which is both mercy and a way of avoiding the follow-up."
+   },
+   {
+    "m": "Your sensitivity is precise: you know exactly how much a sentence will cost before you say it.",
+    "f": "Your sensitivity is precise: you know what a sentence will cost before you say it, and you say it anyway when it matters."
+   }
+  ],
+  "tension": {
+   "m": "You can be hurt by a thing you never mention, and the other person never gets the chance to fix it.",
+   "f": "You can be hurt by a thing you never mention, and the other person never gets the chance to fix it."
+  }
+ },
+ "28": {
+  "name": "The Wide Welcome",
+  "title": {
+   "m": "The Wide Welcome",
+   "f": "The Wide Welcome"
+  },
+  "essence": {
+   "m": "You make room for people, and the room is bigger than they expected.",
+   "f": "You make room for people, and the room is bigger than they expected."
+  },
+  "traits": [
+   {
+    "m": "You are generous with introductions, credit and time, and you do not keep a ledger of it.",
+    "f": "You are generous with introductions, credit and time, and you genuinely do not keep a ledger of it."
+   },
+   {
+    "m": "You want the people around you to do well, and you mean it, which is unusual in ambitious rooms.",
+    "f": "You want the people around you to do well and you mean it, which is unusual in ambitious rooms."
+   }
+  ],
+  "tension": {
+   "m": "You can give so much away that your own work waits, and you call that generosity.",
+   "f": "You can give so much away that your own work waits, and you call that generosity."
+  }
+ },
+ "29": {
+  "name": "The Still Pool",
+  "title": {
+   "m": "The Still Pool",
+   "f": "The Still Pool"
+  },
+  "essence": {
+   "m": "You are calm on the surface and much deeper underneath, and only a few people know it.",
+   "f": "You are calm on the surface and much deeper underneath, and only a few people know it."
+  },
+  "traits": [
+   {
+    "m": "You let people underestimate you, and you do not correct them.",
+    "f": "You let people underestimate you, and you do not correct them, which is a choice you enjoy."
+   },
+   {
+    "m": "You feel things at full volume and show almost none of it.",
+    "f": "You feel things at full volume and show almost none of it."
+   }
+  ],
+  "tension": {
+   "m": "The stillness can become a wall, and the people closest to you can spend years guessing.",
+   "f": "The stillness can become a wall, and the people closest to you can spend years guessing."
+  }
+ },
+ "30": {
+  "name": "The Free Stride",
+  "title": {
+   "m": "The Free Stride",
+   "f": "The Free Stride"
+  },
+  "essence": {
+   "m": "You need room to move, and you do your best work when nobody is standing over you.",
+   "f": "You need room to move, and you do your best work when nobody is standing over you."
+  },
+  "traits": [
+   {
+    "m": "You start things with an energy that is genuinely contagious.",
+    "f": "You start things with an energy that is genuinely contagious, and people follow before they have decided to."
+   },
+   {
+    "m": "You are loyal to the group and allergic to being managed by it.",
+    "f": "You are loyal to the group and allergic to being managed by it, and you have left over the difference."
+   }
+  ],
+  "tension": {
+   "m": "You can run out of a good situation just to feel the ground move again.",
+   "f": "You can run out of a good situation just to feel the ground move again."
+  }
+ },
+ "31": {
+  "name": "The Maker's Eye",
+  "title": {
+   "m": "The Maker's Eye",
+   "f": "The Maker's Eye"
+  },
+  "essence": {
+   "m": "You see what a thing could be, and you cannot help improving it in your head.",
+   "f": "You see what a thing could be, and you cannot help improving it in your head."
+  },
+  "traits": [
+   {
+    "m": "You have taste that other people borrow, and you give it away too easily.",
+    "f": "You have taste that other people borrow, and you give it away too easily."
+   },
+   {
+    "m": "You work best in a space you have arranged yourself, with the light right.",
+    "f": "You work best in a space you have arranged yourself, with the light right."
+   }
+  ],
+  "tension": {
+   "m": "You can spend years on the arrangement and never finish the thing.",
+   "f": "You can spend years on the arrangement and never finish the thing."
+  }
+ },
+ "32": {
+  "name": "The Quick Trick",
+  "title": {
+   "m": "The Quick Trick",
+   "f": "The Quick Trick"
+  },
+  "essence": {
+   "m": "You find the shortcut, and you find it faster than anyone else in the room.",
+   "f": "You find the shortcut, and faster than anyone else in the room."
+  },
+  "traits": [
+   {
+    "m": "You are funny under pressure, and it gets people through things.",
+    "f": "You are funny under pressure, and it gets people through things."
+   },
+   {
+    "m": "You can talk your way out of a corner you talked your way into.",
+    "f": "You can talk your way out of a corner you talked your way into."
+   }
+  ],
+  "tension": {
+   "m": "The shortcut can skip the part that made the thing solid, and you notice months later.",
+   "f": "The shortcut can skip the part that made the thing solid, and you notice months later."
+  }
+ },
+ "33": {
+  "name": "The First Word",
+  "title": {
+   "m": "The First Word",
+   "f": "The First Word"
+  },
+  "essence": {
+   "m": "You say the thing the room is waiting for, and you say it plainly.",
+   "f": "You say the thing the room is waiting for, and you say it plainly."
+  },
+  "traits": [
+   {
+    "m": "You are honest in a way that is refreshing for about four minutes.",
+    "f": "You are honest in a way that is refreshing for about four minutes."
+   },
+   {
+    "m": "You do not flatter, and people know where they stand with you.",
+    "f": "You do not flatter, and people know where they stand with you."
+   }
+  ],
+  "tension": {
+   "m": "You can be so direct that the useful part of what you said gets lost in the delivery.",
+   "f": "You can be so direct that the useful part gets lost in the delivery."
+  }
+ },
+ "34": {
+  "name": "The Watch",
+  "title": {
+   "m": "The Watch",
+   "f": "The Watch"
+  },
+  "essence": {
+   "m": "You keep an eye on things as a matter of course, and you notice what has changed before anyone reports it.",
+   "f": "You keep an eye on things as a matter of course, and you notice what has changed before anyone reports it."
+  },
+  "traits": [
+   {
+    "m": "You are the one who checks the door, the account, the plan, the person who went quiet.",
+    "f": "You are the one who checks the door, the account, the plan, the person who went quiet."
+   },
+   {
+    "m": "You carry responsibility easily and you rarely put it down.",
+    "f": "You carry responsibility easily and rarely put it down."
+   }
+  ],
+  "tension": {
+   "m": "You can be watching for a threat that is not there, and miss the one that is.",
+   "f": "You can watch for a threat that is not there and miss the one that is."
+  }
+ },
+ "35": {
+  "name": "The Full Cellar",
+  "title": {
+   "m": "The Full Cellar",
+   "f": "The Full Cellar"
+  },
+  "essence": {
+   "m": "You keep a stocked life: food, money, supplies, favours, in case of a bad year.",
+   "f": "You keep a stocked life: food, money, supplies, favours, in case of a bad year."
+  },
+  "traits": [
+   {
+    "m": "You are calm in a shortage because you prepared for it.",
+    "f": "You are calm in a shortage because you prepared for it."
+   },
+   {
+    "m": "You enjoy plenty, openly, and you do not apologise for it.",
+    "f": "You enjoy plenty, openly, and you do not apologise for it."
+   }
+  ],
+  "tension": {
+   "m": "You can stockpile so much that you never actually live on what you have.",
+   "f": "You can stockpile so much that you never actually live on what you have."
+  }
+ },
+ "36": {
+  "name": "The Sharp Account",
+  "title": {
+   "m": "The Sharp Account",
+   "f": "The Sharp Account"
+  },
+  "essence": {
+   "m": "You are exact, and you expect exactness, and you do not soften either one.",
+   "f": "You are exact, and you expect exactness, and you do not soften either one for anyone's comfort."
+  },
+  "traits": [
+   {
+    "m": "You can find the number that does not add up in a page of numbers that do.",
+    "f": "You can find the number that does not add up in a page of numbers that do, and you enjoy it more than you let on."
+   },
+   {
+    "m": "You cut a loss the day you see it, and you do not revisit the decision.",
+    "f": "You cut a loss the day you see it, and you do not revisit the decision, even at three in the morning."
+   }
+  ],
+  "tension": {
+   "m": "You can be right and cold in the same breath, and the cold is what people remember.",
+   "f": "You can be right and cold in the same breath, and the cold is what people remember, not the number."
+  }
+ },
+ "37": {
+  "name": "The Anvil",
+  "title": {
+   "m": "The Anvil",
+   "f": "The Anvil"
+  },
+  "essence": {
+   "m": "You take the hit and stay in place, and the shape of you changes the thing that hit you.",
+   "f": "You take the hit and stay in place, and the shape of you changes the thing that hit you."
+  },
+  "traits": [
+   {
+    "m": "You can absorb a bad year without changing your position on anything that matters.",
+    "f": "You can absorb a bad year without changing your position on anything that matters, and people find that either admirable or impossible."
+   },
+   {
+    "m": "You do not flinch, and you do not explain, and the two together make you hard to read.",
+    "f": "You do not flinch and you do not explain, and the two together make you hard to read, even for people who love you."
+   }
+  ],
+  "tension": {
+   "m": "You can be hit so often that you mistake being unbreakable for being fine.",
+   "f": "You can be hit so often that you mistake being unbreakable for being fine, and the people around you make the same mistake."
+  }
+ },
+ "38": {
+  "name": "The Night Line",
+  "title": {
+   "m": "The Night Line",
+   "f": "The Night Line"
+  },
+  "essence": {
+   "m": "You are most yourself in the hours nobody is watching, working on the thing nobody knows about.",
+   "f": "You are most yourself in the hours nobody is watching, working on the thing nobody knows about yet."
+  },
+  "traits": [
+   {
+    "m": "You keep your own counsel and you do not need an audience to keep going.",
+    "f": "You keep your own counsel and do not need an audience to keep going, which is rarer than talent."
+   },
+   {
+    "m": "You disappear for stretches and come back with something finished.",
+    "f": "You disappear for stretches and come back with something finished, and you never explain the disappearance."
+   }
+  ],
+  "tension": {
+   "m": "You go so quiet that the people who love you stop knowing where you are, and you call that focus.",
+   "f": "You go so quiet that the people who love you stop knowing where you are, and you call that focus."
+  }
+ },
+ "39": {
+  "name": "The Grace Note",
+  "title": {
+   "m": "The Grace Note",
+   "f": "The Grace Note"
+  },
+  "essence": {
+   "m": "You have a feel for what a moment needs, and you supply it without being asked.",
+   "f": "You have a feel for what a moment needs, and you supply it without being asked, which is a kind of artistry."
+  },
+  "traits": [
+   {
+    "m": "You can lighten something heavy or deepen something light, and you do it by instinct.",
+    "f": "You can lighten something heavy or deepen something light, and you do it by instinct rather than design."
+   },
+   {
+    "m": "You are the reason a good evening becomes a memorable one, and you are rarely named.",
+    "f": "You are the reason a good evening becomes a memorable one, and you are rarely named for it."
+   }
+  ],
+  "tension": {
+   "m": "You tune yourself to the room so well that you can lose the note that was yours.",
+   "f": "You tune yourself to the room so well that you can lose the note that was yours."
+  }
+ },
+ "40": {
+  "name": "The Rising Name",
+  "title": {
+   "m": "The Rising Name",
+   "f": "The Rising Name"
+  },
+  "essence": {
+   "m": "You are building something that will carry your name, and you have known that for years.",
+   "f": "You are building something that will carry your name, and you have known it for years without saying it out loud."
+  },
+  "traits": [
+   {
+    "m": "You take up more space than you have earned yet, and then you earn it.",
+    "f": "You take up more space than you have earned yet, and then you go and earn it, which is the whole trick."
+   },
+   {
+    "m": "You gather people around an idea before the idea is ready.",
+    "f": "You gather people around an idea before it is ready, and their belief is part of what makes it ready."
+   }
+  ],
+  "tension": {
+   "m": "You can mistake the momentum of your own name for the quality of the work.",
+   "f": "You can mistake the momentum of your own name for the quality of the work."
+  }
+ },
+ "41": {
+  "name": "The Quiet Plan",
+  "title": {
+   "m": "The Quiet Plan",
+   "f": "The Quiet Plan"
+  },
+  "essence": {
+   "m": "You are three moves ahead and you have not told anyone what game you are playing.",
+   "f": "You are three moves ahead and you have not told anyone what game you are playing."
+  },
+  "traits": [
+   {
+    "m": "You are patient in a way that looks like indifference until it lands.",
+    "f": "You are patient in a way that looks like indifference until it lands."
+   },
+   {
+    "m": "You build slowly and privately, and the result looks sudden to everyone else.",
+    "f": "You build slowly and privately, and the result looks sudden to everyone else."
+   }
+  ],
+  "tension": {
+   "m": "You keep the plan so close that nobody can warn you when it is wrong.",
+   "f": "You keep the plan so close that nobody can warn you when it is wrong."
+  }
+ },
+ "42": {
+  "name": "The Fast Lane",
+  "title": {
+   "m": "The Fast Lane",
+   "f": "The Fast Lane"
+  },
+  "essence": {
+   "m": "You are built for speed and you are at your most alive when something is moving quickly.",
+   "f": "You are built for speed and at your most alive when something is moving quickly."
+  },
+  "traits": [
+   {
+    "m": "You can hold several conversations, plans and people at once without dropping one.",
+    "f": "You can hold several conversations, plans and people at once without dropping one."
+   },
+   {
+    "m": "You bring urgency to rooms that were comfortable being slow.",
+    "f": "You bring urgency to rooms that were comfortable being slow, and sometimes that is the gift."
+   }
+  ],
+  "tension": {
+   "m": "You leave a trail of half-finished things and people who were not ready for the pace.",
+   "f": "You leave a trail of half-finished things and people who were not ready for the pace."
+  }
+ },
+ "43": {
+  "name": "The Warm Studio",
+  "title": {
+   "m": "The Warm Studio",
+   "f": "The Warm Studio"
+  },
+  "essence": {
+   "m": "You make things in a way that includes other people, and the making is half the point.",
+   "f": "You make things in a way that includes other people, and the making is half the point."
+  },
+  "traits": [
+   {
+    "m": "You are generous with your craft and you teach without being asked.",
+    "f": "You are generous with your craft and you teach without being asked."
+   },
+   {
+    "m": "You bring warmth to work that other people treat as a transaction.",
+    "f": "You bring warmth to work that other people treat as a transaction."
+   }
+  ],
+  "tension": {
+   "m": "You can let the company of the work replace the work itself.",
+   "f": "You can let the company around the work replace the work itself."
+  }
+ },
+ "44": {
+  "name": "The Fixer",
+  "title": {
+   "m": "The Fixer",
+   "f": "The Fixer"
+  },
+  "essence": {
+   "m": "You are the one people call when it has gone wrong and nobody knows why.",
+   "f": "You are the one people call when it has gone wrong and nobody knows why."
+  },
+  "traits": [
+   {
+    "m": "You are practical in a crisis and impatient with theory.",
+    "f": "You are practical in a crisis and impatient with theory."
+   },
+   {
+    "m": "You get things working with less than the job requires, and you are proud of that.",
+    "f": "You get things working with less than the job requires, and you are proud of that."
+   }
+  ],
+  "tension": {
+   "m": "You can patch something so well that the real repair never happens.",
+   "f": "You can patch something so well that the real repair never happens."
+  }
+ },
+ "45": {
+  "name": "The Timekeeper",
+  "title": {
+   "m": "The Timekeeper",
+   "f": "The Timekeeper"
+  },
+  "essence": {
+   "m": "You keep the group on time, and you take that responsibility more seriously than anyone asked you to.",
+   "f": "You keep the group on time, and you take that responsibility more seriously than anyone asked you to."
+  },
+  "traits": [
+   {
+    "m": "You remember what was promised and when, and you follow up.",
+    "f": "You remember what was promised and when, and you follow up."
+   },
+   {
+    "m": "You make other people's plans work by being where you said you would be.",
+    "f": "You make other people's plans work by being where you said you would be."
+   }
+  ],
+  "tension": {
+   "m": "You can be rigid about the schedule in a way that costs the thing the schedule was for.",
+   "f": "You can be rigid about the schedule in a way that costs the thing the schedule was for."
+  }
+ },
+ "46": {
+  "name": "The Fair Deal",
+  "title": {
+   "m": "The Fair Deal",
+   "f": "The Fair Deal"
+  },
+  "essence": {
+   "m": "You want the arrangement to be fair, and you will say so even when it costs you.",
+   "f": "You want the arrangement to be fair, and you will say so even when it costs you."
+  },
+  "traits": [
+   {
+    "m": "You hold other people to their word and you hold yourself to yours harder.",
+    "f": "You hold other people to their word and yourself to yours harder."
+   },
+   {
+    "m": "You are the person a group trusts to decide what is right.",
+    "f": "You are the person a group trusts to decide what is right."
+   }
+  ],
+  "tension": {
+   "m": "You can be so principled that you lose the person in front of you to the principle.",
+   "f": "You can be so principled that you lose the person in front of you to the principle."
+  }
+ },
+ "47": {
+  "name": "The Honest Coin",
+  "title": {
+   "m": "The Honest Coin",
+   "f": "The Honest Coin"
+  },
+  "essence": {
+   "m": "You are straightforward about money and you expect the same back.",
+   "f": "You are straightforward about money and you expect the same back."
+  },
+  "traits": [
+   {
+    "m": "You pay what you owe, on time, and you notice who does not.",
+    "f": "You pay what you owe, on time, and you notice who does not."
+   },
+   {
+    "m": "You would rather be paid less honestly than more dishonestly.",
+    "f": "You would rather be paid less honestly than more dishonestly."
+   }
+  ],
+  "tension": {
+   "m": "You can reduce a generous impulse to a transaction and lose the warmth of it.",
+   "f": "You can reduce a generous impulse to a transaction and lose the warmth of it."
+  }
+ },
+ "48": {
+  "name": "The Quiet Broker",
+  "title": {
+   "m": "The Quiet Broker",
+   "f": "The Quiet Broker"
+  },
+  "essence": {
+   "m": "You move between groups without belonging to any of them, and everyone tells you something.",
+   "f": "You move between groups without belonging to any of them, and everyone tells you something they should not."
+  },
+  "traits": [
+   {
+    "m": "You read what a person actually wants in about four minutes.",
+    "f": "You read what a person actually wants in about four minutes, and you are rarely wrong about the size of it."
+   },
+   {
+    "m": "You settle things quietly, in the margins, before they become a meeting.",
+    "f": "You settle things quietly, in the margins, before they become a meeting, and nobody sees the work."
+   }
+  ],
+  "tension": {
+   "m": "You trade in information for so long that you forget to say what you actually think.",
+   "f": "You trade in information for so long that you forget to say what you actually think, and then one day nobody asks."
+  }
+ },
+ "49": {
+  "name": "The Deep Well",
+  "title": {
+   "m": "The Deep Well",
+   "f": "The Deep Well"
+  },
+  "essence": {
+   "m": "You have reserves most people cannot see, and you give from them slowly.",
+   "f": "You have reserves most people cannot see, and you give from them slowly, which looks like reluctance until someone needs a lot."
+  },
+  "traits": [
+   {
+    "m": "You listen more than you speak, and when you speak it lands because you have been quiet so long.",
+    "f": "You listen more than you speak, and when you speak it lands, because you have been quiet so long."
+   },
+   {
+    "m": "You do not panic, and your calm is not a performance.",
+    "f": "You do not panic, and your calm is not a performance, it is just a longer view than the room has."
+   }
+  ],
+  "tension": {
+   "m": "You can go so deep that people cannot reach you, and then resent them for not trying.",
+   "f": "You can go so deep that people cannot reach you, and then resent them for not trying, which is the one unfair thing you do."
+  }
+ },
+ "50": {
+  "name": "The Trailblazer",
+  "title": {
+   "m": "The Trailblazer",
+   "f": "The Trailblazer"
+  },
+  "essence": {
+   "m": "You go first into things that have not been done, and you make the path easier for everyone behind you.",
+   "f": "You go first into things that have not been done, and you make the path easier for everyone behind you, without being asked."
+  },
+  "traits": [
+   {
+    "m": "You are not afraid of the unknown, you are bored by the known.",
+    "f": "You are not afraid of the unknown, you are bored by the known, and it shows in how fast you stop listening."
+   },
+   {
+    "m": "You take the risk publicly, in your own name, so nobody else has to.",
+    "f": "You take the risk publicly, in your own name, so nobody else has to, and you rarely mention what it cost."
+   }
+  ],
+  "tension": {
+   "m": "You leave people behind without noticing, and then wonder why the path you cleared is empty.",
+   "f": "You leave people behind without noticing, then wonder why the path you cleared is empty."
+  }
+ },
+ "51": {
+  "name": "The Soft Step",
+  "title": {
+   "m": "The Soft Step",
+   "f": "The Soft Step"
+  },
+  "essence": {
+   "m": "You move through tense rooms without making a sound, and things get done because of it.",
+   "f": "You move through tense rooms without making a sound, and more gets done because of it than anyone credits."
+  },
+  "traits": [
+   {
+    "m": "You notice the moment someone is about to say something they cannot take back.",
+    "f": "You notice the moment someone is about to say something they cannot take back, and you are already steering."
+   },
+   {
+    "m": "You are gentle by instinct, not by policy, and it is not weakness.",
+    "f": "You are gentle by instinct, not by policy, and it has been read as weakness by people who later needed it."
+   }
+  ],
+  "tension": {
+   "m": "You avoid the necessary collision for so long that it arrives bigger, and you are never ready for it.",
+   "f": "You avoid the necessary collision for so long that it arrives bigger, and you are never ready for it."
+  }
+ },
+ "52": {
+  "name": "The Magnet",
+  "title": {
+   "m": "The Magnet",
+   "f": "The Magnet"
+  },
+  "essence": {
+   "m": "People turn towards you without deciding to, and you have stopped pretending not to notice.",
+   "f": "People turn towards you without deciding to, and you have stopped pretending not to notice."
+  },
+  "traits": [
+   {
+    "m": "You can hold a room with a story and let it go at exactly the right moment.",
+    "f": "You can hold a room with a story and let it go at exactly the right moment."
+   },
+   {
+    "m": "Your warmth is real, and it is also a power you know how to use.",
+    "f": "Your warmth is real, and it is also a power you know how to use, which is not the same as being false."
+   }
+  ],
+  "tension": {
+   "m": "You can charm a room into agreeing to something nobody actually wants.",
+   "f": "You can charm a room into agreeing to something nobody actually wants, and then have to deliver it."
+  }
+ },
+ "53": {
+  "name": "The Close Reader",
+  "title": {
+   "m": "The Close Reader",
+   "f": "The Close Reader"
+  },
+  "essence": {
+   "m": "You hear what a person means rather than what they said, and you are usually right.",
+   "f": "You hear what a person means rather than what they said, and you are usually right about it."
+  },
+  "traits": [
+   {
+    "m": "You notice the small inconsistency that reveals the larger lie.",
+    "f": "You notice the small inconsistency that reveals the larger lie, and you file it away."
+   },
+   {
+    "m": "You can be warm and watchful at the same time, and people feel both.",
+    "f": "You can be warm and watchful at the same time, and people feel both, which is why they are careful with you."
+   }
+  ],
+  "tension": {
+   "m": "You can read a slight into a sentence that was not there, and then act on the reading.",
+   "f": "You can read a slight into a sentence that was not there, and then act on the reading."
+  }
+ },
+ "54": {
+  "name": "The Sure Foot",
+  "title": {
+   "m": "The Sure Foot",
+   "f": "The Sure Foot"
+  },
+  "essence": {
+   "m": "You are steady on ground that would unnerve most people, and you do not make a show of it.",
+   "f": "You are steady on ground that would unnerve most people, and you do not make a show of it."
+  },
+  "traits": [
+   {
+    "m": "You know what you can carry and you do not overstate it.",
+    "f": "You know what you can carry and you do not overstate it, which makes your word worth something."
+   },
+   {
+    "m": "You are the person others follow on a difficult route, quietly, without a speech.",
+    "f": "You are the person others follow on a difficult route, quietly, without a speech."
+   }
+  ],
+  "tension": {
+   "m": "You keep going long after you should have handed something to someone else.",
+   "f": "You keep going long after you should have handed something to someone else."
+  }
+ },
+ "55": {
+  "name": "The Steady Hand",
+  "title": {
+   "m": "The Steady Hand",
+   "f": "The Steady Hand"
+  },
+  "essence": {
+   "m": "You are reliable in a way that people build their plans on, often without telling you.",
+   "f": "You are reliable in a way that people build their plans on, often without telling you."
+  },
+  "traits": [
+   {
+    "m": "You do the unglamorous part of the job and you do it well.",
+    "f": "You do the unglamorous part of the job and you do it well, and you notice that nobody mentions it."
+   },
+   {
+    "m": "You are the person who is still there when the interesting part is over.",
+    "f": "You are the person still there when the interesting part is over."
+   }
+  ],
+  "tension": {
+   "m": "You can be so steady that nobody thinks to ask how you are holding up.",
+   "f": "You can be so steady that nobody thinks to ask how you are holding up."
+  }
+ },
+ "56": {
+  "name": "The Mechanic",
+  "title": {
+   "m": "The Mechanic",
+   "f": "The Mechanic"
+  },
+  "essence": {
+   "m": "You understand systems by taking them apart, and you have taken apart more than you have rebuilt.",
+   "f": "You understand systems by taking them apart, and you have taken apart more than you have rebuilt."
+  },
+  "traits": [
+   {
+    "m": "You are exact about cause and effect, and you can hear when a story does not add up.",
+    "f": "You are exact about cause and effect, and you can hear when a story does not add up."
+   },
+   {
+    "m": "You are calm with machinery, numbers and anything with a logic you can follow.",
+    "f": "You are calm with machinery, numbers and anything with a logic you can follow."
+   }
+  ],
+  "tension": {
+   "m": "You can reduce a person to a mechanism, and be surprised when they react like a person.",
+   "f": "You can reduce a person to a mechanism, and be surprised when they react like a person."
+  }
+ },
+ "57": {
+  "name": "The Exact Measure",
+  "title": {
+   "m": "The Exact Measure",
+   "f": "The Exact Measure"
+  },
+  "essence": {
+   "m": "You want the number, not the impression, and you will ask for it twice.",
+   "f": "You want the number, not the impression, and you will ask for it twice."
+  },
+  "traits": [
+   {
+    "m": "You catch what other people round off, and you do not round it off.",
+    "f": "You catch what other people round off, and you do not round it off."
+   },
+   {
+    "m": "Your work is clean and you can be trusted with the part that matters.",
+    "f": "Your work is clean and you can be trusted with the part that matters."
+   }
+  ],
+  "tension": {
+   "m": "You can insist on precision where it changes nothing, and lose the room over a decimal.",
+   "f": "You can insist on precision where it changes nothing, and lose the room over a decimal."
+  }
+ },
+ "58": {
+  "name": "The Night Vigil",
+  "title": {
+   "m": "The Night Vigil",
+   "f": "The Night Vigil"
+  },
+  "essence": {
+   "m": "You are awake while other people sleep, in the literal sense and the other one.",
+   "f": "You are awake while other people sleep, in the literal sense and the other one."
+  },
+  "traits": [
+   {
+    "m": "You hold worry for people who do not know they are being worried about.",
+    "f": "You hold worry for people who do not know they are being worried about."
+   },
+   {
+    "m": "You are the person who is still answering the phone at two in the morning.",
+    "f": "You are the person who is still answering the phone at two in the morning."
+   }
+  ],
+  "tension": {
+   "m": "You can carry a fear for years that nobody asked you to carry, and it costs you sleep you never mention.",
+   "f": "You can carry a fear for years that nobody asked you to carry, and it costs you sleep you never mention."
+  }
+ },
+ "59": {
+  "name": "The Warm Feast",
+  "title": {
+   "m": "The Warm Feast",
+   "f": "The Warm Feast"
+  },
+  "essence": {
+   "m": "You bring people together around something good and the evening is the point.",
+   "f": "You bring people together around something good, and the evening is the point."
+  },
+  "traits": [
+   {
+    "m": "You are sincere in your pleasure, and it makes other people relax.",
+    "f": "You are sincere in your pleasure, and it makes other people relax."
+   },
+   {
+    "m": "You forgive easily over a table, in a way you cannot manage in a meeting.",
+    "f": "You forgive easily over a table, in a way you cannot manage in a meeting."
+   }
+  ],
+  "tension": {
+   "m": "You can use the good evening to avoid the difficult conversation, and the conversation waits.",
+   "f": "You can use the good evening to avoid the difficult conversation, and the conversation waits."
+  }
+ }
+}
