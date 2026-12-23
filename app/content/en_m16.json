@@ -1,0 +1,814 @@
+{
+ "0": {
+  "name": {
+   "m": "The Builder Who Hands Over the Key",
+   "f": "The Builder Who Hands Over the Key"
+  },
+  "bridge": {
+   "m": "You do the thing slowly and you finish it, and people wait on the result from you and not on talk. What is not visible is that you pay for that calm every day: every step taken alone, every decision carried without asking. The risk is that you keep waiting for a green light from someone who is not there, and call the waiting wisdom.",
+   "f": "You do the thing slowly and you finish it, and people wait on the result from you and not on talk. What is not visible is that the calm is paid for alone, step by step. The risk is that you wait for permission from someone who is not there, and call the waiting patience."
+  },
+  "detail": {
+   "image": {
+    "m": "A wall built at an easy pace, with one window open to the street.",
+    "f": "A wall finished by hand, and a key left in the door."
+   },
+   "traits": [
+    {
+     "m": "You break the big job into steps and start with the step you can finish today.",
+     "f": "You break the big job into steps and start with the one you can close before the day ends."
+    },
+    {
+     "m": "When you meet something large, you sit beside it a while before you touch it, and that saves you a lot of work.",
+     "f": "When something large appears, you sit with it before you touch it, and the sitting saves you the redo."
+    },
+    {
+     "m": "You finish in quiet, and when someone asks what you did, you name what got done, not what it cost you.",
+     "f": "You finish in quiet, and when someone asks what you did, you answer with the result, never with the cost."
+    },
+    {
+     "m": "You like the thing that lasts years, you pay extra for it, and you count the difference as investment.",
+     "f": "You like the thing that lasts years, and you pay extra without calling it a loss."
+    },
+    {
+     "m": "You give in quiet, and when someone thanks you, you say it was nothing, and you are hurt that they did not see the effort.",
+     "f": "You give in quiet, and when someone thanks you, you wave it off and then mind that the effort went unseen."
+    },
+    {
+     "m": "You keep a list, and the list is what lets you stay calm when the week turns.",
+     "f": "You keep a list, and the list is what keeps you steady when the week goes sideways."
+    },
+    {
+     "m": "You would rather be slow and right than fast and explaining.",
+     "f": "You would rather be slow and right than fast and explaining afterwards."
+    },
+    {
+     "m": "At work you are the one who delivers on time, and the credit goes to whoever talks in the meeting.",
+     "f": "At work you deliver on time, and the credit lands on whoever talks loudest in the meeting."
+    },
+    {
+     "m": "You do not ask for help until the work is already too heavy.",
+     "f": "You do not ask for help until the weight is already too much."
+    },
+    {
+     "m": "You measure a day by what got finished, not by what got said.",
+     "f": "You measure a day by what got finished, not by what got discussed."
+    },
+    {
+     "m": "You hand over the key and you still know how the lock works.",
+     "f": "You hand over the key and still remember how the lock works."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay at the same limit for years and call it commitment, when it is the fear of losing.",
+     "f": "You stay at the same limit for years and call it loyalty, when it is fear of the loss."
+    },
+    {
+     "m": "You say you are fine while you are waiting for something you will not name.",
+     "f": "You say you are fine while waiting for something you will not name."
+    },
+    {
+     "m": "You keep quiet at the moment you should speak, and then mind that nobody knew.",
+     "f": "You keep quiet at the moment you should speak, then mind that nobody knew."
+    },
+    {
+     "m": "You wait for a sign, and the sign was the question you did not ask.",
+     "f": "You wait for a sign that was really the question you never asked."
+    },
+    {
+     "m": "You call it patience when you are avoiding the argument.",
+     "f": "You call it patience when what you are avoiding is the argument."
+    },
+    {
+     "m": "You carry the whole job alone, then resent the people who did not offer.",
+     "f": "You carry the whole job alone, then resent people who never got the chance to offer."
+    },
+    {
+     "m": "You finish the work and skip the part where you say it is finished.",
+     "f": "You finish the work and skip the part where you say it is done."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, finish something small before you think about the big thing.",
+     "f": "Today, finish one small thing before you look at the big one."
+    },
+    {
+     "m": "Tell one person what you did, without shrinking it.",
+     "f": "Tell one person what you did, and do not shrink it."
+    },
+    {
+     "m": "Ask for help with something small, even though you could do it alone.",
+     "f": "Ask for help with something small, though you could do it alone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Your delivery is on time and the credit goes to whoever speaks. Say what you finished in the meeting, once, in numbers.",
+     "f": "Your delivery lands on time and the credit goes to whoever speaks. Name what you finished in the meeting, once, in numbers."
+    },
+    "love": {
+     "m": "In a relationship you love by doing, not by talking, and the other person needs the word. Say the word once, and you do not have to explain it.",
+     "f": "In a relationship you love by doing, not by saying, and the other person needs the sentence. Say it once, without a report attached."
+    },
+    "pressure": {
+     "m": "When the pressure rises you close the door and finish alone, and people think you are angry. Say one sentence: I am under pressure and I finish on this day.",
+     "f": "When the pressure rises you shut the door and finish alone, and people read it as anger. Say one sentence: I am under pressure, and I am done on this day."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You do the thing slowly and finish it, and you pay for the calm alone, and what you need is to ask for help before you are worn out.",
+    "f": "You do the thing slowly and finish it, the calm is paid for alone, and what you need is to ask for help before the wear shows."
+   },
+   "step": {
+    "m": "Today, tell one person: I need help with this.",
+    "f": "Today, say to one person: I need help with this."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "The Investor Who Asks the Price",
+   "f": "The Investor Who Asks the Price"
+  },
+  "bridge": {
+   "m": "You ask the price before you get excited, and you see what happens in years before what happens tomorrow. People see the boundary and do not see the account kept inside it. The risk is that you count everything and forget that some things are not counted, and you lose while you are still counting.",
+   "f": "You ask the price before you get excited, and you see years ahead before you see tomorrow. People see the fence and not the arithmetic behind it. The risk is that you count everything and forget that some things are never counted, and the loss arrives while you are still adding."
+  },
+  "detail": {
+   "image": {
+    "m": "Fenced land, and a small sign by the fence that says for sale.",
+    "f": "A small sign on a fence, and a notebook of figures."
+   },
+   "traits": [
+    {
+     "m": "You ask what it costs before you ask what it looks like.",
+     "f": "You ask what it costs before you ask how it looks."
+    },
+    {
+     "m": "When someone fires you up about a thing, you ask: what has it cost so far?",
+     "f": "When someone fires you up about a thing, you ask what it has cost them so far."
+    },
+    {
+     "m": "You would rather wait for the right price, and that has cost you good things.",
+     "f": "You would rather wait for the right price, and that waiting has cost you good things."
+    },
+    {
+     "m": "You buy the good thing once, and count the difference as deferred spending, not as extra.",
+     "f": "You buy the good thing once and count the difference as spending moved, not added."
+    },
+    {
+     "m": "You like what lasts, and you look at what sells fast and leave it.",
+     "f": "You like what lasts, and you watch what sells fast and let it pass."
+    },
+    {
+     "m": "You know the number before the meeting starts.",
+     "f": "You know the number before the meeting begins."
+    },
+    {
+     "m": "You read a contract twice, and the second read is where you find the line.",
+     "f": "You read a contract twice, and the second read is where the line shows up."
+    },
+    {
+     "m": "At work you count the cost before the project starts, and that prevents a large loss.",
+     "f": "At work you count the cost before the project begins, and that is what prevents the large loss."
+    },
+    {
+     "m": "You keep what you paid in your head for years.",
+     "f": "You remember what you paid for years after the receipt is gone."
+    },
+    {
+     "m": "You would rather own the slow thing than rent the fast one.",
+     "f": "You would rather own the slow thing than rent something fast."
+    },
+    {
+     "m": "You say the price and then stop talking, and the silence does the work.",
+     "f": "You say the price and then go quiet, and the quiet does the work."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You are afraid to pay, you call it wisdom, and later find that the chance did not come back.",
+     "f": "You are afraid to pay, you call it good sense, and later the chance is gone."
+    },
+    {
+     "m": "You measure everything in money and forget that some things cost your time.",
+     "f": "You measure everything in money and forget that some things are paid for in time."
+    },
+    {
+     "m": "You keep quiet in the meeting while you can see the paperwork is wrong, and then mind that nobody asked.",
+     "f": "You sit quiet in the meeting while you can see the figures are wrong, and then mind that nobody asked."
+    },
+    {
+     "m": "You count what you gave, and the person who loves you feels the ledger.",
+     "f": "You count what you gave, and the person who loves you can feel the ledger."
+    },
+    {
+     "m": "You wait for certainty, and certainty never sends a message.",
+     "f": "You wait for certainty, and certainty never writes back."
+    },
+    {
+     "m": "You pay in full for things and shortchange the hour it took to earn them.",
+     "f": "You pay in full for things and shortchange the hours it took to earn them."
+    },
+    {
+     "m": "You say no to a small cost and then pay a large one.",
+     "f": "You refuse a small cost and then pay a larger one."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, pay for something that stays with you for years.",
+     "f": "Today, pay for something that will stay with you for years."
+    },
+    {
+     "m": "Ask what a thing costs before you give your opinion of it.",
+     "f": "Ask what a thing costs before you say what you think of it."
+    },
+    {
+     "m": "Say your number once, and do not lower it.",
+     "f": "Say your number once, and do not bring it down."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You count the cost before the project starts, and that prevents a large loss. Say the number in the meeting, not in a message after the decision.",
+     "f": "You count the cost before the project begins, and that is what stops the loss. Say the number in the meeting, not in a note afterwards."
+    },
+    "love": {
+     "m": "In a relationship you count who did what, and the other person can feel the count. Say what you need in one sentence, not in arithmetic.",
+     "f": "In a relationship you count who did what, and the other person feels the tally. Say what you need in a sentence, not in a total."
+    },
+    "pressure": {
+     "m": "When the pressure rises you close the account and add the numbers twice, and people see the silence. Say what you are doing and when it ends.",
+     "f": "When the pressure rises you shut the book and add the numbers twice, and people see only the quiet. Name what you are doing and when it finishes."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask the price before you get excited and count the loss before the gain, and what you need is to pay for something unguaranteed once a year.",
+    "f": "You ask the price before the excitement and count the loss first, and what you need is to pay for one unguaranteed thing a year."
+   },
+   "step": {
+    "m": "Today, pay for something that will not come back as money, once.",
+    "f": "Today, spend on something that will not return as money, once."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "The One Who Remembers the Date",
+   "f": "The One Who Remembers the Date"
+  },
+  "bridge": {
+   "m": "You remember the date, the promise and the number, and people lean on that. What is not visible is what the memory costs in small things: you stay quiet when you should ask, and you carry stories that ended long ago. The risk is that you hold a promise someone forgot they made, and count it as a debt against yourself.",
+   "f": "You remember the date, the promise and the number, and people rely on it. What is not visible is the price of the memory in small places: you keep quiet when you should ask, and you carry stories that ended. The risk is that you keep a promise someone forgot, and turn it into a debt you owe."
+  },
+  "detail": {
+   "image": {
+    "m": "An old exam result in a drawer, with the date written in pen.",
+    "f": "A notebook of dates, and one line crossed out."
+   },
+   "traits": [
+    {
+     "m": "You remember a date someone said while distracted, and you remind them in time.",
+     "f": "You remember a date someone mentioned while distracted, and you bring it back to them in time."
+    },
+    {
+     "m": "When someone tells a story you were present for, you let it finish and correct it afterwards.",
+     "f": "When someone tells a story you lived through, you let them finish and fix it after."
+    },
+    {
+     "m": "You write down what matters, not because you forget, but so nothing slips.",
+     "f": "You write down what matters, not from forgetting, but so it cannot slip."
+    },
+    {
+     "m": "You prefer the thing that has lasted years and been handed over, and the new makes you uneasy.",
+     "f": "You prefer what has lasted years and been handed on, and the new unsettles you."
+    },
+    {
+     "m": "You know which promise was made in which room.",
+     "f": "You remember the room a promise was made in, and the tone it came with."
+    },
+    {
+     "m": "You notice when a date moves and nobody says so.",
+     "f": "You notice when a date shifts and nobody mentions it."
+    },
+    {
+     "m": "You keep the record straight, and people come to you for the record.",
+     "f": "You keep the record straight, and people come to you for it."
+    },
+    {
+     "m": "At work you are the one who remembers the deadline, and that keeps the project from slipping.",
+     "f": "At work you are the one who holds the deadline, and that keeps the project from slipping."
+    },
+    {
+     "m": "You are patient with slow work and impatient with promises that move.",
+     "f": "You have patience for slow work and none for a promise that keeps moving."
+    },
+    {
+     "m": "You trust what was written over what was said.",
+     "f": "You believe the page more than the sentence in the air."
+    },
+    {
+     "m": "You do the thing on the day, not the week after.",
+     "f": "You do the thing on the day it was set, not the week after."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold a promise someone forgot they made, and call it a principle.",
+     "f": "You keep a promise whose maker forgot it, and give the keeping a noble name."
+    },
+    {
+     "m": "You remember the mistake more than the good, and people around you move carefully.",
+     "f": "You remember the mistake longer than the good, and people around you move carefully."
+    },
+    {
+     "m": "You keep the receipt of a small hurt for years.",
+     "f": "You keep the receipt of a small hurt long after it healed."
+    },
+    {
+     "m": "You correct the record in a room that did not ask for it.",
+     "f": "You correct the record in a room that never asked for it."
+    },
+    {
+     "m": "You wait for someone to remember, and they do not, and you say nothing.",
+     "f": "You wait for someone to remember, they do not, and you say nothing."
+    },
+    {
+     "m": "You count what was promised and not what was given.",
+     "f": "You count what was promised instead of what was given."
+    },
+    {
+     "m": "You bring up last year in this year argument.",
+     "f": "You bring last year into this year argument."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, let one promise pass without reminding anyone.",
+     "f": "Today, let one promise go by without a reminder."
+    },
+    {
+     "m": "Say the deadline in the meeting, a day before it lands.",
+     "f": "Name the deadline in the meeting, a day ahead of it."
+    },
+    {
+     "m": "Ask for what you want now, instead of remembering it from a year ago.",
+     "f": "Ask for what you want now, instead of recalling it from a year ago."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You are the one who remembers the date, and that protects the project from delay. Say in the meeting that the date is coming, a day before, not after.",
+     "f": "You are the one who holds the date, and that is what protects the project. Say in the meeting that the date is coming, a day early, not a day late."
+    },
+    "love": {
+     "m": "In a relationship you count what happened, and the other person feels the accounting. Say what you want now, instead of recalling it from a year back.",
+     "f": "In a relationship you count what happened, and the other person feels the tally. Say what you want now, rather than recalling a year-old line."
+    },
+    "pressure": {
+     "m": "When the pressure rises you go back to the notebook and close it, and people see the silence. Say: I am reviewing, and I will call you on this day.",
+     "f": "When the pressure rises you return to the notebook and shut it, and people see only the quiet. Say: I am checking the record, and you will hear from me on this day."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You remember the date, the promise and the number, and you carry what someone forgot, and what you need is to let one promise pass without a reckoning.",
+    "f": "You remember the date and the promise and the number, you carry what others forgot, and what you need is to let one promise pass uncounted."
+   },
+   "step": {
+    "m": "Today, let one promise pass without reminding anyone of it.",
+    "f": "Today, let one promise go past without a reminder from you."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "The One Who Sees the Road From Above",
+   "f": "The One Who Sees the Road From Above"
+  },
+  "bridge": {
+   "m": "You see the shape of a situation from a distance before anyone else does, and that helps you choose. What is not visible is that you see a lot and say little, and people take the silence as agreement. The risk is that you keep watching and waiting, and what you saw goes past while you are still confirming it.",
+   "f": "You see the shape of a situation from a distance before anyone else, and that helps you choose. What is not visible is that you see plenty and say little, and the silence gets read as agreement. The risk is that you keep watching, and what you saw passes while you are still checking it."
+  },
+  "detail": {
+   "image": {
+    "m": "A small hill, and a person standing on it looking at the whole road.",
+    "f": "A rise above the road, and a view of the whole way down."
+   },
+   "traits": [
+    {
+     "m": "You see the big picture before the details, and that makes you judge quickly.",
+     "f": "You see the whole picture before the details, and that makes your judgement quick."
+    },
+    {
+     "m": "When a decision stalls, you keep watching and stay quiet, and people think you are not with them.",
+     "f": "When a decision stalls, you keep watching in silence, and people think you have left them."
+    },
+    {
+     "m": "You know who will clash with whom before the clash happens.",
+     "f": "You know which two people will clash before it happens."
+    },
+    {
+     "m": "You decide on what you saw with your own eyes, not on what was said, and that upsets a lot of people.",
+     "f": "You decide from what you saw yourself, not from what was reported, and that upsets people."
+    },
+    {
+     "m": "You read a room from above, and the reading is usually right.",
+     "f": "You read a whole room from above, and the reading usually holds."
+    },
+    {
+     "m": "You hold the long view while everyone argues about the week.",
+     "f": "You keep the long view while the argument stays on the week."
+    },
+    {
+     "m": "You can name the problem in one sentence and the room goes quiet.",
+     "f": "You can put the problem in one sentence and the room falls quiet."
+    },
+    {
+     "m": "At work you see the problem before it happens, and nobody takes your word for it.",
+     "f": "At work you see the problem before it lands, and nobody takes your word for it."
+    },
+    {
+     "m": "You would rather be sure than fast, and the sure takes time.",
+     "f": "You would rather be sure than fast, and being sure takes time."
+    },
+    {
+     "m": "You keep your warning until you can prove it, and sometimes the proof is the event.",
+     "f": "You hold the warning until you can prove it, and sometimes the proof is the event itself."
+    },
+    {
+     "m": "You step back to see the map, and the step back looks like absence.",
+     "f": "You step back to see the map, and the step back reads as absence."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You see and wait, and call the waiting wisdom, when it is the fear of being wrong.",
+     "f": "You see and wait, and call the waiting wisdom, when it is fear of being wrong."
+    },
+    {
+     "m": "You say you are not sure, and then mind that nobody took your view.",
+     "f": "You say you are not certain, and then mind that nobody took your view."
+    },
+    {
+     "m": "You watch a bad decision being made and say nothing until it is made.",
+     "f": "You watch a bad decision take shape and say nothing until it is taken."
+    },
+    {
+     "m": "You are right early, and right early is lonely.",
+     "f": "You are right early, and being right early is lonely."
+    },
+    {
+     "m": "You treat the warning as enough, and people need the sentence.",
+     "f": "You treat the warning as enough, when people need the sentence said out loud."
+    },
+    {
+     "m": "You keep your distance in the argument and then resent being left out of it.",
+     "f": "You keep your distance in the argument and then resent being left out."
+    },
+    {
+     "m": "You wait for permission to speak that nobody was going to give.",
+     "f": "You wait for permission to speak that nobody intended to give."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, say what you saw before it happens.",
+     "f": "Today, put what you saw into words before it happens."
+    },
+    {
+     "m": "Put the warning in an email with a date on it.",
+     "f": "Send the warning in an email, dated, so it can be checked later."
+    },
+    {
+     "m": "Come down from the view and say the sentence in the room.",
+     "f": "Come down from the view and say the sentence out loud."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You see the problem before it happens and nobody takes your word for it. Write the warning in an email, with a date, before it happens.",
+     "f": "You see the problem before it lands and nobody takes your word for it. Put the warning in an email, dated, before it happens."
+    },
+    "love": {
+     "m": "In a relationship you see the problem before it happens, you stay quiet, and the other person is surprised. Say what you see before it happens, in one sentence.",
+     "f": "In a relationship you see the problem forming, you go quiet, and the other person is caught out. Say what you see, in one sentence, before it lands."
+    },
+    "pressure": {
+     "m": "When the pressure rises you go up and look, and people think you walked away. Say: I am looking at the whole picture, and I will come down shortly.",
+     "f": "When the pressure rises you climb for the view, and people think you left. Say: I am looking at the whole picture, and I will be down shortly."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see the road from above and say little, and what you need is to come down and say what you saw before it passes.",
+    "f": "You see the road from above and say little, and what you need is to come down and speak before it passes."
+   },
+   "step": {
+    "m": "Today, say one thing you saw before anybody asks you.",
+    "f": "Today, come down and say the sentence you have been holding."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "The Bold Clear Scout",
+   "f": "The Bold Clear Scout"
+  },
+  "bridge": {
+   "m": "You will say the thing you have heard, plainly, in the room where it matters, and you will take the consequences. That takes nerve. What it costs is the trust of whoever told you, and you have paid that price more than once and considered it worth it.",
+   "f": "You will say what you have heard, plainly, in the room where it matters, and take the consequences. That takes nerve. What it costs is the trust of whoever told you, and you have paid that price more than once and thought it worth it."
+  }
+ },
+ "5": {
+  "name": {
+   "m": "The Bold Clear Arbiter",
+   "f": "The Bold Clear Arbiter"
+  },
+  "bridge": {
+   "m": "You will name the unfairness in front of the person who benefited from it, and you will do it without heat, and the calm is what makes it land. That is a rare kind of courage. It is also why the person who benefited does not invite you back.",
+   "f": "You will name the unfairness in front of the person who benefited, without heat, and the calm is what makes it land. Rare courage, and the reason that person does not invite you back."
+  }
+ }
+}
