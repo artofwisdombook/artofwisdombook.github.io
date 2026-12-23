@@ -649,120 +649,138 @@
  },
  "3": {
   "name": {
-   "m": "The Quiet Steady Watcher",
-   "f": "The Quiet Steady Watcher"
+   "m": "The Quiet Watcher",
+   "f": "The Quiet Observer"
   },
   "bridge": {
-   "m": "You see the shape of a situation from a distance and protect the people inside your wall. People see the calm and not the arithmetic running behind it. The risk is that you keep seeing the big picture and postponing the small step, and the years go by while you are still planning.",
-   "f": "You see the whole road before anybody has taken the first step, and you hold the view until it is confirmed. The same patience that makes your read accurate is what keeps the step unwalked."
+   "m": "You see the whole situation before anyone else. People see your calm, not the counting inside. The risk is seeing the picture and delaying the step.",
+   "f": "You see the picture from a distance, and give your view after the result. People read you as far away, and you see further than they do. The risk is delaying the step until the chance passes."
   },
   "detail": {
    "image": {
-    "m": "A lookout on a hill with the whole road visible, and nobody sees who is standing there.",
-    "f": "A hill with one person on it, and the road below clear all the way to the end."
+    "m": "A lookout on a hill, and the whole road visible from it.",
+    "f": "A window open on the whole street, and a curtain that closes on time."
    },
    "traits": [
     {
-     "m": "You see the whole situation from a distance before anybody else sees it.",
-     "f": "You see the end of the road before anybody has started walking it."
+     "name": "",
+     "m": "You see the whole situation before anyone does.",
+     "f": "You see the end of the road before anyone starts."
     },
     {
-     "m": "When you decide, you take your time, and people call it hesitation.",
-     "f": "When you decide, you take your time, and it gets read as indecision."
+     "name": "",
+     "m": "You take your time deciding, and people call it doubt.",
+     "f": "You take your time deciding, and it is read as doubt."
     },
     {
-     "m": "Is what happens in five years worth this fight?",
-     "f": "Did anybody ask what you can see? The picture is clearer than what they are saying."
+     "name": "",
+     "m": "You ask yourself whether this is worth the effort.",
+     "f": "The picture in your head is clearer than their words."
     },
     {
-     "m": "Your wall is around people rather than land, and you know who deserves to be inside from the first meeting.",
-     "f": "The wall goes around people, and the first meeting tells you who deserves to be inside it."
+     "name": "",
+     "m": "You know who is worth it from the first meeting.",
+     "f": "You know from the first meeting who is worth it."
     },
     {
+     "name": "",
      "m": "You defend the people inside the wall from a distance.",
-     "f": "You defend the people inside the wall without them noticing."
+     "f": "You defend the people inside without anyone noticing."
     },
     {
-     "m": "When somebody tells you their problem, you put it into the big picture straight away.",
-     "f": "When somebody tells you their problem it goes straight into the big picture, and they feel you are not with them."
+     "name": "",
+     "m": "When someone tells a problem, you put it in the big picture.",
+     "f": "When someone tells their problem, you place it in the picture."
     },
     {
-     "m": "The room talks and you listen.",
-     "f": "The room talks, you listen, and you watch who is lying."
+     "name": "",
+     "m": "You hear the whole room, and speak last.",
+     "f": "The room talks, and you listen and see who lies."
     },
     {
-     "m": "You give little advice and it gets read as coldness because you do not get excited with them.",
-     "f": "You give little advice, and it gets read as coldness."
+     "name": "",
+     "m": "You give little advice, and it is read as coldness.",
+     "f": "Your advice is short, and it is read as coldness."
     },
     {
-     "m": "Do you see the problem before it happens? The work says yes, after it has already fallen over.",
-     "f": "Why are you quiet? Because saying it early burns the solution."
+     "name": "",
+     "m": "You see the problem before it happens.",
+     "f": "You stay quiet because early words burn the answer."
     },
     {
-     "m": "You work through planning and you tire at execution.",
-     "f": "Planning is where you work, and the execution leaves you on your own."
+     "name": "",
+     "m": "You work by planning, and doing wears you out.",
+     "f": "You work by planning, and doing leaves you alone."
     },
     {
-     "m": "Did anybody see that you spotted the problem first?",
-     "f": "Did anybody learn that you saw it first?"
+     "name": "",
+     "m": "You let someone else take the credit. You do not say you saw first.",
+     "f": "You see the problem first, and nobody knows you did."
     }
    ],
    "chals": [
     {
-     "m": "You want to move and you want to be sure, so you stay another year where you are.",
-     "f": "You want to move and you want to be certain, so you stand still for another year."
+     "name": "",
+     "m": "You want to move and to be sure, so you wait another year.",
+     "f": "You want to move and be sure, so you stay another year standing."
     },
     {
-     "m": "You say you are thinking while you wait for somebody else to decide.",
-     "f": "You say you are thinking, and you are waiting for somebody to decide for you."
+     "name": "",
+     "m": "You say you are thinking, and you are waiting for someone to decide.",
+     "f": "You say you are thinking, and you wait for someone to decide for you."
     },
     {
-     "m": "When somebody upsets you, you say nothing and then explode over something small.",
-     "f": "When somebody upsets you, you say nothing, and the explosion comes over something trivial."
+     "name": "",
+     "m": "When someone upsets you, you go quiet, then burst over something small.",
+     "f": "When someone upsets you, you go quiet, then burst over nothing."
     },
     {
-     "m": "Your anger comes out after you have seen the whole picture.",
-     "f": "Your anger arrives late and lands on somebody who had nothing to do with it."
+     "name": "",
+     "m": "Your anger comes after you have seen the whole picture.",
+     "f": "Your anger comes late, and lands on someone with no part in it."
     },
     {
-     "m": "You keep analysing, and the person in front of you needs a sentence today.",
-     "f": "You keep looking at the picture, and the person in front of you needs one sentence today."
+     "name": "",
+     "m": "You keep analysing. The person in front of you needs a word today.",
+     "f": "You prefer the picture. The one in front of you needs a word today."
     },
     {
-     "m": "You close the door on the people inside. The ones outside read it as rejection, and you call it calming down.",
-     "f": "You close the door often, and the ones outside read it as rejection while you call it calming down."
+     "name": "",
+     "m": "You close the door, and outside it reads as refusal.",
+     "f": "You shut the door, and outside it looks like refusal."
     },
     {
-     "m": "At work you see the problem early and nobody hears you.",
-     "f": "At work you see the problem early, and afterwards they say you knew."
+     "name": "",
+     "m": "You see the problem early, and nobody listens.",
+     "f": "You see the problem early, and they say you knew."
     }
    ],
    "boosts": [
     {
-     "m": "Today, make one decision with the information you already have.",
-     "f": "Before the next decision, give yourself a time and hold it."
+     "m": "Name today who will carry a decision you can see.",
+     "f": "Name today who will carry a decision you see."
     },
     {
-     "m": "Say the sentence somebody needs today, before the analysis is finished.",
-     "f": "Say one thing early, while it can still change something."
+     "m": "Say your view once before you leave the room.",
+     "f": "Give your view once, before you walk out."
     },
     {
-     "m": "Take one small step on the plan without confirming it.",
-     "f": "Move one thing forward today and let the rest wait."
+     "m": "Do one small thing for someone inside, without them knowing.",
+     "f": "Do one small thing for someone inside, and say nothing."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who sees the problem three months before it lands, and the warning is forgotten when it lands. Put the warning in writing, with a date, so it counts when it happens.",
-     "f": "You call the problem early and nobody moves, and afterwards they say you knew. Write the warning down with a date on it."
+     "m": "At work you see the problem before it lands, and the credit goes to whoever acted. Write one thing you saw early in the report each month.",
+     "f": "At work the problem reaches you before it lands, and the credit goes to whoever acted. Put one thing you saw in the report each month."
     },
     "love": {
-     "m": "You analyse what your partner is telling you and they wanted a sentence today. Answer the feeling before the analysis.",
-     "f": "You see the whole shape of the argument and they wanted one warm sentence. Say the sentence first."
+     "m": "With people close to you, you see the need before it is said, and stay quiet. Ask what they need today.",
+     "f": "With people close to you, you see the need before it is said. Ask what they need today, and say what you want."
     },
     "pressure": {
-     "m": "Under pressure you go quiet and watch, and the watching looks like absence. Say what you are seeing, out loud, while it is useful.",
-     "f": "Under pressure you step back to see the picture, and the step back reads as leaving. Say what you are looking at."
+     "m": "When the pressure grows, you close and think alone. Walk for half an hour before you close.",
+     "f": "When the pressure grows, you go quiet and think alone. Go out for half an hour before you close."
     }
    },
    "themes": [
@@ -781,7 +799,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -806,7 +824,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -815,8 +833,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -826,7 +844,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -836,131 +854,149 @@
     }
    ],
    "essence": {
-    "m": "You see the road before anyone walks it and protect the people inside the wall, and the same patience that makes your read right is why the step stays untaken.",
-    "f": "You watch the whole situation and say little, and what you need is to say the sentence while it can still be used."
+    "m": "You see the situation from a distance. You understand it before anyone speaks.",
+    "f": "You see the picture from a distance, and give your view after the result."
    },
    "step": {
-    "m": "Today, say one thing early instead of waiting to be sure.",
-    "f": "Before the next analysis, give the answer you already have."
+    "m": "Pick one decision you saw a month ago, and leave it with its owner.",
+    "f": "Choose one decision you saw a month ago, and leave it with its owner."
    }
   }
  },
  "4": {
   "name": {
-   "m": "The Quiet Steady Reader",
-   "f": "The Quiet Steady Reader"
+   "m": "The One Who Knows First",
+   "f": "The One Who Feels First"
   },
   "bridge": {
-   "m": "You know what is happening before the room does, and you protect the wall before anybody crosses it. People see the calm and not what you saw early. The risk is that you keep sensing and not saying, and call it wisdom when it is really the fear of being told you are wrong.",
-   "f": "You walk into a room and something tells you how it is before a word is said, and you keep the information to yourself. The reading is accurate more often than not, and the silence is what turns an accurate reading into a lonely one."
+   "m": "You know what is happening before you walk in. You see what someone is hiding. People see your calm, not what you saw early. The risk is staying aware and silent.",
+   "f": "You know what is happening before you walk in, and you give a lot inside the wall. You see what someone hides, and you do not say. The risk is keeping watch until the time for words is gone."
   },
   "detail": {
    "image": {
-    "m": "Somebody's shadow at the door, and the person inside has not noticed.",
-    "f": "A person standing at the door, reading the room through it before knocking."
+    "m": "A shadow standing at the door, and the one inside does not feel it.",
+    "f": "A small bulb on the ceiling, lighting the thing before anyone sees it."
    },
    "traits": [
     {
-     "m": "You walk into a place and feel that something is off before anybody speaks.",
-     "f": "You walk into a place and feel that something is off without being told."
+     "name": "",
+     "m": "You walk into a room and feel something before anyone speaks.",
+     "f": "You walk into a room and feel something without being told."
     },
     {
-     "m": "When somebody is upset you know before it shows on their face, and you say nothing.",
-     "f": "When somebody is upset you know before their face shows it, and you give them room."
+     "name": "",
+     "m": "When someone is upset, you know before it shows on their face.",
+     "f": "When someone is upset, you know before it shows, and you leave space."
     },
     {
-     "m": "How does what he did not say reach you? Louder than what he said.",
-     "f": "How do you know? The thing that was not said reaches you more clearly than the rest."
+     "name": "",
+     "m": "Words not said reach you more clearly than words said.",
+     "f": "You read more in someone's silence than in their words."
     },
     {
-     "m": "You know who is going to cross the line before they cross it, and you stand where you are.",
-     "f": "You know who is going to cross the line before they do, and you stay exactly where you are."
+     "name": "",
+     "m": "You know who will cross the line before they cross it.",
+     "f": "You know who will cross the line. You stay standing."
     },
     {
-     "m": "You give to the people inside the wall before they ask.",
-     "f": "You give to the people inside the wall before they ask, and you know what they need."
+     "name": "",
+     "m": "You give to those inside before they ask.",
+     "f": "You give to those inside before they ask, and you know what they need."
     },
     {
-     "m": "When somebody lies, you feel the lie before you know what it is about.",
-     "f": "When somebody lies you feel it before you know the detail."
+     "name": "",
+     "m": "When someone lies, you feel the lie before the detail.",
+     "f": "When someone lies, you feel it before you know the detail."
     },
     {
-     "m": "Other people's worry comes home with you.",
-     "f": "Other people's worry gets carried home with you at the end of the day."
+     "name": "",
+     "m": "The weight of other people's day comes home with you.",
+     "f": "The weight of the people around you comes home with you."
     },
     {
-     "m": "People feel you reading them, and some come closer and some get afraid.",
-     "f": "People feel you reading what is inside them, and some of them move away."
+     "name": "",
+     "m": "People feel that you read what is inside them.",
+     "f": "People feel that you read them, and some of them step back."
     },
     {
-     "m": "You smell the problem before it shows in the numbers, which is why you fix it quietly.",
-     "f": "You smell the loss before it shows in the numbers, which is why the fixing is quiet."
+     "name": "",
+     "m": "You smell the problem before it shows in numbers.",
+     "f": "You smell the loss before it shows in numbers."
     },
     {
-     "m": "You work with the information you have and you do not say all of it.",
-     "f": "You work with what you know and keep part of it back for yourself."
+     "name": "",
+     "m": "You work with what you know, and you do not say all of it.",
+     "f": "You work with what you know, and keep part of it for yourself."
     },
     {
-     "m": "Did anybody know you had seen it?",
-     "f": "Did anybody learn that you had seen it?"
+     "name": "",
+     "m": "You let someone say they saw it first, and do not correct them.",
+     "f": "You keep watching and say nothing until someone asks."
     }
    ],
    "chals": [
     {
-     "m": "You want to say it and you want to stay quiet, so you stay quiet until the moment has gone.",
-     "f": "You want to say it and you want to keep quiet, and the moment passes while you decide."
+     "name": "",
+     "m": "You want to speak and to stay quiet, so you stay quiet.",
+     "f": "You want to speak and to stay quiet, so the words wait."
     },
     {
-     "m": "You trust your sense of a thing more than the evidence.",
-     "f": "You trust the feeling and take it into decisions that needed more than a feeling."
+     "name": "",
+     "m": "You trust your sense of things more than you should.",
+     "f": "You trust your sense, and let it into your decisions."
     },
     {
-     "m": "When you see something you say nothing for the sake of peace, and months later it explodes over something small.",
-     "f": "When you see something you keep it in, and months later it comes out at the wrong moment."
+     "name": "",
+     "m": "You see something and go quiet. Months later you burst over something small.",
+     "f": "Something reaches you and you go quiet. Then you burst at the wrong time."
     },
     {
-     "m": "Your anger comes out on the nearest person.",
-     "f": "Your anger lands on somebody close to you."
+     "name": "",
+     "m": "Your anger lands on the nearest person.",
+     "f": "Your anger lands on someone close."
     },
     {
-     "m": "You see things you would rather not see, and you carry them alone.",
-     "f": "You see things you would rather not see and carry them on your own."
+     "name": "",
+     "m": "You see things you do not want to see, and carry them alone.",
+     "f": "You see what you would rather not see, and keep it to yourself."
     },
     {
-     "m": "You close the door before somebody crosses the line. It reads as rejection, and you call it protection.",
-     "f": "You close the door before they cross the line, and it reads as rejection while you call it protection."
+     "name": "",
+     "m": "You close the door, and outside it reads as refusal.",
+     "f": "You shut the door, and outside it looks like a refusal."
     },
     {
-     "m": "At work you see the loss coming and nobody hears you.",
-     "f": "At work you see the loss coming early and nobody hears you."
+     "name": "",
+     "m": "You see the loss early, and nobody hears you.",
+     "f": "You see the loss early, and it is read as gloom."
     }
    ],
    "boosts": [
     {
-     "m": "Today, say one thing you noticed instead of keeping it.",
-     "f": "Before the next silence, say what you sensed, once."
+     "m": "Say one thing you saw early, on the same day.",
+     "f": "Say one thing you saw early, the same day."
     },
     {
-     "m": "Ask one question instead of trusting the reading.",
-     "f": "Check one feeling against a fact today."
+     "m": "Write down what you sensed, and go back to it in a month.",
+     "f": "Write down what you sensed, and return to it in a month."
     },
     {
-     "m": "Tell one person one thing you have been carrying home.",
-     "f": "Leave one person's worry with them tonight."
+     "m": "Write to someone inside about what you see.",
+     "f": "Put in writing, to someone inside, what you see."
     }
    ],
    "life": {
     "work": {
-     "m": "You see the loss three months early and the warning is forgotten when it lands. Put the warning in writing with a date, so it counts when it happens.",
-     "f": "You feel the loss before it reaches the numbers, and the fixing is invisible. Write down what you saw and when you saw it."
+     "m": "At work you smell the loss before it shows, and nobody sees it. Put one thing you stopped, with a number, in the report each month.",
+     "f": "At work the loss reaches you before it shows, and nobody sees it. Put one thing you stopped in the report each month."
     },
     "love": {
-     "m": "You read your partner and then act on the reading instead of asking. Ask the question, even when you already know the answer.",
-     "f": "You know what they are feeling before they say it, and you answer the feeling rather than the words. Say what you noticed, and let them correct you."
+     "m": "With people close to you, you know the need before it is said. Ask one question about their day, and hear it to the end.",
+     "f": "With people close to you, the need reaches you before it is said. Ask one question about their day, and hear it out."
     },
     "pressure": {
-     "m": "Under pressure you go quiet and watch, and the watching reads as distance. Say one thing you are seeing, out loud.",
-     "f": "Under pressure you step back and read the room, and the step back looks like leaving. Say what you are reading."
+     "m": "When the pressure grows, you close and carry it alone. Walk for half an hour before you carry all of it.",
+     "f": "When the pressure grows, you go quiet and carry it alone. Go out for half an hour before you carry it all."
     }
    },
    "themes": [
@@ -979,7 +1015,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -1004,7 +1040,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -1013,8 +1049,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -1024,7 +1060,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -1034,12 +1070,12 @@
     }
    ],
    "essence": {
-    "m": "You know what is happening before the room does and keep it to yourself, and the same instinct that makes you accurate is what keeps you alone with it.",
-    "f": "You read the room before it speaks and stay quiet, and what you need is to say what you noticed while it still helps."
+    "m": "You know what is happening before you walk in. You see what someone hides.",
+    "f": "You know what is happening before you walk in, and you see what someone hides."
    },
    "step": {
-    "m": "Today, say one thing you noticed before you were asked.",
-    "f": "Before the next silence, name what you sensed."
+    "m": "Next time you sense something, say it to the person that day.",
+    "f": "Next time something reaches you, say it that same day."
    }
   }
  },
