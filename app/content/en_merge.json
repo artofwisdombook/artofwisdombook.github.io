@@ -6285,8 +6285,8 @@
    "f": "The Gentle Steady Protector"
   },
   "bridge": {
-   "m": "You drink in the mood of the room before anyone speaks, then stand in one place. The weather comes and goes and you are still there, and people read that stillness as strength, which it is, and they lean on it. In the end you find yourself defending a room you filled with other people's things, because the one who protects is the one who takes the weather first. Your work is to hold ground that is actually yours: one room, one hour, one decision you will not reopen.",
-   "f": "You take the whole mood of the room before anyone speaks, then stay where you are. The weather comes and goes and you do not move, and people read that as strength, and lean. Sooner or later you are defending a room you have filled with other people's things, because the one who protects is the one who takes it first. Your work is to hold ground that belongs to you: one room, one hour, one decision you will not take back."
+   "m": "You know how people around you are feeling before they say anything, and you act on that instead of on what you want. You take on other people's problems before they ask, and you fix things on your own without telling anyone. The result is that people depend on you, you reach the end of the day tired, and nobody knows why you are upset. Two things help: say what you need in plain words, and leave work that is not yours to be done by someone else.",
+   "f": "You know how the people in the house are doing before they say a word, and you act on that rather than on what you want. You take on their problems before they hand them to you, and you repair what goes wrong without telling anyone. The result is that everyone leans on you, you get to the end of the day worn out, and nobody can name the reason you are upset. Two things help: say what you need in plain words, and let what is not yours stay with its owner."
   },
   "detail": {
    "image": {
@@ -6295,234 +6295,268 @@
    },
    "traits": [
     {
-     "name": "The mood before the sentence",
+     "name": "You read people quickly",
      "m": [
-      "You come in and the room has already told you something: who is quiet for a reason, who is being polite, who is about to leave. You have rewritten what you were going to say before you sit down.",
-      "It costs you in meetings, where you agree to the thing you can feel the other person wanting."
+      "You read how people are doing from their voices and from who has gone quiet, before anyone says anything. It means you notice what others miss, and you deal with people on that basis.",
+      "You pick up the mood of a room before a word is said, so you know who is upset and who is performing. You then act on what you sense rather than on what you want."
      ],
      "f": [
-      "You come in with the shopping and know how the evening will go from the sound of the kitchen. You put the bag down and start choosing your words.",
-      "It costs you at work, where you soften the sentence until nobody can tell what you needed."
+      "You read the mood in a room from the voices and the silences. You know who is upset and who is pretending, and you respond to that.",
+      "You catch details other people miss, which is why they tell you things. It also means you carry more than your share of what is going on."
      ]
     },
     {
-     "name": "The temperature you keep",
+     "name": "You hear what was not said",
      "m": [
-      "When somebody in the room is upset, you carry it until the evening ends. You are the one who notices the empty glass and the person who stopped talking.",
-      "By the time you get home you are still holding a mood that was never yours."
+      "People tell you half of it and you fill in the rest without asking. It gets you to the truth fast, and sometimes you assume wrong and build on the assumption.",
+      "You read between the lines and reach the point before other people do. That also means you sometimes decide on a reading you never checked."
      ],
      "f": [
-      "You notice who has not eaten, who is being talked over, whose joke fell flat, and you quietly put the evening back together.",
-      "Nobody sees the repairs, so nobody sees when you need them yourself."
+      "You understand the part that was left out and finish the story yourself. That makes you quick, and sometimes makes you wrong.",
+      "You reach the truth before others do, but you build decisions on a reading you never confirmed. One direct question saves you a lot."
      ]
     },
     {
-     "name": "The half they did not say",
+     "name": "You think before you answer",
      "m": [
-      "People give you what they can say out loud and you answer what they left out. You hear the sentence under the sentence.",
-      "It makes you easy to talk to and hard to lie to, because you get there first."
+      "You choose your words before you speak, so you rarely regret a sentence. It makes you reliable, and it makes you late in situations that need speed.",
+      "You give yourself time before replying, so what you say is considered. You win long arguments and lose the moment that needed an instant answer."
      ],
      "f": [
-      "People bring you the version they rehearsed and you answer the part they left out, and they go quiet for a second.",
-      "You end up trusted with everything and asked about nothing."
+      "You think your answer through before you say it, so you seldom regret a sentence. It makes you reliable and slow in situations that need speed.",
+      "You take your time before replying, so what you say is considered. You win long arguments and lose the moment that needed a quick decision."
      ]
     },
     {
-     "name": "Done before it was asked",
+     "name": "You see the ending early",
      "m": [
-      "You see what a job needs and do it, and by the time anyone thinks to ask it is finished and you have moved on.",
-      "A thing done without being asked does not get counted."
+      "You see how a thing will end from the beginning, so you avoid problems before they happen. It saves you often, and it keeps you more anxious than you need to be.",
+      "You see what is coming before other people do and prepare for it. You are always ready, and never quite at rest when you could be."
      ],
      "f": [
-      "You have the plate in your hand before the guest knows they are hungry, and the plan made before the group knows there is a problem.",
-      "People get used to the plate arriving and stop wondering who brought it."
+      "You see how a thing will end from the start, so you avoid problems before they arrive. It saves you often and keeps you worried more than necessary.",
+      "You see what is coming before others and get ready. You are always prepared, and rarely relaxed in the hours that were free."
      ]
     },
     {
-     "name": "No trace of the fixing",
+     "name": "You reassure people",
      "m": [
-      "Something breaks and you deal with it quietly: the leak, the bill, the message nobody wants to send. You take the blame that is lying around and do not mention it again.",
-      "A month later it is still broken and everyone assumes it was never a problem."
+      "You reassure the people around you and tell them everything is fine. It makes them comfortable with you, and it means they never find out when you are not fine.",
+      "You take the worry off other people by the way you talk. They feel better, and nobody thinks to ask how you are."
      ],
      "f": [
-      "The thing goes wrong at eight in the morning and by ten it is handled, and the people involved believe it handled itself.",
-      "You have taught a whole circle that problems dissolve."
+      "You tell the people around you that everything is fine. They relax with you, and they never learn when it is not.",
+      "You calm other people down by what you say to them. They feel better, and nobody asks about you."
      ]
     },
     {
-     "name": "Warm inside the line",
+     "name": "You give before you are asked",
      "m": [
-      "You give the food, the time, the money, the last of it. But there is a line around what is yours: inside it you are warm, outside it you are finished.",
-      "People who only ever meet the politeness think you are cold and never find the room behind it."
+      "You give your time, your money and your food before anyone asks. People get used to it and stop counting it.",
+      "You help without being asked, so you become the first person people call. Your time gets taken without anyone asking whether you had any."
      ],
      "f": [
-      "You give until you are empty, and then one day you say no and the room acts as if you have changed.",
-      "The line was always there. You had just never needed to show it."
+      "You hand over your time, your money and your food before anyone asks. People get used to it and stop counting it.",
+      "You help before being asked, so you are the first person people call. Your time goes without anyone asking whether you had any."
      ]
     },
     {
-     "name": "Weight nobody handed you",
+     "name": "You solve other people's problems",
      "m": [
-      "You pick up the worry hanging in a house the way other people pick up a coat. Somebody's father is ill, somebody's contract is ending, and you are carrying both by Thursday.",
-      "The evening you need something, you cannot think of one person to call."
+      "You listen to other people's problems and try to solve them. It makes you well liked, and it leaves you carrying troubles that are not yours.",
+      "People bring you their problems and you take them on. You end up thinking about somebody else's trouble at work and at home."
      ],
      "f": [
-      "You keep other people's dates in your head, other people's mothers, other people's deadlines, and you never write yours down.",
-      "You find out what you were carrying only when you put it down and cannot remember what the time was for."
+      "You listen to other people's problems and look for a solution. It makes you well liked and leaves you carrying what is not yours.",
+      "People bring you their problems and you take them on. You end up thinking about somebody else's trouble while you are at work."
      ]
     },
     {
-     "name": "Said once, then still",
+     "name": "You keep your word",
      "m": [
-      "You decide something, say it once, and then stop talking. You will not argue it twice and you will not raise your voice for it.",
-      "From outside it reads as certainty, and as stubbornness the day you are wrong."
+      "If you say you will do something, you do it, even when it costs you. People trust you, and they ask more of you than of anyone else.",
+      "Your word holds, so people count on it. What you promised turns into pressure on you."
      ],
      "f": [
-      "You say the thing once, calmly, and let the room argue with itself while you do not move.",
-      "People remember your calm much longer than your reasons."
+      "If you say you will do a thing, you do it, even when it costs you. People trust you and ask more of you than of others.",
+      "Your word holds, so people count on it, and what you promised becomes pressure on you."
      ]
     },
     {
-     "name": "The years you will not write off",
+     "name": "You finish on time",
      "m": [
-      "You stay in the job, the city, the friendship long after the reason has gone, because leaving would mean saying the years were wasted.",
-      "The ground changes under you and you are still standing on it."
+      "You finish the work you have been given on time. The result is that more work comes to you, because people know it will be done.",
+      "You deliver when you said you would, so more is put on you. None of that extra turns into money or a promotion."
      ],
      "f": [
-      "You keep an arrangement going years past its use and call it loyalty, because the other word is harder.",
-      "The person you made the promise to has changed, and so have you, and neither of you has said so."
+      "You finish what you have been given on time. More work comes to you because people know it will be done.",
+      "You deliver when you said you would, so more is put on you, and none of it turns into money or a promotion."
      ]
     },
     {
-     "name": "Steady before liked",
+     "name": "You work without complaining",
      "m": [
-      "You can hold a position while the room dislikes you for it, and you do not perform the holding either. That is why people bring you the difficult job and not the good one.",
-      "The bill comes at night, when the position held and everybody went home."
+      "You work long and say nothing, and you repair what breaks on your own. The result is that your work is not seen and not counted.",
+      "You take the extra work without complaint. People assume it is easy, and nobody knows you did it."
      ],
      "f": [
-      "You take the unpopular decision in the meeting and sit with the silence after it, and you will not explain yourself twice.",
-      "You are respected in rooms you are not invited back to."
+      "You work long and say nothing, and you repair what breaks by yourself. Your work is not seen and not counted.",
+      "You take the extra work without complaint. People assume it is easy, and nobody knows it was you."
      ]
     },
     {
-     "name": "Roots that go down fast",
+     "name": "You hold your position",
      "m": [
-      "Same chair, same street, same three people for years. You settle quickly and then the settling becomes the plan.",
-      "The arrangement you are defending was decided by a version of you that no longer exists."
+      "Once you are convinced of something you stay with it, even when someone objects. It makes you reliable, and it makes you stubborn the time you are wrong.",
+      "You make a decision and stand on it, and you will not repeat yourself. People respect you and stop arguing with you."
      ],
      "f": [
-      "You build the same kitchen, the same Friday, the same circle wherever you land, and defend it like a border.",
-      "You call it loyalty to a place. It is often loyalty to a decision you made at twenty-five."
+      "Once you are convinced of something you stay with it, even when someone objects. It makes you dependable, and stubborn the time you are wrong.",
+      "You decide and stand on the decision, and you do not repeat yourself. People respect you and stop raising objections."
+     ]
+    },
+    {
+     "name": "You leave places better",
+     "m": [
+      "You improve whatever place you sit in, and you leave behind work that is better than what you found. People benefit, and nobody asks what it cost you.",
+      "You organise what is around you without being asked. The place runs better and you get nothing out of it."
+     ],
+     "f": [
+      "You improve whatever place you are in, and leave behind work better than what you found. People benefit and nobody asks what it cost you.",
+      "You organise what is around you without being asked. The place runs better and you get nothing for it."
      ]
     }
    ],
    "chals": [
     {
-     "name": "The words come out sideways",
+     "name": "You agree when you do not want to",
      "m": [
-      "You hold the sentence all day and it comes out at night at the wrong person: the driver, the child, the one who did the least.",
-      "Then you apologise for the tone and never mention the reason."
+      "You agree to things you do not want so that nobody is upset. The person who ends up upset is you.",
+      "You say yes while you are unhappy, then do the thing while resenting the person who asked. Saying no at the time is cheaper."
      ],
      "f": [
-      "You keep it in for a week and it arrives at the dinner table over something small, and everyone is surprised except you.",
-      "You clean up the evening and say nothing about the week."
+      "You agree to things you do not want so nobody is upset. The person who ends up upset is you.",
+      "You say yes while you are unhappy, then do the thing while resenting the person who asked. Saying no at the time is cheaper."
      ]
     },
     {
-     "name": "Nobody thinks to ask you",
+     "name": "You postpone what matters to you",
      "m": [
-      "You are the one who checks on everybody, so nobody checks on you. When you finally say you are tired it sounds like news.",
-      "You stop saying it, and the silence gets counted as strength."
+      "You put your own needs last and finish other people's first. Your own needs stay postponed for years.",
+      "You wait for a free moment to do what matters to you, and the moment does not come. Your things end up at the end of every day."
      ],
      "f": [
-      "You are the strong one in every story, and the strong one does not get asked how she is.",
-      "So you stop expecting the question and start resenting that it never comes."
+      "You put your own needs last and finish other people's first. Your own needs stay postponed for years.",
+      "You wait for a free moment to do what matters to you, and the moment does not come. Your things end up at the end of every day."
      ]
     },
     {
-     "name": "Ground that stopped being worth it",
+     "name": "You hold it in until it explodes",
      "m": [
-      "You defend a position because giving it up would look like losing, long after it stopped being worth anything.",
-      "You win the argument and cannot remember what it was for."
+      "You hold the anger in for a long time and then it comes out at once over something small. The person who takes it is usually not the cause.",
+      "You stay quiet about what bothers you and then explode at whoever is nearest. People are surprised, and you apologise for the tone only."
      ],
      "f": [
-      "You stay in the argument years after it ended, not to win it but because leaving would look like agreement.",
-      "The cost lands on the people who live with you, not on the one you are arguing with."
+      "You hold the anger in for a long time and then it comes out at once over something small. The person who takes it is usually not the cause.",
+      "You stay quiet about what bothers you and then explode at whoever is nearest. People are surprised, and you apologise for the tone only."
      ]
     },
     {
-     "name": "Patience read as agreement",
+     "name": "You go quiet instead of objecting",
      "m": [
-      "You go quiet in a disagreement and wait for it to pass, and the room takes the silence as a yes.",
-      "The decision becomes yours by default and you resent it for a year."
+      "You go quiet in a disagreement instead of giving your view. The silence is taken as agreement and the decision goes through without you.",
+      "You let a thing happen to avoid a scene. You then resent a decision you never actually agreed to."
      ],
      "f": [
-      "You let something happen to avoid a scene, and afterwards it is counted as your agreement.",
-      "You spend the next month being quietly difficult about a thing you never actually refused."
+      "You go quiet in a disagreement instead of giving your view. The silence is taken as agreement and the decision goes through without you.",
+      "You let a thing happen to avoid a scene. You then resent a decision you never actually agreed to."
+     ]
+    },
+    {
+     "name": "People take more than you give",
+     "m": [
+      "People take more of your time and effort than you offer, because you do not say no. You end up tired and nobody notices.",
+      "You carry somebody else's work while you have no room for it. Your own work slips and nobody asks about it."
+     ],
+     "f": [
+      "People take more of your time and effort than you offer, because you do not say no. You end up tired and nobody notices.",
+      "You carry somebody else's work while you have no room for it. Your own work slips and nobody asks about it."
+     ]
+    },
+    {
+     "name": "You get tired alone",
+     "m": [
+      "When you are tired you say nothing and ask for no help. So you are tired alone, and people assume you do not need anything.",
+      "You keep going until it is finished, and only then admit you were tired. Nobody knew you needed anyone."
+     ],
+     "f": [
+      "When you are tired you say nothing and ask for no help. So you are tired alone, and people assume you do not need anything.",
+      "You keep going until it is finished, and only then admit you were tired. Nobody knew you needed anyone."
      ]
     }
    ],
    "boosts": [
-    "Answer the next how-are-you with the true answer, before you work out what the person can handle.",
-    "Keep one room, one hour or one decision that does not get renegotiated because somebody was upset.",
-    "Let one person see the work before it is finished, so what you are holding has a witness and a second pair of eyes."
+    "Today, before you agree to anything, ask yourself: do I want this, or do I want the person in front of me to be comfortable?",
+    "Keep one hour a week for yourself and tell people it is taken.",
+    "Say one thing you did, once, without apologising for saying it."
    ],
    "life": {
     "work": {
-     "m": "You do best when there is one thing nobody else is allowed to touch. You do the job nobody wants, you finish before the deadline, and nobody sees the hours.",
-     "f": "You absorb the room and still deliver. You take the difficult client, you keep the team calm, and the credit goes to whoever described the work in the meeting."
+     "m": "At work you take the job nobody wants, and you finish it on time, so people depend on you. The dependence does not turn into money or a promotion, because nobody sees the work. Once a month, tell your manager one thing you did, with numbers.",
+     "f": "At work you take the job nobody wants and finish it on time, so people depend on you. The dependence does not turn into money or a promotion, because nobody sees the work. Once a month, tell your manager one thing you did, with numbers."
     },
     "love": {
-     "m": "You ask first and reassure second. You remember the details, you turn up, and you stay. It goes wrong when you need something and cannot find the words, because you have always been the one doing the reassuring.",
-     "f": "You are the one who keeps everybody steady. You remember the dates, you notice the mood, you make the evening work. The trouble is that being needed starts to feel like being loved, and you stop asking for the other thing."
+     "m": "In a relationship you are the one who asks first and reassures, and you remember the details. The other person gets used to you running it, and you are upset that nobody asks about you. Ask for one thing a week for yourself, in a clear sentence: I need this.",
+     "f": "In a relationship you are the one who asks first and reassures, and you keep every date in your head. The other person settles into being looked after, and you are hurt that nobody asks after you. Ask for one thing a week for yourself, in a plain sentence: I need this."
     },
     "pressure": {
-     "m": "You go quiet and steady, which makes people lean harder. When it passes, the ones who leaned go back to their lives and you sit with what it did to your body.",
-     "f": "You are calm and useful, and everybody decides you are fine. Afterwards you are the only one still carrying it, and you do not mention that either."
+     "m": "When pressure rises you go quiet and keep going, and people assume you are fine. You finish everything while you are tired, alone, and later you lose your temper over something small. Tell the people around you: I am under pressure, and I need this.",
+     "f": "When pressure builds you go quiet and keep going, and everyone decides you are fine. You finish everything while exhausted and alone, and later it comes out over something small. Tell the people around you: I am under pressure, and I need this."
     }
    },
    "themes": [
     {
      "name": {
-      "m": "You read the room before it speaks",
-      "f": "You read the room before it speaks"
+      "m": "You understand before anyone explains",
+      "f": "You understand before anyone explains"
      },
      "items": [
       0,
       1,
-      2
+      2,
+      3
      ]
     },
     {
      "name": {
-      "m": "You give before you are asked",
-      "f": "You give before you are asked"
+      "m": "You give before anyone asks",
+      "f": "You give before anyone asks"
      },
      "items": [
-      3,
       4,
       5,
-      6
+      6,
+      7
      ]
     },
     {
      "name": {
-      "m": "You hold the line and pay for it",
-      "f": "You hold the line and pay for it"
+      "m": "You work and say nothing",
+      "f": "You work and say nothing"
      },
      "items": [
-      7,
       8,
       9,
-      10
+      10,
+      11
      ]
     }
    ],
    "chalThemes": [
     {
      "name": {
-      "m": "You pay for it in silence",
-      "f": "You pay for it in silence"
+      "m": "You agree when you do not want to",
+      "f": "You agree when you do not want to"
      },
      "items": [
       0,
@@ -6531,18 +6565,28 @@
     },
     {
      "name": {
-      "m": "You keep going past the point",
-      "f": "You keep going past the point"
+      "m": "You hold it in until it explodes",
+      "f": "You hold it in until it explodes"
      },
      "items": [
       2,
       3
      ]
+    },
+    {
+     "name": {
+      "m": "You pay the price alone",
+      "f": "You pay the price alone"
+     },
+     "items": [
+      4,
+      5
+     ]
     }
    ],
    "essence": {
-    "m": "You read the room before it speaks, give before it is asked, and then hold a position long after holding it stops being comfortable. Everything you do well comes out of the same place, and that is also where the bill arrives.",
-    "f": "You know what a room needs before it asks and you supply it quietly, then stand your ground in a way nobody expects from you. The giving and the holding come from the same instinct, and they are paid for out of the same pocket."
+    "m": "You read how people are doing before they speak, take on their problems before they ask, and hold your position after someone objects. The result is that people depend on you and you are tired on your own. What helps is saying what you need in plain words and leaving what is not yours alone.",
+    "f": "You know how people are doing before they speak, you take their troubles before they offer them, and you hold your ground after someone objects. The result is that people lean on you and you are worn out on your own. What helps is saying what you need in plain words and leaving what is not yours alone."
    }
   }
  }
