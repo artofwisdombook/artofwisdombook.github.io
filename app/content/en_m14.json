@@ -3569,7 +3569,7 @@
    "f": "The Quiet Steady Translator"
   },
   "bridge": {
-   "m": "You stand between two people who cannot hear each other and make both of them feel heard, and you stop at your own line. People see the fairness and miss the exhaustion, and the risk is that you explain everyone and nobody explains you.",
+   "m": "You hear what is behind the words before it is explained. You carry it to people in their own words. They see the fairness and miss the tiredness. The risk is that you explain everyone, and nobody explains you.",
    "f": "You take what each side actually meant and put it where the other side can hold it, and you keep your own position out of it. People trust the fairness and never notice the cost of holding both versions at once."
   },
   "detail": {
@@ -3579,61 +3579,61 @@
    },
    "traits": [
     {
-     "m": "You hear what is behind what both sides say.",
+     "m": "You hear what is behind the words before it is said.",
      "f": "You hear what is behind what both sides say, and you tell each of them what the other meant."
     },
     {
-     "m": "When two people fight, you speak for both of them and then forget yourself.",
+     "m": "You speak for people who cannot. Then you find you never said your own part.",
      "f": "When two people fight you speak for both, and you end up in the middle with no side of your own."
     },
     {
-     "m": "What does he mean by that? You know before he explains.",
+     "m": "You know what the person means before they explain.",
      "f": "What somebody means is clear from the tone before the words finish."
     },
     {
-     "m": "You get the intention before the word, which makes you forgive quickly.",
+     "m": "You get the intention before the word. So you let things pass too fast.",
      "f": "The intention reaches you before the sentence, and you forgive harsh words faster than you should."
     },
     {
-     "m": "You give your time to people who are fighting.",
+     "m": "You give your time to people who need to be understood. You forget your time is counted.",
      "f": "You give your time to people who are fighting, and you are the last to hear it ended."
     },
     {
-     "m": "When somebody brings you a hard situation, you carry it there and forget your own tiredness.",
+     "m": "When somebody brings you a hard thing, you carry it with them.",
      "f": "A hard situation gets delivered and your own tiredness gets left out of the account."
     },
     {
-     "m": "You let what is said about you pass.",
+     "m": "You let what is said about you pass. Later you go back and count it.",
      "f": "You let what is said about you pass, and later you wish you had answered it."
     },
     {
-     "m": "You close the door on fights that are not yours, which protects you and reads as coldness.",
+     "m": "You let what is not yours walk away. It reads as coldness.",
      "f": "You close the door on fights that are not yours, and it reads as coldness to the person who brought it."
     },
     {
-     "m": "Who passed the message on in the end?",
+     "m": "You remember who said what to whom. So you doubt the messenger.",
      "f": "Who passed the message on? Usually somebody else."
     },
     {
-     "m": "You work through understanding and explanation, and paperwork tires you.",
+     "m": "You work by explaining and understanding. Paper tires you.",
      "f": "Understanding and explaining are where you work, and paperwork wears you down."
     },
     {
-     "m": "Does anyone know who connected the two sides?",
+     "m": "You pass the message on correctly. Nobody knows it was you.",
      "f": "Does anyone ask who connected the two sides?"
     }
    ],
    "chals": [
     {
-     "m": "You explain everyone and nobody explains you, and after years you are still not understood.",
+     "m": "You explain everybody, and nobody explains you.",
      "f": "You explain everybody and nobody explains you, and the years pass with you still misread."
     },
     {
-     "m": "You call neutrality wisdom, and some of it is fear.",
+     "m": "You call neutrality wisdom. Some of it is fear.",
      "f": "Neutrality gets called wisdom, and part of it is fear of somebody being upset with you."
     },
     {
-     "m": "When both sides are upset, you are upset, and they see you as a side.",
+     "m": "You are upset and nobody knows.",
      "f": "When both sides are upset you are upset too, and they see you as one of the sides."
     },
     {
@@ -3641,43 +3641,43 @@
      "f": "Your anger comes out as silence, and people feel you far away."
     },
     {
-     "m": "You promise to pass the message on, and then you are in the middle of a large fight.",
+     "m": "You promise to pass the message. Then you are responsible for it.",
      "f": "You agree to pass the message on, and then you are inside somebody else's fight."
     },
     {
-     "m": "You close the door on people who talk about you without asking. That loses you people.",
+     "m": "You let what is said about you go without asking.",
      "f": "You close the door on people who discussed you without asking, and some of them would have explained."
     },
     {
-     "m": "At work you stay in the middle and nobody sees you.",
+     "m": "You stay in the middle, and your work is credited to somebody else.",
      "f": "At work you stay in the middle, and nobody sees you at promotion time."
     }
    ],
    "boosts": [
     {
-     "m": "Today, let one argument stay unresolved and say nothing in it.",
+     "m": "When you find yourself in the middle, say your own position first.",
      "f": "Before the next mediation, ask whether you were invited."
     },
     {
-     "m": "Say one thing you need, in a room where two other people are talking.",
+     "m": "Tell one person one thing you need.",
      "f": "Put your own position into the conversation once today."
     },
     {
-     "m": "Answer one question about yourself instead of asking about them.",
+     "m": "Put your name on what you did.",
      "f": "Let one person ask about you and answer honestly."
     }
    ],
    "life": {
     "work": {
-     "m": "You are the one who gets two departments to agree, and the agreement is credited to whoever announced it. Say what you did in the meeting where it is decided, not after.",
+     "m": "You pass the message between people. The credit goes to whoever spoke. Put your name on what you passed on.",
      "f": "You keep the peace between teams and the credit goes to the person who presented it. Put your part on the record once, in the room where it counts."
     },
     "love": {
-     "m": "You manage the feelings in the relationship instead of stating your own, and the other person never learns where you stand. Say where you stand, once, without softening it.",
+     "m": "With people close to you, you explain everyone. You forget to ask for your own. Talk about yourself once a week.",
      "f": "You keep the peace and lose your own position in it, and the other person cannot find you. Say the position once, plainly, and let them react."
     },
     "pressure": {
-     "m": "Under pressure you take on everyone's version and go quiet, and the quiet gets read as agreement. Say what you actually think before the meeting ends.",
+     "m": "Under pressure you carry everybody's words home. Leave the phone outside the room for half an hour.",
      "f": "Under pressure you hold both sides and say nothing of your own, and the silence gets counted as a yes. Say the disagreement while the room can still use it."
     }
    },
@@ -3752,11 +3752,11 @@
     }
    ],
    "essence": {
-    "m": "You make both sides feel heard and carry the cost alone, and the same fairness that people rely on is the reason nobody asks what you need.",
+    "m": "You hear what is behind the words. What you need is to say what you want.",
     "f": "You translate everybody and keep your own view out of it, and what you need is to be one of the sides sometimes."
    },
    "step": {
-    "m": "Today, say your own view in one conversation before you translate for anybody.",
+    "m": "Before you explain somebody's position, write what you want in one line.",
     "f": "Before the next mediation, say what you want out of it."
    }
   }
