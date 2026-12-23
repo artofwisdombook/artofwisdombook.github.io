@@ -3439,120 +3439,138 @@
  },
  "15": {
   "name": {
-   "m": "The Quick Quiet Mind",
-   "f": "The Quick Quiet Mind"
+   "m": "The Quick Mind",
+   "f": "The One Who Understands First"
   },
   "bridge": {
-   "m": "You understand before anyone finishes the sentence, and you stop at your own line however fast you are. People see the understanding and not the execution, and the risk is that you understand everything and finish one thing.",
-   "f": "You take the point of a conversation before it is made, and you keep your terms while the room is still catching up. People notice the speed and miss that the work never arrives, and that gap is the whole problem."
+   "m": "You understand before someone finishes talking. You stop at your line, whatever the speed. People see the understanding, not the doing. The risk is understanding everything and finishing one thing.",
+   "f": "You understand before the sentence ends, and you stop at your line. People think you do not finish, and you understood long ago. The risk is opening many subjects and leaving each one half done."
   },
   "detail": {
    "image": {
-    "m": "A lamp that is already lit before the switch is turned.",
-    "f": "A light that comes on in the next room a second before you reach for it."
+    "m": "A bulb that lights before the switch turns.",
+    "f": "An old typewriter, and the paper still empty on the table."
    },
    "traits": [
     {
-     "m": "You get the idea before somebody finishes explaining it.",
-     "f": "You get the idea before the explanation reaches its second half, and you interrupt without meaning to."
+     "name": "",
+     "m": "You get the idea before anyone finishes explaining it.",
+     "f": "You get the idea before anyone finishes explaining it, and you cut in without meaning to."
     },
     {
-     "m": "When the problem is clear you solve it in minutes, and you are bored by the execution.",
-     "f": "A clear problem gets solved in minutes, and the execution is where you drift off."
+     "name": "",
+     "m": "When the problem is clear, you solve it in minutes.",
+     "f": "When the problem is clear, you solve it in minutes, and the doing leaves you."
     },
     {
-     "m": "Is this new, or the same story again? The old one bores you even when it works.",
-     "f": "The new thing holds you, and the thing that already works stops holding you."
+     "name": "",
+     "m": "The old thing bores you, even when it works.",
+     "f": "Old things bore you, even when they work."
     },
     {
-     "m": "You close down long talk. The summary first settles you.",
-     "f": "Long talk loses you, and you want the summary before the details."
+     "name": "",
+     "m": "Long talk shuts you down, and the summary rests you.",
+     "f": "Long talk shuts you down, and you prefer the summary."
     },
     {
-     "m": "You hand somebody the solution fast.",
-     "f": "You hand over the solution fast, and then you wonder why they did not use it."
+     "name": "",
+     "m": "You give the solution to someone fast.",
+     "f": "You give the solution fast, and you are surprised when nobody uses it."
     },
     {
-     "m": "When someone asks your opinion, it takes a lot of your time.",
-     "f": "When someone asks your opinion it costs you more time than they know, and you give it anyway."
+     "name": "",
+     "m": "When someone asks your advice, it takes a lot of your time.",
+     "f": "When someone asks your advice, it takes your time, and you give it."
     },
     {
-     "m": "You cut in on whoever is speaking slowly.",
-     "f": "You cut in on whoever is speaking slowly, and later you realise you heard half of it."
+     "name": "",
+     "m": "You cut in on whoever talks slowly.",
+     "f": "You cut in on whoever is slow, and then you feel you heard half the story."
     },
     {
-     "m": "You close a finished subject quickly, which calms you and reads as not caring.",
-     "f": "A finished subject gets closed at once, and people take the speed for indifference."
+     "name": "",
+     "m": "You close a finished subject fast, and it reads as no interest.",
+     "f": "A finished subject gets closed, and it reads as no interest."
     },
     {
-     "m": "Is the work boring now, or have you understood all of it?",
-     "f": "Is the work boring, or have you simply understood it and stopped?"
+     "name": "",
+     "m": "You work with ideas, and daily doing bores you.",
+     "f": "You work by ideas, and daily doing wears you out."
     },
     {
-     "m": "You work with ideas and you tire of the daily execution.",
-     "f": "Ideas are where you work, and the daily execution tires you."
+     "name": "",
+     "m": "You let someone ask who had the idea, and you do not say.",
+     "f": "You stay quiet about the idea you brought."
     },
     {
-     "m": "Does anyone know who came up with the idea?",
-     "f": "Does anyone know the idea was yours?"
+     "name": "",
+     "m": "You choose speed over order.",
+     "f": "You prefer speed to order."
     }
    ],
    "chals": [
     {
-     "m": "You understand everything and finish little, and a year later nothing has been built.",
-     "f": "You understand all of it and finish a fraction, and the year goes by without anything standing up."
+     "name": "",
+     "m": "You understand everything and finish little, and a year later you built nothing.",
+     "f": "You understand everything, finish little, and a year later nothing is built."
     },
     {
-     "m": "You call execution somebody else's work.",
-     "f": "Execution gets filed as somebody else's job, and you stay where you are."
+     "name": "",
+     "m": "You call the doing someone else's work.",
+     "f": "You call the doing someone else's work, and you stay in place."
     },
     {
-     "m": "When somebody is slow you get upset and call it stupidity.",
-     "f": "When somebody is slow it irritates you and you name it in your head, and they are working on the thing you dropped."
+     "name": "",
+     "m": "When someone is slow, you are upset, and you call it stupidity.",
+     "f": "Slow people upset you, and you call it stupidity."
     },
     {
-     "m": "Your anger comes out in the interruption.",
-     "f": "Your anger comes out as interruption, and people decide you do not listen."
+     "name": "",
+     "m": "Your upset comes out in cutting people off.",
+     "f": "Your upset comes out in cutting in, and people feel unheard."
     },
     {
-     "m": "You promise a new idea every week, and nobody can keep up with them.",
-     "f": "A new idea arrives every week and nobody can start on the last one."
+     "name": "",
+     "m": "You promise an idea every week, and nobody has time to work on it.",
+     "f": "An idea a week gets promised, and nobody has time for it."
     },
     {
-     "m": "You close the door on detail. The mistake comes out of the detail you skipped.",
-     "f": "The detail gets skipped, and the error that finds you is the one in the part you left out."
+     "name": "",
+     "m": "You close the door on details, and the mistake comes out of them.",
+     "f": "You close the door on details, and the mistake comes from what you left."
     },
     {
-     "m": "At work you leave the project when it becomes routine.",
-     "f": "At work you leave when the project becomes routine, and somebody else takes the credit."
+     "name": "",
+     "m": "You leave the project when it becomes routine.",
+     "f": "You leave the project when it becomes routine, and someone else takes the credit."
     }
    ],
    "boosts": [
     {
-     "m": "Today, finish one small thing completely before you start the next idea.",
-     "f": "Before the next idea, finish the one already open on your desk."
+     "m": "Pick an idea you understood long ago, and take one step on it today.",
+     "f": "Choose an idea you understood long ago, and take one step today."
     },
     {
-     "m": "Say the summary last in one meeting, and let the long version run.",
-     "f": "In the next meeting, let somebody else finish their sentence."
+     "m": "Hear one person out fully, without cutting in.",
+     "f": "Let one person finish talking, without cutting in."
     },
     {
-     "m": "Write the idea down for somebody else to build, with the steps in order.",
-     "f": "Hand one idea over with the steps written out, and let them own it."
+     "m": "Write the solution in your head, and let someone else carry it out.",
+     "f": "Put your solution on paper, and let someone else do it."
     }
    ],
    "life": {
     "work": {
-     "m": "Your read on a problem is faster than the room's, and the room rewards whoever ships. Pick one project a quarter and be the person who finished it, and put your name on the idea when you hand it over.",
-     "f": "You see the answer before the meeting starts and you leave before the work begins, so the credit stays with whoever stayed. Choose one thing to finish this quarter, and say whose idea it was."
+     "m": "At work you solve the problem in minutes, and the doing passes to someone else. Take one full project this year.",
+     "f": "At work problems get solved in minutes, and the doing goes to someone else. Take on one full project this year."
     },
     "love": {
-     "m": "You solve the problem your partner is describing instead of hearing it, and they wanted the hearing. Ask one question before you offer the answer.",
-     "f": "You finish their sentence and hand them a fix, and they wanted to be listened to. Let one story run to its end without the answer."
+     "m": "With people close to you, you understand them before they finish, and you say enough. Hear them out once a week.",
+     "f": "In a close relationship you understand your person before they finish talking. Hear them out once a week, to the end."
     },
     "pressure": {
-     "m": "Under pressure you get faster and quieter, and the people around you cannot follow the jumps. Say the plan out loud in order, once, before you move.",
-     "f": "Under pressure the speed goes up and the explaining goes down, and everyone else falls behind. Write the plan down where they can read it."
+     "m": "When the pressure grows, you open a new idea instead of finishing what is in your hand. Put the new idea on paper.",
+     "f": "When the pressure grows, a new idea opens instead of finishing the one in hand. Write the new idea on paper."
     }
    },
    "themes": [
@@ -3571,7 +3589,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -3596,7 +3614,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -3605,8 +3623,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -3616,7 +3634,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -3626,131 +3644,149 @@
     }
    ],
    "essence": {
-    "m": "You see the answer before the room does and you leave before the finish, and the same speed that makes you useful keeps you from building anything that lasts.",
-    "f": "You understand quickly and finish rarely, and what you need is to stay in one thing long enough for it to count."
+    "m": "You understand before someone finishes talking, and you stop at your line.",
+    "f": "You understand before the words end, and you stop at your line."
    },
    "step": {
-    "m": "Today, finish one thing before starting the next.",
-    "f": "Before the next new idea, close the one you already opened."
+    "m": "Pick one project you understand and have not finished, and set a final date.",
+    "f": "Choose one unfinished project you understand, and give it a final date."
    }
   }
  },
  "16": {
   "name": {
-   "m": "The Open Quiet Heart",
-   "f": "The Open Quiet Heart"
+   "m": "The One Who Opens Hearts",
+   "f": "The One Who Draws People In"
   },
   "bridge": {
-   "m": "You make people feel chosen, and you stop at your own line. People see the warmth and miss the cost, and the risk is that you let somebody read more into a sentence than you meant.",
-   "f": "People open up to you in the first ten minutes, and you keep a line they cannot see. The warmth is real and it is also the reason you end up owing time you did not have."
+   "m": "You make people feel chosen. You stop at your line. People see the charm, not the counting. The risk is letting someone read more into your words than you meant.",
+   "f": "You make people feel chosen, and you keep your line. People love you fast, and you doubt the speed. The risk is letting someone understand more than you meant."
   },
   "detail": {
    "image": {
-    "m": "An open door onto coffee, and the chair left for whoever comes.",
-    "f": "A table with a spare cup on it, and the chair pulled out for someone."
+    "m": "An open door on coffee, and the chair left for whoever comes.",
+    "f": "A song in a crowded place. Everyone thinks it is for them."
    },
    "traits": [
     {
-     "m": "You remember the small details about people: the name, the thing they said once.",
-     "f": "You remember the small details: the name, the thing they said once in the middle of a lot of talk."
+     "name": "",
+     "m": "You remember the name and what they said once.",
+     "f": "You remember the name and what they said once, in the middle of a lot of talk."
     },
     {
-     "m": "When you sit with somebody, they raise subjects they do not raise with anyone else.",
-     "f": "When you sit with somebody they raise subjects they keep from everyone else, and then they are tired."
+     "name": "",
+     "m": "When you sit with someone, they open things they do not open with others.",
+     "f": "When you sit with someone, they say things they tell nobody else."
     },
     {
-     "m": "What did you do that made people help you so quickly?",
-     "f": "What did you do that made people help you so quickly, and can you do it on purpose?"
+     "name": "",
+     "m": "People help you fast, and they do not know why.",
+     "f": "People help you fast, and it counts against you as charm."
     },
     {
-     "m": "The right sentence arrives at the right time, and that is attention, not performance.",
-     "f": "The right sentence arrives at the right moment, and it is attention rather than charm."
+     "name": "",
+     "m": "The right word comes at its time, and that is attention, not acting.",
+     "f": "The right word comes at its time for you, and that is attention."
     },
     {
+     "name": "",
      "m": "You give your time to a lot of people.",
-     "f": "You give your time to a lot of people, and you remember names of people who do not remember yours."
+     "f": "You give your time to a lot of people, and you remember names they forget."
     },
     {
-     "m": "When people like you fast, you check the intention first.",
-     "f": "When people like you fast, you check the intention before you enjoy it."
+     "name": "",
+     "m": "When people like you fast, you doubt the intention first.",
+     "f": "When people like you fast, you doubt the intention."
     },
     {
-     "m": "You carry the responsibility of whoever opens up to you.",
-     "f": "Whoever opens up to you gets carried, and then you are the tired one."
+     "name": "",
+     "m": "You carry responsibility for whoever opens their heart to you.",
+     "f": "Whoever opens their heart to you, you carry the responsibility."
     },
     {
-     "m": "You close the door on people who take without asking, which protects you.",
-     "f": "You close the door on people who take without asking, and it protects you and costs you the friendship."
+     "name": "",
+     "m": "You close the door on whoever takes without asking.",
+     "f": "You shut the door on whoever takes without asking."
     },
     {
-     "m": "Did this work come from the paperwork or from the relationship?",
-     "f": "Did this work come from the paperwork or from the people?"
+     "name": "",
+     "m": "You work with words and presence, and paper tires you.",
+     "f": "You work by words and presence, and paper wears you out."
     },
     {
-     "m": "You work through talk and presence, and paperwork tires you.",
-     "f": "Talk and presence are where you work, and paperwork wears you out."
+     "name": "",
+     "m": "You let someone take the name of the relationship, and you do not say.",
+     "f": "You stay quiet about what you brought to others."
     },
     {
-     "m": "Does anyone know who brought this work in?",
-     "f": "Does anyone ask who brought this work in?"
+     "name": "",
+     "m": "You put people before paper.",
+     "f": "You put people before paper, and paper takes your time."
     }
    ],
    "chals": [
     {
-     "m": "You make warm promises you did not mean, and they are counted against you later.",
-     "f": "A warm sentence goes out that you did not mean as a promise, and later it is held as one."
+     "name": "",
+     "m": "You promise sweet words you do not mean, and it counts against you later.",
+     "f": "Sweet words you do not mean get promised, and they count against you later."
     },
     {
-     "m": "You call the warmth a manner, and some of it is escape.",
-     "f": "The warmth gets called a manner, and part of it is a way of not facing something."
+     "name": "",
+     "m": "You call the sweetness a manner, and some of it is escape.",
+     "f": "You call the sweetness a manner. Some of it is escape from a hard talk."
     },
     {
-     "m": "When somebody misunderstands you, you are upset, and you left the sentence open.",
-     "f": "When somebody takes you the wrong way you are hurt, and you were the one who left it open."
+     "name": "",
+     "m": "When someone takes you wrong, you are upset, and you left the words open.",
+     "f": "Someone taking you wrong upsets you, though you left the words open."
     },
     {
-     "m": "Your anger comes out as distance.",
-     "f": "Your anger comes out as distance, and people feel the cold and never learn the reason."
+     "name": "",
+     "m": "Your upset comes out in distance, and people feel the cold.",
+     "f": "Your upset comes out in distance, and it counts against you as cold."
     },
     {
-     "m": "You promise people time you do not have, and then you are wanted in two places.",
-     "f": "You promise time that does not exist in your week, and then two people are waiting."
+     "name": "",
+     "m": "You promise people time you do not have, and end up needed in two places.",
+     "f": "You promise time you do not have, and end up wanted in two places."
     },
     {
-     "m": "You close the door on the person asking for something hard. That loses people who were about to come close.",
-     "f": "The door closes on the hard request, and the person making it was about to become close."
+     "name": "",
+     "m": "You close the door on whoever asks for something hard, and lose people who were coming close.",
+     "f": "You close the door on whoever asks for something hard, and it costs people who were coming close."
     },
     {
-     "m": "At work you are everybody's favourite.",
-     "f": "At work you are everybody's favourite, and nobody sees you when it gets serious."
+     "name": "",
+     "m": "You stay everyone's favourite, and nobody sees you when it is serious.",
+     "f": "You would rather be everyone's favourite, and nobody sees you when it is serious."
     }
    ],
    "boosts": [
     {
-     "m": "Today, say one plain sentence instead of a warm one, and let it be enough.",
-     "f": "Before the next kind sentence, decide whether you mean it as a promise."
+     "m": "Pick one person you love, and name something exact they did that you liked.",
+     "f": "Choose one person you love, and name something exact they did."
     },
     {
-     "m": "Give one hour to one person instead of ten minutes to five.",
-     "f": "Spend one hour with one person rather than five minutes with six."
+     "m": "Tell one person you cannot help them, instead of letting them think you will.",
+     "f": "Tell one person you cannot help, before they count on you."
     },
     {
-     "m": "Name your limit out loud once today, kindly and early.",
-     "f": "Say the limit before the favour, not after."
+     "m": "Ask someone you love if something about you bothers them, and hear the answer.",
+     "f": "Ask someone close if anything about you bothers them, and listen."
     }
    ],
    "life": {
     "work": {
-     "m": "People bring you the work because they like you, and liking is not a contract. Put the arrangement in writing once, and say what you charge before the friendliness does the negotiating.",
-     "f": "The work arrives through relationships and the terms stay unspoken, so you end up doing more for less. Say the terms in one sentence before the work starts."
+     "m": "At work relationships open doors, and paper closes them. Set one hour a week for paper.",
+     "f": "At work the relationships open doors, and paper shuts them. Keep one hour a week for paper."
     },
     "love": {
-     "m": "You give warmth freely and the other person builds a future on it. Say what you actually want, in one sentence, and let them answer.",
-     "f": "You make people feel chosen and then keep your distance, and they cannot tell which one is real. Say the honest sentence about what you want."
+     "m": "With people close to you, you start the sweet talk, and a year later you say the same lines. Write one new thing you see in them.",
+     "f": "In a close relationship you start the sweet talk, and a year later the same lines come. Write one new thing you notice in them."
     },
     "pressure": {
-     "m": "Under pressure you keep being kind and you keep the cost to yourself, and then you disappear for a week. Tell one person what it costs you.",
-     "f": "Under pressure the warmth stays on and the energy drains, and then you vanish. Say out loud that you are running low."
+     "m": "When the pressure grows, you laugh more, and people do not see you are tired. Say something serious once.",
+     "f": "When the pressure grows, you laugh more, and nobody sees you are tired. Say one serious thing, once."
     }
    },
    "themes": [
@@ -3769,7 +3805,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -3794,7 +3830,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -3803,8 +3839,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -3814,7 +3850,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -3824,12 +3860,12 @@
     }
    ],
    "essence": {
-    "m": "You open people up, remember what they said and carry what they hand you, and the same openness that draws them in is what leaves you owing more time than you have.",
-    "f": "You make people feel chosen and then pay for it in hours, and what you need is to say the limit before the kindness."
+    "m": "You make people feel chosen, and you stop at your line.",
+    "f": "You make people feel chosen, and you hold your line."
    },
    "step": {
-    "m": "Today, answer one request with the honest version of your week.",
-    "f": "Before the next yes, look at the week and say what is actually free."
+    "m": "Pick one thing you promised and will not do, and apologise for it.",
+    "f": "Pick one promise you will not keep, and say sorry for it."
    }
   }
  },
