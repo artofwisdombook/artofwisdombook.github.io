@@ -1024,6 +1024,19 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     if (!cv || !cv.getContext) return;
     var ctx = cv.getContext('2d'), W = cv.width, H = cv.height;
     var P = t().primary[state.p];
+    var MRG2 = (state.C && state.C.merge && state.C.merge[state.dec + '-' + state.cyc]) || null;
+    var D2 = MRG2 && MRG2.detail;
+    var gp = function (x) { return x && typeof x === 'object' && ('m' in x || 'f' in x) ? (state.gender === 'female' ? (x.f || x.m) : (x.m || x.f)) : x; };
+    var nm = (MRG2 && MRG2.name) ? MRG2.name : TXT(P.title);
+    var es = (D2 && D2.essence) ? gp(D2.essence) : TXT(P.essence);
+    var three = [];
+    if (D2 && D2.traits) {
+      D2.traits.slice(0, 3).forEach(function (it) {
+        var v = gp(it);
+        var line = Array.isArray(v) ? v[0] : v;
+        if (line) three.push(String(line).split('. ')[0].replace(/\.$/, '') + '.');
+      });
+    }
     var bg = ctx.createLinearGradient(0, 0, W, H);
     bg.addColorStop(0, '#0a1233');
     bg.addColorStop(1, '#16234f');
@@ -1035,20 +1048,33 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     ctx.textAlign = 'center';
     ctx.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
     ctx.fillStyle = '#e8be64';
-    ctx.font = '600 38px Georgia, serif';
-    ctx.fillText(TXT(t().ui.brand), W / 2, 190);
+    ctx.font = '600 34px Georgia, serif';
+    ctx.fillText(TXT(t().ui.brand), W / 2, 150);
     ctx.fillStyle = '#f5f5f0';
-    ctx.font = '700 78px Georgia, serif';
-    var y = wrapText(ctx, TXT(P.title), W / 2, 430, W - 200, 94);
+    ctx.font = '700 74px Georgia, serif';
+    var y = wrapText(ctx, nm, W / 2, 320, W - 180, 90);
     ctx.fillStyle = '#b9c1dc';
-    ctx.font = '400 44px Georgia, serif';
-    wrapText(ctx, TXT(P.essence), W / 2, y + 130, W - 240, 62);
+    ctx.font = '400 38px Georgia, serif';
+    y = wrapText(ctx, es, W / 2, y + 80, W - 200, 54);
+    ctx.textAlign = t().dir === 'rtl' ? 'right' : 'left';
     ctx.fillStyle = '#e8be64';
     ctx.font = '600 40px Georgia, serif';
-    ctx.fillText(TXT(state.name), W / 2, H - 200);
+    var ty = y + 120;
+    three.forEach(function (line) {
+      ctx.fillStyle = '#e8be64';
+      ctx.fillText('\u2022', t().dir === 'rtl' ? W - 110 : 110, ty);
+      ctx.fillStyle = '#f5f5f0';
+      ctx.font = '400 36px Georgia, serif';
+      ty = wrapText(ctx, line, t().dir === 'rtl' ? W - 150 : 150, ty, W - 300, 50, t().dir === 'rtl' ? 'right' : 'left') + 40;
+      ctx.font = '600 40px Georgia, serif';
+    });
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#e8be64';
+    ctx.font = '600 38px Georgia, serif';
+    ctx.fillText(TXT(state.name), W / 2, H - 190);
     ctx.fillStyle = '#8892b8';
     ctx.font = '400 26px Georgia, serif';
-    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 120);
+    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 110);
   }
 
   function shareCard() {
