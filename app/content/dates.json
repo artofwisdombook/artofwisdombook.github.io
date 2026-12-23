@@ -9377,6 +9377,405 @@
   },
   "gender": "m"
  },
+ "4-10-1997": {
+  "gender": "m",
+  "arz": {
+   "name": {
+    "m": "اللي بيحكم بسرعة",
+    "f": "اللي بيحكم بسرعة"
+   },
+   "bridge": {
+    "m": "بتقرر بسرعة. وبتقول اللي انت شايفه صح. وبعدين بتقف على قرارك. الناس بتسألك وقت الحيرة. الخطر إنك تحكم في حاجة مش بتاعتك، وتتحمل النتيجة لوحدك.",
+    "f": "بتقرر بسرعة. وبتقول اللي انت شايفه صح. وبعدين بتقف على قرارك. الناس بتسألك وقت الحيرة. الخطر إنك تحكم في حاجة مش بتاعتك، وتتحمل النتيجة لوحدك."
+   },
+   "detail": {
+    "image": {
+     "m": "ورقة على الترابيزة، وإيد بتمضي.",
+     "f": "ورقة على الترابيزة، وإيد بتمضي."
+    },
+    "traits": [
+     {
+      "m": "بتقول ده غلط وده صح.",
+      "f": "بتقول ده غلط وده صح."
+     },
+     {
+      "m": "بتتضايق من اللي بيلف حوالين الكلام.",
+      "f": "بتتضايق من اللي بيلف حوالين الكلام."
+     },
+     {
+      "m": "بتقرر قبل ما حد يكمّل كلامه.",
+      "f": "بتقرر قبل ما حد يكمّل كلامه."
+     },
+     {
+      "m": "بتاخد القرار على اللي سمعته. وبتفضل واقف عليه.",
+      "f": "بتاخد القرار على اللي سمعته. وبتفضل واقف عليه."
+     },
+     {
+      "m": "بتدافع عن اللي اتظلم.",
+      "f": "بتدافع عن اللي اتظلم."
+     },
+     {
+      "m": "الناس بتجيب لك حيرتها. وانت بتحكم.",
+      "f": "الناس بتجيب لك حيرتها. وانت بتحكم."
+     },
+     {
+      "m": "بتقول رأيك في قرار مش بتاعك.",
+      "f": "بتقول رأيك في قرار مش بتاعك."
+     },
+     {
+      "m": "بتشتغل أحسن لما فيه قرار لازم يتاخد.",
+      "f": "بتشتغل أحسن لما فيه قرار لازم يتاخد."
+     },
+     {
+      "m": "بتفرق بين الحسم والقسوة. والناس مش دايماً بتفرق.",
+      "f": "بتفرق بين الحسم والقسوة. والناس مش دايماً بتفرق."
+     },
+     {
+      "m": "بتحمل نتيجة القرار لوحدك.",
+      "f": "بتحمل نتيجة القرار لوحدك."
+     },
+     {
+      "m": "بتسأل نفسك بعدين: القرار ده كان عدل؟",
+      "f": "بتسأل نفسك بعدين: القرار ده كان عدل؟"
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتحكم بسرعة أكتر من اللازم.",
+      "f": "بتحكم بسرعة أكتر من اللازم."
+     },
+     {
+      "m": "بتقف على قرارك ولو ظهر إنه غلط.",
+      "f": "بتقف على قرارك ولو ظهر إنه غلط."
+     },
+     {
+      "m": "بتقول الحق في وقت مش وقته.",
+      "f": "بتقول الحق في وقت مش وقته."
+     },
+     {
+      "m": "بتتعب من كتر ما الناس تسألك تحكم.",
+      "f": "بتتعب من كتر ما الناس تسألك تحكم."
+     },
+     {
+      "m": "بتدخل في حاجة مش بتاعتك، وبعدها بتتحمل نتيجتها.",
+      "f": "بتدخل في حاجة مش بتاعتك، وبعدها بتتحمل نتيجتها."
+     },
+     {
+      "m": "بتزعل لما حد يعترض على قرارك.",
+      "f": "بتزعل لما حد يعترض على قرارك."
+     },
+     {
+      "m": "بتنسى تسأل اللي حواليك قبل ما تقرر.",
+      "f": "بتنسى تسأل اللي حواليك قبل ما تقرر."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، اسأل واحد رأيه قبل ما تقرر.",
+      "f": "النهاردة، اسأل واحد رأيه قبل ما تقرر."
+     },
+     {
+      "m": "سيب قرار مش بتاعك لصاحبه.",
+      "f": "سيب قرار مش بتاعك لصاحبه."
+     },
+     {
+      "m": "قول قرارك في جملة، من غير تبرير.",
+      "f": "قول قرارك في جملة، من غير تبرير."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "بتشتغل أحسن لما فيه قرار. وبتاخده بسرعة. اكتب سبب القرار في سطر، قبل ما حد يسأل.",
+      "f": "بتشتغل أحسن لما فيه قرار. وبتاخده بسرعة. اكتب سبب القرار في سطر، قبل ما حد يسأل."
+     },
+     "love": {
+      "m": "مع اللي قريب منك بتقرر بدل ما تسأل. اسأل مرة: انت عايز إيه؟",
+      "f": "مع اللي قريب منك بتقرر بدل ما تسأل. اسأل مرة: انت عايز إيه؟"
+     },
+     "pressure": {
+      "m": "وقت الضغط بتقرر أسرع. استنى ساعة قبل أي قرار كبير.",
+      "f": "وقت الضغط بتقرر أسرع. استنى ساعة قبل أي قرار كبير."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتقرر بسرعة. وبتقف على قرارك. واللي بتحتاجه إنك تسأل قبل ما تحكم.",
+     "f": "بتقرر بسرعة. وبتقف على قرارك. واللي بتحتاجه إنك تسأل قبل ما تحكم."
+    },
+    "step": {
+     "m": "النهاردة، اسأل واحد رأيه قبل ما تقرر.",
+     "f": "النهاردة، اسأل واحد رأيه قبل ما تقرر."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The One Who Decides Fast",
+    "f": "The One Who Decides Fast"
+   },
+   "bridge": {
+    "m": "You decide fast. You say what you think is right. Then you stand by the call. People bring you their doubt. The risk is that you judge something that is not yours, and carry the result alone.",
+    "f": "You decide fast. You say what you think is right. Then you stand by the call. People bring you their doubt. The risk is that you judge something that is not yours, and carry the result alone."
+   },
+   "detail": {
+    "image": {
+     "m": "A page on the table, and a hand signing it.",
+     "f": "A page on the table, and a hand signing it."
+    },
+    "traits": [
+     {
+      "m": "You say this is wrong and that is right.",
+      "f": "You say this is wrong and that is right."
+     },
+     {
+      "m": "Vague talk tires you.",
+      "f": "Vague talk tires you."
+     },
+     {
+      "m": "You decide before somebody finishes their sentence.",
+      "f": "You decide before somebody finishes their sentence."
+     },
+     {
+      "m": "You decide on what you heard. Then you stand by it.",
+      "f": "You decide on what you heard. Then you stand by it."
+     },
+     {
+      "m": "You stand up for whoever was treated badly.",
+      "f": "You stand up for whoever was treated badly."
+     },
+     {
+      "m": "People bring you their doubt. You give them a call.",
+      "f": "People bring you their doubt. You give them a call."
+     },
+     {
+      "m": "You give your opinion on a decision that is not yours.",
+      "f": "You give your opinion on a decision that is not yours."
+     },
+     {
+      "m": "You work best when a decision has to be made.",
+      "f": "You work best when a decision has to be made."
+     },
+     {
+      "m": "You know firmness from harshness. People do not always.",
+      "f": "You know firmness from harshness. People do not always."
+     },
+     {
+      "m": "You carry the result of the call alone.",
+      "f": "You carry the result of the call alone."
+     },
+     {
+      "m": "You ask yourself later whether the call was fair.",
+      "f": "You ask yourself later whether the call was fair."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You decide faster than you need to.",
+      "f": "You decide faster than you need to."
+     },
+     {
+      "m": "You stand by the call even after it turns out wrong.",
+      "f": "You stand by the call even after it turns out wrong."
+     },
+     {
+      "m": "You say what is right at a time that does not want it.",
+      "f": "You say what is right at a time that does not want it."
+     },
+     {
+      "m": "You get tired of being asked to decide.",
+      "f": "You get tired of being asked to decide."
+     },
+     {
+      "m": "You step into something that is not yours, and then you carry it.",
+      "f": "You step into something that is not yours, and then you carry it."
+     },
+     {
+      "m": "You are hurt when somebody objects to your call.",
+      "f": "You are hurt when somebody objects to your call."
+     },
+     {
+      "m": "You forget to ask the people around you before you decide.",
+      "f": "You forget to ask the people around you before you decide."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, ask one person their view before you decide.",
+      "f": "Today, ask one person their view before you decide."
+     },
+     {
+      "m": "Leave a decision that is not yours to whoever owns it.",
+      "f": "Leave a decision that is not yours to whoever owns it."
+     },
+     {
+      "m": "Say your decision in one sentence, with no defence after it.",
+      "f": "Say your decision in one sentence, with no defence after it."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "You work best when there is a decision. You make it fast. Write the reason in one line, before anybody asks.",
+      "f": "You work best when there is a decision. You make it fast. Write the reason in one line, before anybody asks."
+     },
+     "love": {
+      "m": "With people close to you, you decide instead of asking. Ask once: what do you want?",
+      "f": "With people close to you, you decide instead of asking. Ask once: what do you want?"
+     },
+     "pressure": {
+      "m": "Under pressure you decide faster. Wait an hour before anything big.",
+      "f": "Under pressure you decide faster. Wait an hour before anything big."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You decide fast. You stand by the call. What you need is to ask before you judge.",
+     "f": "You decide fast. You stand by the call. What you need is to ask before you judge."
+    },
+    "step": {
+     "m": "Today, ask one person their view before you decide.",
+     "f": "Today, ask one person their view before you decide."
+    }
+   }
+  }
+ },
  "4-3-2002": {
   "gender": "f",
   "arz": {
