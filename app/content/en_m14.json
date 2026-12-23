@@ -2143,120 +2143,138 @@
  },
  "9": {
   "name": {
-   "m": "The Steady Quiet Starter",
-   "f": "The Steady Quiet Starter"
+   "m": "The One Who Starts",
+   "f": "The One Who Opens the Road"
   },
   "bridge": {
-   "m": "You move before the room decides, and you stop at your own line. People see the movement and never see the accounting. The risk is that you start many things and stop at the line halfway through, and call that wisdom.",
-   "f": "You move before the room decides, and you stop at your line. People read you as hasty while you are watching time go. The risk is that too many things get opened and left in the middle."
+   "m": "You move before the place decides, and you stop at your line when you must. People see the movement, not the counting. The risk is starting many things and stopping in the middle.",
+   "f": "You move before the place decides, and you keep your own line. People think you are in a hurry, and you see the time slipping. The risk is opening many things and leaving them half done."
   },
   "detail": {
    "image": {
-    "m": "A new water channel in dry ground, the first line still being cut.",
-    "f": "A door onto a staircase, and whoever climbs is still on the first step."
+    "m": "A new water channel in dry ground. The first line is still being cut.",
+    "f": "An open door onto a stair, and whoever climbs is on the first step."
    },
    "traits": [
     {
-     "m": "The moment an idea arrives, you do something small about it that day.",
-     "f": "An idea lands and the first small move happens the same day."
+     "name": "",
+     "m": "When an idea comes, you do one small thing about it today.",
+     "f": "The moment an idea comes, you do one small thing about it."
     },
     {
-     "m": "When a thing ends you feel empty, because starting rests you more than arriving.",
-     "f": "Finishing leaves a gap, and beginnings are the part that feels like rest."
+     "name": "",
+     "m": "When the thing is done, you feel empty.",
+     "f": "When the thing is done, you feel the ground empty."
     },
     {
-     "m": "Is what is coming better than what is in your hand?",
-     "f": "What is coming may be better, and the question gets asked before the ground is measured."
+     "name": "",
+     "m": "Starting rests you more than arriving.",
+     "f": "Starting rests you more than the end of the road."
     },
     {
-     "m": "You choose the ground before you measure all of it, and you build on the first piece that works.",
-     "f": "The ground gets picked early, and the first usable corner gets built on."
+     "name": "",
+     "m": "You start with the first thing available, then measure.",
+     "f": "You set the ground before you measure all of it."
     },
     {
-     "m": "You give the first chance to people who have not tried yet.",
-     "f": "First chances go to people with no record, and you stand with them."
+     "name": "",
+     "m": "You give the first chance to people who never tried.",
+     "f": "You give the first chance to people who never tried, and you stand with them."
     },
     {
-     "m": "When you stop at a line, it surprises people.",
-     "f": "Your line arrives at a moment nobody expects."
+     "name": "",
+     "m": "When you stop at a line, people are surprised.",
+     "f": "When you hold to a line, people are surprised."
     },
     {
-     "m": "You hear the wait somebody suggests and move after it.",
-     "f": "A suggested pause gets heard, and the move comes right after it."
+     "name": "",
+     "m": "You hear the advice, then you move.",
+     "f": "You hear the advice, and then you move."
     },
     {
-     "m": "You open doors for yourself and close them quietly when the work is done.",
-     "f": "Doors get opened for yourself and closed quietly at the end."
+     "name": "",
+     "m": "You open doors for yourself, and close them quietly.",
+     "f": "You open your own doors, and close them without noise."
     },
     {
-     "m": "Has anyone asked who opened the project?",
-     "f": "Has anyone said who opened the road?"
+     "name": "",
+     "m": "You let someone take the name of the start, and do not correct them.",
+     "f": "You would rather someone believe they opened the road."
     },
     {
-     "m": "You work through ideas and movement, and paperwork wears you down.",
-     "f": "Ideas and movement are the work; the paper is the cost."
+     "name": "",
+     "m": "You work with ideas and movement, and paper tires you.",
+     "f": "You work by ideas and movement, and paper wears you out."
     },
     {
-     "m": "Will this beginning carry your name?",
-     "f": "Has anyone worked out who opened the way?"
+     "name": "",
+     "m": "You let someone ask who opened the project, and you do not say.",
+     "f": "You tell the team who hands what to whom, and nobody asks again."
     }
    ],
    "chals": [
     {
-     "m": "You want to start and you want to keep, so a new thing opens before the old one closes.",
-     "f": "The new opens before the old closes, because both feel necessary."
+     "name": "",
+     "m": "You want to start and to keep, so you open the new first.",
+     "f": "You want to begin and to keep, so the new thing opens first."
     },
     {
-     "m": "You say you have finished, and what you started needs two more months.",
-     "f": "Finished is the word, and the thing itself needs two months."
+     "name": "",
+     "m": "You say you are done, and what you started needs two months.",
+     "f": "You say it is finished, and what you began needs two months."
     },
     {
-     "m": "When somebody stands in your way you get upset, and you call the upset their lack of enthusiasm.",
-     "f": "A block in the road lands as hurt, and the hurt gets renamed."
+     "name": "",
+     "m": "When someone stands in your way, you are upset, and you call them unexcited.",
+     "f": "When someone stands in your way, you are upset, and you say they are afraid."
     },
     {
-     "m": "The upset shows up in the middle of the work.",
-     "f": "Hurt surfaces mid-work and gets read as not being serious."
+     "name": "",
+     "m": "Your upset comes out in the middle of the work.",
+     "f": "Your upset comes out in the middle of the work, and they call you unserious."
     },
     {
-     "m": "You open things for people and leave them half done.",
-     "f": "Openings get made for others and abandoned in the middle."
+     "name": "",
+     "m": "You open things for people, and then leave them in the middle.",
+     "f": "You open things for people, then leave them half done."
     },
     {
-     "m": "Do you close the door on anybody who does not move at your speed? It costs you people who were building on time.",
-     "f": "The door shuts on slower people, and the cost is the ones who understood more."
+     "name": "",
+     "m": "You close the door on whoever does not move fast.",
+     "f": "You close the door on whoever does not move fast, and you lose people."
     },
     {
-     "m": "At work you hand over the project before it is finished.",
-     "f": "At work the handover comes before the end."
+     "name": "",
+     "m": "You hand over the project before it is done.",
+     "f": "You hand over the work before it is done, and then you regret it."
     }
    ],
    "boosts": [
     {
-     "m": "Pick one thing you started and left, and finish it for one week only.",
-     "f": "Take one abandoned start and give it a single week."
+     "m": "Pick one thing you started and left, and finish it in one week.",
+     "f": "Choose one thing you began and left, and finish it within a week."
     },
     {
-     "m": "Before you begin something new this week, close something old.",
-     "f": "One old thing gets closed before anything new opens."
+     "m": "Before you start something new, close something old.",
+     "f": "Before a new thing starts, one old thing gets closed."
     },
     {
-     "m": "Tell the team who you are handing the project to, and when.",
-     "f": "Say out loud who receives the project, and when."
+     "m": "Say who you will hand the project to, and when.",
+     "f": "Say who takes the project from you, and on what day."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you open the road, and months later it gets handed on, and the name goes to whoever finished it. On every handover, put your name in the message.",
-     "f": "At work the road gets opened by you and the name goes to whoever finished. On every handover, sign the message."
+     "m": "At work you open the road, and months later someone else hands it over. Put your name in the email with every handover.",
+     "f": "At work you open the road, and the name goes to whoever finished it. Put your name on every handover email."
     },
     "love": {
-     "m": "In a relationship you love the beginning: the first talk, the first plan, the first month. Write to the person what you need after the beginning.",
-     "f": "In a relationship the beginning is the pleasure, and after it the thing feels like work. Write what you need after the beginning."
+     "m": "With people close to you, you love the beginning. Write to them what you need after the beginning.",
+     "f": "In a close relationship you love the beginning, and then it feels like work. Write to the person next to you what you need."
     },
     "pressure": {
-     "m": "When pressure rises a new thing gets opened to escape the old one. Close the phone for half an hour.",
-     "f": "When pressure rises something new gets opened as an exit. Put the phone away for half an hour."
+     "m": "When the pressure grows, you open something new to escape. Put the phone away for half an hour.",
+     "f": "When the pressure grows, you open something new to get away. Close the phone for half an hour."
     }
    },
    "themes": [
@@ -2275,7 +2293,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -2300,7 +2318,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -2309,8 +2327,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -2320,7 +2338,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -2330,131 +2348,149 @@
     }
    ],
    "essence": {
-    "m": "You move before the room decides, and you stop at your line, and the beginning gets left to whoever finishes.",
-    "f": "You move before the room decides, and you stop at your line, and nobody asks about the road you opened."
+    "m": "You move before the place decides, and you stop at your line.",
+    "f": "You move before the place decides, and you hold your line."
    },
    "step": {
-    "m": "Write down one thing you started and left, and set the date you go back to it.",
-    "f": "Name one abandoned start, and give it a date."
+    "m": "Write one thing you started and left. Set the day you go back to it.",
+    "f": "Write one thing you began and left, and set the day you return to it."
    }
   }
  },
  "10": {
   "name": {
-   "m": "The Steady Quiet Striver",
-   "f": "The Steady Quiet Striver"
+   "m": "The One in Front",
+   "f": "The One Who Will Not Lose"
   },
   "bridge": {
-   "m": "You are at your best when the race is visible, and you stop at your line whatever the speed. People see the running and never see the fear behind it. The risk is that you run a race that is not yours.",
-   "f": "You are at your best when the race is visible, and you stop at your line. People read you as strong while you are only refusing to lose. The risk is a race that is not yours, and the tiredness that comes with it."
+   "m": "You are at your best when someone is in front of you. You stop at your line, whatever the speed. People see the running, not the fear behind it. The risk is running a race that is not yours.",
+   "f": "You are at your best with someone ahead of you. People read you as strong, and you just do not want to lose. The risk is running a race that was never yours."
   },
   "detail": {
    "image": {
     "m": "A white line on the ground, and one runner standing on it.",
-    "f": "A counter on the wall running, and the person in front of it wearing calm."
+    "f": "A meter on the wall running. Whoever stands in front of it looks calm."
    },
    "traits": [
     {
-     "m": "You improve when somebody is ahead of you.",
-     "f": "Somebody ahead makes your work better."
+     "name": "",
+     "m": "You get better when someone is in front of you.",
+     "f": "You improve when someone is ahead of you."
     },
     {
-     "m": "When you are alone in front, you slacken, and work nobody sees does not excite you.",
-     "f": "Alone at the front the effort drops, and the dark does not motivate."
+     "name": "",
+     "m": "When you are alone at the front, you slack off.",
+     "f": "When you are alone at the front, you lose the drive."
     },
     {
-     "m": "Who are you measuring yourself against today? The question arrives even on a day off.",
-     "f": "The measuring happens daily, and the day off is not exempt."
+     "name": "",
+     "m": "You compare yourself to someone every day.",
+     "f": "You compare yourself to someone, and the question comes every day."
     },
     {
-     "m": "You set the ceiling every three months, raise it when you arrive, and that is what makes you grow.",
-     "f": "A new ceiling gets set each quarter and moved the moment it is reached."
+     "name": "",
+     "m": "You set your ceiling every three months, and raise it when you get there.",
+     "f": "You set your ceiling every three months, and take it down when you get there."
     },
     {
-     "m": "You give more to whoever runs beside you than to whoever stands still.",
-     "f": "Whoever runs with you gets more, and people who love you get less."
+     "name": "",
+     "m": "You give more to whoever runs with you than to whoever stands still.",
+     "f": "You give more to whoever runs with you. People who love you get hurt."
     },
     {
-     "m": "When somebody wins in front of you, you are glad for them first.",
-     "f": "Somebody else's win gets genuine gladness first."
+     "name": "",
+     "m": "When someone wins in front of you, you are happy for them first.",
+     "f": "When someone wins beside you, your first feeling is joy for them."
     },
     {
-     "m": "You talk about the race, and people know where you stand.",
-     "f": "The race gets discussed, and the position is public."
+     "name": "",
+     "m": "You talk about the race, and people know where you are.",
+     "f": "You talk about the race, and people know your place."
     },
     {
-     "m": "You close the door on whoever pulls you down, which protects you and leaves you alone.",
-     "f": "The door closes on anyone who pulls you down, and the protection costs company."
+     "name": "",
+     "m": "You close the door on whoever pulls you down.",
+     "f": "You shut the door on whoever pulls you down."
     },
     {
-     "m": "Who will do the work that cannot be measured? You leave it to somebody else.",
-     "f": "Unmeasured work gets handed to somebody else."
+     "name": "",
+     "m": "You leave the work that cannot be measured to someone else.",
+     "f": "You leave what cannot be measured to someone else."
     },
     {
-     "m": "You work by speed and result, and detail bores you.",
-     "f": "Speed and result are your engine, and detail drains it."
+     "name": "",
+     "m": "You work with speed and results, and details bore you.",
+     "f": "You work with speed, and details bore you."
     },
     {
-     "m": "Has anyone asked who brought the number?",
-     "f": "Has anyone asked where the number came from?"
+     "name": "",
+     "m": "You let someone take the number, and do not say who got it.",
+     "f": "You stay quiet about the number you brought in."
     }
    ],
    "chals": [
     {
-     "m": "When nobody is ahead of you, you stop, because the measure is another person.",
-     "f": "The stopping happens when the comparison disappears."
+     "name": "",
+     "m": "Your measure is another person, so when nobody is there you stop.",
+     "f": "Another person is your measure, so with nobody there you stop."
     },
     {
-     "m": "You choose races that are not yours, and you win them.",
-     "f": "Races that are not yours get chosen and won."
+     "name": "",
+     "m": "You pick races that are not yours, and you win them.",
+     "f": "You choose races that are not yours, and you win them anyway."
     },
     {
-     "m": "When somebody passes you, you get upset and turn the upset into work.",
-     "f": "Being passed lands as hurt, and the hurt converts into hours."
+     "name": "",
+     "m": "When someone passes you, you are upset, and you turn it into work.",
+     "f": "When someone passes you, you are upset, and then you work more."
     },
     {
-     "m": "The upset lands on whoever works beside you.",
-     "f": "Hurt shows up on the person working with you, and they did not cause the race."
+     "name": "",
+     "m": "Your upset lands on whoever works with you.",
+     "f": "Your upset lands on whoever works with you, and they did nothing."
     },
     {
-     "m": "You talk about yourself in the room and then feel you said too much.",
-     "f": "The talking about yourself happens, then the regret about how much."
+     "name": "",
+     "m": "You talk about yourself in the room, then feel you said too much.",
+     "f": "You would rather talk about yourself, then feel you said too much."
     },
     {
-     "m": "Do you close the door on people who are not at your speed? It costs you people who understand more than you.",
-     "f": "The door shuts on different speeds, and the cost is experience."
+     "name": "",
+     "m": "You close your door on whoever is not at your speed.",
+     "f": "You close your door on anyone slower than you."
     },
     {
-     "m": "At work you take what has a number and leave what builds.",
-     "f": "At work the numbered work wins over the building work."
+     "name": "",
+     "m": "You take what has a number and leave what builds.",
+     "f": "You take what has a number, and whoever builds keeps waiting."
     }
    ],
    "boosts": [
     {
-     "m": "Name one race you are in and do not want, and step out of it this week.",
-     "f": "Find the race you never chose, and leave it this week."
+     "m": "Name one race you are in and do not want, and step out of it.",
+     "f": "Name one race you are in, and leave it for this week."
     },
     {
-     "m": "Before you compare yourself to anybody, write what you wanted before you saw them.",
-     "f": "Write down the want that existed before the comparison."
+     "m": "Before you compare yourself to someone, write what you wanted.",
+     "f": "Before any comparison, write down what you wanted."
     },
     {
-     "m": "Tell one person you see as faster than you that their work impressed you.",
-     "f": "Say the admiration out loud to somebody faster."
+     "m": "Tell someone faster than you that their work impressed you.",
+     "f": "Tell a faster person that their work impressed you."
     }
    ],
    "life": {
     "work": {
-     "m": "At work you win the numbers and leave the building work to others. Take one slow project this year.",
-     "f": "At work the numbers get won and the building gets left. One slow project, this year."
+     "m": "At work you win the numbers, and leave what builds to others. Take one slow project this year.",
+     "f": "At work the numbers come to you, and what builds goes to others. Choose one slow project for this year."
     },
     "love": {
-     "m": "In a relationship you treat the person with you as a rival, and it tires them. Ask once a week: where are you happy?",
-     "f": "In a relationship the pace becomes a competition, and the other person carries it. Ask the question once a week."
+     "m": "With people close to you, you treat them as if they are in a race with you. Ask once a week where they are happy.",
+     "f": "In a close relationship you treat the other person as if in a race. Ask once a week where the joy is."
     },
     "pressure": {
-     "m": "When pressure rises the speed goes up, and the speed causes two bad decisions. Sit for a full hour on a day with no work.",
-     "f": "When pressure rises the pace increases and two decisions go wrong. An hour with nothing in it, once."
+     "m": "When the pressure grows, you go faster, and get two decisions wrong. Sit for an hour on a day with no work.",
+     "f": "When the pressure grows, you speed up, and two decisions go wrong. Sit for an hour on a free day."
     }
    },
    "themes": [
@@ -2473,7 +2509,7 @@
     {
      "name": {
       "m": "With people",
-      "f": "With people"
+      "f": "With people around you"
      },
      "items": [
       4,
@@ -2498,7 +2534,7 @@
     {
      "name": {
       "m": "Between wanting and doing",
-      "f": "Between wanting and doing"
+      "f": "Between what you want and what you do"
      },
      "items": [
       0,
@@ -2507,8 +2543,8 @@
     },
     {
      "name": {
-      "m": "The calm that explodes",
-      "f": "The calm that explodes"
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
      },
      "items": [
       2,
@@ -2518,7 +2554,7 @@
     {
      "name": {
       "m": "In relationships and work",
-      "f": "In relationships and work"
+      "f": "In relationships and at work"
      },
      "items": [
       4,
@@ -2528,12 +2564,12 @@
     }
    ],
    "essence": {
-    "m": "You are at your best when the race is visible, and you stop at your line, and you forget to ask why you run.",
-    "f": "You are at your best when the race is visible, and the fear of losing is what moves you."
+    "m": "You get better when someone is in front of you, and you stop at your line.",
+    "f": "You are at your best when someone is in front of you, and you stop at your line."
    },
    "step": {
-    "m": "Write the race you are in and do not want, and step out of it this week.",
-    "f": "Name the unwanted race, and leave it this week."
+    "m": "Write one race you are in and do not want, and step out of it.",
+    "f": "Write one race you are in and do not want, and stop for a week."
    }
   }
  },
