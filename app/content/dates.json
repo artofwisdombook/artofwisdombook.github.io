@@ -2393,6 +2393,405 @@
   },
   "gender": "f"
  },
+ "12-8-2000": {
+  "gender": "m",
+  "arz": {
+   "name": {
+    "m": "اللي بيرفع الناس لقدام",
+    "f": "اللي بيرفع الناس لقدام"
+   },
+   "bridge": {
+    "m": "الناس بتكبر حواليك. انت اللي بتشرح الطريق. اللي مش باين إنك بتقيس نفسك بمقياسهم بعد ما يوصلوا. الخطر إنك تفضل ترفع، وتقف في نفس المكان.",
+    "f": "الناس بتكبر حواليك. انت اللي بتشرح الطريق. اللي مش باين إنك بتقيس نفسك بمقياسهم بعد ما يوصلوا. الخطر إنك تفضل ترفع، وتقف في نفس المكان."
+   },
+   "detail": {
+    "image": {
+     "m": "سلم خشب، وواحد واقف تحته بيسند.",
+     "f": "سلم خشب، وواحد واقف تحته بيسند."
+    },
+    "traits": [
+     {
+      "m": "بتشرح لحد حاجة انت عارفها. وبتفرح لما يفهمها.",
+      "f": "بتشرح لحد حاجة انت عارفها. وبتفرح لما يفهمها."
+     },
+     {
+      "m": "بتفتح أبواب لناس بتعرفهم. وبتقول كلمة كويسة عن حد وهو مش موجود.",
+      "f": "بتفتح أبواب لناس بتعرفهم. وبتقول كلمة كويسة عن حد وهو مش موجود."
+     },
+     {
+      "m": "بتدي النصيحة بصراحة. واللي بياخدها بيكبر، وبعدها بيتضايق.",
+      "f": "بتدي النصيحة بصراحة. واللي بياخدها بيكبر، وبعدها بيتضايق."
+     },
+     {
+      "m": "بتشوف اللي ناقص عند حد وتقوله على طول.",
+      "f": "بتشوف اللي ناقص عند حد وتقوله على طول."
+     },
+     {
+      "m": "بتفرح بنجاح حد تاني. وبعدها بتقارن نفسك بيه.",
+      "f": "بتفرح بنجاح حد تاني. وبعدها بتقارن نفسك بيه."
+     },
+     {
+      "m": "الناس بتسمع كلامك أكتر من كلام اللي فوقك. وده بيحمّلك مسؤولية مش مكتوبة.",
+      "f": "الناس بتسمع كلامك أكتر من كلام اللي فوقك. وده بيحمّلك مسؤولية مش مكتوبة."
+     },
+     {
+      "m": "اللي انت رفعته بيفضل يجيلك يسألك. وده بيفرحك وبيستنزفك.",
+      "f": "اللي انت رفعته بيفضل يجيلك يسألك. وده بيفرحك وبيستنزفك."
+     },
+     {
+      "m": "بتحب حد ينسب لك الفضل. وبتكسف تطلبه.",
+      "f": "بتحب حد ينسب لك الفضل. وبتكسف تطلبه."
+     },
+     {
+      "m": "بتخلي اللي حواليك يكبروا. وبعدها بتدير ناس كنت بتعلمهم.",
+      "f": "بتخلي اللي حواليك يكبروا. وبعدها بتدير ناس كنت بتعلمهم."
+     },
+     {
+      "m": "بتشرح الحاجة مرتين وتلاتة من غير ما تزهق.",
+      "f": "بتشرح الحاجة مرتين وتلاتة من غير ما تزهق."
+     },
+     {
+      "m": "بتشتغل في الخلفية. وبتستغرب إن محدش شافك.",
+      "f": "بتشتغل في الخلفية. وبتستغرب إن محدش شافك."
+     }
+    ],
+    "chals": [
+     {
+      "m": "بتقيس نفسك بناس انت رفعتها. والمقياس ده بيخليك تحس إنك واقف.",
+      "f": "بتقيس نفسك بناس انت رفعتها. والمقياس ده بيخليك تحس إنك واقف."
+     },
+     {
+      "m": "بتدي فرصة لحد أكتر من اللي بتديه لنفسك. وبعدها بتزعل لما يضيعها.",
+      "f": "بتدي فرصة لحد أكتر من اللي بتديه لنفسك. وبعدها بتزعل لما يضيعها."
+     },
+     {
+      "m": "صراحتك بتبني حد وبتحرجه في نفس اليوم.",
+      "f": "صراحتك بتبني حد وبتحرجه في نفس اليوم."
+     },
+     {
+      "m": "لما حد يكبر ويسيبك، بتفهمها جحود.",
+      "f": "لما حد يكبر ويسيبك، بتفهمها جحود."
+     },
+     {
+      "m": "بتدي لحد أكتر من حقك. وبعدها بتزعل إنه ما سألش.",
+      "f": "بتدي لحد أكتر من حقك. وبعدها بتزعل إنه ما سألش."
+     },
+     {
+      "m": "بتشيل شغل حد لسه بيتعلم عشان تخلص بسرعة.",
+      "f": "بتشيل شغل حد لسه بيتعلم عشان تخلص بسرعة."
+     },
+     {
+      "m": "بتستنى حد يقول لك شكرًا. ومحدش بيقول.",
+      "f": "بتستنى حد يقول لك شكرًا. ومحدش بيقول."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "النهاردة، قول لحد إنك انت كمان محتاج فرصة.",
+      "f": "النهاردة، قول لحد إنك انت كمان محتاج فرصة."
+     },
+     {
+      "m": "اطلب الفضل لنفسك في حاجة عملتها.",
+      "f": "اطلب الفضل لنفسك في حاجة عملتها."
+     },
+     {
+      "m": "حدد هدف ليك مش مربوط بنجاح حد تاني.",
+      "f": "حدد هدف ليك مش مربوط بنجاح حد تاني."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "بتعلّم الفريق، والفريق بيكبر. والتقييم بيمشي للي عرض النتيجة. اكتب اسمك في التقرير.",
+      "f": "بتعلّم الفريق، والفريق بيكبر. والتقييم بيمشي للي عرض النتيجة. اكتب اسمك في التقرير."
+     },
+     "love": {
+      "m": "مع اللي قريب منك بتسنده خطوة بخطوة. وبعدها بتحس إنك مش في نفس المكان. قول له انت عايز توصل فين.",
+      "f": "مع اللي قريب منك بتسنده خطوة بخطوة. وبعدها بتحس إنك مش في نفس المكان. قول له انت عايز توصل فين."
+     },
+     "pressure": {
+      "m": "وقت الضغط بتسند الكل. وبعدها بتقع لوحدك. واللي ساعدته مش بيلاحظ.",
+      "f": "وقت الضغط بتسند الكل. وبعدها بتقع لوحدك. واللي ساعدته مش بيلاحظ."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "في تفكيرك",
+       "f": "في تفكيرك"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "مع الناس",
+       "f": "مع الناس"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "في شغلك",
+       "f": "في شغلك"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "بين اللي انت عايزه واللي بتعمله",
+       "f": "بين اللي انتي عايزاه واللي بتعمليه"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "الهدوء اللي بيتحول لانفجار",
+       "f": "الهدوء اللي بيتحول لانفجار"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "في العلاقات والشغل",
+       "f": "في العلاقات والشغل"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "بتخلي اللي حواليك أكبر. واللي بتحتاجه إن حد يخليك انت أكبر مرة.",
+     "f": "بتخلي اللي حواليك أكبر. واللي بتحتاجه إن حد يخليك انت أكبر مرة."
+    },
+    "step": {
+     "m": "النهاردة، قول لحد انت ساعدته إيه بالاسم.",
+     "f": "النهاردة، قول لحد انت ساعدته إيه بالاسم."
+    }
+   }
+  },
+  "en": {
+   "name": {
+    "m": "The One Who Lifts People Up",
+    "f": "The One Who Lifts People Up"
+   },
+   "bridge": {
+    "m": "People grow around you. You explain the road. What is not visible is that you measure yourself by their measure after they arrive. The risk is that you keep lifting, and stay where you are.",
+    "f": "People grow around you. You explain the road. What is not visible is that you measure yourself by their measure after they arrive. The risk is that you keep lifting, and stay where you are."
+   },
+   "detail": {
+    "image": {
+     "m": "A wooden ladder, and a man standing under it holding it steady.",
+     "f": "A wooden ladder, and a man standing under it holding it steady."
+    },
+    "traits": [
+     {
+      "m": "You explain something you know, and you are glad when somebody gets it.",
+      "f": "You explain something you know, and you are glad when somebody gets it."
+     },
+     {
+      "m": "You open doors for people you know. You say a good word about somebody who is not there.",
+      "f": "You open doors for people you know. You say a good word about somebody who is not there."
+     },
+     {
+      "m": "You give advice straight. The person who takes it grows, then minds the straightness.",
+      "f": "You give advice straight. The person who takes it grows, then minds the straightness."
+     },
+     {
+      "m": "You see what is missing in somebody, and you say it at once.",
+      "f": "You see what is missing in somebody, and you say it at once."
+     },
+     {
+      "m": "You are glad for somebody else's success. Then you compare yourself to them.",
+      "f": "You are glad for somebody else's success. Then you compare yourself to them."
+     },
+     {
+      "m": "People listen to you more than to the person above you. It loads you with responsibility nobody wrote down.",
+      "f": "People listen to you more than to the person above you. It loads you with responsibility nobody wrote down."
+     },
+     {
+      "m": "The person you lifted keeps coming back to ask. It gladdens you and drains you.",
+      "f": "The person you lifted keeps coming back to ask. It gladdens you and drains you."
+     },
+     {
+      "m": "You like it when somebody credits you. You are too shy to ask.",
+      "f": "You like it when somebody credits you. You are too shy to ask."
+     },
+     {
+      "m": "You make the people around you bigger. Then you manage people you were teaching.",
+      "f": "You make the people around you bigger. Then you manage people you were teaching."
+     },
+     {
+      "m": "You explain a thing twice and three times and never tire.",
+      "f": "You explain a thing twice and three times and never tire."
+     },
+     {
+      "m": "You work in the background. Then you wonder why nobody saw you.",
+      "f": "You work in the background. Then you wonder why nobody saw you."
+     }
+    ],
+    "chals": [
+     {
+      "m": "You measure yourself against people you lifted. The measure makes you feel you are standing still.",
+      "f": "You measure yourself against people you lifted. The measure makes you feel you are standing still."
+     },
+     {
+      "m": "You give somebody a chance bigger than the one you give yourself. Then you are hurt when they drop it.",
+      "f": "You give somebody a chance bigger than the one you give yourself. Then you are hurt when they drop it."
+     },
+     {
+      "m": "Your straightness builds somebody and embarrasses them on the same day.",
+      "f": "Your straightness builds somebody and embarrasses them on the same day."
+     },
+     {
+      "m": "When somebody grows and leaves, you read it as ingratitude.",
+      "f": "When somebody grows and leaves, you read it as ingratitude."
+     },
+     {
+      "m": "You give more than your share. Then you are hurt that nobody asked.",
+      "f": "You give more than your share. Then you are hurt that nobody asked."
+     },
+     {
+      "m": "You take the work of somebody still learning, to finish faster.",
+      "f": "You take the work of somebody still learning, to finish faster."
+     },
+     {
+      "m": "You wait for somebody to say thank you. Nobody does.",
+      "f": "You wait for somebody to say thank you. Nobody does."
+     }
+    ],
+    "boosts": [
+     {
+      "m": "Today, tell somebody that you need a chance too.",
+      "f": "Today, tell somebody that you need a chance too."
+     },
+     {
+      "m": "Ask for the credit on something you did.",
+      "f": "Ask for the credit on something you did."
+     },
+     {
+      "m": "Set a goal of your own that has nothing to do with somebody else's success.",
+      "f": "Set a goal of your own that has nothing to do with somebody else's success."
+     }
+    ],
+    "life": {
+     "work": {
+      "m": "You teach the team, and the team grows. The credit goes to whoever showed the result. Put your name on the report.",
+      "f": "You teach the team, and the team grows. The credit goes to whoever showed the result. Put your name on the report."
+     },
+     "love": {
+      "m": "With people close to you, you carry them step by step. Then you feel you are not in the same place. Tell them where you want to arrive.",
+      "f": "With people close to you, you carry them step by step. Then you feel you are not in the same place. Tell them where you want to arrive."
+     },
+     "pressure": {
+      "m": "Under pressure you hold everybody up. Then you fall alone, and the person you helped does not notice.",
+      "f": "Under pressure you hold everybody up. Then you fall alone, and the person you helped does not notice."
+     }
+    },
+    "themes": [
+     {
+      "name": {
+       "m": "How you think",
+       "f": "How you think"
+      },
+      "items": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "With people",
+       "f": "With people"
+      },
+      "items": [
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "name": {
+       "m": "At work",
+       "f": "At work"
+      },
+      "items": [
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "chalThemes": [
+     {
+      "name": {
+       "m": "Between wanting and doing",
+       "f": "Between wanting and doing"
+      },
+      "items": [
+       0,
+       1
+      ]
+     },
+     {
+      "name": {
+       "m": "The calm that explodes",
+       "f": "The calm that explodes"
+      },
+      "items": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": {
+       "m": "In relationships and work",
+       "f": "In relationships and work"
+      },
+      "items": [
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "essence": {
+     "m": "You make the people around you bigger. What you need is somebody to make you bigger once.",
+     "f": "You make the people around you bigger. What you need is somebody to make you bigger once."
+    },
+    "step": {
+     "m": "Today, tell somebody exactly what you helped them with.",
+     "f": "Today, tell somebody exactly what you helped them with."
+    }
+   }
+  }
+ },
  "14-9-2001": {
   "arz": {
    "name": {
