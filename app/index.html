@@ -591,7 +591,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
     if (!state.C) { renderLoading(); return; }
 
-    if ((kind === 'use' || kind === 'cost' || kind === 'merge' || kind === 'boosts' || kind === 'life') && MRG && MRG.detail && MRG.detail.traits) {
+    if ((kind === 'use' || kind === 'cost' || kind === 'merge' || kind === 'boosts' || kind === 'life' || (kind === 'ask' && !(MRG && MRG.detail && MRG.detail.qa))) && MRG && MRG.detail && MRG.detail.traits) {
       if (state.step < state.steps.length - 1) { state.step += 1; render(); return; }
     }
     if (kind === 'core') {
