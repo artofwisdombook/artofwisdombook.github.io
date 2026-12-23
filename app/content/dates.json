@@ -9777,123 +9777,123 @@
   }
  },
  "4-3-2002": {
-  "gender": "f",
+  "gender": "both",
   "arz": {
    "name": {
     "f": "البيت اللي بيفضل مفتوح",
-    "m": "البيت اللي بيفضل مفتوح"
+    "m": "اللي بيفتح الباب قبل ما حد يطلب"
    },
    "bridge": {
     "f": "الناس بتعرف إنك موجودة. بتفتحي الباب قبل ما حد يطلب. بتدي الحاجة العملية الأول. الخطر إنك تفضلي تدي لحد ما تفضى.",
-    "m": "الناس بتعرف إنك موجودة. بتفتحي الباب قبل ما حد يطلب. بتدي الحاجة العملية الأول. الخطر إنك تفضلي تدي لحد ما تفضى."
+    "m": "الناس بتعرف إنك موجود. بتفتح الباب قبل ما حد يطلب. وبتدي الحاجة العملية الأول. الخطر إنك تفضل تدي لحد ما تفضى."
    },
    "detail": {
     "image": {
      "f": "كرسي زيادة في الأوضة، والباب مش مقفول.",
-     "m": "كرسي زيادة في الأوضة، والباب مش مقفول."
+     "m": "كرسي زيادة في الأوضة، ومفتاح على الترابيزة."
     },
     "traits": [
      {
       "f": "الناس بتعرف إنك موجودة قبل ما تسأل.",
-      "m": "الناس بتعرف إنك موجودة قبل ما تسأل."
+      "m": "الناس بتيجي عندك قبل ما تسأل حد تاني."
      },
      {
       "f": "بتدي الحاجة العملية الأول. والكلام بييجي بعدين.",
-      "m": "بتدي الحاجة العملية الأول. والكلام بييجي بعدين."
+      "m": "بتعمل الحاجة بإيدك بدل ما تتكلم عنها."
      },
      {
       "f": "بتعرفي مين يستاهل يدخل من أول مرة.",
-      "m": "بتعرفي مين يستاهل يدخل من أول مرة."
+      "m": "بتعرف مين داخل عشان حاجة ومين داخل عشانك."
      },
      {
       "f": "الباب مفتوح. ومفتاحه في إيدك.",
-      "m": "الباب مفتوح. ومفتاحه في إيدك."
+      "m": "بتسيب الباب مفتوح، وبتعرف تقفله لو لزم."
      },
      {
       "f": "بتدي من غير حساب. وبتدافعي عن الناس اللي جوه.",
-      "m": "بتدي من غير حساب. وبتدافعي عن الناس اللي جوه."
+      "m": "بتدافع عن اللي جوه البيت، ولو الكلام عليك."
      },
      {
       "f": "لما الناس تاخد كتير، بتفضلي ساكتة.",
-      "m": "لما الناس تاخد كتير، بتفضلي ساكتة."
+      "m": "بتسكت لما حد ياخد زيادة، وبعدها بتحسبها."
      },
      {
       "f": "بتوافقي على الطلب الأول. وبعدين تدبّري.",
-      "m": "بتوافقي على الطلب الأول. وبعدين تدبّري."
+      "m": "بتوافق قبل ما تحسب، وبعدها بتدبّر."
      },
      {
       "f": "بتفضلي تحلي مشاكل غيرك، وحاجتك انتي بتستنى.",
-      "m": "بتفضلي تحلي مشاكل غيرك، وحاجتك انتي بتستنى."
+      "m": "بتخلّص مشكلة حد قبل ما تخلّص حاجتك."
      },
      {
       "f": "بتشلي الشغل كله. ومحدش بيسأل انتي تعبانة ولا لأ.",
-      "m": "بتشلي الشغل كله. ومحدش بيسأل انتي تعبانة ولا لأ."
+      "m": "بتشيل الشغل اللي حد سيبه، ومش بتقوله."
      },
      {
       "f": "بتشتغلي بالرعاية والترتيب. والأرقام بتزهقك.",
-      "m": "بتشتغلي بالرعاية والترتيب. والأرقام بتزهقك."
+      "m": "بتعرف ترتّب المكان قبل ما حد يطلب."
      },
      {
       "f": "بتستني حد يسأل مين لمّ الشغل. ومحدش بيسأل.",
-      "m": "بتستني حد يسأل مين لمّ الشغل. ومحدش بيسأل."
+      "m": "بتستنى حد يسأل، وبعدها بتقول إنه مفيش حاجة."
      }
     ],
     "chals": [
      {
       "f": "عايزة تقفلي الباب. وعايزة تسيبيه مفتوح.",
-      "m": "عايزة تقفلي الباب. وعايزة تسيبيه مفتوح."
+      "m": "بتقفل الباب في سرك، وبتسيبه مفتوح في العلن."
      },
      {
       "f": "بتقولي إنك مش محتاجة حاجة. وانتي محتاجة.",
-      "m": "بتقولي إنك مش محتاجة حاجة. وانتي محتاجة."
+      "m": "بتقول إنك مش محتاج، وبعدها بتزعل إن حد مصدّق."
      },
      {
       "f": "بتوافقي على الطلب. والناس بتفتكر إن ده سهل.",
-      "m": "بتوافقي على الطلب. والناس بتفتكر إن ده سهل."
+      "m": "بتوافق على طول، والناس بتطلب أكتر."
      },
      {
       "f": "غضبك بيطلع بعد ما البيت يفضى.",
-      "m": "غضبك بيطلع بعد ما البيت يفضى."
+      "m": "غضبك بيطلع في وقت مش متوقع، والناس بتتفاجئ."
      },
      {
       "f": "بتدي كل حاجة. ومحدش بيسألك انتي عايزة إيه.",
-      "m": "بتدي كل حاجة. ومحدش بيسألك انتي عايزة إيه."
+      "m": "بتدي كل حاجة، وبعدها بتفتكر إن محدش سأل."
      },
      {
       "f": "بيتك راحة للناس. وانتي آخر واحدة تاخدي منها.",
-      "m": "بيتك راحة للناس. وانت آخر واحد تاخد منها."
+      "m": "بتريّح الناس، وانت آخر واحد يرتاح."
      },
      {
       "f": "في الشغل الطلبات بتيجي بعد الميعاد. وانتي اللي بتستقبليها.",
-      "m": "في الشغل الطلبات بتيجي بعد الميعاد. وانتي اللي بتستقبليها."
+      "m": "بتستقبل طلبات جاية بعد الميعاد، وبتقول حاضر."
      }
     ],
     "boosts": [
      {
       "f": "النهاردة، قولي لأ لطلب واحد، من غير شرح.",
-      "m": "النهاردة، قولي لأ لطلب واحد."
+      "m": "النهاردة، اقفل بابك ساعتين، ومتقولش لحد."
      },
      {
       "f": "اطلبي حاجة لنفسك من حد.",
-      "m": "اطلبي حاجة لنفسك من حد."
+      "m": "النهاردة، اطلب حاجة لنفسك من حد قريب."
      },
      {
       "f": "اقفلي الباب ساعتين وقولي إنك مش موجودة.",
-      "m": "اقفلي الباب ساعتين وقولي إنك مش موجودة."
+      "m": "النهاردة، سيب طلب واحد من غير ما ترد عليه."
      }
     ],
     "life": {
      "work": {
       "f": "بتشلي الشغل اللي حد سيبه. ومحدش بيحسبه لك. اكتبيه في إيميل بالتواريخ.",
-      "m": "بتشلي الشغل اللي حد سيبه. ومحدش بيحسبه لك. اكتبيه في إيميل بالتواريخ."
+      "m": "في الشغل بتشيل اللي حد سيبه، ومحدش بيحسبه لك. اكتبه في إيميل بالتواريخ."
      },
      "love": {
       "f": "مع اللي قريب منك بتدي كل حاجة. اطلبي حاجة واحدة بجملة واضحة.",
-      "m": "مع اللي قريب منك بتدي كل حاجة. اطلبي حاجة واحدة بجملة واضحة."
+      "m": "مع اللي قريب منك بتدي كل حاجة، وبتفضل ساكت. اطلب حاجة واحدة بجملة واضحة."
      },
      "pressure": {
       "f": "لما الضغط بيزيد بتفتحي الباب أكتر، وبعدها بتقفليه. قولي: الأسبوع ده مش قادرة.",
-      "m": "لما الضغط بيزيد بتفتحي الباب أكتر، وبعدها بتقفليه. قولي: الأسبوع ده مش قادرة."
+      "m": "لما الضغط بيزيد بتفتح الباب أكتر، وبعدها بتقفله. قول: الأسبوع ده مش قادر."
      }
     },
     "themes": [
@@ -9968,7 +9968,7 @@
     ],
     "essence": {
      "f": "بتعملي مكان لكل حد. واللي بتحتاجيه إنك تلاقي مكان لنفسك.",
-     "m": "بتعملي مكان لكل حد. واللي بتحتاجيه إنك تلاقي مكان لنفسك."
+     "m": "بتعمل مكان لكل حد، ومحتاج إن حد يسألك انت محتاج إيه."
     },
     "step": {
      "f": "النهاردة، قولي لأ لطلب واحد.",
@@ -9979,119 +9979,119 @@
   "en": {
    "name": {
     "f": "The Door That Stays Open",
-    "m": "The Door That Stays Open"
+    "m": "The One Who Opens the Door Before the Ask"
    },
    "bridge": {
     "f": "People know you are there. You open the door before anybody asks. You give the practical thing first. The risk is that you give until you are empty.",
-    "m": "People know you are there. You open the door before anybody asks. You give the practical thing first. The risk is that you give until you are empty."
+    "m": "People know you are there. You open the door before anybody asks. You give the practical thing first. The risk: you give until you are empty."
    },
    "detail": {
     "image": {
      "f": "One extra chair in the room, and a door that is not shut.",
-     "m": "One extra chair in the room, and a door that is not shut."
+     "m": "One extra chair in the room, and a key on the table."
     },
     "traits": [
      {
       "f": "People know you are there before they ask.",
-      "m": "People know you are there before they ask."
+      "m": "People come to you before they ask anybody else."
      },
      {
       "f": "You give the practical thing first. The talking comes later.",
-      "m": "You give the practical thing first. The talking comes later."
+      "m": "You do the thing with your hands instead of talking about it."
      },
      {
       "f": "You know who deserves to come in from the first time.",
-      "m": "You know who deserves to come in from the first time."
+      "m": "You know who came for something and who came for you."
      },
      {
       "f": "The door is open. The key is in your hand.",
-      "m": "The door is open. The key is in your hand."
+      "m": "You leave the door open, and you know how to shut it."
      },
      {
       "f": "You give without counting. You defend the people inside.",
-      "m": "You give without counting. You defend the people inside."
+      "m": "You defend the people inside, even when it costs you."
      },
      {
       "f": "When people take a lot, you stay quiet.",
-      "m": "When people take a lot, you stay quiet."
+      "m": "You say nothing when somebody takes too much, then count it."
      },
      {
       "f": "You agree to the request first. You work it out after.",
-      "m": "You agree to the request first. You work it out after."
+      "m": "You agree before you count, and work it out afterwards."
      },
      {
       "f": "You solve other people's problems, and your own need waits.",
-      "m": "You solve other people's problems, and your own need waits."
+      "m": "You finish somebody's problem before you finish your own."
      },
      {
       "f": "You carry the whole load. Nobody asks whether you are tired.",
-      "m": "You carry the whole load. Nobody asks whether you are tired."
+      "m": "You take the work somebody left, and do not say so."
      },
      {
       "f": "You work by care and order. Numbers bore you.",
-      "m": "You work by care and order. Numbers bore you."
+      "m": "You put the place in order before anybody asks."
      },
      {
       "f": "You wait for somebody to ask who held it together. Nobody asks.",
-      "m": "You wait for somebody to ask who held it together. Nobody asks."
+      "m": "You wait to be asked, then say there is nothing."
      }
     ],
     "chals": [
      {
       "f": "You want the door shut. You want it open.",
-      "m": "You want the door shut. You want it open."
+      "m": "You shut the door in private, and leave it open in public."
      },
      {
       "f": "You say you need nothing. You need something.",
-      "m": "You say you need nothing. You need something."
+      "m": "You say you need nothing, then mind that they believed it."
      },
      {
       "f": "You agree to the request. People think it was easy.",
-      "m": "You agree to the request. People think it was easy."
+      "m": "You agree at once, and people ask for more."
      },
      {
       "f": "Your anger comes out after the house empties.",
-      "m": "Your anger comes out after the house empties."
+      "m": "Your anger comes out at an unexpected hour, and people are caught."
      },
      {
       "f": "You give everything. Nobody asks what you want.",
-      "m": "You give everything. Nobody asks what you want."
+      "m": "You give everything, then remember that nobody asked."
      },
      {
       "f": "Your house is where people rest. You are the last to take from it.",
-      "m": "Your house is where people rest. You are the last to take from it."
+      "m": "You make people comfortable, and you are the last to rest."
      },
      {
       "f": "At work the requests arrive late. You are the one who takes them.",
-      "m": "At work the requests arrive late. You are the one who takes them."
+      "m": "You take requests that arrive late, and say yes."
      }
     ],
     "boosts": [
      {
       "f": "Today, say no to one request, with no explanation.",
-      "m": "Today, say no to one request."
+      "m": "Today, shut your door for two hours, and tell nobody."
      },
      {
       "f": "Ask somebody for something you need.",
-      "m": "Ask somebody for something you need."
+      "m": "Today, ask somebody close for something you need."
      },
      {
       "f": "Close the door for two hours and say you are not there.",
-      "m": "Close the door for two hours and say you are not there."
+      "m": "Today, leave one request unanswered."
      }
     ],
     "life": {
      "work": {
       "f": "You carry the work somebody left. Nobody counts it. Put it in an email with the dates.",
-      "m": "You carry the work somebody left. Nobody counts it. Put it in an email with the dates."
+      "m": "At work you carry what somebody left, and nobody counts it. Put it in an email with the dates."
      },
      "love": {
       "f": "With people close to you, you give everything. Ask for one thing in a clear sentence.",
-      "m": "With people close to you, you give everything. Ask for one thing in a clear sentence."
+      "m": "With people close to you, you give everything and stay quiet. Ask for one thing in a clear sentence."
      },
      "pressure": {
       "f": "When the pressure rises you open the door wider, then shut it. Say: not this week.",
-      "m": "When the pressure rises you open the door wider, then shut it. Say: not this week."
+      "m": "When pressure rises you open the door wider, then shut it. Say: not this week."
      }
     },
     "themes": [
@@ -10166,7 +10166,7 @@
     ],
     "essence": {
      "f": "You make a place for everybody. What you need is to find a place for yourself.",
-     "m": "You make a place for everybody. What you need is to find a place for yourself."
+     "m": "You make a place for everybody, and what you need is somebody asking what you need."
     },
     "step": {
      "f": "Today, say no to one request.",
