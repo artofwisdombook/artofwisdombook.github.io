@@ -1582,5 +1582,203 @@
     "m": "Today, ask somebody for something you need, once."
    }
   }
+ },
+ "8": {
+  "name": {
+   "f": "The One Who Reads Under the Surface",
+   "m": "The One Who Feels the Current"
+  },
+  "bridge": {
+   "f": "You feel what is under the talk before it is said. You carry it alone. The risk is that you wait until it happens. Then nobody asks what you saw.",
+   "m": "You know what is under the talk before anybody says it. You keep it to yourself. The risk is that you stay quiet until it happens. Then they say you knew."
+  },
+  "detail": {
+   "image": {
+    "f": "Water that looks flat from outside, and movement underneath.",
+    "m": "Still water, and something moving under it."
+   },
+   "traits": [
+    {
+     "f": "You walk into a room and know that something is off.",
+     "m": "You walk into a place and feel that something is wrong."
+    },
+    {
+     "f": "The official talk does not convince you.",
+     "m": "You watch what is done, not what is said."
+    },
+    {
+     "f": "The tension reaches you before you know its source.",
+     "m": "You feel the tension before you know its cause."
+    },
+    {
+     "f": "You find the problem in the small detail.",
+     "m": "You work on the detail everybody stepped over."
+    },
+    {
+     "f": "You know who will be upset before they are.",
+     "m": "You know who will get angry before they do."
+    },
+    {
+     "f": "You decide by what you saw with your own eyes.",
+     "m": "You decide by what you saw yourself."
+    },
+    {
+     "f": "You would rather ask one question than guess.",
+     "m": "You would rather ask one question than guess for a week."
+    },
+    {
+     "f": "You keep what happened in order in your head.",
+     "m": "You remember what happened in order."
+    },
+    {
+     "f": "You go quiet when the room gets loud.",
+     "m": "You go quiet when the talk gets loud."
+    },
+    {
+     "f": "You work best when it is quiet.",
+     "m": "You work better in the quiet."
+    },
+    {
+     "f": "You separate what people say from what they do.",
+     "m": "You tell words from actions, and you trust the actions."
+    }
+   ],
+   "chals": [
+    {
+     "f": "You see a thing and the words will not come.",
+     "m": "You see something and you cannot say it."
+    },
+    {
+     "f": "People read your quiet as coldness.",
+     "m": "People decide you are cold."
+    },
+    {
+     "f": "You wait, and what you saw happens.",
+     "m": "You stay quiet until what you saw happens."
+    },
+    {
+     "f": "You doubt people before they have done anything.",
+     "m": "You doubt people before they give you a reason."
+    },
+    {
+     "f": "You dig behind the words until a problem appears.",
+     "m": "You dig behind the words until you open a problem."
+    },
+    {
+     "f": "You blame yourself for the sentence you never said.",
+     "m": "You are angry at yourself for not speaking."
+    },
+    {
+     "f": "You bring up an old subject to understand a new one.",
+     "m": "You open an old subject to understand a new one."
+    }
+   ],
+   "boosts": [
+    {
+     "f": "Today, say one thing you noticed.",
+     "m": "Today, say one thing you saw."
+    },
+    {
+     "f": "Put the warning in one line.",
+     "m": "Write the warning in one line."
+    },
+    {
+     "f": "Ask one plain question instead of sensing it.",
+     "m": "Ask one plain question instead of feeling it."
+    }
+   ],
+   "life": {
+    "work": {
+     "f": "You see the loss before the numbers do. Nobody takes your word. Send the warning in an email, with a date.",
+     "m": "You see the loss before the numbers. Nobody takes your word. Put the warning in an email with a date."
+    },
+    "love": {
+     "f": "With people close to you, you feel the unsaid thing. Ask one question about your own side of it.",
+     "m": "With people close to you, you feel what is not said. Ask one question about what is inside you."
+    },
+    "pressure": {
+     "f": "Under pressure you feel all of it. Say: this does not sit right with me.",
+     "m": "Under pressure you feel everything. Say: I am not comfortable with this."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between wanting and doing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that explodes",
+      "f": "The calm that explodes"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "f": "You read what is under the talk. What you need is to ask.",
+    "m": "You know what is under the talk. What you need is somebody to believe you."
+   },
+   "step": {
+    "f": "Today, ask one clear question.",
+    "m": "Today, say what you saw while it still counts."
+   }
+  }
  }
 }
