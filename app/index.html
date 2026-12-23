@@ -187,6 +187,9 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 .dailyLast p{margin:0}
 .dailyLast b{color:var(--ink);font-weight:600}
 .dailyLast time{display:block;margin-top:4px;font-size:12.5px;color:var(--mute)}
+
+  .image{font-size:1.06em;line-height:1.6;color:var(--gold);margin:2px 0 14px;padding-left:12px;border-left:3px solid var(--gold)}
+  .deeplist.good li::before{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -582,12 +585,28 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         return '<h3 class="sect">' + esc(label) + '</h3><ul class="deeplist' + (cls ? ' ' + cls : '') + '">' +
           list.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
       };
-      html = DT
-        ? card('', '',
-            block(u.strengthsLabel, DT.strengths) +
-            block(u.mergeWeakLabel, DT.weaknesses, 'cost') +
-            block(u.mergeBoostLabel, DT.boosts))
-        : card('', '', '<p class="note">' + esc(u.notInLang) + '</p>');
+      var pick = function (it) { return it[state.gender === 'female' ? 'f' : 'm'] || it.m || it; };
+      var item = function (it) {
+        var lines = pick(it);
+        return '<h3 class="sect">' + esc(it.name) + '</h3><div class="body">' +
+          (Array.isArray(lines) ? lines : [lines]).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') + '</div>';
+      };
+      if (DT && DT.traits) {
+        html = card('', '',
+          '<p class="image">' + esc(pick(DT.image)) + '</p>' +
+          '<h3 class="sect">' + esc(u.strengthsLabel) + '</h3>' +
+          DT.traits.map(item).join('') +
+          '<h3 class="sect cost">' + esc(u.mergeWeakLabel) + '</h3>' +
+          DT.chals.map(item).join('') +
+          block(u.mergeBoostLabel, DT.boosts, 'good'));
+      } else {
+        html = DT
+          ? card('', '',
+              block(u.strengthsLabel, DT.strengths) +
+              block(u.mergeWeakLabel, DT.weaknesses, 'cost') +
+              block(u.mergeBoostLabel, DT.boosts))
+          : card('', '', '<p class="note">' + esc(u.notInLang) + '</p>');
+      }
 
     } else if (kind === 'second') {
       html = !ANI
