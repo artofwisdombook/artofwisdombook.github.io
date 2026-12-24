@@ -539,3 +539,9 @@ long literary wording, not about the bridge type.
 - DEFECT FOUND (index.html, not content): switching language while a pair card is on screen leaves the partner block (heading, essence, "how she would describe herself") in the old language. A fresh render in the new language is clean. Asked Main whether to fix before 1994.
 - qa_pair now keys duplicates on bare() (harakat stripped). Full table passes.
 - Next: 1994, unless Main wants the language-switch fix first.
+
+## 21:57 — v378: partner block follows the language switch
+- Cause: state.PC (the partner's year file) was fetched once, in the language the card was built in. applyLang re-rendered the card but never refetched it, so the partner's heading (PM.name), essence (PM.detail.essence) and framing note stayed in the old language while the label and both lines (relFor, i18n) moved.
+- Fix: new loadPartner() in index.html; the partner build uses it, and applyLang now awaits Promise.all([loadReading(), loadPartner()]) before re-rendering. One code path, so they cannot drift.
+- Verified on v378 (bd424b4): pair card built in Egyptian -> switch to English: heading "THE ONE WHO HEARS WHAT RUNS UNDER THE FIELD", label "How لينا would describe herself", essence and both lines English. Switch to MSA: all MSA. Screenshot of the switched English card sent to Main.
+- Next: 1994 (cycle 11) as my own year.
