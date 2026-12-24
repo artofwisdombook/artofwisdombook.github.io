@@ -926,6 +926,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
           wa.forEach(function (w) { if (wb.indexOf(w) !== -1) n += 1; });
           return n;
         };
+        var used = [];
         var bestPair = function (as, akind, bs, bkind, avoidSame) {
           var A = (akind === 'c' ? (as && as.chals) : (as && as.traits)) || [];
           var B = (bkind === 'c' ? (bs && bs.chals) : (bs && bs.traits)) || [];
@@ -966,7 +967,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
             };
             /* The two blocks above already showed each side's first trait. Never show
                the same line twice on one pair card. */
-            var used = [pickLine(meRel, 't', 0), pickLine(youRel, 't', 0)];
+            used = [pickLine(meRel, 't', 0), pickLine(youRel, 't', 0)];
             var support = bestPair(meRel, 't', youRel, 't', true);
             used.push(support[0], support[1]);
             var clash = bestPair(meRel, 't', youRel, 'c', false);
