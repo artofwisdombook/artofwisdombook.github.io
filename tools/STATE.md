@@ -567,3 +567,26 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Content itself was Main's read plus seven corrections; not touched here.
 - Verified live on v379 after GitHub Pages rebuild (~90s after push): with birth date 20 Jan 1995, the reading renders in all three languages (arz "اللي بيشوف البنية كلها" / en "The One Who Sees the Whole Structure" / ar "الذي يرى البنية كلها"). 20 Jan 1994 shows the pending card and points to 1995 as the finished year. 20 Jan 1999 renders its own m15 reading (en "The One Who Sees the Whole Table", ar "الذي يرى الطاولة كلها"), not 1995's.
 - Cache note: the cloud browser had the old service worker and served the stale complete.json until caches + SW registration were cleared. Always clear the cache before judging a fresh push; John tests on his own phone.
+- Decans 0-11 done x3 languages (12 decans, 0 problems each). d10 = staying in the place where you were wronged; d11 = refusing to drop the price.
+- Decans 0-12 done x3 languages (13 decans, 0 problems each). d12 = not changing the goal after people told him to.
+- Decans 0-13 done x3 languages (14 decans, 0 problems each). d13 = refusing to hand the work to anyone else.
+- Decans 0-14 done x3 languages (15 decans, 0 problems each). d14 = refusing the move for the partner's opportunity.
+- Decans 0-15 done x3 languages (16 decans, 0 problems each). d15 = refusing to step down for someone younger.
+- Decans 0-16 done x3 languages (17 decans, 0 problems each). d16 = refusing to move ageing parents out of their house.
+- Decans 0-17 done x3 languages (18 decans, 0 problems each). d17 = staying on a street/shop after the market emptied.
+- Decans 0-18 done x3 languages (19 decans, 0 problems each). d18 = keeping the children at the same school after the money came in.
+- Decans 0-19 done x3 languages (20 decans, 0 problems each). d19 = refusing to take a family dispute to court.
+- Main changed reporting cadence: one report per 4-6 decans from now on, immediate if something needs a ruling.
+- Decans 0-20 done x3 languages (21 decans, 0 problems each). d20 = paying a debt he guaranteed for a friend who vanished.
+- Decans 0-21 done x3 languages (22 decans, 0 problems each). d21 = refusing to change the doctor after a mistake.
+- Decans 0-22 done x3 languages (23 decans, 0 problems each). d22 = refusing to revise his will after the family changed.
+- Main (00:56): report every 4-6 decans, not every decan. Main (01:04): rotate away from costs that land on someone else; default to costs on him alone; at most two more charged-to-others decans; vary the SHAPE of challenge lines, not only the words.
+- NOTE: my 01:04 batch report named d22 before it was written. d22 was written immediately after and is now real and gated; correction sent.
+- Decans 0-23 done x3 languages (24 decans, 0 problems each). d23 = refusing to change how he speaks; first decan written with him-alone costs and three different challenge shapes.
+- Decans 0-24 done x3 languages (25 decans, 0 problems each). d24 = still apologising for a mistake everyone else forgave.
+- Decans 0-25 done x3 languages (26 decans, 0 problems each). d25 = refusing the promotion that would have meant letting people go.
+- Decans 0-26 done x3 languages (27 decans, 0 problems each). d26 = still trusting the same way after a betrayal.
+
+## 01:47 — app/ask-demo.html published (prototype, standalone)
+- Main: publish the attached prototype exactly as-is at app/ask-demo.html. No complete.json change, no content change, no sw bump (nothing links to it).
+- Checked before publishing: no fetch/XHR/sendBeacon, no external URLs, no keys. Speech uses the browser's own speechSynthesis and SpeechRecognition, so nothing leaves the page.
