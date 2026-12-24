@@ -432,3 +432,10 @@ long literary wording, not about the bridge type.
   Current: 36 decans x 11/11/7/7 in all three languages, zero problems.
 - Sweep done: 0-15 and 20 (17 of 36). Remaining: 16-19, 21-35 (19 decans).
 - Next: decan 16, then 1995 (cycle 11).
+
+## 18:40 — v352/v353: decans 16 and 17 swept
+- decan 16 (v352, 42c7e5e): arz 36->0, ar 32->0, en 36->0. decan 17 (v353, 489ede4): arz 36->0, ar 32->0, en 36->0. qa_pair 0, qa_dups 0, collisions none, shape 11/11/7/7 everywhere.
+- Cards 15+16 and 16+17: formula 0/8, collisions none in all three languages. Live verified at v353.
+- Note: the ar check "no الآخر" gives false positives on this decan because "موقف الآخر" is its own noun; qa_pair's formula regex is the authority.
+- Sweep done: 0-17 and 20 (19 of 36). Remaining: 18, 19, 21-35 (17 decans).
+- Next: decan 18 then 19, then 1995.
