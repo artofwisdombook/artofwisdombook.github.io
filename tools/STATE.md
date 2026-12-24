@@ -394,3 +394,9 @@ long literary wording, not about the bridge type.
 - Pre-v333 state: ar_animals 1 key, arz_animals 1 key, ar_decans 22 keys.
 - NEXT: bisect the 60 keys of /downloads/ar_animals-43b453ee.json to find the entry that loops; then publish ar_decans alone and check the MSA second-pattern card (cycle 12, 1996); then sweep decans 13 and 14.
 - git: push failed once with "file .git/objects/pack/... is not a GIT packfile", succeeded on retry. If it fails twice, re-clone.
+
+## 17:38 — v338 decans alone, MSA clean
+- v338 (c5b91bf): ar_decans 36 keys in on its own, animals still the old 1-key file. Fresh MSA session (20-3-1996) renders the core card. ar_decans CLEARED.
+- Freeze is ar_animals only. Ruled out: fitCard (bounded fs>11, guard 44), fitLine (fs>16), long strings (max 94 chars, median key max 71), structure (same as en_*).
+- Live: v338. Next experiment: test ar_animals with all 60 keys = old single entry -> if it still freezes, it is the app path (ANI present) not the entry; if not, bisect keys (<=6 deploys).
+- Then: guard in index.html, real animals, MSA second-pattern check (cycle 12), sweep 13+14.
