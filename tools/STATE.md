@@ -507,3 +507,8 @@ long literary wording, not about the bridge type.
 - decan 32 (v371, b99abb9): arz 36->0, ar 36->0, en 36->0. images 7/7/8. Two collision rounds (door/silence across paired sides: f1/f4/f9 and cf0/cf2 reworded to keep door and silence on one side only). Card 31+32 formula 0/8 all three. Live verified.
 - Sweep done: 0-32 (33 of 36). Remaining: 33, 34, 35.
 - Next: decan 33, then 34 and 35, then 1994.
+
+## 21:08 — v373: decan 33 swept
+- decan 33 (v372 a711e5f, then v373 96b0340): arz 36->0, ar 36->0, en 36->0. images 6/7/6, collisions none. v373 reworded one arz/ar cf line (الباب -> العتبة) because the 32+33 card paired two door lines; card 32+33 formula 0/8 all three now. Live verified at v373.
+- Sweep done: 0-33 (34 of 36). Remaining: 34 and 35.
+- Next: decans 34 and 35, then 1994. Then Main's 1994 year.
