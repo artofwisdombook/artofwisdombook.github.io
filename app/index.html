@@ -934,6 +934,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
           for (var i = 0; i < A.length; i++) {
             for (var j = 0; j < B.length; j++) {
               if (avoidSame && i === j) continue;
+              if (used && (used.indexOf(A[i]) !== -1 || used.indexOf(B[j]) !== -1)) continue;
               var sc = score(A[i], B[j]);
               if (sc > bs2) { bs2 = sc; bi = i; bj = j; }
             }
@@ -963,8 +964,13 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
               return '<h4 class="sect2">' + esc(title) + '</h4>' +
                 (a ? block(youLabel, a) : '') + (bb ? block(pName, bb) : '');
             };
+            /* The two blocks above already showed each side's first trait. Never show
+               the same line twice on one pair card. */
+            var used = [pickLine(meRel, 't', 0), pickLine(youRel, 't', 0)];
             var support = bestPair(meRel, 't', youRel, 't', true);
+            used.push(support[0], support[1]);
             var clash = bestPair(meRel, 't', youRel, 'c', false);
+            used.push(clash[0], clash[1]);
             var need = bestPair(meRel, 'c', youRel, 'c', true);
             return sec(u.pairSupport, support) + sec(u.pairClash, clash) + sec(u.pairNeed, need);
           })() +
