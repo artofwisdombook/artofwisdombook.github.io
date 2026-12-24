@@ -604,7 +604,7 @@
    },
    "bridge": {
     "m": "You know a thing before the room does. You catch small details nobody else sees. It makes people careful with you. What is not visible is that you carry what you see alone. The risk is that you stay quiet until it happens.",
-    "f": "You know a thing before the room does. You catch small details nobody else sees. It unsettles people. What is not visible is that you carry what you see alone. The risk is that you stay quiet until it happens."
+    "f": "You know a thing before the room does. You catch small details nobody else sees. It unsettles people. What is not visible is that you carry what you see alone. The risk is that you keep quiet until it happens."
    },
    "detail": {
     "image": {
@@ -646,11 +646,11 @@
      },
      {
       "m": "You work on the detail everybody stepped over. So the problem is solved before it shows.",
-      "f": "You work on the detail everybody stepped over."
+      "f": "You stay with the detail everybody else passed over."
      },
      {
       "m": "You hear the tone before the word. You answer the tone.",
-      "f": "You hear the tone before the word."
+      "f": "You hear the tone under the words."
      },
      {
       "m": "You like places where you can tell who is coming in. You sit where you can see the door.",
@@ -684,7 +684,7 @@
      },
      {
       "m": "You open an old subject to understand a new one. Then it grows.",
-      "f": "You open an old subject to understand a new one."
+      "f": "You open an old subject to explain a new one."
      }
     ],
     "boosts": [
@@ -704,7 +704,7 @@
     "life": {
      "work": {
       "m": "You see the loss before the numbers do. Nobody takes your word. Put the warning in writing, with a date on it.",
-      "f": "You see the loss before the numbers. Nobody takes your word. Put the warning in an email with a date."
+      "f": "You see the loss before the numbers. Nobody accepts your word. Put the warning in an email with a date."
      },
      "love": {
       "m": "With people close to you, you feel the unsaid thing. Ask one question about your own side.",
@@ -2901,7 +2901,7 @@
     "life": {
      "work": {
       "m": "بتعلّم الفريق، والفريق بيكبر. والتقييم بيمشي للي عرض النتيجة. اكتب اسمك في التقرير.",
-      "f": "بتعلّم الفريق، والفريق بيكبر. والتقييم بيمشي للي عرض النتيجة. اكتب اسمك في التقرير."
+      "f": "بتعلّم الفريق، والفريق بيكبر بسببك. والتقييم بيمشي للي عرض النتيجة. اكتب اسمك في التقرير."
      },
      "love": {
       "m": "مع اللي قريب منك بتسنده خطوة بخطوة. وبعدها بتحس إنك مش في نفس المكان. قول له انت عايز توصل فين.",
@@ -3099,7 +3099,7 @@
     "life": {
      "work": {
       "m": "You teach the team, and the team grows. The credit goes to whoever showed the result. Put your name on the report.",
-      "f": "You teach the team, and the team grows. The credit goes to whoever showed the result. Put your name on the report."
+      "f": "You teach the team, and it grows. The credit goes to whoever showed the result. Put your name on the report."
      },
      "love": {
       "m": "With people close to you, you carry them step by step. Then you feel you are not in the same place. Tell them where you want to arrive.",
@@ -4023,7 +4023,7 @@
      },
      {
       "m": "بتحتفظ بالحاجة القديمة، والجديد بياخد وقت أطول.",
-      "f": "بتفضلي الحاجة القديمة اللي سلّمت. والجديد بيقلقك."
+      "f": "بتفضلي الحاجة القديمة اللي سلّمت. والجديد بيرعبك."
      },
      {
       "m": "بتعرف مين قال إيه، ومين عمل عكسه.",
@@ -4039,7 +4039,7 @@
      },
      {
       "m": "بتقول الرقم الصح، ولو ده زعّل حد.",
-      "f": "بتفضلي الدقة على المجاملة. وده بيسيب أثر."
+      "f": "بتفضلي الدقة، ولو زعلت حد. وده بيسيب أثر."
      },
      {
       "m": "بتفضل الورق على الكلام الكبير.",
@@ -4061,7 +4061,7 @@
      },
      {
       "m": "بتفضل ماسك وعد حد نسيه، ومش بتقوله إنه فات.",
-      "f": "بتفضلي ماسكة وعد حد نسيه. وبتسميه مبدأ."
+      "f": "بتفضلي ماسكة وعد حد نسيه. وبتسمي ده مبدأ."
      },
      {
       "m": "بتفتكر الغلط أكتر من الصح، وده بيمشّي كلامك.",
@@ -4073,11 +4073,11 @@
      },
      {
       "m": "بتفضل ساكت وانت مستني حد يفتكر.",
-      "f": "بتصلحي الرقم في وقت محدش طلبه منك. والناس بتتكسف."
+      "f": "بتصلحي الرقم في وقت محدش طلبه منك. والناس بتكسف وتسكت."
      },
      {
       "m": "بتقفل الباب قبل ما حد يشرح.",
-      "f": "بتستني حد يفتكر. وهو مش فاكر. ومبتقوليش حاجة."
+      "f": "بتستني حد يفتكر. وهو مش فاكر. ومبتقوليش اللي جواك."
      }
     ],
     "boosts": [
@@ -4213,7 +4213,7 @@
      },
      {
       "m": "You do the counting in private, and say it only when asked.",
-      "f": "You do the counting in private. You give more than you take."
+      "f": "You do the counting in private. You give out more than you get back."
      },
      {
       "m": "You write the thing down before it passes you.",
@@ -4237,7 +4237,7 @@
      },
      {
       "m": "You say the right number, even when it upsets somebody.",
-      "f": "You take accuracy over politeness. It leaves a mark."
+      "f": "You take accuracy, even when it stings. It leaves a mark."
      },
      {
       "m": "You take the paper over the big talk.",
@@ -4259,7 +4259,7 @@
      },
      {
       "m": "You keep holding a promise somebody forgot, and never say it is past.",
-      "f": "You keep holding a promise somebody forgot. You call it a principle."
+      "f": "You keep holding a promise somebody forgot. You give that the name principle."
      },
      {
       "m": "You remember the mistake more than the good, and it drives what you say.",
@@ -4271,11 +4271,11 @@
      },
      {
       "m": "You stay silent, waiting for somebody to remember.",
-      "f": "You correct the number when nobody asked. People are embarrassed."
+      "f": "You correct the number when nobody asked. People are embarrassed and go quiet."
      },
      {
       "m": "You close the door before anybody explains.",
-      "f": "You wait for somebody to remember. They do not. You say nothing."
+      "f": "You wait for somebody to remember. They do not. You say nothing about it."
      }
     ],
     "boosts": [
@@ -5193,7 +5193,7 @@
     "f": "اللي بتحس بالتيار"
    },
    "bridge": {
-    "m": "بتعرف اللي تحت الكلام قبل ما حد يقوله. بتشيله لوحدك وانت ساكت. الخطر إنك تسكت لحد ما يحصل. وبعدها يقولوا كنت عارف.",
+    "m": "بتعرف اللي تحت الكلام قبل ما حد يقوله. بتشيله لوحدك وانت ساكت. الخطر إنك تسكت لحد ما يحصل الشيء. وبعدها يقولوا كنت عارف.",
     "f": "بتعرفي اللي تحت الكلام قبل ما حد يقوله. بتشيله لوحدك. الخطر إنك تستني لحد ما يحصل. وبعدها محدش يسألك شفتي إيه."
    },
    "detail": {
@@ -5215,7 +5215,7 @@
       "f": "توتر المكان بيوصلك من غير سببه."
      },
      {
-      "m": "بتشتغل على التفصيلة اللي حد عدّاها.",
+      "m": "بتشتغل على تفصيلة حد عدّاها.",
       "f": "بتلاقي المشكلة في التفصيلة الصغيرة."
      },
      {
@@ -5227,7 +5227,7 @@
       "f": "بتقرري باللي شفتيه بعينك."
      },
      {
-      "m": "بتفضل سؤال صريح على أسبوع تخمين.",
+      "m": "بتفضل سؤال صريح على أسبوع من التخمين.",
       "f": "بتسألي سؤال واحد، وبتفهمي من الإجابة كتير."
      },
      {
@@ -5273,7 +5273,7 @@
       "f": "بتزعلي من نفسك إنك ما قلتيش."
      },
      {
-      "m": "بتفتح موضوع قديم عشان تفهم الجديد.",
+      "m": "بتفتح موضوع قديم عشان تقرا الجديد.",
       "f": "بتفضلي في مكان مش مرتاح عشان تفهمي إيه اللي فيه."
      }
     ],
@@ -5293,8 +5293,8 @@
     ],
     "life": {
      "work": {
-      "m": "بتشوف الخسارة قبل الأرقام. محدش بياخد بكلامك. اكتب التحذير في إيميل بتاريخ.",
-      "f": "بتشوفي الخسارة قبل ما تبان في الأرقام. محدش بياخد كلامك. اكتبي التحذير في إيميل بتاريخ."
+      "m": "بتشوف الخسارة قبل ما تبان الأرقام. محدش بيصدق كلامك. ابعت التحذير في إيميل بتاريخ.",
+      "f": "بتشوفي الخسارة قبل ما تبان في الأرقام. محدش بياخد كلامك. ابعتي التحذير في إيميل بتاريخ."
      },
      "love": {
       "m": "مع اللي قريب منك بتحس بالتيار قبل الكلام. اسأل عن اللي انت حاسه، مرة واحدة.",
@@ -5376,7 +5376,7 @@
      }
     ],
     "essence": {
-     "m": "بتعرف اللي تحت الكلام. واللي بتحتاجه إن حد يصدقك.",
+     "m": "بتعرف اللي تحت الكلام. واللي بتحتاجه إن حد يثق في كلامك.",
      "f": "بتقراي اللي تحت الكلام. واللي بتحتاجيه إنك تسألي."
     },
     "step": {
@@ -5391,7 +5391,7 @@
     "f": "The One Who Reads Under the Surface"
    },
    "bridge": {
-    "m": "You know what is under the talk before anybody says it. You keep it to yourself. The risk is that you stay quiet until it happens. Then they say you knew.",
+    "m": "You know what is under the talk before anybody says it. You keep it to yourself. The risk is that you say nothing until it happens. Then they say you knew.",
     "f": "You feel what is under the talk before it is said. You carry it alone. The risk is that you wait until it happens. Then nobody asks what you saw."
    },
    "detail": {
@@ -5401,7 +5401,7 @@
     },
     "traits": [
      {
-      "m": "You walk into a place and feel that something is wrong.",
+      "m": "You enter a place and feel something is off.",
       "f": "You walk into a room and know that something is off."
      },
      {
@@ -5413,7 +5413,7 @@
       "f": "The tension reaches you before you know where it comes from."
      },
      {
-      "m": "You work on the detail everybody stepped over.",
+      "m": "You pick up the detail everybody else passed.",
       "f": "You find the problem in the small detail."
      },
      {
@@ -5471,7 +5471,7 @@
       "f": "You are angry at yourself for not saying it."
      },
      {
-      "m": "You open an old subject to understand a new one.",
+      "m": "You go back to an old subject to read a new one.",
       "f": "You stay in a room that feels wrong until you know why."
      }
     ],
@@ -5491,16 +5491,16 @@
     ],
     "life": {
      "work": {
-      "m": "You see the loss before the numbers. Nobody takes your word. Put the warning in an email with a date.",
-      "f": "You see the loss before the numbers do. Nobody takes your word for it. Send the warning in an email, with a date."
+      "m": "You see the loss before the numbers appear. Nobody takes your word for it. Send the warning in a dated email.",
+      "f": "You see the loss before the numbers show it. Nobody takes your word for it. Send the warning in an email, with a date."
      },
      "love": {
-      "m": "With people close to you, you feel what is not said. Ask one question about what is inside you.",
+      "m": "With people close to you, you feel what nobody says. Ask one question about your own state.",
       "f": "With people close to you, you feel the current before the words. Ask about your own side, once."
      },
      "pressure": {
-      "m": "Under pressure you feel everything. Say: I am not comfortable with this.",
-      "f": "Under pressure you feel all of it. Say: I am not comfortable with this."
+      "m": "Under pressure you register every detail. Say: this does not sit well with me.",
+      "f": "Under pressure you take it all in. Say: this does not feel right to me."
      }
     },
     "themes": [
@@ -5574,7 +5574,7 @@
      }
     ],
     "essence": {
-     "m": "You know what is under the talk. What you need is somebody to believe you.",
+     "m": "You know what is under the talk. What you need is somebody who trusts your word.",
      "f": "You read what is under the talk. What you need is to ask."
     },
     "step": {
@@ -5692,7 +5692,7 @@
     ],
     "life": {
      "work": {
-      "m": "بتعلّم الفريق، والفريق بيكبر. وبعدها بيتحسب إنه اتعلم لوحده. سجّل اللي علّمته في ملف باسمك.",
+      "m": "بتعلّم الفريق، والفريق بيكبر معاك. وبعدها بيتحسب إنه اتعلم لوحده. سجّل اللي علّمته في ملف باسمك.",
       "f": "بتعلّمي الفريق، والفريق بيكبر. وبعدها بيتحسب إنه اتعلم لوحده. سجّلي اللي علّمتيه في ملف باسمك."
      },
      "love": {
@@ -5840,14 +5840,14 @@
       "f": "You remember who taught you something and name them in the room."
      },
      {
-      "m": "You find the lesson in an ordinary day. You say it in one sentence.",
+      "m": "You find the lesson in an ordinary day. You put it in one sentence.",
       "f": "You find the lesson inside an ordinary experience and put it in one sentence."
      }
     ],
     "chals": [
      {
       "m": "You teach without being asked. People feel you see them as less than you.",
-      "f": "You teach without being asked. People feel you see them as less than you."
+      "f": "You teach before anybody asks. People feel you see them as less than you."
      },
      {
       "m": "You step in to help before the request. Then they step back embarrassed.",
@@ -5890,12 +5890,12 @@
     ],
     "life": {
      "work": {
-      "m": "You teach the team, and the team grows. The record says they learned it alone. Keep a file in your name.",
-      "f": "You teach the team, and the team grows. The record says they learned it alone. Keep a file of what you taught, in your name."
+      "m": "You teach the team, and the team grows with you. The record says they learned it alone. Keep a file in your name.",
+      "f": "You teach the team, and it grows because of you. The record says they learned it alone. Keep a file of what you taught, in your name."
      },
      "love": {
       "m": "With people close to you, any talk becomes a lesson. They need to be heard. Sit with them once and teach nothing.",
-      "f": "With people close to you, any talk becomes a lesson. They need to be heard. Sit with them once and teach nothing."
+      "f": "With people close to you, any talk becomes a lesson. They need to be heard. Sit with them once and say nothing about the lesson."
      },
      "pressure": {
       "m": "When pressure rises you explain less and do more. People get wrong the parts you know. Say: somebody else knows this one better than I do.",
@@ -6034,7 +6034,7 @@
       "m": "بتعرف اللي مضايق حد قبل ما يقول."
      },
      {
-      "f": "بتسكتي في الوقت اللي فيه ظلم. وبعدها بتندمي.",
+      "f": "بتسكتي في الوقت اللي فيه ظلم. وبعدها بتندمي على كده.",
       "m": "بتفضّل تحل المشكلة بدل ما تتكلم عنها."
      },
      {
@@ -6390,8 +6390,8 @@
     "f": "المعلّمة اللي بتحوّل اللي عدّى لدرس"
    },
    "bridge": {
-    "m": "بتعلّم من غير ما حد يطلب. وبتشرح لحد ما حد يفهم. الوقت اللي بتديه مش محسوب. الخطر إنك تفضل في نفس المكان وانت بتعلّم.",
-    "f": "مش بتعدي تجربة من غير ما تحوليها لحاجة تقدري تسلميها لحد، وده بيخلي اللي حواليك يتعلموا بسرعة. اللي مش باين إن التعليم بياخد من وقتك أكتر مما حد شايف، وإن ناس بتيجي تاخد وتمشي. الخطر إنك تفضلي تشرحي لحد ما تلاقي نفسك واقفة في مكانك."
+    "m": "بتعلّم ولو محدش طلب. وبتشرح لحد ما حد يفهم. الوقت اللي بتديه مش محسوب. الخطر إنك تفضل في نفس المكان وانت بتعلّم.",
+    "f": "مش بتعدي تجربة من غير ما تحوليها لحاجة تقدري تسلميها لحد، وده بيخلي اللي حواليك يتعلموا بسرعة. اللي مش باين إن التعليم بياخد من وقتك أكتر مما حد شايف. الخطر إنك تفضلي تشرحي لحد ما تلاقي نفسك واقفة في مكانك."
    },
    "detail": {
     "image": {
@@ -6490,7 +6490,7 @@
     ],
     "life": {
      "work": {
-      "m": "في الشغل انت اللي بيشرح للفريق، والفريق بيكبر لوحده. سجّل اللي علّمته في ملف باسمك.",
+      "m": "في الشغل انت اللي بيشرح للفريق، والفريق بيكبر لوحده. سجّل اللي علّمته في ملف يحمل اسمك.",
       "f": "في الشغل بتعلّمي الفريق، والفريق بيكبر، وبعدها بيتحسب إنه اتعلم لوحده. سجّلي اللي علّمتيه في ملف يفضل باسمك."
      },
      "love": {
@@ -6588,7 +6588,7 @@
     "f": "The Teacher Who Turns Experience Into a Lesson"
    },
    "bridge": {
-    "m": "You teach without being asked. You explain until somebody understands. The hours you give are not counted. The risk: you stay in the same place while you teach.",
+    "m": "You teach even when nobody asks. You explain until somebody understands. The hours you give are not counted. The risk: you stay in the same place while you teach.",
     "f": "You cannot go through an experience without turning it into something you can hand to somebody else, and that makes the people around you faster than they would have been. What is not visible is that teaching takes more of your time than anybody sees, and that people come to take and then leave. The risk is that you keep explaining until you find yourself standing in the same place."
    },
    "detail": {
@@ -6689,11 +6689,11 @@
     "life": {
      "work": {
       "m": "At work you are the one who explains to the team, and the team grows alone. Keep what you taught in a file in your name.",
-      "f": "At work you teach the team, the team grows, and the record says they learned it alone. Keep a file of what you taught, in your name."
+      "f": "At work you teach the team, the team grows, and the record says they learned it alone. Keep a file of what you taught under your name."
      },
      "love": {
-      "m": "With the person close to you, you turn talk into a lesson, and they want company. Sit with them once and teach nothing.",
-      "f": "In a relationship you turn an argument into a lesson, and the person who loves you wants company, not a class. Sit with them once and teach nothing."
+      "m": "With the person close to you, you turn talk into a lesson, and they want company. Sit with them once and teach nothing at all.",
+      "f": "In a relationship you turn an argument into a lesson, and the person who loves you wants company, not a class. Sit with them once and hold back the lesson."
      },
      "pressure": {
       "m": "Under pressure you explain less and do more, and people get wrong what you know. Say: somebody else knows this one.",
@@ -6890,15 +6890,15 @@
     ],
     "life": {
      "work": {
-      "f": "You understand the client before they speak. The credit goes to whoever talks. Say what you understood in the meeting.",
+      "f": "You understand the client before they speak. The credit goes to whoever speaks up. Say what you understood in the meeting.",
       "m": "At work you are the one who understands the client before he speaks, and that sells. Say in the meeting what you understood, before the decision is taken."
      },
      "love": {
-      "f": "With people close to you, you hear everything. They still do not know what you want. Say one thing you need.",
+      "f": "With people close to you, you hear everything. They still do not know what you want. Say one thing you need from me.",
       "m": "In a relationship you hear everything and say little, and the other person feels he does not know you. Tell one thing about yourself."
      },
      "pressure": {
-      "f": "When the pressure rises you hear everybody, then shut down. Say that you need an hour.",
+      "f": "When the pressure rises you hear everybody, then shut down. Say that you need an hour for yourself.",
       "m": "When the pressure rises you hear everybody and then close down, and people think you are fed up. Say: I am listening, but I need an hour alone."
      }
     },
@@ -7908,7 +7908,7 @@
      },
      "love": {
       "m": "In a relationship you hear everything and say little. Say one sentence about what you need, before anybody asks.",
-      "f": "In a relationship you hear everything and say little. Say one sentence about what you need, before anybody asks."
+      "f": "In a relationship you hear everything and keep it in. Say one sentence about what you need, before anybody asks."
      },
      "pressure": {
       "m": "When the pressure rises you listen to everybody and then shut down. Say: I am listening, I need an hour alone, then I will carry on.",
@@ -8489,7 +8489,7 @@
     ],
     "boosts": [
      {
-      "m": "النهاردة، احكي حاجة عن نفسك قبل ما حد يحكي.",
+      "m": "النهاردة احكي حاجة عن نفسك قبل ما حد يحكي حاجة.",
       "f": "النهاردة، قولي حاجة عن يومك قبل ما حد يحكي."
      },
      {
@@ -8701,11 +8701,11 @@
     ],
     "life": {
      "work": {
-      "m": "At work you feel the person in front of you before they speak, and the credit goes to whoever talks. Say what you understood in the meeting.",
-      "f": "At work you feel the client before they speak, and the credit goes to whoever talks. Say in the meeting what you understood, before the decision is taken."
+      "m": "At work you feel the person in front of you before they speak, and the credit goes to whoever talks. Say what you took from the meeting.",
+      "f": "At work you feel the client before they speak, and the credit goes to whoever talks. Say in the meeting what you understood before they decide."
      },
      "love": {
-      "m": "In a relationship you hear everything and say little. Say one thing about yourself, once.",
+      "m": "In a relationship you hear it all and say little. Say one thing about yourself, once.",
       "f": "In a relationship you hear everything and say little, and the other person feels they do not know you. Tell them something about yourself, once."
      },
      "pressure": {
@@ -9038,7 +9038,7 @@
       "f": "You work through people more than paper, and the work moves slowly and safely."
      },
      {
-      "m": "You hear the tone before the word.",
+      "m": "You catch the tone before the word.",
       "f": "You separate what happened from what was said, and you work on the first."
      },
      {
@@ -9100,7 +9100,7 @@
     ],
     "life": {
      "work": {
-      "m": "At work you understand the person in front of you before they speak, and the credit goes to whoever talks. Say what you understood in the meeting.",
+      "m": "At work you understand the person in front of you before they speak, and the credit goes to whoever talks. Say what you understood before the meeting ends.",
       "f": "At work you understand the team before they speak, and the credit goes to whoever talks. Say in the meeting what you understood, with your name on the note."
      },
      "love": {
@@ -10037,7 +10037,7 @@
       "f": "بتعرفي احتياج الناس قبل ما يطلبوا، وبتعمليه من غير منّة."
      },
      {
-      "m": "بتفضل تشتغل في الهدوء. والزحمة بتاخد منك أكتر مما بتدي.",
+      "m": "بتفضل تشتغل في الهدوء. والزحمة بتاخد منك أكتر مما بتعطيها.",
       "f": "بتفضلي تشتغلي في الهدوء، والزحمة بتاخد منك أكتر مما بتدي."
      },
      {
@@ -10235,7 +10235,7 @@
       "f": "You know what people need before they ask, and you do it without making them owe you."
      },
      {
-      "m": "You like working in the quiet. A crowd takes more than it gives.",
+      "m": "You like working in the quiet. A crowd takes more than it hands back.",
       "f": "You work best in quiet, and a crowded room takes more than it gives."
      },
      {
@@ -11211,7 +11211,7 @@
       "m": "الناس بتيجي عندك قبل ما تسأل حد تاني."
      },
      {
-      "f": "بتدي الحاجة العملية الأول. والكلام بييجي بعدين.",
+      "f": "بتدي الحاجة العملية الأول. والكلام بييجي في الآخر.",
       "m": "بتعمل الحاجة بإيدك بدل ما تتكلم عنها."
      },
      {
@@ -11247,7 +11247,7 @@
       "m": "بتعرف ترتّب المكان قبل ما حد يطلب."
      },
      {
-      "f": "بتستني حد يسأل مين لمّ الشغل. ومحدش بيسأل.",
+      "f": "بتستني حد يسأل مين لمّ الشغل. ومحدش بيسأل عنك.",
       "m": "بتستنى حد يسأل، وبعدها بتقول إنه مفيش حاجة."
      }
     ],
@@ -11301,7 +11301,7 @@
       "m": "في الشغل بتشيل اللي حد سيبه، ومحدش بيحسبه لك. اكتبه في إيميل بالتواريخ."
      },
      "love": {
-      "f": "مع اللي قريب منك بتدي كل حاجة. اطلبي حاجة واحدة بجملة واضحة.",
+      "f": "مع اللي قريب منك بتدي من غير حساب. اطلبي حاجة واحدة بجملة واضحة.",
       "m": "مع اللي قريب منك بتدي كل حاجة، وبتفضل ساكت. اطلب حاجة واحدة بجملة واضحة."
      },
      "pressure": {
@@ -11445,7 +11445,7 @@
       "m": "You put the place in order before anybody asks."
      },
      {
-      "f": "You wait for somebody to ask who held it together. Nobody asks.",
+      "f": "You wait for somebody to ask who held it together. Nobody asks about you.",
       "m": "You wait to be asked, then say there is nothing."
      }
     ],
@@ -11471,7 +11471,7 @@
       "m": "You give everything, then remember that nobody asked."
      },
      {
-      "f": "Your house is where people rest. You are the last to take from it.",
+      "f": "Your house is where people rest. You are the last one to take from it.",
       "m": "You make people comfortable, and you are the last to rest."
      },
      {
@@ -11499,7 +11499,7 @@
       "m": "At work you carry what somebody left, and nobody counts it. Put it in an email with the dates."
      },
      "love": {
-      "f": "With people close to you, you give everything. Ask for one thing in a clear sentence.",
+      "f": "With people close to you, you give without counting. Ask for one thing in a clear sentence.",
       "m": "With people close to you, you give everything and stay quiet. Ask for one thing in a clear sentence."
      },
      "pressure": {
@@ -11994,7 +11994,7 @@
     "f": "الصنايعية اللي بتقيس بشغلها"
    },
    "bridge": {
-    "m": "بتشتغل بإيدك. وبتقيس بمعيار انت حاطه. المعيار ده بياخد من وقتك. ومحدش بيشوف الفرق اللي انت شايفه. الخطر إنك تعيد لحد ما الوقت يخلص.",
+    "m": "بتعمل الشغل بإيدك. وبتقيس بمعيار انت حاطه. المعيار ده بياخد من وقتك. ومحدش بيشوف الفرق اللي انت شايفه. والخطر إنك تفضل تعيد لحد ما الوقت يخلص.",
     "f": "بتعرفي الحاجة الكويسة من اللي قريبة منها. بتشتغلي بإيدك. وبتقيسي بمعيار انتي حطاه. المعيار ده بيتخصم من وقتك كل يوم. ومحدش بيشوف الفرق اللي انتي شايفاه. الخطر إنك تعيدي لحد ما حد تاني ياخدها زي ما هي."
    },
    "detail": {
@@ -12029,7 +12029,7 @@
      },
      {
       "m": "بتشتغل أحسن وانت لوحدك، والزحمة بتلخبطك.",
-      "f": "بتفضلي الشغل الهادي. والزحمة بتاخد منك أكتر مما بتدي."
+      "f": "بتفضلي الشغل الهادي. والزحمة بتاخد منك أكتر من اللي بتاخده منها."
      },
      {
       "m": "في شغلك حاجة محدش بيقلدها، وده اللي بيميزك.",
@@ -12051,11 +12051,11 @@
     "chals": [
      {
       "m": "بتعيد الحاجة مرة زيادة، والوقت مش بيرجع.",
-      "f": "بتعيدي في الحاجة مرة زيادة. والوقت اللي بيروح مش بيرجع."
+      "f": "بتعيدي في الحاجة مرة زيادة. والوقت اللي بيروح مش هيرجع."
      },
      {
       "m": "بتدافع عن معيارك كإنه مبدأ، والناس بتزهق.",
-      "f": "بتسمي المعيار مبدأ. وهو في بعض الأوقات خوف."
+      "f": "المعيار عندك اسمه مبدأ. وهو في بعض الأوقات خوف."
      },
      {
       "m": "بتصلّح بدل ما تقول إنك مش مرتاح.",
@@ -12063,7 +12063,7 @@
      },
      {
       "m": "بتدي الشغل وقت أكتر، ومش بتقوله لحد.",
-      "f": "بتشتغلي أكتر من الوقت المتفق عليه. ومحدش شايفه."
+      "f": "بتشتغلي أكتر من الوقت المتفق عليه. ومحدش شايف الزيادة."
      },
      {
       "m": "بتسكت عن التأخير، وبعدها بتتكسف تشرحه.",
@@ -12081,7 +12081,7 @@
     "boosts": [
      {
       "m": "النهاردة، قول إن الشغل خلّص، ومتضيفش عليه.",
-      "f": "النهاردة، سلّمي حاجة وهي كفاية. ومتاخدهاش تاني."
+      "f": "النهاردة، سلّمي حاجة وهي كفاية. ومترجعيهاش."
      },
      {
       "m": "النهاردة، سيب أداة في مكانها، ومتظبطهاش.",
@@ -12095,15 +12095,15 @@
     "life": {
      "work": {
       "m": "في الشغل بتطلّع الحاجة صح، وحد تاني بياخد الفضل. اعرض الشغل باسمك مرة في الشهر.",
-      "f": "بتطلّعي الحاجة صح. وحد تاني بياخد الفضل لأنه بيتكلم. اعرضي الشغل الخلّص على اللي بيقرر، باسمك، مرة في الشهر."
+      "f": "بتطلّعي الحاجة صح. والفضل بيروح لحد بيتكلم. اعرضي الشغل الخلّص على اللي بيقرر، باسمك، مرة في الشهر."
      },
      "love": {
-      "m": "مع اللي قريب منك بتصلّح بدل ما تقول. قول الجملة مرة واحدة.",
+      "m": "مع اللي قريب منك بتصلّح بدل ما تقول. قولها في جملة واحدة.",
       "f": "مع اللي قريب منك بتصلّحي الحاجة بدل ما تقولي اللي جواك. واللي قريب منك فاكر إن كل حاجة تمام. قولي الجملة مرة واحدة."
      },
      "pressure": {
-      "m": "لما الضغط بيزيد بتاخد الشغل معاك. قول: أنا مشغول لحد يوم كذا.",
-      "f": "لما الضغط بيزيد بتاخدي الشغل معاكي للبيت. وهناك بياخدوا النسخة المتعبة. قولي: أنا مشغولة لحد يوم كذا."
+      "m": "لما الضغط بيزيد بتاخد الشغل معاك. قول: أنا مشغول لحد يوم محدد.",
+      "f": "لما الضغط بيزيد بتاخدي الشغل معاكي للبيت. وهناك بياخدوا النسخة المتعبة. قولي: أنا مشغولة لحد يوم محدد."
      }
     },
     "themes": [
@@ -12192,8 +12192,8 @@
     "f": "The One Who Measures by the Work"
    },
    "bridge": {
-    "m": "You work with your hands. You measure by a standard you set. The standard takes hours off your week. Nobody sees the difference you see. The risk: you redo it until the time is gone.",
-    "f": "You know good work from what sits close to it. You work with your hands. You measure by a standard you set. The standard is taken out of your time every day. Nobody sees the difference you see. The risk is that you redo it until somebody else takes it as it is."
+    "m": "You build it with your own hands. You measure by a standard you set. The standard takes hours off your week. Nobody sees the difference you see. The risk: you redo it until the time is gone.",
+    "f": "You know good work from what sits close to it. You make it with your own hands. You measure by a standard you set. The standard is taken out of your time every day. Nobody sees the difference you see. The risk is that you redo it until somebody else takes it as it is."
    },
    "detail": {
     "image": {
@@ -12249,37 +12249,37 @@
     "chals": [
      {
       "m": "You redo a thing one extra time, and the time does not come back.",
-      "f": "You redo a thing one extra time. The time does not come back."
+      "f": "You redo a thing one extra time. The time spent does not return."
      },
      {
       "m": "You defend your standard as a principle, and people tire of it.",
-      "f": "You call the standard a principle. Some days it is fear."
+      "f": "You give the standard the name principle. Some days it is fear."
      },
      {
       "m": "You fix instead of saying you are not comfortable.",
-      "f": "You fix the work instead of saying what is on your mind."
+      "f": "You repair the work rather than say what bothers you."
      },
      {
       "m": "You give the work more time, and tell nobody.",
-      "f": "You work longer than agreed. Nobody sees it."
+      "f": "You work past the agreed time. Nobody sees the extra."
      },
      {
       "m": "You say nothing about the delay, then find it hard to explain.",
-      "f": "You stay quiet when you can see the work is not ready. Then the delay is counted against you."
+      "f": "You stay quiet when you can see the work is not ready. Then the delay is put on your account."
      },
      {
       "m": "You are afraid to hand it over, so it goes late.",
-      "f": "You are afraid to hand it over before it is complete. So it goes late."
+      "f": "You are afraid to hand it over unfinished. So it arrives late."
      },
      {
       "m": "You compare your work to somebody else's, and the comparing takes your time.",
-      "f": "You compare your work to somebody else's. The comparison takes more than it teaches."
+      "f": "You hold your work against another's. The comparison takes more than it teaches."
      }
     ],
     "boosts": [
      {
       "m": "Today, say the work is done, and add nothing to it.",
-      "f": "Today, hand something over while it is enough. Do not take it back."
+      "f": "Today, hand something over while it is enough. Do not withdraw it."
      },
      {
       "m": "Today, leave one tool where it is, and do not straighten it.",
@@ -12293,15 +12293,15 @@
     "life": {
      "work": {
       "m": "At work you make it come out right, and somebody else takes the credit. Show the work in your name once a month.",
-      "f": "You make the thing come out right. Somebody else takes the credit because they talk. Show the finished work to whoever decides, in your name, once a month."
+      "f": "You are the one who makes it right. Somebody else takes the credit for talking. Show the finished work in your name once a month."
      },
      "love": {
-      "m": "With the person close to you, you fix instead of saying it. Say the sentence once.",
-      "f": "With people close to you, you fix the thing instead of saying what is inside you. They think everything is fine. Say the sentence once."
+      "m": "With the person close to you, you fix instead of saying it. Say it in one sentence.",
+      "f": "With people close to you, you repair instead of speaking. They think everything is fine. Say it once, plainly."
      },
      "pressure": {
       "m": "Under pressure the work follows you home. Say: I am not free until this date.",
-      "f": "When pressure rises the work comes home with you. The tired version of you is the one they get. Say: I am busy until this date."
+      "f": "When pressure rises you bring the work home. The tired version of you is the one they get. Say: I am busy until a set day."
      }
     },
     "themes": [
