@@ -384,3 +384,13 @@ long literary wording, not about the bridge type.
 
 - All three languages, formula 0/36 in each of the six. qa_pair 0 hard problems, qa_dups 0, live rel.json verified.
 - Done: 0-10 and 20 (12 of 36). Remaining: 11-19, 21-35 (24 decans). Next: 11 and 12.
+
+## 17:36 — v334 date essence, builder-3 tables, MSA freeze (open)
+- v334 (1187336): dates.json arz essence 25-4-1964 -> "بتبني بالراحة وبتفضل اللي بيكبر مع الوقت" in m and f. Verified off served bytes (2 new, 0 old).
+- v333 (d5dc1fd): builder-3 ar_animals 60, arz_animals 60, ar_decans 36 published.
+- DEFECT: with builder-3 ar_animals live, a fresh MSA load (20-3-1996) hangs on "جارٍ القراءة…" and the tab JS thread locks (loop, not slow net). English fresh load fine; MSA fine when another language loaded first in the session.
+- Isolation: v335 (all three rolled back) MSA ok. v336 (animals new, decans old) MSA hangs. v337 (all three rolled back) MSA ok = LIVE NOW (88de23c).
+- So ar_animals.json (builder 3) is the trigger; entry not yet identified. arz_animals and ar_decans not yet cleared.
+- Pre-v333 state: ar_animals 1 key, arz_animals 1 key, ar_decans 22 keys.
+- NEXT: bisect the 60 keys of /downloads/ar_animals-43b453ee.json to find the entry that loops; then publish ar_decans alone and check the MSA second-pattern card (cycle 12, 1996); then sweep decans 13 and 14.
+- git: push failed once with "file .git/objects/pack/... is not a GIT packfile", succeeded on retry. If it fails twice, re-clone.
