@@ -439,3 +439,10 @@ long literary wording, not about the bridge type.
 - Note: the ar check "no الآخر" gives false positives on this decan because "موقف الآخر" is its own noun; qa_pair's formula regex is the authority.
 - Sweep done: 0-17 and 20 (19 of 36). Remaining: 18, 19, 21-35 (17 decans).
 - Next: decan 18 then 19, then 1995.
+
+## 18:49 — v354-v356: decans 18 and 19 swept, 0-20 block complete
+- decan 18 (v354 arz+ar 2b9b939, v355 en 68926a0): arz 36->0, ar 26->0, en 36->0; images raised from 2 to 4. decan 19 (v356, 9e5b1a3): arz 36->0, ar 32->0, en 36->0.
+- qa_pair 0, qa_dups 0, collisions none, shape 11/11/7/7 everywhere. Cards 17+18 and 18+19: formula 0/8, no collisions, all three languages. Live verified at v356.
+- Sweep done: 0-20 (21 of 36). Remaining: 21-35 (15 decans, 8 pairs).
+- Lesson: when a decan has fewer than 3 distinct images, add image words from the IMAGES list in qa_pair.py (باب,حكاية,ورق,سكوت,كلام,أوضة,دايرة,دفتر,صوت,بيت,شغل,فلوس,وقت / door,story,paper,silence,words,room,circle,book,voice,home,work,time) rather than leaving it thin.
+- Next: decans 21 and 22, then 1995 (cycle 11) as my own year.
