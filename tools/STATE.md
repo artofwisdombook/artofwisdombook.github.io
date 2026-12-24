@@ -348,3 +348,12 @@ long literary wording, not about the bridge type.
 - MSA line Main flagged ("قبل أن يقرأ كلمة") reads "قبل أن تقرأ كلمة" in the served file at v322; it was a misread of the small screenshot, no edit made.
 - Finding to carry into the sweep: the picker assigns sections by vocabulary overlap, so an m trait line can land in support with one partner and clash with another, and a cf chal line in clash or need. A line therefore cannot be written for one section only. Trait closings are written to leave the other person better off (safe in support, mild in clash); chal closings stay costs.
 - Answer for Main on the "what it needs" heading: cm/cf are costs, not needs. 504 lines per language, 0 phrased as a need in arz and ar, 2 in en.
+
+## v323/v324: decans 8 and 20 finished to Main's rule (2026-12-24)
+
+- Third section heading renamed, live at v324: en "What wears you both down", ar "ما يُتعبكما معًا", arz "اللي بيتعبكم مع بعض". It is a statement about the two of them, not a question, and promises no advice. The cm/cf sets stay costs.
+- Picker unchanged by Main's decision: support = traits x traits, clash = traits x chals, need = chals x chals. Sweep rule confirmed: trait closings leave the other person better off, chal closings stay costs.
+- All three languages now carry that rule for decans 8 and 20 (Egyptian, MSA and English trait sets re-toned). Card 8+20: formula 0/8 and no section collisions in each language; qa_pair 0 hard problems; qa_dups 0.
+- Doublings removed where the rewrite had introduced them (ar 20 cf[6], cf[2]; arz 20 cf[6], cf[2]; en 20 cm[6], cf[6]).
+- Lesson: every text edit moves the picker, because it scores by word overlap. Judge a change by re-running card_report, not by reading the line alone, and expect one or two rounds before the picked pair settles.
+- Next: decans 0 and 1 in all three languages, same rule, then onward. MSA agreement pass over the 135 f/cf lines with no feminine marker is a separate sweep item, to be read line by line.
