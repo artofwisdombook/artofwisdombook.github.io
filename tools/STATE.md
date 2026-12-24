@@ -302,8 +302,13 @@ long literary wording, not about the bridge type.
 - Result at v313: qa_dups whole repo = 0 problems. qa_dates = 0. qa_merge arz 14 = 0. ar_m14 register unchanged: mean 7.5, 0 over 20, longest 14.
 - Lesson: qa_dups matches sentences with punctuation stripped, so a search for a reported line must normalise punctuation before it will find the source.
 
-## Language switch (next job, in progress)
+## Language switch (DONE at v314 / 75b4eed)
 - Main approved the behaviour 2026-12-24 13:02: keep the reader in place, re-render the reading in the new language from the same date / gender / name, no reload, no re-entering the date; if a translation is genuinely missing show the honest fallback, never the old language.
 - Where the code lives: app/index.html, all in one file. `applyLang(lang)` (around line 409) sets state.lang, repaints the chrome, and already has a tail branch: `if (!el('sRead').hidden) { state.C = CONTENT_CACHE[cacheKey(lang, state.cyc)] || null; if (state.C) render(); else loadReading().then(render); }`. Language buttons call applyLang(code) (line ~397).
 - So the intended behaviour is already written, and a live test at v301 still showed an English reading after switching to Egyptian. The bug is in that branch or in what render() reads. Candidates to check next: whether render() uses state.C at all or a reading snapshot taken at startReading (state.C set at line 577 and 450), and whether `state.cyc` resolves to a cycle whose pair file exists for that language.
 - Test recipe that shows the bug: open app, English, name + 20 March 1996 + male, press read, click "Arabic (Egyptian)", read the page 3 s later. Expected: the reading text turns Egyptian in place.
+
+- What was actually wrong: the switch path existed but kept the old reading painted while the new language loaded, and left it there if the load did not produce content. At v301 that is exactly what I saw: English reading under Arabic chrome.
+- Patch in app/index.html, applyLang(): on a switch while the reading is on screen, delete the target cache key, null state.C, paint the loading card at once, then loadReading() and render(); if the corpus has nothing for that combination, renderPending() (the honest pending card) instead of the old language.
+- Verified live at v314, same date 20 January 1996, male, name John, no re-entry of anything: Egyptian -> English, English -> MSA, MSA -> Egyptian, and earlier MSA -> Egyptian, English -> MSA, Egyptian -> English. The reading text and the decan title both change in place.
+- Note for next time: the cloud browser page can be controlled by an older service worker, so check the served index.html for the patch marker before testing behaviour.
