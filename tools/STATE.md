@@ -270,11 +270,11 @@ long literary wording, not about the bridge type.
   Legacy names are NOT uniformly shared between genders: decan 12 was already gendered
   ("The Quiet Steady Gatherer" / "The Quiet Steady Keeper").
 
-## 2000 MSA progress (updated v298 / bc385ef)
-- Decans 0-15 committed and live. v287 d0, v288 d1, v289 d2, v292 d3, v293 d4-5, v294 d6-7, v295 d8-9, v296 d10-11, v297 d12-13, v298 d14-15.
-- Register decans 0-15: mean 7.5 words/sentence, 0 over 20, longest 14. Individual decans run 7.2-7.6; when a pair lands at 7.3 or below, lengthen 3-4 short lines with a beat to bring the year mean back to 7.5.
+## 2000 MSA progress (updated v299 / 282ddfb)
+- Decans 0-17 committed and live. v287 d0, v288 d1, v289 d2, v292 d3, v293 d4-5, v294 d6-7, v295 d8-9, v296 d10-11, v297 d12-13, v298 d14-15, v299 d16-17.
+- Register decans 0-17: mean 7.5 words/sentence, 0 over 20, longest 14. Individual decans run 7.2-7.6; when a pair lands at 7.3 or below, lengthen 3-4 short lines with a beat to bring the year mean back to 7.5.
 - Gates at v295: qa_dups ar_m16 = 0 problems in decans 8-9 (87 remaining are the date-pair defects in DEFECTS.md, not decan problems). qa_rep ar 16 = 0 shared-line problems, 0 overlap warnings.
 - Decan 9 bridge female side needed rewording: "والبداية تريحك أكثر من الوصول" and "وهذا يجعل الناس يمشون وراءك" were identical to the male bridge. Fixed by rewording the female side.
 - qa_dups at v296: 4 remaining "same line in both genders" problems, all in decans not yet rewritten (17, 18, 19, 34); they clear when those decans are done. 87 date-pair defects unchanged.
 - Cross-year repeats (qa_rep INFO, year 16 vs 14) are NOT auto-fixed: decan 14 first came out with 3 male lines lifted straight from the 1998 decan and decan 15 with 1; all reworded before the push. Always read the INFO block for the decans just written.
-- Next: decans 16-17.
+- Next: decans 18-19. Remaining "same line in both genders" problems are now only decans 18 and 19.
