@@ -301,3 +301,9 @@ long literary wording, not about the bridge type.
 - ar_m14 (1998 MSA): 13 same-gender lines fixed by reworking the female side.
 - Result at v313: qa_dups whole repo = 0 problems. qa_dates = 0. qa_merge arz 14 = 0. ar_m14 register unchanged: mean 7.5, 0 over 20, longest 14.
 - Lesson: qa_dups matches sentences with punctuation stripped, so a search for a reported line must normalise punctuation before it will find the source.
+
+## Language switch (next job, in progress)
+- Main approved the behaviour 2026-12-24 13:02: keep the reader in place, re-render the reading in the new language from the same date / gender / name, no reload, no re-entering the date; if a translation is genuinely missing show the honest fallback, never the old language.
+- Where the code lives: app/index.html, all in one file. `applyLang(lang)` (around line 409) sets state.lang, repaints the chrome, and already has a tail branch: `if (!el('sRead').hidden) { state.C = CONTENT_CACHE[cacheKey(lang, state.cyc)] || null; if (state.C) render(); else loadReading().then(render); }`. Language buttons call applyLang(code) (line ~397).
+- So the intended behaviour is already written, and a live test at v301 still showed an English reading after switching to Egyptian. The bug is in that branch or in what render() reads. Candidates to check next: whether render() uses state.C at all or a reading snapshot taken at startReading (state.C set at line 577 and 450), and whether `state.cyc` resolves to a cycle whose pair file exists for that language.
+- Test recipe that shows the bug: open app, English, name + 20 March 1996 + male, press read, click "Arabic (Egyptian)", read the page 3 s later. Expected: the reading text turns Egyptian in place.
