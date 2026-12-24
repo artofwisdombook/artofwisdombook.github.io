@@ -525,3 +525,9 @@ long literary wording, not about the bridge type.
 - Gate fix: qa_pair._img_re now includes Arabic combining marks (\u064B-\u065F, \u0670) — "تُعمل" was reading as the image word "عمل".
 - KNOWN REMAINING: 42 section-sides still share an image between the two sides, all in the need section (cm vs cf), concentrated in decans 0-12 plus decan 20 — written before the collision rule was enforced. Next cleanup pass after 1994.
 - Next: 1994 (cycle 11) as my own year, per Main's split. Sweep is done.
+
+## 21:35 — v377: 42 image collisions cleared (decans 0-12, 20)
+- Fixed by hand, one side of each section reworded, decan by decan: d0 47 edits, d3-6 73, d7-9 68+1, d10-12+20 57. Total ~246 line edits across the three languages.
+- qa_pair full table: 108 of 108 decan-language rows "collisions none"; 0 hard problems; qa_dups 0; qa_dupword 0; formula 0 template lines everywhere.
+- Deployed as v377 (5e95c7a).
+- NOT DONE YET: Main asked for a screenshot of one pair card per language from the collision set. The app's partner card is behind the "Next" flow; needs a date that maps to a chosen decan (window.decanIndex is exposed) plus a partner date. Next run.
