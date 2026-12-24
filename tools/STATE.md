@@ -270,9 +270,10 @@ long literary wording, not about the bridge type.
   Legacy names are NOT uniformly shared between genders: decan 12 was already gendered
   ("The Quiet Steady Gatherer" / "The Quiet Steady Keeper").
 
-## 2000 MSA progress (updated v295 / f89d202)
-- Decans 0-9 committed and live. v287 d0, v288 d1, v289 d2, v292 d3, v293 d4-5, v294 d6-7, v295 d8-9.
-- Register decans 0-9: mean 7.5 words/sentence, 0 over 20, longest 14.
+## 2000 MSA progress (updated v296 / a47e964)
+- Decans 0-11 committed and live. v287 d0, v288 d1, v289 d2, v292 d3, v293 d4-5, v294 d6-7, v295 d8-9, v296 d10-11.
+- Register decans 0-11: mean 7.5 words/sentence, 0 over 20, longest 14 (d10-11 alone: mean 7.4, max 11).
 - Gates at v295: qa_dups ar_m16 = 0 problems in decans 8-9 (87 remaining are the date-pair defects in DEFECTS.md, not decan problems). qa_rep ar 16 = 0 shared-line problems, 0 overlap warnings.
 - Decan 9 bridge female side needed rewording: "والبداية تريحك أكثر من الوصول" and "وهذا يجعل الناس يمشون وراءك" were identical to the male bridge. Fixed by rewording the female side.
-- Next: decans 10-11.
+- qa_dups at v296: 4 remaining "same line in both genders" problems, all in decans not yet rewritten (17, 18, 19, 34); they clear when those decans are done. 87 date-pair defects unchanged.
+- Next: decans 12-13.
