@@ -531,3 +531,11 @@ long literary wording, not about the bridge type.
 - qa_pair full table: 108 of 108 decan-language rows "collisions none"; 0 hard problems; qa_dups 0; qa_dupword 0; formula 0 template lines everywhere.
 - Deployed as v377 (5e95c7a).
 - NOT DONE YET: Main asked for a screenshot of one pair card per language from the collision set. The app's partner card is behind the "Next" flow; needs a date that maps to a chosen decan (window.decanIndex is exposed) plus a partner date. Next run.
+
+## 21:53 — pair-card screenshots sent; harakat-stripped duplicate check added
+- Screenshots of the pair card in English, MSA and Egyptian from decan 3 + decan 8 (both in the cleaned set), attached to the report to Main.
+- How to reach the pair card: start a reading, Next x5, "Show me", Next x2 -> "You and someone else". Fields pName/pDay/pMonth/pYear/pRel, then the "See the two of you" button (Egyptian: "وريني الاتنين").
+- Decan dates found by brute force on window.decanIndex: decan 3 = 20 January, decan 8 = 11 March.
+- DEFECT FOUND (index.html, not content): switching language while a pair card is on screen leaves the partner block (heading, essence, "how she would describe herself") in the old language. A fresh render in the new language is clean. Asked Main whether to fix before 1994.
+- qa_pair now keys duplicates on bare() (harakat stripped). Full table passes.
+- Next: 1994, unless Main wants the language-switch fix first.
