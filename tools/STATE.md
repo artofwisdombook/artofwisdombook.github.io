@@ -502,3 +502,8 @@ long literary wording, not about the bridge type.
 - decan 31 (v370, 548d530): arz 36->0, ar 36->0, en 36->0. images 9/9/8. One collision round (وقت in arz/ar support, f2 reworded to ساعة/فرصة). Card 30+31 formula 0/8 all three. Live verified.
 - Sweep done: 0-31 (32 of 36). Remaining: 32-35 (4 decans).
 - Next: decans 32 and 33, then 34 and 35, then 1994.
+
+## 21:05 — v371: decan 32 swept
+- decan 32 (v371, b99abb9): arz 36->0, ar 36->0, en 36->0. images 7/7/8. Two collision rounds (door/silence across paired sides: f1/f4/f9 and cf0/cf2 reworded to keep door and silence on one side only). Card 31+32 formula 0/8 all three. Live verified.
+- Sweep done: 0-32 (33 of 36). Remaining: 33, 34, 35.
+- Next: decan 33, then 34 and 35, then 1994.
