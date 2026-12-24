@@ -517,3 +517,11 @@ long literary wording, not about the bridge type.
 - decan 34 (v374, 0d9f864): arz 36->0, ar 36->0, en 36->0. images 10/10/8, collisions none, dups 0, dupword 0, shape clean. Fix round: f9 dropped شغل/عمل/work (support collision), arz cm5 lost the template phrase, ar cf1 lost a doubled من. Card 33+34 formula 0/8 all three. Live verified.
 - Sweep done: 0-34 (35 of 36). Remaining: 35 only.
 - Next: decan 35, then 1994 (Main's split: my own year is 1994).
+
+## 21:26 — v375/v376: decan 35 swept; PAIR-TABLE SWEEP COMPLETE (0-35)
+- decan 35 (v375, c45eae3): arz 36->0, ar 36->0, en 36->0. images 8/8/6, collisions none, dups 0, dupword 0, shape clean. Card 34+35 formula 0/8 all three, no collisions. Live verified at v375 (36 decans present in each language).
+- v376 (2dbef71): full-table audit found the last six template lines, in the earliest decans (arz 0 m6/f6, arz 1 m4/f4, en 5 f0, en 6 f6). Rewritten. The table is now 1296 lines per language with 0 template lines in all three. Live verified.
+- qa_pair: 0 hard problems, qa_dups 0, qa_dupword 0.
+- Gate fix: qa_pair._img_re now includes Arabic combining marks (\u064B-\u065F, \u0670) — "تُعمل" was reading as the image word "عمل".
+- KNOWN REMAINING: 42 section-sides still share an image between the two sides, all in the need section (cm vs cf), concentrated in decans 0-12 plus decan 20 — written before the collision rule was enforced. Next cleanup pass after 1994.
+- Next: 1994 (cycle 11) as my own year, per Main's split. Sweep is done.
