@@ -455,7 +455,11 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       delete CONTENT_CACHE[cacheKey(lang, state.cyc)];
       state.C = null;
       renderLoading();
-      loadReading().then(function () {
+      /* The partner's year file was fetched in the old language too, so it is fetched
+         again here. Without this the partner's heading, essence and framing note stay
+         in the language the card was built in while the rest of the card moves, which
+         reads as a half-translated card. */
+      Promise.all([loadReading(), loadPartner()]).then(function () {
         if (state.C) render(); else renderPending();
       });
     }
@@ -1438,16 +1442,23 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       name: nm, rel: rel, gender: pg, y: y, m: m, d: d, dec: pd, cyc: pc };
     state.PC = null;
     loadDates();
-    fetch(pairFile(state.lang, pc), { cache: 'no-cache' })
+    loadPartner().then(render);
+    render();
+  }
+
+  /* The partner's year file, fetched in the language on screen right now. */
+  function loadPartner() {
+    var pr = state.partner;
+    if (!pr) { state.PC = null; return Promise.resolve(); }
+    var pc = pr.cyc;
+    return fetch(pairFile(state.lang, pc), { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
       .then(function (pair) {
         var merge = {};
         Object.keys(pair || {}).forEach(function (dd) { merge[dd + '-' + pc] = pair[dd]; });
         state.PC = { merge: merge };
-        render();
       });
-    render();
   }
 
   function chooseOffer(yes) {
