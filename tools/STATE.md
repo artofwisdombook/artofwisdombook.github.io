@@ -468,3 +468,11 @@ long literary wording, not about the bridge type.
 ## 19:21 — v363: decan 26 swept
 - decan 26 (v363, 7a775c1): arz 36->0, ar 34->0, en 36->0. qa_pair 0, qa_dups 0, collisions none, shape clean, live verified. Card 25+26 formula 0/8.
 - Sweep done: 0-26 (27 of 36). Remaining: 27-35 (9 decans).
+
+## 19:29 — v364 decan 27 shipped; v365: 1999 (cycle 15) published
+- decan 27 (v364, d2be83c): arz 36->0, ar 30->0, en 36->0; card 26+27 formula 0/8 all three; live verified. Sweep done: 0-27 (28 of 36). Remaining: 28-35.
+- 1999 (v365, 920ee6f): en_m15/arz_m15/ar_m15 published from Main's files, complete.json = [12,13,14,15,16] in en/ar/arz, sw v364->v365.
+- qa_en 15: 1 error flag ("sister" on a male line, decan 6, /detail/traits[4]/m) — same possessive pattern that already flags in published en_m13; read as rule noise, reported to Main. qa_rep en 15: 0 problems.
+- Live verify (fresh session, cache-busted): 1999 renders in all three languages; 1997 and 1998 unaffected; 1995 shows the pending card. First load after the push still showed pending for 1999 until the v364 service-worker cache was cleared — browser cache, not a site defect. Always clear caches before judging a just-pushed year.
+- Main: my own year becomes 1994 after the sweep; builder 3 takes 1995 now.
+- Next: finish the sweep at decans 28 and 29.
