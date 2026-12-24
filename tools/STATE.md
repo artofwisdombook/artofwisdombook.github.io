@@ -424,3 +424,11 @@ long literary wording, not about the bridge type.
 - Card 13+14: formula 0/8 and no collisions in all three languages.
 - Sweep done: 0-14 and 20 (16 of 36). Remaining: 15-19, 21-35 (20 decans).
 - Next: decan 15 (then 16), then 1995 (cycle 11) in all three languages as the first year of my own.
+
+## 18:31 — v348-v351: decan 15 swept in all three languages
+- arz 15 36->0 (v348, 4d4a574), ar 15 28->0 (v349, 04b8b5d), en 15 36->0 (v350/v351). Collisions none, qa_pair 0, qa_dups 0. Live verified at v351 (50b79c9).
+- CAUGHT: my first English write dropped the arithmetic line in both trait sets (10 instead of 11). Gates did not catch it; restored, and added a shape check to run every batch:
+  python3 -c "import json;d=json.load(open('app/content/rel.json'));print([(l,k,{x:len(v[x]) for x in ('m','f','cm','cf')}) for l in d for k,v in d[l].items() if {x:len(v[x]) for x in ('m','f','cm','cf')}!={'m':11,'f':11,'cm':7,'cf':7}])"
+  Current: 36 decans x 11/11/7/7 in all three languages, zero problems.
+- Sweep done: 0-15 and 20 (17 of 36). Remaining: 16-19, 21-35 (19 decans).
+- Next: decan 16, then 1995 (cycle 11).
