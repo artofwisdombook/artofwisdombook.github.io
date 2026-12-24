@@ -476,3 +476,11 @@ long literary wording, not about the bridge type.
 - Live verify (fresh session, cache-busted): 1999 renders in all three languages; 1997 and 1998 unaffected; 1995 shows the pending card. First load after the push still showed pending for 1999 until the v364 service-worker cache was cleared — browser cache, not a site defect. Always clear caches before judging a just-pushed year.
 - Main: my own year becomes 1994 after the sweep; builder 3 takes 1995 now.
 - Next: finish the sweep at decans 28 and 29.
+
+## 19:33 — v366: decan 28 swept in all three languages
+- decan 28 (v366, afaecf5): arz 36->0, ar 36->0, en 36->0. images 10/10/9. One round of fixes: support collision on كلام in arz/ar (f1 and f6 reworded), now collisions none in all three.
+- qa_pair 0 hard, qa_dups 0, shape clean. Card 27+28 formula 0/8 all three. Card 28+29 formula 4/8 until 29 is swept.
+- Live verified at v366 (rel.json, cache-busted): 11/11/7/7 in arz, ar, en with the new first line.
+- Sweep done: 0-28 (29 of 36). Remaining: 29-35.
+- Note: tools/STATE.md is tracked in the repo, so an uncommitted append blocks `git pull --rebase`. Commit it before pulling.
+- Next: decan 29, then 30 and 31. Also pending from Main: narrow the qa_en feminine-word rule to verb forms and direct address only (not possessed nouns), so it stops firing on en_m13 and en_m15.
