@@ -459,3 +459,8 @@ long literary wording, not about the bridge type.
 - qa_pair 0, qa_dups 0, collisions none, shape 11/11/7/7 everywhere, live verified at v361. Cards 22+23 and 23+24 formula 0/8.
 - Sweep done: 0-24 (25 of 36). Remaining: 25-35 (11 decans).
 - Next: decans 25 and 26, then 1995 (cycle 11).
+
+## 19:08 — v362: decan 25 swept in all three languages
+- decan 25 (v362, c4c3ca3): arz 36->0, ar 32->0, en 36->0. qa_pair 0, qa_dups 0, collisions none, shape clean, live verified. Card 24+25 formula 0/8.
+- Sweep done: 0-25 (26 of 36). Remaining: 26-35 (10 decans).
+- Next: decan 26, then 1995 (cycle 11).
