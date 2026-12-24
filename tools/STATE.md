@@ -590,3 +590,26 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 ## 01:47 — app/ask-demo.html published (prototype, standalone)
 - Main: publish the attached prototype exactly as-is at app/ask-demo.html. No complete.json change, no content change, no sw bump (nothing links to it).
 - Checked before publishing: no fetch/XHR/sendBeacon, no external URLs, no keys. Speech uses the browser's own speechSynthesis and SpeechRecognition, so nothing leaves the page.
+
+## 01:54 — 1994 (m10) written: 36 decans x 3 languages, awaiting Main's read
+- d27-d35 written after the 23-26 batch; all three languages gate-clean at 36 decans (qa_partial 0 problems each).
+- Length gate on the merged files: en 1729 sentences, 0 over 20 words (mean 11.0); ar 1725 (mean 8.0); arz 1725 (mean 7.9). qa_dups 0, qa_dupword 0 on en_m10.
+- Main (01:50) approved re-pitching d30 so the cost lands on the town (young leaving, trade not coming back, son who will not take the workshop) instead of on his career. d30 rewritten in all three and re-gated; part_*.json and app/content/*_m10.json updated.
+- d31 = would not leave the flat with the stairs; d32 = would not move into the in-laws' house; d33 = would not sell his father's land; d34 = would not take his brother's family in; d35 = stayed long enough to teach the one who came after (year closer, matches d35 in m12/m13/m14/m16).
+- Charged-to-others allowance used twice, both with a stated reason: d32 (the kids grow up in one room - the rent is the decision's cost and they live in it) and d34 (the brother's family - the decan is about who lives under the roof, so the cost can only fall on those left outside). Every other decan from 23 on lands on him alone.
+- complete.json: 10 added under en/ar/arz. app/content/{arz,ar,en}_m10.json in place.
+- NOT PUSHED: Main reads the Egyptian in full before a year goes out. sw not bumped yet; next version is v380.
+- Also pending for the v380 deploy: delete app/ask-demo.html (Main, 01:53: John parked the prototype; quoting vs composing).
+
+## 01:57 — Main's read-back on 1994: line fixes + two template problems, all applied
+- Four line fixes: the triple-lam typo "لللي" -> "للي" at d1/chals[2] and d21/traits[5] (m and f), in arz. Added a permanent TYPO_WORDS list to rules.py so the gate now catches it (checked: the old line errors, the fixed line is clean).
+- d29 arz bridge: the money sentence read as if he moved it; now "رفضت، وسيبت فلوسك مكانها."
+- d23 arz bridge: "بره أوض محدش دخلك فيها" -> "بره أوض محدش فتحهالك."
+- d0: the load-carrying image from 1997 removed in all three languages ("بتشيل الحمل قبل ما حد يشوف الشغل" / "تحمل الحمل" / "You take the load"), replaced with a decision-shows-nowhere clause.
+- Bridge closers: the "الخطر إنك" formula now closes 8 of 36 (d2, 5, 10, 16, 20, 26, 28, 29). The other 28 close with a flat consequence, a question he answers himself (no question mark, the gate bans it), an image, or a short stop. Same in ar and en (8 each).
+- Essences: the "X، والـY عندك Z، والناس ..." skeleton is down from 24 decans to 4 (d4, 12, 18, 26). No two-word tail repeats more than twice anywhere in arz or ar; seven essences are now a single clause with no comma.
+- All three languages gate-clean at 36 decans, qa_dups 0, qa_dupword 0. Length: en 1729 sentences 0 over 20 (mean 11.0), ar 1725 (8.0), arz 1725 (7.9).
+- Still NOT pushed: waiting for Main's read of the changed decans, then v380 (which also deletes app/ask-demo.html).
+- Second read-back (01:58): d29 essence M was gender-broken ("فضلت فلوسه") -> "سيبت فلوسك مكانها"; d18 essence F typo "بتسيبيعهم" -> "بتسيبيهم"; d24 essence F "بيجاملك" -> "بيجاملكي"; d35 bridge F "بإيده" -> "بإيدها". Nine third-person essences (d21,25,27,28,29,31,33,34,35) converted to second person in all three languages, images and short shapes kept.
+- Also caught one Main did not list: d6 essence was third person ("الناس شايفاه راجل واقف لوحده") -> "الناس شايفاك راجل واقف لوحده". Shipped years write essences in second person throughout.
+- All three gate-clean again; qa_dups 0, qa_dupword 0; lengths unchanged (en 1729/11.0, ar 1725/8.0, arz 1725/7.9).
