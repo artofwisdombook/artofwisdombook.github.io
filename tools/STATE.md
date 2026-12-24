@@ -295,3 +295,9 @@ long literary wording, not about the bridge type.
 - Fixed 87 of 87 by rewording one side of each pair (both arz and en). Main's three hand-confirmed lines included.
 - Result at v312: 0 shared prose sentences between any two date readings. qa_dups on dates: clean. qa_dates: 0 problems.
 - qa_dups overall now 29 problems, all inside the 1998 Egyptian corpus (arz_m14): cross-decan repeats and two same-gender lines. That is DEFECTS item 2, and it is what is left.
+
+## Corpus repeats (v313 / 0dc6bbe) - DEFECTS item 2 is DONE
+- arz_m14 (1998 Egyptian): 16 problems fixed. For each pair I reworded the weaker line, keeping that decan's own meaning: 0 vs 21 (pressure line -> decan 0 now closes on her work), 3 vs 4 (decan 4's silence read as refusal), 3 vs 8 (decan 8's three lines now about the current, not the door), 4 vs 8 (decan 8's boost now about the current), 5 vs 18 (decan 5, the witness, now credits what she saw), 10 vs 15 (decan 15 now knows its limit before someone says it), 10 vs 13 (decan 10's anger now lands on who runs with him), 13 vs 20 (decan 20 now says why she is silent), 16 vs 18 (decan 16 now stops before paying more), 18 vs 23 (decan 23 carries the flag), plus the two same-gender lines in decans 10 and 31.
+- ar_m14 (1998 MSA): 13 same-gender lines fixed by reworking the female side.
+- Result at v313: qa_dups whole repo = 0 problems. qa_dates = 0. qa_merge arz 14 = 0. ar_m14 register unchanged: mean 7.5, 0 over 20, longest 14.
+- Lesson: qa_dups matches sentences with punctuation stripped, so a search for a reported line must normalise punctuation before it will find the source.
