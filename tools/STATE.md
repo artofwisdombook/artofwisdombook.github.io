@@ -364,3 +364,8 @@ long literary wording, not about the bridge type.
 - Rule applied: trait closings leave the other person better off, chal closings stay costs. First clauses untouched.
 - Live rel.json verified at v325 for one line per language.
 - Next: decans 2 and 3, then onward in pairs. Done so far: 0, 1, 8, 20. Remaining: 2-7, 9-19, 21-35 (32 decans).
+
+## v326: decans 2 and 3 swept (2026-12-24)
+
+- All three languages, all four sets. Formula out of 36: arz 2 and 3 both 0 (were 32 and 33), ar both 0 (were 30 and 28), en both 0 (were 31 and 30). qa_pair 0 hard problems, qa_dups 0, live rel.json verified.
+- Done: decans 0, 1, 2, 3, 8, 20. Remaining: 4-7, 9-19, 21-35 (30 decans).
