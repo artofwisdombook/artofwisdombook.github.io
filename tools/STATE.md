@@ -340,3 +340,11 @@ long literary wording, not about the bridge type.
 - Gates after the batch: qa_pair 0 hard problems, qa_dups on rel.json 0, build ok. Live rel.json verified; three screenshots taken from the live card (English, MSA, Egyptian) and reported to Main.
 - Still open: a card pairing 8 or 20 with an untouched decan carries 3-5 template lines from the untouched side (arz 35/35 partners over the limit, ar 35 and 32, en 34 and 34). Expected for a per-decan sweep; 34 decans remain.
 - qa_pair.py now simulates the real picker (best_pair with the same scoring and used-lines rules) so a batch can be judged on the card, not only per decan: `python3 -c "import sys;sys.path.insert(0,'.');import qa_pair;qa_pair.card_report('arz',8,20)"`. Its Arabic image matcher allows the article prefixes و/ف/ب/ل/ال and refuses a match glued to another letter (so بيت no longer matches inside بيتكتم).
+
+## v322: pair card 8+20 reads to its sections (2026-12-24)
+
+- Egyptian: the whole trait sets of decans 8 and 20 (m and f) re-toned so the closing leaves the other person better off, which is what the support section needs; chal sets left as costs. The two lines Main cited now read: "بتقرا اللي مش بيتقال في الأوضة، فبيحس إنه مفهوم من غير ما يتكلم" and "اللي بتحبيه بتحميه بالفعل، فبيبقى الفعل هو اللي بيطمنه".
+- English: the double "until" removed in decan 20 cm[6] and cf[6].
+- MSA line Main flagged ("قبل أن يقرأ كلمة") reads "قبل أن تقرأ كلمة" in the served file at v322; it was a misread of the small screenshot, no edit made.
+- Finding to carry into the sweep: the picker assigns sections by vocabulary overlap, so an m trait line can land in support with one partner and clash with another, and a cf chal line in clash or need. A line therefore cannot be written for one section only. Trait closings are written to leave the other person better off (safe in support, mild in clash); chal closings stay costs.
+- Answer for Main on the "what it needs" heading: cm/cf are costs, not needs. 504 lines per language, 0 phrased as a need in arz and ar, 2 in en.
