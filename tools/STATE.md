@@ -278,3 +278,9 @@ long literary wording, not about the bridge type.
 - qa_dups at v296: 4 remaining "same line in both genders" problems, all in decans not yet rewritten (17, 18, 19, 34); they clear when those decans are done. 87 date-pair defects unchanged.
 - Cross-year repeats (qa_rep INFO, year 16 vs 14) are NOT auto-fixed: decan 14 first came out with 3 male lines lifted straight from the 1998 decan and decan 15 with 1; all reworded before the push. Always read the INFO block for the decans just written.
 - Next: decans 18-19. Remaining "same line in both genders" problems are now only decans 18 and 19.
+
+## 1996 corpus (v300 / v301)
+- Main delivered three finished 1996 files; pushed verbatim: arz_m12.json, ar_m12.json, en_m12.json (36 decans each, key shape matches m14/m16). v300 = 394a3d0.
+- complete.json now [12,14,16] for en, ar, arz (v301 = 052c5d6).
+- Reader check for 20 March 1996, male, name John: English "The One Who Smells the Paper Before the Signature"; Egyptian "اللي بيشم الورق قبل التوقيع"; MSA "الذي يشمّ الورق قبل التوقيع" with the line "تشمّ الورق قبل التوقيع، وهذا يوفر عليك سنين." All three real readings, no pending card.
+- Note: switching language while a reading is on screen does not re-localize it (the reading stays in the language it was generated in); reload the app after switching, then enter the date again.
