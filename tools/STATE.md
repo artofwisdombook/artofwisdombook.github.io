@@ -357,3 +357,10 @@ long literary wording, not about the bridge type.
 - Doublings removed where the rewrite had introduced them (ar 20 cf[6], cf[2]; arz 20 cf[6], cf[2]; en 20 cm[6], cf[6]).
 - Lesson: every text edit moves the picker, because it scores by word overlap. Judge a change by re-running card_report, not by reading the line alone, and expect one or two rounds before the picked pair settles.
 - Next: decans 0 and 1 in all three languages, same rule, then onward. MSA agreement pass over the 135 f/cf lines with no feminine marker is a separate sweep item, to be read line by line.
+
+## v325: decans 0 and 1 swept (2026-12-24)
+
+- All three languages, all four sets per decan. Formula lines out of 36: arz 0 2, arz 1 2, ar 0 0, ar 1 0, en 0 0, en 1 0. qa_pair 0 hard problems (one cross-decan repeat appeared and was fixed: en 1 f[9]), qa_dups 0.
+- Rule applied: trait closings leave the other person better off, chal closings stay costs. First clauses untouched.
+- Live rel.json verified at v325 for one line per language.
+- Next: decans 2 and 3, then onward in pairs. Done so far: 0, 1, 8, 20. Remaining: 2-7, 9-19, 21-35 (32 decans).
