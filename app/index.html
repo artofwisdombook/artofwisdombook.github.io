@@ -931,16 +931,24 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
           var A = (akind === 'c' ? (as && as.chals) : (as && as.traits)) || [];
           var B = (bkind === 'c' ? (bs && bs.chals) : (bs && bs.traits)) || [];
           if (!A.length || !B.length) return [A.length ? A[0] : '', B.length ? B[0] : ''];
-          var bi = 0, bj = 0, bs2 = -1;
-          for (var i = 0; i < A.length; i++) {
-            for (var j = 0; j < B.length; j++) {
-              if (avoidSame && i === j) continue;
-              if (used && (used.indexOf(A[i]) !== -1 || used.indexOf(B[j]) !== -1)) continue;
-              var sc = score(A[i], B[j]);
-              if (sc > bs2) { bs2 = sc; bi = i; bj = j; }
+          var scan = function (allowUsed) {
+            var bi = 0, bj = 0, bs2 = null;
+            for (var i = 0; i < A.length; i++) {
+              for (var j = 0; j < B.length; j++) {
+                if (avoidSame && i === j) continue;
+                var ui = used.indexOf(A[i]), uj = used.indexOf(B[j]);
+                if (!allowUsed && (ui !== -1 || uj !== -1)) continue;
+                var sc = score(A[i], B[j]);
+                /* When every candidate has been shown already, take the one shown
+                   longest ago instead of the first, so a dense card never repeats
+                   the line that is still fresh on screen. */
+                if (allowUsed) sc -= (Math.max(ui, uj) + 1) * 1000;
+                if (bs2 === null || sc > bs2) { bs2 = sc; bi = i; bj = j; }
+              }
             }
-          }
-          return [A[bi] || '', B[bj] || ''];
+            return bs2 === null ? null : [A[bi] || '', B[bj] || ''];
+          };
+          return scan(false) || scan(true) || ['', ''];
         };
         var block = function (who, line) {
           if (!line) return '';
