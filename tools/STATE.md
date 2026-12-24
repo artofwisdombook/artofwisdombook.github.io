@@ -1,0 +1,278 @@
+# AOW reading app - working state (task agent, started 2026-12-23 22:45 EET)
+
+## Verified from the repo (clone of artofwisdombook/artofwisdombook.github.io, HEAD b9a1e71 "app v214")
+- 1998 (cycle 14) Egyptian plain rewrite: COMPLETE, decans 0-35, both genders, live at v214.
+- 1998 MSA (ar_m14): NOT started - still legacy long-form (all 396 trait entries are array-style).
+- 1998 English (en_m14): NOT started - legacy long-form.
+- 2000 (cycle 16): not started in any language (arz_m16 / ar_m16 legacy; en_m16 exists for decans 0-9 only).
+- dates.json: 31 exact-date readings, each in arz + en only (no MSA by design of the earlier passes).
+  3 female-only by design: 25-7-1971, 12-8-1971, 18-12-1977. 21-2-2000 has en only.
+- app/sw.js V = aow-app-v214. Deploys bump this.
+
+## Toolchain
+The previous builder's scripts (build.py, qa_dates.py, qa_dates_read.py, qa_dups.py, qa_merge.py,
+qa_en.py, dates_build.py) were NOT in the repo and did not survive its sandbox. Rebuilt here in
+/workspace/aow/tools/ with the same names and intent:
+  build.py [--version aow-app-vNNN]   structural validation, writes out/content, bumps sw.js
+  qa_dates.py                          dates.json integrity + language coverage
+  qa_dates_read.py                     line rules on the exact-date readings
+  qa_dups.py [lang_m<cyc>]             duplicate lines (dates always; one corpus file when named)
+  qa_merge.py <lang> <cycle>           cycle pair file: name/bridge present, gendered, in rules
+  qa_en.py <cycle>                     English line rules
+  review.py <lang> <cycle> <decan> [--words]   reader view of one decan
+  rules.py / common.py                 shared line rules and content model
+Rule calibration: over-20 words, question mark, doubled word within a sentence, "an"+consonant,
+feminine wording on a male line = error; over-12 words and 2+ commas = warn (the brief's target
+vs its hard ceiling). Theme labels are excluded from duplicate checks (they are section labels).
+
+## Gate baseline at HEAD
+- build.py: ok (note: en_m16 covers 10 of 36 decans).
+- qa_dates.py: 0 problems (all 31 entries arz+en only).
+- qa_merge.py arz 14: 0 problems.
+- qa_dups.py arz_m14: 16 real duplicates inside the finished Egyptian corpus, including two lines
+  identical between genders (decan 10 "الخطر إنك تجري في سباق مش سباقك", decan 31
+  "الناس بتحكيلك اللي مخبياه، ومش عارفين ليه").
+- qa_dups.py on the date readings: 87 sentences shared between date pairs (largest 1-5-2001 and
+  6-5-1997 = 28, 1-2-1997 and 18-3-2009 = 23, 18-1-1999 and 18-1-2001 = 10).
+- qa_dates_read.py: 838 flags / 90 errors, all in the older date readings (over 20 words,
+  question marks); not part of the current work order.
+
+## Deploy route (working)
+The GitHub web UI upload page fails at commit (chrome-error, no commit created) - do not retry it.
+Working route, approved by main on 2026-12-23:
+  * repo-scoped write deploy key "instinct-builder-2026-12-23", fingerprint
+    SHA256:OiAo/JzUDSfsjQiZAVLAgkiP02SlyLpj/Clo15+5iRY, private key at ~/.ssh/aow_deploy
+  * the workspace git remote is managed by setup and cannot be changed, so push to an explicit URL:
+    GIT_SSH_COMMAND="ssh -i $HOME/.ssh/aow_deploy -o StrictHostKeyChecking=no -o IdentitiesOnly=yes" \
+      git push git@github.com:artofwisdombook/artofwisdombook.github.io.git main
+  * adding the key needed GitHub sudo mode (re-enter password); the vault entry "Book GitHub login"
+    fills it. Nothing secret was read or shown.
+  * after push wait ~85 seconds, then check the live file with web_fetch on
+    https://artofwisdombook.github.io/app/content/<file>.json (the fetch truncates at 50k chars,
+    which covers the first decans).
+
+## Second builder on the same branch (from main, 2026-12-24 09:39)
+- A second builder agent owns ONE file only: app/content/en_m16.json (2000 English).
+  Do not edit that file any more. Everything else is still mine.
+- Push to the same branch, so: pull --rebase before every push, never force push.
+- If a rebase conflict touches a file that is not mine, stop and tell main; do not resolve it.
+- SUPERSEDED 2026-12-24 09:48 (main): no second deploy key. GitHub's sudo "Confirm access"
+  page renders blank in the cloud browser, so the key could not be added, and main ruled out
+  a sign-out/sign-in. Instead the English builder sends main its en_m16.json, main forwards it
+  to me, and I commit and push that file exactly as it is with a short message saying it is the
+  2000 English corpus. I still never edit en_m16.json myself.
+
+## Work order (from main)
+1. 1998 MSA, decans 0-35 (translate the approved Egyptian, both genders, headings gendered).
+2. 1998 English, decans 0-35.
+3. 2000 Egyptian 0-35, then 2000 MSA, then 2000 English.
+   When the 2000 Egyptian pass reaches decan 6, write 21 February 2000 its own Egyptian block in
+   dates.json in that same pass and report it.
+
+## Position
+1998 MSA: COMPLETE, decans 0-35 written and gated, both genders, live at v232.
+  v215 = 103b045 (decans 0-2, confirmed live)
+  v216 = 881d4c6 (decan 3, confirmed live via cache-busting query)
+  v217 = 58477ce (decan 4, confirmed live)
+  v218 = 65c693a (decan 5, confirmed live)
+  v219 = 202381c (decans 6-7)
+  v220 = 3dc8b6c (decans 8-9)
+  v221 = 9aad014 (decans 10-13)
+  v222 = 244b3b9 (decans 14-15)
+  v223 = 06940b6 (decans 16-17)
+  v224 = b4cdaa4 (decans 18-19)
+  v225 = e07cc6b (20-21)
+  v226 = c7d807b (22-23)
+  v227 = 9acfc3f (24-25)
+  v228 = bbead64 (26-27)
+  v229 = ff490bc (28-29)
+  v230 = b2b3ffb (30-31)
+  v231 = e379703 (32-33)
+  v232 = aa330ed (34-35, 1998 MSA complete)
+Live checks: the plain URL can serve a stale CDN copy for minutes, so fetch with a cache-busting
+query (?cb=<version>) before calling a deploy missing.
+1998 ENGLISH: COMPLETE (see position block), both genders.
+  v236 = 0fa8efe (decans 0-1 clean)   v237 = eb4b824 (decan 2)
+  v238 = d9831ba (decans 3-4)        v239 = 19b4b83 (decans 5-6)
+  v240 = 73b3c5b (decans 7-8)        v241 = 5ca1397 (decans 9-10)       v242 = 3993d3f (decans 11-12)      v243 = 53ab808 (decans 13-14)      v244 = 6a033ae (decans 15-16)      v245 = e17e3ed (decans 17-18)      v246 = b037ec3 (decans 19-20)      v247 = 67f70f1 (decans 21-22)      v248 = 685fe2f (decans 23-24)
+  v249 = 0be3846 (decan 23 duplicate line fixed; this is the clean one for 23-24)
+  v250 = 8203172 (decans 25-26)
+  v251 = 37578a4 (decans 27-28)
+  v252 = 10035d2 (decans 29-30)
+  v253 = d26b4c9 (decans 31-32)
+  v254 = 10f0f2f (decans 33-35)      v255 = a2c79ab (cross-decan repeats fixed)
+  v256 = 9b6c437 (decan 8 shared line fixed; clean for the whole English corpus)
+1998 ENGLISH: COMPLETE, decans 0-35, both genders. qa_dups en_m14 = 0, qa_rep en 14 = 0
+(within-year and cross-year), qa_en = 0 errors.
+2000 PASS (started 2026-12-24 02:00). Main confirmed 2026-12-24 01:59: the full pass stands,
+Egyptian then MSA then English for all 36 decans, and report mean words per sentence and the
+count over 20 per year against the finished 1998 file.
+The 2000 disagreement is SETTLED (live app, cache-busted files): 2000 Egyptian and MSA are
+already 36 decans in the m/f structure with short sentences (per-sentence mean 10.4 / 10.1,
+0 / 1 sentence over 20), so they are NOT the old long-form; but they are not the approved
+register either (life lines run to 26 words, clauses inside clauses). English 2000 covers only
+decans 0-9. arz_merge has 1 entry instead of 36.
+Register instrument: tools/qa_len.py <file> [decans] -> per-sentence mean, over20, max.
+Baselines: arz_m14 mean 7.6 (max 14), ar_m14 7.5, en_m14 10.9 (max 20).
+  v257 = a138b53: 2000 Egyptian decans 0-1 rewritten, mean 6.9 (baseline 7.4).
+  v258 = 4aa1946: 2000 Egyptian decans 2-3, mean 7.3 over 0-3 (baseline 7.4).
+  v259 = a5c6c41: 2000 Egyptian decans 4-5, mean 7.4 over 0-5 (baseline 7.6).
+Known repeat to fix when reached: arz 2000 decan 17 image is identical to 1998 decan 17
+("ترجمان على الطاولة، والمكالمة لسه مفتوحة") - qa_rep arz 16 flags it cross-year.
+Known pre-existing repeat in the unrewritten part: arz 2000 decans 6 and 7 share
+"قولي حاجة واحدة انتي محتاجاها" - clear it when rewriting 6-7.
+  v261 = 4bb18b9: 2000 Egyptian decan 6 rewritten (mean 7.4 over decans 0-6), AND
+  21-2-2000 now has its own Egyptian block in dates.json (name/bridge/detail, plain register,
+  wording kept different from decan 6 so the date gate stays clean).
+  v262: 2000 Egyptian decans 7-8 rewritten. qa_dups 0, qa_rep arz 16 = 0 problems (the decan 6/7
+  repeat cleared), qa_len decans 0-8 mean 7.4 vs baseline 7.5.
+  v263 = 2000 Egyptian decans 9-10. qa_dups 0, qa_rep arz 16 = 0, qa_len decans 0-10 mean 7.3
+  (baseline 7.4), 0 over 20, max 14.
+  v265 = 2000 Egyptian decans 11-12 (8323fb2). qa_dups 0, qa_rep arz 16 = 0,
+  qa_len decans 0-12 mean 7.3 (baseline 7.5), 0 over 20, max 14.
+  v267 = 2000 Egyptian decans 13-14 (d75f9cc). qa_dups 0, qa_rep arz 16 = 0,
+  qa_len decans 0-14 mean 7.4 (baseline 7.5), 0 over 20, max 14.
+  v268 = 2000 Egyptian decans 15-16 (c9aacb7). dups 0, rep 0, qa_len 0-16 mean
+  7.4, 0 over 20, max 14 (decans 15-16 alone mean 8.0, max 12).
+  Register tip: write each item as two short clauses joined with one comma
+  ("X، وY.") or one short sentence; pairs of very short sentences pull the
+  mean under the 7.5 baseline.
+  v269 = 2000 Egyptian decan 17 (9ae37fd). dups 0, rep 0, qa_len 0-17 mean 7.4,
+  max 14, 0 over 20. Male image changed to "سماعة على الترابيزة، والاتنين
+  بيتكلموا في نفس الوقت" so it no longer matches 1998.
+  Build note: a second build.py run in the same session can stop with
+  "sw.js has no version constant to bump" if the constant was already bumped;
+  the content files are still written, and app/sw.js keeps the last version.
+  v270 = 2000 Egyptian decan 18 (d36bc01). dups 0, rep 0.
+  v271 = 2000 Egyptian decan 19 (dcad5c6). dups 0, rep 0.
+  qa_len decans 0-19: mean 7.5, 0 over 20, max 14. decan 18 = 7.7, decan 19 = 8.3.
+  v272/v273 = 2000 Egyptian decan 20 (60ff2d2, 81b5f30). v274 = decan 21 (53baa8e).
+  qa_dups 0, qa_rep 0, qa_len 0-21 mean 7.5, max 14, 0 over 20. Decan 20 = 7.6,
+  decan 21 = 7.1.
+  Lesson: the 2000 draft had copied many 1998 decan-20/21 lines verbatim; qa_rep
+  shows them as INFO (cross-year), not PROBLEM, so they must be reworded by hand.
+  v275 = 2000 Egyptian decan 22 (7a025c7). v276 = decan 23 (9f688e5).
+  qa_dups 0, qa_rep 0, qa_len 0-23 mean 7.5, max 14, 0 over 20. Decan 22 = 7.2,
+  decan 23 = 7.4.
+  NOTE: qa_dups also checks the decan bridge text; a decan can fail only because
+  the male and female bridge carry the same sentence. Fix the female bridge.
+  v277 = 2000 Egyptian decans 24-25 (3d9cf02). qa_dups 0, qa_rep 0,
+  qa_len 0-25 mean 7.5, max 14, 0 over 20. Decan 24 = 7.4, decan 25 = 7.8.
+  v278 = 2000 Egyptian decan 26 (d093e21). qa_dups 0, qa_rep 0,
+  qa_len 0-26 mean 7.5, max 14, 0 over 20. Decan 26 = 7.2.
+  v279 = 2000 Egyptian decan 27 (3da7d82). qa_dups 0, qa_rep 0,
+  qa_len 0-27 mean 7.4, max 14, 0 over 20. Decan 27 = 7.4.
+  v280 = 2000 Egyptian decan 28 (3a35614). dups 0, rep 0, qa_len 0-28 mean 7.5,
+  max 14, 0 over 20. Decan 28 = 7.9.
+  v281 = 2000 Egyptian decan 29 (7f2642a). dups 0, rep 0, qa_len 0-29 mean 7.5,
+  max 14, 0 over 20. Decan 29 = 8.0.
+  v282 = 2000 Egyptian decan 30 (5ddffac). dups 0, rep 0, qa_len 0-30 mean 7.5,
+  max 14, 0 over 20. Decan 30 = 7.3.
+  v283 = 2000 Egyptian decan 31 (4454791), v284 fixes a mixed-gender pronoun in
+  its female trait 1 (4ceff9b). dups 0, rep 0, qa_len 0-31 mean 7.5, max 14,
+  0 over 20. Decan 31 = 8.2.
+  Lesson: read the female lines after writing; a male pronoun ("وانت") slipped
+  into a feminine sentence and the gates do not catch it.
+  v285 = 2000 Egyptian decans 32-33 (843fdac). dups 0, rep 0, qa_len 0-33 mean
+  7.5, max 14, 0 over 20. Decan 32 = 8.4, decan 33 = 7.9.
+  v286 = 2000 Egyptian decans 34-35 (87c325e). **2000 EGYPTIAN COMPLETE, all 36 decans.**
+  Final gates: qa_dups 0 decan problems (87 remaining are the known date-pair
+  duplicates in DEFECTS.md), qa_rep arz 16 = 0 shared-line problems, qa_dates 0.
+  Register for the whole 2000 Egyptian year: mean 7.5 words a sentence, 0 sentences
+  over 20, longest 14 (1998 Egyptian finished at 7.6, 0 over 20).
+  v287 = 2000 MSA decan 0 (35043e3). dups 0, rep 0, qa_len decan 0 = 7.5
+  (1998 MSA baseline 7.5). MSA register: second person, short lines, translated
+  from the finished 2000 Egyptian (arz_m16), not from the old literary draft.
+  v288 = 2000 MSA decan 1 (261095d). v289 = decan 2 (1000665). dups 0, rep 0,
+  qa_len 0-2 mean 7.5, max 12.
+  v290 = 2000 English corpus from the other builder (a8ae592), committed verbatim at
+  app/content/en_m16.json, 36 decans, live and verified. I look after it from now on but
+  do not rewrite its prose unless main asks.
+  v291 = complete.json now registers cycle 16 for English (ff5b822): en:[14,16],
+  ar:[14,16], arz:[14,16]. Verified in the app: English, 10 January 2000, male shows
+  "The One Who Asks the Price", not the pending card.
+  I own complete.json from now on. When another builder finishes a year it sends main the
+  line it needs and I add it. Nothing else registers a cycle by itself.
+  v292 = 2000 MSA decan 3 (cbafc6e). dups 0, rep 0, qa_len 0-3 mean 7.6, max 12.
+  v293 = 2000 MSA decans 4-5 (3c9d835). dups 0, rep 0, qa_len 0-5 mean 7.6, max 14.
+  v295 = 2000 MSA decans 6-7 (d31405b). dups 0, rep 0, qa_len 0-7 mean 7.6, max 14.
+Next: 2000 MSA (ar_m16) decan 8 onward. Then 2000 English (en_m16, 0-9 exist). When the Egyptian run reaches decan 6, write 21-2-2000
+its own Egyptian block in dates.json in that same pass.
+NOTE: v248 was pushed while qa_dups still showed 1 shared line in decan 23 - I read the
+count after the push. v249 fixes it. Do not push on a nonzero dup count again.
+Names so far (m/f): 0 Steady Builder / Quiet Builder, 1 Patient Investor / Careful Investor,
+2 Quiet Keeper / Quiet Recorder, 3 Quiet Watcher / Quiet Observer,
+4 One Who Knows First / One Who Feels First, 5 Quiet Judge / Fair Witness,
+6 Quiet Listener / Quiet Confidante, 7 One With the Open Door / One Who Feeds the House,
+8 One Who Reads the Current / One Who Sees Under the Words,
+9 The One Who Starts / The One Who Opens the Road, 10 The One in Front / The One Who Will Not Lose,
+11 One Who Needs the Horizon / One Who Keeps the Road Open,
+12 One Who Gathers Slowly / One Who Builds Year by Year,
+13 One Who Works by Hand / One Who Sews and Repairs,
+14 One Who Keeps the Keys / One Who Locks Her Own Door,
+15 The Quick Mind / The One Who Understands First,
+16 The One Who Opens Hearts / The One Who Draws People In,
+17 The One Who Translates / The One Who Speaks for Others,
+18 The One Who Stands in Front / The One Who Shields Them All,
+19 The Keeper of Stories / The One Who Remembers for Everyone,
+20 The Gentle Protector / The One Who Cares Quietly,
+21 One Who Holds the Room / One Who Lights the Stage,
+22 One Who Raises Others / One Who Lifts People Up,
+23 One Who Carries the Flag / One Who Stands With the Wronged,
+24 One Who Has the Sharp Eye / One Who Checks Every Line,
+25 One Who Checks the Numbers / One Who Checks the Paper,
+26 One Who Takes the Broken Thing / One Who Fixes What Is Broken,
+27 One Who Keeps the Share Even / One Who Watches the Share,
+28 One Who Says What Is Right / One Who Decides Out Loud,
+29 One Who Leaves the Door Open / One Who Says It Gently,
+30 One Who Says It Plainly / One Who Tells the Truth Early,
+31 One Who Keeps What Is Told / One Who Holds the Secret,
+32 One Who Guards the Door / One Who Chooses Who Enters,
+33 One Who Sees Five Years Out / One Who Plans Five Years Ahead,
+34 One Who Says It Before Thinking / One Whose Word Runs Ahead,
+35 One Who Hands It On / One Who Passes On What She Knows.
+English theme labels used: How you think / With people (f: With people around you) / At work;
+challenges: Between wanting and doing (f: Between what you want and what you do) /
+The calm that breaks late (f: The calm that ends in a burst) / In relationships and work
+(f: In relationships and at work).
+English style notes: the legacy English names were identical for both genders (e.g. "The Quiet Steady
+Builder" for both) - the rewrite gives each gender its own name. Every gendered line must differ in
+wording: qa_dups on en_m14 catches any line the two genders share, and it caught five in decans 0-1.
+After English: the 2000 pass, Egyptian first (and settle the 2000 disagreement from the live app first).
+
+Verification method that works past the 50k cut: acquire a cloud browser lease, navigate to
+https://artofwisdombook.github.io/app/content/ar_m14.json?cb=<version>, then
+cloud_browser execute-js 'return (document.body.innerText||"").slice(0,300000)' and search the text.
+web_fetch truncates at 50,000 characters, which now cuts inside decan 6.
+
+## Before the 2000 pass: settle the disagreement about 2000 (main, 2026-12-23 23:17)
+Main's work tracker says 2000 is complete in Egyptian and MSA (36 each, deployed and verified);
+the repo read says 2000 is still legacy in both, with English covering only decans 0-9. Settle it
+from the live app, not from either record: open 20 February 2000, 15 May 2000 and 20 November 2000
+in Egyptian and in MSA, both genders, and report whether a reader gets the plain short-line style
+or the old long-form.
+NOTE for the 2000 pass: when the Egyptian 2000 run reaches decan 6, write 21-2-2000 its own
+Egyptian block in dates.json in that same pass (it currently has English only).
+
+Legacy shape of ar_m14 at v214, for the record: bridges and essence are strings, traits and chals
+are arrays of paragraphs, boosts are strings. So "legacy" is about the trait/chal arrays and the
+long literary wording, not about the bridge type.
+
+## Standing rules added by main
+* Repetition: every combination has its own traits. A sentence, image or action may repeat only
+  where two combinations genuinely share it. Gate needed: one pass comparing prose fields between
+  every pair of decans in a year, one comparing the same decan across the two years. Labels and
+  theme names stay exempt. DONE: tools/qa_rep.py (run it on every batch).
+* Defect list for a later pass (do not fix inside the work order): tools/DEFECTS.md.
+* Before writing any before/after line, read the legacy value from the repo
+  (git show b9a1e71:app/content/en_m14.json), never from recall. I misreported the legacy
+  names of decans 11 and 12 on 2026-12-24 00:37 and had to correct it to main.
+  Legacy names are NOT uniformly shared between genders: decan 12 was already gendered
+  ("The Quiet Steady Gatherer" / "The Quiet Steady Keeper").
+
+## 2000 MSA progress (updated v295 / f89d202)
+- Decans 0-9 committed and live. v287 d0, v288 d1, v289 d2, v292 d3, v293 d4-5, v294 d6-7, v295 d8-9.
+- Register decans 0-9: mean 7.5 words/sentence, 0 over 20, longest 14.
+- Gates at v295: qa_dups ar_m16 = 0 problems in decans 8-9 (87 remaining are the date-pair defects in DEFECTS.md, not decan problems). qa_rep ar 16 = 0 shared-line problems, 0 overlap warnings.
+- Decan 9 bridge female side needed rewording: "والبداية تريحك أكثر من الوصول" and "وهذا يجعل الناس يمشون وراءك" were identical to the male bridge. Fixed by rewording the female side.
+- Next: decans 10-11.
