@@ -446,3 +446,10 @@ long literary wording, not about the bridge type.
 - Sweep done: 0-20 (21 of 36). Remaining: 21-35 (15 decans, 8 pairs).
 - Lesson: when a decan has fewer than 3 distinct images, add image words from the IMAGES list in qa_pair.py (باب,حكاية,ورق,سكوت,كلام,أوضة,دايرة,دفتر,صوت,بيت,شغل,فلوس,وقت / door,story,paper,silence,words,room,circle,book,voice,home,work,time) rather than leaving it thin.
 - Next: decans 21 and 22, then 1995 (cycle 11) as my own year.
+
+## 18:56 — v357-v359: decans 21 and 22 swept; decan 20 leftover fixed
+- decan 21 (v357, fd3f1e3): arz 36->0, ar 34->0, en 36->0. decan 22 (v359, 689cfef): arz 36->0, ar 30->0, en 36->0.
+- decan 20 (v358, d5bf21d): one arz template line remained (m[5], loyalty/circle); its closing rewritten, card 20+21 now formula 0/8. Decan 20 still has image collisions between its sides (support:أوضة,حكاية,دايرة,شغل,كلام; clash:كلام; need:كلام) — to clean when the sweep revisits that block.
+- qa_pair 0, qa_dups 0, collisions none for 21/22, shape 11/11/7/7 everywhere. Live verified at v359 for decans 20, 21, 22.
+- Sweep done: 0-22 (23 of 36). Remaining: 23-35 (13 decans).
+- Next: decans 23 and 24, then 1995 (cycle 11).
