@@ -288,3 +288,10 @@ long literary wording, not about the bridge type.
 - complete.json now [12,14,16] for en, ar, arz (v301 = 052c5d6).
 - Reader check for 20 March 1996, male, name John: English "The One Who Smells the Paper Before the Signature"; Egyptian "اللي بيشم الورق قبل التوقيع"; MSA "الذي يشمّ الورق قبل التوقيع" with the line "تشمّ الورق قبل التوقيع، وهذا يوفر عليك سنين." All three real readings, no pending card.
 - Note: switching language while a reading is on screen does not re-localize it (the reading stays in the language it was generated in); reload the app after switching, then enter the date again.
+
+## Date-pair repeats (v312 / ede82cc) - item 1 of DEFECTS is DONE
+- Method: compare each date's prose sentences against every other date, excluding the `name` field and all theme / chalTheme labels. That is the same exclusion the decan gate uses.
+- Real count with labels excluded: 87 shared prose sentences across pairs (not mostly labels). Largest: 1-5-2001 & 6-5-1997 (29 lines: 18 en, 11 arz), 1-2-1997 & 18-3-2009 (23: 14 en, 9 arz), 18-1-1999 & 18-1-2001 (10), 20-12-1973 & 21-12-1975 (6), plus small pairs.
+- Fixed 87 of 87 by rewording one side of each pair (both arz and en). Main's three hand-confirmed lines included.
+- Result at v312: 0 shared prose sentences between any two date readings. qa_dups on dates: clean. qa_dates: 0 problems.
+- qa_dups overall now 29 problems, all inside the 1998 Egyptian corpus (arz_m14): cross-decan repeats and two same-gender lines. That is DEFECTS item 2, and it is what is left.
