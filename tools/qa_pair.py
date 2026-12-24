@@ -38,7 +38,9 @@ SECTIONS = [("support", "m", "f"), ("clash", "m", "cf"), ("need", "cm", "cf")]
 def _img_re(w):
     """Word-ish match that also works for Arabic: the word must not be glued to
     another letter, so \u0628\u064a\u062a does not match inside \u0628\u064a\u062a\u0643\u062a\u0645."""
-    return re.compile(r"(?<![\w\u0621-\u064A])(?:و|ف|ب|ل|ال|وال|بال|فال|لل)?%s(?![\w\u0621-\u064A])" % re.escape(w), re.IGNORECASE)
+    # Arabic combining marks (shadda, damma...) are not \w, so they go in the
+    # character class too: otherwise "تُعمل" reads as the image word "عمل".
+    return re.compile(r"(?<![\w\u0621-\u064A\u064B-\u065F\u0670])(?:و|ف|ب|ل|ال|وال|بال|فال|لل)?%s(?![\w\u0621-\u064A\u064B-\u065F\u0670])" % re.escape(w), re.IGNORECASE)
 
 
 IMG_RE = {}
@@ -57,8 +59,17 @@ def images_in(lang, lines):
     return got
 
 
+MARK = re.compile(r"[\u064B-\u065F\u0670]")
+
+
 def norm(s):
     return re.sub(r"[^\w\u0600-\u06FF]+", " ", s.lower()).strip()
+
+
+def bare(s):
+    """Same as norm but with the Arabic marks stripped, so two lines that differ
+    only in harakat are still the same line."""
+    return norm(MARK.sub("", s))
 
 
 def load_rel():
@@ -105,7 +116,7 @@ def main():
             local = {}
             for kind in ("m", "f", "cm", "cf"):
                 for i, line in enumerate(sets.get(kind, [])):
-                    n = norm(line)
+                    n = bare(line)
                     if n in seen:
                         print("  REPEAT decan %s %s[%d] also at %s" % (dec, kind, i, seen[n]))
                         hard += 1

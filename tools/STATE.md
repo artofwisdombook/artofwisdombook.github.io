@@ -545,3 +545,23 @@ long literary wording, not about the bridge type.
 - Fix: new loadPartner() in index.html; the partner build uses it, and applyLang now awaits Promise.all([loadReading(), loadPartner()]) before re-rendering. One code path, so they cannot drift.
 - Verified on v378 (bd424b4): pair card built in Egyptian -> switch to English: heading "THE ONE WHO HEARS WHAT RUNS UNDER THE FIELD", label "How لينا would describe herself", essence and both lines English. Switch to MSA: all MSA. Screenshot of the switched English card sent to Main.
 - Next: 1994 (cycle 11) as my own year.
+
+## 1994 (m10) - lens correction, Dec 24
+Main: 1994 = the decision not to move and what it buys and costs. Not patience (1998), not carrying (1997).
+- Decan 0: re-aimed 5 lines x 3 langs (bridge m/f, traits 1/3/4) from endurance to decision. qa_partial 0 problems.
+- Decan 1 (arz only, d01_arz.json): names/bridge still read as waiting for a price = patience with profit. REWRITE all three langs from scratch before writing ar/en, do not mirror the arz draft.
+- Decans 0-2 done in all three languages (part_arz/ar/en.json = {"0","1","2"}), qa_partial 3 decans 0 problems each.
+  d0 = staying put (re-aimed to the decision), d1 = picking one and closing the rest, d2 = refusing to sell.
+- Decans 0-3 done x3 languages. d3 = holding the word after the terms changed (refusing to renegotiate).
+- Decans 0-4 done x3 languages (5 decans, 0 problems each). d4 = staying near family instead of leaving the country.
+- Decans 0-5 done x3 languages (6 decans, 0 problems each). d5 = going back to the same place after the fall.
+- Decans 0-6 done x3 languages (7 decans, 0 problems each). d6 = staying on your position in an argument after the world changed.
+- Decans 0-7 done x3 languages (8 decans, 0 problems each). d6 = position held after the world changed; d7 = keeping the same circle and not widening it.
+- Decans 0-8 done x3 languages (9 decans, 0 problems each). d8 = keeping the room as it was after someone left.
+- Decans 0-9 done x3 languages (10 decans, 0 problems each). d9 = keeping the old method when the market went faster.
+
+## 22:47 — v379: 1995 (m11) published in all three languages
+- en_m11, arz_m11, ar_m11 published as app/content/*_m11.json (36 decans each), 11 added to complete.json under en/ar/arz.
+- Gates before publish: qa_partial 36 decans 0 problems per language, qa_dups 0, qa_dupword 0, qa_len 1726 sentences each with 0 over 20 words (mean en 10.1, arz 6.8, ar 6.8).
+- One gate false positive fixed: rules.py flagged "تشتكي" as a feminine -ki ending on an arz male line (d24 trait 0). تشتكي is the same form for both genders, like تحكي, so يشتكي/تشتكي were added to the exempt stems instead of editing approved text.
+- Content itself was Main's read plus seven corrections; not touched here.
