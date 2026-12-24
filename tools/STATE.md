@@ -512,3 +512,8 @@ long literary wording, not about the bridge type.
 - decan 33 (v372 a711e5f, then v373 96b0340): arz 36->0, ar 36->0, en 36->0. images 6/7/6, collisions none. v373 reworded one arz/ar cf line (الباب -> العتبة) because the 32+33 card paired two door lines; card 32+33 formula 0/8 all three now. Live verified at v373.
 - Sweep done: 0-33 (34 of 36). Remaining: 34 and 35.
 - Next: decans 34 and 35, then 1994. Then Main's 1994 year.
+
+## 21:21 — v374: decan 34 swept
+- decan 34 (v374, 0d9f864): arz 36->0, ar 36->0, en 36->0. images 10/10/8, collisions none, dups 0, dupword 0, shape clean. Fix round: f9 dropped شغل/عمل/work (support collision), arz cm5 lost the template phrase, ar cf1 lost a doubled من. Card 33+34 formula 0/8 all three. Live verified.
+- Sweep done: 0-34 (35 of 36). Remaining: 35 only.
+- Next: decan 35, then 1994 (Main's split: my own year is 1994).
