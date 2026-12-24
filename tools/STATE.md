@@ -491,3 +491,9 @@ long literary wording, not about the bridge type.
 - rules.py: FEM_EN now fires only on pronouns/address (she, hers, herself, feminine); feminine nouns (sister, mother, wife, girl...) fire only when no determiner precedes them. Result: en_m13 2 errors -> 0, en_m15 1 -> 0. Real errors still caught.
 - Found in en_m16 (not mine, second builder's file): 5 "doubled word 'you'" errors in /detail/life/love/m, decans 26, 27, 32, 33, 35 ("With people close to you you mend..."). Reported to Main.
 - Next: decans 30 and 31, then 32-35, then 1994.
+
+## 20:58 — v368 doubled-word class fixed; v369 decan 30 swept
+- v368 (9b36bc1): 5 doubled "you you" in en_m16 love lines (comma added), plus ar_m15 "من من العائلة"->"من في العائلة", ar_m16 "أكثر من من"->"أكثر ممن" and "تقرّبين بين ناس"->"بين الناس", arz_m16 "في الشغل الشغل"->comma, arz_m15 "كل حاجة حاجة"->"كل حاجة". New gate qa_dupword.py (all content files, diacritic-aware, whitelist for معلقة/خطوة/ما ما زال). Live verified.
+- decan 30 (v369, 424775e): arz 36->0, ar 36->0, en 36->0. images 9/9/10. Two collision rounds (كلام/وقت/words/room/work), collisions none. Card 29+30 formula 0/8 all three. Live verified.
+- Sweep done: 0-30 (31 of 36). Remaining: 31-35 (5 decans).
+- Next: decan 31, then 32-35, then 1994.
