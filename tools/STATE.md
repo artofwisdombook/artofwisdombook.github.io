@@ -417,3 +417,10 @@ long literary wording, not about the bridge type.
 - Main 18:00: do NOT push 1997 until builder 3's grammar pass returns; if it lands mid-batch, finish the batch and take the push next.
 - Next: decan 14 all three languages, then card_report 13+14, then 1995 (cycle 11).
 - Method note: after each language's rewrite, run qa_pair 13 and fix repeats (same text in m/f or cm/cf) and image collisions before deploying. English formula = "the other person"; ar = ويجد/ويشعر/ويسأل الآخر/والآخر; arz = واللي معاك.
+
+## 18:23 — v345 1997 live; v346/v347 decan 14 swept
+- v345 (86266b6): en_m13, arz_m13, ar_m13 published (36 decans, 11 traits/7 chals/3 boosts/life on every decan), complete.json = [12,13,14,16] in en/ar/arz. Live checks: MSA/Egyptian/English 1997 all render a real reading; 1995 shows the pending card ("1995 is not finished yet", offering 1996).
+- v346 (75eddbf): arz 14 and ar 14 formula 0/36, collisions none. v347 (c6ca1cc): en 14 formula 34->0; all three 0/36, qa_pair 0, qa_dups 0, live verified.
+- Card 13+14: formula 0/8 and no collisions in all three languages.
+- Sweep done: 0-14 and 20 (16 of 36). Remaining: 15-19, 21-35 (20 decans).
+- Next: decan 15 (then 16), then 1995 (cycle 11) in all three languages as the first year of my own.
