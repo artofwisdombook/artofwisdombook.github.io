@@ -448,8 +448,16 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     el('err').textContent = '';
     buildMonths();
     if (!el('sRead').hidden) {
-      state.C = CONTENT_CACHE[cacheKey(lang, state.cyc)] || null;
-      if (state.C) render(); else loadReading().then(function () { render(); });
+      /* Keep the reader where they are: drop the old-language reading at once, then
+         paint the same date, gender and name from the new language. If the new
+         language has nothing for this combination, show the honest pending card
+         instead of leaving the old language on screen. */
+      delete CONTENT_CACHE[cacheKey(lang, state.cyc)];
+      state.C = null;
+      renderLoading();
+      loadReading().then(function () {
+        if (state.C) render(); else renderPending();
+      });
     }
   }
 
