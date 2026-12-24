@@ -409,3 +409,11 @@ long literary wording, not about the bridge type.
 - Walked the full MSA reading on 1996 (cycle 12): core, strengths, catches, step, poll, offer, phase, share, partner, daily, bridge. No second-pattern card, phrase absent.
 - ASKED MAIN: does the second-pattern card belong in the flow (and where), or were the animals deliberately dropped? Sweep can proceed either way.
 - Stray published file to delete next deploy: app/content/testdata/ar_animals_b3.json (unused by the app).
+
+## 18:04 — v342/v343/v344: decan 13 swept in all three languages
+- arz 13: formula 36->0, collisions none. ar 13: 30->0, collisions none. en 13: 36->0, collisions none. qa_pair 0 hard problems, qa_dups 0.
+- Deploys: v342 arz only (0f713cd), v343 arz+ar (a07fb8e), v344 all three (cbf678e). Live verified at v344 (a first read hit a stale CDN copy; re-read with a random cache-buster).
+- testdata/ar_animals_b3.json deleted at v342. Animals + ar_decans stay live as legacy files (Main: do not wire the card).
+- Main 18:00: do NOT push 1997 until builder 3's grammar pass returns; if it lands mid-batch, finish the batch and take the push next.
+- Next: decan 14 all three languages, then card_report 13+14, then 1995 (cycle 11).
+- Method note: after each language's rewrite, run qa_pair 13 and fix repeats (same text in m/f or cm/cf) and image collisions before deploying. English formula = "the other person"; ar = ويجد/ويشعر/ويسأل الآخر/والآخر; arz = واللي معاك.
