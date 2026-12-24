@@ -379,3 +379,8 @@ long literary wording, not about the bridge type.
 
 - All three languages. Formula out of 36: arz 6 and 7 both 0, ar both 0, en 6 1 and 7 0. qa_pair 0 hard problems, qa_dups 0, live rel.json verified.
 - Done: 0-8 (except none), 20. i.e. 0,1,2,3,4,5,6,7,8,20. Remaining: 9-19, 21-35 (26 decans).
+
+## v329: decans 9 and 10 swept (2026-12-24)
+
+- All three languages, formula 0/36 in each of the six. qa_pair 0 hard problems, qa_dups 0, live rel.json verified.
+- Done: 0-10 and 20 (12 of 36). Remaining: 11-19, 21-35 (24 decans). Next: 11 and 12.
