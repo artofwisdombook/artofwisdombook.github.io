@@ -400,3 +400,12 @@ long literary wording, not about the bridge type.
 - Freeze is ar_animals only. Ruled out: fitCard (bounded fs>11, guard 44), fitLine (fs>16), long strings (max 94 chars, median key max 71), structure (same as en_*).
 - Live: v338. Next experiment: test ar_animals with all 60 keys = old single entry -> if it still freezes, it is the app path (ANI present) not the entry; if not, bisect keys (<=6 deploys).
 - Then: guard in index.html, real animals, MSA second-pattern check (cycle 12), sweep 13+14.
+
+## 17:55 — CORRECTION: no freeze; second-pattern card is not in the flow
+- v341 (a69b7d1) LIVE with all three builder-3 files: ar_animals 60, arz_animals 60, ar_decans 36.
+- The "freeze" did NOT reproduce: fresh session, storage cleared, MSA, 20-3-1996 -> core card at 2006 ms (polled every 500ms). Also rendered when the builder-3 animals were injected through a patched fetch. Earlier "tab busy" / forever-loading readings came from a sick browser session (that lease refused all commands afterwards).
+- So: no loop found in index.html. fitCard bounded (fs>11, guard 44), fitLine bounded (fs>16), longest string in ar_animals is 94 chars. No guard added.
+- REAL FINDING: `kind === 'second'` (line 549) is never inserted into state.steps (line 578: core,use,cost,traits,chals,merge,boosts,life,step,poll,offer,ask,share,partner,daily,bridge; only 'phase' and 'answer' are ever spliced in). ANI is read only in that branch, so the animals tables are unused by the UI today and no reader in any language or cycle sees an animal card.
+- Walked the full MSA reading on 1996 (cycle 12): core, strengths, catches, step, poll, offer, phase, share, partner, daily, bridge. No second-pattern card, phrase absent.
+- ASKED MAIN: does the second-pattern card belong in the flow (and where), or were the animals deliberately dropped? Sweep can proceed either way.
+- Stray published file to delete next deploy: app/content/testdata/ar_animals_b3.json (unused by the app).
