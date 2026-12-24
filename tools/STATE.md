@@ -484,3 +484,10 @@ long literary wording, not about the bridge type.
 - Sweep done: 0-28 (29 of 36). Remaining: 29-35.
 - Note: tools/STATE.md is tracked in the repo, so an uncommitted append blocks `git pull --rebase`. Commit it before pulling.
 - Next: decan 29, then 30 and 31. Also pending from Main: narrow the qa_en feminine-word rule to verb forms and direct address only (not possessed nouns), so it stops firing on en_m13 and en_m15.
+
+## 20:52 — v367: decan 29 swept; qa_en feminine rule narrowed
+- decan 29 (v367, ad111dd): arz 36->0, ar 36->0, en 36->0. images 9/9/8. Two rounds of collision fixes (paper/story/words in support, story in clash+need, كلام and وقت in arz/ar), now collisions none in all three. Card 28+29 formula 0/8 all three. Live verified at v367.
+- Sweep done: 0-29 (30 of 36). Remaining: 30-35 (6 decans).
+- rules.py: FEM_EN now fires only on pronouns/address (she, hers, herself, feminine); feminine nouns (sister, mother, wife, girl...) fire only when no determiner precedes them. Result: en_m13 2 errors -> 0, en_m15 1 -> 0. Real errors still caught.
+- Found in en_m16 (not mine, second builder's file): 5 "doubled word 'you'" errors in /detail/life/love/m, decans 26, 27, 32, 33, 35 ("With people close to you you mend..."). Reported to Main.
+- Next: decans 30 and 31, then 32-35, then 1994.
