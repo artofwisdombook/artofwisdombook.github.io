@@ -1,5 +1,5 @@
 // Service worker for /emo/ only. Its scope is this folder; it never touches the rest of the site.
-const V = 'emo-v6';
+const V = 'emo-v7';
 const SHELL = [
   './',
   './index.html',

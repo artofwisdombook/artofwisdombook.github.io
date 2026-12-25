@@ -334,14 +334,14 @@ function drawEye(cx, cy, w, h, style, gx, gy, glow, col, lid) {
     ctx.stroke();
   } else {
     const sm = Math.min(w, h);
-    roundedPath(cx - w / 2 + gx * w * 0.06, cy - h / 2, w, h, [sm * 0.26, sm * 0.26, sm * 0.26, sm * 0.26]);
+    roundedPath(cx - w / 2 + gx * w * 0.06, cy - h / 2 + (gy || 0) * h * 0.20, w, h, [sm * 0.46, sm * 0.46, sm * 0.46, sm * 0.46]);
     ctx.fill();
   }
   ctx.restore();
   if (lid > 0.02 && (!style || style === 'square')) {
     ctx.save();
     const sm2 = Math.min(w, h);
-    roundedPath(cx - w / 2, cy - h / 2, w, h, [sm2 * 0.26, sm2 * 0.26, sm2 * 0.26, sm2 * 0.26]);
+    roundedPath(cx - w / 2, cy - h / 2, w, h, [sm2 * 0.46, sm2 * 0.46, sm2 * 0.46, sm2 * 0.46]);
     ctx.clip();
     ctx.fillStyle = '#050508';
     ctx.fillRect(cx - w / 2, cy - h / 2, w, h * (0.12 + lid * 0.9));
@@ -479,7 +479,7 @@ function sparklePath(cx, cy, r) {
 // platform feet. No torso, no arms.
 function drawCreature(now, ew, blink, col) {
   const sq = P.squash;
-  const hs = ew * 1.62 * (1 + sq * 0.05);
+  const hs = ew * 1.55 * (1 + sq * 0.05);
   const bez = ew * 0.30;
   const scr = hs - bez;
   const rad = hs * 0.34;
@@ -503,7 +503,7 @@ function drawCreature(now, ew, blink, col) {
   // legs: thick, with a joint band at the top and a pin on the shin
   const legW = ew * 0.66;
   const legTop = botY - ew * 0.04;
-  const legBot = botY + ew * 1.58;
+  const legBot = botY + ew * 1.66;
   const legX = hs * 0.40;
   const kneeY = legTop + (legBot - legTop) * 0.46;
   if (sit < 0.5) {
@@ -513,20 +513,20 @@ function drawCreature(now, ew, blink, col) {
       const stepUp = Math.max(0, Math.sin(ph)) * ew * 0.22 * walkAmp;
       const endY = legBot + (side < 0 ? lift : -lift) - stepUp;
       const lg = ctx.createLinearGradient(side * legX - legW * 0.6, 0, side * legX + legW * 0.6, 0);
-      lg.addColorStop(0, '#3d3d4a');
-      lg.addColorStop(0.45, '#292932');
-      lg.addColorStop(1, '#15151b');
+      lg.addColorStop(0, '#fbfbfc');
+      lg.addColorStop(0.45, '#e2e2e7');
+      lg.addColorStop(1, '#bcbcc4');
       limb(side * legX, legTop, side * legX * 1.02 + stepX, endY, legW, lg);
       ctx.save();
-      ctx.fillStyle = '#43434f';
+      ctx.fillStyle = '#eeeef2';
       roundedPath(side * legX * 1.01 - legW * 0.62, kneeY - ew * 0.17, legW * 1.24, ew * 0.34, [ew * 0.12, ew * 0.12, ew * 0.12, ew * 0.12]);
       ctx.fill();
-      ctx.fillStyle = 'rgba(0,0,0,0.45)';
+      ctx.fillStyle = 'rgba(90,90,110,0.30)';
       roundedPath(side * legX * 1.01 - legW * 0.62, kneeY + ew * 0.10, legW * 1.24, ew * 0.06, [2, 2, 2, 2]);
       ctx.fill();
       ctx.restore();
       ctx.save();
-      ctx.fillStyle = '#33333d';
+      ctx.fillStyle = '#dcdce2';
       roundedPath(side * legX - legW * 0.60, legTop - ew * 0.06, legW * 1.20, ew * 0.26, [ew * 0.09, ew * 0.09, ew * 0.09, ew * 0.09]);
       ctx.fill();
       ctx.restore();
@@ -538,7 +538,7 @@ function drawCreature(now, ew, blink, col) {
     }
   } else {
     for (const side of [-1, 1]) {
-      limb(side * legX, legTop, side * legX * 1.55, legTop + ew * 0.18, legW, '#232329');
+      limb(side * legX, legTop, side * legX * 1.55, legTop + ew * 0.18, legW, '#e4e4e9');
     }
   }
 
@@ -552,7 +552,7 @@ function drawCreature(now, ew, blink, col) {
     ctx.save();
     ctx.translate(fx, fy);
     ctx.rotate(side * 0.10 - sit * 0.42 + Math.sin(ph) * 0.10 * walkAmp);
-    ctx.fillStyle = '#15151c';
+    ctx.fillStyle = '#c3c3cb';
     roundedPath(-ew * 0.70, ew * 0.10, ew * 1.40, ew * 0.62, [ew * 0.10, ew * 0.10, ew * 0.16, ew * 0.16]);
     ctx.fill();
     const fg = ctx.createLinearGradient(0, -ew * 0.26, 0, ew * 0.22);
@@ -562,7 +562,7 @@ function drawCreature(now, ew, blink, col) {
     ctx.fillStyle = fg;
     roundedPath(-ew * 0.70, -ew * 0.26, ew * 1.40, ew * 0.50, [ew * 0.16, ew * 0.16, ew * 0.10, ew * 0.10]);
     ctx.fill();
-    ctx.fillStyle = 'rgba(150,135,255,0.35)';
+    ctx.fillStyle = 'rgba(190,175,255,0.55)';
     roundedPath(-ew * 0.62, ew * 0.18, ew * 1.24, ew * 0.06, [3, 3, 3, 3]);
     ctx.fill();
     ctx.restore();
@@ -575,23 +575,23 @@ function drawCreature(now, ew, blink, col) {
   ctx.strokeStyle = '#4b3da0';
   ctx.lineWidth = ew * 0.16;
   ctx.beginPath();
-  ctx.arc(0, -hs * 0.02, hs * 1.13, Math.PI * 1.03, Math.PI * 1.97);
+  ctx.arc(0, -hs * 0.02, hs * 1.07, Math.PI * 1.02, Math.PI * 1.98);
   ctx.stroke();
   ctx.strokeStyle = 'rgba(150,138,255,0.50)';
   ctx.lineWidth = ew * 0.04;
   ctx.beginPath();
-  ctx.arc(0, -hs * 0.02, hs * 1.175, Math.PI * 1.06, Math.PI * 1.94);
+  ctx.arc(0, -hs * 0.02, hs * 1.115, Math.PI * 1.05, Math.PI * 1.95);
   ctx.stroke();
   ctx.restore();
 
   // the head shell: charcoal, rounded square
   ctx.save();
-  ctx.shadowColor = 'rgba(70,70,110,0.32)';
-  ctx.shadowBlur = 16;
+  ctx.shadowColor = 'rgba(120,130,170,0.30)';
+  ctx.shadowBlur = 18;
   const sg = ctx.createLinearGradient(0, topY, 0, botY);
-  sg.addColorStop(0, '#3a3a44');
-  sg.addColorStop(0.45, '#26262e');
-  sg.addColorStop(1, '#141418');
+  sg.addColorStop(0, '#ffffff');
+  sg.addColorStop(0.42, '#ececf0');
+  sg.addColorStop(1, '#c6c6ce');
   ctx.fillStyle = sg;
   roundedPath(-hs, topY, hs * 2, hs * 2, [rad, rad, rad, rad]);
   ctx.fill();
@@ -603,12 +603,16 @@ function drawCreature(now, ew, blink, col) {
   if (!back) {
   ctx.save();
   const bgr = ctx.createLinearGradient(0, topY, 0, botY);
-  bgr.addColorStop(0, '#a9a9b6');
-  bgr.addColorStop(0.45, '#84848f');
-  bgr.addColorStop(1, '#5b5b66');
+  bgr.addColorStop(0, '#f4f4f7');
+  bgr.addColorStop(0.42, '#d2d2d9');
+  bgr.addColorStop(1, '#a6a6b0');
   ctx.fillStyle = bgr;
   roundedPath(-scr - bez * 0.55, -scr - bez * 0.55, (scr + bez * 0.55) * 2, (scr + bez * 0.55) * 2, [rad * 0.88, rad * 0.88, rad * 0.88, rad * 0.88]);
   ctx.fill();
+  ctx.strokeStyle = 'rgba(255,255,255,0.55)';
+  ctx.lineWidth = Math.max(1, ew * 0.022);
+  roundedPath(-scr - bez * 0.55, -scr - bez * 0.55, (scr + bez * 0.55) * 2, (scr + bez * 0.55) * 2, [rad * 0.88, rad * 0.88, rad * 0.88, rad * 0.88]);
+  ctx.stroke();
   ctx.restore();
 
   // the black screen
@@ -629,16 +633,16 @@ function drawCreature(now, ew, blink, col) {
     // the back plate: plain charcoal, a seam down the middle, no screen
     ctx.save();
     const pg = ctx.createLinearGradient(0, topY, 0, botY);
-    pg.addColorStop(0, '#2f2f39');
-    pg.addColorStop(0.5, '#22222a');
-    pg.addColorStop(1, '#121218');
+    pg.addColorStop(0, '#f2f2f5');
+    pg.addColorStop(0.5, '#dcdce2');
+    pg.addColorStop(1, '#bcbcc4');
     ctx.fillStyle = pg;
     roundedPath(-hs * 0.90, topY + hs * 0.06, hs * 1.80, hs * 1.88, [rad * 0.86, rad * 0.86, rad * 0.86, rad * 0.86]);
     ctx.fill();
-    ctx.fillStyle = 'rgba(0,0,0,0.35)';
+    ctx.fillStyle = 'rgba(110,110,130,0.22)';
     roundedPath(-hs * 0.012, topY + hs * 0.20, hs * 0.024, hs * 1.55, [2, 2, 2, 2]);
     ctx.fill();
-    ctx.fillStyle = 'rgba(120,120,150,0.16)';
+    ctx.fillStyle = 'rgba(255,255,255,0.65)';
     roundedPath(-hs * 0.34, topY + hs * 1.42, hs * 0.68, hs * 0.12, [hs * 0.06, hs * 0.06, hs * 0.06, hs * 0.06]);
     ctx.fill();
     ctx.restore();
@@ -646,7 +650,7 @@ function drawCreature(now, ew, blink, col) {
 
   // headphone cups (drawn before the shell so the shell overlaps them)
   for (const side of [-1, 1]) {
-    const cxh = side * (hs + ew * 0.42);
+    const cxh = side * (hs + ew * 0.20);
     const cyh = ew * 0.06;
     ctx.save();
     ctx.shadowColor = 'rgba(90,70,220,0.55)';
@@ -657,20 +661,20 @@ function drawCreature(now, ew, blink, col) {
     hg.addColorStop(1, '#2f2568');
     ctx.fillStyle = hg;
     ctx.beginPath();
-    ctx.ellipse(cxh, cyh, ew * 0.56, ew * 0.64, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh, cyh, ew * 0.42, ew * 0.58, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
     ctx.save();
     ctx.fillStyle = '#14121f';
     ctx.beginPath();
-    ctx.ellipse(cxh + side * ew * 0.06, cyh, ew * 0.32, ew * 0.42, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh + side * ew * 0.05, cyh, ew * 0.24, ew * 0.38, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
     ctx.save();
     ctx.strokeStyle = 'rgba(110,235,225,0.85)';
     ctx.lineWidth = ew * 0.055;
     ctx.beginPath();
-    ctx.ellipse(cxh + side * ew * 0.06, cyh, ew * 0.22, ew * 0.31, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh + side * ew * 0.05, cyh, ew * 0.165, ew * 0.28, 0, 0, Math.PI * 2);
     ctx.stroke();
     ctx.restore();
   }
@@ -740,11 +744,11 @@ function render(now) {
   const ledgeY = H * 0.80;
   const u0 = Math.min(W * 0.86, H * 0.46);
   const ew0 = u0 * 0.205;
-  const feetH = ew0 * 4.02;
+  const feetH = ew0 * 3.93;
   const dtR = lastRenderAt ? Math.min(60, now - lastRenderAt) : 16;
   lastRenderAt = now;
   const dxStand = standTargetX - standX;
-  const wantWalk = Math.abs(dxStand) > 2.5 && !P.sit;
+  const wantWalk = Math.abs(dxStand) > 2.5 && !P.sit && !frozen;
   walkAmp += ((wantWalk ? 1 : 0) - walkAmp) * 0.08;
   if (wantWalk) {
     const step = Math.min(Math.abs(dxStand), 54 * dtR / 1000);
@@ -775,8 +779,8 @@ function render(now) {
   const gap = ew * 0.40;
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
-  const eh = ew * 0.62 * open;
-  const wEye = ew * 0.70 * (1 + P.wide * 0.06);
+  const eh = ew * 0.40 * open;
+  const wEye = ew * 0.78 * (1 + P.wide * 0.06);
   const dome = P.squint > 0.55;
 
   fall += (fallTarget - fall) * 0.10;
@@ -1000,6 +1004,37 @@ beh('shiver', { w: 0.7, cd: 22000, moods: { sleepy: 1.4, annoyed: 1.2, bored: 0.
 
 beh('proud', { w: 0.9, cd: 24000, moods: { content: 2, excited: 1.4 },
   run: () => { act([{ p: S(EX.grin, { scale: 1.05, oy: -5, glow: 1.25 }), d: 900 }, { p: EX.smile, d: 500 }]); sfx('trill'); } });
+
+// Manner: the small things it does on its own, and how it handles being
+// interrupted. These sit on top of the behaviour library, not beside it.
+
+function glanceUp() {
+  act([{ p: S(EX.smile, { gy: -0.95, oy: -5, tilt: 0.04, open: 1.08, wide: 0.35, mCurve: 0.6 }), d: 720 },
+       { p: S(EX.smile, { gy: -0.65, oy: -2 }), d: 480 },
+       { p: EX.smile, d: 380 }], 150);
+}
+
+beh('glance_up', { w: 1.5, cd: 10000, moods: { content: 1.9, bored: 1.7, playful: 1.2, sleepy: 0.8, annoyed: 1, excited: 1 },
+  run: () => { glanceUp(); sfx('hmm'); } });
+
+beh('check_seen', { w: 1.3, cd: 14000, moods: { content: 1.6, playful: 2, excited: 1.8, bored: 1, annoyed: 0.8, sleepy: 0.6 },
+  run: () => {
+    sfx('pop');
+    act([{ p: S(EX.grin, { oy: -5, scale: 1.03, glow: 1.2 }), d: 520 },
+         { p: S(EX.oh, { gx: 0.75, wide: 0.55, mOpen: 0.30, oy: -3 }), d: 640 },
+         { p: S(EX.smile, { gx: 0.3 }), d: 420 }], 120);
+  } });
+
+beh('sulk_peek', { w: 1.2, cd: 19000, moods: { annoyed: 3, bored: 1.6, content: 1.2, playful: 1.4, sleepy: 0.8, excited: 0.8 },
+  run: () => {
+    yawTarget = Math.PI * 0.94;
+    act([{ p: S(EX.flat, { tilt: 0.05 }), d: 1000 }]);
+    setTimeout(() => { yawTarget = Math.PI * 0.42; }, 1150);
+    setTimeout(() => { act([{ p: S(EX.peek, { gx: -0.7 }), d: 700 }]); }, 1200);
+    setTimeout(() => { yawTarget = Math.PI * 0.94; }, 2050);
+    setTimeout(() => { yawTarget = 0; }, 2750);
+    setTimeout(() => { sfx('hmm'); }, 2800);
+  } });
 
 beh('turn_about', { w: 1.1, cd: 21000, moods: { content: 1.4, playful: 1.8, bored: 1.2, excited: 1.3 },
   run: () => {
@@ -1393,6 +1428,7 @@ cv.addEventListener('pointerdown', (e) => {
   if (asleep) wake();
   dragging = true; dragStart = performance.now(); dragMoved = 0;
   touchEye = eyeHit(e.clientX, e.clientY); touchAt = performance.now();
+  if (started && !touchEye) interruptOffended();
   T.gx = clamp((e.clientX / W - 0.5) * 2.4, -1, 1);
   T.gy = clamp((e.clientY / H - 0.5) * 2.4, -1, 1);
   clearTimeout(dragTimer);
@@ -1453,7 +1489,8 @@ cv.addEventListener('pointerup', () => {
     const now = performance.now();
     tapCount = now - lastTapAt < 420 ? tapCount + 1 : 1;
     lastTapAt = now;
-    if (tapCount >= 3) { tapCount = 0; fire('poke_back', now); }
+    if (upAt - interruptedAt < 500) { fire('pet_away', now); }
+    else if (tapCount >= 3) { tapCount = 0; fire('poke_back', now); }
     else if (mood === 'annoyed' || mood === 'sleepy') fire('pet_away', now);
     else { fire('tap_happy', now); nudge('content', 0.6); }
   }
@@ -1521,6 +1558,18 @@ function knockOver(dir) {
 }
 
 // ---- shaken, and tilted -------------------------------------------------
+
+let interruptedAt = 0;
+function interruptOffended() {
+  const now = performance.now();
+  if (actUntil < now + 260) return false;
+  act([{ p: S(EX.flat, { oy: 4, tilt: 0.08, squint: 0.45, mCurve: -0.45, mOpen: 0.14 }), d: 850 },
+       { p: S(EX.smile, { tilt: 0.03 }), d: 420 }]);
+  sfx('grumble');
+  nudge('annoyed', 1.7);
+  interruptedAt = now;
+  return true;
+}
 
 function gotShaken() {
   if (fallen) return;
