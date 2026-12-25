@@ -1,0 +1,200 @@
+{
+ "11": {
+  "name": {
+   "m": "The One Who Laughs at Himself First",
+   "f": "The One Who Gets There First"
+  },
+  "bridge": {
+   "m": "Someone was about to talk about you at the gathering. You got there first and laughed at yourself. Everyone laughed and no one carried on. The story ended before it started. No one knew it had stung. And the joke will stay on you, and no one will know what is behind it.",
+   "f": "Someone at the gathering was about to talk about you. Getting there first is what you did, with a laugh at your own expense. The laughing started and no one carried on with it. The story was finished before anyone finished it. That it stung was felt by no one. And the joke stays on you, and what is behind it stays unknown."
+  },
+  "detail": {
+   "image": {
+    "m": "A man laughing while telling a story against himself.",
+    "f": "A woman laughing while telling a story against herself."
+   },
+   "traits": [
+    {
+     "m": "You laugh at yourself before anyone gets there.",
+     "f": "The laugh at yourself comes before anyone else's."
+    },
+    {
+     "m": "You can tell a mistake you made and make it a joke.",
+     "f": "A mistake of yours gets told, and it lands as a joke."
+    },
+    {
+     "m": "You would rather say it about yourself first.",
+     "f": "Saying it about yourself first is the way you keep it."
+    },
+    {
+     "m": "You can make people laugh without cutting anyone.",
+     "f": "People get made to laugh, and nobody gets cut."
+    },
+    {
+     "m": "You would look light even when you are not.",
+     "f": "Light is how you look, whether or not you are."
+    },
+    {
+     "m": "You can turn a heavy thing into laughing.",
+     "f": "A heavy thing gets turned into laughing."
+    },
+    {
+     "m": "You would let them laugh at you rather than be upset.",
+     "f": "The laughing at you beats anyone being upset."
+    },
+    {
+     "m": "You know when to stop after the joke.",
+     "f": "The stopping after the joke is something you know."
+    },
+    {
+     "m": "You would be the happy one in the middle of people.",
+     "f": "Happy is what you are in the middle of people."
+    },
+    {
+     "m": "You can tell a joke from a wound.",
+     "f": "A joke and a wound are two different things to you."
+    },
+    {
+     "m": "People think nothing touches you, and you let them.",
+     "f": "Nothing looks like it touches you, and you leave it so."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one will ask whether that joke hurt.",
+     "f": "The question of whether it hurt will not be asked."
+    },
+    {
+     "m": "You will never hear someone say they saw the sting.",
+     "f": "The words saying they saw it will not come."
+    },
+    {
+     "m": "You laugh and no one knows what you felt.",
+     "f": "The laughing goes on, and what you felt stays unknown."
+    },
+    {
+     "m": "The laughing that happened is no measure of what you need.",
+     "f": "The laughing is no measure of what you need."
+    },
+    {
+     "m": "You get there first and lose something doing it.",
+     "f": "Getting there first costs you something each time."
+    },
+    {
+     "m": "You look light and you are not light.",
+     "f": "Light on the outside, and not light at all."
+    },
+    {
+     "m": "You are in the middle of the laughing and no one sees you.",
+     "f": "The middle of the laughing is where you are, unseen."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person that joke hurt.",
+     "f": "Say to one person that the joke hurt."
+    },
+    {
+     "m": "Stay quiet once without laughing at yourself.",
+     "f": "Once, stay quiet and do not laugh at yourself."
+    },
+    {
+     "m": "Tell something true about yourself with no joke in it.",
+     "f": "Tell one true thing about yourself with no joke attached."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay light at work, and people like you for it. The laughing covers what is behind it.",
+     "f": "Light is what you stay at work, and people like you for it. What sits behind the laughing stays covered."
+    },
+    "love": {
+     "m": "You laugh at yourself in front of your partner, and it makes them laugh. Some nights they feel you do not open.",
+     "f": "The laughing at yourself reaches your partner, and it makes them laugh. Some evenings the not-opening is felt."
+    },
+    "pressure": {
+     "m": "The joke lands wrong and you keep laughing, and the room stays easy. Then the laughing is gone and the room is yours.",
+     "f": "Under the laugh the room steadies, and the joke passes. Then the laughing stops and the room is yours."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you laughed",
+      "f": "When you laughed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The laughing",
+      "f": "The laughing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else takes",
+      "f": "What someone else takes"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You laughed before them, and no one asked.",
+    "f": "The laughing came from you first, and nobody asked."
+   },
+   "step": {
+    "m": "Write one thing that stung and you laughed at.",
+    "f": "Put down one thing that stung and you laughed at."
+   }
+  }
+ }
+}

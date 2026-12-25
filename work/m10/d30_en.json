@@ -1,0 +1,200 @@
+{
+ "30": {
+  "name": {
+   "m": "The one who would not move the workshop",
+   "f": "The one who kept the workshop where it stood"
+  },
+  "bridge": {
+   "m": "The workshop grew and needed a bigger place. People told you to move it to the city. You refused. It stayed in the small town. The young left to look for work, and the trade that was here will not come back. The risk is a town that stays small because you held it.",
+   "f": "The workshop grew past its walls. They told you to take it to the city. You said no. It kept its place in the small town. The young went off to look for work, and the trade that was here will not come back. The cost is a town held small by one person's choice."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a small workshop with people working around him.",
+    "f": "A woman standing in a small workshop, watching the work."
+   },
+   "traits": [
+    {
+     "m": "You would not move the workshop out of the town, even for the money elsewhere.",
+     "f": "The town kept the workshop, whatever the money elsewhere."
+    },
+    {
+     "m": "You ask the people who work with you before you decide.",
+     "f": "The people who work with you get asked before any decision."
+    },
+    {
+     "m": "You know the names of the men who work for you and their kids.",
+     "f": "The names of everyone who works for you, and their kids, are known to you."
+    },
+    {
+     "m": "You repair the old machine instead of buying a new one.",
+     "f": "The old machine gets repaired instead of replaced."
+    },
+    {
+     "m": "You would teach a young lad the trade rather than hire one ready-made.",
+     "f": "A young lad gets taught the trade rather than hiring one ready-made."
+    },
+    {
+     "m": "You would earn less and stay in the town.",
+     "f": "Less money is fine as long as the town keeps you."
+    },
+    {
+     "m": "You can refuse a partner who wants to expand fast.",
+     "f": "A partner who wants to expand fast gets a no from you."
+    },
+    {
+     "m": "You would stand at the bench yourself, not sit in an office.",
+     "f": "The bench is where you stand, not an office."
+    },
+    {
+     "m": "You would lend the people who work for you before payday.",
+     "f": "Before payday, the people who work for you get lent to."
+    },
+    {
+     "m": "You would stay where people know your name.",
+     "f": "The place where people know your name is where you stay."
+    },
+    {
+     "m": "People see a workshop owner, and you see a man responsible for households.",
+     "f": "They see a workshop owner; you see a woman responsible for households."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The young left the town, and they are not coming back.",
+     "f": "The town's young went, and the returning does not happen."
+    },
+    {
+     "m": "The trade that was here will not come back.",
+     "f": "The trade that was here is gone for good."
+    },
+    {
+     "m": "Your son will not take the workshop, because there is nothing in it for him.",
+     "f": "Your son turns the workshop down, since nothing in it is enough."
+    },
+    {
+     "m": "You see an empty street where the shops used to be.",
+     "f": "The street you see is empty where shops used to stand."
+    },
+    {
+     "m": "The workshop could have carried the town, and no one will ever know that.",
+     "f": "This town could have been carried by the workshop, and no one will know it."
+    },
+    {
+     "m": "You still count how many left the town.",
+     "f": "The count of who left the town still runs in you."
+    },
+    {
+     "m": "You hold on to a place where no one sees the effort.",
+     "f": "The place you hold is one where the effort goes unseen."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down the name of one person who left the town.",
+     "f": "Put down one name of someone who left the town."
+    },
+    {
+     "m": "Ask your son what he wants from the workshop.",
+     "f": "Your son gets asked what he wants from the workshop."
+    },
+    {
+     "m": "Count how many households live off this work.",
+     "f": "Count the households that live off this work."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The workshop is your whole work now, and you hold it. Some evenings you see an empty town.",
+     "f": "The workshop is your whole work now, and it is held. Some evenings the town looks empty."
+    },
+    "love": {
+     "m": "You stay in the town, and your partner is comfortable. Some evenings it feels like a stopped clock.",
+     "f": "The town keeps you, and your partner is comfortable. Some evenings the standing still shows."
+    },
+    "pressure": {
+     "m": "When prices rise you hold the town, and it makes things harder. The people around you leave without saying.",
+     "f": "When prices rise the town still holds, and it makes things harder. The people around you leave without a word."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Who left",
+      "f": "Who left"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else took",
+      "f": "What someone else took"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You held the workshop in place, and the town stayed small. What the town lost is counted by no one.",
+    "f": "The workshop was held in place, and the town stayed small. Nobody counts what the town lost."
+   },
+   "step": {
+    "m": "Ask your son how he sees the workshop.",
+    "f": "Ask your son how the workshop looks to him."
+   }
+  }
+ }
+}

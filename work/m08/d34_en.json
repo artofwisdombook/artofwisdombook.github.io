@@ -1,0 +1,200 @@
+{
+ "34": {
+  "name": {
+   "m": "The One Who Said I Don't Know",
+   "f": "The One Who Said She Didn't Know"
+  },
+  "bridge": {
+   "m": "Everything was in your hands like every time. Someone asked you about something at the gathering. You stopped and had no answer. You said I don't know. The words came out and you could not believe you said them. The room went quiet for a moment. Then someone took the thing out of your hands and did it. And nobody said a bad word.",
+   "f": "All of it was in your hands like every time. Someone asked about something at the gathering. The stopping happened, and no answer was there. I don't know came out, and you could not believe it. For a moment the room went quiet. Then the thing got taken out of your hands and done by someone else. And no bad word came from anyone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in the kitchen with his hand letting go of the plate.",
+    "f": "A woman in the kitchen with her hand letting go of the plate."
+   },
+   "traits": [
+    {
+     "m": "You ask yourself before you answer.",
+     "f": "The asking yourself comes before the answer."
+    },
+    {
+     "m": "You can say I don't know.",
+     "f": "I don't know is a thing you can say."
+    },
+    {
+     "m": "You let someone help when they step forward.",
+     "f": "Someone stepping forward gets let in."
+    },
+    {
+     "m": "You can watch someone else do it.",
+     "f": "Watching someone else do it is something you can manage."
+    },
+    {
+     "m": "Something getting taken off you feels like relief.",
+     "f": "Relief is what a thing taken off your hands feels like."
+    },
+    {
+     "m": "You know not everything has to come from you.",
+     "f": "Not everything coming from you is something you know."
+    },
+    {
+     "m": "You can let the plate fall.",
+     "f": "The plate falling is something you can let happen."
+    },
+    {
+     "m": "You would rather say the truth than cover it.",
+     "f": "The truth comes out before the covering does."
+    },
+    {
+     "m": "You can see the people standing around you.",
+     "f": "The people standing around you get seen."
+    },
+    {
+     "m": "You would rather thank the one who helped than apologise.",
+     "f": "Thanks goes to whoever helped, not an apology."
+    },
+    {
+     "m": "You feel lighter after saying I don't know.",
+     "f": "Something gets lighter after I don't know."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel everyone saw you.",
+     "f": "Everyone seeing you is how it will feel."
+    },
+    {
+     "m": "You will be afraid someone thinks you are weak.",
+     "f": "Being thought weak will be the fear."
+    },
+    {
+     "m": "You will feel the time stop for a moment.",
+     "f": "The time will seem to stop for a moment."
+    },
+    {
+     "m": "You will find out no one was upset.",
+     "f": "No one being upset is what you will find."
+    },
+    {
+     "m": "You will think about it a lot afterwards.",
+     "f": "The moment will get replayed a lot afterwards."
+    },
+    {
+     "m": "You will end up explaining why you did not know.",
+     "f": "Explaining why you did not know comes later."
+    },
+    {
+     "m": "You will feel something broke and you cannot name it.",
+     "f": "Something will feel broken, and unnameable."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say I don't know when you don't.",
+     "f": "I don't know gets said when it is true."
+    },
+    {
+     "m": "Let someone take something off you.",
+     "f": "Something gets taken off you by someone."
+    },
+    {
+     "m": "Sit with whoever helped and thank them.",
+     "f": "Whoever helped gets sat with and thanked."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the meeting you said I don't know and everyone was surprised. Then someone opened a laptop and solved it.",
+     "f": "In the meeting I don't know came out and everyone was surprised. Then a laptop got opened and the thing got solved."
+    },
+    "love": {
+     "m": "You told the one beside you that you cannot keep going today, and it stopped them. They sat with you instead of leaving.",
+     "f": "The person beside you got told you cannot keep going today, and it stopped them. The sitting with you happened instead of leaving."
+    },
+    "pressure": {
+     "m": "The moment comes and the thing drops out of your hands. Someone else picks it up while you stand there.",
+     "f": "The thing gets let go from your hands when the moment comes. It gets picked up by someone else, and you stay standing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stopped",
+      "f": "When You Stopped"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Words",
+      "f": "The Words"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Happened Next",
+      "f": "What Happened Next"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said I don't know, and nothing came after it.",
+    "f": "I don't know was said in front of everyone, and nothing fell."
+   },
+   "step": {
+    "m": "Say I don't know about one thing today.",
+    "f": "I don't know gets said about one thing today."
+   }
+  }
+ }
+}

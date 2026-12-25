@@ -1,0 +1,200 @@
+{
+ "33": {
+  "name": {
+   "m": "The One Whose Birthday Is an Ordinary Day",
+   "f": "The One Whose Birthday Passes Unnoticed"
+  },
+  "bridge": {
+   "m": "Today is your birthday. You got up and did your work like any day. Someone said happy birthday on the phone. You said thanks and carried on. At night you ate an ordinary dinner. Ask what you would like to do, and you say there is nothing worth it.",
+   "f": "The date is yours today. Up and working like any day. Happy birthday came down the phone from someone. Thanks came back, and the day carried on. At night the dinner was an ordinary one. Ask what you would like to do, and nothing worth it is what you say."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at his desk on his birthday, working.",
+    "f": "A woman at her desk on her birthday, working."
+   },
+   "traits": [
+    {
+     "m": "You call your birthday an ordinary day.",
+     "f": "An ordinary day is what your birthday gets called."
+    },
+    {
+     "m": "You would rather work on your own day.",
+     "f": "Working on your own day is what you prefer."
+    },
+    {
+     "m": "You remember everyone's birthdays.",
+     "f": "Everyone's birthdays stay with you."
+    },
+    {
+     "m": "You are glad about a small message.",
+     "f": "A small message is enough to gladden you."
+    },
+    {
+     "m": "You would rather not have a party.",
+     "f": "No party is what you would rather have."
+    },
+    {
+     "m": "You say you do not like attention.",
+     "f": "Attention is not something you like, you say."
+    },
+    {
+     "m": "You are hurt if someone forgets and you will not say.",
+     "f": "Being forgotten will hurt, and it will go unsaid."
+    },
+    {
+     "m": "You would rather give on other people's days.",
+     "f": "Other people's days get the gifts."
+    },
+    {
+     "m": "You buy yourself something small and hide it.",
+     "f": "Something small gets bought for yourself, and kept quiet."
+    },
+    {
+     "m": "You say you will do something next year.",
+     "f": "Next year is when you say you will do something."
+    },
+    {
+     "m": "You feel asking for attention is heavy.",
+     "f": "Asking for attention feels heavy."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Years will pass and no one will know your date.",
+     "f": "Years will pass with everyone forgetting your date."
+    },
+    {
+     "m": "You will be hurt on your own day and say nothing.",
+     "f": "The hurt will land on your own day and stay unspoken."
+    },
+    {
+     "m": "You will feel celebrating is not yours to have.",
+     "f": "Celebrating will feel like something not owed to you."
+    },
+    {
+     "m": "You will get used to the day passing plain.",
+     "f": "The plain passing of the day will become the habit."
+    },
+    {
+     "m": "You will find yourself working more on your own day.",
+     "f": "More work will get done on your own day."
+    },
+    {
+     "m": "You will be afraid to ask someone to remember.",
+     "f": "Asking someone to remember will feel too much."
+    },
+    {
+     "m": "You will feel the year went by with nothing done for you.",
+     "f": "The year will go by with nothing done for you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Do something small for yourself today.",
+     "f": "Something small for yourself gets done today."
+    },
+    {
+     "m": "Tell someone today is your birthday.",
+     "f": "Someone gets told today is your birthday."
+    },
+    {
+     "m": "Ask someone to go out with you.",
+     "f": "Someone gets asked to go out with you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work on your birthday and no one at work knows. At the end of the day you close the laptop like any day.",
+     "f": "Your birthday gets worked through and no one at work knows. At the end of the day the laptop closes like any day."
+    },
+    "love": {
+     "m": "You build the birthday of the person you come home to down to the details, and it makes them glad. On your own day you say nothing.",
+     "f": "The birthday of the person you come home to gets built down to the details, and it makes them glad. On your own day the silence stays."
+    },
+    "pressure": {
+     "m": "The date comes round and your birthday moves to next year. Then the years turn out to have gone.",
+     "f": "Your birthday gets moved to next year when the date comes round. Then the years are found to have gone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When the Day Passed",
+      "f": "When the Day Passed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Date",
+      "f": "The Date"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Passes",
+      "f": "What Passes"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your birthday went by like any day, and no one noticed.",
+    "f": "Your birthday passed plain, and no one knew about it."
+   },
+   "step": {
+    "m": "Tell one person today is your day.",
+    "f": "One person gets told today is your day."
+   }
+  }
+ }
+}

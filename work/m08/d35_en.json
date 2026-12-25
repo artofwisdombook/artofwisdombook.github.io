@@ -1,0 +1,200 @@
+{
+ "35": {
+  "name": {
+   "m": "The One Somebody Knows",
+   "f": "The One Somebody Finally Knows"
+  },
+  "bridge": {
+   "m": "After what happened at the gathering, someone sat down next to you on the stairs. They did not ask about work or the house. They asked what the hardest thing was that you went through. You sat quiet for a while. Then you talked. You said things you had never said out loud. They heard all of it and did not cut in. And when you stood up, someone knew you.",
+   "f": "After what happened at the gathering, someone sat down on the stairs beside you. Work and the house were not what they asked about. The question was what the hardest thing was. For a while the quiet stayed. Then the talking started. Things came out that had never been said out loud. All of it was heard without a single interruption. And when you stood up, you were known."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the stairs with someone, telling them something true.",
+    "f": "A woman on the stairs with someone, telling them something true."
+   },
+   "traits": [
+    {
+     "m": "You can talk when someone asks for real.",
+     "f": "Talking comes when the asking is real."
+    },
+    {
+     "m": "You tell the ones who want to know from the ones passing through.",
+     "f": "The ones who want to know are easy to tell from the ones passing through."
+    },
+    {
+     "m": "You would rather one person know you than many praise you.",
+     "f": "One person knowing you beats many praising you."
+    },
+    {
+     "m": "You can hear yourself while you talk.",
+     "f": "Hearing yourself while talking is possible for you."
+    },
+    {
+     "m": "You are glad when someone remembers a thing you said.",
+     "f": "A thing you said getting remembered is a glad thing."
+    },
+    {
+     "m": "You would rather sit quiet with one than talk to many.",
+     "f": "Quiet with one beats talking to many."
+    },
+    {
+     "m": "You can tell it without making it pretty.",
+     "f": "The telling happens without making it pretty."
+    },
+    {
+     "m": "You are afraid to talk and you talk anyway.",
+     "f": "The fear shows up and the talking happens anyway."
+    },
+    {
+     "m": "You know who deserves to hear it.",
+     "f": "Who deserves to hear it is known to you."
+    },
+    {
+     "m": "You would rather sit beside someone than sit alone.",
+     "f": "Sitting beside someone beats sitting alone."
+    },
+    {
+     "m": "You feel the one who knows you is close now.",
+     "f": "Whoever knows you feels close now."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel the words came out of you.",
+     "f": "The words will feel like they came out of you."
+    },
+    {
+     "m": "You will be afraid you said too much.",
+     "f": "Saying too much will be the fear."
+    },
+    {
+     "m": "You will find someone saw you and not know what to do.",
+     "f": "Someone seeing you will leave you unsure what to do."
+    },
+    {
+     "m": "You will feel the praise got quieter.",
+     "f": "The praise will go quieter."
+    },
+    {
+     "m": "You will need time to get used to it.",
+     "f": "Time will be needed to get used to it."
+    },
+    {
+     "m": "You will find someone remembers what you said.",
+     "f": "What you said will turn out to be remembered."
+    },
+    {
+     "m": "You will feel something changed and is not coming back.",
+     "f": "Something will have changed and will not come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit with the one who asked and finish the story.",
+     "f": "The story gets finished with the one who asked."
+    },
+    {
+     "m": "Say one true thing about your day.",
+     "f": "One true thing about your day goes out."
+    },
+    {
+     "m": "Let someone know you a little more.",
+     "f": "A little more of you gets known."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work one person now knows you get tired, and it changed the meetings. You say your view without walking around it.",
+     "f": "At work one person now knows you get tired, and the meetings changed. Your view goes out without walking around it."
+    },
+    "love": {
+     "m": "The person beside you knows something about you now, and it brought them closer. You talk without waiting for the question.",
+     "f": "Something about you is known now by your partner, and it brought them closer. The talking starts without waiting for the question."
+    },
+    "pressure": {
+     "m": "The pressure comes and there is someone you can call now. The world is not easier, but there is someone.",
+     "f": "Under pressure someone can be called now. The world is not easier, but you are not alone in it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When They Sat Down",
+      "f": "When They Sat Down"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Story",
+      "f": "The Story"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Changed",
+      "f": "What Changed"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Someone knows you now, and the praise went quiet.",
+    "f": "One person knows you now, and the praise got a little quieter."
+   },
+   "step": {
+    "m": "Sit with whoever asks for real and tell them one true thing.",
+    "f": "Sit with whoever asks for real and give them one true thing."
+   }
+  }
+ }
+}

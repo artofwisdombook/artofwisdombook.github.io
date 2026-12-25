@@ -1,0 +1,200 @@
+{
+ "24": {
+  "name": {
+   "m": "The One Who Is Still Apologising",
+   "f": "The One Who Has Not Stopped Apologising"
+  },
+  "bridge": {
+   "m": "You did something wrong years ago. You apologised. People forgave you. And you are still apologising. Every time you open the story from the beginning. People call it responsibility, and you feel you are still in debt. The risk is living in the day you got it wrong.",
+   "f": "Years ago you did something wrong. You apologised. They forgave you. And you have not stopped apologising. Each time the story gets opened from the start. They call it responsibility; you feel the debt is still standing. The risk is living in the day it happened."
+  },
+  "detail": {
+   "image": {
+    "m": "A man writing an old apology again, the people around it silent.",
+    "f": "A woman going back to an old letter, editing it."
+   },
+   "traits": [
+    {
+     "m": "You keep apologising for something people have forgotten.",
+     "f": "You apologise for a thing they have already forgotten."
+    },
+    {
+     "m": "You remember the mistake in detail, and you do not set it down.",
+     "f": "The mistake stays in detail, and you do not put it down."
+    },
+    {
+     "m": "You ask yourself every year whether you have paid it off.",
+     "f": "Each year you ask whether it has been paid off."
+    },
+    {
+     "m": "You hold the responsibility after people forgave you.",
+     "f": "The responsibility stays after the forgiveness."
+    },
+    {
+     "m": "You explain that you are still in debt, even when they say it is over.",
+     "f": "You tell them the debt stands, even when they say it is closed."
+    },
+    {
+     "m": "You stay in the place you got it wrong, and you do not move from it.",
+     "f": "You stay where it happened, and do not move."
+    },
+    {
+     "m": "The mistake became a lesson for you, not an ending.",
+     "f": "The mistake turned into a lesson rather than an end."
+    },
+    {
+     "m": "You hold the name that was hurt, and you do not change it.",
+     "f": "The name that got hurt stays written."
+    },
+    {
+     "m": "You keep asking the one who was hurt, even when they would rather not remember.",
+     "f": "You ask the one who was hurt, when they would rather forget."
+    },
+    {
+     "m": "You stay honest in the apology, even when it gets heavy.",
+     "f": "The apology stays honest, heavy as it is."
+    },
+    {
+     "m": "People learn from you that an apology is not a word you say and finish.",
+     "f": "People learn from you that apologising is not a word you say and close."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The apology has become words in an empty room, and nobody hears it.",
+     "f": "The apology is now speech in an empty room."
+    },
+    {
+     "m": "You will never know who you would have been if you had forgiven yourself.",
+     "f": "The person you would have been had you forgiven yourself is someone you will never meet."
+    },
+    {
+     "m": "The one who was hurt is trying to forget, and you keep bringing it back.",
+     "f": "He is trying to forget, and you keep returning it to him."
+    },
+    {
+     "m": "You hold an old guilt instead of living today.",
+     "f": "Old guilt gets held instead of today being lived."
+    },
+    {
+     "m": "You make people quiet about the new mistake, because you are still on the old one.",
+     "f": "They stay quiet about new mistakes, since you are still on the old one."
+    },
+    {
+     "m": "You measure yourself by the mistake and not by what you did after.",
+     "f": "The mistake is the measure, not what followed it."
+    },
+    {
+     "m": "You keep talking about the apology until people feel you are asking for something.",
+     "f": "The apology gets retold until it sounds like a request."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the mistake you are still apologising for, and what you did after it.",
+     "f": "Put down the mistake, and the things you did after it."
+    },
+    {
+     "m": "Ask the one who was hurt, once, and listen without explaining.",
+     "f": "Ask the one who was hurt, once, and do not explain."
+    },
+    {
+     "m": "Set a day when you decide the story is finished.",
+     "f": "Name a day when the story ends."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You hold the responsibility for an old mistake, and people respect it. Sometimes it makes them hesitate before they carry anything new with you.",
+     "f": "You hold responsibility for an old mistake, and it earns respect. Some of the time it makes them careful about carrying anything new with you."
+    },
+    "love": {
+     "m": "You apologise more than once in a relationship, and it builds responsibility. The person with you feels they are still paying for something old.",
+     "f": "You apologise more than once in a relationship, and responsibility grows. They feel they are still paying for something old."
+    },
+    "pressure": {
+     "m": "When things press, you go back to the old story, and it weighs on you. The people around you do not see why it is still there.",
+     "f": "Under pressure you return to the old story, and it gets heavy. Everyone around you cannot see why it is still there."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Got It Wrong",
+      "f": "When You Got It Wrong"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Apology Nobody Hears",
+      "f": "The Apology Nobody Hears"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Version You Never Meet",
+      "f": "The Version You Never Meet"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do to Others",
+      "f": "What You Do to Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep apologising, and the apology is duty and not habit, and people know you will not forget.",
+    "f": "You keep apologising, and it is duty rather than habit, and people know you will not forget."
+   },
+   "step": {
+    "m": "Write the date of the story, and what you will do to end it.",
+    "f": "Write the date it began, and what will end it."
+   }
+  }
+ }
+}

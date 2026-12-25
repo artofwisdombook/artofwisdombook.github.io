@@ -1,0 +1,200 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Says He Is Fine",
+   "f": "The One Who Says She Is Fine"
+  },
+  "bridge": {
+   "m": "People ask how you do it. You say you are fine. Work and family and problems all keep moving, and nobody sees anything. Everyone takes from you and you are happy to give. And you will keep saying fine while you are not.",
+   "f": "People ask how you manage it. The answer is that you are fine. Work and family and problems all keep moving, and no one is watching closely. Everyone takes from you, and you are glad to give. And the fine will keep coming out of your mouth while you are not."
+  },
+  "detail": {
+   "image": {
+    "m": "A man carrying three bags in one hand, his face calm.",
+    "f": "A woman carrying two bags in one hand, her face calm."
+   },
+   "traits": [
+    {
+     "m": "You say you are fine before anyone asks.",
+     "f": "Fine comes out of you before the question does."
+    },
+    {
+     "m": "You laugh while carrying more than you can.",
+     "f": "The laugh is there while you carry more than you can."
+    },
+    {
+     "m": "You make the work look easy in front of people.",
+     "f": "The work looks easy to people because you want it to."
+    },
+    {
+     "m": "You help everyone and ask for nothing.",
+     "f": "Help reaches everyone, and no one hears a request from you."
+    },
+    {
+     "m": "You listen to other people's problems while you have your own.",
+     "f": "Other people's problems get heard, and yours stay with you."
+    },
+    {
+     "m": "You can get out of any situation with a smile.",
+     "f": "A smile gets you out of any situation."
+    },
+    {
+     "m": "You finish your work when no one is watching.",
+     "f": "Your work gets finished when no one is looking."
+    },
+    {
+     "m": "You ask about other people before you ask about yourself.",
+     "f": "The asking about other people comes before any asking about you."
+    },
+    {
+     "m": "You keep quiet about the pain so no one worries.",
+     "f": "The pain stays quiet so no one worries."
+    },
+    {
+     "m": "You would rather carry everything alone.",
+     "f": "Carrying everything alone is what you choose."
+    },
+    {
+     "m": "People think life is easy for you. Nothing in you corrects it.",
+     "f": "Life looking easy for you is what people think. It does not get corrected."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one will ask about you, because no one thinks you need it.",
+     "f": "The asking will not come, because no one thinks you need anything."
+    },
+    {
+     "m": "You will never manage to tell anyone you are tired, not once.",
+     "f": "Telling anyone you are tired is something you will not manage, not once."
+    },
+    {
+     "m": "People will take until you fall, and you will not say enough.",
+     "f": "The taking will go on until you fall, and enough is a word you will not say."
+    },
+    {
+     "m": "You hear their problems and cannot say one thing about your own.",
+     "f": "Their problems get heard, and one word about your own does not come."
+    },
+    {
+     "m": "What you helped with is the measure, not what you need.",
+     "f": "The helping is the measure you use, not the needing."
+    },
+    {
+     "m": "You stand in the middle of people and you are alone.",
+     "f": "The middle of a crowd is where you stand, alone."
+    },
+    {
+     "m": "You smile while you know the night is hard.",
+     "f": "The smile stays on while the night is hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person today that you are not fine.",
+     "f": "Say to one person today that you are not fine."
+    },
+    {
+     "m": "Ask someone for something small without explaining.",
+     "f": "Ask for something small and skip the explaining."
+    },
+    {
+     "m": "Write down one thing you need and do not say.",
+     "f": "Put down one thing you need and keep quiet about."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work moves through your hands, and people respect you for it. The hours it takes are not in the story.",
+     "f": "Work moves through your hands, and respect comes with it. Those hours do not appear in the story."
+    },
+    "love": {
+     "m": "You give the one beside you ease, and it builds trust. Some nights they feel you far and do not know why.",
+     "f": "The person beside you gets ease from you, and trust grows. Some evenings the distance shows and they cannot name it."
+    },
+    "pressure": {
+     "m": "The pressure comes and you keep smiling, and the room settles. Afterwards you sit alone once they leave.",
+     "f": "Under the pressure the smile stays, and the room settles around it. Afterwards the sitting alone begins once they leave."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they asked",
+      "f": "When they asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What no one sees",
+      "f": "What no one sees"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What others take",
+      "f": "What others take"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Fine, and that is your last word on it.",
+    "f": "Fine, and that is what reaches people."
+   },
+   "step": {
+    "m": "Ask a friend how he sees you.",
+    "f": "Ask a friend how she sees you."
+   }
+  }
+ }
+}

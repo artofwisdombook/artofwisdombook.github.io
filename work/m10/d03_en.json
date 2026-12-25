@@ -1,0 +1,200 @@
+{
+ "3": {
+  "name": {
+   "m": "The One Who Holds His Word",
+   "f": "The One Who Keeps the Promise"
+  },
+  "bridge": {
+   "m": "You promised something before you knew what it would cost. The world changed, and the promise is still there. People renegotiate and you carry on as agreed. The risk is holding a promise the other side forgot.",
+   "f": "You gave your word before you knew the price. Circumstances moved, and your word still stands. Everyone else renegotiates and you keep to what you said. The risk is a promise the other side has forgotten."
+  },
+  "detail": {
+   "image": {
+    "m": "A man signing an old contract, the paper yellow in his hand.",
+    "f": "A woman opening old papers, finding her signature still there."
+   },
+   "traits": [
+    {
+     "m": "You finish what you promised, even when the price has gone up.",
+     "f": "You see the promise through, whatever it now costs."
+    },
+    {
+     "m": "When the terms change, you stay with what we agreed the first time.",
+     "f": "The terms shift, and you hold the version you agreed to."
+    },
+    {
+     "m": "Your word is calculated, and people relax when they deal with you.",
+     "f": "Your word is firm, and whoever deals with you knows no surprise is coming."
+    },
+    {
+     "m": "You pay out of your own pocket so the thing you promised happens.",
+     "f": "Your own money covers the gap so the promise lands."
+    },
+    {
+     "m": "You think about who trusted you before you think about what you gain.",
+     "f": "The person who trusted you comes before your own gain."
+    },
+    {
+     "m": "When someone forgets a deal, you remind them calmly.",
+     "f": "Someone forgets an agreement, and you bring it back without heat."
+    },
+    {
+     "m": "You write things down so you do not forget them, not to charge anyone.",
+     "f": "You keep notes so nothing slips, never as evidence against anyone."
+    },
+    {
+     "m": "You stay in the agreement you entered, even when the other side left it.",
+     "f": "You keep your side of a deal the other side walked away from."
+    },
+    {
+     "m": "You treat keeping your word as a cost, not a clever move.",
+     "f": "Fidelity is a cost to you, not a trophy."
+    },
+    {
+     "m": "People know your word works like a contract, and that brings you work.",
+     "f": "Your yes behaves like a contract, and the work follows it."
+    },
+    {
+     "m": "You hold a promise even after it stops being in your interest.",
+     "f": "You carry a promise past the point where it serves you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold a promise the other side forgot, and you pay for it.",
+     "f": "You keep a promise someone else dropped, and the bill is yours."
+    },
+    {
+     "m": "You are afraid to speak and reopen the terms, so you carry the difference.",
+     "f": "You avoid the conversation about revising it, so you absorb the loss."
+    },
+    {
+     "m": "You let keeping your word become pride, and you think the one who left is weak.",
+     "f": "Fidelity turns into pride, and you decide the one who walked is weak."
+    },
+    {
+     "m": "You promise more than you can carry so nobody is embarrassed.",
+     "f": "You say yes beyond your capacity to save someone embarrassment."
+    },
+    {
+     "m": "You stay in a partnership that stopped working because you promised.",
+     "f": "You remain in a partnership long after its use, because of a promise."
+    },
+    {
+     "m": "When someone asks you to bend, you close and look hard.",
+     "f": "Someone asks for flexibility, and you shut and look cold."
+    },
+    {
+     "m": "You keep auditing yourself over a promise and never audit the one who broke it.",
+     "f": "You hold yourself to the promise and never hold the one who broke it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the promises you are holding, and see which one now costs more than it gives.",
+     "f": "List the promises you carry, then find the one costing more than it returns."
+    },
+    {
+     "m": "Talk to the person you promised and agree a change instead of paying alone.",
+     "f": "Open the terms with the person you promised, rather than paying in silence."
+    },
+    {
+     "m": "Say no before you promise, not after.",
+     "f": "Refuse first, and promise second, if at all."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work to your word, and people bring you the hard jobs. It builds a strong name, and it makes you spend more time than others do.",
+     "f": "You deliver what you said you would, and the difficult work finds you. It buys a serious reputation, and it costs you hours nobody counts."
+    },
+    "love": {
+     "m": "You hold to your promises, and the person with you feels safe. But the promises you carry alone get heavy.",
+     "f": "You keep your promises, and they feel safe beside you. The ones you carry without telling them get heavy."
+    },
+    "pressure": {
+     "m": "When things press, you remember you gave your word, and that steadies you. The people around you watch you pay a big price and do not see why.",
+     "f": "Under pressure you come back to the word you gave, and it holds you. Everyone watches you pay dearly and cannot see the reason."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Promise",
+      "f": "When You Promise"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Promise They Forgot",
+      "f": "The Promise They Forgot"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "When Fidelity Gets Heavy",
+      "f": "When Fidelity Gets Heavy"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Shut on Yourself",
+      "f": "What You Shut on Yourself"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep your word, and keeping it is a cost and not a trick, and people know your word lands.",
+    "f": "You keep your word, and it costs you rather than flattering you, and people trust what you say."
+   },
+   "step": {
+    "m": "Write the promises you are holding, and pick one to renegotiate.",
+    "f": "Write down the promises you carry, and choose one to renegotiate."
+   }
+  }
+ }
+}

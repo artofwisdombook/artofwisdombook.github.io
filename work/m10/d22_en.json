@@ -1,0 +1,200 @@
+{
+ "22": {
+  "name": {
+   "m": "The One Who Will Not Change His Will",
+   "f": "The One Who Keeps Her Will as It Is"
+  },
+  "bridge": {
+   "m": "You wrote your will once, and the family changed after that. People told you to revise it. You refused. The will stayed as it was. Whoever comes next will live under it, suitable or not. The risk is holding a paper you wrote for people who are not here now.",
+   "f": "You wrote the will once, and the family changed afterwards. They told you to revise it. You refused. It stayed exactly as it was. Whoever comes after you will live under it, suited or not. The risk is holding a paper written for people who are no longer here."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening a locked drawer, looking at a sealed envelope.",
+    "f": "A woman holding old sealed papers, looking at them."
+   },
+   "traits": [
+    {
+     "m": "You wrote the will once, and you do not revise it when the family changes.",
+     "f": "The will was written once, and family changes do not reopen it."
+    },
+    {
+     "m": "You hold a decision taken in another time.",
+     "f": "You keep a decision from another decade."
+    },
+    {
+     "m": "You can go quiet when someone asks for a revision.",
+     "f": "You say nothing when someone raises a revision."
+    },
+    {
+     "m": "You keep the sealed paper exactly as it is.",
+     "f": "The sealed paper stays sealed."
+    },
+    {
+     "m": "Everything is fixed, and nobody can move.",
+     "f": "Nothing in it can be moved by anyone."
+    },
+    {
+     "m": "You keep what you judge fair, even when it pleases nobody.",
+     "f": "What you judged fair stays, pleasing or not."
+    },
+    {
+     "m": "You explain once, and then you do not discuss it.",
+     "f": "You explain once and refuse the discussion."
+    },
+    {
+     "m": "You hold a name that is no longer here, and you do not change it.",
+     "f": "A name that has gone stays written."
+    },
+    {
+     "m": "Everyone knows their place without asking.",
+     "f": "Nobody has to ask where they stand in it."
+    },
+    {
+     "m": "People learn from you that a written decision does not move.",
+     "f": "People learn from you that a signed decision stays signed."
+    },
+    {
+     "m": "You would rather be exact than be loved for the change.",
+     "f": "Being exact matters more to you than being thanked."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold a paper written for people who are not here now.",
+     "f": "The paper was written for people who are gone."
+    },
+    {
+     "m": "Whoever comes after you lives under a decision from another time.",
+     "f": "The ones after you inherit a decision from another decade."
+    },
+    {
+     "m": "You are afraid to open it and find it does not fit.",
+     "f": "Opening it might show it no longer fits, so you do not."
+    },
+    {
+     "m": "The people around you wait for a revision that never comes.",
+     "f": "A revision is expected from you and never arrives."
+    },
+    {
+     "m": "You keep saying you were fair, and you stop listening.",
+     "f": "You repeat that you were fair, and stop hearing them."
+    },
+    {
+     "m": "You measure yourself by the paper and not by what happened after.",
+     "f": "The paper is your measure, not what came of it."
+    },
+    {
+     "m": "You hold a decision you will never see the result of.",
+     "f": "You keep a decision whose result you will not live to see."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open the will and read it with today's eyes.",
+     "f": "Read the will again with today's eyes."
+    },
+    {
+     "m": "Ask someone in the family what they have seen change.",
+     "f": "Ask a family member what has changed since."
+    },
+    {
+     "m": "Write what changed since you signed it, and whether it needs revising.",
+     "f": "Note what has changed since, and whether it needs a revision."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You hold the same decision at work, and people know where they stand. It builds clarity, and the work stops at the same shape.",
+     "f": "You hold the same decision at work, and everyone knows their place. Clarity grows, and the work freezes at that shape."
+    },
+    "love": {
+     "m": "You keep the same agreement at home, and it builds steadiness. Sometimes the person with you has changed and cannot find a place in it.",
+     "f": "You keep the same agreement at home, and steadiness follows. Some of the time they have changed and cannot find themselves in it."
+    },
+    "pressure": {
+     "m": "When things press, you hold to what you wrote, and it steadies you. The people around you worry the paper is older than all of you.",
+     "f": "Under pressure you hold to what you wrote, and it holds you. Everyone around you worries the paper is older than they are."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Wrote It",
+      "f": "When You Wrote It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Old Paper",
+      "f": "The Old Paper"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear of Opening It",
+      "f": "The Fear of Opening It"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry Alone",
+      "f": "What You Carry Alone"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hold your will, and the decision is written, and people know exactly where they stand.",
+    "f": "You hold your will, and the decision is written down, and people know where they stand."
+   },
+   "step": {
+    "m": "Set the revision you will make, and the date you will make it.",
+    "f": "Name the revision you will make, and the date for it."
+   }
+  }
+ }
+}

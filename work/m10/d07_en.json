@@ -1,0 +1,200 @@
+{
+ "7": {
+  "name": {
+   "m": "The One Who Keeps the Same People",
+   "f": "The One Whose Circle Never Changes"
+  },
+  "bridge": {
+   "m": "Your circle is small and fixed, and the people in it go back years. New people arrive and you do not widen it. They call that loyalty and you call it a choice. The risk is staying with people whose story with you is finished.",
+   "f": "Your circle is small and it does not change, and the same faces have been in it for years. New people come and you do not make room. They read it as loyalty; you call it a decision. The risk is people whose part in your story is over."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in an old cafe, two empty chairs beside him.",
+    "f": "A woman opening an old photo album, looking at faces that are gone."
+   },
+   "traits": [
+    {
+     "m": "You stay with the same people, even when the world sends others.",
+     "f": "The same people stay in your life, whatever the world offers instead."
+    },
+    {
+     "m": "You know everyone in your circle without being told.",
+     "f": "You read everyone in your circle without asking."
+    },
+    {
+     "m": "You remember the ones who left, and you do not close the hope.",
+     "f": "The ones who walked out are still remembered, and not written off."
+    },
+    {
+     "m": "You defend your friend even when he is wrong, then talk to him alone.",
+     "f": "You stand up for your friend when he is wrong, and correct him in private."
+    },
+    {
+     "m": "You open your house to the same faces, and new ones take time.",
+     "f": "The same faces come through your door, and new ones wait a while."
+    },
+    {
+     "m": "You talk with the people you know more than with strangers.",
+     "f": "Strangers get less of your words than the ones you already have."
+    },
+    {
+     "m": "You reach out to people who went quiet, without being invited.",
+     "f": "You call the ones who disappeared, without waiting to be asked."
+    },
+    {
+     "m": "You keep memories that matter to nobody else.",
+     "f": "You hold on to memories no one else needs."
+    },
+    {
+     "m": "You give the same person a third chance, not just a second.",
+     "f": "The same person gets a third chance from you, not only a second."
+    },
+    {
+     "m": "Everyone who knows you feels they will not be forgotten.",
+     "f": "Whoever knows you feels safe from being forgotten."
+    },
+    {
+     "m": "You stay in the group where you know your place.",
+     "f": "You stay in the group where your place is certain."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You close the door on new people who could have changed your life.",
+     "f": "New people who might have changed your life find the door shut."
+    },
+    {
+     "m": "You stay with people whose story with you is finished, and cannot leave.",
+     "f": "You stay past the end of the story, unable to walk."
+    },
+    {
+     "m": "You defend your friend in public even when he is wrong.",
+     "f": "You defend him in front of everyone, right or wrong."
+    },
+    {
+     "m": "You are afraid of a new friendship because it takes time and effort.",
+     "f": "A new friendship feels like work, so you do not start one."
+    },
+    {
+     "m": "You talk about the past because the present has few faces.",
+     "f": "The past gets your stories, because the present is thin."
+    },
+    {
+     "m": "You are hurt by the ones who built other circles, and you say nothing.",
+     "f": "They built other circles, and you keep the hurt quiet."
+    },
+    {
+     "m": "You let loyalty stop you from telling your friend the truth.",
+     "f": "Loyalty keeps you from saying the true thing to him."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Talk to one new person once, without working out whether they will stay.",
+     "f": "Speak to someone new once, and skip the calculation."
+    },
+    {
+     "m": "Tell an old friend something you have delayed for years.",
+     "f": "Say the thing you have held back from an old friend for years."
+    },
+    {
+     "m": "Look at your circle, and mark who you still talk to out of habit.",
+     "f": "Go through your circle, and find who is there out of habit."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work with the same people for years, and they feel safe. It builds a strong team, and it keeps you away from new ideas.",
+     "f": "You work beside the same people for years, and safety grows. It builds a solid team, and it shuts out new thinking."
+    },
+    "love": {
+     "m": "You stay with the one you chose long ago, and that is real safety. Sometimes you feel you are living on memories rather than a present.",
+     "f": "You stay with the one you chose years back, and it is safe. Some days it feels like the two of you live in the memories."
+    },
+    "pressure": {
+     "m": "When things press, you go back to the same people, and it calms you. The ones outside the circle feel they cannot get in.",
+     "f": "Under pressure you return to the same people, and it settles you. Whoever is outside the circle stays outside."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Keep Them",
+      "f": "When You Keep Them"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Give",
+      "f": "What You Give"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stays With You",
+      "f": "What Stays With You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Door You Close",
+      "f": "The Door You Close"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Loyalty That Hurts",
+      "f": "Loyalty That Hurts"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do Not Say",
+      "f": "What You Do Not Say"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the same people, and loyalty is your choice and not a habit, and nobody is forgotten.",
+    "f": "You keep the same people, and loyalty is a decision rather than a habit, and no one is forgotten."
+   },
+   "step": {
+    "m": "Talk to one new person once, without calculating the outcome.",
+    "f": "Speak to someone new once, and let the result be whatever it is."
+   }
+  }
+ }
+}

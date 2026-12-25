@@ -1,0 +1,200 @@
+{
+ "22": {
+  "name": {
+   "m": "The One Who Takes the Blame",
+   "f": "The One Who Takes the Blame Anyway"
+  },
+  "bridge": {
+   "m": "A mistake happened at work and it was not yours. Everyone looked at everyone. You said you did it. The thing closed fast and the room settled. Afterwards you sat alone wondering why you spoke. Because someone had to carry it, and no one else was going to.",
+   "f": "At work a mistake happened, and it was not yours. Eyes went around the room. Then the words I did it came from you. The whole thing shut fast and the room settled. Afterwards the wondering started, alone, about why you spoke. Because somebody had to carry it, and it was not going to be anyone else."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a meeting saying the mistake was his.",
+    "f": "A woman in a meeting saying the mistake was hers."
+   },
+   "traits": [
+    {
+     "m": "You say the mistake was mine before anyone asks.",
+     "f": "The mistake was mine comes out before anyone asks."
+    },
+    {
+     "m": "You stay quiet about whoever did it so they stay out of the light.",
+     "f": "Quiet is kept about whoever did it, so they stay out of the light."
+    },
+    {
+     "m": "You take the responsibility so the work continues.",
+     "f": "The responsibility gets taken so the work continues."
+    },
+    {
+     "m": "You know how to close the thing fast.",
+     "f": "Closing the thing fast is something you know."
+    },
+    {
+     "m": "You would rather be charged than let the room break.",
+     "f": "Being charged is better than letting the room break."
+    },
+    {
+     "m": "You forget that someone might defend you.",
+     "f": "That someone might defend you gets forgotten."
+    },
+    {
+     "m": "You fix the problem before naming the cause.",
+     "f": "The problem gets fixed before the cause is named."
+    },
+    {
+     "m": "You are hurt inside and stay quiet.",
+     "f": "The hurt stays inside and the quiet stays outside."
+    },
+    {
+     "m": "You protect the one who did it from the bill.",
+     "f": "The one who did it gets protected from the bill."
+    },
+    {
+     "m": "You protect someone else's name.",
+     "f": "Someone else's name gets protected."
+    },
+    {
+     "m": "You know how to carry more than your share.",
+     "f": "Carrying more than your share is something you know."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be charged for a mistake that was not yours.",
+     "f": "The charge will land for a mistake that was not yours."
+    },
+    {
+     "m": "People will think you get things wrong often.",
+     "f": "Getting things wrong often is what people will think."
+    },
+    {
+     "m": "You will be hurt that no one said what you said.",
+     "f": "No one saying what you said will hurt."
+    },
+    {
+     "m": "You will get used to carrying others and forgetting yourself.",
+     "f": "Carrying others and forgetting yourself will become the habit."
+    },
+    {
+     "m": "You will find yourself counted for things that are not yours.",
+     "f": "Things that are not yours will get counted against you."
+    },
+    {
+     "m": "You will be afraid to say the true thing when it counts.",
+     "f": "Saying the true thing when it counts will get hard."
+    },
+    {
+     "m": "You will feel the carrying has become a habit.",
+     "f": "The carrying will start to feel like a habit."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Before you say it was mine, ask whose it was.",
+     "f": "Before the words it was mine, ask whose it was."
+    },
+    {
+     "m": "Say the true thing once, even if it grows.",
+     "f": "The true thing gets said once, even if it grows."
+    },
+    {
+     "m": "Let someone carry it with you.",
+     "f": "Someone else gets to carry it with you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You take the blame at work so the team keeps moving, and everyone likes you for it. In the report your name sits next to the mistake.",
+     "f": "The blame at work gets taken so the team keeps moving, and everyone likes you for it. In the report the name beside the mistake is yours."
+    },
+    "love": {
+     "m": "You stay quiet about the fault of the one you live with in front of people. At home you are the one left upset.",
+     "f": "Quiet is kept about their fault in front of people. At home the upset lands on you."
+    },
+    "pressure": {
+     "m": "The pressure comes and you take the blame to end it. Then the explaining to yourself begins.",
+     "f": "Under pressure the blame gets taken to end it. Then the explaining to yourself starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When It Happened",
+      "f": "When It Happened"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Charge",
+      "f": "The Charge"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You carried the blame off someone else, and your name stayed next to it.",
+    "f": "The blame was carried off someone else, and your name stayed next to it."
+   },
+   "step": {
+    "m": "Next time, say the true thing before you take the blame.",
+    "f": "Next time, the true thing goes out before the blame gets taken."
+   }
+  }
+ }
+}

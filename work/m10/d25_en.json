@@ -1,0 +1,200 @@
+{
+ "25": {
+  "name": {
+   "m": "The One Who Turned Down the Promotion",
+   "f": "The One Who Refused the Promotion"
+  },
+  "bridge": {
+   "m": "They offered you a promotion, and it would have meant letting people go. You refused. You kept your seat. Someone else took theirs, and did the thing you would not do. The risk is staying under a ceiling you know, and never seeing past it.",
+   "f": "A promotion came your way, and it would have meant walking people out. You refused. You did not take it. Someone else did and did the thing you would not do. The risk is a ceiling you know by heart, with nothing beyond it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing the promotion papers, shaking hands with the people who work with him.",
+    "f": "A woman handing the paper back, looking at the team."
+   },
+   "traits": [
+    {
+     "m": "You refused the promotion, and that was a decision and not fear.",
+     "f": "You turned the promotion down, and the refusal was deliberate."
+    },
+    {
+     "m": "You hold that nobody will be walked out because of you.",
+     "f": "No one gets let go because of you, and you hold to that."
+    },
+    {
+     "m": "You can work with people you answer for without becoming their manager.",
+     "f": "You work alongside people you answer for, without managing them."
+    },
+    {
+     "m": "You stay under the ceiling you know, and you do not complain about it.",
+     "f": "You stay below the ceiling you know, without complaint."
+    },
+    {
+     "m": "You give the reason once, and then you leave it.",
+     "f": "You explain once, and then say no more."
+    },
+    {
+     "m": "You keep your name with the people who work beside you.",
+     "f": "Your name stays good with the people beside you."
+    },
+    {
+     "m": "You can hand the seat to someone else without resentment.",
+     "f": "You can let someone else have the seat, and mean it."
+    },
+    {
+     "m": "You learn a new craft instead of managing people.",
+     "f": "You learn another craft rather than manage people."
+    },
+    {
+     "m": "You hold that the decision does not have to be yours.",
+     "f": "The decision does not have to sit with you, and you hold to that."
+    },
+    {
+     "m": "You stay close to the work itself.",
+     "f": "The work itself stays within reach."
+    },
+    {
+     "m": "People learn from you that a ceiling is not always a failure.",
+     "f": "People learn from you that a ceiling is not a failure."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The ceiling you stopped at is one you know, and you will not pass it.",
+     "f": "The ceiling you stopped at is one you will not pass."
+    },
+    {
+     "m": "You will never find out what kind of manager you would have been.",
+     "f": "The manager you would have been is someone you will never meet."
+    },
+    {
+     "m": "The one who took the seat did what you refused, and nobody asked you.",
+     "f": "Whoever took the seat did the thing you refused, and no one consulted you."
+    },
+    {
+     "m": "You count the money you left on the first of every month.",
+     "f": "The money you gave up gets counted at the start of every month."
+    },
+    {
+     "m": "You let the people around you keep asking, and you do not explain.",
+     "f": "They keep asking, and the explanation does not come."
+    },
+    {
+     "m": "You measure yourself by what you refused and not by what you did.",
+     "f": "What you refused becomes the measure, not what you did."
+    },
+    {
+     "m": "You stay in a place where nobody sees you.",
+     "f": "You stay somewhere no one is looking."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the decision you refused, and the real reason.",
+     "f": "Put down the decision, and the honest reason for it."
+    },
+    {
+     "m": "Ask one of the people who work with you what they see.",
+     "f": "Ask someone who works beside you what they see."
+    },
+    {
+     "m": "Name what would make you accept a promotion, and whether it exists.",
+     "f": "Decide what would make you say yes, and whether it is there."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the same place, and the people who work with you trust you. The ceiling stays where it was.",
+     "f": "You stay in the same place, and the people beside you trust you. The ceiling does not move."
+    },
+    "love": {
+     "m": "You keep the same role at home, and it settles the person with you. Sometimes they need someone who grows.",
+     "f": "You keep the same role at home, and it settles them. Some of the time they want someone growing beside them."
+    },
+    "pressure": {
+     "m": "When things press, you close the papers, and it steadies you. The people around you ask why you never take a chance.",
+     "f": "Under pressure you close the papers, and it holds you. Everyone around you asks why you never take the chance."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Ceiling",
+      "f": "The Ceiling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Someone Else Did",
+      "f": "What Someone Else Did"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay in your place, and the decision is clear, and the people who work with you trust you.",
+    "f": "You stay in your place, and the decision is clear, and the people beside you trust you."
+   },
+   "step": {
+    "m": "Tell one person what you refused and why.",
+    "f": "Tell one person what you turned down, and why."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "17": {
+  "name": {
+   "m": "The One Everyone Asks for Advice",
+   "f": "The One Who Gives the Advice"
+  },
+  "bridge": {
+   "m": "People come to you asking what to do. You sit with them and explain and get them to a decision. After they leave you sit in front of the same question. No one asked what you want. And your decision stays open, and no one will ask about it.",
+   "f": "People come asking what you would do in their place. The sitting and explaining goes on until a decision lands. After they leave, the same question sits down in front of you. What you want was asked by no one. And your decision stays open, and no one opens it with you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with someone, explaining something on paper.",
+    "f": "A woman sitting with someone, explaining something on paper."
+   },
+   "traits": [
+    {
+     "m": "You can explain anything to anyone.",
+     "f": "Anything gets explained to anyone."
+    },
+    {
+     "m": "You would hear the whole question before answering.",
+     "f": "The whole question gets heard before any answer."
+    },
+    {
+     "m": "You can see the answer from outside.",
+     "f": "The answer is visible to you from outside."
+    },
+    {
+     "m": "You would sit with people until they get there.",
+     "f": "The sitting lasts until they get there."
+    },
+    {
+     "m": "You know which question to ask.",
+     "f": "The right question is the one you ask."
+    },
+    {
+     "m": "You would say what you think even when it lands badly.",
+     "f": "What you think gets said, even when it lands badly."
+    },
+    {
+     "m": "You would stay neutral in other people's trouble.",
+     "f": "Neutral is what you stay in other people's trouble."
+    },
+    {
+     "m": "You can tell who needs an opinion from who needs to be heard.",
+     "f": "Who needs an opinion and who needs to be heard are different to you."
+    },
+    {
+     "m": "You would leave the decision with the one it belongs to.",
+     "f": "The decision stays with the one it belongs to."
+    },
+    {
+     "m": "You would be there when someone needs it.",
+     "f": "Being there happens when someone needs it."
+    },
+    {
+     "m": "People see a wise man, and you let them.",
+     "f": "A wise woman is what they see, and you leave it so."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will find no one to advise you, because everyone comes to take your view.",
+     "f": "There will be no one to advise you, because everyone comes for your view."
+    },
+    {
+     "m": "No one will ask what you want.",
+     "f": "The question of what you want will not be asked."
+    },
+    {
+     "m": "You sit in front of your own question alone.",
+     "f": "Your own question is sat in front of, alone."
+    },
+    {
+     "m": "You measure yourself by who got there, not by what you need.",
+     "f": "What you need is not the measure; who got there is."
+    },
+    {
+     "m": "You solve other people's trouble while yours stays open.",
+     "f": "Other people's trouble gets solved, and yours stays open."
+    },
+    {
+     "m": "You stay neutral when you have no reason to be.",
+     "f": "Neutral is where you stay, with no reason to."
+    },
+    {
+     "m": "You are the last to make a decision in your own life.",
+     "f": "Your own life gets its decision last."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask someone's view on something of your own.",
+     "f": "Ask for a view on something that is yours."
+    },
+    {
+     "m": "Put your open decision into words in front of someone.",
+     "f": "Your open decision gets said out loud to one person."
+    },
+    {
+     "m": "Write down the question you cannot answer.",
+     "f": "Put down the question you cannot answer."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You advise people at work, and the work keeps moving. Your own decision is still hanging.",
+     "f": "The advising at work keeps things moving. But the decision of your own is still hanging."
+    },
+    "love": {
+     "m": "You listen to the person you come home to, and it rests them. There are evenings they feel the question never comes back to you.",
+     "f": "Listening is what the person you come home to gets, and they rest. Some evenings the question never coming back is felt."
+    },
+    "pressure": {
+     "m": "People come with questions and you hear them, and it steadies them. At the end the paper is left with you.",
+     "f": "The questions get heard, and they steady the people asking. At the end the paper stays with you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they asked",
+      "f": "When they asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The question",
+      "f": "The question"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Who takes from you",
+      "f": "Who takes from you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You advised everyone, and your own question is still open.",
+    "f": "The advising went to everyone, and your own question is still open."
+   },
+   "step": {
+    "m": "Write one name you will ask for a view on your own thing.",
+    "f": "Put down one name you will ask about your own thing."
+   }
+  }
+ }
+}

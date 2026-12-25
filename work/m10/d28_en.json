@@ -1,0 +1,200 @@
+{
+ "28": {
+  "name": {
+   "m": "The one who would not put his mother in a home",
+   "f": "The one who would not put her mother in a home"
+  },
+  "bridge": {
+   "m": "Your mother grew old and no one could look after her. Everyone told you a home with doctors was better. You refused. You stayed with her to the last day. People saw a good son. The risk is years out of your own life that do not come back. You will never learn where you would have got to.",
+   "f": "Your mother grew old and no one knew how to care for her. They all said a home with doctors was better. You said no. You were beside her to the last day. They saw a good daughter. The cost is years out of your own life that will not come back. You will never know where you could have gone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding his mother's old hand over the bed.",
+    "f": "A woman sitting beside her old mother and pulling the blanket up."
+   },
+   "traits": [
+    {
+     "m": "You would not put your mother in a home, even when everyone said it was better.",
+     "f": "A home was never an option for your mother, whatever they all said."
+    },
+    {
+     "m": "You wake at night at the sound of her and you do not complain.",
+     "f": "Her voice at night wakes you, and no complaint comes out."
+    },
+    {
+     "m": "You count her needs before your own.",
+     "f": "Her needs get counted first, before yours."
+    },
+    {
+     "m": "You would rather feed her with your own hand.",
+     "f": "The food goes in by your own hand."
+    },
+    {
+     "m": "Your tiredness stays out of sight, and the worrying stops there.",
+     "f": "The tiredness stays hidden from her, so she does not worry."
+    },
+    {
+     "m": "You would listen to the same story every day.",
+     "f": "The same story comes every day, and you listen."
+    },
+    {
+     "m": "You can refuse help that comes with conditions.",
+     "f": "Help with conditions attached is help you turn down."
+    },
+    {
+     "m": "You would go to work late rather than leave her alone.",
+     "f": "Late to work is better than her alone."
+    },
+    {
+     "m": "You hold that whoever raised you is someone you stand beside.",
+     "f": "Whoever raised you is someone you stand beside, and you hold to that."
+    },
+    {
+     "m": "You would sit with her instead of going out.",
+     "f": "Going out loses to sitting with her."
+    },
+    {
+     "m": "People see someone to look up to, and you see a man falling short.",
+     "f": "They see someone to look up to; you see a daughter falling short."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Years went out of your life, and where you would have got to stays unknown.",
+     "f": "Years of your life went, and the place you could have reached is unknown."
+    },
+    {
+     "m": "No one will ever tell you that you did something that mattered in your work.",
+     "f": "The words about doing something that mattered at work are ones you will not hear."
+    },
+    {
+     "m": "What could have been between you and your partner turned into patience, and someone else lived it.",
+     "f": "Patience took the place of what you and your partner could have had, and another man lived it."
+    },
+    {
+     "m": "You still count what you left every night.",
+     "f": "Every night the count of what you left runs again."
+    },
+    {
+     "m": "You let your partner carry the house alone, and you do not say so.",
+     "f": "The house gets carried by your partner alone, and you say nothing."
+    },
+    {
+     "m": "You measure yourself by what you did for her, not by what you did with your life.",
+     "f": "What you did with your life is not the measure; what you did for her is."
+    },
+    {
+     "m": "You stay somewhere no one sees what you do.",
+     "f": "The place you stay in is one where no one sees it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Talk to your partner about what they need from you.",
+     "f": "Ask your partner what they need from you."
+    },
+    {
+     "m": "Ask someone you trust for help once this week.",
+     "f": "Take help from someone you trust, once this week."
+    },
+    {
+     "m": "Write one thing you want to do after this.",
+     "f": "Put down one thing you want to do afterwards."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep a job with fewer hours, and it holds you back. People respect you, but the ceiling is close.",
+     "f": "Fewer hours at work is the shape you keep, and it holds you back. Respect comes, but the ceiling is close."
+    },
+    "love": {
+     "m": "You give the whole house to your mother, and your partner feels outside it. Some evenings you forget to ask.",
+     "f": "The whole house goes to your mother, and your partner feels outside it. Some evenings the asking slips."
+    },
+    "pressure": {
+     "m": "When the tiredness grows you keep holding, and it breaks you quietly. No one sees the tiredness but you.",
+     "f": "When the tiredness grows the holding continues, and it breaks you quietly. The tiredness itself is seen by no one but you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The years",
+      "f": "The years"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else took",
+      "f": "What someone else took"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stood beside the one who raised you, and the choice was yours. No one saw the price but you.",
+    "f": "You stood beside the one who raised you, the choice was yours. The price was seen by no one but you."
+   },
+   "step": {
+    "m": "Ask your partner what they need from you this week.",
+    "f": "This week, find out what your partner needs from you."
+   }
+  }
+ }
+}

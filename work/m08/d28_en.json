@@ -1,0 +1,200 @@
+{
+ "28": {
+  "name": {
+   "m": "The One Who Holds People at the Funeral",
+   "f": "The One Who Holds Everyone at the Funeral"
+  },
+  "bridge": {
+   "m": "Someone in the family died. Everyone was crying. You stood at the door and held them one by one. You got the chairs, arranged the food, took people home. By the end of the day everyone left lighter. And you sat on the bed realising you had not cried once.",
+   "f": "There was a death in the family. Everyone was crying. The door was where you stood, holding each of them in turn. The chairs were brought, the food was arranged, the people were taken home. Everyone went home lighter by the end of that day. And the bed was where you sat, realising no tears had come."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at a funeral, holding someone who is crying.",
+    "f": "A woman standing at a funeral, holding someone who is crying."
+   },
+   "traits": [
+    {
+     "m": "You know how to hold someone who is crying.",
+     "f": "Holding someone who is crying is something you know."
+    },
+    {
+     "m": "You see people's needs before your own grief.",
+     "f": "People's needs get seen before your own grief."
+    },
+    {
+     "m": "You can arrange a hard day alone.",
+     "f": "A hard day can be arranged alone."
+    },
+    {
+     "m": "You stand with people at the worst moment.",
+     "f": "Standing with people at the worst moment is what you do."
+    },
+    {
+     "m": "You hear all of the grief and stay quiet.",
+     "f": "All of the grief gets heard, quietly."
+    },
+    {
+     "m": "You put your grief off until things settle.",
+     "f": "Your grief gets put off until things settle."
+    },
+    {
+     "m": "You forget someone could hold you.",
+     "f": "That someone could hold you gets forgotten."
+    },
+    {
+     "m": "You stay standing when everyone sits.",
+     "f": "Standing is what you do when everyone sits."
+    },
+    {
+     "m": "You know the sentence that settles a person.",
+     "f": "The sentence that settles a person is yours."
+    },
+    {
+     "m": "You hold the tears until you get home.",
+     "f": "The tears get held until home."
+    },
+    {
+     "m": "You are glad when someone finds someone to hear them.",
+     "f": "Someone finding someone to hear them is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will carry everyone's grief and yours alone.",
+     "f": "Everyone's grief gets carried, and yours alone."
+    },
+    {
+     "m": "You will reach a month where no one asked about you.",
+     "f": "A month will come where no one asked about you."
+    },
+    {
+     "m": "You will feel your grief got postponed and is not coming back.",
+     "f": "Your grief will feel postponed, and not returning."
+    },
+    {
+     "m": "You will be upset late, by yourself.",
+     "f": "The upset will arrive late, alone."
+    },
+    {
+     "m": "You will get used to holding people and forgetting yourself.",
+     "f": "Holding people and forgetting yourself will become the habit."
+    },
+    {
+     "m": "You will start to think grief is not yours to have.",
+     "f": "Grief will start to feel like something you are not owed."
+    },
+    {
+     "m": "You will feel everyone left and you are still standing.",
+     "f": "Everyone leaving, and you still standing, is how it will end."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell someone you are tired from what happened.",
+     "f": "Someone gets told you are tired from what happened."
+    },
+    {
+     "m": "Sit with someone who wants to talk about who is gone.",
+     "f": "Someone who wants to talk about who is gone gets sat with."
+    },
+    {
+     "m": "Cry on your own if you need to.",
+     "f": "Crying alone is allowed if you need it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You pick up the work of someone tired or upset, and the office keeps moving. In the end the question goes to the work and not to you.",
+     "f": "The work of someone tired or upset gets picked up, and the office keeps moving. In the end the question goes to the work and never to you."
+    },
+    "love": {
+     "m": "You are the support for the person you come home to in any loss, and it brings them close. But they do not know you need holding.",
+     "f": "Support is what the person you come home to gets in any loss, and it brings them close. But that you need holding is not known."
+    },
+    "pressure": {
+     "m": "The loss arrives and you carry everyone's grief first. Then a minute in the bathroom before going in.",
+     "f": "Everyone's grief gets carried first when the loss arrives. Then a minute standing in the bathroom."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stood",
+      "f": "When You Stood"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Grief",
+      "f": "The Grief"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Postponed",
+      "f": "What Gets Postponed"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You held everyone, and no one held you.",
+    "f": "Everyone got held, and you held yourself alone."
+   },
+   "step": {
+    "m": "Tell one person today that you need to be heard.",
+    "f": "One person gets told today that you need to be heard."
+   }
+  }
+ }
+}

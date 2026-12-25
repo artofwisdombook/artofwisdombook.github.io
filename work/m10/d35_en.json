@@ -1,0 +1,200 @@
+{
+ "35": {
+  "name": {
+   "m": "The one who taught the one after him",
+   "f": "The one who taught the one after her"
+  },
+  "bridge": {
+   "m": "People left around you. You stayed. The one who came after sat beside you for years until he had it. Today the work runs through his hands. People say you are the one who did it. The risk is he leaves too, and you never learn what you left behind.",
+   "f": "Everyone around you left. You stayed. The one who came after sat beside you for years until it was learned. Today the work runs through other hands. People say the making was yours. The cost is he leaves too, and what you left stays unknown."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing beside a young lad with the tool in his hand.",
+    "f": "A woman standing beside a young woman, showing her something in her hands."
+   },
+   "traits": [
+    {
+     "m": "You would stand with a beginner until it lands, even if it takes a year.",
+     "f": "A beginner gets stood beside until it lands, even for a year."
+    },
+    {
+     "m": "You show the whole thing, not half of it.",
+     "f": "The whole thing gets shown, not half of it."
+    },
+    {
+     "m": "You would let him get it wrong and learn.",
+     "f": "Getting it wrong is how he learns, and you allow it."
+    },
+    {
+     "m": "You would tell him why, not only how.",
+     "f": "Why comes before how when you explain."
+    },
+    {
+     "m": "You would ask after him once he leaves.",
+     "f": "After he leaves, the asking continues."
+    },
+    {
+     "m": "You would open the workshop on your day off for him.",
+     "f": "Your day off gets spent with the workshop open for him."
+    },
+    {
+     "m": "You would teach the one who will not stay.",
+     "f": "The one who will not stay gets taught anyway."
+    },
+    {
+     "m": "You would hand the work over knowing he has it.",
+     "f": "The work gets handed over once he has it."
+    },
+    {
+     "m": "You would tell people that he did the work.",
+     "f": "People get told that the work was his."
+    },
+    {
+     "m": "You would think about who takes over after you.",
+     "f": "Who takes over after you is on your mind."
+    },
+    {
+     "m": "People see a teacher, and you see someone still learning.",
+     "f": "They see a teacher; you see someone still learning."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The one you taught went far, and you will not see his work again.",
+     "f": "The one you taught went far, and his work is not yours to see."
+    },
+    {
+     "m": "No one will ever put your name beside his.",
+     "f": "Your name will not be spoken beside his."
+    },
+    {
+     "m": "He changed the method you love, and no one asked you.",
+     "f": "The method you love got changed, and no one asked."
+    },
+    {
+     "m": "You still explain the same story to a new beginner every two years.",
+     "f": "Every two years the same story gets explained to a new beginner."
+    },
+    {
+     "m": "You feel you came late to the work you actually wanted.",
+     "f": "The work you wanted feels like it came too late."
+    },
+    {
+     "m": "You measure yourself by what you taught, not by what you made.",
+     "f": "What you made is not the measure; what you taught is."
+    },
+    {
+     "m": "You stand in the same place that now runs on someone else's hands.",
+     "f": "The place you stand now runs on someone else's hands."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the name of one person who learned something from you.",
+     "f": "Put down one person who learned something from you."
+    },
+    {
+     "m": "Call someone you taught and ask what he is doing now.",
+     "f": "Ring someone you taught and ask what they are doing now."
+    },
+    {
+     "m": "Write one thing you want to do and have not done.",
+     "f": "Put down one thing you want and have not done."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in place until someone learns, and it gives you meaning. Some evenings the work feels like someone else's.",
+     "f": "The staying lasts until someone learns, and it gives you meaning. Some evenings the work belongs to another pair of hands."
+    },
+    "love": {
+     "m": "You give your time to whoever is learning, and your partner sees it. Some evenings your partner feels last in line.",
+     "f": "Your time goes to whoever is learning, and your partner sees it. Some evenings the queue puts your partner last."
+    },
+    "pressure": {
+     "m": "When time gets short you hold on to the teaching, and it wears you down. No one sees what you do.",
+     "f": "When time gets short the teaching still holds, and it wears you down. What you do goes unseen."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Who left",
+      "f": "Who left"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else did",
+      "f": "What someone else did"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stayed until someone learned, and the choice was yours. What you left, you will not see.",
+    "f": "The staying lasted until someone learned, and the choosing was yours. What you left is not yours to watch."
+   },
+   "step": {
+    "m": "Ask the one you taught what he needs now.",
+    "f": "Ask the one you taught what they need now."
+   }
+  }
+ }
+}

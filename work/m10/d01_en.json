@@ -1,0 +1,200 @@
+{
+ "1": {
+  "name": {
+   "m": "The One Who Picks One",
+   "f": "The One Who Lets the Rest Go"
+  },
+  "bridge": {
+   "m": "You pick one thing and close the door on the rest. You know what you gave up. People try everything, and you choose. What you chose grows, and what you left does not come back. The risk is holding a choice whose reason is gone.",
+   "f": "You pick one thing and shut the door behind it. You can name what you left. Everyone else is still trying things, and you are done choosing. What you kept deepens, and what you dropped stays dropped. The risk is a choice outliving its reason."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing a door behind him, putting the key in a drawer.",
+    "f": "A woman crossing a name off a list, looking at the name she left."
+   },
+   "traits": [
+    {
+     "m": "You pick one and leave the rest, and the people near you know where they stand.",
+     "f": "You choose one and let the others go, so nobody near you has to guess."
+    },
+    {
+     "m": "Once you choose you stop looking outside, and people feel you will not change.",
+     "f": "After the choice you stop window shopping, and people settle around you."
+    },
+    {
+     "m": "You pay for the choice once, and you do not audit it every day.",
+     "f": "The price is paid at the start, and you do not re-bill yourself nightly."
+    },
+    {
+     "m": "You say no to good things, and that is what makes the person with you calm.",
+     "f": "You turn down good offers, and the person beside you stops bracing."
+    },
+    {
+     "m": "Your choice shows in what you left, not in what you took.",
+     "f": "What you gave up is the proof, more than what you got."
+    },
+    {
+     "m": "You close the door quietly, and you never let anyone feel like a backup.",
+     "f": "You shut it gently, and no one is left feeling like the second option."
+    },
+    {
+     "m": "You keep what you chose by maintenance, not by words.",
+     "f": "You hold the choice together with upkeep, and you say little about it."
+    },
+    {
+     "m": "When someone offers better, you remember the price of what you left.",
+     "f": "A better offer arrives and you weigh what leaving would cost."
+    },
+    {
+     "m": "You choose once, and then you work on the choice like someone building a house.",
+     "f": "One decision, then years of building on it, and no looking back."
+    },
+    {
+     "m": "People ask your advice on choices because you know what they cost.",
+     "f": "Friends bring you their decisions, because you can price one."
+    },
+    {
+     "m": "You can say the decision is made, and people respect that sentence.",
+     "f": "You can end a discussion with it is decided, and it ends."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You close a door and forget it might have been better.",
+     "f": "You shut a door and stop asking whether it was the right one."
+    },
+    {
+     "m": "You hold a choice whose reason is gone, because you hate going back on your word.",
+     "f": "You keep an old choice alive, because reversing it would look like failure."
+    },
+    {
+     "m": "You feel that changing is a betrayal of what you chose, so you carry more.",
+     "f": "Changing feels like betrayal, so you carry what the choice became."
+    },
+    {
+     "m": "You hide that you regret what you left, and people think you are at ease.",
+     "f": "You keep the regret quiet, and everyone reads it as contentment."
+    },
+    {
+     "m": "You choose fast to be done with it, and then you pay for years.",
+     "f": "You decide quickly to end the suspense, and the bill runs for years."
+    },
+    {
+     "m": "You make the person with you feel responsible for a choice you made.",
+     "f": "You let the one beside you carry a decision that was yours."
+    },
+    {
+     "m": "You close the door hard on yourself, not on anyone else.",
+     "f": "The door slams on you, and nobody else feels it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down what you left when you chose, and look at whether it still holds.",
+     "f": "List what you gave up at the moment of choosing, then ask if it still matters."
+    },
+    {
+     "m": "Tell one person what you chose and why.",
+     "f": "Say the choice out loud to one person, with the reason."
+    },
+    {
+     "m": "Review your choice once a year, not every day.",
+     "f": "Look at the decision yearly, never nightly."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You pick one field and build in it for years, and people come to you for depth. That makes you valuable, and it makes you slow to change.",
+     "f": "You settle into one field and go deep, and the hard questions find you. It buys you a name, and it costs you speed when the field turns."
+    },
+    "love": {
+     "m": "You pick one person and close the door, and that is safety for them. But they need to know the door is closed, not sealed.",
+     "f": "You choose one person and stop looking, and that is the calm they feel. They still need to hear it said once in a while."
+    },
+    "pressure": {
+     "m": "When things press, you remember the choice is already made, and that steadies you. The people near you worry because you do not consider the alternative.",
+     "f": "Under pressure you fall back on the decision already taken, and it holds you. People around you panic at how little you shop for options."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Choose",
+      "f": "When You Choose"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Close",
+      "f": "What You Close"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Choice That Closes",
+      "f": "The Choice That Closes"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay in Silence",
+      "f": "What You Pay in Silence"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do to Yourself",
+      "f": "What You Do to Yourself"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You choose and you close, and choosing is your craft, and people come to you to learn how.",
+    "f": "You decide and you shut the door, and the deciding is your craft, and people borrow it from you."
+   },
+   "step": {
+    "m": "Write what you left when you chose, and tell yourself whether it still holds.",
+    "f": "Put on paper what you gave up, and answer honestly whether it still matters."
+   }
+  }
+ }
+}

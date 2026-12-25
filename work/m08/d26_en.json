@@ -1,0 +1,200 @@
+{
+ "26": {
+  "name": {
+   "m": "The One Awake Before Everyone",
+   "f": "The One Awake Before the House"
+  },
+  "bridge": {
+   "m": "It is five in the morning and the house is asleep. You are up. You made the tea, packed the bags, warmed the car. When everyone woke it was all ready. No one asked when you slept. And no one knew this was the only quiet you get all day.",
+   "f": "Five in the morning, and the house is asleep. Up already. The tea got made, the bags got packed, the car got warmed. By the time everyone woke, all of it was ready. When you slept was not asked. And the only quiet in your day was not known to anyone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in the kitchen at five in the morning making tea.",
+    "f": "A woman in the kitchen at five in the morning making tea."
+   },
+   "traits": [
+    {
+     "m": "You wake before the alarm.",
+     "f": "Waking before the alarm is how it goes."
+    },
+    {
+     "m": "You like the first hour of the day to be yours.",
+     "f": "The first hour of the day belongs to you, as you like it."
+    },
+    {
+     "m": "You set the house up before anyone asks.",
+     "f": "The house gets set up before anyone asks."
+    },
+    {
+     "m": "You can do anything half awake.",
+     "f": "Anything can be done half awake."
+    },
+    {
+     "m": "You would rather get up early than have someone wait on you.",
+     "f": "Getting up early beats being waited on."
+    },
+    {
+     "m": "You read, or you think, in the quiet.",
+     "f": "The quiet gets used for reading, or thinking."
+    },
+    {
+     "m": "You finish the hardest thing before the world wakes.",
+     "f": "The hardest thing gets finished before the world wakes."
+    },
+    {
+     "m": "You go to bed late and still wake early.",
+     "f": "Late nights and early mornings both happen."
+    },
+    {
+     "m": "You hide the tiredness so the day starts calm.",
+     "f": "The tiredness gets hidden so the day starts calm."
+    },
+    {
+     "m": "You make everyone's tea the way they take it.",
+     "f": "Everyone's tea gets made the way they take it."
+    },
+    {
+     "m": "The house sleeping a little longer is a gift.",
+     "f": "A house sleeping on a little longer is a gift."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will sleep less than everyone.",
+     "f": "Less sleep than everyone is where it goes."
+    },
+    {
+     "m": "You will know that hour is the only one that is yours.",
+     "f": "That hour will be the only one that is yours."
+    },
+    {
+     "m": "You will be tired by midday and no one will notice.",
+     "f": "Midday tiredness will arrive unseen."
+    },
+    {
+     "m": "You will feel the house is built on your clock.",
+     "f": "The house will turn out to be built on your clock."
+    },
+    {
+     "m": "You will be hurt when someone thinks it all happens by itself.",
+     "f": "It all happening by itself is what someone will think."
+    },
+    {
+     "m": "You will reach a day you cannot get up for.",
+     "f": "A day will come that you cannot get up for."
+    },
+    {
+     "m": "You will find yourself waking up still tired.",
+     "f": "Waking up still tired will become normal."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Take half an hour of the morning for yourself today.",
+     "f": "Half an hour of the morning gets taken for yourself today."
+    },
+    {
+     "m": "Leave one thing for someone else to do in the morning.",
+     "f": "One morning thing gets left for someone else."
+    },
+    {
+     "m": "Tell someone you get up early because you like the quiet.",
+     "f": "Someone gets told you get up early for the quiet."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You reach work before everyone and set the day up, and they walk into something ready. By the year's close no one remembers who set it up.",
+     "f": "Work gets reached before everyone and the day gets set up, and they walk into something ready. By the year's close who set it up is not remembered."
+    },
+    "love": {
+     "m": "You set the morning up for your partner before they wake, and it makes their day easier. But they do not see you in the picture.",
+     "f": "The morning gets set up for your partner before they wake, and their day gets easier. But you are not in the picture they see."
+    },
+    "pressure": {
+     "m": "The alarm goes off and you get up earlier than everyone. Then half an hour on the edge of the bed before going down.",
+     "f": "Earlier than everyone is where the getting up lands. Then half an hour sitting on the edge of the bed."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Woke",
+      "f": "When You Woke"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Hour",
+      "f": "The Hour"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The day starts before anyone wakes, and everyone counts it natural.",
+    "f": "The day starts with you alone, and everyone counts it natural."
+   },
+   "step": {
+    "m": "Take the whole morning for yourself once, not half an hour.",
+    "f": "The whole morning gets taken for yourself once, not half an hour."
+   }
+  }
+ }
+}

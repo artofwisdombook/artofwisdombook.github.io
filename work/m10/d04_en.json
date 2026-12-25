@@ -1,0 +1,200 @@
+{
+ "4": {
+  "name": {
+   "m": "The One Who Stayed Near Home",
+   "f": "The One Who Chose to Stay Close"
+  },
+  "bridge": {
+   "m": "There was a door out of the country and you shut it. Your parents grew old with you beside them. People left and came back with stories, and you have other stories. The risk is counting what you missed every holiday.",
+   "f": "A door opened to leave the country, and you closed it. Your family aged while you were in the same town. Others went and returned with stories, and yours are different ones. The risk is doing the arithmetic every holiday."
+  },
+  "detail": {
+   "image": {
+    "m": "A man picking up a suitcase and putting it back on the wardrobe.",
+    "f": "A woman standing in an airport, not boarding, then going home."
+   },
+   "traits": [
+    {
+     "m": "You chose to stay beside your family, and that was a decision and not a weakness.",
+     "f": "You decided to stay near your family, and the deciding took nerve."
+    },
+    {
+     "m": "You turn down the move every time, and you give the reason once.",
+     "f": "You refuse the move each time it comes up, and explain it once."
+    },
+    {
+     "m": "You can be glad about the ones who left, without envy.",
+     "f": "Their success abroad does not sour yours."
+    },
+    {
+     "m": "Your house is the address people remember when they need someone.",
+     "f": "Your place becomes the one everyone returns to."
+    },
+    {
+     "m": "You carry the household bills instead of a suitcase.",
+     "f": "The bills of the house land on you, not a plane ticket."
+    },
+    {
+     "m": "When someone cries, you arrive before they ask.",
+     "f": "Someone breaks down, and you are there before the call."
+    },
+    {
+     "m": "You learn from the people who come to you, not from what you read.",
+     "f": "What walks through your door teaches you more than any book."
+    },
+    {
+     "m": "You stay in the town that carries your family name.",
+     "f": "You stay where your family name is spoken."
+    },
+    {
+     "m": "You make sure the ones who left find someone waiting.",
+     "f": "The ones who left find someone still waiting, not just an open door."
+    },
+    {
+     "m": "You work close to home, even when it pays less.",
+     "f": "You take work near the house, whatever it pays."
+    },
+    {
+     "m": "You measure success by who is beside you, not by what you left.",
+     "f": "You count who is beside you, and let that be the measure."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep thinking about the other country, and you hide it.",
+     "f": "You still think about the other country, quietly."
+    },
+    {
+     "m": "You get hurt when someone leaves and forgets you, and you say nothing.",
+     "f": "Someone leaves and forgets you, and you keep it in."
+    },
+    {
+     "m": "You let your family need you more than they should, so you feel important.",
+     "f": "You let them need you a little too much, to feel you matter."
+    },
+    {
+     "m": "You stay in a narrow place knowing the outside is wider.",
+     "f": "You stay in a small place, knowing the outside is bigger."
+    },
+    {
+     "m": "You compare yourself with the ones who left, and lose every time.",
+     "f": "You line yourself up against the ones who went, and lose."
+    },
+    {
+     "m": "You are afraid to leave the house even after it got heavy.",
+     "f": "The house got heavy, and you still will not leave it."
+    },
+    {
+     "m": "You stay quiet about what you gave up, and people think you never wanted to go.",
+     "f": "You never mention the price, so they assume you never wanted to leave."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write what you gave up to stay, and say whether it still holds.",
+     "f": "Put on paper what staying cost you, and judge if it was worth it."
+    },
+    {
+     "m": "Tell your family what you gave up, once, without reproach.",
+     "f": "Say the sacrifice out loud to your family, once, with no blame in it."
+    },
+    {
+     "m": "Take the trip as a visit, and look at the other country without fear.",
+     "f": "Go and visit, and look at that other country without flinching."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work near home, and people depend on you. It builds strong ties, and it keeps you out of the work that happens abroad.",
+     "f": "You work close to the house, and people lean on you. It buys deep ties, and it shuts you out of work that happens elsewhere."
+    },
+    "love": {
+     "m": "You pick someone from the same place, and life stays easy. Sometimes you feel you chose comfort and not love.",
+     "f": "You choose someone from here, and life runs smoothly. Some nights you wonder if you picked ease over love."
+    },
+    "pressure": {
+     "m": "When things press, you remember you are beside the people you love, and that steadies you. The people around you ask why you never try anything else.",
+     "f": "Under pressure you remember you are near the people you love, and it holds you. Everyone keeps asking why you do not try something else."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refuse to Go",
+      "f": "When You Refuse to Go"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Give",
+      "f": "What You Give"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Choose",
+      "f": "What You Choose"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What You Hide",
+      "f": "What You Hide"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Comparison That Hurts",
+      "f": "The Comparison That Hurts"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear That Stops You",
+      "f": "The Fear That Stops You"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay, and staying is a clear choice for you, and people find a place with you.",
+    "f": "You stay, and the staying is a clear decision, and people find somewhere to land."
+   },
+   "step": {
+    "m": "Tell your family what you refused for them, without reproach.",
+    "f": "Tell your family what you turned down for them, and leave the blame out."
+   }
+  }
+ }
+}

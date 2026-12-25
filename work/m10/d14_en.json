@@ -1,0 +1,200 @@
+{
+ "14": {
+  "name": {
+   "m": "The One Who Would Not Move the House",
+   "f": "The One Who Would Not Leave Her Ground"
+  },
+  "bridge": {
+   "m": "Your partner came to you with an offer in another country. You said no. The house stayed where it was, and your work stayed as it was. The chance went, and it still comes back in arguments. The risk is holding your place while knowing you took something from someone.",
+   "f": "Your partner brought home an offer from another country. You said no. The house stayed put, and your work went on as before. The chance went, and it returns in every argument. The risk is holding your ground, knowing you took something from someone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an empty room, a packed suitcase on the floor.",
+    "f": "A woman looking at an empty flat, handing the keys back."
+   },
+   "traits": [
+    {
+     "m": "You said no to the move, knowing the decision had a price.",
+     "f": "You refused the move, with the price already clear to you."
+    },
+    {
+     "m": "You stay in the house that holds your life, even when the chance is elsewhere.",
+     "f": "You stay where your life already is, chance or not."
+    },
+    {
+     "m": "You can say no without crushing the person in front of you.",
+     "f": "You say no without crushing the one asking."
+    },
+    {
+     "m": "You keep your work and your friends, and that settles you.",
+     "f": "Your work and your friends stay, and that is the comfort."
+    },
+    {
+     "m": "You explain the decision once, and do not relitigate it every fight.",
+     "f": "You explain it once, and refuse to argue it again."
+    },
+    {
+     "m": "You hear the whole offer before you refuse it.",
+     "f": "The offer gets heard to the end before you answer."
+    },
+    {
+     "m": "You can live in a small place and be content.",
+     "f": "A small place is enough for you."
+    },
+    {
+     "m": "You stay on the street you grew up on, even when another is calmer.",
+     "f": "You stay on the street you were raised in, calmer or not."
+    },
+    {
+     "m": "You stay near your family, even when it costs you.",
+     "f": "You stay close to your family, and pay for it."
+    },
+    {
+     "m": "You tell the truth about what you lost, and you do not hide it.",
+     "f": "You are honest about what it cost you, and you do not hide it."
+    },
+    {
+     "m": "People know that when you choose a place, you stay in it.",
+     "f": "Everyone knows that when you pick a place, you stay."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold your place while knowing you took something from someone.",
+     "f": "You hold your ground, knowing something was taken from someone."
+    },
+    {
+     "m": "You make the person with you pay for a decision you took.",
+     "f": "The person beside you pays for a call that was yours."
+    },
+    {
+     "m": "You close the subject instead of looking for a middle.",
+     "f": "The subject gets shut, rather than a middle found."
+    },
+    {
+     "m": "You keep thinking the one who left was the one who was wrong.",
+     "f": "You decide the one who walked was the one at fault."
+    },
+    {
+     "m": "You are afraid to leave the house even when it no longer fits.",
+     "f": "The house stopped fitting, and you will not leave it."
+    },
+    {
+     "m": "You let the place become your identity, and cannot see yourself outside it.",
+     "f": "The place became who you are, and outside it you do not exist."
+    },
+    {
+     "m": "You stay quiet about the guilt you carry.",
+     "f": "The guilt stays quiet inside you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask the person with you what they actually want, and listen without answering.",
+     "f": "Ask what your partner actually wants, and hear it without replying."
+    },
+    {
+     "m": "Write what staying gained you, and what it cost.",
+     "f": "Put down what staying bought you, and what it took."
+    },
+    {
+     "m": "Look for one middle way, and if there is none, say why.",
+     "f": "Find one middle way, and if there is none, explain why."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in your job and your place, and that builds stability. Sometimes the chances pass while you stand.",
+     "f": "You stay in your job and your city, and stability follows. Chances pass you while you stand still."
+    },
+    "love": {
+     "m": "You stay in your place knowing the person with you gave something up. It grows with time if the two of you never talk.",
+     "f": "You stay put, knowing your partner set something down. It grows if neither of you says it."
+    },
+    "pressure": {
+     "m": "When things press, you hold the place you know, and it soothes you. The person with you asks where their place is in the story.",
+     "f": "Under pressure you cling to the place you know, and it calms you. Your partner asks where their place in the story is."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said No",
+      "f": "When You Said No"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What You Took From Someone",
+      "f": "What You Took From Someone"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Close",
+      "f": "What You Close"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Hide",
+      "f": "What You Hide"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay in your place, and the decision is clear, and people know you stay once you choose a place.",
+    "f": "You stay in your place, and the decision is clear, and everyone knows you stay once you choose."
+   },
+   "step": {
+    "m": "Write what the decision cost you, and say whether it still holds.",
+    "f": "Write what it cost you, and decide whether it still holds."
+   }
+  }
+ }
+}

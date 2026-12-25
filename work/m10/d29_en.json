@@ -1,0 +1,200 @@
+{
+ "29": {
+  "name": {
+   "m": "The one who left his money where it was",
+   "f": "The one who left her money where it was"
+  },
+  "bridge": {
+   "m": "People bought land and made money. Your neighbour offered you a share. You would not move your savings. The land rose, then fell, and your money stayed. People saw fear in you. The risk is you stayed small. You will never know what you could have given your kids.",
+   "f": "The neighbours bought land and made money. A neighbour offered you a share. The savings did not move, and that was your call. The land rose, then fell, and the money sat as it was. They read it as fear. The cost is a small life. What you could have given your kids stays unknown."
+  },
+  "detail": {
+   "image": {
+    "m": "A man doing sums in an old notebook while his phone rings.",
+    "f": "A woman shutting the accounts book and putting it in the drawer."
+   },
+   "traits": [
+    {
+     "m": "You would not move your money while you watched others make theirs.",
+     "f": "The money stayed put while others were making theirs."
+    },
+    {
+     "m": "You ask what the thing is worth before you ask what it pays.",
+     "f": "What it is worth comes before what it pays."
+    },
+    {
+     "m": "You take a small sure thing over a big unsure one.",
+     "f": "A big unsure gain loses to a small sure one."
+    },
+    {
+     "m": "You read the whole paper before you sign.",
+     "f": "The whole paper gets read before any signing."
+    },
+    {
+     "m": "You can say no to your neighbour.",
+     "f": "Your neighbour gets a no from you."
+    },
+    {
+     "m": "You would clear a debt before you buy.",
+     "f": "The debt gets cleared before anything is bought."
+    },
+    {
+     "m": "You keep what you have out of sight so no one counts it.",
+     "f": "What you have stays out of sight, uncounted."
+    },
+    {
+     "m": "You would buy something small and pay cash.",
+     "f": "Small and paid in cash is how you buy."
+    },
+    {
+     "m": "You teach your kids that money is counted, not stumbled on.",
+     "f": "Your kids learn from you that money is counted, not stumbled on."
+    },
+    {
+     "m": "You would wait a year before you decide.",
+     "f": "A year of waiting comes before any decision."
+    },
+    {
+     "m": "People see caution, and you see a man being responsible.",
+     "f": "They see caution; you see a woman carrying the responsibility."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stayed small, and what you could have given your kids stays unknown.",
+     "f": "The small shape stayed, and what your kids could have had stays unknown."
+    },
+    {
+     "m": "No one will ever call you brave.",
+     "f": "The word brave is one you will not hear about yourself."
+    },
+    {
+     "m": "The one who went in before you doubled it, and he talks at the table while you sit quiet.",
+     "f": "The one who went in first doubled it, and the talking at the table is all his."
+    },
+    {
+     "m": "You still read the same numbers every night.",
+     "f": "The same numbers get read every night."
+    },
+    {
+     "m": "You let your partner buy without asking you, out of tiredness with the question.",
+     "f": "Your partner buys without consulting you, worn out by the question."
+    },
+    {
+     "m": "You measure yourself by what you left, not by what you did.",
+     "f": "What you did is not the measure; what you left is."
+    },
+    {
+     "m": "You hold on to something no one sees the value of.",
+     "f": "The thing you hold has a value no one sees."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down exactly what you are afraid of losing.",
+     "f": "Put down exactly what losing would take."
+    },
+    {
+     "m": "Ask one person who is good with money one question.",
+     "f": "One question to one person who is good with money."
+    },
+    {
+     "m": "Name a small amount to try with instead of refusing all of it.",
+     "f": "A small amount to try with, instead of refusing all of it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep a steady job, and it protects you. Some evenings you feel the people around you went ahead.",
+     "f": "A steady job is what you keep, and it protects you. Some evenings the people around you have gone ahead."
+    },
+    "love": {
+     "m": "You guard the house against loss, and your partner feels shut out of small things.",
+     "f": "The house is guarded against loss, and small things feel out of reach to your partner."
+    },
+    "pressure": {
+     "m": "When everyone moves you stand still, and it saves you. Some evenings it leaves you alone at the table.",
+     "f": "When everyone moves the standing still continues, and it saves you. Some evenings the table is yours alone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What you will never know",
+      "f": "What you will never know"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else took",
+      "f": "What someone else took"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stayed where you were, and the choice was yours. What it bought is seen by no one but you.",
+    "f": "You stayed where you were, and the choosing was yours. What it bought is seen by no one else."
+   },
+   "step": {
+    "m": "Name a small amount to try with this month.",
+    "f": "This month, put a small amount somewhere new."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "21": {
+  "name": {
+   "m": "The One Who Would Not Change His Doctor",
+   "f": "The One Who Keeps the Same Doctor"
+  },
+  "bridge": {
+   "m": "The doctor you deal with got something wrong. People told you to change. You refused. You stayed with him. It grew a little, and you still go. The risk is staying with someone who got it wrong because you do not like changing.",
+   "f": "The doctor you see got something wrong. They told you to change. You refused. You stayed with her. It got a little worse, and you still go. The risk is staying with someone who erred because changing is not something you do."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in an old clinic, waiting his turn.",
+    "f": "A woman opening an old medical file, looking at the dates."
+   },
+   "traits": [
+    {
+     "m": "You refused to change the doctor, and that was a decision and not fear.",
+     "f": "You refused to change doctors, and the refusal was deliberate."
+    },
+    {
+     "m": "You stay with the one who knows your whole history.",
+     "f": "You stay with the one who knows your history."
+    },
+    {
+     "m": "You ask him hard questions instead of walking.",
+     "f": "You ask her the hard questions rather than walk."
+    },
+    {
+     "m": "You keep a relationship of years over a fresh opinion.",
+     "f": "Years of relationship outweigh a new opinion for you."
+    },
+    {
+     "m": "You explain why you still go there, once.",
+     "f": "You give the reason once, and no more."
+    },
+    {
+     "m": "You give a second chance to the one who got it wrong.",
+     "f": "You give a second chance to the one who erred."
+    },
+    {
+     "m": "You hold continuity above experiment.",
+     "f": "Continuity matters more to you than trying something new."
+    },
+    {
+     "m": "You read and understand for yourself instead of switching.",
+     "f": "You read up on it yourself instead of switching."
+    },
+    {
+     "m": "You ask someone else without leaving him.",
+     "f": "You ask elsewhere without leaving."
+    },
+    {
+     "m": "You hold the trust that took years to build.",
+     "f": "You keep the trust that took years to build."
+    },
+    {
+     "m": "People learn from you that a relationship is not swapped easily.",
+     "f": "People learn from you that ties are not swapped easily."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay with someone who got it wrong because you do not like changing.",
+     "f": "You stay with someone who erred, because changing is not your way."
+    },
+    {
+     "m": "You let trust stop you from taking another opinion.",
+     "f": "Trust stops you from getting a second opinion."
+    },
+    {
+     "m": "You hide that you are afraid to start again with someone new.",
+     "f": "You hide the fear of starting over with someone new."
+    },
+    {
+     "m": "You let the people around you worry and do not reassure them.",
+     "f": "The people around you worry, and you do not reassure them."
+    },
+    {
+     "m": "You keep saying he is good until people stop arguing.",
+     "f": "You keep defending her until the room goes quiet."
+    },
+    {
+     "m": "You measure yourself by the years with him, not by the result.",
+     "f": "The years count for you, and not the outcome."
+    },
+    {
+     "m": "Your choice gets charged to their money, and they were not asked.",
+     "f": "Their money answers for your choice, and nobody asked them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Get one other opinion, without leaving the first doctor.",
+     "f": "Get one second opinion, and keep your doctor."
+    },
+    {
+     "m": "Ask him a direct question about what happened, and listen.",
+     "f": "Ask her directly what went wrong, and listen."
+    },
+    {
+     "m": "Write what would make you change, and say whether it happened.",
+     "f": "Put down what would make you change, and whether it has."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay with the same people at work, and it builds trust. Sometimes you stay with someone who does not see you right.",
+     "f": "You stay with the same people at work, and trust grows. Some of the time you stay with someone who reads you wrong."
+    },
+    "love": {
+     "m": "You stay with the same person, and it builds depth. Sometimes you carry more of the fault than you should.",
+     "f": "You stay with the same person, and depth comes. Some of the blame you carry was never yours."
+    },
+    "pressure": {
+     "m": "When things press, you hold to the same doctor, and it steadies you. The people around you worry you cannot see another way.",
+     "f": "Under pressure you keep the same doctor, and it holds you. Everyone around you worries you see no alternative."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused to Change",
+      "f": "When You Refused to Change"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Trust That Stops You",
+      "f": "The Trust That Stops You"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear of Starting Over",
+      "f": "The Fear of Starting Over"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry for Others",
+      "f": "What You Carry for Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay with the one you know, and staying is not fear, and people see that trust in you.",
+    "f": "You stay with the one you know, and it is not fear, and people learn that trust from you."
+   },
+   "step": {
+    "m": "Write one question you were afraid to ask, and ask it.",
+    "f": "Write the question you avoided, and ask it."
+   }
+  }
+ }
+}

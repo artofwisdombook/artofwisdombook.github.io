@@ -1,0 +1,200 @@
+{
+ "10": {
+  "name": {
+   "m": "The One Who Would Not Leave",
+   "f": "The One Who Would Not Give Up Her Ground"
+  },
+  "bridge": {
+   "m": "Someone wronged you in a place, and leaving would have been the easy thing. You stayed. People saw you there every day and asked why. The risk is staying to prove something to someone, and not for the place.",
+   "f": "Someone wronged you in a place, and walking out would have been simple. You stayed. They saw you in the same spot every day and asked why. The risk is staying to prove a point, rather than for the place itself."
+  },
+  "detail": {
+   "image": {
+    "m": "A man walking into the same place every day, people watching him.",
+    "f": "A woman standing in the same queue each morning, someone looking at her and cutting ahead."
+   },
+   "traits": [
+    {
+     "m": "You stayed in your place after the wrong, and that was a decision and not greed.",
+     "f": "You kept your ground after the wrong, and the keeping was deliberate."
+    },
+    {
+     "m": "You keep walking into the same place every day, and people see it.",
+     "f": "Every day you go back into the same room, and they watch."
+    },
+    {
+     "m": "You can deal with the one who wronged you without shrinking.",
+     "f": "You face the one who wronged you without getting small."
+    },
+    {
+     "m": "You stay where your right is, even when somewhere else is calmer.",
+     "f": "You stay where your right sits, calmer or not."
+    },
+    {
+     "m": "You make the people around you see that someone wronged you and you did not leave.",
+     "f": "The people around you can see the wrong, and that you did not run."
+    },
+    {
+     "m": "You work better than before so nobody can say you were broken.",
+     "f": "You work harder than before, so no one calls you broken."
+    },
+    {
+     "m": "You forgive and you do not forget, and you stay where you are.",
+     "f": "You forgive without forgetting, and you do not move."
+    },
+    {
+     "m": "You stay in the job where someone took what was yours, until it comes back.",
+     "f": "You stay in the job that took from you, until it is returned."
+    },
+    {
+     "m": "You stay in the place and let it have a chance to repair itself.",
+     "f": "You give the place room to fix what it broke."
+    },
+    {
+     "m": "You hold your position without a fight every day.",
+     "f": "You keep your position without turning every day into a fight."
+    },
+    {
+     "m": "The people who know you learn that leaving is not always the answer.",
+     "f": "Anyone watching you learns that walking away is not always the fix."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay to prove something to someone, and not for the place.",
+     "f": "You stay to prove a point to them, not for the place."
+    },
+    {
+     "m": "You stay in a place that hurts you so you do not look weak.",
+     "f": "A place keeps hurting you, and you stay to avoid looking soft."
+    },
+    {
+     "m": "The grievance becomes your identity, and the right becomes your whole work.",
+     "f": "The wrong became who you are, and the right became your only work."
+    },
+    {
+     "m": "You keep telling the story of the wrong until people are tired.",
+     "f": "The story of the wrong runs until your listeners wear out."
+    },
+    {
+     "m": "You lose better chances because you are afraid to leave the ground.",
+     "f": "Better chances pass, because leaving the ground frightens you."
+    },
+    {
+     "m": "You keep blaming yourself for forgiving too early.",
+     "f": "You punish yourself for forgiving sooner than you meant to."
+    },
+    {
+     "m": "You put the people with you inside a quarrel that is not theirs.",
+     "f": "The people with you end up in a quarrel that was never theirs."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask yourself whether you would stay if the wrong had never happened.",
+     "f": "Ask whether you would still be there if no one had wronged you."
+    },
+    {
+     "m": "Name one thing you are waiting to come back, and say what you do if it does not.",
+     "f": "Name what you are waiting to return, and decide what happens if it never does."
+    },
+    {
+     "m": "Talk to someone outside the story, and hear them.",
+     "f": "Tell the story to someone outside it, and listen to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the job where someone took what was yours, and people watch you hold. It builds respect, and it leaves you unable to leave.",
+     "f": "You stay in the job that took from you, and they watch you stand. Respect grows, and leaving becomes impossible."
+    },
+    "love": {
+     "m": "You stay in the relationship that wounded you, and that builds depth. Sometimes you stay so you are not the one who walked.",
+     "f": "You stay in the relationship that hurt you, and depth comes from it. Some of the staying is so you are not the one who left."
+    },
+    "pressure": {
+     "m": "When things press, you remember you survived the wrong, and it steadies you. The people around you worry you will stand in the same spot for years.",
+     "f": "Under pressure you remember you outlasted the wrong, and it holds you. Everyone around you worries you will stand there for years."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stayed",
+      "f": "When You Stayed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Staying to Prove It",
+      "f": "Staying to Prove It"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "When the Wrong Becomes You",
+      "f": "When the Wrong Becomes You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Put on Others",
+      "f": "What You Put on Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay in your place, and staying is a position and not greed, and nobody moves you easily.",
+    "f": "You stay in your place, and staying is a stance rather than greed, and nobody moves you easily."
+   },
+   "step": {
+    "m": "Count the years you stayed, and the years it would have taken to go.",
+    "f": "Add up the years you stayed, and the years leaving would have cost."
+   }
+  }
+ }
+}

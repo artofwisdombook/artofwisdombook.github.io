@@ -1,0 +1,200 @@
+{
+ "5": {
+  "name": {
+   "m": "The One Who Lets Them Think It Is Easy",
+   "f": "The One Who Leaves the Picture Alone"
+  },
+  "bridge": {
+   "m": "People see you out with them every night. They think life is easy for you. The truth is you work after you get home. No one sees the hour you sit alone in. And life will stay easy in their eyes, and you will leave it that way.",
+   "f": "You are seen out with them every night. Easy is what they think your life is. What they do not see is the work that starts after you get home. The hour you sit alone in is seen by no one. And the easy picture will hold, because you leave it holding."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the cafe laughing, a work bag beside him.",
+    "f": "A woman at the cafe laughing, her phone open beside her."
+   },
+   "traits": [
+    {
+     "m": "You laugh at everything while carrying something else.",
+     "f": "The laugh is there for everything, and the other thing stays with you."
+    },
+    {
+     "m": "You let people see only the good part.",
+     "f": "Only the good part is what people get to see."
+    },
+    {
+     "m": "You would rather hear about them than talk about yourself.",
+     "f": "Hearing about them comes before saying anything about you."
+    },
+    {
+     "m": "You can make an evening feel light.",
+     "f": "An evening goes light at your hand."
+    },
+    {
+     "m": "You would let people think you are not busy.",
+     "f": "People are left thinking you are not busy."
+    },
+    {
+     "m": "You would go out with work still waiting.",
+     "f": "Going out happens with work still waiting."
+    },
+    {
+     "m": "You hide the tiredness behind the smile.",
+     "f": "The tiredness goes behind a laugh."
+    },
+    {
+     "m": "You would say you are fine while you are not.",
+     "f": "Fine is what comes out of your mouth, and it is not true."
+    },
+    {
+     "m": "You think people need to see you happy.",
+     "f": "People need to see you happy, or so you tell yourself."
+    },
+    {
+     "m": "You would stay light wherever you are.",
+     "f": "Light is what you stay, wherever you are."
+    },
+    {
+     "m": "People think your life is easy, and you leave them to it.",
+     "f": "Your life looks easy to them, and the picture stays."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one understands the tiredness, because it never shows.",
+     "f": "The tiredness goes unseen, so nobody understands it."
+    },
+    {
+     "m": "You will never talk about yourself, not once.",
+     "f": "Talking about yourself is not something you will do, not once."
+    },
+    {
+     "m": "You hide it while wanting someone to ask.",
+     "f": "The hiding goes on while the wish for a question grows."
+    },
+    {
+     "m": "You let people think you need nothing, and they will not ask.",
+     "f": "You are seen as needing nothing, and the asking does not come."
+    },
+    {
+     "m": "You judge yourself by what people see, not by what you are.",
+     "f": "What people see is the judgement you make, not what you are."
+    },
+    {
+     "m": "You are light in front of people and heavy alone.",
+     "f": "Light in front of people, heavy on your own."
+    },
+    {
+     "m": "You sit in the middle of the gathering and are not there.",
+     "f": "The middle of the gathering is where you sit, and you are not there."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one hard thing once.",
+     "f": "Tell one hard thing, once, even late at night."
+    },
+    {
+     "m": "Tell someone you are busy.",
+     "f": "Say to someone that you are busy."
+    },
+    {
+     "m": "Sit alone without explaining it to anyone.",
+     "f": "Sit alone and explain it to no one."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You make the work look easy, and people respect you for it. What you do at night stays out of the office.",
+     "f": "The work looks easy, and respect comes with it. The office never sees what the night holds."
+    },
+    "love": {
+     "m": "You stay light with the one at home, and it makes them laugh. There are evenings they feel they do not know you.",
+     "f": "Lightness is what the one at home gets, and it makes them laugh. Some evenings the not-knowing shows."
+    },
+    "pressure": {
+     "m": "The room gets loud and you go quiet, and it steadies everyone. Then the door shuts behind you.",
+     "f": "When the room gets loud the quiet comes from you, and everyone steadies. Then the door shuts and the quiet is yours."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they saw you",
+      "f": "When they saw you"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The picture",
+      "f": "The picture"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What they assume",
+      "f": "What they assume"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "People are sure life is easy for you, and that is easier than explaining.",
+    "f": "Life looks easy to them, and that is cheaper than explaining."
+   },
+   "step": {
+    "m": "Write one hard thing you do not tell anyone.",
+    "f": "Put down one hard thing you tell no one."
+   }
+  }
+ }
+}

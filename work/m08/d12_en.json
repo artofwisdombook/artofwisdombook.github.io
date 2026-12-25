@@ -1,0 +1,200 @@
+{
+ "12": {
+  "name": {
+   "m": "The One Who Keeps the Fight From the Kids",
+   "f": "The One Who Keeps It Off the Table"
+  },
+  "bridge": {
+   "m": "There was a fight between you and your partner. Not one of your kids felt anything. The laughing was there at the table every day. The fight got settled behind a shut door. The kids grew up and never knew. And the fight will stay in that shut room, and no one will go in.",
+   "f": "A fight was running between you and your partner. Nothing about it reached the kids. Laughing happened at the table every day. The settling was done behind a shut door. The kids grew up with no idea. And the shut room will keep the fight, and nobody will go in."
+  },
+  "detail": {
+   "image": {
+    "m": "A man laughing at the table with his kids around him.",
+    "f": "A woman putting food on the table with the kids around her."
+   },
+   "traits": [
+    {
+     "m": "You would keep the table happy even with a fight in the house.",
+     "f": "The table stays happy, fight or no fight."
+    },
+    {
+     "m": "You can stay quiet until the kids are asleep.",
+     "f": "The quiet holds until the kids are asleep."
+    },
+    {
+     "m": "You would settle the fight behind a shut door.",
+     "f": "The settling happens behind a shut door."
+    },
+    {
+     "m": "You hide the upset from your kids.",
+     "f": "Your upset stays hidden from the kids."
+    },
+    {
+     "m": "You would laugh while you are not happy.",
+     "f": "The laughing happens while the happiness is absent."
+    },
+    {
+     "m": "You can tell what your kids should know from what they should not.",
+     "f": "What the kids should know and should not is clear to you."
+    },
+    {
+     "m": "You would hold the house on your own.",
+     "f": "The house gets held on your own."
+    },
+    {
+     "m": "You tell the kids everything is fine.",
+     "f": "Everything is fine is what the kids hear."
+    },
+    {
+     "m": "You would finish the matter before anyone feels it.",
+     "f": "The matter gets finished before anyone feels it."
+    },
+    {
+     "m": "You would be at the table.",
+     "f": "The table has you at it."
+    },
+    {
+     "m": "The house looks quiet from outside. The quiet is real, the rest is not shown.",
+     "f": "From outside the house looks quiet. The quiet is real; the rest stays inside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Your kids will grow up never knowing you held the house alone.",
+     "f": "The kids will grow up without knowing the house was held alone."
+    },
+    {
+     "m": "No one will ever tell you that you did something.",
+     "f": "The words saying you did something will not come."
+    },
+    {
+     "m": "You hold the fight alone and no one carries it with you.",
+     "f": "The fight gets held alone, and no one carries it with you."
+    },
+    {
+     "m": "You measure yourself by what you hide, not by what you need.",
+     "f": "What you need is not the measure; what you hide is."
+    },
+    {
+     "m": "You are at the table and not there.",
+     "f": "The table has your body and not the rest of you."
+    },
+    {
+     "m": "You laugh while the upset sits in another room.",
+     "f": "The laughing goes on, and the upset stays in another room."
+    },
+    {
+     "m": "You find out you are worn out later than anyone.",
+     "f": "Being worn out is the last thing you learn about yourself."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Talk to your partner in front of someone older in the family.",
+     "f": "Have the talk with your partner in front of an older relative."
+    },
+    {
+     "m": "Tell one person there is a fight.",
+     "f": "Say to one person that there is a fight."
+    },
+    {
+     "m": "Ask your kids what they feel.",
+     "f": "Ask the kids what they feel."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You settle the house's problems alone, and it keeps you busy. What it takes is not in the diary.",
+     "f": "The house's problems get settled alone, and the day stays full. The diary has none of it in it."
+    },
+    "love": {
+     "m": "You keep the talking off your partner, and it calms them. There are evenings they feel you far.",
+     "f": "The talking stays off your partner, and they rest. Some evenings the distance shows."
+    },
+    "pressure": {
+     "m": "The fight happens and you hold, and it steadies the kids. Then the shut room and you alone in it.",
+     "f": "When the fight happens the holding is for the kids, and it steadies them. Then the shut room, alone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they said nothing",
+      "f": "When they said nothing"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The table",
+      "f": "The table"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Who carries it with you",
+      "f": "Who carries it with you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "And you will keep asking whether the kids knew.",
+    "f": "And the question of whether the kids knew stays open."
+   },
+   "step": {
+    "m": "Write one thing you hide from your kids.",
+    "f": "Put down one thing you hide from your kids."
+   }
+  }
+ }
+}

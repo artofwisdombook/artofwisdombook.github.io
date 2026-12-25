@@ -1,0 +1,200 @@
+{
+ "16": {
+  "name": {
+   "m": "The One Who Keeps the Family's Secrets",
+   "f": "The One Who Holds What She Is Told"
+  },
+  "bridge": {
+   "m": "Your sister told you something and said tell no one. You heard it and closed it. Your brother too. You became the one carrying stories that are not yours. No one asked what you are carrying. And the bag in your head will stay shut, and no one will open it.",
+   "f": "Something was told to you by your sister, with a request for silence. The hearing happened and the closing did too. Your brother came with the same request. Carrying stories that are not yours is what you ended up doing. What you carry in your head was asked about by no one. And the bag in your head stays shut, and nobody asks about it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting quiet at the cafe while his friends talk.",
+    "f": "A woman sitting quiet at the cafe while her friends talk."
+   },
+   "traits": [
+    {
+     "m": "You hear the secret and do not say it.",
+     "f": "The secret gets heard and stays unsaid."
+    },
+    {
+     "m": "You remember everything anyone told you.",
+     "f": "Everything anyone told you stays remembered."
+    },
+    {
+     "m": "You can tell what gets said from what gets locked.",
+     "f": "What gets said and what gets locked are different to you."
+    },
+    {
+     "m": "You would carry a story that is not yours.",
+     "f": "A story that is not yours gets carried anyway."
+    },
+    {
+     "m": "You know when to be quiet.",
+     "f": "The quiet arrives at the right moment."
+    },
+    {
+     "m": "You would be trusted and say nothing.",
+     "f": "Trusted is what you are, and nothing gets said."
+    },
+    {
+     "m": "You can forget what someone said in a weak moment.",
+     "f": "What someone said in a weak moment gets forgotten."
+    },
+    {
+     "m": "You would sit quiet in a room full of talking.",
+     "f": "A room full of talking gets a quiet man in it."
+    },
+    {
+     "m": "You can get people talking without asking.",
+     "f": "People talk to you without being asked."
+    },
+    {
+     "m": "You would protect someone else's house.",
+     "f": "Someone else's house gets protected."
+    },
+    {
+     "m": "You look closed to people. That door stays shut.",
+     "f": "Closed is how you look to people. The door stays shut."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will find no one to unload on, because everyone talks and you listen.",
+     "f": "There will be no one to unload on, because everyone talks and you listen."
+    },
+    {
+     "m": "No one will ask what you are carrying.",
+     "f": "The question of what you carry will not be asked."
+    },
+    {
+     "m": "You carry stories that are not yours and no one carries with you.",
+     "f": "Stories that are not yours get carried, and no one carries with you."
+    },
+    {
+     "m": "You measure yourself by what you kept, not by what you need to say.",
+     "f": "What you need to say is not the measure; what you kept is."
+    },
+    {
+     "m": "You sit quiet in the room with something to say.",
+     "f": "The quiet holds in the room, with something waiting to be said."
+    },
+    {
+     "m": "You keep the secret and do not keep yourself.",
+     "f": "The secret is kept, and you are not."
+    },
+    {
+     "m": "You are the last one to tell your own story.",
+     "f": "Your own story is the last one told."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one thing you are carrying to someone you trust.",
+     "f": "Give one thing you carry to someone you trust."
+    },
+    {
+     "m": "Ask someone to ask you how you are.",
+     "f": "Ask someone to ask how you are."
+    },
+    {
+     "m": "Write down the story you carry that is not yours.",
+     "f": "Put down the story you carry that is not yours."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep the secrets of the work, and people trust you for it. What you carry does not get weighed.",
+     "f": "The secrets of the work get kept, and trust comes with it. What you carry never gets weighed."
+    },
+    "love": {
+     "m": "You carry the stories of the one beside you, and they rest easier. Some nights they feel they know nothing about you.",
+     "f": "The stories of the one beside you get carried, and they rest. Some evenings they feel the nothing-they-know."
+    },
+    "pressure": {
+     "m": "The secrets arrive and you stay quiet, and everyone steadies. The bag in your head is heavy only at night.",
+     "f": "Quiet is what the secrets get, and everyone steadies. The bag in your head gets heavy at night only."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they told you",
+      "f": "When they told you"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you carry",
+      "f": "What you carry"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The secret",
+      "f": "The secret"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Who talks while you listen",
+      "f": "Who talks while you listen"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "A shut bag in your head, and no one asked for the key.",
+    "f": "A shut bag in your head, and nobody asked for the key."
+   },
+   "step": {
+    "m": "Write one name you could actually tell.",
+    "f": "Put down one name you could actually tell."
+   }
+  }
+ }
+}

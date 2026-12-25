@@ -1,0 +1,200 @@
+{
+ "6": {
+  "name": {
+   "m": "The One Who Stays on His Position",
+   "f": "The One Who Stands by What She Said"
+  },
+  "bridge": {
+   "m": "You gave your view at a hard moment, and you stood on it. The world changed and people changed their words. You are in the same place. People respect that and call it stubbornness at the same time. The risk is defending a view that turned out wrong.",
+   "f": "You said what you thought at a hard moment, and you stood behind it. Circumstances turned and everyone revised their words. You are still where you were. They respect the stance and read it as stubbornness. The risk is defending a view that has gone wrong."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing alone in a hall, the room emptied.",
+    "f": "A woman holding an old sheet of paper, rereading it while people talk around her."
+   },
+   "traits": [
+    {
+     "m": "You say your view once, and you do not change it because the world did.",
+     "f": "You state your view once, and the world moving does not move it."
+    },
+    {
+     "m": "You stand in the argument alone, even when nobody is with you.",
+     "f": "You hold the argument on your own, with nobody behind you."
+    },
+    {
+     "m": "People know where you stand without asking.",
+     "f": "Nobody has to ask where you are on it."
+    },
+    {
+     "m": "You defend what you said before you know what it will cost.",
+     "f": "You defend the words before the price is clear."
+    },
+    {
+     "m": "When you find out you are wrong, you correct it slowly and it hurts.",
+     "f": "Discovering you were wrong, you fix it slowly, and it costs you."
+    },
+    {
+     "m": "You hold your principle at work, and that is why people trust you.",
+     "f": "Your principle holds at work, and trust follows it."
+    },
+    {
+     "m": "You hear the whole other side before you answer.",
+     "f": "You let the other argument finish before you reply."
+    },
+    {
+     "m": "You can tell who changed their mind because they understood, and who changed to please.",
+     "f": "You can separate the ones who changed from understanding from the ones who changed to please."
+    },
+    {
+     "m": "You stay standing where your word is, even when the other road is easier.",
+     "f": "You stay where your word put you, easier road or not."
+    },
+    {
+     "m": "You protect the people under you in a fight, even when it costs you.",
+     "f": "You shield the people below you in a fight, and pay for it."
+    },
+    {
+     "m": "Your view is fixed in people's minds, so they wait for it before deciding.",
+     "f": "People wait for your view before they decide, because it does not drift."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep defending a view that went wrong so you do not look weak.",
+     "f": "You defend a view that is now wrong, to avoid looking soft."
+    },
+    {
+     "m": "You lose people you could have kept by going quiet for a while.",
+     "f": "A little silence would have kept them, and you did not give it."
+    },
+    {
+     "m": "You let stubbornness look like courage, and you know the difference.",
+     "f": "Stubbornness dresses as courage, and you can tell the two apart."
+    },
+    {
+     "m": "You stay in a quarrel that is over because you do not like leaving.",
+     "f": "The quarrel ended, and you will not walk out of it."
+    },
+    {
+     "m": "You measure yourself by who stood with you, not by what you understood.",
+     "f": "You count who stood beside you, not what you actually learned."
+    },
+    {
+     "m": "You close the door on the people who want a real argument.",
+     "f": "The ones who want a real argument find your door shut."
+    },
+    {
+     "m": "You go quiet after you find out you were wrong, instead of saying it.",
+     "f": "You learn you were wrong and say nothing about it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write one view you changed, and say what changed it.",
+     "f": "Name a view you have changed, and the thing that moved it."
+    },
+    {
+     "m": "Ask someone who loves you what they see, and hear them out.",
+     "f": "Ask someone close what they see, and let them finish."
+    },
+    {
+     "m": "Say I was wrong about one thing, and notice how much it hurts.",
+     "f": "Say out loud that you were wrong once, and feel what it costs."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stand on your position at work, and people know your line. It builds trust, and it puts you in fights you did not need.",
+     "f": "You hold your line at work, and everyone knows it. It buys trust, and it drags you into fights you never needed."
+    },
+    "love": {
+     "m": "You stay on your side in a quarrel, and the person with you feels unheard. Anyone who loves you knows you will not bend easily.",
+     "f": "You keep your position in the quarrel, and they feel unheard. Whoever loves you learns that bending is not something you do."
+    },
+    "pressure": {
+     "m": "When things press, you grip your position, and it steadies you. The people around you feel there is no room to talk.",
+     "f": "Under pressure you hold the position tighter, and it holds you. Everyone around you goes quiet, knowing talk will not move it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stand",
+      "f": "When You Stand"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Stubbornness Dressed as Courage",
+      "f": "Stubbornness Dressed as Courage"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What the Quarrel Costs",
+      "f": "What the Quarrel Costs"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "The Door You Close",
+      "f": "The Door You Close"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay on your view, and that steadiness is how people know you, and the wind does not move you.",
+    "f": "You stay on your view, and the steadiness is what people know you by, and weather does not shift it."
+   },
+   "step": {
+    "m": "Write one view you changed, and say exactly what changed it.",
+    "f": "Put down one view you have changed, and what exactly moved it."
+   }
+  }
+ }
+}

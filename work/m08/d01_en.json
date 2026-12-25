@@ -1,0 +1,200 @@
+{
+ "1": {
+  "name": {
+   "m": "The One Who Keeps Quiet About Money",
+   "f": "The One Who Keeps Quiet About Money"
+  },
+  "bridge": {
+   "m": "Money got tight in the house. You knew before anyone. You sat and solved it alone without saying a word. The crisis passed and nobody felt it. Everyone thinks things are running. And the paper with the numbers will not come out of your pocket.",
+   "f": "The money in the house got tight. You knew it first. The solving was done alone, with nothing said. The crisis went by and no one noticed. Everyone thinks the household is running. And the paper with the numbers stays shut."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on the bed at night opening an envelope of bills.",
+    "f": "A woman on the floor with a pen and a page of sums."
+   },
+   "traits": [
+    {
+     "m": "You know the problem before anyone says it.",
+     "f": "The problem reaches you before anyone speaks it."
+    },
+    {
+     "m": "You sit and do the sums at night when everyone sleeps.",
+     "f": "The sums happen at night, after everyone sleeps."
+    },
+    {
+     "m": "You say things are fine while carrying the heavy part.",
+     "f": "Fine is what you say, and the heavy part stays with you."
+    },
+    {
+     "m": "You shut the paper in a drawer and no one opens it.",
+     "f": "The paper gets shut in a drawer, and nobody opens it."
+    },
+    {
+     "m": "You pay without announcing it.",
+     "f": "The paying happens with no announcement."
+    },
+    {
+     "m": "You would rather act alone than worry anyone.",
+     "f": "Acting alone is the way you keep others calm."
+    },
+    {
+     "m": "You can tell who needs to know from who does not.",
+     "f": "Who needs to know and who does not is clear to you."
+    },
+    {
+     "m": "You work extra and no one asks why.",
+     "f": "The extra work is yours, and the why is never asked."
+    },
+    {
+     "m": "You would rather carry it than ask.",
+     "f": "Asking comes last; carrying comes first."
+    },
+    {
+     "m": "You remember every pound that left your hand.",
+     "f": "Every pound that left your hand is still counted."
+    },
+    {
+     "m": "People see you comfortable, and the paper stays in the drawer.",
+     "f": "You look comfortable to them, and the paper stays in the drawer."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one will know you crossed that crisis alone.",
+     "f": "The crossing of that crisis stays unknown."
+    },
+    {
+     "m": "You will never hear a thank you for something no one saw.",
+     "f": "Thanks will not come for a thing no one saw."
+    },
+    {
+     "m": "The person beside you will think it was easy, and will not ask what you did.",
+     "f": "It will look easy to the person beside you, and the asking will not come."
+    },
+    {
+     "m": "You do the sums in secret while standing among people.",
+     "f": "The sums run in secret while you stand among people."
+    },
+    {
+     "m": "You keep quiet while you need to speak.",
+     "f": "The quiet stays while the need to speak does not go."
+    },
+    {
+     "m": "Your yardstick is what you solved, not what you asked for.",
+     "f": "What got solved is your yardstick, not what you asked for."
+    },
+    {
+     "m": "You hold the paper alone in that room.",
+     "f": "The paper stays in your hands, alone in that room."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person that money was tight.",
+     "f": "Say to one person that money was tight."
+    },
+    {
+     "m": "Ask the person beside you to take one sum.",
+     "f": "Let the person beside you take one sum."
+    },
+    {
+     "m": "Open the paper in front of someone you trust.",
+     "f": "Let the paper be opened in front of someone you trust."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work extra and no one asks why, and it settles you. But the tiredness does not get shared.",
+     "f": "Extra work goes in and nobody asks why, and it settles you. The tiredness stays unshared."
+    },
+    "love": {
+     "m": "You hide the worry from your partner so they rest, and it works. There are evenings when they feel a door shut.",
+     "f": "The worry gets hidden so your partner rests, and it works. Some evenings a shut door is felt."
+    },
+    "pressure": {
+     "m": "Money tightens and you hold it, and the crisis passes. Afterwards no one asks how it was carried.",
+     "f": "When money tightens the holding is yours, and the crisis passes. Afterwards the asking does not come."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you knew",
+      "f": "When you knew"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The paper",
+      "f": "The paper"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else did not carry",
+      "f": "What someone else did not carry"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You carried the numbers alone, and the paper stayed shut.",
+    "f": "The numbers were carried alone, and the paper is still shut."
+   },
+   "step": {
+    "m": "Ask the person beside you how they see the money.",
+    "f": "Ask the person beside you how the money looks to them."
+   }
+  }
+ }
+}

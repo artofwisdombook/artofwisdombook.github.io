@@ -1,0 +1,200 @@
+{
+ "20": {
+  "name": {
+   "m": "The One Who Turns the Question",
+   "f": "The One Who Turns the Question Around"
+  },
+  "bridge": {
+   "m": "Your friend asked how you were. You said fine, thanks, and asked how he was. He talked for two hours. You heard all of it and asked more. In the end he felt better and went home. You went home with your own question where it was.",
+   "f": "How you were was the question your friend asked. Fine, thanks, came back, and then her turn. Two hours of talking followed. All of it was heard, and more was asked. She left lighter at the end of it. You went home with your own question still in your pocket."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in the street asking his friend how he is doing.",
+    "f": "A woman in the street asking her friend how she is doing."
+   },
+   "traits": [
+    {
+     "m": "You ask about people before they open their mouths.",
+     "f": "The asking about people comes before they open their mouths."
+    },
+    {
+     "m": "You know how to get someone talking.",
+     "f": "Getting someone talking is something you know."
+    },
+    {
+     "m": "You listen for real, not to be polite.",
+     "f": "The listening is real, not politeness."
+    },
+    {
+     "m": "You answer in a short word when someone asks about you.",
+     "f": "A short word is the answer when someone asks about you."
+    },
+    {
+     "m": "You find other people's talk more important than your own.",
+     "f": "Other people's talk matters more than yours, you find."
+    },
+    {
+     "m": "You laugh and change the subject fast.",
+     "f": "The subject gets changed with a laugh, fast."
+    },
+    {
+     "m": "You remember the details of people's stories.",
+     "f": "Details of people's stories stay with you."
+    },
+    {
+     "m": "You give the person in front of you all your attention.",
+     "f": "All the attention goes to the person in front of you."
+    },
+    {
+     "m": "You close the door when someone comes close.",
+     "f": "The door closes when someone comes close."
+    },
+    {
+     "m": "You know the questions that get people talking.",
+     "f": "The questions that get people talking are yours."
+    },
+    {
+     "m": "You feel your own story is not important.",
+     "f": "Your own story feels unimportant."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will keep listening and no one will listen to you.",
+     "f": "The listening will go on and no one will listen to you."
+    },
+    {
+     "m": "You will know everything about people and no one will know anything about you.",
+     "f": "Everything about people will be known, and nothing about you will be."
+    },
+    {
+     "m": "You will feel like a stranger at your own table.",
+     "f": "A stranger at your own table is how it will feel."
+    },
+    {
+     "m": "You will wait for another question and it will not come.",
+     "f": "Another question will be waited for and will not come."
+    },
+    {
+     "m": "You will forget how to talk about yourself.",
+     "f": "How to talk about yourself will be forgotten."
+    },
+    {
+     "m": "You will be upset without being able to say why.",
+     "f": "The upset will come without a reason you can name."
+    },
+    {
+     "m": "You will hear someone tell a story close to yours.",
+     "f": "Someone will tell a story close to yours, and you will hear it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Answer the question once for real.",
+     "f": "Give the question a real answer once."
+    },
+    {
+     "m": "Say one sentence about your day before you ask.",
+     "f": "One sentence about your day goes out before the asking."
+    },
+    {
+     "m": "Ask someone about you.",
+     "f": "Get someone to ask about you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You ask people at work how they are, and it makes the day lighter. In the meeting no one asks you.",
+     "f": "The asking at work makes the day lighter for everyone. In the meeting the question does not come to you."
+    },
+    "love": {
+     "m": "You know everything about the one beside you, and it brings them close. But they know nothing about you.",
+     "f": "Everything about the one beside you is known, and it brings them close. Nothing about you is known."
+    },
+    "pressure": {
+     "m": "Everyone gets asked about first, and the evening turns. Then you sit alone and the question is still turning.",
+     "f": "The asking goes to everyone first, and the evening turns. Then the room is yours alone and the question keeps turning."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When They Asked",
+      "f": "When They Asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Swapped",
+      "f": "What Gets Swapped"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know everything about everyone, and no one knows anything about you.",
+    "f": "Everything about everyone is kept in you, and no one keeps anything about you."
+   },
+   "step": {
+    "m": "Tell one person one true sentence about your day.",
+    "f": "Give one person one true sentence about your day."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "20": {
+  "name": {
+   "m": "The One Who Paid a Debt That Was Not His",
+   "f": "The One Who Settled Someone Else's Debt"
+  },
+  "bridge": {
+   "m": "A friend took a loan and you guaranteed it. He disappeared. The bank came to you. You paid. People told you it was not your debt, and you said the word had already been given. The risk is paying for years in silence, and the man you guaranteed never coming back.",
+   "f": "A friend took a loan and you stood behind it. He vanished. Then the bank wrote to you. You paid. They said it was not yours to pay; you said the word had been given. The risk is years of payments in silence, with the man you guaranteed never returning."
+  },
+  "detail": {
+   "image": {
+    "m": "A man signing papers at a bank, putting money on the counter.",
+    "f": "A woman paying a statement, taking the receipt."
+   },
+   "traits": [
+    {
+     "m": "You paid a debt that was not yours, and that was a decision and not foolishness.",
+     "f": "You paid a debt that was not yours, and it was a decision, not foolishness."
+    },
+    {
+     "m": "You keep paying even after the man you guaranteed walked.",
+     "f": "You keep paying after the one you guaranteed walked away."
+    },
+    {
+     "m": "You can separate the debt from the friendship.",
+     "f": "You keep the debt and the friendship in different rooms."
+    },
+    {
+     "m": "You hold your name clean above your money.",
+     "f": "A clean name is worth more than the money to you."
+    },
+    {
+     "m": "You explain it once, and then you stop talking.",
+     "f": "You explain once, and then you say nothing more."
+    },
+    {
+     "m": "You deal with the bank calmly, even when it is not your debt.",
+     "f": "You handle the bank without heat, though the debt was never yours."
+    },
+    {
+     "m": "The people around you learn that a guarantee is not a light word.",
+     "f": "People around you learn that standing surety is not a small thing."
+    },
+    {
+     "m": "You keep asking after your friend, even though he left you with it.",
+     "f": "You still ask about him, though he left it with you."
+    },
+    {
+     "m": "You pay rather than let another man's name be dirtied.",
+     "f": "You pay so another name does not get dirtied."
+    },
+    {
+     "m": "Your papers stay in order, even when it costs you more.",
+     "f": "Your paperwork stays clean, whatever it costs."
+    },
+    {
+     "m": "People learn from you that a word shows its price later.",
+     "f": "People learn from you that a word bills you later."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You pay for years in silence, and the man you guaranteed never comes back.",
+     "f": "The payments run for years, and he never comes back."
+    },
+    {
+     "m": "You guarantee for others without counting the cost.",
+     "f": "You stand behind people without pricing it."
+    },
+    {
+     "m": "The resentment stays inside you and turns into tiredness.",
+     "f": "The anger sits inside and turns into exhaustion."
+    },
+    {
+     "m": "Guaranteeing becomes a habit, and people ask for more.",
+     "f": "The guarantees become a habit, and the asks grow."
+    },
+    {
+     "m": "You keep telling what you did until it sounds like a favour.",
+     "f": "What you paid gets retold until it sounds like a favour."
+    },
+    {
+     "m": "You measure yourself by what you paid, not by what you learned.",
+     "f": "You measure yourself by the sum you paid, not the lesson."
+    },
+    {
+     "m": "Your decision reaches into the money of the people with you, and nobody asked them.",
+     "f": "The decision reaches the money of the people with you, unasked."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write what you guaranteed, and put the exact figure down.",
+     "f": "Write the guarantee down, with the exact figure."
+    },
+    {
+     "m": "If he comes back, name the number to him.",
+     "f": "If he returns, say the number out loud."
+    },
+    {
+     "m": "Say no to the next guarantee before you think about it.",
+     "f": "Refuse the next guarantee before you think."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep your word at work, and people guarantee you. It builds trust, and someone uses it.",
+     "f": "Your word holds at work, and people vouch for you. Trust grows, and someone leans on it."
+    },
+    "love": {
+     "m": "You keep your promises in a relationship, and it builds safety. Sometimes the person with you asks for more while you stay quiet.",
+     "f": "You keep your promises at home, and it feels safe. Some of the time they ask for more and you say nothing."
+    },
+    "pressure": {
+     "m": "When things press, you keep paying, and it steadies you. The people around you worry about your money.",
+     "f": "Under pressure you keep paying, and it holds you. Everyone around you worries about your money."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Paid",
+      "f": "When You Paid"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The One Who Left You",
+      "f": "The One Who Left You"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Anger Inside",
+      "f": "The Anger Inside"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry for Others",
+      "f": "What You Carry for Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You pay, and paying is not foolishness to you, and people know your word closes.",
+    "f": "You pay, and paying is not foolishness, and people know your word closes."
+   },
+   "step": {
+    "m": "Write the sum you guaranteed, and see whether it is still in your accounts.",
+    "f": "Put the guaranteed sum down, and check if it still sits in your accounts."
+   }
+  }
+ }
+}

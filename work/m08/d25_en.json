@@ -1,0 +1,200 @@
+{
+ "25": {
+  "name": {
+   "m": "The One Who Does Everyone's Paperwork",
+   "f": "The One Who Does Everyone's Paperwork First"
+  },
+  "bridge": {
+   "m": "Your sister's passport, your father's tax file, your son's form. You did all of it. Every paper landed on time. Then someone asked why yours was still not done. You laughed and said next week. Next week became two months.",
+   "f": "The passport of your sister, the tax file of your father, the form for your son. All of it got done by you. Every paper in the house landed on time. Then the question came about why yours was still not done. A laugh came out, and next week. Then two months were gone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table covered in other people's papers.",
+    "f": "A woman at a table covered in other people's papers."
+   },
+   "traits": [
+    {
+     "m": "You get the paperwork right the first time.",
+     "f": "Paperwork done right the first time is your way."
+    },
+    {
+     "m": "You keep the whole house's papers in your head.",
+     "f": "The whole house's papers live in your head."
+    },
+    {
+     "m": "You finish someone else's business before your own.",
+     "f": "Someone else's business gets finished before yours."
+    },
+    {
+     "m": "You read the terms before you sign.",
+     "f": "The terms get read before the signing."
+    },
+    {
+     "m": "You stand in the queues for other people.",
+     "f": "The queues get stood in for other people."
+    },
+    {
+     "m": "You think about the missing paper while you sleep.",
+     "f": "The missing paper is what you think about in bed."
+    },
+    {
+     "m": "You call it your job in the house.",
+     "f": "Your job in the house is what you call it."
+    },
+    {
+     "m": "You forget your own paper exists.",
+     "f": "That your own paper exists gets forgotten."
+    },
+    {
+     "m": "You would rather do it now than let it pile up.",
+     "f": "Doing it now beats letting it pile up."
+    },
+    {
+     "m": "You know how to handle the difficult clerk.",
+     "f": "Handling the difficult clerk is something you know."
+    },
+    {
+     "m": "You are glad when someone's business gets done.",
+     "f": "Someone's business getting done is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Your own paper will stay last.",
+     "f": "Your own paper will stay at the end of the list."
+    },
+    {
+     "m": "You will be hurt when someone thinks you forgot.",
+     "f": "Being thought forgetful will hurt."
+    },
+    {
+     "m": "You will miss a date that mattered for someone else's paper.",
+     "f": "A date that mattered will be missed for someone else's paper."
+    },
+    {
+     "m": "You will feel the house runs on you alone.",
+     "f": "The house running on you alone is how it will feel."
+    },
+    {
+     "m": "You will be tired by things that are not yours.",
+     "f": "Tiredness will come from things that are not yours."
+    },
+    {
+     "m": "You will feel no one sees the work you do.",
+     "f": "The work you do will go unseen."
+    },
+    {
+     "m": "You will find something has slipped past you.",
+     "f": "Something will turn out to have slipped past you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Do your own paper first today.",
+     "f": "Your own paper gets done first today."
+    },
+    {
+     "m": "Tell someone in the house to do their own.",
+     "f": "Someone in the house gets told to do their own."
+    },
+    {
+     "m": "Write one page for yourself before you start on theirs.",
+     "f": "One page for yourself comes before theirs."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You finish the team's paperwork and carry the follow-up, and everyone rests. At the end of the month your own report is the one marked late.",
+     "f": "The team's paperwork gets finished and the follow-up carried, and everyone rests. At the end of the month the report marked late is yours."
+    },
+    "love": {
+     "m": "You carry every paper in the house, and it keeps the one beside you easy. But they do not know what you are carrying.",
+     "f": "Every paper in the house gets carried, and the one beside you stays easy. But what you are carrying is not known."
+    },
+    "pressure": {
+     "m": "The pressure comes and everyone's business gets cleared in order. Then you remember your own thing is where it was.",
+     "f": "Under pressure everyone's business gets cleared in order. Then your own thing turns out to be where it was."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stood in Line",
+      "f": "When You Stood in Line"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Paperwork",
+      "f": "The Paperwork"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Slips",
+      "f": "What Slips"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You finished everyone's business, and yours is still in the drawer.",
+    "f": "Everyone's business got finished, and yours is still in the drawer."
+   },
+   "step": {
+    "m": "Do one paper of your own before any other today.",
+    "f": "One paper of your own gets done before any other today."
+   }
+  }
+ }
+}

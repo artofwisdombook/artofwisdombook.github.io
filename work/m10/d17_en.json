@@ -1,0 +1,200 @@
+{
+ "17": {
+  "name": {
+   "m": "The One Who Stayed on the Old Street",
+   "f": "The One Who Kept the Same Shop"
+  },
+  "bridge": {
+   "m": "The street your work was on emptied out. People moved elsewhere and told you to move. You refused. You did not move. The old customers still come, and no new ones do. The risk is staying in a place that has lost its people.",
+   "f": "The street your shop was on emptied. Everyone moved and told you to move with them. You refused. You stayed put. The old customers still ask for you, and new ones do not walk in. The risk is a place that has lost its people."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening his shop on an empty street, standing in the doorway.",
+    "f": "A woman standing in an empty shop, looking out at the street."
+   },
+   "traits": [
+    {
+     "m": "You stayed on the street that emptied, and that was a decision and not greed.",
+     "f": "You stayed on the empty street, and the staying was deliberate."
+    },
+    {
+     "m": "You keep the customers who have known you for years.",
+     "f": "The customers who know you from years back still have you."
+    },
+    {
+     "m": "You ask the old customer where they came from.",
+     "f": "You ask a long-standing customer what brings them back."
+    },
+    {
+     "m": "You repair the place instead of moving it.",
+     "f": "You fix the shop rather than relocate it."
+    },
+    {
+     "m": "You keep the door open even when the street is empty.",
+     "f": "The door stays open with nobody on the street."
+    },
+    {
+     "m": "You serve whoever still comes, even when there are few.",
+     "f": "You look after whoever still comes, few as they are."
+    },
+    {
+     "m": "You explain why you are still there, without defending it.",
+     "f": "You give the reason you are still there, and let it stand."
+    },
+    {
+     "m": "You know everything about this place.",
+     "f": "You know every corner of the place."
+    },
+    {
+     "m": "You keep your name where it was made.",
+     "f": "Your name stays where it was earned."
+    },
+    {
+     "m": "You give the street a chance to come back.",
+     "f": "You leave the street room to return."
+    },
+    {
+     "m": "People who know you find you where they always did.",
+     "f": "Anyone who knows you knows exactly where to find you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay in a place that lost its people, and cannot leave.",
+     "f": "You stay in a place whose people left, unable to go."
+    },
+    {
+     "m": "You lose new customers because they never reach you.",
+     "f": "New customers never find you, and you lose them."
+    },
+    {
+     "m": "You keep repairing a place instead of opening somewhere else.",
+     "f": "You keep fixing the old place rather than open another."
+    },
+    {
+     "m": "You let the place become your identity and cannot see yourself outside it.",
+     "f": "The place became who you are, and outside it you are nothing."
+    },
+    {
+     "m": "You are hurt by the ones who moved, and you say nothing.",
+     "f": "The ones who moved away hurt you, quietly."
+    },
+    {
+     "m": "You keep talking about how the street was until people tire of it.",
+     "f": "The old street gets retold until listeners tire."
+    },
+    {
+     "m": "Your decision is charged to the people with you, and none of them were asked.",
+     "f": "The people with you pay for it, and were not asked."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask an old customer where they came from, and whether that road stays open.",
+     "f": "Ask a regular how they found you, and if that route still works."
+    },
+    {
+     "m": "Work out what the empty place costs, and what moving would cost.",
+     "f": "Price the empty shop against the cost of a move."
+    },
+    {
+     "m": "Open for one day somewhere else, and see the difference.",
+     "f": "Trade one day in another spot, and compare."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the same place, and the old customers stay with you. It builds loyalty, and the work drops year after year.",
+     "f": "You stay where you are, and the old customers remain. Loyalty grows, and the work falls a little each year."
+    },
+    "love": {
+     "m": "You stay in the same place in the relationship, and that builds safety. Sometimes the person with you wants a change and cannot find one.",
+     "f": "You stay where you are in the relationship, and safety follows. Some days they want something to change and cannot find it."
+    },
+    "pressure": {
+     "m": "When things press, you stay where you are, and it steadies you. The people around you worry the street will not come back.",
+     "f": "Under pressure you stay put, and it holds you. Everyone around you fears the street will not return."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused to Move",
+      "f": "When You Refused to Move"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Place That Emptied",
+      "f": "The Place That Emptied"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Close",
+      "f": "What You Close"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Put on Others",
+      "f": "What You Put on Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay in your place, and the decision is not greed, and people find you where they always did.",
+    "f": "You stay in your place, and it is not greed, and people find you where they always did."
+   },
+   "step": {
+    "m": "Write what would make you move, and say whether it has happened.",
+    "f": "Write what would make you move, and whether it has happened yet."
+   }
+  }
+ }
+}

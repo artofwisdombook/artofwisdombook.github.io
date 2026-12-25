@@ -1,0 +1,200 @@
+{
+ "33": {
+  "name": {
+   "m": "The one who would not sell his father's land",
+   "f": "The one who would not sell her father's land"
+  },
+  "bridge": {
+   "m": "Your father's land sits out in the village. A man came and offered big money. Your brothers wanted to sell. You refused. The land stayed in the family name, and the money never came. Your brothers went quiet with you. The risk is the land stays empty, and you guard it alone.",
+   "f": "The land your father left sits out in the village. A man came with big money for it. Selling was what your brothers wanted. You said no. It stayed in the family name, and the money never came. The quiet between you and your brothers stayed. The cost is empty ground, and one person guarding it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing on empty land, the field gone to grass.",
+    "f": "A woman standing on empty land, looking at the road."
+   },
+   "traits": [
+    {
+     "m": "You would not sell your father's land, even for big money.",
+     "f": "Big money did not buy your father's land."
+    },
+    {
+     "m": "You go out to the land every month to check on it.",
+     "f": "The land gets checked every month."
+    },
+    {
+     "m": "You pay the land tax out of your own pocket.",
+     "f": "The land tax comes out of your own pocket."
+    },
+    {
+     "m": "You would leave the land empty rather than sell it to a stranger.",
+     "f": "Empty beats sold to a stranger."
+    },
+    {
+     "m": "You know every strip of it by name.",
+     "f": "Every strip of it has a name you know."
+    },
+    {
+     "m": "You would rather hear what your father said years ago.",
+     "f": "What your father said years ago is what you go back to."
+    },
+    {
+     "m": "You can say no to your brothers and stay quiet.",
+     "f": "Your brothers get a no, and the quiet stays."
+    },
+    {
+     "m": "You remember your father every time you stand out there.",
+     "f": "Every time you stand out there, your father comes back to you."
+    },
+    {
+     "m": "You take your kids out and show them the boundaries.",
+     "f": "The kids get taken out and shown the boundaries."
+    },
+    {
+     "m": "You would tell your kids who planted that tree.",
+     "f": "Who planted that tree is a story your kids get."
+    },
+    {
+     "m": "People see a man holding on to something old, and you see a keeper.",
+     "f": "They see a woman holding something old; you see a keeper."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The land stayed empty, and what it could have been stays unknown.",
+     "f": "Empty ground stayed empty, and its other life stays unknown."
+    },
+    {
+     "m": "Nobody will ever say the land was worth keeping.",
+     "f": "The sentence about the land being worth keeping is one you will not hear."
+    },
+    {
+     "m": "Your brothers went quiet with you, and the table is one chair short.",
+     "f": "Your brothers went quiet, and the table sits one chair short."
+    },
+    {
+     "m": "You still pay the land tax and get nothing back from it.",
+     "f": "The land tax gets paid, and nothing comes back from it."
+    },
+    {
+     "m": "You guard something no one else wants.",
+     "f": "The thing you guard is wanted by no one else."
+    },
+    {
+     "m": "You measure yourself by what you held, not by what you did.",
+     "f": "What you did is not the measure; what you held is."
+    },
+    {
+     "m": "You stand out there alone at the end of the day.",
+     "f": "The end of the day finds you out there alone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the name of one relative who loves the land like you do.",
+     "f": "Put down one relative who loves the land like you do."
+    },
+    {
+     "m": "Talk to your brothers about the land once, without a fight.",
+     "f": "One talk with your brothers about the land, without a fight."
+    },
+    {
+     "m": "Take your kids out and show them where the land ends.",
+     "f": "Show your kids where the land ends."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The land sits in your head while you are at work, and it takes your attention. People see a man busy with something that pays nothing.",
+     "f": "The land sits in your head through the working day, and it takes your attention. They see a woman busy with something that pays nothing."
+    },
+    "love": {
+     "m": "You talk about the land, and your partner listens. Some evenings your partner feels second to it.",
+     "f": "The talk is about the land, and your partner listens. Some evenings the land takes the first place."
+    },
+    "pressure": {
+     "m": "When money tightens you hold the land, and it pulls you tight. No one sees the weight but you.",
+     "f": "When money tightens the land still holds, and it pulls you tight. The weight is seen by no one but you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The land",
+      "f": "The land"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What your brothers took",
+      "f": "What your brothers took"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You kept your father's land, and the choice was yours. The price came to you alone.",
+    "f": "Your father's land was kept, and the choosing was yours. Nobody shared the price with you."
+   },
+   "step": {
+    "m": "Go out to the land once this month and take someone with you.",
+    "f": "Once this month, go out to the land with someone."
+   }
+  }
+ }
+}

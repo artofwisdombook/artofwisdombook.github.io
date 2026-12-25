@@ -1,0 +1,200 @@
+{
+ "14": {
+  "name": {
+   "m": "The One Who Builds It in Secret",
+   "f": "The One Who Keeps It Quiet"
+  },
+  "bridge": {
+   "m": "You had a project. No one knew about it. You worked on it at night for years. When it was done you showed it once. People said where did this come from. No one saw the years. And the project came out, and the years stayed with you.",
+   "f": "A project was sitting in your head. Nobody knew and nobody asked. The night work on it ran for years. When it was finished you put it in front of people once. Surprise is what they felt at how much of it there was. The years behind it were seen by no one. And the project came out, and the years stayed your secret."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a laptop at midnight, the room dark.",
+    "f": "A woman on the floor with papers, the house silent."
+   },
+   "traits": [
+    {
+     "m": "You work on something and no one knows.",
+     "f": "The work on something happens with no one knowing."
+    },
+    {
+     "m": "You would finish before you announce.",
+     "f": "The finishing comes before any announcement."
+    },
+    {
+     "m": "You can stay quiet for years about something you want.",
+     "f": "Years of quiet about something you want are possible for you."
+    },
+    {
+     "m": "You would fail alone rather than fail in front of people.",
+     "f": "Failing alone beats failing in front of people."
+    },
+    {
+     "m": "You would bring the work out whole, in one go.",
+     "f": "The work comes out whole, in one go."
+    },
+    {
+     "m": "You can keep going with no one cheering.",
+     "f": "The going continues with no cheering."
+    },
+    {
+     "m": "You would work at night rather than ask anyone.",
+     "f": "Night work beats asking anyone."
+    },
+    {
+     "m": "You would announce when you are ready.",
+     "f": "The announcing happens when you are ready."
+    },
+    {
+     "m": "You can tell who wants to see you from who wants to help.",
+     "f": "Who wants to see you and who wants to help are different people to you."
+    },
+    {
+     "m": "You would keep the plans quiet.",
+     "f": "The plans stay quiet."
+    },
+    {
+     "m": "People see the result. The rest stays behind the door.",
+     "f": "The result is what people see. Behind the door is the rest."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one is there to cheer when you need it.",
+     "f": "The cheering you need has no one behind it."
+    },
+    {
+     "m": "No one will tell you to keep going while you are halfway.",
+     "f": "The words to keep going at the halfway point will not come."
+    },
+    {
+     "m": "You fail alone and no one will know you tried.",
+     "f": "The failing happens alone, and the trying stays unknown."
+    },
+    {
+     "m": "You measure yourself by what came out, not by what you learned.",
+     "f": "What you learned is not the measure; what came out is."
+    },
+    {
+     "m": "You work in the dark and no one sees.",
+     "f": "The dark work happens, and no one sees it."
+    },
+    {
+     "m": "You keep quiet about the project while needing to talk about it.",
+     "f": "The project stays quiet while the need to speak of it grows."
+    },
+    {
+     "m": "You announce when it is over and no one will understand the price.",
+     "f": "The announcement comes at the end, and the price is never understood."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Let someone see a piece of the work before it is finished.",
+     "f": "A piece of the work gets shown before it is finished."
+    },
+    {
+     "m": "Show someone a half-finished thing.",
+     "f": "Show someone something unfinished."
+    },
+    {
+     "m": "Write down the project you keep secret.",
+     "f": "Put down the project you keep secret."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work alone, and the work comes out clean. The road it took is not shown.",
+     "f": "The working happens alone, and it comes out clean. The road there does not get shown."
+    },
+    "love": {
+     "m": "You keep the project off your partner, and it keeps them easy. There are evenings they feel outside your work.",
+     "f": "The project stays off your partner, and they rest. Some evenings your work feels closed to them."
+    },
+    "pressure": {
+     "m": "Time gets short and you hold, and the work gets finished. Then the joy arrives with an empty room.",
+     "f": "Short time gets held through, and the work finishes. Then the joy comes to an empty room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you said nothing",
+      "f": "When you said nothing"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The secret",
+      "f": "The secret"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What you carry alone",
+      "f": "What you carry alone"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The work came out at once, and the years were dark.",
+    "f": "The work came out at once, and no one saw the years."
+   },
+   "step": {
+    "m": "Write one name you will show the work to before it is done.",
+    "f": "Put down one name you will show the work to before it is done."
+   }
+  }
+ }
+}

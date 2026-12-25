@@ -1,0 +1,200 @@
+{
+ "6": {
+  "name": {
+   "m": "The One Who Decides Alone at Night",
+   "f": "The One Who Decides Alone After Dark"
+  },
+  "bridge": {
+   "m": "A big decision had to be made. You let people go to sleep and sat with it until dawn. In the morning you told them it was the better way. No one asked when you had thought it through. The decision went through, and no one knew what it cost. And you will keep asking who would have understood if you had said it out loud.",
+   "f": "Something big had to be settled. People were left to sleep while you sat with it until the sky lightened. The morning heard it was the better way, and the question of when you decided never came. The decision went through, and its price stayed with you alone. And the question of who would have understood stays with you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the table at midnight, the papers in front of him.",
+    "f": "A woman at the window at midnight, the house silent."
+   },
+   "traits": [
+    {
+     "m": "You think it through alone before asking anyone.",
+     "f": "The thinking happens alone, before any asking."
+    },
+    {
+     "m": "You give people the decision as if it were obvious.",
+     "f": "The decision reaches them sounding obvious."
+    },
+    {
+     "m": "You would carry the result of it alone.",
+     "f": "The result of it is yours to carry."
+    },
+    {
+     "m": "You sit with it at night until a way appears.",
+     "f": "The night goes by until a way appears."
+    },
+    {
+     "m": "You can keep the doubt off your face in front of people.",
+     "f": "The doubt stays off your face in front of people."
+    },
+    {
+     "m": "You would take the hard decision rather than leave it to someone else.",
+     "f": "The hard decision gets taken, not handed on."
+    },
+    {
+     "m": "You say this is how you see it and do not explain much.",
+     "f": "This is how you see it, and the explaining stays short."
+    },
+    {
+     "m": "You would finish the matter before anyone notices.",
+     "f": "The matter gets finished before anyone notices."
+    },
+    {
+     "m": "You hear everyone out and then do what you see.",
+     "f": "Everyone gets heard, and then you do what you see."
+    },
+    {
+     "m": "You would stay quiet while people do not know.",
+     "f": "The quiet stays while people know nothing."
+    },
+    {
+     "m": "People see a man who is sure, and you leave them to it.",
+     "f": "You look certain to them, and the picture holds."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will find no one to share the decision with, because you are used to deciding alone.",
+     "f": "There will be no one to share the decision with, because deciding alone is your habit."
+    },
+    {
+     "m": "No one will ever tell you that you thought it right.",
+     "f": "The words about thinking it right will not come."
+    },
+    {
+     "m": "You carry the result alone and no one asks.",
+     "f": "The result gets carried alone, and the asking does not come."
+    },
+    {
+     "m": "You walk people through a decision they do not understand, and they will not.",
+     "f": "People walk on a decision they cannot follow, and the question hangs."
+    },
+    {
+     "m": "The decision you took is the measure, not the one you shared.",
+     "f": "The decision taken is what measures you, not the shared one."
+    },
+    {
+     "m": "You sit up at night and no one sees it.",
+     "f": "The night sitting happens unseen."
+    },
+    {
+     "m": "You are certain in front of people and unsure alone.",
+     "f": "Certainty in front of people, and none of it on your own."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Admit to one person that you are torn.",
+     "f": "Torn is what you admit to one person."
+    },
+    {
+     "m": "Ask someone's view before you decide.",
+     "f": "Get someone's view before the deciding."
+    },
+    {
+     "m": "Explain one decision without defending it.",
+     "f": "Explain one decision and leave the defence out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You take the decisions alone, and the work keeps moving. When the thinking happens is not visible.",
+     "f": "Decisions get taken alone, and the work keeps moving. The thinking itself is invisible."
+    },
+    "love": {
+     "m": "You keep the hard decisions off your other half, and it eases them. Some nights they feel outside it.",
+     "f": "The hard decisions stay off your other half, and they rest. Some evenings the outside feeling shows."
+    },
+    "pressure": {
+     "m": "The decision waits at night and you keep deciding, and the deciding keeps them calm. Then the papers and the chair and no one.",
+     "f": "Night brings the decision, and the deciding steadies everyone. Then the papers, the chair, and no one."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you decided",
+      "f": "When you decided"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The decision",
+      "f": "The decision"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Who walks on it",
+      "f": "Who walks on it"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Papers on the table, and a decision no one shared.",
+    "f": "Papers on the table, and a decision you shared with no one."
+   },
+   "step": {
+    "m": "Write one decision you took alone and why.",
+    "f": "Put down one decision you took alone, and the reason."
+   }
+  }
+ }
+}

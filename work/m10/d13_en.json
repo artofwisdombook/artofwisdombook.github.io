@@ -1,0 +1,200 @@
+{
+ "13": {
+  "name": {
+   "m": "The One Who Will Not Hand It Over",
+   "f": "The One Who Does Everything Herself"
+  },
+  "bridge": {
+   "m": "The work grew, and people told you to hand it to someone. You refused. You kept doing every part with your own hands. The work did not grow further, but nothing in it went wrong. The risk is being the thing everything waits on.",
+   "f": "The work grew, and they told you to hand it over. You refused. You kept every part in your own hands. It stopped growing, and nothing in it went wrong. The risk is being the one thing everything waits for."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at a machine, a queue waiting on him.",
+    "f": "A woman checking every sheet herself, the staff standing by."
+   },
+   "traits": [
+    {
+     "m": "You keep doing the work with your own hands, even as it grows.",
+     "f": "The work stays in your hands, however big it gets."
+    },
+    {
+     "m": "You hand over the small thing only, and keep the big one.",
+     "f": "Small jobs get passed on, and the big ones stay with you."
+    },
+    {
+     "m": "You know every detail of the work, and people wonder at it.",
+     "f": "Every detail of the work is in your head, and they notice."
+    },
+    {
+     "m": "You stay where the work happens, not in the office.",
+     "f": "You are on the floor where the work is, never in the office."
+    },
+    {
+     "m": "You are afraid that handing over will break what you built.",
+     "f": "Handing it over feels like it would break what you built."
+    },
+    {
+     "m": "You teach the people with you by hand, not by talking.",
+     "f": "You show them with your hands rather than explaining."
+    },
+    {
+     "m": "You check everything before it goes out.",
+     "f": "Nothing leaves before you have looked at it."
+    },
+    {
+     "m": "You keep the last decision, and you do not share it.",
+     "f": "The final call is yours, and you do not split it."
+    },
+    {
+     "m": "You work more than anyone in the place.",
+     "f": "You outwork everyone in the room."
+    },
+    {
+     "m": "You stay in the craft itself, even after the title.",
+     "f": "You keep the craft in your hands, title or not."
+    },
+    {
+     "m": "People learn the work from you, not the management.",
+     "f": "What they learn from you is the work, not the managing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You become the thing everything waits on, and the work stalls.",
+     "f": "Everything waits on you, and the work stops moving."
+    },
+    {
+     "m": "You lose capable people because you leave them nothing.",
+     "f": "Good people leave, because there is nothing left for them to do."
+    },
+    {
+     "m": "You keep checking everything until you are exhausted.",
+     "f": "The checking goes on until you are worn out."
+    },
+    {
+     "m": "You are afraid to let the work go, so you stay for years.",
+     "f": "Letting go frightens you, so the years pass in the same place."
+    },
+    {
+     "m": "You make the people with you doubt themselves because you do it all.",
+     "f": "They start doubting themselves, since you do it all."
+    },
+    {
+     "m": "You keep saying that nobody does it the way you do.",
+     "f": "You keep telling people that no one does it your way."
+    },
+    {
+     "m": "You make the work stop whenever you are away.",
+     "f": "The work stops the moment you are gone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Leave one small thing to someone else, and watch the result.",
+     "f": "Hand one small job away, and see how it lands."
+    },
+    {
+     "m": "Ask the people with you what they want to run themselves.",
+     "f": "Ask your people what they would like to own."
+    },
+    {
+     "m": "Write the one thing that stops the work if it happens while you are away.",
+     "f": "Name the single thing that halts the work when you are absent."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You hold all of it, and people trust the quality. It builds a name, and the work stops at your size.",
+     "f": "You keep hold of everything, and the quality is trusted. A name grows, and the work stops at your size."
+    },
+    "love": {
+     "m": "You do everything at home, and the person with you feels unneeded. They want to share it.",
+     "f": "You do it all at home, and whoever is with you feels unneeded. They want a part."
+    },
+    "pressure": {
+     "m": "When things press, you work harder alone, and it works. The people around you worry about you.",
+     "f": "Under pressure you work harder alone, and it holds. The worry about you grows."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What Everything Waits On",
+      "f": "What Everything Waits On"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do Yourself",
+      "f": "What You Do Yourself"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Say",
+      "f": "What You Say"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hold the work in your hands, and the holding is duty and not fear, and people trust your work.",
+    "f": "You keep the work in your hands, and holding it is duty not fear, and people trust what you make."
+   },
+   "step": {
+    "m": "Write one thing someone else will do tomorrow.",
+    "f": "Write down one thing someone else will handle tomorrow."
+   }
+  }
+ }
+}

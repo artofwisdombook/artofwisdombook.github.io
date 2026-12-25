@@ -1,0 +1,200 @@
+{
+ "19": {
+  "name": {
+   "m": "The One Who Would Not Go to Court",
+   "f": "The One Who Refused the Lawsuit"
+  },
+  "bridge": {
+   "m": "Someone took what was yours without asking. You could have sued. You refused. You negotiated for years instead. People called you weak, and you say you kept the family whole. The risk is giving up your right so you do not lose a person.",
+   "f": "Someone took what was yours and did not ask. You could have taken it to court. You refused. You spent years negotiating instead. They called it weakness; you call it keeping the family whole. The risk is giving up your right so as not to lose a person."
+  },
+  "detail": {
+   "image": {
+    "m": "A man putting the lawyer's papers back in the file, shaking hands with the one who took from him.",
+    "f": "A woman closing the court file, laying her hand on the hand in front of her."
+   },
+   "traits": [
+    {
+     "m": "You refused to sue, and that was a decision and not fear.",
+     "f": "You refused the lawsuit, and the refusal was deliberate."
+    },
+    {
+     "m": "You keep negotiating, even when the negotiating takes years.",
+     "f": "You stay in the negotiation, however many years it runs."
+    },
+    {
+     "m": "You can hear the one who took from you without exploding.",
+     "f": "You hear the one who took from you and do not explode."
+    },
+    {
+     "m": "You keep the family before the right.",
+     "f": "The family comes before being right."
+    },
+    {
+     "m": "You ask yourself the hard question every year.",
+     "f": "You ask yourself the hard question yearly."
+    },
+    {
+     "m": "You leave room for the other side to come back.",
+     "f": "You leave the other side room to return."
+    },
+    {
+     "m": "You explain why you are not suing, once.",
+     "f": "You give the reason once, and stop there."
+    },
+    {
+     "m": "You hold that a right is not taken by force.",
+     "f": "You hold that rights are not won by force."
+    },
+    {
+     "m": "You settle for less than your due instead of a big fight.",
+     "f": "You take less than your due rather than a long fight."
+    },
+    {
+     "m": "You stay close to the people around you, even when they are not fair.",
+     "f": "You stay near people who were not fair to you."
+    },
+    {
+     "m": "People learn from you that silence is not always weakness.",
+     "f": "People learn from you that quiet is not weakness."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You give up your right so you do not lose a person.",
+     "f": "You let the right go, to keep the person."
+    },
+    {
+     "m": "You let the one who took from you take more, because he saw you quiet.",
+     "f": "The one who took from you takes more, having seen you silent."
+    },
+    {
+     "m": "You stay in a place smaller than your due, and say nothing.",
+     "f": "You stay below your due, and never say so."
+    },
+    {
+     "m": "You use the family as the reason not to face it.",
+     "f": "The family becomes your reason for not facing it."
+    },
+    {
+     "m": "You are hurt by the ones who went to court, and you say nothing.",
+     "f": "The ones who went to court hurt you, quietly."
+    },
+    {
+     "m": "You keep talking about what you gave up until people tire.",
+     "f": "What you gave up gets retold until listeners tire."
+    },
+    {
+     "m": "Your decision is charged to the people with you, not to you alone.",
+     "f": "The people with you pay for it, not just you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write exactly what is yours, and what you are willing to leave.",
+     "f": "Put down what is yours, and what you would let go."
+    },
+    {
+     "m": "Talk to the one who took from you once, and name the number.",
+     "f": "Say the number out loud to him, once."
+    },
+    {
+     "m": "Ask someone outside the family what they see, and listen.",
+     "f": "Ask a person outside the family, and hear them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in place and negotiate, and people see you as a man of words. It builds relationships, and someone takes more than you.",
+     "f": "You stay and negotiate, and people see you as a woman of words. Relationships grow, and someone takes more."
+    },
+    "love": {
+     "m": "You give up a lot in a relationship, and it buys calm. Sometimes the person with you takes more while you stay silent.",
+     "f": "You concede a lot in a relationship, and calm follows. Some of the time they take more while you say nothing."
+    },
+    "pressure": {
+     "m": "When things press, you stay calm, and it steadies you. The people around you ask where your right went.",
+     "f": "Under pressure you stay calm, and it holds you. Everyone around you asks where your right went."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused Court",
+      "f": "When You Refused Court"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Right You Give Up",
+      "f": "The Right You Give Up"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "When Family Becomes the Reason",
+      "f": "When Family Becomes the Reason"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry for Others",
+      "f": "What You Carry for Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep negotiating, and the decision is not fear, and people know you do not lose a person easily.",
+    "f": "You keep negotiating, and it is not fear, and people know you do not lose a person easily."
+   },
+   "step": {
+    "m": "Set the number you would accept, and say how far below your due it is.",
+    "f": "Name the number you would accept, and how far under your due it sits."
+   }
+  }
+ }
+}

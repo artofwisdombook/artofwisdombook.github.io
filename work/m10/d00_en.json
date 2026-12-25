@@ -1,0 +1,198 @@
+{
+ "name": {
+  "m": "The One Who Builds and Stays",
+  "f": "The One Who Builds and Remains"
+ },
+ "bridge": {
+  "m": "You take the load before anyone sees the work, and you stay in the same place for years. The wall goes up slowly and nobody counts the days behind it. People see the wall standing and not the one who paid for it. The risk is waiting so long that the years pass you.",
+  "f": "You start before the light is good and you stay in the same spot. What you build stands on hours nobody counted. People take the wall and leave, and you are still repairing it. The risk is waiting for someone to come and tell you it is finished."
+ },
+ "detail": {
+  "image": {
+   "m": "A man standing in the same place for years, the wall behind him now part of the street.",
+   "f": "A woman on one chair, the wall she built now holding her up."
+  },
+  "traits": [
+   {
+    "m": "You stay on one job longer than anyone else, and that is what gets it finished.",
+    "f": "You stay with one thing until it is done, and nobody sees what it took from you."
+   },
+   {
+    "m": "If you promised a thing it happens, even months late, and people learn to leave you to it.",
+    "f": "Your promises land late, and you do not explain why, and people learn to wait."
+   },
+   {
+    "m": "You stay where the people you know are, even when somewhere else is better.",
+    "f": "You stay with the people you already know, even when others would be easier."
+   },
+   {
+    "m": "Bad days do not change you, and people lean on that more than they say.",
+    "f": "Your mood holds while the world moves, and people lean on that without thanking you."
+   },
+   {
+    "m": "You mend what broke instead of replacing it, and that saves time nobody sees.",
+    "f": "You repair instead of replacing, and the repair never shows."
+   },
+   {
+    "m": "You go quiet in a quarrel, and afterwards the words are few and exact.",
+    "f": "You stay quiet in a quarrel, and when you speak the words are few and exact."
+   },
+   {
+    "m": "You carry responsibility for a thing you never asked for, and then you stay responsible for it.",
+    "f": "You take responsibility for a thing you never asked for, and you keep it."
+   },
+   {
+    "m": "You can carry on alone if people leave, and that is what makes them easy.",
+    "f": "You can carry on alone if people leave, and that is what lets them rest."
+   },
+   {
+    "m": "You love the thing that grows over years, not the thing that shines for a day.",
+    "f": "You love what grows over years, not what shines for a day."
+   },
+   {
+    "m": "You stay beside the people who are struggling, even when nothing comes of it.",
+    "f": "You stay beside people who are struggling, even when nothing comes of it."
+   },
+   {
+    "m": "You feel the years working for you, and it keeps you unhurried.",
+    "f": "You feel the years working in your favour, and it keeps you from hurrying."
+   }
+  ],
+  "chals": [
+   {
+    "m": "You stay in something that has run out because leaving is not something you do.",
+    "f": "You stay in something past its time because leaving is not something you do."
+   },
+   {
+    "m": "You wait for people to change their minds, and lose years waiting.",
+    "f": "You wait for people to change their minds, and the waiting costs you years."
+   },
+   {
+    "m": "Your steadiness turns into too much when someone needs you to change.",
+    "f": "Your steadiness is too much when someone needs you to change."
+   },
+   {
+    "m": "You stay quiet about what is tiring you, and people think you are fine.",
+    "f": "You stay quiet about what is tiring you, and people assume you are fine."
+   },
+   {
+    "m": "You are afraid to leave the place that feels safe, even when safe has become a cell.",
+    "f": "You are afraid to leave the place that feels safe, even when it has become a cell."
+   },
+   {
+    "m": "You carry someone else's fault for years so nothing between you breaks.",
+    "f": "You carry someone else's fault for years so that nothing between you breaks."
+   },
+   {
+    "m": "You promise a thing and stay responsible for it even after the days change.",
+    "f": "You promise a thing and stay answerable for it even after the days have changed."
+   }
+  ],
+  "boosts": [
+   {
+    "m": "Say out loud what you are waiting for, and the day you will decide.",
+    "f": "Say out loud what you are waiting for, and name the day you will decide it."
+   },
+   {
+    "m": "Leave one thing that has finished, even if it comforts you.",
+    "f": "Leave one finished thing behind, even if it comforts you."
+   },
+   {
+    "m": "Write down what you are carrying, and mark what is not yours.",
+    "f": "Put what you are carrying on paper, and mark what is not yours."
+   }
+  ],
+  "life": {
+   "work": {
+    "m": "You work in one place for years and people learn to treat you as the reference. It makes you safe and it makes you expensive to anyone who wants change.",
+    "f": "You stay in one job and learn it to the end, and people bring you the hard problems. It makes you safe and it makes you late to other things."
+   },
+   "love": {
+    "m": "You stay with one person. It is the strongest thing in you and the hardest on the people around you. Anyone who loves you has to know you will not leave easily, and that you will not talk much.",
+    "f": "You stay with one person, and people feel the safety of it before they understand it. Anyone who loves you has to know you will not leave easily, and that your quiet is not anger."
+   },
+   "pressure": {
+    "m": "When the world presses you stay where you are and wait, and it works but it takes time. The people around you worry before they see that you are right.",
+    "f": "When the world presses you stay where you are and wait. People worry about you before they see the result."
+   }
+  },
+  "themes": [
+   {
+    "name": {
+     "m": "How you think",
+     "f": "How you think"
+    },
+    "items": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": {
+     "m": "With people",
+     "f": "With people"
+    },
+    "items": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": {
+     "m": "At work",
+     "f": "At work"
+    },
+    "items": [
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "chalThemes": [
+   {
+    "name": {
+     "m": "Between loyalty and change",
+     "f": "Between loyalty and change"
+    },
+    "items": [
+     0,
+     1
+    ]
+   },
+   {
+    "name": {
+     "m": "What you carry alone",
+     "f": "What you carry alone"
+    },
+    "items": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "name": {
+     "m": "What you leave to the last",
+     "f": "What you leave to the last"
+    },
+    "items": [
+     5,
+     6
+    ]
+   }
+  ],
+  "essence": {
+   "m": "You stay put, and staying is your real skill, and it is why people come looking for you.",
+   "f": "You stay put, and staying is the work you are actually good at, and it is why people find you."
+  },
+  "step": {
+   "m": "Tell one person what you are waiting for, and set the day you decide.",
+   "f": "Tell one person what you are waiting for, and give it a day you can keep."
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "30": {
+  "name": {
+   "m": "The One Who Hears the News First",
+   "f": "The One Who Hears the News First"
+  },
+  "bridge": {
+   "m": "The doctor asked you to come in alone. You read the page standing up. You walked out to them and said it is fine, it is a small thing. No one knew your hand was shaking. Then you handed the news out in the size each of them could carry. And you were the only one who heard it as it was.",
+   "f": "The doctor wanted you alone in the room. The page got read on your feet. Then out to them with it is fine, a small thing. No one knew about the shaking hand. The news was then handed out in the size each of them could carry. And hearing it as it was happened to you only."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on the edge of a hospital bed holding a test result.",
+    "f": "A woman sitting on the edge of a hospital bed holding a test result."
+   },
+   "traits": [
+    {
+     "m": "You read hard news fast.",
+     "f": "Hard news gets read fast."
+    },
+    {
+     "m": "You would rather hear the truth alone first.",
+     "f": "The truth getting heard alone first is what you prefer."
+    },
+    {
+     "m": "You know how to portion the news out.",
+     "f": "Portioning the news out is something you know."
+    },
+    {
+     "m": "You hide the shaking in your hand.",
+     "f": "The shaking in your hand gets hidden."
+    },
+    {
+     "m": "You stay calm so someone else can hear it.",
+     "f": "Staying calm is for the sake of whoever has to hear it."
+    },
+    {
+     "m": "You know who can take knowing and who cannot.",
+     "f": "Who can take knowing and who cannot is known to you."
+    },
+    {
+     "m": "You carry the news alone until the time is right.",
+     "f": "The news gets carried alone until the time is right."
+    },
+    {
+     "m": "You forget someone could lighten it for you.",
+     "f": "That someone could lighten it gets forgotten."
+    },
+    {
+     "m": "You say the hard thing in an easy sentence.",
+     "f": "The hard thing comes out in an easy sentence."
+    },
+    {
+     "m": "You stay on your feet in the worst moment.",
+     "f": "Standing is what you do in the worst moment."
+    },
+    {
+     "m": "You are glad when the news lands on them quietly.",
+     "f": "The news landing on them quietly is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will keep the truth by yourself.",
+     "f": "The truth will stay with you alone."
+    },
+    {
+     "m": "You will be tired after everyone is settled.",
+     "f": "The tiredness will arrive after everyone is settled."
+    },
+    {
+     "m": "You will feel someone should carry it and no one does.",
+     "f": "Someone should carry it, and no one will, is how it will feel."
+    },
+    {
+     "m": "You will be afraid to say what you know.",
+     "f": "Saying what you know will get hard."
+    },
+    {
+     "m": "You will get used to hiding the first reaction.",
+     "f": "The first reaction will get hidden by habit."
+    },
+    {
+     "m": "You will end up explaining the news to yourself.",
+     "f": "Explaining the news to yourself comes later."
+    },
+    {
+     "m": "You will feel you are the only one who knows all of it.",
+     "f": "The only one holding all of it will be you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell someone the news tired you too.",
+     "f": "Someone gets told the news tired you too."
+    },
+    {
+     "m": "Sit with someone before you decide what to say.",
+     "f": "Someone gets sat with before the words are chosen."
+    },
+    {
+     "m": "Let someone read the page with you.",
+     "f": "The page gets read with someone beside you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You hear the company's decision first and hand it to the team calmly. At the end of the day you sit with what you kept back.",
+     "f": "The company's decision reaches you first and gets handed to the team calmly. At the end of the day what you kept back is what you sit with."
+    },
+    "love": {
+     "m": "You soften the news for your other half, and it lets them keep going. But they do not know you heard it long before them.",
+     "f": "The news gets softened for your other half, and they keep going. But that you heard it long before them is not known."
+    },
+    "pressure": {
+     "m": "The news arrives and you stand in the middle handing the words out. Then the car and the radio stays off.",
+     "f": "The words get handed out from the middle of the room. Then the car, and the radio stays off."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went In Alone",
+      "f": "When You Went In Alone"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Hidden",
+      "f": "What Gets Hidden"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You heard the truth alone and handed it to them calmly.",
+    "f": "The truth was yours first, and it reached them quiet."
+   },
+   "step": {
+    "m": "Tell one person the truth as you heard it.",
+    "f": "One person gets the truth as you heard it."
+   }
+  }
+ }
+}

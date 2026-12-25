@@ -1,0 +1,200 @@
+{
+ "26": {
+  "name": {
+   "m": "The One Who Will Not Close His Heart",
+   "f": "The One Who Still Trusts"
+  },
+  "bridge": {
+   "m": "Someone betrayed your trust. People told you to be careful from then on. You refused. You still trust the same way. People call it foolishness, and you call it not wanting to become someone else. The risk is being betrayed again, with no guard built.",
+   "f": "Someone broke your trust. They told you to be careful after that. You refused. Your trust works the way it always did. They call it foolishness; you call it not wanting to become someone else. The risk is a second betrayal, and no guard built."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing his keys to someone new, after someone lost them before.",
+    "f": "A woman opening her door to someone, the last closed door still in her head."
+   },
+   "traits": [
+    {
+     "m": "You still trust the same way after someone betrayed you.",
+     "f": "Your trust works the same way it did before the betrayal."
+    },
+    {
+     "m": "You keep handing your keys to people, even after being burned.",
+     "f": "The keys keep going to new hands, burned or not."
+    },
+    {
+     "m": "You can tell the one who betrayed you from the one who just arrived.",
+     "f": "You know the difference between the one who betrayed you and the newcomer."
+    },
+    {
+     "m": "You hold that caution would not make you happier.",
+     "f": "Caution would not make you happier, and you hold to that."
+    },
+    {
+     "m": "You explain that you do not want to become someone else.",
+     "f": "You say plainly that you do not want to turn into someone else."
+    },
+    {
+     "m": "You listen to your instinct and not your fear.",
+     "f": "You follow instinct, not fear."
+    },
+    {
+     "m": "You open the door first and look afterwards.",
+     "f": "The door opens first, and the looking comes after."
+    },
+    {
+     "m": "You forgive quickly, even when the loss was large.",
+     "f": "You forgive quickly, however big the loss."
+    },
+    {
+     "m": "You give trust whole, not in halves.",
+     "f": "Trust goes out whole from you, never in halves."
+    },
+    {
+     "m": "You hold that people are better than the worst thing they did.",
+     "f": "People are better than their worst act, and you hold to that."
+    },
+    {
+     "m": "People learn from you that trust does not shrink.",
+     "f": "People learn from you that trust does not get smaller."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be betrayed again, and you know it is possible.",
+     "f": "A second betrayal is coming, and you know it is possible."
+    },
+    {
+     "m": "You will never learn the guard that other people have.",
+     "f": "The guard everyone else has is one you will never learn."
+    },
+    {
+     "m": "The one who betrayed you will never know you forgave him.",
+     "f": "He will never be told that you forgave him."
+    },
+    {
+     "m": "You keep paying the price of trusting people, however large it gets.",
+     "f": "The price of trusting people keeps getting paid."
+    },
+    {
+     "m": "The worry around you grows, and you do not settle it.",
+     "f": "The worry around you grows, and no reassurance comes."
+    },
+    {
+     "m": "You measure yourself by who you forgave, not by who you protected yourself from.",
+     "f": "Who you forgave becomes the measure, not who you were protected from."
+    },
+    {
+     "m": "You stay open, even in the places where you should close.",
+     "f": "You stay open where closing would have been right."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write what happened, and say why you still trust.",
+     "f": "Put down what happened, and why the trust is still there."
+    },
+    {
+     "m": "Talk to the one who betrayed you once, and tell him you forgave him.",
+     "f": "Tell the one who betrayed you, once, that it is forgiven."
+    },
+    {
+     "m": "Ask someone close what they see in what you do.",
+     "f": "Ask someone close what they make of it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep giving people chances at work, and people respect it. Sometimes the chance comes back at you.",
+     "f": "You keep giving chances at work, and it earns respect. Some of those chances come back at you."
+    },
+    "love": {
+     "m": "You open your heart all the way, and it builds a big love. Sometimes you get hurt more than other people do.",
+     "f": "You open your heart fully, and something large grows. You also get hurt more than most."
+    },
+    "pressure": {
+     "m": "When things press, you stay open, and it steadies you. The people around you worry you are not learning.",
+     "f": "Under pressure you stay open, and it holds you. Everyone around you worries you are not learning."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Were Betrayed",
+      "f": "When You Were Betrayed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Betrayal Coming",
+      "f": "The Betrayal Coming"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Will Not Be Said",
+      "f": "What Will Not Be Said"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You trust, and trusting is a decision and not foolishness, and people know you do not close.",
+    "f": "You trust, and the trusting is a decision, not foolishness, and people know you do not close."
+   },
+   "step": {
+    "m": "Write the name of someone new you will trust, and why.",
+    "f": "Name a new person you will trust, and the reason."
+   }
+  }
+ }
+}

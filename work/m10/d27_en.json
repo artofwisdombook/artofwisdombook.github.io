@@ -1,0 +1,200 @@
+{
+ "27": {
+  "name": {
+   "m": "The one who does not give up his day with his kids",
+   "f": "The one who does not give up her day with her kids"
+  },
+  "bridge": {
+   "m": "The world asked you to work more. You refused to give up one day a week with your kids. The work lost a little, and you gained something else. People read that as weak ambition. The risk is you stay somewhere lower and never learn where you would have got to.",
+   "f": "The world wanted more hours from you. You would not give up one day a week with your kids. The work lost a little; something else was gained. People take that for weak ambition. The risk is a lower place you stay in, and never knowing where you could have gone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the floor playing with his daughter while the phone rings on the table.",
+    "f": "A woman standing in the kitchen with her son, the laptop shut."
+   },
+   "traits": [
+    {
+     "m": "You do not give up one day a week with your kids, even when work asks.",
+     "f": "One day a week with your kids is not the thing that gets moved, whatever work asks."
+    },
+    {
+     "m": "You close the laptop at the same time every evening.",
+     "f": "The laptop closes at the same hour every evening."
+    },
+    {
+     "m": "You can say no to a meeting that lands in family time.",
+     "f": "A meeting that lands in family time gets a no from you."
+    },
+    {
+     "m": "You would rather hear from your kids daily than weekly.",
+     "f": "Daily from your kids beats weekly, and you would say so."
+    },
+    {
+     "m": "You explain yourself once, and then you stop apologising.",
+     "f": "You explain yourself once. Apologising past that is not something you do."
+    },
+    {
+     "m": "You keep the small promise you made them.",
+     "f": "The small promise you made them is still being kept."
+    },
+    {
+     "m": "You can tell urgent from important.",
+     "f": "Urgent and important are two different things to you."
+    },
+    {
+     "m": "You would take less money to be home by six.",
+     "f": "Less money for a six o'clock home is a trade you would take."
+    },
+    {
+     "m": "You hold their dates harder than anyone else's.",
+     "f": "Their dates are held harder than anyone else's."
+    },
+    {
+     "m": "You give your family your time, not just your money.",
+     "f": "Your family gets your time, and not only your money."
+    },
+    {
+     "m": "People who watch you learn that time outranks the promotion.",
+     "f": "Watching you, people learn that time outranks the promotion."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The work lost a little, and where you could have got to is something you will never know.",
+     "f": "The work lost a little. Where you could have got to stays unknown."
+    },
+    {
+     "m": "Nobody will ever say you made it in your work.",
+     "f": "The sentence about making it in your work is one you will not hear."
+    },
+    {
+     "m": "Someone else took the chance you passed on, and no one remembered you were busy.",
+     "f": "The chance you passed on went to someone else, and nobody remembered you were busy."
+    },
+    {
+     "m": "You still count what you left on the table every time you open the work.",
+     "f": "What you left on the table gets counted every time the work opens."
+    },
+    {
+     "m": "You let the people at work carry your share, and you do not say so.",
+     "f": "Your share at work is carried by other people, and you say nothing about it."
+    },
+    {
+     "m": "You measure yourself in the hours you sat with them, not in what you did.",
+     "f": "The hours you sat with them are your measure, not what you did."
+    },
+    {
+     "m": "You stay somewhere no one can see the effort.",
+     "f": "The place you stay in is one where the effort is not seen."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down the small promise you are holding with your kids.",
+     "f": "Put down the small promise you are holding with your kids."
+    },
+    {
+     "m": "Name one meeting you will say no to this month.",
+     "f": "One meeting this month gets a no from you."
+    },
+    {
+     "m": "Ask your kids what they remember from last year.",
+     "f": "Ask your kids what last year left them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep a smaller job and more time, and people respect it. Some evenings you feel you are standing still.",
+     "f": "A smaller job and more time is the shape you keep, and it earns respect. Some evenings it feels like standing still."
+    },
+    "love": {
+     "m": "You give the house your time, and that builds love. Some evenings you forget the person beside you needs something else.",
+     "f": "The house gets your time, and love grows from it. Some evenings the person beside you needs something else, and it slips past you."
+    },
+    "pressure": {
+     "m": "When things tighten you hold the date with them, and it steadies you. The people at work read it as you slacking.",
+     "f": "When things tighten, the date with them holds, and it steadies you. At work it reads as slacking."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What it buys you",
+      "f": "What it buys you"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The ceiling",
+      "f": "The ceiling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What someone else took",
+      "f": "What someone else took"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep their time, and the choice is yours and not weakness, and people see it in you.",
+    "f": "Their time is kept, the choice is yours and not weakness, and people see it in you."
+   },
+   "step": {
+    "m": "Pick one evening this week you will close for them.",
+    "f": "One evening this week gets closed for them."
+   }
+  }
+ }
+}

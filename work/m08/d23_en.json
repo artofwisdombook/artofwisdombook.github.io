@@ -1,0 +1,200 @@
+{
+ "23": {
+  "name": {
+   "m": "The One Who Drives Everyone Home",
+   "f": "The One Who Drives Everyone Home Last"
+  },
+  "bridge": {
+   "m": "The night ended and everyone was tired. You drove them one by one to their own doors. You came back asking who was left. In the end the car held only you. The road home got long with no one in it to talk to.",
+   "f": "The night ended with everyone tired. One by one they got driven to their own doors. Back you came asking who was left. In the end only you were in the car. The road home got long, and no one was in it to talk to."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing by the car, holding the door for someone.",
+    "f": "A woman standing by the car, holding the door for someone."
+   },
+   "traits": [
+    {
+     "m": "You take everyone to their door before you go home.",
+     "f": "Everyone gets taken to their door before you go home."
+    },
+    {
+     "m": "You ask who needs a lift before anyone asks you.",
+     "f": "Who needs a lift gets asked before anyone asks you."
+    },
+    {
+     "m": "You would drive the extra mile rather than leave someone upset.",
+     "f": "The extra mile gets driven rather than leave someone upset."
+    },
+    {
+     "m": "You get out to open the door for people.",
+     "f": "Getting out to open the door is what you do."
+    },
+    {
+     "m": "You wait until they are inside and the door is shut.",
+     "f": "The waiting lasts until they are inside and the door is shut."
+    },
+    {
+     "m": "You would rather drive tired than let someone else drive.",
+     "f": "Driving tired beats letting someone else drive."
+    },
+    {
+     "m": "You know the way to every one of their houses.",
+     "f": "The way to every one of their houses is known to you."
+    },
+    {
+     "m": "You sit in the car a while before you go in.",
+     "f": "A while in the car comes before going in."
+    },
+    {
+     "m": "You forget that someone could drive you.",
+     "f": "That someone could drive you gets forgotten."
+    },
+    {
+     "m": "Being told to get home safe lands well.",
+     "f": "Get home safe is a sentence that lands well."
+    },
+    {
+     "m": "You are always the last one to lock the car.",
+     "f": "The last one to lock the car is always you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will get home late with no one in the car.",
+     "f": "Home will be reached late with no one in the car."
+    },
+    {
+     "m": "People will get used to you being the driver.",
+     "f": "Being the driver is what people will get used to."
+    },
+    {
+     "m": "You will ask who is left and no one will ask about you.",
+     "f": "Who is left will get asked, and no one will ask about you."
+    },
+    {
+     "m": "You will feel the car is the quietest place there is.",
+     "f": "The quietest place there is will feel like the car."
+    },
+    {
+     "m": "You will be more tired than everyone and no one will see it.",
+     "f": "More tired than everyone, and unseen, is where it ends."
+    },
+    {
+     "m": "You will get home and sit in the car one more minute.",
+     "f": "One more minute in the car will happen at home."
+    },
+    {
+     "m": "You will be the last to hear how the night went.",
+     "f": "How the night went will reach you last."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Let someone drive you once.",
+     "f": "Someone gets to drive you once."
+    },
+    {
+     "m": "Ask someone to ride back with you.",
+     "f": "A ride back with you gets asked for."
+    },
+    {
+     "m": "Tell someone the drive home alone is heavy.",
+     "f": "The drive home alone gets said out loud to someone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You close the office after everyone and turn off the lights, and everyone counts it as normal. In the end no one asks who locked up after you.",
+     "f": "The office gets closed after everyone and the lights go off, and everyone counts it as normal. In the end nobody asks who locked up behind you."
+    },
+    "love": {
+     "m": "You always take them all the way to their door, and it settles them. Once they walked in while you were still standing in the street.",
+     "f": "The person beside you always gets taken to their door, and it settles them. One night they walked in while you were still standing in the street."
+    },
+    "pressure": {
+     "m": "The night ends and you carry everyone's rides on top of your own work. Then half an hour in the car outside the house.",
+     "f": "Everyone's rides get carried on top of your own work at the end of the night. Then half an hour parked outside the house."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When They Went Home",
+      "f": "When They Went Home"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Road",
+      "f": "The Road"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You took everyone to their door and drove home alone.",
+    "f": "Everyone reached their door, and the drive home was yours alone."
+   },
+   "step": {
+    "m": "Let someone drive you next time.",
+    "f": "Next time, let someone drive you."
+   }
+  }
+ }
+}

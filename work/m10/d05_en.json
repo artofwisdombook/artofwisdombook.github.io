@@ -1,0 +1,200 @@
+{
+ "5": {
+  "name": {
+   "m": "The One Who Came Back to the Same Place",
+   "f": "The One Who Rebuilt in the Same Spot"
+  },
+  "bridge": {
+   "m": "The thing you built fell down. You could have started somewhere else and left the name behind. You came back to the same place and repaired it. People thought that was foolish and you thought it was owed. The risk is repairing something that died.",
+   "f": "What you built collapsed. You had the option to begin again somewhere else, and leave the name behind. You went back to the same spot and fixed it. They called it foolish; you called it a debt. The risk is fixing something already dead."
+  },
+  "detail": {
+   "image": {
+    "m": "A man walking back to a closed shop, wiping the dust off the door.",
+    "f": "A woman returning to a stalled project, opening the old ledgers."
+   },
+   "traits": [
+    {
+     "m": "You went back to the place you failed in, and that was a decision and not greed.",
+     "f": "You returned to the place where you failed, and the returning was deliberate."
+    },
+    {
+     "m": "You repair what fell instead of letting the name be forgotten.",
+     "f": "You fix what came down rather than let the name fade."
+    },
+    {
+     "m": "You can work while being the one who failed, with everyone watching.",
+     "f": "You work on, known as the one who failed, with all of them looking."
+    },
+    {
+     "m": "You stay in the market that knows you, even when people advise a change.",
+     "f": "You keep to the market that knows your name, advice or not."
+    },
+    {
+     "m": "You talk about the failure without shrinking it.",
+     "f": "You tell the story of the collapse without making it smaller."
+    },
+    {
+     "m": "You work on the thing you know better than anyone.",
+     "f": "You build on the one thing you understand better than they do."
+    },
+    {
+     "m": "You put your own money in again to prove the story is not over.",
+     "f": "Your money goes back in, to show the story has not ended."
+    },
+    {
+     "m": "When someone remembers you by the failure, you go quiet and put work in place of words.",
+     "f": "They bring up the failure, and you answer with work instead of argument."
+    },
+    {
+     "m": "The people who failed with you come back to work with you, not with someone else.",
+     "f": "The ones who went down with you come back to you, not to strangers."
+    },
+    {
+     "m": "You stay where your effort is, not where the comfort is.",
+     "f": "You stay where the work cost you something, not where it is easy."
+    },
+    {
+     "m": "You understand the ground under you better than the newcomers do.",
+     "f": "You know that ground better than anyone who arrived after."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep repairing something dead so you do not have to be a loser.",
+     "f": "You keep fixing a dead thing rather than admit the loss."
+    },
+    {
+     "m": "You carry the blame for everyone who failed with you, and it stops you.",
+     "f": "The blame for everyone who fell with you sits on you and holds you still."
+    },
+    {
+     "m": "You are afraid to start something new, because you fear it will be said again.",
+     "f": "Starting fresh frightens you, because the same words could come back."
+    },
+    {
+     "m": "You talk about the failure more than about what came after.",
+     "f": "The collapse gets more of your words than the recovery."
+    },
+    {
+     "m": "People read your return as revenge and not as repair.",
+     "f": "They see the comeback as a grudge, not a repair."
+    },
+    {
+     "m": "You work past your limit to shut the talk down.",
+     "f": "You work beyond your strength to quiet what is being said."
+    },
+    {
+     "m": "You stay in the same town so people see you succeed, not for the place itself.",
+     "f": "You stay in this town to be seen winning, not because of the town."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write what fell, and write exactly which part was yours.",
+     "f": "Put down what collapsed, and mark the part that was yours."
+    },
+    {
+     "m": "Tell one person why you went back, without excuses.",
+     "f": "Say why you returned, to one person, with no excuses attached."
+    },
+    {
+     "m": "Set one sign that tells you the story is finished.",
+     "f": "Name one signal that will tell you it is over."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You went back to the same field after the fall, and people come to you because you know the mistake. It builds trust, and it makes you afraid to try what you do not know.",
+     "f": "You returned to the same field after the fall, and they come to you for the mistake you know. It buys trust, and it leaves you scared of unfamiliar ground."
+    },
+    "love": {
+     "m": "You stay in the relationship that broke and repair it, and that builds safety. Sometimes you are repairing something the other side already left.",
+     "f": "You stay in the broken relationship and mend it, and safety grows. Some of what you mend, the other side has already left."
+    },
+    "pressure": {
+     "m": "When things press, you remember you survived the worst, and that steadies you. The people around you worry that you carry too much.",
+     "f": "Under pressure you remember the worst already happened, and it holds you. Everyone around you worries you are carrying too much."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went Back",
+      "f": "When You Went Back"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Build",
+      "f": "What You Build"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Repair That Turns to Revenge",
+      "f": "Repair That Turns to Revenge"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear That Stops You",
+      "f": "The Fear That Stops You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry Alone",
+      "f": "What You Carry Alone"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You go back, and going back is a decision and not greed, and people trust whoever knows the ground.",
+    "f": "You go back, and it is a decision rather than greed, and people trust whoever knows the ground."
+   },
+   "step": {
+    "m": "Write what fell, and name the part that was yours.",
+    "f": "Write what collapsed, and name your own part in it."
+   }
+  }
+ }
+}

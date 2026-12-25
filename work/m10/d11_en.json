@@ -1,0 +1,200 @@
+{
+ "11": {
+  "name": {
+   "m": "The One Who Will Not Drop His Price",
+   "f": "The One Who Will Not Lower Her Standard"
+  },
+  "bridge": {
+   "m": "Someone asked you to cut your price to win the work. You refused. The work went to someone else, and you stayed where you were. People said you lost, and you say you kept something. The risk is holding a price nobody pays any more.",
+   "f": "Someone asked you to come down on price to win the job. You said no. The job went elsewhere, and you stayed put. They called it a loss; you called it keeping something. The risk is a price no one will pay now."
+  },
+  "detail": {
+   "image": {
+    "m": "A man leaving the quote on the table and saying no, as the client walks out.",
+    "f": "A woman refusing a cheque and closing the ledger."
+   },
+   "traits": [
+    {
+     "m": "You drop your price once, and after that going back is hard.",
+     "f": "One discount, and the way back up closes."
+    },
+    {
+     "m": "You stay at the same level even when the market drops.",
+     "f": "The market falls and your standard does not."
+    },
+    {
+     "m": "You say no to work that takes more than it gives.",
+     "f": "Work that costs more than it pays gets a no from you."
+    },
+    {
+     "m": "You stay with a few clients who pay properly.",
+     "f": "A handful of clients who pay right is enough for you."
+    },
+    {
+     "m": "You can explain the price without defending it.",
+     "f": "You state the number and do not argue for it."
+    },
+    {
+     "m": "You hold the quality even when the volume drops.",
+     "f": "Less work comes in, and the quality stays where it was."
+    },
+    {
+     "m": "When someone walks over the price, you let them walk.",
+     "f": "Someone leaves because of the price, and you hold the door."
+    },
+    {
+     "m": "You stay in the market where people respect your work.",
+     "f": "You stay where your work is respected."
+    },
+    {
+     "m": "You let the work speak instead of competing on price.",
+     "f": "The work argues for you, and you do not bid against anyone."
+    },
+    {
+     "m": "You hold your price even in a month with nothing in it.",
+     "f": "An empty month does not move your number."
+    },
+    {
+     "m": "People come to you when quality matters more than the invoice.",
+     "f": "The ones who care about quality more than the bill find you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold a price nobody pays any more.",
+     "f": "You keep a number the market has stopped paying."
+    },
+    {
+     "m": "You lose work that could have opened a door.",
+     "f": "Work that could have opened a door goes to someone else."
+    },
+    {
+     "m": "Pride stops you from asking the client what is missing.",
+     "f": "You will not ask the client what they actually wanted."
+    },
+    {
+     "m": "You keep talking about what you refused, while people see the empty month.",
+     "f": "The refusals get retold, and everyone can see the empty month."
+    },
+    {
+     "m": "Your decision costs the people with you, and you do not count it with them.",
+     "f": "The people beside you pay for a call they were not in."
+    },
+    {
+     "m": "You measure yourself by the price and not by the work.",
+     "f": "The number becomes the measure, not the work itself."
+    },
+    {
+     "m": "You stay in a market that got smaller, and you do not widen.",
+     "f": "The market shrank around you, and you did not look for another."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the last time you dropped your price, and what came after it.",
+     "f": "Note the last discount you gave, and what followed."
+    },
+    {
+     "m": "Ask an old client what they see in your work, not in your price.",
+     "f": "Ask a long-standing client about the work, not the cost."
+    },
+    {
+     "m": "Set the number below which you say no, and write it down.",
+     "f": "Fix the floor price, and put it somewhere you can see."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay at your price, and the ones who pay properly stay with you. It builds a name, and the empty months land on you alone.",
+     "f": "You hold the price, and the good clients stay. A reputation grows, and you feel the thin months by yourself."
+    },
+    "love": {
+     "m": "You keep the same standards in a relationship, and it makes you clear. But the people beside you find there is no room to bend.",
+     "f": "Your standards do not move in a relationship, and that is clear. The person beside you finds the bending hard."
+    },
+    "pressure": {
+     "m": "When things press, you hold your price, and it steadies you. The people around you are afraid about the money this month.",
+     "f": "Under pressure the price stays, and it holds you up. Everyone around you is frightened about this month's money."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Price Nobody Pays",
+      "f": "The Price Nobody Pays"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "When Pride Stops You",
+      "f": "When Pride Stops You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Put on Others",
+      "f": "What You Put on Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hold your price, and the price is not just a number to you, and people come when quality matters.",
+    "f": "You hold your price, and the number is more than a number to you, and quality brings them in."
+   },
+   "step": {
+    "m": "Write your current price, and say whether it still covers what you do.",
+    "f": "Put your price down, and ask if it still covers the work."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "32": {
+  "name": {
+   "m": "The one who would not live under his in-laws",
+   "f": "The one who would not live under her in-laws"
+  },
+  "bridge": {
+   "m": "Your wife's family offered you the floor below them. The house was big and free. You refused, and stayed in a small flat with rent. People said you were throwing money away. The risk is rent eats years off you, and your kids grow up in one room.",
+   "f": "Your husband's family offered you the floor below them. A big house, rent free. You said no, and stayed in a small flat with rent. They said the money was being thrown away. The cost is rent eating years, and kids growing up in one room."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a small flat opening a box, the wall close to his shoulder.",
+    "f": "A woman in a small flat hanging a curtain."
+   },
+   "traits": [
+    {
+     "m": "You would not live under your wife's family, even for a free house.",
+     "f": "A free house under your husband's family was still a no."
+    },
+    {
+     "m": "You would rather pay the rent with your own hand.",
+     "f": "The rent gets paid by your own hand."
+    },
+    {
+     "m": "You would rather have the last word in your own flat.",
+     "f": "The last word in your own flat is what you keep."
+    },
+    {
+     "m": "You would take a small flat where your word counts.",
+     "f": "Small is fine, as long as your word counts."
+    },
+    {
+     "m": "You can refuse a gift that comes with a condition.",
+     "f": "A gift with a condition attached gets turned down."
+    },
+    {
+     "m": "You would buy in instalments rather than take from anyone.",
+     "f": "Instalments beat taking from anyone."
+    },
+    {
+     "m": "You would eat little and sleep easy.",
+     "f": "Little on the table, and the sleeping stays easy."
+    },
+    {
+     "m": "You would keep your door shut against your own family.",
+     "f": "Your own family gets a shut door."
+    },
+    {
+     "m": "You would have them over rather than sit at their table.",
+     "f": "They come to your table instead of you going to theirs."
+    },
+    {
+     "m": "You would work extra rather than hold out your hand.",
+     "f": "Extra work beats holding out a hand."
+    },
+    {
+     "m": "People see a man with pride, and you see someone responsible for a household.",
+     "f": "They see a woman with pride; you see someone responsible for a household."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The rent eats years off you, and what you could have saved stays unknown.",
+     "f": "Rent eats years, and the savings you could have had stay unknown."
+    },
+    {
+     "m": "No one will ever tell you that you did the right thing.",
+     "f": "The words about doing the right thing are ones you will not hear."
+    },
+    {
+     "m": "Your kids grow up in one room, and the question stays in their heads.",
+     "f": "Your kids grow up in one room, and the reason never gets explained."
+    },
+    {
+     "m": "You still count the rent at the start of every month.",
+     "f": "Every month start, the rent gets counted."
+    },
+    {
+     "m": "You keep quiet about what you want so you never have to ask.",
+     "f": "What you want stays unsaid, so the asking never happens."
+    },
+    {
+     "m": "You measure yourself by what you paid, not by what you built.",
+     "f": "What you built is not the measure; what you paid is."
+    },
+    {
+     "m": "You hold on to a flat no one sees the value of.",
+     "f": "The flat you hold has a value no one sees."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down what living on your own has bought you.",
+     "f": "Put down what your own place has bought you."
+    },
+    {
+     "m": "Talk to your partner about what you want.",
+     "f": "Tell your partner what you want."
+    },
+    {
+     "m": "Count the rent you have paid across the years.",
+     "f": "Add up the rent across the years."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work extra so you never have to ask, and it wears you down. The job moves and does not climb.",
+     "f": "Extra work keeps the asking away, and it wears you down. The job stays on the same rung."
+    },
+    "love": {
+     "m": "You guard your home, and your partner feels safe. Some evenings you both feel far from your families.",
+     "f": "The home is guarded, and your partner feels safe. Some evenings both of you feel far from family."
+    },
+    "pressure": {
+     "m": "When money tightens you hold, and it stretches you thin. No one sees the pressure but you.",
+     "f": "When money tightens the holding continues, and it stretches you thin. The pressure is seen by no one but you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The money",
+      "f": "The money"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What your kids pay",
+      "f": "What your kids pay"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stayed in your own home, and the choice was yours. The bill came to you alone.",
+    "f": "Your own home was where you stayed, and the choosing was yours. Nobody split the bill with you."
+   },
+   "step": {
+    "m": "Write one thing you want to do in this flat.",
+    "f": "Put down one thing you want in this flat."
+   }
+  }
+ }
+}

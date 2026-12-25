@@ -1,0 +1,200 @@
+{
+ "9": {
+  "name": {
+   "m": "The One Who Keeps the Old Method",
+   "f": "The One Who Works the Same Way"
+  },
+  "bridge": {
+   "m": "You learned a trade one way, and nobody could talk you into changing it. The world brought faster methods, and you are still on the same tools. People see craft in it and slowness at the same time. The risk is working a way nobody needs.",
+   "f": "You learned the trade a certain way, and no one could argue you out of it. Faster methods arrived, and you are on the same tools. They see craft, and they see delay. The risk is a method with no one left asking for it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man working with an old tool, someone beside him working with a new one.",
+    "f": "A woman writing by hand in a notebook, the laptop beside her shut."
+   },
+   "traits": [
+    {
+     "m": "You work the way you were taught, even when the world got faster.",
+     "f": "You keep the method you learned, faster world or not."
+    },
+    {
+     "m": "You finish the thing by hand instead of handing it to a machine.",
+     "f": "The work leaves your hands done, not a machine's."
+    },
+    {
+     "m": "You know the flaw in your method and what it is worth.",
+     "f": "You can name the weakness in your method, and its value."
+    },
+    {
+     "m": "You keep learning from the ones before you more than the ones after.",
+     "f": "The ones before you taught you more than the ones after ever will."
+    },
+    {
+     "m": "You work slowly and nobody complains about the result.",
+     "f": "Your pace is slow and the result is never questioned."
+    },
+    {
+     "m": "You keep the old tools because they work.",
+     "f": "The old tools stay in the drawer because they still do the job."
+    },
+    {
+     "m": "You teach the person who comes to you the method, not just the result.",
+     "f": "Whoever comes to you learns the method, not only the outcome."
+    },
+    {
+     "m": "You stay where there is craft, not where there is speed.",
+     "f": "You stay in the workshop, not in the rush."
+    },
+    {
+     "m": "When someone says the method is finished, you ask whether it produced anything.",
+     "f": "Someone declares the method dead, and you ask what it built."
+    },
+    {
+     "m": "You pay more time so the thing comes out worth keeping.",
+     "f": "You spend more hours so the result is worth having."
+    },
+    {
+     "m": "People come to you when the thing needs a hand and not a program.",
+     "f": "They call you when the job needs hands, not software."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay on an old method after it became slower than the market.",
+     "f": "You keep an old method after the market got faster than it."
+    },
+    {
+     "m": "You are afraid to try something new because you would look like a beginner.",
+     "f": "Trying something new would make you a beginner, and that frightens you."
+    },
+    {
+     "m": "You use craft as an excuse not to learn.",
+     "f": "Craft becomes the reason you do not learn."
+    },
+    {
+     "m": "You keep working alone because the new method needs a team.",
+     "f": "The new method wants a team, so you keep working alone."
+    },
+    {
+     "m": "You are sore about the ones who learned faster, and you say nothing.",
+     "f": "The ones who learned faster bother you, and you keep it quiet."
+    },
+    {
+     "m": "You keep talking about the old days until the people around you go silent.",
+     "f": "Your stories about the old days go on until the room empties."
+    },
+    {
+     "m": "You make the people with you work your way, even when it does not suit them.",
+     "f": "You push your way of working on the people with you, suited or not."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Try a new tool on something small, and see whether it saves time.",
+     "f": "Test a new tool on one small job, and check the time it saves."
+    },
+    {
+     "m": "Ask someone younger how they do it, and listen without defending.",
+     "f": "Ask a younger person how they do it, and hear them out."
+    },
+    {
+     "m": "Pick one step in your work that could be faster without losing quality.",
+     "f": "Find one step that could go faster without costing quality."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work your way for years, and people come to you for the quality. It builds a name, and it keeps you out of the new market.",
+     "f": "You work your way for years, and the quality brings them to you. It builds a name, and it leaves you off the new market."
+    },
+    "love": {
+     "m": "You stay the same way in the relationship, and the person with you feels safe. Sometimes they need a change and cannot find one.",
+     "f": "You stay the same in the relationship, and it feels safe beside you. Sometimes they need a change and do not know how to ask."
+    },
+    "pressure": {
+     "m": "When things press, you go back to the method you know, and it calms you. The people around you worry that time is moving and you are not.",
+     "f": "Under pressure you return to the method you know, and it steadies you. Everyone around you worries that time is passing and you are standing still."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Keep Your Way",
+      "f": "When You Keep Your Way"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do",
+      "f": "What You Do"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Craft as an Excuse",
+      "f": "Craft as an Excuse"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Fear of Beginning",
+      "f": "Fear of Beginning"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Impose",
+      "f": "What You Impose"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep your method, and craft is not an old habit, and people come when the job needs hands.",
+    "f": "You keep your method, and the craft is not an old habit, and people come when the job needs hands."
+   },
+   "step": {
+    "m": "Try a new tool on something small, and measure the difference.",
+    "f": "Test a new tool on something small, and measure what changes."
+   }
+  }
+ }
+}

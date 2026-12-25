@@ -1,0 +1,200 @@
+{
+ "31": {
+  "name": {
+   "m": "The one who would not leave his flat",
+   "f": "The one who would not leave her flat"
+  },
+  "bridge": {
+   "m": "Your children said the old flat had too many stairs. They offered you a place beside them with a lift. You would not leave your home. People saw a stubborn man. The risk is the stairs get harder, and you stay up there alone.",
+   "f": "They said the old flat had too many stairs for you. They offered you a place beside them, with a lift. You said no. They saw a stubborn woman. The cost is stairs that get harder, and a top floor alone."
+  },
+  "detail": {
+   "image": {
+    "m": "An old man on the stair rail, pulling himself up one step at a time.",
+    "f": "An old woman at the flat window, looking down at the street."
+   },
+   "traits": [
+    {
+     "m": "You would not leave the flat you have lived in for forty years.",
+     "f": "Forty years in the same flat is not a thing you walk away from."
+    },
+    {
+     "m": "You know every name in the building.",
+     "f": "Every name in the building is known to you."
+    },
+    {
+     "m": "You would climb the stairs rather than live somewhere strange.",
+     "f": "Strange walls lose to stairs you know."
+    },
+    {
+     "m": "You would fix the tap yourself rather than call someone.",
+     "f": "The tap gets fixed by your own hand, not by a call."
+    },
+    {
+     "m": "You would sit on the stairs with the neighbours.",
+     "f": "The stairs are where you sit with the neighbours."
+    },
+    {
+     "m": "You know who lives above you and who lives below.",
+     "f": "Who lives above and who lives below, you know."
+    },
+    {
+     "m": "You would pay the building's upkeep before anything else.",
+     "f": "The building's upkeep gets paid before anything else."
+    },
+    {
+     "m": "You remember everything that happened in this room.",
+     "f": "Everything that happened in this room is still remembered."
+    },
+    {
+     "m": "You would eat in the kitchen you are used to.",
+     "f": "The kitchen you are used to is where you eat."
+    },
+    {
+     "m": "You would ask about the neighbours before you ask about yourself.",
+     "f": "The neighbours get asked about before you ask about yourself."
+    },
+    {
+     "m": "People see a patient man, and you see someone holding something worth keeping.",
+     "f": "They see a patient woman; you see someone holding something worth keeping."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The stairs will get harder, and you will not go down the way you did.",
+     "f": "The stairs get harder, and the way down is not the way it was."
+    },
+    {
+     "m": "You will never tell your grandson that you lived beside him.",
+     "f": "The words about living beside your grandson are ones you will not say."
+    },
+    {
+     "m": "Your children will carry the worry for you, and they will not say so.",
+     "f": "The worry gets carried by your children, and they say nothing about it."
+    },
+    {
+     "m": "You still count the steps you can no longer take.",
+     "f": "The steps you can no longer take still get counted."
+    },
+    {
+     "m": "You keep quiet about the pain so no one worries.",
+     "f": "The pain stays quiet so no one worries."
+    },
+    {
+     "m": "You measure yourself by what you held, not by what you lived.",
+     "f": "What you lived is not the measure; what you held is."
+    },
+    {
+     "m": "You stay up there alone when the world goes quiet.",
+     "f": "The top floor is yours alone when the world goes quiet."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the name of one neighbour who asks about you.",
+     "f": "Put down one neighbour who asks about you."
+    },
+    {
+     "m": "Talk to your children about what you will need later.",
+     "f": "Tell your children what you will need later."
+    },
+    {
+     "m": "Go down the stairs once this week and see who is in the street.",
+     "f": "Once this week, take the stairs and see who is in the street."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The flat is your work now, and you hold it. But no one sees the effort.",
+     "f": "The flat is your work now, and it is held. But the effort goes unseen."
+    },
+    "love": {
+     "m": "You stay where your friends are, and it keeps you warm. Some evenings the people you love feel far.",
+     "f": "The place where your friends are is where you stay, and it keeps you warm. Some evenings the people you love feel far away."
+    },
+    "pressure": {
+     "m": "When the tiredness grows you keep holding, and it steadies you. The people around you worry and say nothing.",
+     "f": "When the tiredness grows the holding continues, and it steadies you. The worry around you stays unspoken."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The stairs",
+      "f": "The stairs"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What your children carry",
+      "f": "What your children carry"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You held the flat that holds your whole life, and the choice was yours. The bill was yours alone.",
+    "f": "The flat that holds your whole life was held, and the choosing was yours. Nobody else got the bill."
+   },
+   "step": {
+    "m": "Call one neighbour today.",
+    "f": "Ring one neighbour today."
+   }
+  }
+ }
+}

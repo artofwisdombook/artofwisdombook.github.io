@@ -1,0 +1,200 @@
+{
+ "10": {
+  "name": {
+   "m": "The One Who Settles Things With Money",
+   "f": "The One Who Pays Instead of Asking"
+  },
+  "bridge": {
+   "m": "You needed someone to help with something. You could pay, so you paid. No one knew you needed it. Whoever helped took his money and left. The relationship stayed an account. And the money will run out, and what you needed will still be there.",
+   "f": "Help with something was what you needed. Paying was possible, so the paying happened. That you needed it was known to no one. Whoever helped took the money and left without a word. An account is what the relationship stayed. And the money runs out, and what you needed stays where it was."
+  },
+  "detail": {
+   "image": {
+    "m": "A man counting money on the table in front of someone.",
+    "f": "A woman opening her bag and taking out money for someone."
+   },
+   "traits": [
+    {
+     "m": "You would pay rather than ask.",
+     "f": "Paying comes before asking."
+    },
+    {
+     "m": "You would finish it alone even at a cost.",
+     "f": "Finishing it alone is worth a cost to you."
+    },
+    {
+     "m": "You can work out the price of anything fast.",
+     "f": "The price of anything gets worked out fast."
+    },
+    {
+     "m": "You would give money rather than give a promise.",
+     "f": "Money goes out before any promise does."
+    },
+    {
+     "m": "You would rather owe money than owe a person.",
+     "f": "Owing money beats owing a person."
+    },
+    {
+     "m": "You can turn down help that is free.",
+     "f": "Free help gets turned down."
+    },
+    {
+     "m": "You would finish the matter before anyone remembers it.",
+     "f": "The matter gets finished before anyone remembers it."
+    },
+    {
+     "m": "You would stay clear of favours.",
+     "f": "Favours are kept at a distance."
+    },
+    {
+     "m": "You ask the price before you ask for the help.",
+     "f": "The price gets asked about before the help does."
+    },
+    {
+     "m": "You would rather be free and tied to no one.",
+     "f": "Free and tied to no one is what you choose."
+    },
+    {
+     "m": "People think you need nothing. That version is the one you keep.",
+     "f": "Needing nothing is what people think. That version gets kept."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one helps without a bill attached.",
+     "f": "Help without a bill is not something that arrives."
+    },
+    {
+     "m": "You will never hear someone say they are with you for nothing.",
+     "f": "The words I am with you, no money, will not come."
+    },
+    {
+     "m": "You pay while needing the thing that is bought with words.",
+     "f": "The paying goes on while the thing bought with words is what you need."
+    },
+    {
+     "m": "You measure yourself by what you paid, not by what you asked for.",
+     "f": "What you asked for is not the measure; what you paid is."
+    },
+    {
+     "m": "You stay alone while you could ask.",
+     "f": "Alone is where you stay while the asking is possible."
+    },
+    {
+     "m": "You do the sums and then sit alone.",
+     "f": "The sums get done, and then the sitting alone."
+    },
+    {
+     "m": "You buy the thing you could have had through a friendship.",
+     "f": "The thing a friendship could have given gets bought instead."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask for something small without paying.",
+     "f": "Ask for something small and pay nothing."
+    },
+    {
+     "m": "Ask someone to help while you are not paying.",
+     "f": "Get help from someone while no money is involved."
+    },
+    {
+     "m": "Ask one person for a thing you need.",
+     "f": "One person gets asked for a thing you need."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You settle things with money, and the work keeps moving. And still no one comes close.",
+     "f": "Things get settled with money, and the work keeps moving. And no one gets close."
+    },
+    "love": {
+     "m": "You give rather than ask, and it rests the one you live with. Now and then they feel they bring nothing.",
+     "f": "Giving is what you do instead of asking, and the one you live with rests. Some evenings nothing they bring feels needed."
+    },
+    "pressure": {
+     "m": "The bills come and the paying keeps going, and it steadies everyone. Then the money runs out and the room goes quiet.",
+     "f": "Paying keeps going as the bills land, and everyone steadies. Then the money is gone and the room is quiet."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you paid",
+      "f": "When you paid"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The bill",
+      "f": "The bill"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What money cannot buy",
+      "f": "What money cannot buy"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Money on the table, and a relationship that ended.",
+    "f": "Money on the table, and a relationship that stopped there."
+   },
+   "step": {
+    "m": "Write one thing you need and do not ask for.",
+    "f": "Put down one thing you need and do not ask for."
+   }
+  }
+ }
+}

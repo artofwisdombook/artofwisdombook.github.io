@@ -1,0 +1,200 @@
+{
+ "2": {
+  "name": {
+   "m": "The One Who Picks Up at Midnight",
+   "f": "The One Who Never Lets It Ring"
+  },
+  "bridge": {
+   "m": "The phone rings after midnight. One of your friends needs to talk. You sit with him until three. In the morning you are up early and working as usual. No one asks when you slept. And the phone will keep ringing, and you will keep answering.",
+   "f": "The phone rings once midnight is past. A friend of yours needs to talk. Sitting with her until three is what you do. The morning comes and you are up early, working as usual. When you slept is a question no one asks. And the ringing will continue, and the answering stays yours."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the stairs answering his phone, three in the morning.",
+    "f": "A woman in the kitchen answering her phone, the house quiet."
+   },
+   "traits": [
+    {
+     "m": "You would answer anyone at any hour.",
+     "f": "Any hour, any person, and the answer is yes."
+    },
+    {
+     "m": "You listen until morning and never say you are tired.",
+     "f": "Listening until morning happens without a word about tiredness."
+    },
+    {
+     "m": "You would solve other people's problems before your own.",
+     "f": "Other people's problems get solved before yours are touched."
+    },
+    {
+     "m": "You can settle anyone without explaining.",
+     "f": "A few words from you settle anyone, and no explaining is needed."
+    },
+    {
+     "m": "You remember the details of other people's lives.",
+     "f": "The details of other people's lives stay in your head."
+    },
+    {
+     "m": "You open your house to anyone at any hour.",
+     "f": "Your house is open to anyone, whatever the hour."
+    },
+    {
+     "m": "You would drop your work for someone who needs you.",
+     "f": "The work gets dropped when someone needs you."
+    },
+    {
+     "m": "You tell everyone you are there and never say until when.",
+     "f": "Everyone hears that you are there, and no one hears until when."
+    },
+    {
+     "m": "You ask after people once they have left.",
+     "f": "The asking after people comes once they have left."
+    },
+    {
+     "m": "You would carry someone's worry rather than leave him alone with it.",
+     "f": "Someone's worry gets carried so they are not alone with it."
+    },
+    {
+     "m": "People think you have time for them, and you let them.",
+     "f": "You look free to them, and you leave it that way."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one will answer when you need it, because no one knows you do.",
+     "f": "The answering will not come when you need it, because no one knows you need."
+    },
+    {
+     "m": "You will find no one to ask, because everyone is used to asking you.",
+     "f": "Asking someone will not happen, because everyone is used to asking you."
+    },
+    {
+     "m": "You stay up at night and no one sees you in the morning.",
+     "f": "The night is yours, and the morning shows nothing."
+    },
+    {
+     "m": "You make the people around you depend on you and never let them know you.",
+     "f": "Dependence grows around you, and knowing you does not."
+    },
+    {
+     "m": "You count what you answered, and not what you asked for.",
+     "f": "What got answered is what counts, not what you asked for."
+    },
+    {
+     "m": "You hold the phone while wanting to put it down.",
+     "f": "The phone stays in your hand while the wish is to put it down."
+    },
+    {
+     "m": "You sit among many people and you are alone.",
+     "f": "Among many people, the aloneness is yours."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Turn the phone off for one hour today.",
+     "f": "Let the phone be off for one hour today."
+    },
+    {
+     "m": "Call someone to ask how he is, with nothing wanted in return.",
+     "f": "Call someone and ask how they are, wanting nothing."
+    },
+    {
+     "m": "Tell one person you slept late last night.",
+     "f": "Say to one person that last night was short."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You are there for people, and the work keeps moving. The hour it finishes is on no calendar.",
+     "f": "People get you there for them, and the work keeps moving. No calendar has the hour it finishes."
+    },
+    "love": {
+     "m": "You are there for the one you live with, and it settles them. Now and then they feel half of you elsewhere.",
+     "f": "The person beside you gets your presence, and it settles them. Some evenings half of you is elsewhere."
+    },
+    "pressure": {
+     "m": "The phone rings at midnight and you stay awake, and it steadies everyone. Morning arrives without sleep.",
+     "f": "Midnight ringing keeps you up, and everyone gets steadied. Sleep is what the morning does not bring."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When it rang",
+      "f": "When it rang"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The night",
+      "f": "The night"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Who leans on you",
+      "f": "Who leans on you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stayed up with them until dawn, and when you needed someone no one was there.",
+    "f": "The whole night was yours to give, and the night you needed had no one in it."
+   },
+   "step": {
+    "m": "Write one name you will ask about yourself.",
+    "f": "Put down one name you will ask about yourself."
+   }
+  }
+ }
+}

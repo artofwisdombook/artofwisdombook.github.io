@@ -1,0 +1,200 @@
+{
+ "8": {
+  "name": {
+   "m": "The One Who Keeps Quiet About the Pain",
+   "f": "The One Who Says Nothing About It"
+  },
+  "bridge": {
+   "m": "The doctor told you to rest. You told people it was nothing. You carried on with the work as usual. People saw you as you always are. No one knew something was hurting. And the medicine will stay in the drawer, and no one will open it.",
+   "f": "Rest was what the doctor said you needed. The answer you gave people was that it was nothing. The work went on as usual. Nothing about you looked different to them. That something hurt was known to no one. And the drawer will keep the medicine, and nobody will ask about it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man taking a pill at the table before leaving for work.",
+    "f": "A woman at the mirror taking a breath."
+   },
+   "traits": [
+    {
+     "m": "You would finish the day even when it hurts.",
+     "f": "The day gets finished, hurt or not."
+    },
+    {
+     "m": "You tell people you are well before they ask.",
+     "f": "Fine is what you answer before the question."
+    },
+    {
+     "m": "You would go to work even when the doctor said no.",
+     "f": "Work gets gone to, even against the doctor."
+    },
+    {
+     "m": "You hide the medicine in the desk drawer.",
+     "f": "The medicine goes into the work bag."
+    },
+    {
+     "m": "You can look normal while you cannot manage.",
+     "f": "Looking normal holds while you cannot manage."
+    },
+    {
+     "m": "You would finish what you started before resting.",
+     "f": "What you started gets finished before any rest."
+    },
+    {
+     "m": "You would take tonight as well.",
+     "f": "Tonight gets taken as well."
+    },
+    {
+     "m": "You can keep the pain quiet in front of people.",
+     "f": "The pain stays quiet in front of people."
+    },
+    {
+     "m": "You would keep to the plan.",
+     "f": "The plan gets kept to."
+    },
+    {
+     "m": "You carry something alone and do not say.",
+     "f": "Something gets carried alone, and nothing is said."
+    },
+    {
+     "m": "You look like a healthy man. That is the picture, and it stays.",
+     "f": "A healthy man is what shows. That picture stays up."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The pain will grow while you stay quiet.",
+     "f": "The pain grows while the quiet holds."
+    },
+    {
+     "m": "No one will ever tell you to rest.",
+     "f": "The words telling you to rest will not come."
+    },
+    {
+     "m": "You carry the pain and no one knows.",
+     "f": "The pain gets carried, and nobody knows."
+    },
+    {
+     "m": "What you did is the yardstick, not what you need.",
+     "f": "The doing is the yardstick you use, not the needing."
+    },
+    {
+     "m": "You keep going when you cannot, and no one sees it.",
+     "f": "The going continues when you cannot, and it goes unseen."
+    },
+    {
+     "m": "You stand at work and no one knows how you got there.",
+     "f": "Standing at work happens, and how you got there is unknown."
+    },
+    {
+     "m": "You take tonight as well and no one asks.",
+     "f": "Tonight gets taken as well, and the asking does not come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Let someone hear that it hurts.",
+     "f": "That it hurts gets heard by someone."
+    },
+    {
+     "m": "Take a day off without explaining it.",
+     "f": "Take a day off and explain nothing."
+    },
+    {
+     "m": "Go to the doctor early instead of waiting.",
+     "f": "Get to the doctor early rather than waiting."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You keep the work going, and it moves because of it. The price is paid somewhere off the books.",
+     "f": "The work keeps going, and it moves because of that. Somewhere off the books the price gets paid."
+    },
+    "love": {
+     "m": "You look strong to the one beside you, and it rests them. Some nights they feel something is being kept.",
+     "f": "Strength is what the one beside you sees, and it rests them. Some evenings the kept thing is felt."
+    },
+    "pressure": {
+     "m": "The pain grows and you keep holding, and it steadies everyone. No one finds out afterwards.",
+     "f": "As the pain grows the holding goes on, and everyone steadies. Afterwards nothing about it gets known."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When he told you",
+      "f": "When he told you"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The body",
+      "f": "The body"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What you carry alone",
+      "f": "What you carry alone"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The doctor told you to rest, and you did your day as usual.",
+    "f": "Rest was asked of you, and rest is the thing your day has no room for."
+   },
+   "step": {
+    "m": "Write one thing you put off and need to do.",
+    "f": "Put down one thing you put off and need to do."
+   }
+  }
+ }
+}

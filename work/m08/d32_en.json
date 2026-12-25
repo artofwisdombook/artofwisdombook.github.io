@@ -1,0 +1,200 @@
+{
+ "32": {
+  "name": {
+   "m": "The One Who Swallows the Insult",
+   "f": "The One Who Swallows the Insult"
+  },
+  "bridge": {
+   "m": "At the gathering someone said a hard thing about you in front of everyone. The room went quiet and looked at you. You smiled and said it is nothing. The night carried on as usual. You got home still hearing the words. And no one knew you stayed up because of them.",
+   "f": "At the gathering a hard thing about you got said in front of everyone. The room went quiet and the eyes came to you. A smile came out, and it is nothing. The evening went on as if nothing happened. Home, with the words still in your ear. And that you stayed up because of them was not known."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a gathering while someone says a hard word about him and he stays quiet.",
+    "f": "A woman at a gathering while someone says a hard word about her and she stays quiet."
+   },
+   "traits": [
+    {
+     "m": "You hear the hard word and stay quiet.",
+     "f": "The hard word gets heard and the quiet stays."
+    },
+    {
+     "m": "You would rather end the moment calmly.",
+     "f": "Ending the moment calmly is what you prefer."
+    },
+    {
+     "m": "You can smile while it stings.",
+     "f": "A smile can be managed while it stings."
+    },
+    {
+     "m": "You would rather not make it bigger.",
+     "f": "Making it bigger is the thing you avoid."
+    },
+    {
+     "m": "You defend yourself later, alone.",
+     "f": "The defending happens later, alone."
+    },
+    {
+     "m": "You forget someone might tell you they heard it.",
+     "f": "That someone might say they heard it gets forgotten."
+    },
+    {
+     "m": "You would rather save the room than save yourself.",
+     "f": "Saving the room comes before saving yourself."
+    },
+    {
+     "m": "You carry the words in your head for days.",
+     "f": "The words sit in your head for days."
+    },
+    {
+     "m": "You would rather forgive fast.",
+     "f": "Forgiving fast is what you prefer."
+    },
+    {
+     "m": "You say the words do not matter when someone asks.",
+     "f": "The words do not matter, you say, when someone asks."
+    },
+    {
+     "m": "You are glad when someone notices without being told.",
+     "f": "Someone noticing without being told is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will hear a hard word and no one will stand with you.",
+     "f": "A hard word will land and no one will stand with you."
+    },
+    {
+     "m": "You will feel your silence was read wrong.",
+     "f": "Your silence will get read wrong."
+    },
+    {
+     "m": "You will be upset two days after it happened.",
+     "f": "The upset will arrive two days later."
+    },
+    {
+     "m": "You will get used to swallowing and find no one to tell.",
+     "f": "Swallowing will become the habit, and no one to tell."
+    },
+    {
+     "m": "You will be afraid to answer so it does not grow.",
+     "f": "Answering will feel too risky, so it does not grow."
+    },
+    {
+     "m": "You will find yourself thinking of the reply too late.",
+     "f": "The reply will occur to you too late."
+    },
+    {
+     "m": "You will feel your calm is not a choice.",
+     "f": "Your calm will stop feeling like a choice."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell someone the words hurt.",
+     "f": "Someone gets told the words hurt."
+    },
+    {
+     "m": "Answer once, calmly, without making it bigger.",
+     "f": "One calm answer goes out without making it bigger."
+    },
+    {
+     "m": "Ask your friend if they heard it.",
+     "f": "Your friend gets asked whether they heard it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay quiet about a word in a meeting so the project keeps going. At the end of the day you replay the word in your head.",
+     "f": "A word in a meeting gets your silence so the project keeps going. At the end of the day the replaying starts in your head."
+    },
+    "love": {
+     "m": "You let the angry words from the one you live with pass, and it settles the fight. But they do not know the words stayed with you.",
+     "f": "The angry words from the one you live with get let through, and the fight settles. But the words stayed with you, quietly."
+    },
+    "pressure": {
+     "m": "The insult lands and you go quieter so no argument starts. Then the room and talking to yourself.",
+     "f": "Quieter is what you go when the insult lands, so no argument starts. Then the room and the talking to yourself."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stayed Quiet",
+      "f": "When You Stayed Quiet"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Hidden",
+      "f": "What Gets Hidden"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You swallowed the word in front of everyone, and it stayed in your throat alone.",
+    "f": "The word got taken quietly in front of everyone, and it stayed inside you alone."
+   },
+   "step": {
+    "m": "Tell one person the words that hurt.",
+    "f": "One person gets told the words that hurt."
+   }
+  }
+ }
+}

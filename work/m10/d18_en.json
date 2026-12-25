@@ -1,0 +1,200 @@
+{
+ "18": {
+  "name": {
+   "m": "The One Who Left His Children in the Same School",
+   "f": "The One Who Would Not Move Her Children"
+  },
+  "bridge": {
+   "m": "The money came in, and people told you to move your children to a better school. You refused. They stayed where they were. People see a missed chance, and you see their friends kept. The risk is holding a decision because you were afraid of the change yourself.",
+   "f": "There was more money, and they told you to move the children to a better school. You refused. They stayed at the school they knew. People call it a missed chance; you call it their friends kept. The risk is a decision held because the change frightened you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the gate of an old school, greeting his children.",
+    "f": "A woman standing outside a school, watching the children run."
+   },
+   "traits": [
+    {
+     "m": "You refused to move your children, and that was a decision and not neglect.",
+     "f": "You refused to move the children, and it was care, not neglect."
+    },
+    {
+     "m": "You keep your children's friends as they are.",
+     "f": "Their friends stay their friends, and you protect that."
+    },
+    {
+     "m": "You hear your children before you decide.",
+     "f": "You listen to the children before deciding anything."
+    },
+    {
+     "m": "You stay at the school where the people are like you.",
+     "f": "You stay where the people are like you."
+    },
+    {
+     "m": "You explain why you left them there, once.",
+     "f": "You give the reason once, and then let it be."
+    },
+    {
+     "m": "You hold that they should know the people they will live among.",
+     "f": "You want them to know the people they will live among."
+    },
+    {
+     "m": "You spend the money on something other than the school.",
+     "f": "The money goes somewhere other than the school."
+    },
+    {
+     "m": "You keep it so the decision becomes theirs when they are grown.",
+     "f": "The choice becomes theirs once they are old enough."
+    },
+    {
+     "m": "You hold that money does not change people.",
+     "f": "Money does not change people, and you hold to that."
+    },
+    {
+     "m": "You stay in the place you know, and you are not afraid of it.",
+     "f": "You stay in a place you know, and it does not frighten you."
+    },
+    {
+     "m": "People who watch you learn that change is not always better.",
+     "f": "Anyone watching learns that change is not always better."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold a decision because you were afraid of the change yourself.",
+     "f": "You hold the decision because the change scared you."
+    },
+    {
+     "m": "Your decision is charged to your children, not to you alone.",
+     "f": "The children pay for the decision, and not only you."
+    },
+    {
+     "m": "You are afraid of looking smaller than the ones who moved.",
+     "f": "You fear looking smaller than the families who moved."
+    },
+    {
+     "m": "You keep talking about the old school until people tire of it.",
+     "f": "The old school gets retold until listeners tire."
+    },
+    {
+     "m": "You measure your children's success by the school and not by what they learned.",
+     "f": "The school becomes the measure, not what they learned."
+    },
+    {
+     "m": "The neighbours' opinion gets into the decision without your noticing.",
+     "f": "Their opinions get into the decision quietly."
+    },
+    {
+     "m": "You stay in the place you know and cannot see another.",
+     "f": "You stay in the known place and see no other."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask your children what they want, and listen without answering.",
+     "f": "Ask the children what they want, and stay quiet."
+    },
+    {
+     "m": "Write what they gained by staying, and what they lost.",
+     "f": "Put down what staying gave them, and what it cost."
+    },
+    {
+     "m": "Visit the other school once, and see the difference yourself.",
+     "f": "Go and see the other school once, for yourself."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the same place, and it builds stability. Sometimes the chances pass and you do not see them.",
+     "f": "You stay where you are, and stability follows. Some chances pass without your noticing."
+    },
+    "love": {
+     "m": "You keep the same way at home, and it builds safety. The person with you wants a share of the decision, not to hear it later.",
+     "f": "You keep the same way at home, and it feels safe. Your partner wants a share in the decision, not the news afterwards."
+    },
+    "pressure": {
+     "m": "When things press, you hold the decision, and it steadies you. The people around you ask why you never change.",
+     "f": "Under pressure you hold the decision, and it holds you. Everyone around you asks why you never change it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Fear Inside",
+      "f": "The Fear Inside"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What People Say",
+      "f": "What People Say"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave them where they are, and the decision is not about money, and people see that in you.",
+    "f": "You leave them where they are, and it is not about money, and people see that in you."
+   },
+   "step": {
+    "m": "Ask your children about their day, and listen without deciding.",
+    "f": "Ask about their day, and hear it without deciding anything."
+   }
+  }
+ }
+}

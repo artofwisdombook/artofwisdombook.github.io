@@ -1,0 +1,200 @@
+{
+ "16": {
+  "name": {
+   "m": "The One Who Left His Parents at Home",
+   "f": "The One Who Will Not Move Her Parents"
+  },
+  "bridge": {
+   "m": "Your parents got old, and people told you to take them in. You refused. You left them in their own house. You look in on them every day, and every day you count the risk. People read that as coldness, and you read it as respect. The risk is leaving something you know is not safe.",
+   "f": "Your parents got old, and they told you to bring them in. You refused. They stayed in their own house. You pass by every day, and every day you weigh the risk. They call it coldness; you call it respect. The risk is leaving a thing you know is not safe."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at the door of an old house, greeting someone inside.",
+    "f": "A woman opening the door of the old house, setting food on the table."
+   },
+   "traits": [
+    {
+     "m": "You left your parents at home, and that was a decision and not neglect.",
+     "f": "You left your parents in their house, and that is care, not neglect."
+    },
+    {
+     "m": "You visit them every day, and you do not hurry them.",
+     "f": "You go every day, and you never rush them."
+    },
+    {
+     "m": "You can listen to them without deciding for them.",
+     "f": "You hear them out without deciding on their behalf."
+    },
+    {
+     "m": "You still ask their opinion on things they know better than you.",
+     "f": "You ask them about what they know better than you do."
+    },
+    {
+     "m": "Their house stays their house, not a room in your flat.",
+     "f": "Their home stays theirs, and not a room in yours."
+    },
+    {
+     "m": "You repair the house instead of moving them.",
+     "f": "You fix the house rather than relocate them."
+    },
+    {
+     "m": "You explain to people why you left them, once.",
+     "f": "You give people the reason once, and no more."
+    },
+    {
+     "m": "You hold their dignity above your own comfort.",
+     "f": "Their dignity comes before your convenience."
+    },
+    {
+     "m": "You carry the worry on your own.",
+     "f": "The worry sits on you and no one else."
+    },
+    {
+     "m": "You go to them at any hour, even when it costs you a workday.",
+     "f": "You go at any hour, even when it costs a day's work."
+    },
+    {
+     "m": "People learn from you that respect is not always moving someone.",
+     "f": "People learn from you that respect is not always a move."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You leave something you know is not safe.",
+     "f": "You leave a thing you know is not safe."
+    },
+    {
+     "m": "You carry the worry alone and do not share it.",
+     "f": "The worry is yours alone, and you do not share it."
+    },
+    {
+     "m": "You are afraid that moving them would make you look unloving.",
+     "f": "Moving them would look like you do not love them, so you do not."
+    },
+    {
+     "m": "What people say gets into your decision, even when it does not show.",
+     "f": "Their opinions get into your decision quietly."
+    },
+    {
+     "m": "You keep repairing an old house instead of seeing a better solution.",
+     "f": "You patch an old house rather than look for a better answer."
+    },
+    {
+     "m": "You keep telling people what you do until it sounds like a favour.",
+     "f": "You retell what you do until it sounds like a favour."
+    },
+    {
+     "m": "You keep your siblings out of the picture and ask them for nothing.",
+     "f": "Your siblings stay outside it, and you ask them for nothing."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the risk you are afraid of, and when it would actually happen.",
+     "f": "Name the risk, and when it would realistically hit."
+    },
+    {
+     "m": "Ask someone in the family to share it, and say what you need.",
+     "f": "Ask a relative to take a share, and say what you need."
+    },
+    {
+     "m": "Talk to them about what comes next, without deciding for them.",
+     "f": "Talk with them about what comes next, and let them decide."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You serve your parents' house, and it takes hours from your work. People see loyalty, and your work pays for it quietly.",
+     "f": "You look after your parents' house, and your work loses hours. They see loyalty, and the cost lands on your work."
+    },
+    "love": {
+     "m": "You hold the responsibility for your parents, and the person with you feels second. They need to know where they stand.",
+     "f": "The responsibility for your parents is yours, and your partner feels second. They need to know where they are in it."
+    },
+    "pressure": {
+     "m": "When things press, you keep moving between your house and theirs, and it holds you. The people around you worry you are carrying it alone.",
+     "f": "Under pressure you keep going between the two houses, and it steadies you. Everyone around you worries you carry it alone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Risk You Leave",
+      "f": "The Risk You Leave"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What People Say",
+      "f": "What People Say"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry Alone",
+      "f": "What You Carry Alone"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave them in their house, and respect matters more to you than comfort, and people see it in you.",
+    "f": "You leave them in their house, and respect matters more than comfort, and people see it in you."
+   },
+   "step": {
+    "m": "Set one day a month when they decide and you listen.",
+    "f": "Fix one day a month for their decisions, and only listen."
+   }
+  }
+ }
+}

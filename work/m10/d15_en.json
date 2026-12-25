@@ -1,0 +1,200 @@
+{
+ "15": {
+  "name": {
+   "m": "The One Who Will Not Step Down",
+   "f": "The One Who Holds Her Position"
+  },
+  "bridge": {
+   "m": "Someone younger became ready to take your place. People told you to step down. You refused. You stayed where you were. The work is the same, but someone is standing and waiting. The risk is holding your seat knowing someone gets no chance because of it.",
+   "f": "Someone younger is ready for your place now. They told you to step down. You refused. You kept the seat. The work carries on, and someone is standing and waiting. The risk is holding your seat knowing it costs someone their chance."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting at a desk chair, another standing beside him holding papers.",
+    "f": "A woman standing at the door, a younger one seated at her desk."
+   },
+   "traits": [
+    {
+     "m": "You refused to step down, knowing the decision blocks someone.",
+     "f": "You refused to step down, knowing it shuts someone out."
+    },
+    {
+     "m": "You stay in the seat because you still do the work better than they do.",
+     "f": "You stay because the work still comes out better in your hands."
+    },
+    {
+     "m": "You can explain why you are still in that place.",
+     "f": "You can give the reason you are still there."
+    },
+    {
+     "m": "You hold experience nobody can take from you.",
+     "f": "The experience is yours, and no one can lift it."
+    },
+    {
+     "m": "You give the younger ones work to learn from, not a seat.",
+     "f": "The younger ones get work from you, not the chair."
+    },
+    {
+     "m": "You stay in the place you built with your own hands.",
+     "f": "You stay in the thing you built yourself."
+    },
+    {
+     "m": "You measure yourself by what you do, not by your age.",
+     "f": "What you do is the measure, and not your age."
+    },
+    {
+     "m": "You keep working even when someone else could do the job.",
+     "f": "You keep at it even now that someone else could."
+    },
+    {
+     "m": "You can ask yourself the hard question about this place.",
+     "f": "You are able to ask the hard question about staying."
+    },
+    {
+     "m": "You hold the responsibility even after a replacement exists.",
+     "f": "You carry the responsibility with a replacement already there."
+    },
+    {
+     "m": "The people who learn from you keep learning to the last day.",
+     "f": "Whoever learns from you keeps learning until the end."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hold your seat knowing someone gets no chance because of it.",
+     "f": "You hold the seat knowing it costs someone a chance."
+    },
+    {
+     "m": "You use experience as the reason not to let go.",
+     "f": "Experience becomes your reason for never letting go."
+    },
+    {
+     "m": "You are afraid to leave because you do not know who you are outside it.",
+     "f": "Leaving frightens you, because outside it you do not know yourself."
+    },
+    {
+     "m": "You compare yourself with the younger ones and lose.",
+     "f": "You measure yourself against the young ones and come out short."
+    },
+    {
+     "m": "You keep talking about the old days to prove you still matter.",
+     "f": "The old days get retold, so you can prove you still matter."
+    },
+    {
+     "m": "You keep the people with you waiting and never say until when.",
+     "f": "The people with you wait, and you never name a date."
+    },
+    {
+     "m": "You resent the ones who learn fast, and you do not help them.",
+     "f": "The fast learners irritate you, and you do not help them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask yourself whether the place needs you, or you need the place.",
+     "f": "Ask whether the place needs you, or you need it."
+    },
+    {
+     "m": "Ask the younger one what they actually need from you.",
+     "f": "Ask the younger one what they need from you, plainly."
+    },
+    {
+     "m": "Write what you will do after you leave the place.",
+     "f": "Write down what comes after you leave."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the seat, and people benefit from the experience. But someone is standing and waiting, and the years go by for them.",
+     "f": "You stay in the seat, and your experience serves them. Someone is waiting, and the years pass on their side."
+    },
+    "love": {
+     "m": "You keep your role at home, and the person with you feels nothing can change. They grow and you are in the same role.",
+     "f": "You keep your role at home, and whoever is with you feels nothing can move. They grow while you hold the same part."
+    },
+    "pressure": {
+     "m": "When things press, you grip your place, and it steadies you. The people around you ask when you will leave.",
+     "f": "Under pressure you grip the place, and it holds you. Everyone around you asks when you will go."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The One Who Waits",
+      "f": "The One Who Waits"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear Outside",
+      "f": "The Fear Outside"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Hide",
+      "f": "What You Hide"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hold your place, and the holding is not stubbornness, and people learn from you to the last day.",
+    "f": "You hold your place, and it is not stubbornness, and people learn from you to the last day."
+   },
+   "step": {
+    "m": "Teach the younger one something you were afraid to teach.",
+    "f": "Teach the younger one the thing you were afraid to hand over."
+   }
+  }
+ }
+}

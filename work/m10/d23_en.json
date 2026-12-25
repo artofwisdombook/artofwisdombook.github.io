@@ -1,0 +1,200 @@
+{
+ "23": {
+  "name": {
+   "m": "The One Who Would Not Change How He Speaks",
+   "f": "The One Who Talks the Way She Talks"
+  },
+  "bridge": {
+   "m": "You learned to speak one way, and people told you to change it to get on. You refused. You still talk the way you talk. People see authenticity, and they see an obstacle. The risk is staying outside rooms nobody let you into.",
+   "f": "You learned to talk a certain way, and they told you to change it to get ahead. You refused. Your voice stayed as it was. Some see authenticity, some see a wall. The risk is staying outside rooms nobody opened for you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man talking in a room where everyone speaks another way, and the room goes quiet.",
+    "f": "A woman speaking in a meeting, someone looking at her."
+   },
+   "traits": [
+    {
+     "m": "You speak the way you speak, even where the room speaks differently.",
+     "f": "You keep your own way of speaking, whatever the room does."
+    },
+    {
+     "m": "You use the words of your own house, and you do not trade them.",
+     "f": "The words of your house stay yours, and you do not trade them."
+    },
+    {
+     "m": "You can say the hard thing in your own dialect.",
+     "f": "You say the hard thing in your own dialect."
+    },
+    {
+     "m": "You keep your tone, even when someone tells you to calm down.",
+     "f": "Your tone stays, when they tell you to calm down."
+    },
+    {
+     "m": "You explain once, and then you stop apologising for how you sound.",
+     "f": "You explain once, and stop apologising for your accent."
+    },
+    {
+     "m": "You hold the words your family understands.",
+     "f": "You keep the words your family understands."
+    },
+    {
+     "m": "You can tell the difference between speaking correctly and speaking like them.",
+     "f": "You know the gap between speaking well and speaking like them."
+    },
+    {
+     "m": "You hold your voice in a room where other voices rise.",
+     "f": "Your voice holds in a room where others get loud."
+    },
+    {
+     "m": "You keep your name the way people first knew it.",
+     "f": "You keep your name the way it was first known."
+    },
+    {
+     "m": "You stay where people speak the way you speak.",
+     "f": "You stay where people talk the way you talk."
+    },
+    {
+     "m": "People learn from you that an accent is not a deficit.",
+     "f": "People learn from you that a dialect is not a flaw."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Certain rooms will not open to you, and you will not be told why.",
+     "f": "Some rooms will never open for you, and no one will say why."
+    },
+    {
+     "m": "You will never say the sentence that would have made them listen.",
+     "f": "The sentence that would have made them listen will not be said by you."
+    },
+    {
+     "m": "Someone else will have to make the argument you should have made.",
+     "f": "The argument that was yours will be made by someone else."
+    },
+    {
+     "m": "You go quiet in meetings rather than change your tone.",
+     "f": "You stay quiet in meetings instead of shifting your tone."
+    },
+    {
+     "m": "You lose people who think the one who speaks correctly is the one who is right.",
+     "f": "You lose people who mistake correct speech for being correct."
+    },
+    {
+     "m": "You end up talking about your dialect more than about what you want.",
+     "f": "Your dialect gets more of your words than your actual point."
+    },
+    {
+     "m": "The version of you that changing would have produced is one you will never meet.",
+     "f": "There is a version of you that changing would have made, and you will never meet her."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write one sentence you say and someone else says another way.",
+     "f": "Write a sentence you say, and how they say it instead."
+    },
+    {
+     "m": "Record yourself once, and hear what people actually hear.",
+     "f": "Record yourself once, and listen the way they do."
+    },
+    {
+     "m": "Say the hard thing in your own dialect, in one new room.",
+     "f": "Say the hard thing in your own dialect, once, in a new room."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You speak your way, and the people like you trust you. Certain rooms stay shut anyway.",
+     "f": "You speak your way, and the ones like you trust you. Some doors stay shut regardless."
+    },
+    "love": {
+     "m": "You stay as you are at home, and it settles the person with you. Sometimes they need words you do not have.",
+     "f": "You stay as you are at home, and it settles them. Some of the time they need a language you do not speak."
+    },
+    "pressure": {
+     "m": "When things press, you talk less, and it protects you. The people around you read that as disagreement.",
+     "f": "Under pressure you talk less, and it shields you. Everyone around you takes the silence as disagreement."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Rooms That Stay Shut",
+      "f": "The Rooms That Stay Shut"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Never Say",
+      "f": "What You Never Say"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "The Version You Never Meet",
+      "f": "The Version You Never Meet"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You talk the way you talk, and your voice is not negotiable, and people know you from the first sentence.",
+    "f": "You talk the way you talk, and the voice is not negotiable, and people know you from the first sentence."
+   },
+   "step": {
+    "m": "Record yourself once, and hear what arrives.",
+    "f": "Record yourself once, and hear what actually lands."
+   }
+  }
+ }
+}

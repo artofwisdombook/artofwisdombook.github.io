@@ -1,0 +1,200 @@
+{
+ "34": {
+  "name": {
+   "m": "The one who would not take his brother in",
+   "f": "The one who would not take her brother in"
+  },
+  "bridge": {
+   "m": "Your brother lost his job and asked to move in. The flat was small, two rooms. You said no. The house stayed as it was, and he rented a room. The family went cold on you, and no one asked about the room. The risk is the family drifts off, and your kids learn the lock before the mercy.",
+   "f": "Your brother lost his job and asked for a room in your flat. Two rooms was all you had. The answer was no. The house stayed as it was, and a rented room took him in. The family went cold on you, and nobody brought up the room. The cost is a family that drifts, and kids who learn the lock before the mercy."
+  },
+  "detail": {
+   "image": {
+    "m": "A man locking his flat door at night, the flat quiet behind him.",
+    "f": "A woman standing inside the flat, looking at an empty room."
+   },
+   "traits": [
+    {
+     "m": "You would not take your brother into your flat, brother or not.",
+     "f": "Brother or not, the flat door stayed shut to him."
+    },
+    {
+     "m": "You can say no to someone's face.",
+     "f": "A no said to a face does not frighten you."
+    },
+    {
+     "m": "You would carry your own household and nothing else.",
+     "f": "Your own household is the one you carry."
+    },
+    {
+     "m": "You know where the inside ends and the outside starts.",
+     "f": "The line between inside and outside is one you can draw."
+    },
+    {
+     "m": "You would leave the door locked at night.",
+     "f": "The door stays locked at night."
+    },
+    {
+     "m": "You would pay your brother's rent rather than house him.",
+     "f": "Rent for your brother beats a bed for him."
+    },
+    {
+     "m": "You can tell help apart from obligation.",
+     "f": "Help and obligation are two different things to you."
+    },
+    {
+     "m": "You would sit with your kids in one small room rather than crowd it.",
+     "f": "One small room with your kids beats a crowded flat."
+    },
+    {
+     "m": "You would neither borrow nor house anyone.",
+     "f": "Neither borrowing nor housing anyone is your way."
+    },
+    {
+     "m": "You would stay as you are even if people go cold.",
+     "f": "Their coldness does not move you off your ground."
+    },
+    {
+     "m": "People see a hard man, and you see someone guarding a household.",
+     "f": "They see a hard woman; you see someone guarding a household."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Your brother rented a room, and his kids grew up in it.",
+     "f": "A rented room took your brother, and his kids grew up in it."
+    },
+    {
+     "m": "No kind word about you will come from the family again.",
+     "f": "The family's kind words about you are finished."
+    },
+    {
+     "m": "The family invites everyone but you, and no one says why.",
+     "f": "Everyone but you gets invited, and the reason stays unsaid."
+    },
+    {
+     "m": "You still count the empty room you left.",
+     "f": "The empty room you left still gets counted."
+    },
+    {
+     "m": "You sit quiet at the table, knowing what is being said.",
+     "f": "At the table the quiet is yours, and you know what is said."
+    },
+    {
+     "m": "You measure yourself by what you guarded, not by what you did.",
+     "f": "What you did is not the measure; what you guarded is."
+    },
+    {
+     "m": "You keep the door shut and you know who is outside.",
+     "f": "The door stays shut, and who is outside is known to you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write down what you were afraid of when you said no.",
+     "f": "Put down what saying no was afraid of."
+    },
+    {
+     "m": "Call your brother without asking him for anything.",
+     "f": "Ring your brother and ask for nothing."
+    },
+    {
+     "m": "Ask your kids how they see the house.",
+     "f": "Ask your kids what the house looks like to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You hold your lines at work the way you hold them at home, and it protects you. People are careful around you.",
+     "f": "The lines you hold at home get held at work, and it protects you. Careful is how people are around you."
+    },
+    "love": {
+     "m": "You guard your home, and your partner rests easy. Some evenings your partner feels outside it.",
+     "f": "The home is guarded, and your partner rests easy. Some evenings the lock shows on your face."
+    },
+    "pressure": {
+     "m": "When the family pushes you hold, and it pulls you tight. Nothing you carry gets seen.",
+     "f": "When the family pushes the holding continues, and it pulls you tight. What you carry goes unseen."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What you paid",
+      "f": "What you paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Your brother",
+      "f": "Your brother"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The family",
+      "f": "The family"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You shut your door, and the choice was yours. What it cost is seen by no one but you.",
+    "f": "The door was shut, and the choosing was yours. Nobody sees what it cost."
+   },
+   "step": {
+    "m": "Sit with your kids once this week and ask them about the house.",
+    "f": "This week, sit with your kids and ask about the house."
+   }
+  }
+ }
+}

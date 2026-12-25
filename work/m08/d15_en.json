@@ -1,0 +1,200 @@
+{
+ "15": {
+  "name": {
+   "m": "The One Who Goes Calm in the Emergency",
+   "f": "The One Who Stays Level in the Emergency"
+  },
+  "bridge": {
+   "m": "Something big happened at home. Everyone panicked. You took charge and stayed level. The crisis passed, and everyone went back to their lives. No one asked where you were afterwards. And the night after that you sat on the bed still dressed, and no one saw.",
+   "f": "A disaster landed on the house. Panic went through everyone. Taking charge is what you did, with a level voice. The crisis passed, and each of them went back to their own life. Where you were afterwards was asked by no one. And the night after, the bed had you on it, still dressed, unseen."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in the middle of the room while people rush around him.",
+    "f": "A woman in the kitchen with water running, phone at her ear."
+   },
+   "traits": [
+    {
+     "m": "You go calm in the moment everyone is afraid.",
+     "f": "Calm is what arrives in you while everyone is afraid."
+    },
+    {
+     "m": "You can act before anyone explains.",
+     "f": "Acting happens before any explaining."
+    },
+    {
+     "m": "You keep your voice low in an emergency.",
+     "f": "The voice stays low in an emergency."
+    },
+    {
+     "m": "You would ask about people before yourself.",
+     "f": "The asking about people comes before any asking about you."
+    },
+    {
+     "m": "You can do one thing right at the right moment.",
+     "f": "One thing gets done right, at the right moment."
+    },
+    {
+     "m": "You would hold on until the matter is over.",
+     "f": "The holding lasts until the matter is over."
+    },
+    {
+     "m": "You can tell who needs action from who needs talking.",
+     "f": "Who needs action and who needs talking are clear to you."
+    },
+    {
+     "m": "You would stay standing until everyone has gone.",
+     "f": "The standing lasts until everyone has gone."
+    },
+    {
+     "m": "You know when to call for help.",
+     "f": "Calling for help happens at the right moment."
+    },
+    {
+     "m": "You tell people to breathe while you are the calmest one there.",
+     "f": "People get told to breathe, and you are the calmest in the room."
+    },
+    {
+     "m": "People see a steady man, and you let them.",
+     "f": "A steady woman is what they see, and you leave it so."
+    }
+   ],
+   "chals": [
+    {
+     "m": "No one is there to steady you.",
+     "f": "Steadying you is a thing no one offers."
+    },
+    {
+     "m": "No one will ever say that you were frightened too.",
+     "f": "The words saying you were frightened too will not come."
+    },
+    {
+     "m": "You hold until everyone leaves, and then it hits.",
+     "f": "The holding lasts until they leave, and then it lands on you."
+    },
+    {
+     "m": "You measure yourself by what you did in the moment, not by what you are after.",
+     "f": "What you are afterwards is not the measure; what you did in the moment is."
+    },
+    {
+     "m": "You stand in that room when you have nothing left.",
+     "f": "The room has you standing in it with nothing left."
+    },
+    {
+     "m": "You keep quiet about what you felt.",
+     "f": "What you felt stays quiet."
+    },
+    {
+     "m": "You are the last to know you need someone.",
+     "f": "Needing someone is the last thing you find out about yourself."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person you were frightened.",
+     "f": "Say to one person that you were frightened."
+    },
+    {
+     "m": "Sit alone for an hour after the emergency without explaining.",
+     "f": "An hour alone after the emergency, with no explaining."
+    },
+    {
+     "m": "Ask a friend how he saw you.",
+     "f": "Ask a friend what they saw in you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you go calm in a crisis, and people lean on it. What it costs afterwards is not mentioned.",
+     "f": "In a crisis the calm comes out, and people lean on it. Afterwards there is a cost, and it goes unmentioned."
+    },
+    "love": {
+     "m": "You steady the one at home, and it rests them. Now and then they feel you never say you are afraid.",
+     "f": "The person beside you gets steadied, and they rest. Some evenings they notice you never say you are afraid."
+    },
+    "pressure": {
+     "m": "The emergency arrives and you stay level, and everyone steadies. After they go down, the chair by the door keeps you.",
+     "f": "In the emergency the level voice holds, and everyone steadies. After they go down, the chair by the door is yours."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When they panicked",
+      "f": "When they panicked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it costs you",
+      "f": "What it costs you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you get",
+      "f": "What you get"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The moment",
+      "f": "The moment"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What comes after",
+      "f": "What comes after"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What you measure",
+      "f": "What you measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You went calm in the moment, and sat alone after it.",
+    "f": "The calm came in the moment, and the moment after it was yours alone."
+   },
+   "step": {
+    "m": "Write what you felt once everyone had gone.",
+    "f": "Put down what you felt once everyone had gone."
+   }
+  }
+ }
+}

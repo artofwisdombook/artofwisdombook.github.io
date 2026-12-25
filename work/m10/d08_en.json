@@ -1,0 +1,200 @@
+{
+ "8": {
+  "name": {
+   "m": "The One Who Leaves the Room as It Was",
+   "f": "The One Who Keeps Everything as It Was"
+  },
+  "bridge": {
+   "m": "Someone left your life, and you left their place exactly as it was. People said you have to move on, and you moved on your own way. What remains keeps the one who left. The risk is living in a room with the door shut.",
+   "f": "Someone left your life, and their place stayed exactly as it was. They told you to move on, and you went on in your own way. What is still there is what keeps them. The risk is a room you live in with the door closed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening the door of a closed room, wiping dust off a table.",
+    "f": "A woman opening a drawer of old things, looking without touching."
+   },
+   "traits": [
+    {
+     "m": "You leave the thing as it was, and that is a decision and not paralysis.",
+     "f": "You keep it the way it was, and the keeping is deliberate."
+    },
+    {
+     "m": "You remember the small details nobody else remembers.",
+     "f": "The details nobody else kept, you kept."
+    },
+    {
+     "m": "You talk about the one who left in the present tense, and people go quiet.",
+     "f": "You speak of the one who left in the present tense, and the room goes silent."
+    },
+    {
+     "m": "You mark the dates nobody else remembers.",
+     "f": "You keep the dates that only you keep."
+    },
+    {
+     "m": "You teach the ones after you to respect who left.",
+     "f": "You teach the ones coming after to honor who left."
+    },
+    {
+     "m": "You can grieve without wrecking your life.",
+     "f": "You know how to grieve without letting it take the rest."
+    },
+    {
+     "m": "You hold the thing that reminds you, even when people call it clutter.",
+     "f": "You keep the object that remembers, even when it looks like clutter."
+    },
+    {
+     "m": "You open space for people to talk about who they lost, without hurrying them.",
+     "f": "You let people talk about who they lost, and you do not hurry them."
+    },
+    {
+     "m": "You stay in the house that holds the memory, even when another is bigger.",
+     "f": "You stay in the house with the memory in it, bigger or not."
+    },
+    {
+     "m": "The absence became part of the story for you, not the end of it.",
+     "f": "The absence sits inside your story, and it did not end it."
+    },
+    {
+     "m": "You are honest in grief, and you do not claim you are past it.",
+     "f": "You are honest about the grief, and you never claim to be through it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You stay in a closed room while life outside moves on.",
+     "f": "You stay in the shut room, and life keeps moving outside."
+    },
+    {
+     "m": "You are afraid to touch anything because it would change.",
+     "f": "Touching anything feels dangerous, because it would change."
+    },
+    {
+     "m": "You keep talking about the one who left until people drift away.",
+     "f": "The stories about the one who left go on until people step back."
+    },
+    {
+     "m": "You let grief become your identity, and nothing new is allowed.",
+     "f": "Grief turns into who you are, and new things are not allowed."
+    },
+    {
+     "m": "You compare everyone new to the one who left, so nobody wins.",
+     "f": "Everyone new gets measured against the one who left, and loses."
+    },
+    {
+     "m": "You stay quiet about what you need, and people think you are fine.",
+     "f": "You do not say what you need, and they assume you are fine."
+    },
+    {
+     "m": "The people around you find that joy is not allowed in front of you, and they stop.",
+     "f": "People stop laughing in front of you, because it seems forbidden."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open the closed place, and look at what still needs remembering.",
+     "f": "Open the shut place, and see what still needs remembering."
+    },
+    {
+     "m": "Tell one person what you are missing, without fear.",
+     "f": "Tell one person what is missing in you, and leave the fear out."
+    },
+    {
+     "m": "Let one thing move from its place, and see what happens.",
+     "f": "Move one object, once, and watch what actually happens."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You work the way someone who left taught you, and people feel safe. It preserves quality, and it leaves you unable to change.",
+     "f": "You work the way the one who left taught you, and safety follows. Quality is preserved, and change becomes hard."
+    },
+    "love": {
+     "m": "You hold on to what is gone, and the person with you now feels out of place. Anyone who loves you needs to know the grief is not a competition.",
+     "f": "You keep hold of what is gone, and whoever is with you now feels out of place. This is not a contest, but it has to be said."
+    },
+    "pressure": {
+     "m": "When things press, you return to the place that holds the memory, and it soothes you. The people around you worry you are standing still.",
+     "f": "Under pressure you go back to the place with the memory, and it calms you. Everyone around you worries you have stopped moving."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Leave It",
+      "f": "When You Leave It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Do",
+      "f": "What You Do"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Remains",
+      "f": "What Remains"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Closed Room",
+      "f": "The Closed Room"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "When Grief Becomes Identity",
+      "f": "When Grief Becomes Identity"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Hide",
+      "f": "What You Hide"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave things as they were, and keeping is a decision and not fear, and people bring grief to you.",
+    "f": "You keep things as they were, and keeping is a decision and not fear, and grief has room with you."
+   },
+   "step": {
+    "m": "Write down what you are afraid would be lost if one thing moved.",
+    "f": "Write what you fear would be lost if one thing were moved."
+   }
+  }
+ }
+}

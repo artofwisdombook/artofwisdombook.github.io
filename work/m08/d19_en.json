@@ -1,0 +1,200 @@
+{
+ "19": {
+  "name": {
+   "m": "The One Who Misses His Own Appointment",
+   "f": "The One Whose Own Appointment Slips"
+  },
+  "bridge": {
+   "m": "You remember your father's doctor appointment. You remember when the work is due. You remember the gift you promised. On the day of your own appointment you kept working until the hour passed. No one knew the day was yours. You forgot too.",
+   "f": "Your father's doctor appointment sits in your head. The day the work is due sits there too. The gift you promised lives on the same list. On the day that was yours, the working went on until the hour passed. Nobody knew the day was yours. It slipped past you as well."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the phone confirming someone else's appointment, his own forgotten.",
+    "f": "A woman on the phone confirming someone else's appointment, her own forgotten."
+   },
+   "traits": [
+    {
+     "m": "You remember everyone's appointment.",
+     "f": "Everyone's appointment is remembered by you."
+    },
+    {
+     "m": "You write yours down and never look again.",
+     "f": "Yours gets written down and never looked at again."
+    },
+    {
+     "m": "You finish someone else's work first.",
+     "f": "Someone else's work gets finished first."
+    },
+    {
+     "m": "You say tomorrow and believe yourself.",
+     "f": "Tomorrow is what you say, and you believe it."
+    },
+    {
+     "m": "You carry other people's dates in your head.",
+     "f": "Other people's dates are carried in your head."
+    },
+    {
+     "m": "You forget to eat when you are busy.",
+     "f": "Eating is what gets forgotten when the day is full."
+    },
+    {
+     "m": "You put off anything about your health.",
+     "f": "Anything about your health can wait, you decide."
+    },
+    {
+     "m": "You find time for everyone and none for yourself.",
+     "f": "Time is found for everyone, and yours comes last."
+    },
+    {
+     "m": "You think tomorrow has room in it.",
+     "f": "Tomorrow looks like it has room in it."
+    },
+    {
+     "m": "You keep walking on someone else's schedule.",
+     "f": "Someone else's schedule is the one you walk on."
+    },
+    {
+     "m": "Someone remembering your date is a good moment.",
+     "f": "A remembered date is a good moment for you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will keep putting off your own thing until the year ends.",
+     "f": "Your own thing will keep being put off until the year ends."
+    },
+    {
+     "m": "People will get used to you being available.",
+     "f": "Being available is what people will get used to."
+    },
+    {
+     "m": "You will forget you had a date at all.",
+     "f": "The date you had will be forgotten entirely."
+    },
+    {
+     "m": "Your body will shout before you catch up.",
+     "f": "The body will shout before you catch up."
+    },
+    {
+     "m": "You will feel your time is not yours.",
+     "f": "Your time will stop feeling like yours."
+    },
+    {
+     "m": "You will be hurt when someone remembers and you did not.",
+     "f": "The hurt comes when someone remembers and you did not."
+    },
+    {
+     "m": "You will find a year gone with nothing done for you.",
+     "f": "A year will be gone with nothing done for you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Put your appointment on the same page as everyone else's.",
+     "f": "Your appointment goes on the same page as everyone else's."
+    },
+    {
+     "m": "Set one day a month for yourself.",
+     "f": "One day a month gets set aside for you."
+    },
+    {
+     "m": "Tell someone you have an appointment, so they can hold it for you.",
+     "f": "One person gets told about the appointment, so they can hold it for you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You finish the team's work before your own, and everyone reads that as effort. By the month's close your own file is the one still open.",
+     "f": "The team's work gets finished before yours, and everyone reads that as effort. By the month's close the file still open is yours."
+    },
+    "love": {
+     "m": "You remember the appointment of your other half and hand it back to them, and it makes them glad. They do not know you need one of your own.",
+     "f": "The appointment of your other half is remembered and handed back to them, and it makes them glad. That you need one of your own is not known."
+    },
+    "pressure": {
+     "m": "The pressure comes and your own thing goes last. After it passes, the thing is still standing where you left it.",
+     "f": "Under pressure your own thing goes last. After it passes, the thing is still standing in the same spot."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Thought of Others",
+      "f": "When You Thought of Others"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Appointment",
+      "f": "The Appointment"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Piles Up",
+      "f": "What Piles Up"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You booked everyone an appointment, and yours stayed unbooked.",
+    "f": "Everyone has a booking, and yours stayed open."
+   },
+   "step": {
+    "m": "Book one appointment for yourself today and keep it.",
+    "f": "Put one appointment in for yourself today and keep it."
+   }
+  }
+ }
+}

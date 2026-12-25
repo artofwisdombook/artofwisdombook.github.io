@@ -1,0 +1,200 @@
+{
+ "2": {
+  "name": {
+   "m": "The One Who Refused to Sell",
+   "f": "The One Who Said No to the Offer"
+  },
+  "bridge": {
+   "m": "A chance came to sell everything and start again. You said no, knowing the money you left. What you had stayed with you. People still do not understand that decision. The risk is thinking the refusal itself is the achievement.",
+   "f": "An offer came to walk away from all of it and start over. You said no, with the number in front of you. What you held stayed in your hands. Nobody has understood it since. The risk is treating the refusal as the achievement."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an old shop, a hand offering him sale papers, his hand pulling back.",
+    "f": "A woman shutting a drawer on the sale papers, going back to work."
+   },
+   "traits": [
+    {
+     "m": "You say no to big offers, and you keep holding what you built with your hands.",
+     "f": "You turn the big offers down, and what you made stays yours."
+    },
+    {
+     "m": "When someone prices your life in money, you go quiet and do not explain.",
+     "f": "People put a number on your life, and you let it sit there unexplained."
+    },
+    {
+     "m": "What you inherited still runs because you did not let it go.",
+     "f": "The thing handed down to you still works, because you never dropped it."
+    },
+    {
+     "m": "You think about who comes after you before you think about your own pocket.",
+     "f": "You think of who comes after you first, and your own pocket second."
+    },
+    {
+     "m": "You can refuse with a smile, and nobody takes it badly.",
+     "f": "You refuse kindly, and people leave without a wound."
+    },
+    {
+     "m": "You keep the old work alive because people live off it.",
+     "f": "The old work stays open, because families eat from it."
+    },
+    {
+     "m": "When things get good, you remember the days that were bad.",
+     "f": "Good years make you remember the thin ones."
+    },
+    {
+     "m": "You buy time, not things, and that shows in your decisions.",
+     "f": "Time is what you buy, and it steers what you decide."
+    },
+    {
+     "m": "What you gave up the money for became worth more to people.",
+     "f": "The thing you kept instead of the cash grew in other people's eyes."
+    },
+    {
+     "m": "You stay where your name is, even when somewhere else is easier.",
+     "f": "You stay in the place that carries your name, easier or not."
+    },
+    {
+     "m": "Your decision is made once, and then you do not reopen it.",
+     "f": "Once it is decided, you never put it back on the table."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The chance you refused does not come back, and you know it.",
+     "f": "The offer you turned down will not return, and you know that."
+    },
+    {
+     "m": "You keep counting what you left, and the number grows in your head.",
+     "f": "You still do the arithmetic on what you gave up, and it grows."
+    },
+    {
+     "m": "People think you are afraid of change, and you do not correct them.",
+     "f": "They read your no as fear, and you let them."
+    },
+    {
+     "m": "You make the people around you pay for a decision you took alone.",
+     "f": "The people near you pay for a call that was yours alone."
+    },
+    {
+     "m": "You hold on to a losing thing because it carries your name.",
+     "f": "You keep a losing thing alive because your name is on it."
+    },
+    {
+     "m": "When someone tells you that you are wrong, you close the discussion.",
+     "f": "Someone says you are wrong, and the conversation ends there."
+    },
+    {
+     "m": "Refusing became your identity, and you stopped asking if it still fits.",
+     "f": "The refusal turned into who you are, and you stopped checking it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the offer you refused and the number that was in it.",
+     "f": "Put down the offer you said no to, with the figure attached."
+    },
+    {
+     "m": "Ask yourself what you would say if it came again today.",
+     "f": "Ask what you would answer if the same offer arrived today."
+    },
+    {
+     "m": "Tell one person why you refused, not that you refused.",
+     "f": "Tell someone the reason, not just the no."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the work you built, and people come to it because you are in it. It builds a name, and it keeps you away from anything new.",
+     "f": "You stay in the business you built, and the clients come for you. It buys a reputation, and it costs you every new road."
+    },
+    "love": {
+     "m": "You stay with the one you chose, and you do not compare. The person with you feels safe, and wonders whether they need to change anything.",
+     "f": "You stay with the one you picked, and comparison is not something you do. They feel safe, and they stop asking if there is better."
+    },
+    "pressure": {
+     "m": "When things press, you remember you got through before, and that steadies you. The people around you want to see a change and do not find one.",
+     "f": "Under pressure you recall that you survived this before, and it holds you up. Everyone around you wants movement and cannot find any."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refuse",
+      "f": "When You Refuse"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Give Up",
+      "f": "What You Give Up"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What Does Not Come Back",
+      "f": "What Does Not Come Back"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry Alone",
+      "f": "What You Carry Alone"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "When Refusing Becomes You",
+      "f": "When Refusing Becomes You"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You refuse, and the refusal is a decision and not fear, and people know your no holds.",
+    "f": "You refuse, and it is a decision rather than fear, and people learn that your no is final."
+   },
+   "step": {
+    "m": "Write the offer you refused and the number in it, and check whether it still holds.",
+    "f": "Put the refused offer and its figure on paper, then ask if it still holds."
+   }
+  }
+ }
+}

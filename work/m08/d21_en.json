@@ -1,0 +1,200 @@
+{
+ "21": {
+  "name": {
+   "m": "The One Who Spends Like Nothing Changed",
+   "f": "The One Whose Spending Did Not Change"
+  },
+  "bridge": {
+   "m": "The income dropped this month. No one knew. You went to the market and bought the same things. You paid at the restaurant like every time. The bank balance went down and you said nothing. Everyone lives as they lived, and the gap is yours.",
+   "f": "This month the income dropped. Nobody was told. The market trip ended with the same things in the bag. The restaurant bill got paid like every time. The bank balance went down and your mouth stayed shut. Everyone lives as they lived, and the gap is yours to carry."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in the supermarket putting the same old things in the trolley.",
+    "f": "A woman in the supermarket putting the same old things in the trolley."
+   },
+   "traits": [
+    {
+     "m": "You still pay at the table like before.",
+     "f": "Paying at the table still happens like before."
+    },
+    {
+     "m": "You buy the same things even when the price climbs.",
+     "f": "The same things get bought even when the price climbs."
+    },
+    {
+     "m": "You hide the statement before anyone sees it.",
+     "f": "The statement gets hidden before anyone sees it."
+    },
+    {
+     "m": "You say things are fine when someone asks.",
+     "f": "Things are fine, you say, when someone asks."
+    },
+    {
+     "m": "You cut back on yourself, not on the house.",
+     "f": "The cutting back lands on you, not on the house."
+    },
+    {
+     "m": "You know how to buy something expensive you cannot afford.",
+     "f": "Something expensive you cannot afford is something you know how to buy."
+    },
+    {
+     "m": "You are shy about asking anyone.",
+     "f": "Asking anyone is where the shyness starts."
+    },
+    {
+     "m": "You agree to any plan that costs money.",
+     "f": "Any plan that costs money gets your yes."
+    },
+    {
+     "m": "You would rather the surface stay as it is.",
+     "f": "The surface staying as it is suits you better."
+    },
+    {
+     "m": "You keep the arithmetic in your head.",
+     "f": "The arithmetic lives in your head."
+    },
+    {
+     "m": "You feel money is too small a thing to mention.",
+     "f": "Money feels too small a thing to mention."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will spend more than comes in.",
+     "f": "More will go out than comes in."
+    },
+    {
+     "m": "You will find yourself borrowing quietly.",
+     "f": "Borrowing will start, quietly."
+    },
+    {
+     "m": "You will be upset when someone brings up money.",
+     "f": "Money coming up in conversation will upset you."
+    },
+    {
+     "m": "You will feel your worth is in what you pay for.",
+     "f": "Your worth will start to feel like what you pay for."
+    },
+    {
+     "m": "You will reach a month you cannot cover.",
+     "f": "A month will come that you cannot cover."
+    },
+    {
+     "m": "You will be too shy to say you need something.",
+     "f": "Saying you need something will feel too much to say."
+    },
+    {
+     "m": "You will keep hiding it until it grows.",
+     "f": "The hiding will go on until it grows."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell the person beside you this month is tighter.",
+     "f": "The person beside you gets told this month is tighter."
+    },
+    {
+     "m": "Set a number before you go out.",
+     "f": "A number gets set before you go out."
+    },
+    {
+     "m": "Ask someone to split it, once.",
+     "f": "Splitting it gets asked for, once."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You pay for the group lunch like every time, and everyone counts you comfortable. By the month's close you are thinking about the next instalment.",
+     "f": "The group lunch gets paid for like every time, and everyone counts you comfortable. By the month's close the next instalment is what you are thinking about."
+    },
+    "love": {
+     "m": "You get your partner the thing they wanted, and it makes them glad. They do not know you counted it twice.",
+     "f": "The thing they wanted gets bought for your partner, and it makes them glad. That you counted it twice is not known."
+    },
+    "pressure": {
+     "m": "The pressure comes and you shrink yourself, not the house. Afterwards the remaining sum gets counted alone.",
+     "f": "Under pressure the shrinking lands on you, not the house. Afterwards the sum that is left gets counted alone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went to the Market",
+      "f": "When You Went to the Market"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Gap",
+      "f": "The Gap"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Hidden",
+      "f": "What Gets Hidden"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Everyone lives as they lived, and the gap is all yours.",
+    "f": "Everything in the house is as it was, and the gap is all yours."
+   },
+   "step": {
+    "m": "Tell the person beside you one real number about this month.",
+    "f": "Give the person beside you one real number about this month."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "12": {
+  "name": {
+   "m": "The One Who Will Not Change the Goal",
+   "f": "The One Who Holds On to Her Goal"
+  },
+  "bridge": {
+   "m": "You set a goal young, and people told you to change it. You did not. The years passed and you are still trying. People see persistence, and some of them see stubbornness. The risk is still trying at something whose time has gone.",
+   "f": "You set the goal young, and they told you to change it. You did not. Years passed and you are still at it. They see persistence, and some of them call it stubbornness. The risk is keeping at a thing whose hour has passed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding an old map, walking a road nobody else takes.",
+    "f": "A woman marking the same page in an old notebook."
+   },
+   "traits": [
+    {
+     "m": "You set the goal once, and you do not change it because people say so.",
+     "f": "The goal was set once, and it does not move when they talk."
+    },
+    {
+     "m": "You keep trying at the same thing after everyone forgot.",
+     "f": "You are still at it long after they stopped watching."
+    },
+    {
+     "m": "You can measure what is done, not what is left.",
+     "f": "You count what got done, and not what is missing."
+    },
+    {
+     "m": "You can see the road alone, even with nobody beside you.",
+     "f": "You see the road on your own, and it does not need company."
+    },
+    {
+     "m": "You make the years look short because you do not count them.",
+     "f": "The years look short because you never count them."
+    },
+    {
+     "m": "You keep the original map, not the version they edited for you.",
+     "f": "You work from the first map, not the one they corrected."
+    },
+    {
+     "m": "You work on the goal in silence, and you do not announce it.",
+     "f": "The work happens quietly, without announcements."
+    },
+    {
+     "m": "You stay where the goal is, even after people leave.",
+     "f": "You stay where the goal sits, after the others have gone."
+    },
+    {
+     "m": "You can be glad about the small step.",
+     "f": "A small step is enough to keep you going."
+    },
+    {
+     "m": "You hold what you dreamed of, even when everyone says it is over.",
+     "f": "You keep the thing you dreamed of, with everyone saying it is finished."
+    },
+    {
+     "m": "People look at you and feel the thing is possible if someone stays behind it.",
+     "f": "People watch you and think it could still happen, if one person stays."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep trying at something whose time has gone.",
+     "f": "You are still trying at something that has passed its moment."
+    },
+    {
+     "m": "You let the goal stop you from seeing a better chance.",
+     "f": "The goal blocks your view of a better chance."
+    },
+    {
+     "m": "You are afraid to admit the goal changed and you are still on the old one.",
+     "f": "You will not admit the goal moved and you are chasing the old one."
+    },
+    {
+     "m": "You keep talking about the goal instead of working on it.",
+     "f": "The goal gets talked about more than worked on."
+    },
+    {
+     "m": "Your years are charged to the people with you, not only to you.",
+     "f": "The people beside you pay the years, not just you."
+    },
+    {
+     "m": "You measure yourself by the goal and not by what you learned on the way.",
+     "f": "The goal is the only measure, and the learning does not count."
+    },
+    {
+     "m": "You stay quiet about what you sacrifice, and people think it is easy.",
+     "f": "You never mention the cost, so it looks effortless."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write the goal, and write what you learned while trying.",
+     "f": "Put down the goal, and what the trying taught you."
+    },
+    {
+     "m": "Ask someone outside the story whether the goal still holds.",
+     "f": "Ask a person outside it whether the goal still deserves the years."
+    },
+    {
+     "m": "Set one small sign that you are closer, not only the ending.",
+     "f": "Pick one small marker of progress, not just the finish."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You stay in the same field until the goal lands, and people see the persistence. It builds a name, and it leaves you blind to other chances.",
+     "f": "You stay in the field until the goal lands, and they watch you persist. A name grows, and other chances go unseen."
+    },
+    "love": {
+     "m": "You hold your dream, and the person with you feels like they are somewhere else. Anyone who loves you needs to know whether they are part of the goal.",
+     "f": "You hold the dream, and whoever is with you feels outside it. They need to know if they are part of the goal."
+    },
+    "pressure": {
+     "m": "When things press, you remember you are still trying, and it steadies you. The people around you worry that the years are going.",
+     "f": "Under pressure you remember you are still at it, and it holds you. Everyone around you feels the years running."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Took the Goal",
+      "f": "When You Took the Goal"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gain",
+      "f": "What You Gain"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Goal Past Its Time",
+      "f": "The Goal Past Its Time"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Fear of Admitting It",
+      "f": "The Fear of Admitting It"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Put on Others",
+      "f": "What You Put on Others"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hold the goal, and holding it is not stubbornness for you, and people see the thing as possible.",
+    "f": "You hold the goal, and holding it is not stubbornness, and people begin to think it possible."
+   },
+   "step": {
+    "m": "Write the year you started, and say what you have learned since.",
+    "f": "Write down the year you began, and what you have learned since."
+   }
+  }
+ }
+}
