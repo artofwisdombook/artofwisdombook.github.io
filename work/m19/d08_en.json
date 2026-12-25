@@ -1,0 +1,200 @@
+{
+ "8": {
+  "name": {
+   "m": "The One Whose Own Papers Went Late",
+   "f": "The One Whose Own Papers Went Late"
+  },
+  "bridge": {
+   "m": "You were finishing something for a man. Your car papers were due. The day went by. The car was stopped. And the man you helped never knew.",
+   "f": "A man had you finishing his thing. The car papers sat waiting. Days passed. A checkpoint took the car. And the man you helped never asked."
+  },
+  "detail": {
+   "image": {
+    "m": "A renewal slip on the dash, and the date gone.",
+    "f": "A renewal slip folded in the door pocket, and the date gone."
+   },
+   "traits": [
+    {
+     "m": "Your hand finishes another man's work before your own.",
+     "f": "Your hands finish someone else's job before your own."
+    },
+    {
+     "m": "You remember what you promised and forget what you owe.",
+     "f": "What you promised stays, and what you owe slips."
+    },
+    {
+     "m": "You work until the thing is done, not until the time is up.",
+     "f": "You stop when the work is finished, not when the clock is."
+    },
+    {
+     "m": "Your own papers come last.",
+     "f": "Your papers wait till the last day."
+    },
+    {
+     "m": "You can do a thing right the first time.",
+     "f": "You get it right the first time."
+    },
+    {
+     "m": "People bring you what broke at their house.",
+     "f": "People bring you whatever broke at theirs."
+    },
+    {
+     "m": "You let your own thing wait and do not complain.",
+     "f": "Your own things wait, and you say nothing."
+    },
+    {
+     "m": "You are glad when a man leaves with his work straight.",
+     "f": "You like watching someone go off with it all straight."
+    },
+    {
+     "m": "You see the gap in another man's work faster than your own.",
+     "f": "You spot the fault in someone else's work before your own."
+    },
+    {
+     "m": "You know the man who does everything leaves something.",
+     "f": "You know doing everything means leaving something."
+    },
+    {
+     "m": "You close the day knowing one thing is still open.",
+     "f": "You shut the day with one thing still undone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be stopped at a checkpoint with the papers out of date.",
+     "f": "A checkpoint will stop you with the papers out of date."
+    },
+    {
+     "m": "You will think you were busy with something bigger.",
+     "f": "You will tell yourself something bigger came first."
+    },
+    {
+     "m": "The man you helped will never know.",
+     "f": "The one you helped will never hear of it."
+    },
+    {
+     "m": "You will feel the hours you gave were owed to your own house.",
+     "f": "The hours you gave will feel owed to your own place."
+    },
+    {
+     "m": "It will come to you that you fell short.",
+     "f": "You will sit with having come up short."
+    },
+    {
+     "m": "You will redo the sums at the end of the month.",
+     "f": "The end of the month brings the count again."
+    },
+    {
+     "m": "You will ask yourself if you could have said no.",
+     "f": "You will wonder whether a no was possible."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Finish your papers before another man's work.",
+     "f": "Get your papers done before his job."
+    },
+    {
+     "m": "Give the papers a day.",
+     "f": "Name a day for the papers."
+    },
+    {
+     "m": "Say no before you start.",
+     "f": "Say no before you begin."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you finished another man's job, your car papers lapsed, and the car was stopped at a checkpoint.",
+     "f": "At work you finished another man's job, and the papers lapsed, and the car was held at a checkpoint."
+    },
+    "love": {
+     "m": "Something was wanted beside you, and you did it, and the house papers sat, and the power was cut.",
+     "f": "Something was wanted of you beside you, and you did it, and the flat's papers sat, and the power went."
+    },
+    "pressure": {
+     "m": "When the work grows the papers wait. What waits gets billed on its own.",
+     "f": "When the work grows your papers wait. The bill arrives by itself."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When it was asked",
+      "f": "When it was asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The days that went",
+      "f": "The days that went"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When it stopped",
+      "f": "When it stopped"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When you were stopped",
+      "f": "When you were stopped"
+     },
+     "items": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": {
+      "m": "After that",
+      "f": "After that"
+     },
+     "items": [
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "End of the month",
+      "f": "End of the month"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Another man's work got finished, your papers went late, and the car was stopped.",
+    "f": "His work got finished, your papers went late, and the car stopped at the checkpoint."
+   },
+   "step": {
+    "m": "Finish your papers on the day, and say no before you start.",
+    "f": "Finish your papers on the day, and say no before you begin."
+   }
+  }
+ }
+}
