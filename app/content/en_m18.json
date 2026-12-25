@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Signs First",
+   "f": "The One Who Signs First"
+  },
+  "bridge": {
+   "m": "You took a job in another city. The papers were signed first. Then you sat at the table and told your family. They went quiet. Your father asked why he was not consulted. You said the decision had to be made.",
+   "f": "A job in another city, and the papers signed before any word. Then the table. Your family went quiet. Why he was not consulted - your father asked that. And the answer was that the decision had to be made."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the table, saying the decision he made alone.",
+    "f": "A woman at the table, saying the decision she made alone."
+   },
+   "traits": [
+    {
+     "m": "You decide before you consult.",
+     "f": "The deciding comes before the consulting."
+    },
+    {
+     "m": "You explain afterwards.",
+     "f": "The explaining comes afterwards."
+    },
+    {
+     "m": "You can carry your family's silence.",
+     "f": "Your family's silence can be carried."
+    },
+    {
+     "m": "You ask yourself if you should have said.",
+     "f": "Yourself gets asked whether it should have been said."
+    },
+    {
+     "m": "You can accept someone feeling passed over.",
+     "f": "Someone feeling passed over can be accepted."
+    },
+    {
+     "m": "You would rather the decision went through.",
+     "f": "The decision going through is worth more to you."
+    },
+    {
+     "m": "You can explain it calmly.",
+     "f": "The explaining of it can be done calmly."
+    },
+    {
+     "m": "You can sit under the blame.",
+     "f": "The blame can be sat under."
+    },
+    {
+     "m": "You can be wrong about the order.",
+     "f": "Being wrong about the order can be accepted."
+    },
+    {
+     "m": "You are learning to speak before you sign.",
+     "f": "Speaking before the signing is coming easier."
+    },
+    {
+     "m": "You remember words after a decision are not words before it.",
+     "f": "That words after a decision are not words before it gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "What you took out of a hand will sit with you.",
+     "f": "The taking from a hand will land on you."
+    },
+    {
+     "m": "You will find your father quiet.",
+     "f": "Your father going quiet will happen."
+    },
+    {
+     "m": "You will carry the look of the one who should have known.",
+     "f": "The look of the one who should have known will get carried."
+    },
+    {
+     "m": "Being told you went first will sting.",
+     "f": "The telling that you went first will sting."
+    },
+    {
+     "m": "You will find people saying the decision was wrong.",
+     "f": "People saying the decision was wrong will turn up."
+    },
+    {
+     "m": "The order is what you will regret, not the decision.",
+     "f": "The order will be the regret, not the decision."
+    },
+    {
+     "m": "Telling anyone the next decision will come hard.",
+     "f": "A second decision will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the decision before you sign, once.",
+     "f": "The decision gets said before the signing, once."
+    },
+    {
+     "m": "Explain it one time.",
+     "f": "The explaining happens one time."
+    },
+    {
+     "m": "Hear the blame without a defence.",
+     "f": "The blame gets heard without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you accepted a transfer before telling anyone, and the team heard it from someone else.",
+     "f": "At work a transfer got accepted before anyone was told, and the team heard it elsewhere."
+    },
+    "love": {
+     "m": "You took a decision about the house before asking, and the person beside you was upset. Then you both talked.",
+     "f": "A decision about the house got taken before the asking, and the person beside you was upset. Then the two of you talked."
+    },
+    "pressure": {
+     "m": "Under pressure the decision gets made alone. The explaining comes after it.",
+     "f": "Under pressure the decision gets made on your own. The explaining comes after it, slowly."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Signed",
+      "f": "When You Signed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What They Said",
+      "f": "What They Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Came Late",
+      "f": "What Came Late"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Decision",
+      "f": "The Decision"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You signed before you spoke, and the table went quiet.",
+    "f": "The papers got signed before the words, and the table went quiet."
+   },
+   "step": {
+    "m": "Say one decision before you sign it today.",
+    "f": "One decision gets said before the signing today."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "The One Who Leaves Without Explaining",
+   "f": "The One Who Leaves Without Explaining"
+  },
+  "bridge": {
+   "m": "You left the steady job. The reason does not come out in words. Your father heard it from someone else. He sat with you and asked what you think you are doing. You told him you cannot explain it, and that you know it.",
+   "f": "The steady job got left. The reason does not fit into words. Your father heard it from somebody else. He sat down and asked what you think you are doing. And the answer was that the explaining will not come, but the knowing is there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in the street after leaving his job.",
+    "f": "A woman standing in the street after leaving her job."
+   },
+   "traits": [
+    {
+     "m": "You leave what you are not convinced by.",
+     "f": "What you are not convinced by gets left."
+    },
+    {
+     "m": "You know not everything can be explained.",
+     "f": "That not everything can be explained is known to you."
+    },
+    {
+     "m": "You can take the look from someone who does not follow.",
+     "f": "The look from someone who does not follow can be taken."
+    },
+    {
+     "m": "You would rather the truth than a long explanation.",
+     "f": "The truth is worth more to you than a long explanation."
+    },
+    {
+     "m": "You can be thought unsteady.",
+     "f": "Being thought unsteady can be accepted."
+    },
+    {
+     "m": "You know how to start again from nothing.",
+     "f": "Starting again from nothing is something you know."
+    },
+    {
+     "m": "You can sit through the months with no result.",
+     "f": "The months with no result can be sat through."
+    },
+    {
+     "m": "You can let someone be upset at the decision.",
+     "f": "Someone being upset at the decision can be let happen."
+    },
+    {
+     "m": "You know fear from a hunch.",
+     "f": "Fear is told apart from a hunch."
+    },
+    {
+     "m": "You are learning to explain it later.",
+     "f": "The explaining later is coming easier."
+    },
+    {
+     "m": "You remember the one who leaves knows what a thing was worth.",
+     "f": "That the one who leaves knows what a thing was worth gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Safety will feel like it is going.",
+     "f": "Safety will start to look like it is leaving."
+    },
+    {
+     "m": "You will be told you have lost it.",
+     "f": "Being told you have lost it is coming."
+    },
+    {
+     "m": "Your father's look will stay with you.",
+     "f": "The look from your father will stay."
+    },
+    {
+     "m": "Not being understood will sting.",
+     "f": "The not being understood will sting."
+    },
+    {
+     "m": "The money will get thin.",
+     "f": "Thin money is coming."
+    },
+    {
+     "m": "A bad day will bring regret.",
+     "f": "Regret will arrive on a bad day."
+    },
+    {
+     "m": "Explaining it to anyone will come hard.",
+     "f": "The explaining will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Leave one thing you are not convinced by.",
+     "f": "One thing you are not convinced by gets left."
+    },
+    {
+     "m": "Say that you cannot explain it.",
+     "f": "The words that it cannot be explained get said."
+    },
+    {
+     "m": "Take the look from someone who does not follow.",
+     "f": "The look gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you left a steady position, and then came months with nothing to show.",
+     "f": "At work a steady position got left, and then came months with nothing to show."
+    },
+    "love": {
+     "m": "You left a job before asking the person beside you, and it upset them. Then the arguing gave way to talk.",
+     "f": "A job got left before the person beside you was asked, and it upset them. Then came the talking that followed the arguing."
+    },
+    "pressure": {
+     "m": "When the squeeze lands, the decision shows up fast. The explaining lags.",
+     "f": "The squeeze makes the decision show up fast. The explaining lags behind the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Left",
+      "f": "When You Left"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Was Said",
+      "f": "What Was Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Understood Later",
+      "f": "What He Understood Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Leaving",
+      "f": "The Leaving"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You left the steady job, and the reason stayed unexplained.",
+    "f": "The steady job got left, and the reason stayed unexplained."
+   },
+   "step": {
+    "m": "Leave one thing you are not convinced by today.",
+    "f": "One thing you are not convinced by gets left today."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "The One Who Ends It First",
+   "f": "The One Who Ends It First"
+  },
+  "bridge": {
+   "m": "You and your partner had years behind you. The decision took one day. The papers were drawn. And he heard it from the accountant. He came and asked what you had done. You told him the decision had to be made, and that the explaining came too late.",
+   "f": "Years sat behind the partnership. One day was enough for the decision. The papers got drawn. And the accountant is where the story reached him. What you had done - that was his question, on your doorstep. The decision had to be made, you told him, and the explaining came too late."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in an empty office after closing the partnership.",
+    "f": "A woman sitting in an empty office after closing the partnership."
+   },
+   "traits": [
+    {
+     "m": "You end what is finished.",
+     "f": "What is finished gets ended."
+    },
+    {
+     "m": "You take the decision alone.",
+     "f": "The decision gets taken alone."
+    },
+    {
+     "m": "You know a late explanation helps nobody.",
+     "f": "That a late explanation helps nobody is known to you."
+    },
+    {
+     "m": "You can take your partner's look.",
+     "f": "Your partner's look can be taken."
+    },
+    {
+     "m": "You would rather a clean end.",
+     "f": "A clean end is worth more to you."
+    },
+    {
+     "m": "You can carry what people say.",
+     "f": "What people say can be carried."
+    },
+    {
+     "m": "You know how to count the cost.",
+     "f": "The counting of the cost is something you know."
+    },
+    {
+     "m": "You can sit under the anger.",
+     "f": "The anger can be sat under."
+    },
+    {
+     "m": "You can accept someone feeling cheated.",
+     "f": "Someone feeling cheated can be accepted."
+    },
+    {
+     "m": "You are learning to speak before the papers.",
+     "f": "Speaking before the papers is coming easier."
+    },
+    {
+     "m": "You remember a clean end protects both of you.",
+     "f": "That a clean end protects both of you gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Going behind his back will be the part that stays.",
+     "f": "The back turned to him will be the part that stays."
+    },
+    {
+     "m": "Your partner will shout.",
+     "f": "A shout from your partner is coming."
+    },
+    {
+     "m": "The accountant's look will stay with you.",
+     "f": "The look from the accountant will stay."
+    },
+    {
+     "m": "Being told you planned it alone will sting.",
+     "f": "The telling that you planned it alone will sting."
+    },
+    {
+     "m": "You will find people doubting you.",
+     "f": "People doubting you will turn up."
+    },
+    {
+     "m": "The order is what you will regret.",
+     "f": "The order will be the regret."
+    },
+    {
+     "m": "Taking a decision alone again will come hard.",
+     "f": "A second decision alone will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the decision before the papers.",
+     "f": "The decision gets said before the papers."
+    },
+    {
+     "m": "Explain it once.",
+     "f": "The explaining happens once."
+    },
+    {
+     "m": "Take the anger of the one who got hurt.",
+     "f": "The anger gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you closed a partnership on your own, and afterwards the work got quieter and the talk got louder.",
+     "f": "At work a partnership got closed on your own, and afterwards the work got quieter and the talk louder."
+    },
+    "love": {
+     "m": "You ended something between you and the person beside you without asking, and it upset them. Then the two of you sat down to it.",
+     "f": "Something between you and the person beside you got ended without asking, and it upset them. Then came the sitting down to it."
+    },
+    "pressure": {
+     "m": "In the tight moment the ending gets taken alone. The one who got hurt learns it later.",
+     "f": "In the tight moment the ending gets taken before the words. The one who got hurt learns it from outside."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Closed It",
+      "f": "When You Closed It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Was Left Between You",
+      "f": "What Was Left Between You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Closing",
+      "f": "The Closing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The partnership closed before the words, and he heard it from the papers.",
+    "f": "The partnership got closed before the words, and the papers told him."
+   },
+   "step": {
+    "m": "Say one ending before you write it today.",
+    "f": "One ending gets said before it is written today."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "The One Who Gives the Short Number",
+   "f": "The One Who Gives the Short Number"
+  },
+  "bridge": {
+   "m": "You went abroad for work. You told your son three months. And you knew it could be a year. You came back after a year. He had been waiting for three months.",
+   "f": "Work took you abroad. Three months is what your son was told. And the knowing was there, that a year was possible. The return came after a year. Three months is what he had been waiting for."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an airport with his phone in his hand.",
+    "f": "A woman standing in an airport with her phone in her hand."
+   },
+   "traits": [
+    {
+     "m": "You give a shorter number than the truth.",
+     "f": "A number shorter than the truth gets given."
+    },
+    {
+     "m": "You know hope gets counted.",
+     "f": "That hope gets counted is known to you."
+    },
+    {
+     "m": "You can take the anger of the one who waited.",
+     "f": "The anger of the one who waited can be taken."
+    },
+    {
+     "m": "You would rather go.",
+     "f": "Going is worth more to you."
+    },
+    {
+     "m": "You can carry the cost of absence.",
+     "f": "The cost of absence can be carried."
+    },
+    {
+     "m": "You know how to explain it later.",
+     "f": "The explaining later is something you know."
+    },
+    {
+     "m": "You can accept trust getting worn.",
+     "f": "Trust getting worn can be accepted."
+    },
+    {
+     "m": "You can take the blame without answering it.",
+     "f": "The blame gets taken without an answer."
+    },
+    {
+     "m": "You can accept not being forgiven.",
+     "f": "Not being forgiven can be accepted."
+    },
+    {
+     "m": "You are learning to give the real number.",
+     "f": "Giving the real number is coming easier."
+    },
+    {
+     "m": "You remember the one who waits pays more than the one who goes.",
+     "f": "That the one who waits pays more than the one who goes gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A promise you could not keep will be waiting.",
+     "f": "A promise you could not keep will come looking for you."
+    },
+    {
+     "m": "You will find your son counting the days.",
+     "f": "Your son counting the days will happen."
+    },
+    {
+     "m": "The look from the one who waited will stay.",
+     "f": "The waiting look will stay with you."
+    },
+    {
+     "m": "Being called a liar will sting.",
+     "f": "The word liar will sting."
+    },
+    {
+     "m": "The trust will get worn.",
+     "f": "The trust will wear."
+    },
+    {
+     "m": "The number you gave will be the regret.",
+     "f": "That number will be what you regret."
+    },
+    {
+     "m": "Going again will come hard.",
+     "f": "A second going will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give the real number.",
+     "f": "The real number gets given."
+    },
+    {
+     "m": "Call every week.",
+     "f": "The call goes out every week."
+    },
+    {
+     "m": "Take the anger of the one who waited.",
+     "f": "The anger gets heard out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you went for a year instead of three months, and the work carried on.",
+     "f": "At work a year got taken instead of three months, and the work carried on."
+    },
+    "love": {
+     "m": "You gave the person beside you a number that was not true, and it upset them. Then the two of you sat with it.",
+     "f": "The person beside you got a number that was not true, and it upset them. Then came the sitting with it."
+    },
+    "pressure": {
+     "m": "In the tight moment the number comes out fast. Name the days that went before you count them.",
+     "f": "In the tight moment the number comes out quick. Name the lost days before you count."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went",
+      "f": "When You Went"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Waited",
+      "f": "Who Waited"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Came Back",
+      "f": "What Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Absence",
+      "f": "The Absence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said three months, and came back after a year.",
+    "f": "Three months is what you said, and a year is when the return came."
+   },
+   "step": {
+    "m": "Give the real number today instead of the comfortable one.",
+    "f": "The real number gets given today instead of the comfortable one."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "The One Who Leaves What He Built",
+   "f": "The One Who Leaves What She Built"
+  },
+  "bridge": {
+   "m": "You gathered a small group and built it for years. Then you left it. The people in it were hurt. They told you that you build them and then leave. You told them the time had come to go, and that the thing would carry on without you.",
+   "f": "A small group got gathered and built over years. Then it got left. Hurt is what the people in it felt. Their words were that you build them and then leave. The time had come to go, you told them, and the thing would carry on without you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an empty room he built himself.",
+    "f": "A woman standing in an empty room she built herself."
+   },
+   "traits": [
+    {
+     "m": "You leave a thing once it stands.",
+     "f": "A thing gets left once it stands."
+    },
+    {
+     "m": "You know the builder does not have to stay.",
+     "f": "That the builder does not have to stay is known to you."
+    },
+    {
+     "m": "You can take the hurt of the ones you raised.",
+     "f": "The hurt of the ones you raised can be taken."
+    },
+    {
+     "m": "You would rather it carried on without you.",
+     "f": "It carrying on without you is worth more to you."
+    },
+    {
+     "m": "You can carry being called a traitor.",
+     "f": "Being called a traitor can be carried."
+    },
+    {
+     "m": "You know how to hand over the key.",
+     "f": "Handing over the key is something you know."
+    },
+    {
+     "m": "You can sit under the accusation.",
+     "f": "The accusation can be sat under."
+    },
+    {
+     "m": "You can be doubted.",
+     "f": "Being doubted can be taken."
+    },
+    {
+     "m": "You can stay away and be at peace.",
+     "f": "Staying away and being at peace is something you know."
+    },
+    {
+     "m": "You are learning to leave earlier.",
+     "f": "Leaving earlier is coming easier."
+    },
+    {
+     "m": "You remember the thing that stands on you is not a thing.",
+     "f": "That the thing that stands on you is not a thing gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The people you built will be the ones you left.",
+     "f": "The people you built will be the ones left standing."
+    },
+    {
+     "m": "You will be told you got bored.",
+     "f": "Being told you got bored is coming."
+    },
+    {
+     "m": "You will carry the sense of betrayal.",
+     "f": "The sense of betrayal will get carried."
+    },
+    {
+     "m": "Having your reasons doubted will sting.",
+     "f": "The doubting of your reasons will sting."
+    },
+    {
+     "m": "The group will change after you.",
+     "f": "The group will change behind you."
+    },
+    {
+     "m": "A day will come with regret in it.",
+     "f": "Regret will arrive on some day."
+    },
+    {
+     "m": "Building anything again will come hard.",
+     "f": "A second building will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hand the key to someone else.",
+     "f": "The key gets handed to somebody else."
+    },
+    {
+     "m": "Say that the time has come to go.",
+     "f": "The words about the time get said."
+    },
+    {
+     "m": "Let it carry on without you.",
+     "f": "It gets let carry on without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you left a team you had built, and the team carried on without you.",
+     "f": "At work a team you had built got left, and it carried on without you."
+    },
+    "love": {
+     "m": "You left something in the house you were responsible for, and the person beside you was upset. Then the two of you sat down over it.",
+     "f": "Something in the house you were responsible for got left, and the person beside you was upset. Then came the sitting down over it."
+    },
+    "pressure": {
+     "m": "When it tightens the decision gets taken faster. The accusation comes later.",
+     "f": "When it tightens the decision gets taken with no discussion. The accusation comes later anyway."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Left It",
+      "f": "When You Left It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What They Said",
+      "f": "What They Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Carried On",
+      "f": "What Carried On"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Handing Over",
+      "f": "The Handing Over"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You handed over the key, and the group carried on without you.",
+    "f": "The key got handed over, and the group carried on without you."
+   },
+   "step": {
+    "m": "Hand one thing to someone else today.",
+    "f": "One thing gets handed to someone else today."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "The One Whose Brother Says He Left",
+   "f": "The One Whose Brother Says She Left"
+  },
+  "bridge": {
+   "m": "Your younger brother told you that you left them. You said nothing. He told you that you went and left the house. You did not defend yourself. You sat with him. Then he told you he is still angry.",
+   "f": "The words came from your younger brother, that you left them. Quiet came from you. That you went and left the house was the next thing said. No defence came. The sitting with him happened. Then he told you the anger is still there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table with his younger brother.",
+    "f": "A woman at a table with her younger brother."
+   },
+   "traits": [
+    {
+     "m": "You hear the accusation without defending.",
+     "f": "The accusation gets heard without a defence."
+    },
+    {
+     "m": "You know there is truth in it.",
+     "f": "That there is truth in it is known to you."
+    },
+    {
+     "m": "You can be resented for years.",
+     "f": "Being resented for years can be taken."
+    },
+    {
+     "m": "You would rather still be there after it.",
+     "f": "Still being there afterwards is worth more to you."
+    },
+    {
+     "m": "You know what is fair from what is unfair.",
+     "f": "What is fair is told apart from what is not."
+    },
+    {
+     "m": "You can carry the guilt.",
+     "f": "The guilt can be carried."
+    },
+    {
+     "m": "You can sit through the blame coming again.",
+     "f": "The blame coming again can be sat through."
+    },
+    {
+     "m": "You can accept an apology not being enough.",
+     "f": "An apology not being enough can be accepted."
+    },
+    {
+     "m": "You can be close while far away.",
+     "f": "Being close while far away is something you know."
+    },
+    {
+     "m": "You are learning to listen longer.",
+     "f": "Listening longer is coming easier."
+    },
+    {
+     "m": "You remember the one who left carries something with him.",
+     "f": "That the one who left carries something gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The leaving will read plainly as leaving.",
+     "f": "The leaving will read as having left them."
+    },
+    {
+     "m": "Your brother will say it again.",
+     "f": "The saying of it again is coming."
+    },
+    {
+     "m": "You will carry a guilt that does not lift.",
+     "f": "A guilt that does not lift will get carried."
+    },
+    {
+     "m": "Being told you forgot them will sting.",
+     "f": "The telling that you forgot them will sting."
+    },
+    {
+     "m": "The relationship will have changed.",
+     "f": "The relationship will be a different thing."
+    },
+    {
+     "m": "The going will be the regret.",
+     "f": "Going will be the regret."
+    },
+    {
+     "m": "Staying far will come hard.",
+     "f": "The staying far will not come easily."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hear the whole accusation.",
+     "f": "The whole accusation gets heard."
+    },
+    {
+     "m": "Do not defend.",
+     "f": "The defence does not come."
+    },
+    {
+     "m": "Sit with him after it.",
+     "f": "The sitting with him comes after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work one of your old team told you that you left them, and afterwards you sat with him.",
+     "f": "At work one of your old team said you had left them, and afterwards the sitting with him happened."
+    },
+    "love": {
+     "m": "Your partner's brother told you that you took them away, and it upset him. Then the two of you stayed up with it.",
+     "f": "Your partner's brother said you had taken them away, and it upset him. Then came the staying up with it."
+    },
+    "pressure": {
+     "m": "Under pressure you defend yourself. Then the hearing of what you missed.",
+     "f": "Under pressure the defence comes first. Then the hearing of what got missed."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When He Said It",
+      "f": "When He Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Heard",
+      "f": "What You Heard"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed",
+      "f": "What Stayed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Accusation",
+      "f": "The Accusation"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He said you left them, and you did not defend yourself.",
+    "f": "The words were that you left them, and no defence came."
+   },
+   "step": {
+    "m": "Hear one accusation today without defending.",
+    "f": "One accusation gets heard today, no defence."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "The One Who Moves Without Asking",
+   "f": "The One Who Moves Without Asking"
+  },
+  "bridge": {
+   "m": "You decided to move across town. The rooms started filling with boxes. The day of the move is when your mother heard. Then came the words, that it happened without telling her. You said the decision was taken, and that explaining it would not change it.",
+   "f": "A move across town got decided. The rooms began filling with boxes. Hearing about it came on the day itself, from your mother. Her words were that it happened without a word to her. The decision was taken, you told her, and no explaining would change it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing among boxes in a new flat.",
+    "f": "A woman standing among boxes in a new flat."
+   },
+   "traits": [
+    {
+     "m": "You move without asking.",
+     "f": "The moving happens without the asking."
+    },
+    {
+     "m": "You decide quickly.",
+     "f": "The deciding happens quickly."
+    },
+    {
+     "m": "You know what will not change needs no explaining.",
+     "f": "That what will not change needs no explaining is known to you."
+    },
+    {
+     "m": "You can take your mother's upset.",
+     "f": "Your mother's upset can be taken."
+    },
+    {
+     "m": "You would rather the new flat.",
+     "f": "The new flat is worth more to you."
+    },
+    {
+     "m": "You can take the look of the one not asked.",
+     "f": "The look of the one not asked can be taken."
+    },
+    {
+     "m": "You know how to start in a new place.",
+     "f": "Starting in a new place is something you know."
+    },
+    {
+     "m": "The blame lands and you stay in the room.",
+     "f": "The blame lands, and the room is where you stay."
+    },
+    {
+     "m": "You can accept someone feeling cleared away.",
+     "f": "Someone feeling cleared away can be accepted."
+    },
+    {
+     "m": "You are learning to ask before the next time.",
+     "f": "Asking before the next time is coming easier."
+    },
+    {
+     "m": "You remember a move is not a journey, though it looks like one.",
+     "f": "That a move is not a journey, though it looks like one gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Taking someone out of their place will sit on you.",
+     "f": "A person moved out of their place will sit on you."
+    },
+    {
+     "m": "Your mother will go quiet.",
+     "f": "Your mother going quiet is coming."
+    },
+    {
+     "m": "The look of the one not asked will stay.",
+     "f": "The look will stay with you."
+    },
+    {
+     "m": "Being told you rushed will sting.",
+     "f": "The word rushed will sting."
+    },
+    {
+     "m": "The old flat will close behind you.",
+     "f": "The old flat will close."
+    },
+    {
+     "m": "The order will be the thing you wish had been different.",
+     "f": "The order is what you will wish had been different."
+    },
+    {
+     "m": "Moving again will come hard.",
+     "f": "A second move will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask before a move, once.",
+     "f": "The asking comes before the moving, once."
+    },
+    {
+     "m": "Give the reason once.",
+     "f": "The reason gets given once."
+    },
+    {
+     "m": "Take the upset of the one not asked.",
+     "f": "The upset gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you moved your desk without asking anyone, and the team found out the next day.",
+     "f": "At work a desk got moved without asking anyone, and the team found out the next day."
+    },
+    "love": {
+     "m": "You moved the house without consulting the person beside you, and it upset them. Then the two of you went through it together.",
+     "f": "The house got moved without consulting the person beside you, and it upset them. Then came the going through it together."
+    },
+    "pressure": {
+     "m": "At the hard hour the decision gets taken quick. The one who was not asked asks later.",
+     "f": "At the hard hour the decision gets taken with no asking. The one left out asks in the end."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Moved",
+      "f": "When You Moved"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Was Said Back",
+      "f": "What Was Said Back"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Closed Behind You",
+      "f": "What Closed Behind You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Move",
+      "f": "The Move"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You moved, and your mother heard on the day.",
+    "f": "The move happened, and your mother heard on the day."
+   },
+   "step": {
+    "m": "Ask one person before a decision today.",
+    "f": "One person gets asked before a decision today."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "The One Who Did Not Take the Shop",
+   "f": "The One Who Did Not Take the Shop"
+  },
+  "bridge": {
+   "m": "The shop was waiting for you. The man who trained you had been getting it ready. You told him you would not take it. No argument followed. He opens it alone every morning.",
+   "f": "The shop had been waiting for you. The man who trained you was getting it ready in his head. Word came from you that it would not be taken. Nothing turned into a fight. Mornings now open without you in them."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a shop being opened in the morning.",
+    "f": "A woman standing in front of a shop being opened in the morning."
+   },
+   "traits": [
+    {
+     "m": "You can say no before anyone asks.",
+     "f": "A no can come out before anyone asks."
+    },
+    {
+     "m": "You let what you learned work without you.",
+     "f": "What you learned keeps working without you."
+    },
+    {
+     "m": "You take a hurt with no fight in it.",
+     "f": "A hurt with no fight in it gets taken."
+    },
+    {
+     "m": "You know the difference between what you love and what is owed.",
+     "f": "You know what you love, and you know what is owed."
+    },
+    {
+     "m": "Letting him down sits in you still.",
+     "f": "The sense of having let him down gets carried."
+    },
+    {
+     "m": "You can stay a friend without becoming a partner.",
+     "f": "You can stay a friend, and not a partner."
+    },
+    {
+     "m": "You sit with the feeling of being less.",
+     "f": "The feeling of being less is one you sit with."
+    },
+    {
+     "m": "You accept a thing done better without you.",
+     "f": "You accept a thing getting done better without you."
+    },
+    {
+     "m": "You keep asking after it from a distance.",
+     "f": "The asking after it happens from a distance."
+    },
+    {
+     "m": "You learn that a refusal is not a hatred.",
+     "f": "A refusal turns out not to be a hatred."
+    },
+    {
+     "m": "You think the one you left keeps carrying it.",
+     "f": "You think the one you left is still carrying it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Letting him down will settle in slowly.",
+     "f": "The feeling of having let him down will come."
+    },
+    {
+     "m": "He will ask after you in front of people.",
+     "f": "The asking after you will happen in front of people."
+    },
+    {
+     "m": "A weight that is not yours will be put on you.",
+     "f": "A weight that is not yours gets set on your shoulders."
+    },
+    {
+     "m": "You will see the shop doing well without you.",
+     "f": "The shop will be seen doing well without you."
+    },
+    {
+     "m": "You will hear talk about your ingratitude.",
+     "f": "Talk about your ingratitude will reach you."
+    },
+    {
+     "m": "You will regret it the day it opens.",
+     "f": "The day it opens is the day the regret comes."
+    },
+    {
+     "m": "The man who trained you will look older alone.",
+     "f": "The man who trained you will look like he got old alone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say it before he asks.",
+     "f": "Say it first, before the asking."
+    },
+    {
+     "m": "Ask after him later.",
+     "f": "The asking after him comes later."
+    },
+    {
+     "m": "Let it open without you.",
+     "f": "Let the opening happen without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a role was ready for you. You said you would not take it, and someone else did.",
+     "f": "A role sat ready for you at work. Word went out that it would not be taken, and someone else stepped in."
+    },
+    "love": {
+     "m": "The person beside you was building a life he thought you were in. You told him it was not yours. He was hurt, and then he understood.",
+     "f": "A life was being built beside you, one he thought you were inside. Word came that it was not yours. The hurt landed first, and then he understood."
+    },
+    "pressure": {
+     "m": "At the hard hour the no comes fast. Then the asking after what you refused.",
+     "f": "At the hard hour the no arrives fast. Then comes the asking about the refusal."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Said No",
+      "f": "The Day You Said No"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Saw After",
+      "f": "What You Saw After"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed With You",
+      "f": "What Stayed With You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "First Telling",
+      "f": "First Telling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Middle Stretch",
+      "f": "The Middle Stretch"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Years Later",
+      "f": "Years Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The shop opened without you, and nobody called that wrong.",
+    "f": "The shop opened without you, and nobody felt it was wrong."
+   },
+   "step": {
+    "m": "Tell the man who trained you that you will not take it, and tell him before he asks.",
+    "f": "Say to the man who trained you that it will not be taken, and say it before he asks."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "The One Who Stopped Coming",
+   "f": "The One Who Stopped Coming"
+  },
+  "bridge": {
+   "m": "The gathering was every Thursday. You missed one, and nobody asked. You missed a second and a third. Months later the why came, and the answer you had did not hold.",
+   "f": "Thursday after Thursday, the gathering happened. The first absence passed with no question in it. A second and a third kept the road going. Months later the why arrived, and the answer on hand was not enough."
+  },
+  "detail": {
+   "image": {
+    "m": "An empty chair in a full gathering.",
+    "f": "An empty chair among people sitting."
+   },
+   "traits": [
+    {
+     "m": "You can leave a place with no announcement.",
+     "f": "A place can be left with no announcement."
+    },
+    {
+     "m": "You take it when nobody asks.",
+     "f": "Nobody asking is something you take."
+    },
+    {
+     "m": "You see the gathering working without you.",
+     "f": "The gathering is seen working without you."
+    },
+    {
+     "m": "You tell apart what was loved from what was habit.",
+     "f": "What was loved and what was habit are not the same."
+    },
+    {
+     "m": "You go quiet when the question comes late.",
+     "f": "The late question gets met with quiet."
+    },
+    {
+     "m": "You know an absence is not a betrayal.",
+     "f": "An absence is not a betrayal, and you know it."
+    },
+    {
+     "m": "You carry being thought upset.",
+     "f": "Being thought upset is yours to carry."
+    },
+    {
+     "m": "You sit with the feeling of having been forgotten.",
+     "f": "The feeling of having been forgotten is one you sit with."
+    },
+    {
+     "m": "You keep asking after them from a distance.",
+     "f": "The asking after them happens from a distance."
+    },
+    {
+     "m": "Silence turns out to look like absence.",
+     "f": "Silence looks like absence, as it turns out."
+    },
+    {
+     "m": "You think the one who stopped is still remembered.",
+     "f": "You think the stopping is still noticed by someone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Being forgotten fast is what will hit first.",
+     "f": "The feeling of being forgotten fast will come."
+    },
+    {
+     "m": "You will think somebody should have asked.",
+     "f": "Somebody should have asked, you will think."
+    },
+    {
+     "m": "You will find the gathering running with other people.",
+     "f": "The gathering will be found running with other people."
+    },
+    {
+     "m": "You will mind being read as upset.",
+     "f": "Being read as upset will land badly."
+    },
+    {
+     "m": "The question will land late.",
+     "f": "The question will feel late when it arrives."
+    },
+    {
+     "m": "You will keep working on the answer.",
+     "f": "The answer will keep getting worked on."
+    },
+    {
+     "m": "A place lost for nothing will look like a waste.",
+     "f": "The place lost for nothing will look wasted."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say you left for a reason.",
+     "f": "Say the leaving had a reason."
+    },
+    {
+     "m": "Ask after them later.",
+     "f": "The asking after them can wait."
+    },
+    {
+     "m": "Accept that the question came late.",
+     "f": "A late question can be accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stopped going to a weekly meeting, and nobody asked why.",
+     "f": "At work a weekly meeting stopped seeing you, and the why was never asked."
+    },
+    "love": {
+     "m": "The person beside you was waiting on a certain Thursday, and you stopped coming. Then the question came, and you had no answer.",
+     "f": "A certain Thursday was being waited on beside you, and the coming stopped. Then the question arrived, and no answer was ready."
+    },
+    "pressure": {
+     "m": "Under pressure you go missing instead of explaining. Then the counting of absences.",
+     "f": "Under pressure the missing comes before the explaining. Then the counting of the days gone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Absence",
+      "f": "The First Absence"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Months On",
+      "f": "Months On"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When the Question Came",
+      "f": "When the Question Came"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Absence",
+      "f": "The First Absence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "They Carried On",
+      "f": "They Carried On"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year Later",
+      "f": "A Year Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sat it out, the gathering carried on, and the question came late.",
+    "f": "The sitting out happened, the gathering carried on, and the question came late."
+   },
+   "step": {
+    "m": "Tell one person you left for a reason, before they ask.",
+    "f": "Say to one person that the leaving had a reason, before the asking starts."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "The One Who Sold the Car",
+   "f": "The One Who Sold the Car"
+  },
+  "bridge": {
+   "m": "The car was your father's gift. You sold it to pay for the trip. The man who bought it is your neighbour. The street watched it change hands before anyone knew why. Your father heard from outside.",
+   "f": "The car had been a gift from your father. The selling happened to pay for the going. Your neighbour is who took it. The street saw the swap before the reason travelled. Word reached your father from outside the house."
+  },
+  "detail": {
+   "image": {
+    "m": "A car parked in front of a house, a man taking the keys.",
+    "f": "A car parked in front of a house, a hand passing keys."
+   },
+   "traits": [
+    {
+     "m": "You sell what carries your name so you can keep moving.",
+     "f": "What carries your name gets sold so the moving can go on."
+    },
+    {
+     "m": "You do the sum alone.",
+     "f": "The sum gets done alone."
+    },
+    {
+     "m": "You let people see before they understand.",
+     "f": "People see first and understand later."
+    },
+    {
+     "m": "You tell a gift from a rope.",
+     "f": "A gift and a rope are not the same thing."
+    },
+    {
+     "m": "Having sold something dear sits in you.",
+     "f": "The sense of having sold something dear gets carried."
+    },
+    {
+     "m": "You can explain after it is done.",
+     "f": "The explaining can happen after it is done."
+    },
+    {
+     "m": "You take the neighbours' look.",
+     "f": "The neighbours' look is one you take."
+    },
+    {
+     "m": "You sit with your father's question.",
+     "f": "Your father's question is one you sit with."
+    },
+    {
+     "m": "You keep walking after the sale.",
+     "f": "The walking goes on after the sale."
+    },
+    {
+     "m": "You learn that a thing is not its owner.",
+     "f": "A thing turns out not to be its owner."
+    },
+    {
+     "m": "You think what you sold stayed on the street.",
+     "f": "You think the sold thing is still out on the street."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Selling what was not yours will land hard.",
+     "f": "The feeling of having sold what was not yours will come."
+    },
+    {
+     "m": "You will find the street knows before your family.",
+     "f": "The street will be found ahead of your family on the news."
+    },
+    {
+     "m": "You will be ashamed to ask your father's opinion.",
+     "f": "Asking your father's opinion will feel too much."
+    },
+    {
+     "m": "You will see the car on the street every day.",
+     "f": "The car will be seen on the street every day."
+    },
+    {
+     "m": "The taking from the house will land on you.",
+     "f": "It will feel like a taking from the house."
+    },
+    {
+     "m": "You will hear talk about your hurry.",
+     "f": "Talk about the hurry will reach you."
+    },
+    {
+     "m": "The money will look like it went fast.",
+     "f": "The money will feel like it went fast."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Do the sum before you sell.",
+     "f": "The sum comes before the selling."
+    },
+    {
+     "m": "Tell your father before the neighbours.",
+     "f": "Your father hears it before the neighbours do."
+    },
+    {
+     "m": "Do not defend the sale.",
+     "f": "No defence of the reason is owed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you sold something you liked to change fields, and someone noticed before you said it.",
+     "f": "At work something you liked got sold to change fields, and it was noticed before you said it."
+    },
+    "love": {
+     "m": "The person beside you thought the thing you sold was shared, and asked after the sale.",
+     "f": "The thing you sold was thought to be shared beside you, and the asking came after the sale."
+    },
+    "pressure": {
+     "m": "The squeeze brings the sale fast. The cost: a sum you do alone.",
+     "f": "The squeeze brings the selling fast. The cost: a sum you do alone at night."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Sale",
+      "f": "The Day of the Sale"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When They Knew",
+      "f": "When They Knew"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Going",
+      "f": "After the Going"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before",
+      "f": "Before"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sold the car, and the street knew before your father.",
+    "f": "The car got sold, and the street knew before your father."
+   },
+   "step": {
+    "m": "Tell your father before the neighbours know.",
+    "f": "Your father hears it before the neighbours know."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "The One Who Did Not Go Back",
+   "f": "The One Who Did Not Go Back"
+  },
+  "bridge": {
+   "m": "Your uncle got sick while you were in another country. You sent the money. The flight was yours to take. You did not take it. The decision turned out right. The sitting that followed was heavy.",
+   "f": "Your uncle got sick and you were far off. The money went before you did. A plane was available. The going back never happened. The right call is what it was. What came after was not light."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone on a table in a distant room.",
+    "f": "A phone left on a table, and the room far away."
+   },
+   "traits": [
+    {
+     "m": "You can decide from far away.",
+     "f": "A decision can be made from far away."
+    },
+    {
+     "m": "You tell presence from money.",
+     "f": "Presence and money are not the same thing."
+    },
+    {
+     "m": "You carry a right decision that is heavy.",
+     "f": "A right decision that is heavy gets carried."
+    },
+    {
+     "m": "You can keep working while pulled at.",
+     "f": "The work goes on while the pulling happens."
+    },
+    {
+     "m": "You accept someone needing you while you stay put.",
+     "f": "Someone needing you, with you not coming, gets accepted."
+    },
+    {
+     "m": "You ask every day and hear the same words.",
+     "f": "Every day the asking happens, and the same words come back."
+    },
+    {
+     "m": "You take the look from the ones who went back.",
+     "f": "The look from the ones who went back is yours to take."
+    },
+    {
+     "m": "You sit with the sense of not having done enough.",
+     "f": "The sense of not having done enough is one you sit with."
+    },
+    {
+     "m": "You stay honest on the phone.",
+     "f": "Honesty on the phone is what stays."
+    },
+    {
+     "m": "A right decision turns out to hurt.",
+     "f": "A right decision hurts, it turns out."
+    },
+    {
+     "m": "You think the one far off stays remembered.",
+     "f": "You think distance keeps you in someone's mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The trip back will be the thing you owe.",
+     "f": "The feeling of owing the trip will come."
+    },
+    {
+     "m": "You will hear your uncle's voice and not be beside him.",
+     "f": "Your uncle's voice will come down a phone with you nowhere near."
+    },
+    {
+     "m": "You will carry the guilt of the right call.",
+     "f": "The guilt of the right call will be yours to carry."
+    },
+    {
+     "m": "You will see the others went and you did not.",
+     "f": "The others went back, and the not going will show."
+    },
+    {
+     "m": "You will fear you went hard.",
+     "f": "Going hard is what you will fear in yourself."
+    },
+    {
+     "m": "Money will prove to be no substitute.",
+     "f": "Money will feel like no substitute at all."
+    },
+    {
+     "m": "You will replay the last call.",
+     "f": "The last call will get replayed."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Decide while you can see all of it.",
+     "f": "The deciding belongs to when all of it is visible."
+    },
+    {
+     "m": "Ask every day.",
+     "f": "The asking happens daily."
+    },
+    {
+     "m": "Do not lie on the phone.",
+     "f": "No lying on the phone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone on your team got sick while you were in another country, and you stayed with the job.",
+     "f": "At work a sick teammate was in another country from you, and the job is what got stayed with."
+    },
+    "love": {
+     "m": "Someone close needed you at a hard time, and you were away in body.",
+     "f": "A hard time arrived beside you needing you, and the body was somewhere else."
+    },
+    "pressure": {
+     "m": "Under pressure the job gets chosen. Then the voice you sit with.",
+     "f": "Under pressure the job takes the choosing. Then the voice that stays in the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Days at a Distance",
+      "f": "Days at a Distance"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Call",
+      "f": "The First Call"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midweek",
+      "f": "Midweek"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months On",
+      "f": "Months On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You did not go back, the decision was right, and the room was heavy.",
+    "f": "The trip back never happened, the decision held, and the room did not get lighter."
+   },
+   "step": {
+    "m": "Decide while you can see all of it, not while you are afraid.",
+    "f": "Do the deciding with all of it visible, not with fear in the chair."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The One Who Told Him to Go",
+   "f": "The One Who Told Him to Go"
+  },
+  "bridge": {
+   "m": "Somebody was waiting on a sign from you. You are the one who said go. He went. You stayed. The place you stayed in became his.",
+   "f": "A sign from you was being waited on. The word came out that the waiting was real, and the go was yours to say. The going happened. The place you sat in turned into his."
+  },
+  "detail": {
+   "image": {
+    "m": "An open door and a bag on the floor.",
+    "f": "An open door, a bag standing beside it."
+   },
+   "traits": [
+    {
+     "m": "You see who needs to leave before they do.",
+     "f": "Who needs to leave is visible to you before it is to them."
+    },
+    {
+     "m": "You say the word that opens the road.",
+     "f": "The word that opens the road is one you say."
+    },
+    {
+     "m": "You sit in the place he left.",
+     "f": "The place he left is where you sit."
+    },
+    {
+     "m": "You tell pushing from encouraging.",
+     "f": "Pushing and encouraging are not the same."
+    },
+    {
+     "m": "You carry the sense of having sent him.",
+     "f": "The sense of having sent him gets carried."
+    },
+    {
+     "m": "You accept him doing well far off.",
+     "f": "Him doing well far off gets accepted."
+    },
+    {
+     "m": "You sit with his questions about home.",
+     "f": "His questions about home are ones you sit with."
+    },
+    {
+     "m": "You can be glad with no arithmetic.",
+     "f": "Gladness can come with no arithmetic in it."
+    },
+    {
+     "m": "You learn that a word carries weight.",
+     "f": "A word turns out to carry weight."
+    },
+    {
+     "m": "You keep reading about him from a distance.",
+     "f": "The reading about him happens from a distance."
+    },
+    {
+     "m": "You think the one who went carries you along.",
+     "f": "You think the going carries you with him."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Owing the trip back will settle in.",
+     "f": "Owing that trip will sit on you."
+    },
+    {
+     "m": "You will find his place became your job.",
+     "f": "His place will be found sitting on your shoulders."
+    },
+    {
+     "m": "You will hear that you pushed someone away.",
+     "f": "Talk of a pushing away will reach you."
+    },
+    {
+     "m": "You will watch him rise while you stay put.",
+     "f": "His rising will be watched from where you still are."
+    },
+    {
+     "m": "You will fear he does not come back.",
+     "f": "The fear that he stays away will come."
+    },
+    {
+     "m": "The word will be heavier after.",
+     "f": "The word will feel heavy afterwards."
+    },
+    {
+     "m": "You will ask yourself if silence was owed.",
+     "f": "The question of whether silence was owed will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the word understanding it.",
+     "f": "The word gets said with the weight understood."
+    },
+    {
+     "m": "Do not carry his place.",
+     "f": "His place is not yours to carry."
+    },
+    {
+     "m": "Be glad with no arithmetic.",
+     "f": "Gladness comes with no arithmetic."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a scared teammate was facing the door. The push was yours, and he went.",
+     "f": "At work a scared teammate was facing the door, and the pushing came from you, and the leaving happened."
+    },
+    "love": {
+     "m": "Something far off was waiting to be finished beside you. The go came from you, and he took it.",
+     "f": "Something far off was waiting to be finished beside you, and the go came from you, and he took it."
+    },
+    "pressure": {
+     "m": "The squeeze brings the word out fast. Say it once and leave it.",
+     "f": "The squeeze brings the word out quick. Say it once, then leave it alone."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Word",
+      "f": "The Day of the Word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Him, Far Off",
+      "f": "Him, Far Off"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "You, In His Place",
+      "f": "You, In His Place"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before He Went",
+      "f": "Before He Went"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "After He Went",
+      "f": "After He Went"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told him to go, he went, and you sat in his place.",
+    "f": "The go was said, the going happened, and the sitting was in his place."
+   },
+   "step": {
+    "m": "Say the word knowing it carries weight.",
+    "f": "The word gets said with its weight understood."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "The One Who Helped and Did Not Ask",
+   "f": "The One Who Helped and Did Not Ask"
+  },
+  "bridge": {
+   "m": "Your friend found out on the last night. He did not ask. He helped you pack. Then he went quiet. That quiet was heavier than any argument.",
+   "f": "On the last night your friend knew. The question never came out of him. The packing happened under his hands. The quiet ran to the bottom of the bag. That calm weighed more than a fight would have."
+  },
+  "detail": {
+   "image": {
+    "m": "An open bag and clothes being folded.",
+    "f": "An open bag, clothes going in side by side."
+   },
+   "traits": [
+    {
+     "m": "You tell the truth at the last minute.",
+     "f": "The truth comes out at the last minute."
+    },
+    {
+     "m": "You take help without a conversation.",
+     "f": "Help gets taken with no conversation in it."
+    },
+    {
+     "m": "You carry the quiet of someone who loves you.",
+     "f": "The quiet of someone who loves you is yours to carry."
+    },
+    {
+     "m": "You tell acceptance from agreement.",
+     "f": "Acceptance and agreement are not the same thing."
+    },
+    {
+     "m": "You can be silent while needing to explain.",
+     "f": "Silence is possible while the explaining is still owed."
+    },
+    {
+     "m": "You let someone help while ashamed.",
+     "f": "Being helped while ashamed gets taken."
+    },
+    {
+     "m": "You sit through a goodbye with no words.",
+     "f": "A goodbye with no words in it gets sat through."
+    },
+    {
+     "m": "You accept no question because the question hurts.",
+     "f": "No question asked, because asking hurts, gets accepted."
+    },
+    {
+     "m": "You stay a friend after leaving.",
+     "f": "A friend stays a friend after the leaving."
+    },
+    {
+     "m": "You learn that quiet is not consent.",
+     "f": "Quiet turns out not to be consent."
+    },
+    {
+     "m": "You think the one who helped stayed in the bag.",
+     "f": "You think the helping stayed packed in the bag."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The hurt in him will show as you go.",
+     "f": "The hurt in him will be felt as you go."
+    },
+    {
+     "m": "You will find the quiet asks more than words.",
+     "f": "The quiet will be found asking more than any words."
+    },
+    {
+     "m": "You will be ashamed to leave him after the help.",
+     "f": "Leaving him after the help will feel too much."
+    },
+    {
+     "m": "A thing taken from him will land on you.",
+     "f": "It will feel like a taking, and it came from you."
+    },
+    {
+     "m": "You will remember the bag closing.",
+     "f": "The closing of the bag will get remembered."
+    },
+    {
+     "m": "You will hear one word from him months later.",
+     "f": "One word from him will arrive months later."
+    },
+    {
+     "m": "The goodbye will feel handed off.",
+     "f": "The goodbye will feel like it happened by proxy."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell the truth before the packing.",
+     "f": "The truth comes before the packing."
+    },
+    {
+     "m": "Thank him for the quiet.",
+     "f": "The quiet is worth thanking him for."
+    },
+    {
+     "m": "Do not fill the quiet with words.",
+     "f": "No filling the quiet with words of your own."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone helped you leave the job, asked nothing, and stayed quiet to the end.",
+     "f": "At work help arrived for leaving the job, no question came with it, and the quiet held to the end."
+    },
+    "love": {
+     "m": "The person beside you packed with you for the trip, asked nothing, and said nothing.",
+     "f": "The packing for the trip happened beside you, with no question in it and no words after."
+    },
+    "pressure": {
+     "m": "In the tight moment the truth comes out late. The quiet afterwards is long.",
+     "f": "In the tight moment the truth arrives late. The quiet afterwards is longer."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Last Night",
+      "f": "The Last Night"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While He Helped",
+      "f": "While He Helped"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Going",
+      "f": "After the Going"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Night",
+      "f": "The Night"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Bag",
+      "f": "The Bag"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He helped you pack, asked nothing, and the quiet was heavier than words.",
+    "f": "The packing got help, no question came, and the quiet weighed more than words."
+   },
+   "step": {
+    "m": "Tell the truth before the bag, and thank him for the quiet.",
+    "f": "The truth comes before the bag, and the quiet gets thanked for."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "The One Who Missed the Wedding",
+   "f": "The One Who Missed the Wedding"
+  },
+  "bridge": {
+   "m": "Your sister's wedding fell in the same week as the trip. You chose the trip. The wedding went on without you. The photos reached you in another place.",
+   "f": "The same week held the trip and the wedding. The ticket was in your hand. The going took the room. The wedding carried on without you in it. Photos arrived where you were."
+  },
+  "detail": {
+   "image": {
+    "m": "A wedding photo open on a phone.",
+    "f": "A wedding photo on a phone screen in a distant room."
+   },
+   "traits": [
+    {
+     "m": "You choose the road over the occasion.",
+     "f": "The road gets chosen over the occasion."
+    },
+    {
+     "m": "You accept a celebration without you in it.",
+     "f": "A celebration without you in it gets accepted."
+    },
+    {
+     "m": "You carry your absence in the pictures.",
+     "f": "Your absence in the pictures is yours to carry."
+    },
+    {
+     "m": "You tell being present from being there.",
+     "f": "Being present and being there are not the same."
+    },
+    {
+     "m": "You can bless it from far away.",
+     "f": "A blessing can be sent from far away."
+    },
+    {
+     "m": "You take the look from the ones who came.",
+     "f": "The look from the ones who came is yours to take."
+    },
+    {
+     "m": "You sit with your mother's question on the phone.",
+     "f": "Your mother's question on the phone is one you sit with."
+    },
+    {
+     "m": "You accept that the day did not need you.",
+     "f": "The day not needing you gets accepted."
+    },
+    {
+     "m": "You stay present in words.",
+     "f": "Presence is kept in words."
+    },
+    {
+     "m": "A choice shows in the pictures, as it turns out.",
+     "f": "A choice turns out to show in the pictures."
+    },
+    {
+     "m": "You think the absent one stays mentioned.",
+     "f": "You think the absent one stays in the telling."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Betraying the day will come back at night.",
+     "f": "The feeling of having betrayed the day will come."
+    },
+    {
+     "m": "You will look for yourself and not be there.",
+     "f": "Yourself will be looked for in the picture, and not found."
+    },
+    {
+     "m": "You will hear talk about your priorities.",
+     "f": "Talk about your priorities will reach you."
+    },
+    {
+     "m": "You will mind being blessed from a distance.",
+     "f": "Being blessed from a distance will land badly."
+    },
+    {
+     "m": "The call will be more than yours alone.",
+     "f": "The call will feel like more than yours to make."
+    },
+    {
+     "m": "You will regret one particular photo.",
+     "f": "One photo in particular will be regretted."
+    },
+    {
+     "m": "The year will look like it went by without you.",
+     "f": "The year will feel like it went by without you in it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Decide knowing the price.",
+     "f": "The deciding happens with the price known."
+    },
+    {
+     "m": "Bless it before the day.",
+     "f": "The blessing goes out before the day."
+    },
+    {
+     "m": "Do not over-apologise.",
+     "f": "No long apologising is owed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you travelled in a week that held something important, and the trip is what you chose.",
+     "f": "At work a week held something important, and the travelling is what got chosen."
+    },
+    "love": {
+     "m": "In the week you flew, a big day was happening beside you, and you went.",
+     "f": "A big day sat beside you in the week of the flight, and the going happened anyway."
+    },
+    "pressure": {
+     "m": "In the tight moment the road gets taken fast. The days you missed get counted alone.",
+     "f": "In the tight moment the road takes the choosing. The missed days stay in the count."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Week of the Wedding",
+      "f": "The Week of the Wedding"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "And It Went On",
+      "f": "And It Went On"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before the Trip",
+      "f": "Before the Trip"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day Itself",
+      "f": "The Day Itself"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The wedding went on without you, the photos arrived, and nobody blamed you.",
+    "f": "The day carried on without you, the photos came, and no blame came with them."
+   },
+   "step": {
+    "m": "Decide knowing the price, and bless it before the day.",
+    "f": "The deciding happens with the price known, and the blessing goes out early."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "The One Who Dreamed in Another Language",
+   "f": "The One Who Dreamed in Another Language"
+  },
+  "bridge": {
+   "m": "The first month you translated every word. By the third month you dreamed in the language of the place. When you called home, the words came heavy.",
+   "f": "Every word got translated in the first month. The third month brought the new language into sleep. Calling home was where the words stopped coming easily."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a street with a phone at his ear.",
+    "f": "A woman standing in a street, phone at her ear."
+   },
+   "traits": [
+    {
+     "m": "You learn fast without noticing.",
+     "f": "The learning happens fast and goes unnoticed."
+    },
+    {
+     "m": "You let your tongue change.",
+     "f": "A tongue is allowed to change."
+    },
+    {
+     "m": "You carry being a stranger in your own house.",
+     "f": "Being a stranger in your own house gets carried."
+    },
+    {
+     "m": "You tell the sound from the meaning.",
+     "f": "The sound and the meaning are not the same."
+    },
+    {
+     "m": "You can explain a thing in a tongue not yours.",
+     "f": "A thing can be explained in a tongue that is not yours."
+    },
+    {
+     "m": "You sit through the quiet on a call.",
+     "f": "The quiet on a call gets sat through."
+    },
+    {
+     "m": "You take being told you changed.",
+     "f": "Being told you changed is yours to take."
+    },
+    {
+     "m": "You accept that a dream is not yours to command.",
+     "f": "A dream not being yours to command gets accepted."
+    },
+    {
+     "m": "You keep writing old words to remember.",
+     "f": "Old words keep getting written down."
+    },
+    {
+     "m": "You learn that a language carries people.",
+     "f": "A language turns out to carry people."
+    },
+    {
+     "m": "You think what you learned stayed with you.",
+     "f": "You think the learning stayed put in you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Becoming a stranger will happen quietly.",
+     "f": "The feeling of having become a stranger will come."
+    },
+    {
+     "m": "You will find your family's words heavy.",
+     "f": "Your family's words will be found heavy."
+    },
+    {
+     "m": "You will lose a word mid-sentence.",
+     "f": "A word will go missing mid-sentence."
+    },
+    {
+     "m": "The dream will not answer to you.",
+     "f": "The dream will feel like someone else's."
+    },
+    {
+     "m": "Talk of you changing will reach you.",
+     "f": "Talk of your changing will reach you."
+    },
+    {
+     "m": "You will write an old word to get back.",
+     "f": "An old word will get written down to get back."
+    },
+    {
+     "m": "The road will turn up inside your tongue.",
+     "f": "The road will feel like it moved into the tongue."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Learn without dropping the first.",
+     "f": "The learning goes on without dropping the first."
+    },
+    {
+     "m": "Write one old word a day.",
+     "f": "One old word a day gets written."
+    },
+    {
+     "m": "Listen to your family's voices.",
+     "f": "The family's voices get listened to."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you began speaking another language, and talking to your old team turned heavy.",
+     "f": "At work another language took over, and the old team became hard to talk to."
+    },
+    "love": {
+     "m": "The person beside you began speaking another language with you, and one day an old word was not understood.",
+     "f": "Another language arrived beside you, and one day an old word landed with no understanding."
+    },
+    "pressure": {
+     "m": "Pressure brings the work language with it. The old word goes missing mid-sentence.",
+     "f": "Pressure brings the work language along. The old word goes missing on you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Month",
+      "f": "The First Month"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Third Month",
+      "f": "The Third Month"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When You Called Home",
+      "f": "When You Called Home"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Just Arrived",
+      "f": "Just Arrived"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You dreamed in another language, and the first one grew heavy.",
+    "f": "The dreaming moved to another language, and the first one turned heavy."
+   },
+   "step": {
+    "m": "Write one old word a day before it goes.",
+    "f": "One old word a day, before it goes."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "The One Whose Money Became the Talk",
+   "f": "The One Whose Money Became the Talk"
+  },
+  "bridge": {
+   "m": "Every call turned into a question about money. You sent. You sent again. What passed between you became numbers. When you said you could not, they went quiet.",
+   "f": "The call began to open on money. A transfer went. A second transfer went after it. Numbers were all that was left in the talking. Saying you could not was met with quiet."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a bed opening a transfer app.",
+    "f": "A woman on a bed with a transfer app open."
+   },
+   "traits": [
+    {
+     "m": "You send without doing the arithmetic.",
+     "f": "The sending happens with no arithmetic first."
+    },
+    {
+     "m": "You accept being loved in money.",
+     "f": "Being loved in money gets accepted."
+    },
+    {
+     "m": "Not being enough is a weight you keep.",
+     "f": "The sense of not being enough gets carried."
+    },
+    {
+     "m": "You tell duty from giving.",
+     "f": "Duty and giving are not the same thing."
+    },
+    {
+     "m": "You can say you cannot.",
+     "f": "The words for cannot are available to you."
+    },
+    {
+     "m": "You sit through the quiet after a refusal.",
+     "f": "The quiet after a refusal gets sat through."
+    },
+    {
+     "m": "You take being counted for.",
+     "f": "Being counted for is yours to take."
+    },
+    {
+     "m": "You accept that money is no substitute.",
+     "f": "Money being no substitute gets accepted."
+    },
+    {
+     "m": "You keep asking about the people, not the account.",
+     "f": "The asking goes to the people, not the account."
+    },
+    {
+     "m": "You learn that giving is not buying.",
+     "f": "Giving turns out not to be buying."
+    },
+    {
+     "m": "You think what you sent stayed with them.",
+     "f": "You think the sending stayed with them."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Your place will feel bought, and paid for.",
+     "f": "The feeling of having bought your place will come."
+    },
+    {
+     "m": "You will find the call opens on the account.",
+     "f": "The call will be found opening on the account."
+    },
+    {
+     "m": "You will carry the guilt of being far.",
+     "f": "The guilt of the distance will be yours to carry."
+    },
+    {
+     "m": "Talk of money not being everything will reach you.",
+     "f": "Money not being everything will be said to you."
+    },
+    {
+     "m": "You will fear saying you cannot.",
+     "f": "Saying cannot will feel hard to do."
+    },
+    {
+     "m": "The quiet will count as an answer.",
+     "f": "The quiet will feel like an answer."
+    },
+    {
+     "m": "You will add up a year of sending.",
+     "f": "A year of sending will get added up."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Send knowing what it is for.",
+     "f": "The sending happens with its purpose known."
+    },
+    {
+     "m": "Ask about the people before the account.",
+     "f": "The people come before the account."
+    },
+    {
+     "m": "Say you cannot early.",
+     "f": "The cannot gets said early."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you started sending money home, and the talking with them became about costs.",
+     "f": "At work money started going home, and the talking turned into costs."
+    },
+    "love": {
+     "m": "Someone close began asking about the account first, and it felt like paying.",
+     "f": "The account question came first beside you, and it landed like a payment."
+    },
+    "pressure": {
+     "m": "Pressure sends the transfer out faster. What is left gets counted alone.",
+     "f": "Pressure sends the transfer out quick. What is left gets counted later."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Transfer",
+      "f": "The First Transfer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Became a Habit",
+      "f": "When It Became a Habit"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Said You Could Not",
+      "f": "The Day You Said You Could Not"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Months",
+      "f": "The First Months"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sent the money, the talk became numbers, and the quiet answered for you.",
+    "f": "The money went, the talk turned to numbers, and the quiet answered instead of you."
+   },
+   "step": {
+    "m": "Say you cannot early, and ask about the people first.",
+    "f": "The cannot gets said early, and the people come first."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "The One Who Came Back to Visit",
+   "f": "The One Who Came Back to Visit"
+  },
+  "bridge": {
+   "m": "You came back for a visit a year later. The house was smaller. The chair you used to sit in belonged to someone else. You sat on the couch.",
+   "f": "A visit brought you back after a year. The rooms had shrunk. The chair that had been yours was not yours any more. The couch is where you sat."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a couch in a small room.",
+    "f": "A woman on a couch in a narrow room."
+   },
+   "traits": [
+    {
+     "m": "You can come back without claiming your place.",
+     "f": "A return can happen with no claim on the place."
+    },
+    {
+     "m": "You accept the house carried on.",
+     "f": "The house carrying on gets accepted."
+    },
+    {
+     "m": "You carry the sense of being a guest.",
+     "f": "The sense of being a guest gets carried."
+    },
+    {
+     "m": "You tell a home from a spot.",
+     "f": "A home and a spot are not the same thing."
+    },
+    {
+     "m": "You can sit anywhere.",
+     "f": "Any seat will do."
+    },
+    {
+     "m": "You sit through their questions about the absence.",
+     "f": "The questions about the absence get sat through."
+    },
+    {
+     "m": "You take being told what you missed.",
+     "f": "Being told what you missed is yours to take."
+    },
+    {
+     "m": "You accept the room is not yours.",
+     "f": "The room not being yours gets accepted."
+    },
+    {
+     "m": "You keep asking about the small details.",
+     "f": "The small details keep getting asked about."
+    },
+    {
+     "m": "Coming back is not returning, it turns out.",
+     "f": "Coming back turns out not to be returning."
+    },
+    {
+     "m": "You think the chair remembers you.",
+     "f": "You think the chair holds you in mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Being a guest will sit oddly at first.",
+     "f": "The feeling of being a guest will come."
+    },
+    {
+     "m": "You will find the chair taken.",
+     "f": "The chair will be found taken."
+    },
+    {
+     "m": "You will hear stories you were not in.",
+     "f": "Stories without you in them will get heard."
+    },
+    {
+     "m": "The year will look fast from here.",
+     "f": "The year will feel like it went fast."
+    },
+    {
+     "m": "You will be ashamed to say you mind.",
+     "f": "Saying you mind will feel too much."
+    },
+    {
+     "m": "You will take a harmless question badly.",
+     "f": "A harmless question will land badly."
+    },
+    {
+     "m": "Leaving early is what will feel right.",
+     "f": "Leaving early will feel like the right move."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit wherever there is room.",
+     "f": "Whatever seat is open gets taken."
+    },
+    {
+     "m": "Ask about the small things.",
+     "f": "The small things get asked about."
+    },
+    {
+     "m": "Do not claim your place.",
+     "f": "No claim on the place is made."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back to visit your old office, and someone else was in your spot.",
+     "f": "At work a visit to the old office found someone else in your spot."
+    },
+    "love": {
+     "m": "You visited the home of the person beside you after time away, and the place had moved on.",
+     "f": "The home beside you got visited after time away, and the place had moved on."
+    },
+    "pressure": {
+     "m": "Under pressure the claim comes out. Then the feeling of being a stranger.",
+     "f": "Under pressure the claiming comes first. Then the feeling of being a stranger in the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Came Back",
+      "f": "The Day You Came Back"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Sitting in the House",
+      "f": "Sitting in the House"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "On Your Way Out",
+      "f": "On Your Way Out"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Hour",
+      "f": "The First Hour"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway Through",
+      "f": "Midway Through"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Before You Go",
+      "f": "Before You Go"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You came back to visit, the chair was someone else's, and you sat on the couch.",
+    "f": "The visit happened, the chair belonged to someone else, and the couch took you."
+   },
+   "step": {
+    "m": "Sit wherever there is room, and ask about the small things.",
+    "f": "Any open seat gets taken, and the small things get asked about."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "The One They Told the Story About",
+   "f": "The One They Told the Story About"
+  },
+  "bridge": {
+   "m": "Back home they started saying you left because you thought you were better. The story grew. When someone said it in front of you, you did not correct it.",
+   "f": "The talk back home was that the leaving came from thinking too well of yourself. The story got bigger as it went. It was said to your face, and the correcting never happened."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in a gathering while people talk.",
+    "f": "A woman sitting in a gathering with the talk around her."
+   },
+   "traits": [
+    {
+     "m": "You hear a wrong story about yourself and stay quiet.",
+     "f": "A wrong story about you gets heard in silence."
+    },
+    {
+     "m": "You know a correction does not travel.",
+     "f": "A correction, you know, does not travel."
+    },
+    {
+     "m": "You accept that people need a story.",
+     "f": "People needing a story gets accepted."
+    },
+    {
+     "m": "You tell the truth from the telling.",
+     "f": "The truth and the telling are not the same."
+    },
+    {
+     "m": "You carry your name being said wrong.",
+     "f": "Your name being said wrong is yours to carry."
+    },
+    {
+     "m": "You sit through being pitied.",
+     "f": "Being pitied gets sat through."
+    },
+    {
+     "m": "You take someone defending you badly.",
+     "f": "A bad defence of you is yours to take."
+    },
+    {
+     "m": "You accept your silence being misread.",
+     "f": "Your silence being misread gets accepted."
+    },
+    {
+     "m": "You still greet the ones who tell it.",
+     "f": "The ones who tell it still get greeted."
+    },
+    {
+     "m": "You learn the story is not yours.",
+     "f": "The story turns out not to be yours."
+    },
+    {
+     "m": "You think the quiet one stayed wronged.",
+     "f": "You think the silence left you wronged."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will hear a story that is not true.",
+     "f": "A story that is not true will reach you."
+    },
+    {
+     "m": "You will see people defend you badly.",
+     "f": "People defending you badly will be seen."
+    },
+    {
+     "m": "You will feel your name changed.",
+     "f": "Your name will feel changed by it."
+    },
+    {
+     "m": "You will be ashamed to correct it.",
+     "f": "The correcting will feel too much."
+    },
+    {
+     "m": "You will mind somebody's pity.",
+     "f": "Somebody's pity will land badly."
+    },
+    {
+     "m": "You will find the story reached your family.",
+     "f": "The story will be found ahead of you at home."
+    },
+    {
+     "m": "You will go quiet again next time.",
+     "f": "The quiet will come again next time."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Correct it once.",
+     "f": "One correction, and no more."
+    },
+    {
+     "m": "Do not defend yourself at length.",
+     "f": "No long defending of yourself."
+    },
+    {
+     "m": "Greet them anyway.",
+     "f": "The greeting happens anyway."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a story went round that you left unhappy. No correction came from you.",
+     "f": "At work the story was that you left unhappy, and no correction came."
+    },
+    "love": {
+     "m": "The family of the person beside you said you took him away, and you said nothing.",
+     "f": "The family beside you said he was taken away, and nothing was said back."
+    },
+    "pressure": {
+     "m": "When it tightens you go quiet. The story grows in the quiet.",
+     "f": "When it tightens the quiet comes. The story grows on its own."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "First Hearing",
+      "f": "First Hearing"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While It Grew",
+      "f": "While It Grew"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Was Said to You",
+      "f": "When It Was Said to You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Time",
+      "f": "The First Time"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The story was told wrong, you stayed quiet, and it grew.",
+    "f": "The telling was wrong, the quiet stayed, and the story grew."
+   },
+   "step": {
+    "m": "Correct it once, then leave it.",
+    "f": "One correction, then it gets left."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "The One Who Explained Why the Other Left",
+   "f": "The One Who Explained Why the Other Left"
+  },
+  "bridge": {
+   "m": "They asked why your colleague left. You are the one who explained. What you said was true. The room changed after that.",
+   "f": "The room asked why your colleague left. The explaining came from you. Nothing untrue was said in it. The room did not come back the way it was."
+  },
+  "detail": {
+   "image": {
+    "m": "A man talking in a room of quiet people.",
+    "f": "A woman talking in a room of quiet people."
+   },
+   "traits": [
+    {
+     "m": "You say the reason knowing its price.",
+     "f": "The reason gets said with its price known."
+    },
+    {
+     "m": "You accept the truth hurting the room.",
+     "f": "The truth hurting the room gets accepted."
+    },
+    {
+     "m": "You take the look from the ones who said nothing.",
+     "f": "The look from the silent ones is yours to take."
+    },
+    {
+     "m": "You tell defending someone from exposing them.",
+     "f": "Defending someone and exposing them are not the same."
+    },
+    {
+     "m": "You can explain without cutting.",
+     "f": "An explanation can land without cutting."
+    },
+    {
+     "m": "You sit through the quiet after the explaining.",
+     "f": "The quiet after the explaining gets sat through."
+    },
+    {
+     "m": "You take being told you broke a confidence.",
+     "f": "Being told you broke a confidence is yours to take."
+    },
+    {
+     "m": "You accept the colleague will not forgive it.",
+     "f": "The colleague not forgiving it gets accepted."
+    },
+    {
+     "m": "You still greet him afterwards.",
+     "f": "The greeting still happens afterwards."
+    },
+    {
+     "m": "You learn that explaining is not always courage.",
+     "f": "Explaining turns out not to be courage every time."
+    },
+    {
+     "m": "You think the one who stayed quiet was wiser.",
+     "f": "You think the quiet one was the wiser one."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose people for telling the truth.",
+     "f": "People will be lost for the truth being told."
+    },
+    {
+     "m": "You will find the room quiet and cold.",
+     "f": "The room will be found quiet and cold."
+    },
+    {
+     "m": "You will hear that you exposed someone.",
+     "f": "Talk of exposing someone will reach you."
+    },
+    {
+     "m": "You will feel you should have stayed quiet.",
+     "f": "The quiet option will look better afterwards."
+    },
+    {
+     "m": "You will see the colleague at a distance.",
+     "f": "The colleague will be seen at a distance."
+    },
+    {
+     "m": "You will regret the first sentence.",
+     "f": "The first sentence will be regretted."
+    },
+    {
+     "m": "You will ask if the explaining was for you.",
+     "f": "The question of who the explaining was for will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the truth once.",
+     "f": "The truth gets said once."
+    },
+    {
+     "m": "Do not expose anyone further.",
+     "f": "No further exposing of anyone."
+    },
+    {
+     "m": "Accept that the room will cool.",
+     "f": "The room cooling gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work they asked why someone on the team left, and the explaining was yours, and the room changed.",
+     "f": "At work the question came about a teammate leaving, and the explaining came from you, and the room changed."
+    },
+    "love": {
+     "m": "The family beside you asked about a leaving. The reason came from you.",
+     "f": "The family beside you asked about a leaving, and the reason came from you."
+    },
+    "pressure": {
+     "m": "When it tightens the explaining runs long. The room stays silent.",
+     "f": "When it tightens the explaining grows. The room stays silent altogether."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Explained",
+      "f": "While You Explained"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Room",
+      "f": "After the Room"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Sentence",
+      "f": "The First Sentence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You explained the reason, the reason was true, and the room narrowed.",
+    "f": "The reason got explained, it was true, and the room grew smaller."
+   },
+   "step": {
+    "m": "Say the truth once, and stop explaining.",
+    "f": "The truth gets said once, and the explaining stops."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "The One Who Hid Being Sick",
+   "f": "The One Who Hid Being Sick"
+  },
+  "bridge": {
+   "m": "You got sick far from home. You told nobody. Telling would have brought a demand to come back. You stayed quiet until it passed.",
+   "f": "Sickness found you far from home. Nothing was said to anyone. Saying it would have turned into a call to come back. The quiet held until it passed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting alone in a room with low light.",
+    "f": "A woman alone in a room with low light."
+   },
+   "traits": [
+    {
+     "m": "You hide being tired so nothing is asked of you.",
+     "f": "Being tired gets hidden so nothing gets asked."
+    },
+    {
+     "m": "You accept getting better alone.",
+     "f": "Getting better alone gets accepted."
+    },
+    {
+     "m": "You carry the sense that quiet protects.",
+     "f": "The sense that quiet protects gets carried."
+    },
+    {
+     "m": "You tell pity from demand.",
+     "f": "Pity and a demand are not the same."
+    },
+    {
+     "m": "You can lie on the phone in a steady voice.",
+     "f": "A steady voice can carry a lie down a phone."
+    },
+    {
+     "m": "You sit through a night that is not yours.",
+     "f": "A night that is not yours gets sat through."
+    },
+    {
+     "m": "You take someone noticing without being told.",
+     "f": "Being noticed without telling is yours to take."
+    },
+    {
+     "m": "You accept the news arriving late.",
+     "f": "The news arriving late gets accepted."
+    },
+    {
+     "m": "You still ask about them while sick.",
+     "f": "The asking about them goes on while sick."
+    },
+    {
+     "m": "You learn that protecting has a price.",
+     "f": "Protecting turns out to have a price."
+    },
+    {
+     "m": "You think the silence kept you outside.",
+     "f": "You think the silence left you outside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel more alone.",
+     "f": "The feeling of being more alone will come."
+    },
+    {
+     "m": "You will lie in a steady voice.",
+     "f": "A steady voice will be used to lie."
+    },
+    {
+     "m": "You will hear your family minded learning late.",
+     "f": "Your family minding the late news will reach you."
+    },
+    {
+     "m": "You will fear someone noticing.",
+     "f": "Someone noticing will be feared."
+    },
+    {
+     "m": "You will feel the quiet took something.",
+     "f": "The quiet will feel like it took something."
+    },
+    {
+     "m": "You will remember one particular night.",
+     "f": "One particular night will get remembered."
+    },
+    {
+     "m": "Whether you should have said it will come back.",
+     "f": "The question of saying it will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person only.",
+     "f": "One person gets told, and no more."
+    },
+    {
+     "m": "Do not lie to whoever asks.",
+     "f": "No lying to whoever asks."
+    },
+    {
+     "m": "Take the help.",
+     "f": "The help gets taken."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you felt ill and kept going, and someone asked, and you said it was nothing.",
+     "f": "At work the illness came and the work went on, and the asking got nothing."
+    },
+    "love": {
+     "m": "The person beside you noticed you were not as usual, and you said you were fine.",
+     "f": "Not being as usual was noticed beside you, and fine is what you said."
+    },
+    "pressure": {
+     "m": "At the hard hour you go it alone. Help was there.",
+     "f": "At the hard hour the alone wins. Help was nearby."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Day",
+      "f": "The First Day"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "And the Phone",
+      "f": "And the Phone"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After It Passed",
+      "f": "After It Passed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Illness",
+      "f": "The Illness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midweek",
+      "f": "Midweek"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hid being sick, the quiet kept them off, and the quiet took something.",
+    "f": "The sickness got hidden, the quiet kept them away, and the quiet took something."
+   },
+   "step": {
+    "m": "Tell one person only, and take the help.",
+    "f": "One person gets told, and the help gets taken."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "The One Who Paid the Loan Back",
+   "f": "The One Who Paid the Loan Back"
+  },
+  "bridge": {
+   "m": "The man who lent you the fare asked for it at a bad time. You paid it. The room afterwards was empty.",
+   "f": "The fare had been lent to you, and the asking came at a bad time. The paying happened. What was left in the room was nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "An open wallet on a table.",
+    "f": "An open wallet, money being counted."
+   },
+   "traits": [
+    {
+     "m": "You pay when you cannot afford it.",
+     "f": "The paying happens when it cannot be afforded."
+    },
+    {
+     "m": "You accept that a debt has a clock.",
+     "f": "A debt having its own clock gets accepted."
+    },
+    {
+     "m": "The leaving as a loan is a weight you keep.",
+     "f": "The sense that the leaving was a loan gets carried."
+    },
+    {
+     "m": "You tell a right from a demand.",
+     "f": "A right and a demand are not the same."
+    },
+    {
+     "m": "You can ask for time.",
+     "f": "Time can be asked for."
+    },
+    {
+     "m": "You sit through the lender's look.",
+     "f": "The lender's look gets sat through."
+    },
+    {
+     "m": "You take being thought ungrateful.",
+     "f": "Being thought ungrateful is yours to take."
+    },
+    {
+     "m": "You accept money going in a day.",
+     "f": "Money going in a day gets accepted."
+    },
+    {
+     "m": "You still greet the man who lent it.",
+     "f": "The man who lent it still gets greeted."
+    },
+    {
+     "m": "Freedom gets paid for twice, it turns out.",
+     "f": "Freedom turns out to be paid for twice."
+    },
+    {
+     "m": "You think paying left you a debtor.",
+     "f": "You think the paying left you owing still."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel paid for twice.",
+     "f": "The feeling of paying twice will come."
+    },
+    {
+     "m": "You will find your pocket empty after.",
+     "f": "An empty pocket will be found afterwards."
+    },
+    {
+     "m": "You will be ashamed to ask for time.",
+     "f": "Asking for time will feel too much."
+    },
+    {
+     "m": "You will mind the timing of it.",
+     "f": "The timing will land badly."
+    },
+    {
+     "m": "The lender never understood it.",
+     "f": "The lender will feel like he never understood."
+    },
+    {
+     "m": "You will carry the guilt of going.",
+     "f": "The guilt of the going will be carried."
+    },
+    {
+     "m": "You will keep counting what is left.",
+     "f": "The counting of what is left will go on."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Pay before it is asked for.",
+     "f": "The paying comes before the asking."
+    },
+    {
+     "m": "Ask for time if you need it.",
+     "f": "Time gets asked for when needed."
+    },
+    {
+     "m": "Do not mind the timing.",
+     "f": "No minding of the timing."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone lent you money to leave the job, and asked for it back in a tight month.",
+     "f": "At work a loan came to cover the leaving, and the asking back landed in a tight month."
+    },
+    "love": {
+     "m": "The person beside you helped you go, and then asked for something at a bad moment.",
+     "f": "Help with the going came beside you, and the asking came later at a bad moment."
+    },
+    "pressure": {
+     "m": "The squeeze pays everything at once. The hand comes back empty.",
+     "f": "The squeeze takes everything in payment. The pocket stays empty."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Asking",
+      "f": "The Asking"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day It Was Paid",
+      "f": "The Day It Was Paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Months",
+      "f": "Through the Months"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You paid the loan, your pocket stayed empty, and the trip got expensive again.",
+    "f": "The loan got paid, the pocket stayed empty, and the trip turned costly a second time."
+   },
+   "step": {
+    "m": "Pay before it is asked, and ask for time if you need it.",
+    "f": "The paying comes before the asking, and time gets asked for when needed."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "The One Who Refused to Come Back",
+   "f": "The One Who Refused to Come Back"
+  },
+  "bridge": {
+   "m": "They offered you a job back home. It was a good job. You said no. The road became one road.",
+   "f": "A job came up back home and was offered to you. The offer was a good one. The no came from you. What was left was a road with no return in it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing a phone with his hand.",
+    "f": "A woman closing a phone in her hand."
+   },
+   "traits": [
+    {
+     "m": "You can refuse an open door.",
+     "f": "An open door can be refused."
+    },
+    {
+     "m": "You accept the road becoming one road.",
+     "f": "The road becoming one road gets accepted."
+    },
+    {
+     "m": "You carry the sense of having shut a door.",
+     "f": "The sense of a door shut gets carried."
+    },
+    {
+     "m": "You tell a chance from a return.",
+     "f": "A chance and a return are not the same."
+    },
+    {
+     "m": "You can say no without a fight.",
+     "f": "A no can be said with no fight in it."
+    },
+    {
+     "m": "You sit through their questions after it.",
+     "f": "The questions after it get sat through."
+    },
+    {
+     "m": "You take being read as too proud.",
+     "f": "Being read as too proud is yours to take."
+    },
+    {
+     "m": "You accept the offer will not come twice.",
+     "f": "The offer not coming twice gets accepted."
+    },
+    {
+     "m": "You still ask after the ones who offered.",
+     "f": "The asking after them goes on."
+    },
+    {
+     "m": "You learn that a decision closes a road.",
+     "f": "A decision turns out to close a road."
+    },
+    {
+     "m": "You think refusing left you outside.",
+     "f": "You think the no left you outside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you shut a door.",
+     "f": "The feeling of a shut door will come."
+    },
+    {
+     "m": "You will see someone else take the offer.",
+     "f": "Someone else taking the offer will be seen."
+    },
+    {
+     "m": "Talk of you getting proud will reach you.",
+     "f": "Word of you getting proud will get back to you."
+    },
+    {
+     "m": "You will feel going back got hard.",
+     "f": "The way back will feel harder."
+    },
+    {
+     "m": "You will fear regret years on.",
+     "f": "Regret years on will be feared."
+    },
+    {
+     "m": "You will mind seeing who took it.",
+     "f": "Seeing who took it will land badly."
+    },
+    {
+     "m": "The question of agreeing will return.",
+     "f": "The question of agreeing will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Refuse while you understand it.",
+     "f": "The refusing happens with the meaning understood."
+    },
+    {
+     "m": "Do not explain it away.",
+     "f": "No explaining it away."
+    },
+    {
+     "m": "Accept that the road is one road.",
+     "f": "The road being one road gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work they offered you your old place back, and you turned it down.",
+     "f": "At work the old place was offered back, and the no came from you."
+    },
+    "love": {
+     "m": "The person beside you asked whether you could both go back, and you said no.",
+     "f": "Going back was asked about beside you, and the answer was no."
+    },
+    "pressure": {
+     "m": "The squeeze brings the refusal fast. The door stays in your head.",
+     "f": "The squeeze brings the refusal quick. The door keeps asking after you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Offer",
+      "f": "The Offer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Said No",
+      "f": "The Day You Said No"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When It Came",
+      "f": "When It Came"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You refused the way back, the road became one, and nobody minded.",
+    "f": "The way back got refused, the road became one, and nobody minded it."
+   },
+   "step": {
+    "m": "Refuse while you understand it, and do not explain it away.",
+    "f": "The refusing happens with the meaning understood, and no explaining away."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "The One Who Saw His Nephew on Video",
+   "f": "The One Who Saw His Nephew on Video"
+  },
+  "bridge": {
+   "m": "Your brother's son was born while you were away. You saw him on video. The greeting came off a screen.",
+   "f": "A birth happened back home while you were far off. Video is where he was seen. The greeting went through a screen."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone in a hand with a baby on the screen.",
+    "f": "A phone on a table, a baby on the screen."
+   },
+   "traits": [
+    {
+     "m": "You are glad from a distance.",
+     "f": "Gladness happens from a distance."
+    },
+    {
+     "m": "You accept a joy arriving short.",
+     "f": "A joy arriving short gets accepted."
+    },
+    {
+     "m": "Not being there is a thing you carry.",
+     "f": "The sense of not being there gets carried."
+    },
+    {
+     "m": "You tell gladness from presence.",
+     "f": "Gladness and presence are not the same."
+    },
+    {
+     "m": "You can bless it in a clear voice.",
+     "f": "A blessing can go out in a clear voice."
+    },
+    {
+     "m": "You sit through the family's questions.",
+     "f": "The family's questions get sat through."
+    },
+    {
+     "m": "You take being told you did not see him.",
+     "f": "Being told you did not see him is yours to take."
+    },
+    {
+     "m": "You accept the boy will know you late.",
+     "f": "The boy knowing you late gets accepted."
+    },
+    {
+     "m": "You keep asking for the details.",
+     "f": "The details keep getting asked for."
+    },
+    {
+     "m": "You learn that joy needs no presence.",
+     "f": "Joy turns out to need no presence."
+    },
+    {
+     "m": "You think the picture stayed with you.",
+     "f": "You think the picture is still holding you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The feeling of not being there will come.",
+     "f": "Not being there is how it will feel."
+    },
+    {
+     "m": "You will find a screen is no substitute.",
+     "f": "A screen will be found to be no substitute."
+    },
+    {
+     "m": "You will hear stories of a day you missed.",
+     "f": "Stories of a missed day will get heard."
+    },
+    {
+     "m": "You will mind the boy looking at someone else.",
+     "f": "The boy looking at someone else will land badly."
+    },
+    {
+     "m": "Saying what you feel will feel too much.",
+     "f": "The telling of what you feel will feel too much."
+    },
+    {
+     "m": "The first video will come back to you.",
+     "f": "The first video will get remembered."
+    },
+    {
+     "m": "The year took something, and it will show.",
+     "f": "The year will feel like it took something."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Call while you are glad.",
+     "f": "The call goes out while the gladness is fresh."
+    },
+    {
+     "m": "Ask for the details.",
+     "f": "The details get asked for."
+    },
+    {
+     "m": "Do not over-apologise.",
+     "f": "No long apologising."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work good news came from home, and you heard it down a phone.",
+     "f": "At work the good news came from home and reached you down a phone."
+    },
+    "love": {
+     "m": "His own family's news came and he was glad, and you were not there.",
+     "f": "Gladness about his own family's news arrived beside you, with you not there."
+    },
+    "pressure": {
+     "m": "Under pressure the congratulation comes fast. The pictures come later.",
+     "f": "Under pressure the congratulating comes fast. The pictures arrive on their own."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The First Video",
+      "f": "The First Video"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Day He Was Born",
+      "f": "The Day He Was Born"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Year",
+      "f": "Through the Year"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "When You Went Back",
+      "f": "When You Went Back"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your nephew was born, you saw him on a screen, and the joy arrived short.",
+    "f": "The birth happened, a screen is where he was seen, and the joy arrived short."
+   },
+   "step": {
+    "m": "Call while you are glad, and ask for the details.",
+    "f": "The call goes out while the gladness is fresh, and the details get asked for."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "The One Who Threw the Return Ticket Away",
+   "f": "The One Who Threw the Return Ticket Away"
+  },
+  "bridge": {
+   "m": "The ticket sat in a drawer for two years. The day you cleared the drawer, you threw it out. Nobody knew.",
+   "f": "A drawer held that ticket for two years. The clearing out is when it went. Word of it reached nobody."
+  },
+  "detail": {
+   "image": {
+    "m": "An open drawer and old paper.",
+    "f": "An open drawer, old paper being lifted out."
+   },
+   "traits": [
+    {
+     "m": "You close a door quietly.",
+     "f": "A door gets closed quietly."
+    },
+    {
+     "m": "You accept a decision ending with no words.",
+     "f": "A decision ending with no words gets accepted."
+    },
+    {
+     "m": "The hiding of it is something you carry.",
+     "f": "The sense of having hidden it gets carried."
+    },
+    {
+     "m": "You tell hope from hanging on.",
+     "f": "Hope and hanging on are not the same."
+    },
+    {
+     "m": "You can finish without announcing it.",
+     "f": "The finishing happens with no announcement."
+    },
+    {
+     "m": "You sit through the question if anyone saw.",
+     "f": "The question, if anyone saw, gets sat through."
+    },
+    {
+     "m": "You take being read as cold.",
+     "f": "Being read as cold is yours to take."
+    },
+    {
+     "m": "You accept the drawer is empty now.",
+     "f": "The drawer being empty gets accepted."
+    },
+    {
+     "m": "You keep remembering the shape of it.",
+     "f": "The shape of it keeps coming back."
+    },
+    {
+     "m": "Going back is a decision, not a paper.",
+     "f": "Going back turns out to be a decision, not a paper."
+    },
+    {
+     "m": "You think throwing it away kept you quiet.",
+     "f": "You think the throwing kept you quiet."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you threw hope away.",
+     "f": "The feeling of throwing hope away will come."
+    },
+    {
+     "m": "You will think of the ticket later.",
+     "f": "The ticket will come back to mind later."
+    },
+    {
+     "m": "You will hear that you got cold.",
+     "f": "Talk of you going cold will reach you."
+    },
+    {
+     "m": "You will mind the empty drawer.",
+     "f": "The empty drawer will land badly."
+    },
+    {
+     "m": "You will fear asking yourself why.",
+     "f": "Asking yourself why will be feared."
+    },
+    {
+     "m": "You will feel the decision was made alone.",
+     "f": "The decision will feel made alone."
+    },
+    {
+     "m": "Keeping it will be the thing you wonder about.",
+     "f": "The question of keeping it will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Throw it away understanding it.",
+     "f": "The throwing happens with the meaning understood."
+    },
+    {
+     "m": "Do not hide the reason.",
+     "f": "No hiding of the reason."
+    },
+    {
+     "m": "Accept the empty drawer.",
+     "f": "The empty drawer gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you kept a door open for years, and the day you closed it nobody knew.",
+     "f": "At work a door stayed open for years, and the closing went unnoticed."
+    },
+    "love": {
+     "m": "Going back was still thought possible beside you, and an ordinary day is when it closed.",
+     "f": "The going back was still alive in his head, and an ordinary day is when it closed."
+    },
+    "pressure": {
+     "m": "When it tightens the closing comes fast. What you threw out comes back.",
+     "f": "When it tightens the closing comes quick. What you threw out comes back on its own."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Drawer",
+      "f": "The Drawer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Cleared It",
+      "f": "The Day You Cleared It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Opening the Drawer",
+      "f": "Opening the Drawer"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midday",
+      "f": "Midday"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You threw the return ticket out, the drawer stayed open, and nobody knew.",
+    "f": "The return ticket went out, the drawer stayed open, and nobody knew."
+   },
+   "step": {
+    "m": "Throw it out understanding it, and do not hide the reason.",
+    "f": "The throwing happens with the meaning understood, and the reason stays unhidden."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "The One Who Started Giving Directions",
+   "f": "The One Who Started Giving Directions"
+  },
+  "bridge": {
+   "m": "Someone new asked you the way. You told him. While you were explaining, you heard yourself sounding like the people here.",
+   "f": "A newcomer asked you for directions. The explaining came out on its own. Halfway through, your own voice had the local sound in it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man pointing down a street.",
+    "f": "A woman pointing down a street."
+   },
+   "traits": [
+    {
+     "m": "You know the place better than you think.",
+     "f": "The place is known better than you think."
+    },
+    {
+     "m": "You accept that you are from here now.",
+     "f": "Being from here now gets accepted."
+    },
+    {
+     "m": "The first place feels betrayed by this, and you carry it.",
+     "f": "The sense of betraying the first place gets carried."
+    },
+    {
+     "m": "You tell the place you love from the place you are good at.",
+     "f": "The place you love and the place you are good at are not the same."
+    },
+    {
+     "m": "You can give directions with no map.",
+     "f": "Directions can be given with no map."
+    },
+    {
+     "m": "You sit through the newcomers' questions.",
+     "f": "The newcomers' questions get sat through."
+    },
+    {
+     "m": "The sense of drifting from the first place is yours.",
+     "f": "The sense of drifting from the first place gets carried."
+    },
+    {
+     "m": "You accept the road becoming a home.",
+     "f": "The road becoming a home gets accepted."
+    },
+    {
+     "m": "You keep remembering the first day.",
+     "f": "The first day keeps coming back."
+    },
+    {
+     "m": "You learn that belonging gets built.",
+     "f": "Belonging turns out to get built."
+    },
+    {
+     "m": "You think the one giving directions is still a stranger.",
+     "f": "You think the giving of directions still leaves you a stranger."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Betraying the ones you left is how it will land.",
+     "f": "The feeling of betraying them will come."
+    },
+    {
+     "m": "You will hear a new accent in your own voice.",
+     "f": "A new accent will turn up in your own voice."
+    },
+    {
+     "m": "You will hear someone from home ask you to come back.",
+     "f": "Someone from home will ask about coming back."
+    },
+    {
+     "m": "You will be ashamed to explain why you like it.",
+     "f": "Explaining why you like it will feel too much."
+    },
+    {
+     "m": "The first place got far off.",
+     "f": "The first place will feel far off."
+    },
+    {
+     "m": "You will mind being taken for a stranger.",
+     "f": "Being taken for a stranger will land badly."
+    },
+    {
+     "m": "You will ask whether this became home.",
+     "f": "The question of whether this is home will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give directions without pride.",
+     "f": "Directions get given with no pride in them."
+    },
+    {
+     "m": "Remember the first day.",
+     "f": "The first day gets remembered."
+    },
+    {
+     "m": "Do not deny the ones you left.",
+     "f": "No denying of the ones left behind."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone new asked you about the place, and you explained it like a local.",
+     "f": "At work a newcomer asked about the place, and the explaining came out like a local's."
+    },
+    "love": {
+     "m": "Knowing the place now was noticed beside you, and it gladdened him and scared you.",
+     "f": "The knowing of the place was noticed beside you, and it gladdened him and scared you."
+    },
+    "pressure": {
+     "m": "When it tightens the local accent comes out. Your first one goes quiet.",
+     "f": "When it tightens the local accent wins. Your first one fades a little."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Directed",
+      "f": "While You Directed"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You gave a newcomer directions, you heard the local accent, and you felt you were from here.",
+    "f": "Directions got given, the local accent came out, and being from here landed on you."
+   },
+   "step": {
+    "m": "Give directions without pride, and remember the first day.",
+    "f": "Directions get given with no pride, and the first day gets remembered."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "The One Who Bought a Bed",
+   "f": "The One Who Bought a Bed"
+  },
+  "bridge": {
+   "m": "You bought a new bed. The old one folded away. The new one stood in the room. Nobody asked why.",
+   "f": "A new bed got bought. The old one folded up every night. The new one stood in the middle of the room. The why was never asked."
+  },
+  "detail": {
+   "image": {
+    "m": "A new bed in a small room.",
+    "f": "A new bed in a small room, the box beside it."
+   },
+   "traits": [
+    {
+     "m": "You make small decisions that mean a lot.",
+     "f": "Small decisions carry a lot in them."
+    },
+    {
+     "m": "You let a thing say what you do not.",
+     "f": "A thing is allowed to say what you will not."
+    },
+    {
+     "m": "A promise got made in it, and it sits on you.",
+     "f": "The sense of a promise made gets carried."
+    },
+    {
+     "m": "You tell moving from settling.",
+     "f": "Moving and settling are not the same."
+    },
+    {
+     "m": "You can be glad about something small.",
+     "f": "Gladness about something small is available."
+    },
+    {
+     "m": "You sit through questions about intent.",
+     "f": "Questions about intent get sat through."
+    },
+    {
+     "m": "You take being read as settled.",
+     "f": "Being read as settled is yours to take."
+    },
+    {
+     "m": "You accept the room is yours now.",
+     "f": "The room being yours gets accepted."
+    },
+    {
+     "m": "You keep remembering the first night there.",
+     "f": "The first night there keeps coming back."
+    },
+    {
+     "m": "You learn that settling is built from small things.",
+     "f": "Settling turns out to be built from small things."
+    },
+    {
+     "m": "You think buying it left you a traveller.",
+     "f": "You think the buying still leaves you a traveller."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you promised something.",
+     "f": "The feeling of having promised will come."
+    },
+    {
+     "m": "You will find yourself explaining why.",
+     "f": "The explaining of why will happen on its own."
+    },
+    {
+     "m": "You will hear that you are from here now.",
+     "f": "Talk of you being from here will reach you."
+    },
+    {
+     "m": "You will mind it being called a passing thing.",
+     "f": "It being called passing will land badly."
+    },
+    {
+     "m": "The leaving got harder, and it will show.",
+     "f": "The leaving will feel harder afterwards."
+    },
+    {
+     "m": "The old bed will come back to you.",
+     "f": "The old bed will get remembered."
+    },
+    {
+     "m": "You will ask whether it was a decision.",
+     "f": "The question of whether it was a decision will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Buy it understanding it.",
+     "f": "The buying happens with the meaning understood."
+    },
+    {
+     "m": "Do not explain it much.",
+     "f": "No long explaining of it."
+    },
+    {
+     "m": "Be glad about the small thing.",
+     "f": "Gladness about the small thing is allowed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you did a small thing that keeps you there, and nobody noticed.",
+     "f": "At work a small thing got done that keeps you there, and it went unnoticed."
+    },
+    "love": {
+     "m": "Something to stay with was noticed beside you, and it brought a smile.",
+     "f": "A thing to stay with was noticed beside you, and a smile came with it."
+    },
+    "pressure": {
+     "m": "At the hard hour the decision comes out as a small purchase. Then the understanding of it.",
+     "f": "At the hard hour the decision arrives as a small buy. Then comes the understanding."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Bought It",
+      "f": "The Day You Bought It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The First Night",
+      "f": "The First Night"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before the Buying",
+      "f": "Before the Buying"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "In the Room",
+      "f": "In the Room"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You bought a bed, the bed stood there, and settling started with something small.",
+    "f": "The bed got bought, it stood in the room, and settling began with something small."
+   },
+   "step": {
+    "m": "Buy it understanding it, and do not explain it much.",
+    "f": "The buying happens with the meaning understood, and no long explaining."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "The One a Visitor Came To",
+   "f": "The One a Visitor Came To"
+  },
+  "bridge": {
+   "m": "Someone from home came to see you. He looked at the room and the work. He said nothing. The quiet was a verdict.",
+   "f": "A visitor came from home. The room got looked at, and the work too. No words came out of him. The quiet turned into a verdict."
+  },
+  "detail": {
+   "image": {
+    "m": "Two chairs in a small room and two cups.",
+    "f": "Two cups on a table, two chairs close together."
+   },
+   "traits": [
+    {
+     "m": "You can let someone look without explaining.",
+     "f": "Someone can look with no explaining from you."
+    },
+    {
+     "m": "You take a verdict with no words in it.",
+     "f": "A verdict with no words in it gets taken."
+    },
+    {
+     "m": "Your life looking small is a thing you carry.",
+     "f": "The sense that your life looks small gets carried."
+    },
+    {
+     "m": "You tell pity from a judgement.",
+     "f": "Pity and a judgement are not the same."
+    },
+    {
+     "m": "You can open your house without fear.",
+     "f": "A house can be opened with no fear in it."
+    },
+    {
+     "m": "You sit through a long silence.",
+     "f": "A long silence gets sat through."
+    },
+    {
+     "m": "You take him going home and talking.",
+     "f": "Him going home and talking is yours to take."
+    },
+    {
+     "m": "You accept that he did not understand.",
+     "f": "His not understanding gets accepted."
+    },
+    {
+     "m": "You keep asking after him once he went.",
+     "f": "The asking after him goes on."
+    },
+    {
+     "m": "Quiet is not always refusal.",
+     "f": "Quiet turns out not to be refusal every time."
+    },
+    {
+     "m": "You think the one who looked is still looking.",
+     "f": "You think the looking is still going on."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Your life looking small to him will land.",
+     "f": "Looking small to him is how it will land."
+    },
+    {
+     "m": "You will hear a story he told after going back.",
+     "f": "A story told after he went back will reach you."
+    },
+    {
+     "m": "You will be ashamed to explain.",
+     "f": "The explaining will feel too much."
+    },
+    {
+     "m": "You will mind the quiet.",
+     "f": "The quiet will land badly."
+    },
+    {
+     "m": "The house will feel too open afterwards.",
+     "f": "Too much of the house got shown, and it will sit with you."
+    },
+    {
+     "m": "You will remember the two cups.",
+     "f": "The two cups will get remembered."
+    },
+    {
+     "m": "Hiding something is what you will wonder about.",
+     "f": "The question of hiding something will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open the house as it is.",
+     "f": "The house gets opened as it is."
+    },
+    {
+     "m": "Do not explain.",
+     "f": "No explaining."
+    },
+    {
+     "m": "Ask after him once he has gone.",
+     "f": "The asking after him comes another day."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone from home saw your desk and said nothing.",
+     "f": "At work a visitor from home saw your desk and said nothing."
+    },
+    "love": {
+     "m": "The family beside you came, saw the house, and no words came.",
+     "f": "The family beside you came, looked at the house, and said nothing."
+    },
+    "pressure": {
+     "m": "At the hard hour you talk past what is needed. The quiet afterwards is not quiet.",
+     "f": "At the hard hour the talking grows. The quiet afterwards is no quiet at all."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Visit",
+      "f": "The Day of the Visit"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Showed Him",
+      "f": "While You Showed Him"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After He Went Back",
+      "f": "After He Went Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Arrived",
+      "f": "When He Arrived"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He saw your life, said nothing, and the quiet was a verdict.",
+    "f": "Your life got seen, no word came, and the quiet turned into a verdict."
+   },
+   "step": {
+    "m": "Open the house as it is, and do not explain.",
+    "f": "The house gets opened as it is, and no explaining follows."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "The One Who Could Have Gone Back",
+   "f": "The One Who Could Have Gone Back"
+  },
+  "bridge": {
+   "m": "The money for a ticket was finally in your hand. You opened the app. You closed it. You did not buy.",
+   "f": "Enough for a ticket was in your hand at last. The app got opened. It got closed again. The buying never happened."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone closed on a table with money beside it.",
+    "f": "A closed phone, money on the table."
+   },
+   "traits": [
+    {
+     "m": "You can go back and choose not to.",
+     "f": "Going back is possible, and not going is chosen."
+    },
+    {
+     "m": "You accept that being able is not an order.",
+     "f": "Being able not being an order gets accepted."
+    },
+    {
+     "m": "A chance going is a thing you carry.",
+     "f": "The sense of a chance going gets carried."
+    },
+    {
+     "m": "You tell missing home from going home.",
+     "f": "Missing home and going home are not the same."
+    },
+    {
+     "m": "You can close an app with no drama.",
+     "f": "An app gets closed with no drama in it."
+    },
+    {
+     "m": "You sit through your own question later.",
+     "f": "Your own question later gets sat through."
+    },
+    {
+     "m": "You take being called a stranger now.",
+     "f": "Being called a stranger is yours to take."
+    },
+    {
+     "m": "You accept that missing is not enough.",
+     "f": "Missing not being enough gets accepted."
+    },
+    {
+     "m": "You keep asking after the ones you left.",
+     "f": "The asking after them keeps going on."
+    },
+    {
+     "m": "You learn that going back is a decision, not a power.",
+     "f": "Going back turns out to be a decision, not a power."
+    },
+    {
+     "m": "You think being able kept you a traveller.",
+     "f": "You think being able still leaves you a traveller."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you wasted a chance.",
+     "f": "The feeling of a wasted chance will come."
+    },
+    {
+     "m": "You will find yourself opening it again.",
+     "f": "The app will be found opening again."
+    },
+    {
+     "m": "Talk of you becoming a stranger will reach you.",
+     "f": "Word of you becoming a stranger will get back to you."
+    },
+    {
+     "m": "You will mind being asked why.",
+     "f": "Being asked why will land badly."
+    },
+    {
+     "m": "You will feel the ability was heavy.",
+     "f": "The ability will feel heavy afterwards."
+    },
+    {
+     "m": "The ticket number will come back to you.",
+     "f": "The ticket number will get remembered."
+    },
+    {
+     "m": "You will ask if you should have gone.",
+     "f": "The question of going will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open it and close it understanding it.",
+     "f": "The opening and the closing happen with the meaning understood."
+    },
+    {
+     "m": "Do not announce the decision.",
+     "f": "No announcing of the decision."
+    },
+    {
+     "m": "Accept that being able is not an order.",
+     "f": "Being able is not an order, and that gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you could have gone back to your old place, and you stayed.",
+     "f": "At work the old place was available again, and staying is what happened."
+    },
+    "love": {
+     "m": "Going back was asked about beside you, and not yet was the answer.",
+     "f": "The question of going back came beside you, and not yet was the answer."
+    },
+    "pressure": {
+     "m": "The squeeze brings the decision fast. The app stays open in your head.",
+     "f": "The squeeze brings the decision quick. The app stays open in your head at night."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Money",
+      "f": "The Money"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The App",
+      "f": "The App"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Opened It",
+      "f": "When You Opened It"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Decision",
+      "f": "The Decision"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You had the fare back, you closed the app, and nobody knew.",
+    "f": "The fare back was there, the app got closed, and nobody knew."
+   },
+   "step": {
+    "m": "Open it and close it understanding it, and do not announce it.",
+    "f": "The opening and closing happen with the meaning understood, and nothing gets announced."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "The One Who Taught His Mother Video Calls",
+   "f": "The One Who Taught Her Mother Video Calls"
+  },
+  "bridge": {
+   "m": "You taught your mother the video call. The ringing started at strange hours. The call became the whole relationship.",
+   "f": "Your mother got taught the video call. Calls began arriving at strange hours. The call turned into the whole relationship."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone on a stand and a smiling face.",
+    "f": "A phone on a stand, a smiling face on the screen."
+   },
+   "traits": [
+    {
+     "m": "You teach someone you love the thing that brings them close.",
+     "f": "Someone you love gets taught the thing that brings them close."
+    },
+    {
+     "m": "You accept closeness becoming a screen.",
+     "f": "Closeness becoming a screen gets accepted."
+    },
+    {
+     "m": "Closeness coming up short is yours to carry.",
+     "f": "Closeness coming up short gets carried."
+    },
+    {
+     "m": "You tell asking from arriving.",
+     "f": "Asking and arriving are not the same."
+    },
+    {
+     "m": "You can stay patient while explaining.",
+     "f": "Patience holds while the explaining goes on."
+    },
+    {
+     "m": "You sit through a call in the middle of the night.",
+     "f": "A call in the middle of the night gets sat through."
+    },
+    {
+     "m": "You take being loved out loud.",
+     "f": "Being loved out loud is yours to take."
+    },
+    {
+     "m": "You accept a call is not a room.",
+     "f": "A call not being a room gets accepted."
+    },
+    {
+     "m": "You keep explaining the same thing again.",
+     "f": "The same thing gets explained again."
+    },
+    {
+     "m": "You learn that closeness gets made daily.",
+     "f": "Closeness turns out to get made daily."
+    },
+    {
+     "m": "You think the voice stayed with you.",
+     "f": "The voice is something you think stayed."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel further away.",
+     "f": "The feeling of being further away will come."
+    },
+    {
+     "m": "You will find the call standing in for the room.",
+     "f": "The call will be found standing in for the room."
+    },
+    {
+     "m": "You will mind a call at the wrong hour.",
+     "f": "A call at the wrong hour will land badly."
+    },
+    {
+     "m": "You will feel a screen is not enough.",
+     "f": "A screen will feel like too little."
+    },
+    {
+     "m": "You will be ashamed to cut a call short.",
+     "f": "Cutting a call short will feel too much."
+    },
+    {
+     "m": "You will keep explaining the same thing.",
+     "f": "The same explanation will keep coming."
+    },
+    {
+     "m": "The going back will be the question.",
+     "f": "The question of going back will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Teach it without hurrying.",
+     "f": "The teaching happens without hurrying."
+    },
+    {
+     "m": "Take the call at any hour.",
+     "f": "The call gets taken at any hour."
+    },
+    {
+     "m": "Say you are glad of the voice.",
+     "f": "The gladness about the voice gets said."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you taught someone a tool that keeps them at a distance, and then the calls started daily.",
+     "f": "At work a tool got taught that keeps distance, and the calls started coming daily."
+    },
+    "love": {
+     "m": "His family got taught the video call beside you, and the change showed in his face.",
+     "f": "The video call got taught to his family, and the change showed in his face."
+    },
+    "pressure": {
+     "m": "The squeeze shortens the call. The voice stays in the room.",
+     "f": "The squeeze cuts the call short. The voice stays behind in the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Lesson",
+      "f": "The First Lesson"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Became a Habit",
+      "f": "When It Became a Habit"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Call",
+      "f": "The First Call"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Year",
+      "f": "Through the Year"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You taught your mother the video call, it became the whole relationship, and a screen is not enough.",
+    "f": "The video call got taught, it became the whole relationship, and a screen is not enough."
+   },
+   "step": {
+    "m": "Teach it without hurrying, and say you are glad of the voice.",
+    "f": "The teaching happens without hurrying, and the gladness about the voice gets said."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "The One Whose Brother Wants to Go",
+   "f": "The One Whose Brother Wants to Go"
+  },
+  "bridge": {
+   "m": "Your younger brother asked you for the money to travel. You gave it. You know what comes next.",
+   "f": "The money for the trip was asked of you by your younger brother. It got given. What comes next is already known to you."
+  },
+  "detail": {
+   "image": {
+    "m": "One hand passing an envelope to another.",
+    "f": "A hand giving an envelope, another taking it."
+   },
+   "traits": [
+    {
+     "m": "You give to whoever needs to leave.",
+     "f": "Whoever needs to leave gets given to."
+    },
+    {
+     "m": "You accept the road repeating itself.",
+     "f": "The road repeating itself gets accepted."
+    },
+    {
+     "m": "You carry having helped him into what hurt you.",
+     "f": "Having helped him into the hurt gets carried."
+    },
+    {
+     "m": "You tell helping from pushing.",
+     "f": "Helping and pushing are not the same."
+    },
+    {
+     "m": "You can say what you know without scaring him.",
+     "f": "What you know gets said with no scaring in it."
+    },
+    {
+     "m": "You sit through his gladness as he goes.",
+     "f": "His gladness as he goes gets sat through."
+    },
+    {
+     "m": "You take being thought pleased.",
+     "f": "Being thought pleased is yours to take."
+    },
+    {
+     "m": "You accept your advice will not be heard.",
+     "f": "Your advice not being heard gets accepted."
+    },
+    {
+     "m": "You keep asking after him every week.",
+     "f": "The asking after him goes on weekly."
+    },
+    {
+     "m": "You turn out to be the one who sees people off.",
+     "f": "The one seeing people off turns out to be you."
+    },
+    {
+     "m": "You think giving it kept you in place.",
+     "f": "You think the giving kept you where you are."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Sending your brother is how it will sit.",
+     "f": "The feeling of having sent your brother will come."
+    },
+    {
+     "m": "You will find yourself where the one who left stood.",
+     "f": "The place the one who left stood will be yours."
+    },
+    {
+     "m": "Talk of pushing him to it will reach you.",
+     "f": "Word of you pushing him will get back to you."
+    },
+    {
+     "m": "You will mind his gladness on the way out.",
+     "f": "His gladness on the way out will land badly."
+    },
+    {
+     "m": "You will feel the words will not help.",
+     "f": "The words will feel like no help."
+    },
+    {
+     "m": "You will remember his first month.",
+     "f": "His first month will get remembered."
+    },
+    {
+     "m": "You will ask if you should have stopped him.",
+     "f": "The question of stopping him will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give it understanding it.",
+     "f": "The giving happens with the meaning understood."
+    },
+    {
+     "m": "Say what you know once.",
+     "f": "What you know gets said once."
+    },
+    {
+     "m": "Do not try to stop him.",
+     "f": "No attempt at stopping him."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone on your team asked for help leaving, and you helped.",
+     "f": "At work help got asked for by a teammate leaving, and it was given."
+    },
+    "love": {
+     "m": "His brother got helped away beside you, and what it did to him was visible.",
+     "f": "A brother got helped away beside you, and the toll showed on his face."
+    },
+    "pressure": {
+     "m": "Under pressure the giving comes fast. The price shows up later.",
+     "f": "Under pressure the giving arrives fast. The price shows up on its own."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Asking",
+      "f": "The Asking"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day He Goes",
+      "f": "The Day He Goes"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "That Week",
+      "f": "That Week"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You gave your brother the fare, you knew what was coming, and nobody said it was wrong.",
+    "f": "The fare got given to your brother, what was coming was known, and no blame came."
+   },
+   "step": {
+    "m": "Give it understanding it, and say what you know once.",
+    "f": "The giving happens with the meaning understood, and what you know gets said once."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "The One Who Got a Reference From the Old Place",
+   "f": "The One Who Got a Reference From the Old Place"
+  },
+  "bridge": {
+   "m": "The old job wrote you a reference. The words were warm. You read it more than once.",
+   "f": "A reference came from the old job. The words in it were warm. The reading of it happened more than once."
+  },
+  "detail": {
+   "image": {
+    "m": "A printed page in a hand.",
+    "f": "A printed page on the table."
+   },
+   "traits": [
+    {
+     "m": "You read kind words about yourself more than once.",
+     "f": "Kind words about you get read more than once."
+    },
+    {
+     "m": "You accept that the place you left remembers you well.",
+     "f": "The place you left remembering you well gets accepted."
+    },
+    {
+     "m": "Deserving less is a thing you carry.",
+     "f": "The sense of deserving less gets carried."
+    },
+    {
+     "m": "You tell regard from a return.",
+     "f": "Regard and a return are not the same."
+    },
+    {
+     "m": "You can thank them without going back.",
+     "f": "Thanks can be given with no going back."
+    },
+    {
+     "m": "You sit through questions about the reason.",
+     "f": "Questions about the reason get sat through."
+    },
+    {
+     "m": "You take being called regretful.",
+     "f": "Being called regretful is yours to take."
+    },
+    {
+     "m": "You accept the praise came late.",
+     "f": "The praise coming late gets accepted."
+    },
+    {
+     "m": "You keep the page.",
+     "f": "The page gets kept."
+    },
+    {
+     "m": "You learn that worth does not depend on the place.",
+     "f": "Worth turns out not to depend on the place."
+    },
+    {
+     "m": "You think leaving kept you in their minds.",
+     "f": "You think the leaving kept you in their minds."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Deserving more is how it will feel.",
+     "f": "The feeling of deserving more will come."
+    },
+    {
+     "m": "You will read it again months later.",
+     "f": "The page will get read again months later."
+    },
+    {
+     "m": "Talk of regret will reach you.",
+     "f": "Word of your regret will get back to you."
+    },
+    {
+     "m": "You will mind the praise being late.",
+     "f": "The praise being late will land badly."
+    },
+    {
+     "m": "You will feel words give nothing back.",
+     "f": "Words will feel like they give nothing back."
+    },
+    {
+     "m": "The first day at the old job will come back to you.",
+     "f": "The first day at the old job will get remembered."
+    },
+    {
+     "m": "Staying will be the thing you turn over.",
+     "f": "The question of staying will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Read it once and say thank you.",
+     "f": "One reading, and thanks after it."
+    },
+    {
+     "m": "Do not hang it up.",
+     "f": "No hanging it on a wall."
+    },
+    {
+     "m": "Thank them without going back.",
+     "f": "Thanks go out with no going back."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work written praise came from an old place, and you read it more than once.",
+     "f": "At work written praise arrived from an old place, and the reading repeated."
+    },
+    "love": {
+     "m": "One of the ones you left said a good word about you, and you kept it.",
+     "f": "A good word about you came from someone left behind, and it got kept."
+    },
+    "pressure": {
+     "m": "In the tight moment the doubt grows. The page gets read again.",
+     "f": "In the tight moment the doubt gets bigger. The page gets read more than once."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Page",
+      "f": "The Page"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When You Read It",
+      "f": "When You Read It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Read",
+      "f": "The First Read"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Year",
+      "f": "Through the Year"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Praise came from the ones you left, you read it more than once, and nobody said you were wrong.",
+    "f": "The praise came from the ones left behind, it got read more than once, and no blame came."
+   },
+   "step": {
+    "m": "Read it once, say thank you, and do not go back.",
+    "f": "One reading, thanks after it, and no going back."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "The One Who Spoke at the School",
+   "f": "The One Who Spoke at the School"
+  },
+  "bridge": {
+   "m": "They asked you to talk at a school about going abroad. You told the truth. The faces changed.",
+   "f": "A school asked you to speak about going abroad. The truth is what came out. The faces in the room changed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a classroom of boys.",
+    "f": "A woman standing in front of a classroom."
+   },
+   "traits": [
+    {
+     "m": "You tell the truth to people who want a story.",
+     "f": "The truth gets told to people who want a story."
+    },
+    {
+     "m": "You accept the enthusiasm breaking.",
+     "f": "The enthusiasm breaking gets accepted."
+    },
+    {
+     "m": "Something taken from them is a thing you carry.",
+     "f": "The sense of having taken something gets carried."
+    },
+    {
+     "m": "You tell encouraging from promising.",
+     "f": "Encouraging and promising are not the same."
+    },
+    {
+     "m": "You can explain the price without frightening them.",
+     "f": "The price gets explained with no frightening in it."
+    },
+    {
+     "m": "You sit through the quiet after it.",
+     "f": "The quiet after it gets sat through."
+    },
+    {
+     "m": "You take being told you let them down.",
+     "f": "Being told you let them down is yours to take."
+    },
+    {
+     "m": "You accept some of them going anyway.",
+     "f": "Some of them going anyway gets accepted."
+    },
+    {
+     "m": "You keep asking after the ones who went.",
+     "f": "The asking after the ones who went goes on."
+    },
+    {
+     "m": "You learn that the truth is not always a gift.",
+     "f": "The truth turns out not to be a gift every time."
+    },
+    {
+     "m": "You think saying it left you responsible.",
+     "f": "You think the saying left you responsible."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A dream taken off them is how it will feel.",
+     "f": "The feeling of taking a dream will come."
+    },
+    {
+     "m": "You will see the faces change.",
+     "f": "The faces will be seen changing."
+    },
+    {
+     "m": "Talk of letting them down will reach you.",
+     "f": "Word that you let them down will get back to you."
+    },
+    {
+     "m": "You will mind if nobody goes because of it.",
+     "f": "Nobody going because of it will land badly."
+    },
+    {
+     "m": "The words were heavy afterwards.",
+     "f": "The words will feel heavy afterwards."
+    },
+    {
+     "m": "Softer words will be wondered about.",
+     "f": "The softening of it will be wondered about."
+    },
+    {
+     "m": "You will remember one face in the room.",
+     "f": "One face in the room will get remembered."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "The truth gets said one time.",
+     "f": "One telling of the truth, and no more."
+    },
+    {
+     "m": "Do not frighten them.",
+     "f": "No frightening of them."
+    },
+    {
+     "m": "Let them choose.",
+     "f": "The choosing is left to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone new asked about the way, and you told the truth, and he went quiet.",
+     "f": "At work a newcomer asked about the way, the truth got told, and the quiet came."
+    },
+    "love": {
+     "m": "The family beside you asked about the trip, and you told them what actually happened.",
+     "f": "Questions about the trip came beside you, and what actually happened is what got told."
+    },
+    "pressure": {
+     "m": "In the tight moment the whole account comes out. The faces change.",
+     "f": "In the tight moment the account arrives whole. The faces change in the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Talk",
+      "f": "Before the Talk"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Spoke",
+      "f": "While You Spoke"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Sentence",
+      "f": "The First Sentence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "In the Room",
+      "f": "In the Room"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told the truth to a school that wanted a story, the faces changed, and nobody thanked you.",
+    "f": "The truth got told where a story was wanted, the faces changed, and no thanks came."
+   },
+   "step": {
+    "m": "Say the truth once, do not frighten them, and let them choose.",
+    "f": "The truth gets said once, no frightening follows, and the choosing is theirs."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "The One Who Found Out Late",
+   "f": "The One Who Found Out Late"
+  },
+  "bridge": {
+   "m": "Your friend died while you were away. The news reached you two days later. The funeral was already over.",
+   "f": "A friend died with you far off. Two days passed before the news arrived. The funeral had finished by then."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone on the bed in the middle of the night.",
+    "f": "A phone lighting up on the bed at midnight."
+   },
+   "traits": [
+    {
+     "m": "You can grieve where nobody sees.",
+     "f": "Grieving happens where nobody sees it."
+    },
+    {
+     "m": "You accept news arriving late.",
+     "f": "News arriving late gets accepted."
+    },
+    {
+     "m": "Not having been there is a thing you carry.",
+     "f": "The sense of not having been there gets carried."
+    },
+    {
+     "m": "You tell presence from loyalty.",
+     "f": "Presence and loyalty are not the same."
+    },
+    {
+     "m": "You can call his family from far off.",
+     "f": "A call to his family can go out from far off."
+    },
+    {
+     "m": "You sit with what distance takes.",
+     "f": "What distance takes gets sat with."
+    },
+    {
+     "m": "You take being told you did not come.",
+     "f": "Being told you did not come is yours to take."
+    },
+    {
+     "m": "You accept the mourning did not need you.",
+     "f": "The mourning not needing you gets accepted."
+    },
+    {
+     "m": "You keep his voice in mind.",
+     "f": "His voice gets kept in mind."
+    },
+    {
+     "m": "Grief needs no funeral, it turns out.",
+     "f": "Grief turns out to need no funeral."
+    },
+    {
+     "m": "You think distance kept you remembered.",
+     "f": "You think distance kept you in his mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you were not there.",
+     "f": "The feeling of not having been there will come."
+    },
+    {
+     "m": "You will hear the funeral finished.",
+     "f": "Word that the funeral finished will reach you."
+    },
+    {
+     "m": "You will mind not having seen him.",
+     "f": "Not having seen him will land badly."
+    },
+    {
+     "m": "You will feel distance took something.",
+     "f": "Distance will feel like it took something."
+    },
+    {
+     "m": "You will be afraid to call.",
+     "f": "The call will be feared."
+    },
+    {
+     "m": "You will remember the last call.",
+     "f": "The last call will get remembered."
+    },
+    {
+     "m": "You will ask if you should have gone back sooner.",
+     "f": "The question of going back sooner will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Call his family today.",
+     "f": "The call to his family goes out today."
+    },
+    {
+     "m": "Do not apologise for the absence.",
+     "f": "No apologising for the absence."
+    },
+    {
+     "m": "Remember his voice as it was.",
+     "f": "His voice gets remembered as it was."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone you liked died, and you found out after the burial.",
+     "f": "At work a death came of someone you liked, and the finding out came after the burial."
+    },
+    "love": {
+     "m": "A close loss came beside you, and that day found you far off.",
+     "f": "A close loss came beside you, and the day found you far off."
+    },
+    "pressure": {
+     "m": "Pressure brings a quiet with it. The grief walks on its own.",
+     "f": "Pressure brings the quiet along. The grief goes its own way afterwards."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Two Days Later",
+      "f": "Two Days Later"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Knew",
+      "f": "When You Knew"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "That Week",
+      "f": "That Week"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You found out late, the funeral was over, and the grief sat alone.",
+    "f": "The finding out came late, the funeral was done, and the grief sat alone."
+   },
+   "step": {
+    "m": "Call his family today, and do not apologise for the absence.",
+    "f": "The call to his family goes out today, and no apologising for the absence."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "The One Who Finally Explained",
+   "f": "The One Who Finally Explained"
+  },
+  "bridge": {
+   "m": "Someone asked the right question. You took the chair opposite him. You explained all of it. He understood. Nothing changed.",
+   "f": "A right question came on an ordinary day. The sitting went long. The whole account came out. The understanding arrived. Nothing moved."
+  },
+  "detail": {
+   "image": {
+    "m": "Two men at a table and a cold cup.",
+    "f": "A cold cup on a table, two men sitting."
+   },
+   "traits": [
+    {
+     "m": "You can explain when the question is right.",
+     "f": "The explaining happens when the question is right."
+    },
+    {
+     "m": "You accept that understanding is not change.",
+     "f": "Understanding not being change gets accepted."
+    },
+    {
+     "m": "The lateness of it is a weight you keep.",
+     "f": "The sense that it came too late gets carried."
+    },
+    {
+     "m": "You tell understanding from agreement.",
+     "f": "Understanding and agreement are not the same."
+    },
+    {
+     "m": "You can tell it with no blame in it.",
+     "f": "The telling happens with no blame in it."
+    },
+    {
+     "m": "The chair stays yours after the talking ends.",
+     "f": "Staying in the chair after the talking ends is yours."
+    },
+    {
+     "m": "You take someone understanding and not helping.",
+     "f": "Someone understanding and not helping is yours to take."
+    },
+    {
+     "m": "You accept the sitting was enough.",
+     "f": "The sitting being enough gets accepted."
+    },
+    {
+     "m": "You thank him for the question.",
+     "f": "The thanks for the question go out."
+    },
+    {
+     "m": "You learn that explaining is for you.",
+     "f": "Explaining turns out to be for you."
+    },
+    {
+     "m": "You think being understood left something with you.",
+     "f": "You think the understanding stayed with you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel it came too late.",
+     "f": "The feeling of lateness will come."
+    },
+    {
+     "m": "You will mind that nothing changed.",
+     "f": "Nothing changing will land badly."
+    },
+    {
+     "m": "You will feel the words went for nothing.",
+     "f": "The words will feel like they went for nothing."
+    },
+    {
+     "m": "Asking if he understood will feel too much.",
+     "f": "The asking whether he understood will feel too much."
+    },
+    {
+     "m": "You will feel you need to explain again.",
+     "f": "The need to explain again will come."
+    },
+    {
+     "m": "The cold cup will come back to you.",
+     "f": "The cold cup will get remembered."
+    },
+    {
+     "m": "You will ask whether it was for you.",
+     "f": "The question of who it was for will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Explain when the question is right.",
+     "f": "The explaining happens once the question is right."
+    },
+    {
+     "m": "Do not blame.",
+     "f": "No blaming."
+    },
+    {
+     "m": "Thank him for asking.",
+     "f": "The thanks for asking go out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone asked the right question, and you explained, and he understood, and nothing changed.",
+     "f": "At work a right question came, the explaining followed, the understanding arrived, and nothing moved."
+    },
+    "love": {
+     "m": "The question finally came beside you, the explaining followed, and the sitting was enough.",
+     "f": "The question finally came beside you, the explaining followed, the understanding arrived, and the sitting was enough."
+    },
+    "pressure": {
+     "m": "Under pressure the explaining gets rushed. Then the doubt about being understood.",
+     "f": "Under pressure the explaining runs fast. Then the doubt that stays."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Explained",
+      "f": "While You Explained"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You explained at last, he understood, nothing changed, and you were lighter.",
+    "f": "The explaining happened at last, the understanding came, nothing changed, and you were lighter."
+   },
+   "step": {
+    "m": "Explain when the question is right, do not blame, and thank him.",
+    "f": "The explaining happens when the question is right, no blame follows, and the thanks go out."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "The One Whose Son Was Born Far Off",
+   "f": "The One Whose Son Was Born Far Off"
+  },
+  "bridge": {
+   "m": "Your son was born in the new country. The name you chose is not from there. Your family heard it down a phone.",
+   "f": "A son was born in the new country. The name picked for him is not from there. The news travelled home down a phone line."
+  },
+  "detail": {
+   "image": {
+    "m": "A small bed in a room and low light on the wall.",
+    "f": "A small bed in a room, low light on the wall."
+   },
+   "traits": [
+    {
+     "m": "You choose a name with nobody's permission.",
+     "f": "A name gets chosen with nobody's permission."
+    },
+    {
+     "m": "You accept the new starting with you.",
+     "f": "The new starting with you gets accepted."
+    },
+    {
+     "m": "You carry the sense of a name that will divide.",
+     "f": "The sense of a dividing name gets carried."
+    },
+    {
+     "m": "You tell roots from a road.",
+     "f": "Roots and a road are not the same."
+    },
+    {
+     "m": "You can be glad with no approval.",
+     "f": "Gladness can come with no approval in it."
+    },
+    {
+     "m": "Their questions keep coming back.",
+     "f": "The questions keep coming back around."
+    },
+    {
+     "m": "You take someone minding the name.",
+     "f": "Someone minding the name is yours to take."
+    },
+    {
+     "m": "You accept your son is not from there.",
+     "f": "Your son not being from there gets accepted."
+    },
+    {
+     "m": "You keep telling him about the first place.",
+     "f": "The telling about the first place goes on."
+    },
+    {
+     "m": "You learn that roots get built again.",
+     "f": "Roots turn out to get built again."
+    },
+    {
+     "m": "You think choosing it left you responsible.",
+     "f": "You think the choosing left you responsible."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will upset someone with the name.",
+     "f": "Someone will be upset by the name."
+    },
+    {
+     "m": "You will hear the old questions from home.",
+     "f": "The old questions from home will keep coming."
+    },
+    {
+     "m": "You will feel your son is far from your origin.",
+     "f": "Your son will feel far from your origin."
+    },
+    {
+     "m": "Explaining why will feel too much.",
+     "f": "The explaining of why will feel too much."
+    },
+    {
+     "m": "Talk of cutting something off will reach you.",
+     "f": "Something getting cut off is how it will be told."
+    },
+    {
+     "m": "You will remember the first name in the family.",
+     "f": "The first name in the family will get remembered."
+    },
+    {
+     "m": "You will ask if you should have consulted.",
+     "f": "The question of consulting will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Choose it understanding it.",
+     "f": "The choosing happens with the meaning understood."
+    },
+    {
+     "m": "Tell him about the first place.",
+     "f": "Tell him where the first place is."
+    },
+    {
+     "m": "Do not apologise for the name.",
+     "f": "No apologising for the name."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you started something new under your own name, and nobody from outside had a share.",
+     "f": "At work something new started under your own name, with no outside share in it."
+    },
+    "love": {
+     "m": "A name not from there got agreed to beside you, and your family stayed silent.",
+     "f": "A name not from there was agreed to, and your family stayed silent."
+    },
+    "pressure": {
+     "m": "Pressure brings the decision alone. The explaining goes to everyone after.",
+     "f": "Pressure brings a decision made alone. You explain it to everyone after."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day He Was Born",
+      "f": "The Day He Was Born"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When They Heard",
+      "f": "When They Heard"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Years On",
+      "f": "Years On"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Day",
+      "f": "The First Day"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your son was born here, the name is not from there, and the roots started getting built again.",
+    "f": "The birth happened here, the name is not from there, and the roots began getting built again."
+   },
+   "step": {
+    "m": "Choose it understanding it, and tell him about the first place.",
+    "f": "The choosing happens with the meaning understood, and the telling about the first place goes on."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "The One the Room Did Not Ask",
+   "f": "The One the Room Did Not Ask"
+  },
+  "bridge": {
+   "m": "You sat with them after years. Nobody asked why you left. The talk was ordinary. The room was like any other room.",
+   "f": "Years later, a sitting with them happened. The question of why you left never came. The talk stayed ordinary. Nothing in the room stood out."
+  },
+  "detail": {
+   "image": {
+    "m": "A full room of people and one man sitting among them.",
+    "f": "A room full of people, a woman sitting among them."
+   },
+   "traits": [
+    {
+     "m": "You can sit in a place that became ordinary.",
+     "f": "Sitting in a place that became ordinary is possible."
+    },
+    {
+     "m": "You accept the question never coming.",
+     "f": "The question never coming gets accepted."
+    },
+    {
+     "m": "You carry the sense that this is an ending.",
+     "f": "The sense of an ending gets carried."
+    },
+    {
+     "m": "You tell making peace from saying nothing.",
+     "f": "Making peace and saying nothing are not the same."
+    },
+    {
+     "m": "You can tell it with no defence in it.",
+     "f": "The telling happens with no defence in it."
+    },
+    {
+     "m": "You sit with ordinary.",
+     "f": "Ordinary gets sat with."
+    },
+    {
+     "m": "You take nobody asking at all.",
+     "f": "Nobody asking at all is yours to take."
+    },
+    {
+     "m": "You accept the story is finished.",
+     "f": "The story being finished gets accepted."
+    },
+    {
+     "m": "You keep asking about the people.",
+     "f": "The asking about the people goes on."
+    },
+    {
+     "m": "Leaving turns out to become a memory.",
+     "f": "Leaving becomes a memory, it turns out."
+    },
+    {
+     "m": "You think leaving needed no explanation.",
+     "f": "You think the leaving needed no explanation."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be surprised nobody asked.",
+     "f": "Nobody asking will come as a surprise."
+    },
+    {
+     "m": "You will feel what you did got small.",
+     "f": "What you did will feel small afterwards."
+    },
+    {
+     "m": "The telling of it will feel too much.",
+     "f": "The telling will feel too much."
+    },
+    {
+     "m": "You will mind the ordinary.",
+     "f": "The ordinary will land oddly."
+    },
+    {
+     "m": "You will feel something went unsaid.",
+     "f": "Something unsaid will make itself felt."
+    },
+    {
+     "m": "You will remember the day you went.",
+     "f": "The day you went will get remembered."
+    },
+    {
+     "m": "You will ask if they should have minded.",
+     "f": "Whether they should have minded will be wondered at."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit there ordinary.",
+     "f": "The sitting happens as ordinary."
+    },
+    {
+     "m": "Tell it with no defence.",
+     "f": "The telling happens with no defence."
+    },
+    {
+     "m": "Ask about the people.",
+     "f": "Ask after them while you are there."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back to an old room, nobody asked why you left, and you sat.",
+     "f": "At work an old room took you back, the why was never asked, and the sitting happened."
+    },
+    "love": {
+     "m": "A sitting with the family beside you happened, and nobody raised it.",
+     "f": "The family beside you sat with you, nobody raised it, and the evening was good."
+    },
+    "pressure": {
+     "m": "When it tightens you feel you should explain. Nobody needs it.",
+     "f": "When it tightens the urge to explain arrives. Nobody needs any of it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Room",
+      "f": "The Room"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Talk",
+      "f": "Through the Talk"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "On Your Way Out",
+      "f": "On Your Way Out"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Sat Down",
+      "f": "When You Sat Down"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Years On",
+      "f": "Years On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sat in the room, nobody asked, and the room was ordinary.",
+    "f": "The sitting happened, no question came, and the room was ordinary."
+   },
+   "step": {
+    "m": "Sit there ordinary, and tell what happened with no defence.",
+    "f": "The sitting happens as ordinary, and what happened gets told with no defence."
+   }
+  }
+ }
+}
