@@ -11,6 +11,8 @@ export const senses = {
   face: null,          // {x, y, size, blink, at}  x/y normalised 0..1 in *mirrored* space
   other: null,         // a second face in the frame, same shape, no identity
   faces: 0,            // how many faces the last pass found
+  whisper: 0,          // quiet, close, voiced sound
+  rhythm: 0,           // regular beats in the room
   hand: null,          // {x, y, size, gun, at}
   level: 0,            // mic loudness 0..1
   blow: 0,             // blow confidence 0..1
@@ -23,7 +25,8 @@ let audioCtx = null, analyser = null, freq = null, timeBuf = null;
 let faceLM = null, handLM = null;
 let lastFaceRun = 0, lastHandRun = 0, faceInterval = 60, handInterval = 150;
 let lastFaceCount = -1, lastFaceErr = '', lastHandCount = -1, faceSets = 0, faceNulls = 0, lastSetAt = 0;
-let blowStreak = 0, loudStreak = 0;
+let blowStreak = 0, loudStreak = 0, whisperStreak = 0;
+let energyAvg = 0, lastOnset = 0, onsetTimes = [];
 let audioSmooth = 0;
 
 const WASM_DIR = new URL('./lib/tasks-vision/wasm', import.meta.url).href;
@@ -163,6 +166,28 @@ function analyseAudio() {
 
   senses.blow = Math.min(1, blowStreak / 4);
   senses.loud = Math.min(1, loudStreak / 3);
+
+  const isWhisper = rms > 0.012 && rms < 0.075 && flat < 0.36;
+  whisperStreak = isWhisper ? whisperStreak + 1 : Math.max(0, whisperStreak - 1);
+  senses.whisper = Math.min(1, whisperStreak / 12);
+
+  // a steady beat: onsets that keep coming at a regular interval
+  const t = performance.now();
+  if (rms > energyAvg * 1.7 + 0.02 && t - lastOnset > 170) {
+    lastOnset = t;
+    onsetTimes.push(t);
+    if (onsetTimes.length > 14) onsetTimes.shift();
+  }
+  energyAvg += (rms - energyAvg) * 0.06;
+  if (onsetTimes.length >= 5) {
+    const r = onsetTimes.slice(-5);
+    const d = [];
+    for (let i = 1; i < r.length; i++) d.push(r[i] - r[i - 1]);
+    const m = d.reduce((a, b) => a + b, 0) / d.length;
+    const v = d.reduce((a, b) => a + (b - m) * (b - m), 0) / d.length;
+    const cv = m ? Math.sqrt(v) / m : 9;
+    senses.rhythm = (cv < 0.32 && m > 240 && m < 1200 && t - r[r.length - 1] < 1400) ? 1 : 0;
+  } else senses.rhythm = 0;
 }
 
 // ---- vision --------------------------------------------------------------
@@ -210,15 +235,19 @@ function readFace(result) {
     };
   } else senses.other = null;
 
-  let blink = 0;
+  let blink = 0, jaw = 0, smile = 0;
   const bs = result.faceBlendshapes && result.faceBlendshapes[primary.i];
   if (bs && bs.categories) {
-    let l = 0, r = 0;
+    let l = 0, r = 0, sl = 0, sr = 0;
     for (const c of bs.categories) {
       if (c.categoryName === 'eyeBlinkLeft') l = c.score;
       else if (c.categoryName === 'eyeBlinkRight') r = c.score;
+      else if (c.categoryName === 'jawOpen') jaw = c.score;
+      else if (c.categoryName === 'mouthSmileLeft') sl = c.score;
+      else if (c.categoryName === 'mouthSmileRight') sr = c.score;
     }
     blink = Math.max(l, r);
+    smile = (sl + sr) / 2;
   }
 
   senses.face = {
@@ -226,6 +255,8 @@ function readFace(result) {
     y: (primary.b.minY + primary.b.maxY) / 2,
     size: primary.b.w,
     blink,
+    jaw,
+    smile,
     at: performance.now()
   };
   senses.lastFaceAt = performance.now();

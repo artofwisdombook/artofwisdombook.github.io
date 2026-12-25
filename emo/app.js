@@ -1,6 +1,6 @@
-// app.js — the face, the mood and the voice.
-// Two eyes on a black screen. They follow his face, blink with him, flinch when he blows
-// or points a finger at them. It does not talk: it chirps, coos and grumbles, like EMO does.
+// app.js — the face, the mood and the voice. v2.
+// Eyes and a mouth on a black screen, driven by one expression state.
+// It does not talk: it chirps, coos, grumbles and hums.
 
 import { senses, startCamera, startMic, loadFaceModel, loadHandModel, tick, hasCamera, debug as sensesDebug, probe, frameShot } from './senses.js';
 
@@ -12,22 +12,17 @@ const chipCam = document.getElementById('chip-cam');
 const chipMic = document.getElementById('chip-mic');
 
 let W = 0, H = 0, DPR = 1;
-
 function resize() {
   DPR = Math.min(window.devicePixelRatio || 1, 2.5);
-  W = window.innerWidth;
-  H = window.innerHeight;
-  cv.width = Math.round(W * DPR);
-  cv.height = Math.round(H * DPR);
-  cv.style.width = W + 'px';
-  cv.style.height = H + 'px';
+  W = window.innerWidth; H = window.innerHeight;
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  cv.style.width = W + 'px'; cv.style.height = H + 'px';
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
 }
 addEventListener('resize', resize);
 addEventListener('orientationchange', () => setTimeout(resize, 200));
 
-// ---- sound --------------------------------------------------------------
-// Everything is synthesised here, so there is nothing to download and nothing to license.
+// ---- sound: everything is synthesised here ------------------------------
 
 let actx = null, master = null;
 function audio() {
@@ -35,47 +30,37 @@ function audio() {
     const AC = window.AudioContext || window.webkitAudioContext;
     actx = new AC();
     master = actx.createGain();
-    master.gain.value = 0.55;
+    master.gain.value = 0.5;
     master.connect(actx.destination);
   }
   if (actx.state === 'suspended') actx.resume().catch(() => {});
   return actx;
 }
-
 function blip(o) {
-  const a = audio();
-  const dur = o.dur || 0.12;
-  const t0 = a.currentTime + (o.delay || 0);
-  const osc = a.createOscillator();
-  const g = a.createGain();
+  const a = audio(), dur = o.dur || 0.12, t0 = a.currentTime + (o.delay || 0);
+  const osc = a.createOscillator(), g = a.createGain();
   osc.type = o.type || 'sine';
   osc.frequency.setValueAtTime(o.f0, t0);
   if (o.f1) osc.frequency.exponentialRampToValueAtTime(Math.max(40, o.f1), t0 + dur);
   g.gain.setValueAtTime(0.0001, t0);
-  g.gain.linearRampToValueAtTime(o.gain || 0.14, t0 + 0.012);
+  g.gain.linearRampToValueAtTime(o.gain || 0.13, t0 + 0.012);
   g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
   osc.connect(g).connect(master);
-  osc.start(t0);
-  osc.stop(t0 + dur + 0.03);
+  osc.start(t0); osc.stop(t0 + dur + 0.03);
 }
-
 function noise(o) {
-  const a = audio();
-  const dur = o.dur || 0.2;
-  const t0 = a.currentTime + (o.delay || 0);
+  const a = audio(), dur = o.dur || 0.2, t0 = a.currentTime + (o.delay || 0);
   const len = Math.max(1, Math.floor(a.sampleRate * dur));
-  const buf = a.createBuffer(1, len, a.sampleRate);
-  const d = buf.getChannelData(0);
+  const buf = a.createBuffer(1, len, a.sampleRate), d = buf.getChannelData(0);
   for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
-  const src = a.createBufferSource();
-  src.buffer = buf;
+  const src = a.createBufferSource(); src.buffer = buf;
   const f = a.createBiquadFilter();
   f.type = 'bandpass';
   f.frequency.setValueAtTime(o.f0 || 1200, t0);
   f.frequency.exponentialRampToValueAtTime(Math.max(80, o.f1 || 300), t0 + dur);
-  f.Q.value = 1.1;
+  f.Q.value = o.q || 1.1;
   const g = a.createGain();
-  g.gain.setValueAtTime(o.gain || 0.10, t0);
+  g.gain.setValueAtTime(o.gain || 0.09, t0);
   g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
   src.connect(f).connect(g).connect(master);
   src.start(t0);
@@ -84,172 +69,192 @@ function noise(o) {
 let lastSfx = 0;
 function sfx(name) {
   const now = performance.now();
-  if (now - lastSfx < 120) return;   // never two sounds on top of each other
+  if (now - lastSfx < 110) return;
   lastSfx = now;
   switch (name) {
-    case 'greet':                       // a rising three-note chirp
-      blip({ f0: 520, f1: 760, dur: 0.09, type: 'sine', gain: 0.13 });
-      blip({ f0: 780, f1: 1040, dur: 0.10, delay: 0.10, gain: 0.13 });
-      blip({ f0: 1050, f1: 1200, dur: 0.10, delay: 0.21, gain: 0.11 });
+    case 'greet':
+      blip({ f0: 520, f1: 760, dur: 0.09, gain: 0.12 });
+      blip({ f0: 780, f1: 1040, dur: 0.10, delay: 0.10, gain: 0.12 });
+      blip({ f0: 1050, f1: 1200, dur: 0.10, delay: 0.21, gain: 0.10 });
       break;
-    case 'warm':                        // the one it remembers: a trill
-      for (let i = 0; i < 5; i++) blip({ f0: 900 + i * 90, f1: 1000 + i * 95, dur: 0.055, delay: i * 0.055, gain: 0.10 });
+    case 'warm':
+      for (let i = 0; i < 5; i++) blip({ f0: 900 + i * 90, f1: 1000 + i * 95, dur: 0.055, delay: i * 0.055, gain: 0.09 });
       break;
-    case 'happy':                       // being petted
-      blip({ f0: 880, f1: 1240, dur: 0.075, gain: 0.12 });
-      blip({ f0: 1240, f1: 980, dur: 0.09, delay: 0.08, gain: 0.10 });
+    case 'happy':
+      blip({ f0: 880, f1: 1240, dur: 0.075, gain: 0.11 });
+      blip({ f0: 1240, f1: 980, dur: 0.09, delay: 0.08, gain: 0.09 });
       break;
-    case 'trill':                       // delighted
-      for (let i = 0; i < 4; i++) blip({ f0: 1100 + (i % 2) * 220, f1: 1250 + (i % 2) * 200, dur: 0.05, delay: i * 0.052, gain: 0.09 });
+    case 'trill':
+      for (let i = 0; i < 4; i++) blip({ f0: 1100 + (i % 2) * 220, f1: 1250 + (i % 2) * 200, dur: 0.05, delay: i * 0.052, gain: 0.08 });
       break;
-    case 'coo':                         // content, half asleep
-      blip({ f0: 300, f1: 430, dur: 0.28, type: 'sine', gain: 0.10 });
-      blip({ f0: 430, f1: 330, dur: 0.34, delay: 0.26, gain: 0.09 });
+    case 'giggle':
+      for (let i = 0; i < 6; i++) blip({ f0: 700 + (i % 3) * 160, f1: 900 + (i % 3) * 150, dur: 0.045, delay: i * 0.075, gain: 0.07 });
       break;
-    case 'grumble':                     // complaining after the blow
-      blip({ f0: 130, f1: 92, dur: 0.34, type: 'sawtooth', gain: 0.10 });
-      blip({ f0: 138, f1: 96, dur: 0.34, type: 'sawtooth', gain: 0.08, delay: 0.01 });
-      noise({ dur: 0.3, f0: 500, f1: 180, gain: 0.05, delay: 0.02 });
+    case 'coo':
+      blip({ f0: 300, f1: 430, dur: 0.28, gain: 0.09 });
+      blip({ f0: 430, f1: 330, dur: 0.34, delay: 0.26, gain: 0.08 });
       break;
-    case 'squeak':                      // the finger gun
-      blip({ f0: 1400, f1: 420, dur: 0.20, type: 'sine', gain: 0.13 });
-      blip({ f0: 900, f1: 300, dur: 0.16, delay: 0.14, gain: 0.08 });
+    case 'grumble':
+      blip({ f0: 130, f1: 92, dur: 0.34, type: 'sawtooth', gain: 0.09 });
+      blip({ f0: 138, f1: 96, dur: 0.34, type: 'sawtooth', gain: 0.07, delay: 0.01 });
+      noise({ dur: 0.3, f0: 500, f1: 180, gain: 0.04, delay: 0.02 });
       break;
-    case 'startle':                     // a loud bang in the room
-      noise({ dur: 0.12, f0: 2400, f1: 600, gain: 0.13 });
-      blip({ f0: 760, f1: 300, dur: 0.16, delay: 0.02, type: 'triangle', gain: 0.11 });
+    case 'squeak':
+      blip({ f0: 1400, f1: 420, dur: 0.20, gain: 0.12 });
+      blip({ f0: 900, f1: 300, dur: 0.16, delay: 0.14, gain: 0.07 });
       break;
-    case 'sigh':                        // bored
-      noise({ dur: 0.55, f0: 900, f1: 260, gain: 0.055 });
-      blip({ f0: 400, f1: 240, dur: 0.5, type: 'sine', gain: 0.06, delay: 0.03 });
+    case 'startle':
+      noise({ dur: 0.12, f0: 2400, f1: 600, gain: 0.12 });
+      blip({ f0: 760, f1: 300, dur: 0.16, delay: 0.02, type: 'triangle', gain: 0.10 });
       break;
-    case 'hmm':                         // thinking / looking around
-      blip({ f0: 620, f1: 540, dur: 0.09, gain: 0.09 });
-      blip({ f0: 560, f1: 470, dur: 0.13, delay: 0.11, gain: 0.08 });
+    case 'gasp':
+      blip({ f0: 380, f1: 900, dur: 0.13, gain: 0.10 });
+      noise({ dur: 0.18, f0: 900, f1: 2400, gain: 0.05 });
       break;
-    case 'boop':                        // a tap
-      blip({ f0: 980, f1: 780, dur: 0.07, type: 'triangle', gain: 0.10 });
+    case 'sigh':
+      noise({ dur: 0.55, f0: 900, f1: 260, gain: 0.05 });
+      blip({ f0: 400, f1: 240, dur: 0.5, gain: 0.05, delay: 0.03 });
+      break;
+    case 'hmm':
+      blip({ f0: 620, f1: 540, dur: 0.09, gain: 0.08 });
+      blip({ f0: 560, f1: 470, dur: 0.13, delay: 0.11, gain: 0.07 });
+      break;
+    case 'boop':
+      blip({ f0: 980, f1: 780, dur: 0.07, type: 'triangle', gain: 0.09 });
+      break;
+    case 'nibble':
+      for (let i = 0; i < 3; i++) noise({ dur: 0.07, f0: 1800, f1: 700, gain: 0.07, delay: i * 0.16 });
+      break;
+    case 'chomp':
+      noise({ dur: 0.12, f0: 900, f1: 220, gain: 0.10 });
+      blip({ f0: 200, f1: 120, dur: 0.10, type: 'triangle', gain: 0.07 });
+      break;
+    case 'sneeze':
+      noise({ dur: 0.16, f0: 1800, f1: 400, gain: 0.12 });
+      blip({ f0: 520, f1: 180, dur: 0.18, delay: 0.06, type: 'triangle', gain: 0.09 });
+      break;
+    case 'hiccup':
+      blip({ f0: 700, f1: 380, dur: 0.07, type: 'square', gain: 0.07 });
+      break;
+    case 'kiss':
+      blip({ f0: 600, f1: 900, dur: 0.07, gain: 0.09 });
+      blip({ f0: 900, f1: 1400, dur: 0.08, delay: 0.07, gain: 0.08 });
+      break;
+    case 'cheer':
+      [523, 659, 784, 1046].forEach((f, i) => blip({ f0: f, f1: f * 1.02, dur: 0.11, delay: i * 0.09, type: 'triangle', gain: 0.09 }));
+      noise({ dur: 0.4, f0: 3000, f1: 1200, gain: 0.04, delay: 0.1 });
+      break;
+    case 'hum':
+      [392, 440, 523, 440].forEach((f, i) => blip({ f0: f, f1: f * 0.99, dur: 0.22, delay: i * 0.2, gain: 0.07 }));
+      break;
+    case 'snore':
+      noise({ dur: 0.7, f0: 320, f1: 140, gain: 0.05, q: 2.5 });
+      noise({ dur: 0.5, f0: 200, f1: 420, gain: 0.03, delay: 0.8, q: 2.5 });
+      break;
+    case 'scratch':
+      for (let i = 0; i < 5; i++) noise({ dur: 0.05, f0: 2400 + i * 200, f1: 1600, gain: 0.04, delay: i * 0.14 });
+      break;
+    case 'beat':
+      blip({ f0: 110, f1: 70, dur: 0.10, gain: 0.16 });
+      break;
+    case 'pop':
+      blip({ f0: 900, f1: 1500, dur: 0.05, type: 'triangle', gain: 0.09 });
+      break;
+    case 'whistle':
+      blip({ f0: 900, f1: 1500, dur: 0.16, gain: 0.07 });
+      blip({ f0: 1500, f1: 1100, dur: 0.14, delay: 0.16, gain: 0.06 });
       break;
   }
 }
 
-// ---- pose ---------------------------------------------------------------
+// ---- the expression state ----------------------------------------------
+// Eyes and mouth are one system: every behaviour sets both together.
 
-const BASE = { open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1 };
-const P = Object.assign({ gx: 0, gy: 0 }, BASE);   // what is drawn
-const T = Object.assign({ gx: 0, gy: 0 }, BASE);   // what it is easing towards
-
-const RATE = { open: 0.26, wide: 0.11, squint: 0.16, tilt: 0.10, ox: 0.085, oy: 0.085, scale: 0.085, glow: 0.10, gx: 0.16, gy: 0.16 };
+const BASE = {
+  open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1,
+  mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0
+};
+const P = Object.assign({ gx: 0, gy: 0 }, BASE);
+const T = Object.assign({ gx: 0, gy: 0 }, BASE);
+const RATE = {
+  open: 0.30, wide: 0.14, squint: 0.18, tilt: 0.10, ox: 0.09, oy: 0.09, scale: 0.09, glow: 0.10,
+  gx: 0.16, gy: 0.16, mOpen: 0.34, mCurve: 0.16, mW: 0.20, tongue: 0.20, wavy: 0.20
+};
 
 let poseToken = 0;
-function pose(p, holdMs, after) {
+function act(steps, tail) {
   const token = ++poseToken;
-  Object.assign(T, p);
-  setTimeout(() => {
-    if (token !== poseToken) return;
-    Object.assign(T, BASE);
-    if (after) after();
-  }, holdMs);
+  let t = 0;
+  for (const s of steps) {
+    setTimeout(() => { if (token !== poseToken) return; Object.assign(T, BASE, s.p); }, t);
+    t += s.d || 0;
+  }
+  setTimeout(() => { if (token !== poseToken) return; Object.assign(T, BASE); }, t + (tail || 0));
 }
+
+// ---- mood ---------------------------------------------------------------
+
+const MOODS = ['bored', 'content', 'playful', 'sleepy', 'annoyed', 'excited'];
+const COL = {
+  content: ['#ffffff', '#a9f6ff', '#46d9f7', '#0f93c6'],
+  playful: ['#ffffff', '#b6ffe8', '#35e0b8', '#0f9c78'],
+  excited: ['#ffffff', '#d8f8ff', '#7fe4ff', '#2fa8e0'],
+  sleepy: ['#eef8ff', '#c2e2f2', '#6fa5c0', '#2e5f7a'],
+  annoyed: ['#fff4de', '#ffd9a1', '#ffab4a', '#c2701a'],
+  bored: ['#eef7fa', '#b6d8e4', '#6f9fb2', '#3a6478']
+};
+let mood = 'content';
+let moodUntil = performance.now() + 40000;
+const moodBias = { bored: 0, content: 0, playful: 0, sleepy: 0, annoyed: 0, excited: 0 };
+
+function clockMood() {
+  const h = new Date().getHours();
+  if (h >= 23 || h < 6) return 'sleepy';
+  if (h < 10) return 'content';
+  if (h >= 18 && h < 23) return 'playful';
+  return 'content';
+}
+function setMood(m, ms, quiet) {
+  if (m === mood) return;
+  mood = m;
+  moodUntil = performance.now() + (ms || 45000);
+  if (quiet) return;
+  if (m === 'playful' || m === 'excited') sfx('trill');
+  else if (m === 'annoyed') sfx('grumble');
+  else if (m === 'sleepy') sfx('coo');
+}
+function nudge(m, by) { moodBias[m] = (moodBias[m] || 0) + (by || 1); }
+
+// ---- fx state -----------------------------------------------------------
+
+const fx = {
+  candles: null,      // {lit:n, at:time}
+  glyph: null,        // {kind, until, prog}
+  sparkles: [],
+  dark: 0,            // 0..1 curtain for peekaboo
+  squash: 0           // dance bounce
+};
+
+function sparkle(n) {
+  for (let i = 0; i < n; i++) {
+    fx.sparkles.push({
+      x: (Math.random() - 0.5) * W * 0.6, y: (Math.random() - 0.5) * H * 0.3,
+      vx: (Math.random() - 0.5) * 40, vy: -30 - Math.random() * 60,
+      life: 1, r: 1.5 + Math.random() * 2.5
+    });
+  }
+}
+function showGlyph(kind, ms) { fx.glyph = { kind, until: performance.now() + (ms || 2600), prog: 0 }; }
 
 // ---- blinking -----------------------------------------------------------
 
 let blinkStart = -1, blinkDur = 150, nextBlinkAt = 1200, doubleBlinkAt = -1;
-let sensedBlink = 0;
-
+let sensedBlink = 0, forcedBlink = 0;
 function scheduleBlink(now) { nextBlinkAt = now + 2400 + Math.random() * 4200; }
 function startBlink(now) {
   blinkStart = now;
   blinkDur = 120 + Math.random() * 60;
   if (Math.random() < 0.22) doubleBlinkAt = now + blinkDur + 190;
-}
-
-// ---- memory of him ------------------------------------------------------
-// Cheap, local, and only ever on this device: how many times it has seen him.
-
-const MEM_KEY = 'emo.visits.v1';
-let mem = { visits: 0, last: 0 };
-try { mem = Object.assign(mem, JSON.parse(localStorage.getItem(MEM_KEY) || '{}')); } catch (e) {}
-
-function rememberVisit() {
-  const now = Date.now();
-  const backSoon = mem.visits > 0 && now - (mem.last || 0) < 1000 * 60 * 60 * 24 * 7;
-  mem = { visits: (mem.visits || 0) + 1, last: now, backSoon };
-  try { localStorage.setItem(MEM_KEY, JSON.stringify(mem)); } catch (e) {}
-  return backSoon;
-}
-
-// ---- reactions ----------------------------------------------------------
-
-let lastBlowAt = 0, lastLoudAt = 0, lastGunAt = 0, gunSince = 0;
-let lastOtherAt = 0, sulkUntil = 0;
-let lastInteractAt = 0, lastSeenQuip = 0, leftAt = 0;
-
-function happy(ms) {
-  pose({ squint: 0.92, open: 1, oy: -3, scale: 1.03, glow: 1.15 }, ms || 700);
-}
-
-function greet(now, warm) {
-  pose({ open: 1.1, wide: 0.6, scale: 1.05, glow: 1.25, oy: -4 }, 620, () => {
-    happy(520);
-    if (warm) { doubleBlinkAt = performance.now() + 300; }
-  });
-  sfx(warm ? 'warm' : 'greet');
-  lastSeenQuip = now;
-}
-
-function reactBlow(now) {
-  lastBlowAt = now;
-  lastInteractAt = now;
-  const dir = Math.random() < 0.5 ? -1 : 1;
-  // leans away like something hit it in the face, then complains
-  pose({ ox: dir * W * 0.15, oy: H * 0.05, tilt: dir * 0.10, scale: 0.89, squint: 0.6, wide: 0.45, glow: 0.85 }, 950, () => {
-    pose({ ox: dir * W * 0.03, squint: 0.25, scale: 1.0 }, 420, () => {
-      pose({ squint: 0.95, open: 0.8 }, 520);
-      sfx(Math.random() < 0.55 ? 'grumble' : 'trill');
-    });
-  });
-  sfx('squeak');
-  buzz(18);
-}
-
-function reactLoud(now) {
-  lastLoudAt = now;
-  pose({ wide: 1, open: 1.15, oy: -10, scale: 1.06, glow: 1.35 }, 480, () => {
-    pose({ gx: Math.random() < 0.5 ? -0.8 : 0.8, wide: 0.35 }, 500);
-  });
-  sfx('startle');
-}
-
-function reactGun(now, handX) {
-  lastGunAt = now;
-  lastInteractAt = now;
-  const away = handX > 0.5 ? -1 : 1;
-  // ducks and shuts its eyes, the way EMO does
-  pose({ ox: away * W * 0.17, oy: H * 0.055, tilt: away * 0.12, scale: 0.87, wide: 1, open: 0.18, squint: 1, glow: 1.2 }, 700, () => {
-    pose({ ox: away * W * 0.06, open: 1.05, squint: 0.2, scale: 0.95 }, 420, () => {
-      pose({ squint: 0.8, open: 0.9 }, 380, () => sfx('grumble'));
-    });
-  });
-  sfx('squeak');
-  buzz([12, 40, 12]);
-}
-
-function reactOther(now, other) {
-  lastOtherAt = now;
-  sulkUntil = now + 6500;
-  const side = other.x > 0.5 ? 1 : -1;
-  // looks at whoever just walked in
-  pose({ gx: clamp((other.x - 0.5) * 2.4, -1, 1), gy: clamp((other.y - 0.5) * 2.4, -1, 1) * 0.6,
-         open: 1.06, wide: 0.4, tilt: side * 0.04 }, 850, () => {
-    // then turns its back on him and sulks
-    pose({ gx: -side * 0.9, gy: 0.3, tilt: -side * 0.10, squint: 0.5, open: 0.92, scale: 0.97, glow: 0.75 }, 2400, () => sfx('coo'));
-  });
-  sfx('hmm');
-}
-
-function buzz(pattern) {
-  try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {}
 }
 
 // ---- drawing ------------------------------------------------------------
@@ -269,29 +274,23 @@ function roundedPath(x, y, w, h, r) {
   ctx.closePath();
 }
 
-function drawEye(cx, cy, w, h, dome, gx, gy, glow) {
+function drawEye(cx, cy, w, h, dome, gx, gy, glow, col) {
   const r = Math.min(w, h) * 0.36;
   const top = Math.min(r, h * 0.5);
   const bottom = dome ? 0 : Math.min(r, h * 0.5);
-
   ctx.save();
-  ctx.shadowColor = 'rgba(70,220,255,' + (0.55 * glow) + ')';
+  ctx.shadowColor = 'rgba(90,220,255,' + (0.5 * glow) + ')';
   ctx.shadowBlur = 34 * glow;
   const g = ctx.createLinearGradient(cx, cy - h / 2, cx, cy + h / 2);
-  g.addColorStop(0, '#ffffff');
-  g.addColorStop(0.28, '#a9f6ff');
-  g.addColorStop(0.72, '#46d9f7');
-  g.addColorStop(1, '#0f93c6');
+  g.addColorStop(0, col[0]); g.addColorStop(0.28, col[1]); g.addColorStop(0.72, col[2]); g.addColorStop(1, col[3]);
   ctx.fillStyle = g;
   roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
   ctx.fill();
   ctx.restore();
-
   ctx.save();
   roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
   ctx.clip();
-  const px = cx + gx * w * 0.20;
-  const py = cy + gy * h * 0.16;
+  const px = cx + gx * w * 0.20, py = cy + gy * h * 0.16;
   ctx.beginPath();
   ctx.ellipse(px, py, w * 0.175, Math.max(1, h * 0.20), 0, 0, Math.PI * 2);
   ctx.fillStyle = 'rgba(3,10,15,0.90)';
@@ -303,29 +302,118 @@ function drawEye(cx, cy, w, h, dome, gx, gy, glow) {
   ctx.restore();
 }
 
+function drawMouth(halfW, open, curve, tongue, wavy, glow, col) {
+  const h = Math.max(2.2, open * halfW * 1.25);
+  const N = 18;
+  const edge = (u) => curve * halfW * 0.24 * (1 - u * u) + wavy * halfW * 0.10 * Math.sin(u * Math.PI * 2.4);
+  ctx.save();
+  ctx.shadowColor = 'rgba(90,220,255,' + (0.42 * glow) + ')';
+  ctx.shadowBlur = 22 * glow;
+  ctx.beginPath();
+  for (let i = 0; i <= N; i++) {
+    const u = -1 + (2 * i) / N;
+    const y = edge(u);
+    if (i === 0) ctx.moveTo(u * halfW, y); else ctx.lineTo(u * halfW, y);
+  }
+  for (let i = N; i >= 0; i--) {
+    const u = -1 + (2 * i) / N;
+    ctx.lineTo(u * halfW, edge(u) + h * (1 - u * u * 0.55));
+  }
+  ctx.closePath();
+  const g = ctx.createLinearGradient(0, -halfW * 0.2, 0, h + halfW * 0.2);
+  g.addColorStop(0, col[1]); g.addColorStop(1, col[3]);
+  ctx.fillStyle = g;
+  ctx.fill();
+  ctx.restore();
+
+  if (open > 0.22) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(0, edge(0) * 0.45 + h * 0.52, halfW * 0.66, Math.max(1.5, h * 0.40), 0, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(2,8,12,0.88)';
+    ctx.fill();
+    ctx.restore();
+  }
+  if (tongue > 0.03) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(0, h * 0.62 + curve * halfW * 0.1, halfW * 0.30 * tongue, h * 0.34 * tongue, 0, 0, Math.PI * 2);
+    ctx.fillStyle = '#ff8fa8';
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+function drawGlyph(kind, a, prog) {
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.strokeStyle = '#9fe9ff';
+  ctx.fillStyle = '#9fe9ff';
+  ctx.lineWidth = Math.max(2, W * 0.008);
+  ctx.lineCap = 'round';
+  const s = Math.min(W, H) * 0.075;
+  if (kind === 'fist') {
+    roundedPath(-s * 0.5, -s * 0.42, s, s * 0.84, [s * 0.22, s * 0.22, s * 0.22, s * 0.22]);
+    ctx.fill();
+  } else if (kind === 'flat') {
+    roundedPath(-s * 0.45, -s * 0.5, s * 0.9, s, [s * 0.2, s * 0.2, s * 0.2, s * 0.2]);
+    ctx.stroke();
+    for (let i = -1; i <= 1; i++) { ctx.beginPath(); ctx.moveTo(i * s * 0.22, -s * 0.5); ctx.lineTo(i * s * 0.22, -s * 0.15); ctx.stroke(); }
+  } else if (kind === 'v') {
+    ctx.beginPath(); ctx.moveTo(-s * 0.3, s * 0.4); ctx.lineTo(-s * 0.1, -s * 0.45); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(s * 0.3, s * 0.4); ctx.lineTo(s * 0.1, -s * 0.45); ctx.stroke();
+  } else if (kind === 'squiggle') {
+    ctx.beginPath();
+    const n = 40, lim = Math.max(1, Math.floor(n * prog));
+    for (let i = 0; i <= lim; i++) {
+      const t = i / n, x = -s + 2 * s * t, y = Math.sin(t * Math.PI * 3) * s * 0.42;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  } else if (kind === 'heart') {
+    ctx.beginPath();
+    ctx.moveTo(0, s * 0.45);
+    ctx.bezierCurveTo(-s * 0.9, -s * 0.15, -s * 0.35, -s * 0.75, 0, -s * 0.25);
+    ctx.bezierCurveTo(s * 0.35, -s * 0.75, s * 0.9, -s * 0.15, 0, s * 0.45);
+    ctx.fill();
+  } else if (kind === 'note') {
+    ctx.beginPath(); ctx.ellipse(-s * 0.2, s * 0.3, s * 0.22, s * 0.17, -0.4, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(0, s * 0.3); ctx.lineTo(0, -s * 0.5); ctx.lineTo(s * 0.4, -s * 0.35); ctx.stroke();
+  } else if (kind === 'star') {
+    ctx.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 ? s * 0.24 : s * 0.55;
+      const th = -Math.PI / 2 + i * Math.PI / 5;
+      const x = Math.cos(th) * r, y = Math.sin(th) * r;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+}
+
 function render(now) {
   for (const k in RATE) P[k] += (T[k] - P[k]) * RATE[k];
 
   let ownBlink = 0;
   if (blinkStart > 0) {
     const t = (now - blinkStart) / blinkDur;
-    if (t >= 1) blinkStart = -1;
-    else ownBlink = Math.sin(Math.PI * Math.min(1, t));
+    if (t >= 1) blinkStart = -1; else ownBlink = Math.sin(Math.PI * Math.min(1, t));
   }
   if (doubleBlinkAt > 0 && now >= doubleBlinkAt) { doubleBlinkAt = -1; startBlink(now); }
   if (now > nextBlinkAt && blinkStart < 0) { startBlink(now); scheduleBlink(now); }
-  const blink = Math.max(ownBlink, sensedBlink * 0.85);
+  const blink = Math.max(ownBlink, sensedBlink * 0.85, forcedBlink);
 
-  const breath = Math.sin(now * 0.0011) * 2.2;
+  const breath = Math.sin(now * 0.0011) * 2.2 + Math.sin(now * 0.011) * fx.squash * 8;
   const sway = Math.sin(now * 0.00047) * 3.2;
+  const col = COL[mood] || COL.content;
 
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-  ctx.fillStyle = '#000000';
+  ctx.fillStyle = '#000';
   ctx.fillRect(0, 0, W, H);
 
   const cx = W / 2 + P.ox + sway;
-  const cy = H * 0.46 + P.oy + breath;
-
+  const cy = H * 0.44 + P.oy + breath;
   const glowR = Math.max(W, H) * 0.62;
   const rg = ctx.createRadialGradient(cx, cy, 0, cx, cy, glowR);
   rg.addColorStop(0, 'rgba(26,96,124,0.30)');
@@ -334,9 +422,9 @@ function render(now) {
   ctx.fillStyle = rg;
   ctx.fillRect(0, 0, W, H);
 
-  const u = Math.min(W * 0.86, H * 0.60);
-  const ew = u * 0.33;
-  const gap = ew * 0.66;
+  const u = Math.min(W * 0.86, H * 0.56);
+  const ew = u * 0.32;
+  const gap = ew * 0.62;
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
   const eh = ew * open;
@@ -348,9 +436,63 @@ function render(now) {
   ctx.rotate(P.tilt);
   ctx.scale(P.scale, P.scale);
   const off = gap / 2 + wEye / 2;
-  drawEye(-off, 0, wEye, eh, dome, P.gx, P.gy, P.glow);
-  drawEye(off, 0, wEye, eh, dome, P.gx, P.gy, P.glow);
+  drawEye(-off, 0, wEye, eh, dome, P.gx, P.gy, P.glow, col);
+  drawEye(off, 0, wEye, eh, dome, P.gx, P.gy, P.glow, col);
+
+  // the mouth lives under the eyes and moves with them
+  ctx.save();
+  ctx.translate(0, ew * 0.80);
+  drawMouth(ew * 0.72 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
   ctx.restore();
+
+  // candles for the birthday
+  if (fx.candles) {
+    const n = 3, gapC = ew * 0.30;
+    for (let i = 0; i < n; i++) {
+      const x = (i - 1) * gapC;
+      const lit = i < fx.candles.lit;
+      const yTop = ew * 1.05;
+      ctx.fillStyle = lit ? '#ffe9b8' : '#5a6a72';
+      roundedPath(x - ew * 0.035, yTop, ew * 0.07, ew * 0.30, [2, 2, 2, 2]);
+      ctx.fill();
+      if (lit) {
+        const fl = 0.8 + Math.sin(now * 0.02 + i) * 0.2;
+        ctx.beginPath();
+        ctx.ellipse(x, yTop - ew * 0.06 * fl, ew * 0.035, ew * 0.075 * fl, 0, 0, Math.PI * 2);
+        ctx.fillStyle = '#ffd36e';
+        ctx.shadowColor = '#ffb347';
+        ctx.shadowBlur = 18;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+    }
+  }
+
+  if (fx.glyph) {
+    if (now > fx.glyph.until) fx.glyph = null;
+    else {
+      const left = fx.glyph.until - now;
+      const a = Math.min(1, left / 400);
+      ctx.save();
+      ctx.translate(0, ew * 1.55);
+      drawGlyph(fx.glyph.kind, a, fx.glyph.prog);
+      ctx.restore();
+    }
+  }
+  ctx.restore();
+
+  // sparkles
+  for (let i = fx.sparkles.length - 1; i >= 0; i--) {
+    const s = fx.sparkles[i];
+    s.x += s.vx * 0.016; s.y += s.vy * 0.016; s.life -= 0.012;
+    if (s.life <= 0) { fx.sparkles.splice(i, 1); continue; }
+    ctx.globalAlpha = Math.max(0, s.life);
+    ctx.fillStyle = '#bff3ff';
+    ctx.beginPath();
+    ctx.arc(cx + s.x, cy + s.y, s.r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
 
   const vg = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.30, W / 2, H / 2, Math.max(W, H) * 0.78);
   vg.addColorStop(0, 'rgba(0,0,0,0)');
@@ -358,35 +500,310 @@ function render(now) {
   ctx.fillStyle = vg;
   ctx.fillRect(0, 0, W, H);
 
-  const gl = ctx.createLinearGradient(0, 0, W, H);
-  gl.addColorStop(0, 'rgba(255,255,255,0.035)');
-  gl.addColorStop(0.35, 'rgba(255,255,255,0.00)');
-  gl.addColorStop(1, 'rgba(255,255,255,0.015)');
-  ctx.fillStyle = gl;
-  ctx.fillRect(0, 0, W, H);
+  if (fx.dark > 0.01) {
+    ctx.fillStyle = 'rgba(0,0,0,' + fx.dark + ')';
+    ctx.fillRect(0, 0, W, H);
+  }
 }
 
-// ---- mind ---------------------------------------------------------------
+// ---- expressions --------------------------------------------------------
 
-let nextWander = 0, nextIdleAt = 0, idleIndex = 0;
-let dragging = false, dragStart = 0, dragMoved = 0, dragTimer = null;
-let metOnce = false;
+const EX = {
+  smile:  { mOpen: 0.12, mCurve: 0.75, squint: 0.35, open: 0.92 },
+  grin:   { mOpen: 0.34, mCurve: 0.95, squint: 0.55, open: 0.85, glow: 1.15 },
+  laugh:  { mOpen: 0.55, mCurve: 0.90, squint: 0.80, open: 0.50, oy: -4 },
+  oh:     { mOpen: 0.62, mW: 0.55, mCurve: 0.00, wide: 1, open: 1.10 },
+  flat:   { mOpen: 0.06, mCurve: 0.00, squint: 0.15, open: 0.85 },
+  wavy:   { mOpen: 0.10, mCurve: 0.00, wavy: 0.85, squint: 0.10 },
+  yawn:   { mOpen: 0.95, mW: 0.75, mCurve: 0.10, open: 0.08, oy: 3 },
+  tongue: { mOpen: 0.45, mCurve: 0.60, tongue: 1, squint: 0.50, open: 0.75 },
+  nibble: { mOpen: 0.26, mW: 0.50, mCurve: 0.30, open: 0.80, oy: -2 },
+  blow:   { mOpen: 0.30, mW: 0.45, mCurve: 0.00 },
+  sad:    { mOpen: 0.10, mCurve: -0.60, squint: 0.30, open: 0.80, oy: 4 },
+  shy:    { mOpen: 0.15, mCurve: 0.50, squint: 0.60, open: 0.70, gx: -0.5 },
+  sleep:  { mOpen: 0.08, mCurve: 0.15, open: 0.30, oy: 5 },
+  peek:   { mOpen: 0.55, mCurve: 0.80, open: 0.60, wide: 0.4 }
+};
+const S = (a, b) => Object.assign({}, a, b);
 
+// ---- the behaviour library ---------------------------------------------
+
+const B = {};
+function beh(id, def) { B[id] = Object.assign({ id, w: 1, moods: null, cd: 9000, idle: true, run: null }, def); }
+
+// idle behaviours
+beh('look_around', { w: 1.2, cd: 6000, moods: { bored: 1.6, content: 1, playful: 1, sleepy: 0.5, annoyed: 0.8, excited: 0.8 },
+  run: () => { sfx('hmm'); act([{ p: S(EX.smile, { gx: -1, tilt: -0.05 }), d: 700 }, { p: S(EX.smile, { gx: 1, tilt: 0.05 }), d: 700 }, { p: S(EX.wavy, { gx: 0.2 }), d: 500 }]); } });
+
+beh('stretch', { w: 1, cd: 20000, moods: { sleepy: 2.4, content: 2, bored: 1.2 },
+  run: () => { act([{ p: S(EX.sleep, { oy: 4 }), d: 500 }, { p: { open: 1.15, wide: 0.6, mOpen: 0.55, mCurve: 0.2, oy: -6 }, d: 600 }, { p: EX.smile, d: 500 }]); sfx('coo'); } });
+
+beh('yawn', { w: 1.1, cd: 24000, moods: { sleepy: 3.2, bored: 1.2 },
+  run: () => { act([{ p: EX.yawn, d: 1100 }, { p: S(EX.sleep, {}), d: 500 }, { p: EX.smile, d: 400 }]); sfx('sigh'); } });
+
+beh('doze', { w: 1, cd: 30000, moods: { sleepy: 3 },
+  run: () => { act([{ p: S(EX.sleep, { oy: 6 }), d: 1600 }, { p: EX.smile, d: 400 }]); sfx('snore'); } });
+
+beh('dance', { w: 1.2, cd: 18000, moods: { playful: 3, excited: 3 },
+  run: () => {
+    let i = 0;
+    const iv = setInterval(() => {
+      fx.squash = i % 2 ? 1 : -1;
+      Object.assign(T, S(EX.grin, { tilt: i % 2 ? 0.10 : -0.10, oy: i % 2 ? -8 : 2, gx: i % 2 ? 0.4 : -0.4 }));
+      sfx('beat');
+      if (++i > 7) { clearInterval(iv); fx.squash = 0; Object.assign(T, BASE); sfx('trill'); }
+    }, 300);
+  } });
+
+beh('draw', { w: 1, cd: 26000, moods: { content: 2.2, bored: 2, playful: 1.2 },
+  run: () => {
+    showGlyph('squiggle', 3000); sfx('scratch');
+    const iv = setInterval(() => { if (fx.glyph) fx.glyph.prog = Math.min(1, fx.glyph.prog + 0.06); else clearInterval(iv); }, 90);
+    act([{ p: S(EX.smile, { gx: -0.7, oy: 3 }), d: 900 }, { p: S(EX.smile, { gx: 0.7, oy: 3 }), d: 900 }, { p: S(EX.grin, { gx: 0, oy: -2 }), d: 800 }], 300);
+    setTimeout(() => sfx('trill'), 2100);
+  } });
+
+beh('rps', { w: 1.1, cd: 20000, moods: { playful: 3, excited: 2 },
+  run: () => {
+    const pick = ['fist', 'flat', 'v'][Math.floor(Math.random() * 3)];
+    showGlyph('fist', 300); sfx('beat');
+    setTimeout(() => { showGlyph('flat', 300); sfx('beat'); }, 320);
+    setTimeout(() => { showGlyph('v', 300); sfx('beat'); }, 640);
+    setTimeout(() => { showGlyph(pick, 2200); sfx(Math.random() < 0.5 ? 'cheer' : 'grumble'); }, 960);
+    act([{ p: EX.wavy, d: 600 }, { p: S(EX.grin, { oy: -4 }), d: 700 }, { p: EX.smile, d: 500 }]);
+  } });
+
+beh('tease', { w: 1.2, cd: 16000, moods: { playful: 3.2, excited: 1.5 },
+  run: () => { sfx('pop'); act([{ p: S(EX.tongue, { scale: 1.14, oy: -6 }), d: 260 }, { p: S(EX.tongue, { scale: 0.95 }), d: 500 }, { p: EX.grin, d: 500 }]); } });
+
+beh('sneeze', { w: 0.8, cd: 28000, moods: { sleepy: 1, content: 1, bored: 1, playful: 1, annoyed: 1, excited: 1 },
+  run: () => {
+    act([{ p: S(EX.wavy, { oy: -3 }), d: 400 }, { p: S(EX.wavy, { oy: -6 }), d: 400 }, { p: S(EX.oh, { oy: 6, scale: 0.94 }), d: 500 }, { p: EX.smile, d: 400 }]);
+    sfx('hmm'); setTimeout(() => sfx('sneeze'), 800);
+  } });
+
+beh('hum', { w: 0.9, cd: 24000, moods: { content: 2.4, sleepy: 1.2 },
+  run: () => { sfx('hum'); act([{ p: S(EX.smile, { gx: -0.4, tilt: -0.04 }), d: 800 }, { p: S(EX.smile, { gx: 0.4, tilt: 0.04 }), d: 800 }], 300); } });
+
+beh('hiccup', { w: 0.7, cd: 22000, moods: { content: 1, bored: 1, playful: 1, sleepy: 1, annoyed: 1, excited: 1 },
+  run: () => { sfx('hiccup'); act([{ p: S(EX.oh, { oy: -8, scale: 1.03 }), d: 140 }, { p: EX.smile, d: 260 }]); } });
+
+beh('kiss', { w: 0.9, cd: 20000, moods: { content: 2, playful: 1.6 },
+  run: () => { showGlyph('heart', 2000); sfx('kiss'); act([{ p: S(EX.shy, { oy: -3 }), d: 600 }, { p: EX.grin, d: 600 }]); } });
+
+beh('cheer', { w: 1, cd: 20000, moods: { excited: 3.2, playful: 2 },
+  run: () => { sfx('cheer'); sparkle(26); act([{ p: S(EX.grin, { oy: -10, scale: 1.06, wide: 0.6 }), d: 400 }, { p: S(EX.grin, { oy: 2, scale: 0.98 }), d: 300 }, { p: EX.grin, d: 500 }]); } });
+
+beh('peekaboo', { w: 1.1, cd: 24000, moods: { playful: 3, excited: 1.4 },
+  run: () => {
+    forcedBlink = 1;
+    act([{ p: S(EX.sleep, { oy: 2 }), d: 900 }]);
+    setTimeout(() => { fx.dark = 0.85; }, 200);
+    setTimeout(() => { fx.dark = 0; forcedBlink = 0; sfx('pop'); sparkle(10); Object.assign(T, S(EX.peek, { oy: -6, scale: 1.05 })); }, 1500);
+    setTimeout(() => { Object.assign(T, BASE); sfx('giggle'); }, 2300);
+  } });
+
+beh('grumble', { w: 1, cd: 14000, moods: { annoyed: 3.4, bored: 1.2 },
+  run: () => { sfx('grumble'); act([{ p: S(EX.flat, { tilt: -0.06 }), d: 700 }, { p: S(EX.flat, { tilt: 0.06 }), d: 700 }]); } });
+
+beh('nod_off', { w: 0.9, cd: 32000, moods: { sleepy: 3, bored: 1.2 },
+  run: () => {
+    act([{ p: S(EX.sleep, {}), d: 1800 }]);
+    sfx('snore');
+    setTimeout(() => { sfx('startle'); Object.assign(T, S(EX.oh, { oy: -8 })); }, 1900);
+    setTimeout(() => { Object.assign(T, EX.smile); }, 2500);
+  } });
+
+beh('whistle', { w: 0.8, cd: 26000, moods: { content: 2, bored: 1.4 },
+  run: () => { showGlyph('note', 1800); sfx('whistle'); act([{ p: S(EX.smile, { gx: 0.6, tilt: 0.05 }), d: 900 }, { p: EX.smile, d: 500 }]); } });
+
+beh('curious', { w: 1.2, cd: 12000, moods: { bored: 1.4, content: 1.2, playful: 1, excited: 1, sleepy: 0.6, annoyed: 0.7 },
+  run: () => { act([{ p: S(EX.oh, { gx: 0.8, gy: -0.7, oy: -4 }), d: 700 }, { p: S(EX.smile, { gx: 0.2 }), d: 400 }]); sfx('hmm'); } });
+
+beh('shiver', { w: 0.7, cd: 22000, moods: { sleepy: 1.4, annoyed: 1.2, bored: 0.8 },
+  run: () => {
+    let i = 0; sfx('squeak');
+    const iv = setInterval(() => { Object.assign(T, S(EX.wavy, { tilt: i % 2 ? 0.09 : -0.09, ox: i % 2 ? 4 : -4 })); if (++i > 5) { clearInterval(iv); Object.assign(T, BASE); } }, 70);
+  } });
+
+beh('proud', { w: 0.9, cd: 24000, moods: { content: 2, excited: 1.4 },
+  run: () => { act([{ p: S(EX.grin, { scale: 1.05, oy: -5, glow: 1.25 }), d: 900 }, { p: EX.smile, d: 500 }]); sfx('trill'); } });
+
+// triggered behaviours
+beh('gun_duck', { idle: false, cd: 4000,
+  run: (now, x) => { const away = x > 0.5 ? -1 : 1; sfx('squeak'); buzz([12, 40, 12]); act([{ p: { ox: away * W * 0.17, oy: H * 0.05, tilt: away * 0.12, scale: 0.87, open: 0.15, squint: 1, wide: 0.9, mOpen: 0.05, mCurve: -0.5, glow: 1.2 }, d: 700 }, { p: S(EX.oh, { ox: away * W * 0.06, scale: 0.95 }), d: 450 }, { p: EX.sad, d: 500 }], 200); setTimeout(() => sfx('grumble'), 1200); } });
+
+beh('gun_stand', { idle: false, cd: 4000,
+  run: () => { sfx('pop'); act([{ p: S(EX.flat, { wide: 0.3, scale: 1.04 }), d: 500 }, { p: S(EX.grin, { tongue: 0.6, oy: -4 }), d: 600 }, { p: EX.smile, d: 400 }], 100); setTimeout(() => sfx('giggle'), 900); } });
+
+beh('gun_sulk', { idle: false, cd: 4000,
+  run: () => { sfx('grumble'); act([{ p: S(EX.flat, { gx: -0.9, tilt: -0.08 }), d: 900 }, { p: S(EX.sad, { gx: -0.6 }), d: 700 }], 200); } });
+
+beh('blow_back', { idle: false, cd: 3000,
+  run: () => {
+    const dir = Math.random() < 0.5 ? -1 : 1;
+    sfx('squeak'); buzz(18);
+    act([{ p: { ox: dir * W * 0.15, oy: H * 0.05, tilt: dir * 0.10, scale: 0.89, open: 0.35, squint: 0.6, mOpen: 0.10, mCurve: -0.5, glow: 0.85 }, d: 700 }, { p: S(EX.oh, { ox: dir * W * 0.03 }), d: 450 }, { p: S(EX.flat, {}), d: 500 }], 200);
+    setTimeout(() => sfx(Math.random() < 0.55 ? 'grumble' : 'trill'), 1300);
+  } });
+
+beh('blow_lean_in', { idle: false, cd: 3000,
+  run: () => { sfx('trill'); act([{ p: S(EX.grin, { scale: 1.05, oy: -4 }), d: 600 }, { p: S(EX.laugh, {}), d: 500 }], 200); } });
+
+beh('cake', { idle: false, cd: 90000,
+  run: () => {
+    fx.candles = { lit: 3 }; lastTrig.candle = performance.now(); sfx('cheer'); sparkle(18);
+    act([{ p: S(EX.grin, { oy: -6, glow: 1.3 }), d: 900 }, { p: S(EX.smile, { oy: -2 }), d: 1200 }], 9000);
+  } });
+
+beh('tap_happy', { idle: false, cd: 1200,
+  run: () => { sfx('boop'); act([{ p: S(EX.grin, { oy: -4, scale: 1.04, glow: 1.15 }), d: 500 }], 150); setTimeout(() => sfx('happy'), 160); } });
+
+beh('pet_hold', { idle: false, cd: 1500,
+  run: () => { sfx('trill'); buzz(10); act([{ p: S(EX.laugh, { open: 0.45, squint: 1, scale: 1.05, glow: 1.25 }), d: 1200 }], 200); } });
+
+beh('pet_away', { idle: false, cd: 2000,
+  run: () => { sfx('grumble'); act([{ p: S(EX.flat, { ox: W * 0.05, tilt: 0.07 }), d: 800 }, { p: S(EX.sad, {}), d: 500 }]); } });
+
+beh('startle_loud', { idle: false, cd: 4000,
+  run: () => { sfx('startle'); act([{ p: S(EX.oh, { oy: -10, scale: 1.06, glow: 1.35 }), d: 450 }, { p: S(EX.oh, { gx: Math.random() < 0.5 ? -0.9 : 0.9, wide: 0.4 }), d: 600 }, { p: EX.smile, d: 400 }]); } });
+
+beh('whisper_lean', { idle: false, cd: 6000,
+  run: () => { sfx('coo'); act([{ p: S(EX.shy, { scale: 1.08, oy: -5, glow: 1.2 }), d: 1100 }, { p: EX.smile, d: 500 }]); } });
+
+beh('laugh_along', { idle: false, cd: 5000,
+  run: () => { sfx('giggle'); act([{ p: S(EX.laugh, { oy: -5, scale: 1.04 }), d: 260 }, { p: S(EX.laugh, { oy: 2 }), d: 260 }, { p: S(EX.laugh, { oy: -4 }), d: 260 }, { p: EX.grin, d: 500 }]); } });
+
+beh('surprise_mouth', { idle: false, cd: 6000,
+  run: () => { sfx('gasp'); act([{ p: S(EX.oh, { oy: -8, scale: 1.05, wide: 1 }), d: 800 }, { p: EX.smile, d: 500 }]); } });
+
+beh('food_nuzzle', { idle: false, cd: 8000,
+  run: () => {
+    sfx('nibble');
+    act([{ p: S(EX.nibble, { oy: -3, scale: 1.05 }), d: 400 }, { p: S(EX.nibble, { oy: 0, scale: 1.02 }), d: 400 }, { p: S(EX.tongue, { oy: -2 }), d: 500 }, { p: EX.grin, d: 500 }], 200);
+    setTimeout(() => sfx('chomp'), 1000);
+  } });
+
+beh('lean_near', { idle: false, cd: 12000,
+  run: () => { sfx('coo'); act([{ p: S(EX.shy, { scale: 1.10, oy: -6, glow: 1.2 }), d: 900 }, { p: EX.smile, d: 500 }]); } });
+
+beh('look_for_him', { idle: false, cd: 14000,
+  run: () => { act([{ p: S(EX.sad, { gx: -0.9, tilt: -0.05 }), d: 700 }, { p: S(EX.sad, { gx: 0.9, tilt: 0.05 }), d: 700 }], 200); sfx('coo'); } });
+
+beh('other_face_sulk', { idle: false, cd: 15000,
+  run: (now, x) => {
+    const side = x > 0.5 ? 1 : -1;
+    sfx('hmm');
+    act([{ p: S(EX.oh, { gx: side, oy: -4 }), d: 850 }, { p: S(EX.sad, { gx: -side * 0.9, tilt: -side * 0.10, oy: 3 }), d: 2200 }], 400);
+    setTimeout(() => sfx('coo'), 2400);
+  } });
+
+beh('poke_back', { idle: false, cd: 2500,
+  run: () => { sfx('pop'); act([{ p: S(EX.tongue, { scale: 1.12, oy: -5 }), d: 240 }, { p: S(EX.grin, {}), d: 500 }]); } });
+
+beh('wake_up', { idle: false, cd: 3000,
+  run: () => { sfx('startle'); act([{ p: S(EX.oh, { oy: -9, scale: 1.06 }), d: 400 }, { p: S(EX.smile, { oy: 0 }), d: 600 }]); } });
+
+// ---- the scheduler ------------------------------------------------------
+
+const hist = [];
+const lastRun = {};
+function fire(id, now, arg) {
+  const b = B[id];
+  if (!b || !b.run) return false;
+  if (hist.length && hist[hist.length - 1] === id && now - (lastRun[id] || 0) < 2500) return false;
+  lastRun[id] = now;
+  hist.push(id);
+  if (hist.length > 14) hist.shift();
+  b.run(now, arg);
+  return true;
+}
+function pickIdle(now) {
+  const pool = [];
+  let total = 0;
+  const recent = hist.slice(-5);
+  for (const id in B) {
+    const b = B[id];
+    if (!b.idle) continue;
+    if (lastRun[id] && now - lastRun[id] < b.cd) continue;
+    if (recent.indexOf(id) >= 0) continue;
+    let w = b.w;
+    if (b.moods) w *= (b.moods[mood] != null ? b.moods[mood] : 0.06);
+    if (w <= 0) continue;
+    pool.push([id, w]); total += w;
+  }
+  if (!pool.length) return null;
+  let r = Math.random() * total;
+  for (const e of pool) { r -= e[1]; if (r <= 0) return e[0]; }
+  return pool[pool.length - 1][0];
+}
+
+function buzz(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} }
 function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
 
+// ---- memory of him ------------------------------------------------------
+
+const MEM_KEY = 'emo.visits.v2';
+let mem = { visits: 0, last: 0 };
+try { mem = Object.assign(mem, JSON.parse(localStorage.getItem(MEM_KEY) || '{}')); } catch (e) {}
+function rememberVisit() {
+  const now = Date.now();
+  const backSoon = mem.visits > 0 && now - (mem.last || 0) < 6048e5;
+  mem = { visits: (mem.visits || 0) + 1, last: now, backSoon };
+  try { localStorage.setItem(MEM_KEY, JSON.stringify(mem)); } catch (e) {}
+  return backSoon;
+}
+
+// ---- the mind -----------------------------------------------------------
+
+let asleep = false, nextIdleAt = 0, nextWander = 0, lastInteractAt = 0, startedAt = 0;
+let gunSince = 0, lastTapAt = 0, tapCount = 0;
+const lastTrig = {};
+
+function wake() {
+  if (!asleep) return;
+  asleep = false; forcedBlink = 0;
+  fire('wake_up', performance.now());
+  setMood('content', 30000);
+}
+
+function extinguish() {
+  if (!fx.candles || fx.candles.lit <= 0) return;
+  fx.candles.lit--;
+  sfx('pop');
+  if (fx.candles.lit === 0) {
+    setTimeout(() => { sfx('cheer'); sparkle(40); fire('cheer', performance.now()); }, 200);
+    setTimeout(() => { fx.candles = null; }, 6000);
+  }
+}
+
+function onBlow(now) {
+  if (fx.candles && fx.candles.lit > 0) { extinguish(); return; }
+  if (mood === 'playful' || mood === 'excited') { fire('blow_lean_in', now); nudge('playful', 1); }
+  else { fire('blow_back', now); nudge('annoyed', 1.4); setMood('annoyed', 22000, true); }
+}
+
+function onGun(now, x) {
+  if (mood === 'playful' || mood === 'excited') { fire('gun_stand', now); nudge('playful', 0.6); }
+  else if (mood === 'annoyed') { fire('gun_sulk', now); }
+  else { fire('gun_duck', now, x); nudge('annoyed', 1.2); setMood('annoyed', 18000, true); }
+}
+
 function mind(now) {
-  const f = senses.face;
-  const hand = senses.hand;
+  const f = senses.face, hand = senses.hand;
 
-  if (senses.faces >= 2 && senses.other && now - lastOtherAt > 15000) reactOther(now, senses.other);
+  // asleep: only a touch or a loud noise brings it back
+  if (!asleep && mood === 'sleepy' && now - lastInteractAt > 45000) {
+    asleep = true; forcedBlink = 0.92; sfx('snore');
+    act([{ p: S(EX.sleep, { oy: 6 }), d: 3000 }], 0);
+  }
+  if (asleep && (senses.loud > 0.6 || senses.blow > 0.6)) wake();
 
-  if (!dragging && now > sulkUntil) {
+  if (!dragging && !asleep) {
     if (f) {
       T.gx = clamp((f.x - 0.5) * 2.4, -1, 1) * 0.85;
       T.gy = clamp((f.y - 0.5) * 2.4, -1, 1) * 0.7;
       sensedBlink += (f.blink - sensedBlink) * 0.5;
-      if (!metOnce) { metOnce = true; greet(now, !!mem.backSoon); }
-      leftAt = 0;
     } else if (hand) {
       T.gx = clamp((hand.x - 0.5) * 2.4, -1, 1) * 0.75;
       T.gy = clamp((hand.y - 0.5) * 2.4, -1, 1) * 0.55;
@@ -401,41 +818,66 @@ function mind(now) {
     }
   }
 
-  // it noticed he left
-  if (senses.cam && senses.faceModel && !f) {
-    if (!leftAt) leftAt = now;
-    else if (now - leftAt > 14000 && now - lastSeenQuip > 30000) {
-      // looks around for him, a little put out
-      pose({ gx: -0.9, tilt: -0.05 }, 700, () => pose({ gx: 0.9, tilt: 0.05 }, 700, () => sfx('coo')));
-      lastSeenQuip = now;
+  if (!asleep) {
+    if (senses.blow > 0.9 && now - (lastTrig.blow || 0) > 2600) { lastTrig.blow = now; lastInteractAt = now; onBlow(now); }
+    if (senses.loud > 0.9 && now - (lastTrig.loud || 0) > 5000) { lastTrig.loud = now; lastInteractAt = now; fire('startle_loud', now); nudge('annoyed', 0.8); }
+    if (senses.whisper > 0.9 && now - (lastTrig.whisper || 0) > 9000) { lastTrig.whisper = now; lastInteractAt = now; fire('whisper_lean', now); nudge('content', 1); }
+    if (senses.rhythm && mood !== 'sleepy' && now - (lastTrig.dance || 0) > 22000) { lastTrig.dance = now; fire('dance', now); }
+    if (hand && hand.gun) {
+      if (!gunSince) gunSince = now;
+      if (now - gunSince > 200 && now - (lastTrig.gun || 0) > 5000) { lastTrig.gun = now; gunSince = 0; onGun(now, hand.x); }
+    } else gunSince = 0;
+    if (f) {
+      if (f.jaw > 0.62 && f.smile > 0.55 && now - (lastTrig.laugh || 0) > 11000) {
+        lastTrig.laugh = now; fire('laugh_along', now); nudge('playful', 1); setMood('playful', 25000, true);
+      } else if (f.jaw > 0.62 && f.smile < 0.32 && now - (lastTrig.surprise || 0) > 7000) {
+        lastTrig.surprise = now; fire('surprise_mouth', now);
+      }
+      if (f.size > 0.52 && now - (lastTrig.near || 0) > 14000) { lastTrig.near = now; fire('lean_near', now); }
+      if (f.size < 0.10 && now - (lastTrig.far || 0) > 16000) { lastTrig.far = now; fire('look_for_him', now); }
     }
-  } else leftAt = 0;
+    if (hand && hand.size > 0.40 && !hand.gun && now - (lastTrig.food || 0) > 9000) {
+      lastTrig.food = now; fire('food_nuzzle', now); nudge('content', 1.2);
+    }
+    if (senses.faces >= 2 && senses.other && now - (lastTrig.other || 0) > 15000) {
+      lastTrig.other = now; fire('other_face_sulk', now, senses.other.x);
+    }
+  }
 
-  if (senses.blow > 0.9 && now - lastBlowAt > 2600) reactBlow(now);
-  if (senses.loud > 0.9 && now - lastLoudAt > 5000) reactLoud(now);
-
-  if (hand && hand.gun) {
-    if (!gunSince) gunSince = now;
-    if (now - gunSince > 240 && now - lastGunAt > 5200) { reactGun(now, hand.x); gunSince = 0; }
-  } else gunSince = 0;
-
-  // never frozen: small things it does on its own
+  // something of its own, often enough that it is never still
   if (now > nextIdleAt) {
-    nextIdleAt = now + 9000 + Math.random() * 16000;
-    if (!dragging && now - lastInteractAt > 6000) {
-      const r = idleIndex++ % 5;
-      if (r === 0) { pose({ gx: Math.random() < 0.5 ? -1 : 1, tilt: (Math.random() - 0.5) * 0.06 }, 900, () => sfx('hmm')); }
-      else if (r === 1) { doubleBlinkAt = now + 120; }
-      else if (r === 2) { pose({ open: 0.25, squint: 0.6, oy: 4 }, 700, () => sfx('coo')); }
-      else if (r === 3) { pose({ wide: 0.7, open: 1.1, scale: 1.04 }, 450, () => happy(400)); }
-      else { sfx('sigh'); pose({ open: 0.6, oy: 6, tilt: 0.05 }, 900); }
+    const gap = asleep ? 15000
+      : mood === 'sleepy' ? 11000 + Math.random() * 12000
+      : (mood === 'excited' || mood === 'playful') ? 3200 + Math.random() * 2800
+      : 5000 + Math.random() * 5500;
+    nextIdleAt = now + gap;
+    if (!asleep && now - lastInteractAt > 2500) {
+      const id = pickIdle(now);
+      if (id) fire(id, now);
     }
+  }
+
+  // mood drifts, and the clock has a say
+  if (now > moodUntil) {
+    const base = clockMood();
+    const score = {};
+    for (const m of MOODS) score[m] = (m === base ? 2.2 : 0.6) + (moodBias[m] || 0) + Math.random() * 1.3;
+    score[mood] = (score[mood] || 0) + 1.4;
+    let best = mood;
+    for (const m of MOODS) if (score[m] > score[best]) best = m;
+    for (const m of MOODS) moodBias[m] = (moodBias[m] || 0) * 0.35;
+    setMood(best, 28000 + Math.random() * 32000, true);
+  }
+
+  if (fx.candles) {
+    if (now - (lastTrig.candle || 0) > 25000) { fx.candles = null; }
+    if (senses.blow > 0.75) extinguish();
   }
 }
 
 // ---- input --------------------------------------------------------------
 
-let started = false, startedAt = 0;
+let started = false, dragging = false, dragStart = 0, dragMoved = 0, dragTimer = null;
 
 function setChip(el, state) {
   el.classList.remove('on', 'no');
@@ -467,32 +909,21 @@ async function begin() {
   chipsEl.classList.add('live');
   audio();
   rememberVisit();
+  lastInteractAt = performance.now();
+  nextIdleAt = performance.now() + 3000;
 
   try {
     if (!matchMedia('(display-mode: standalone)').matches && document.documentElement.requestFullscreen) {
       await document.documentElement.requestFullscreen().catch(() => {});
     }
   } catch (e) {}
-
   wakeLock();
 
   if (!hasCamera()) return;
-
-  // a second try, now that there has been a tap
   if (!senses.cam) await tryCamera();
-
-  try {
-    await startMic();
-    setChip(chipMic, 'on');
-  } catch (e) {
-    setChip(chipMic, 'no');
-  }
-
-  if (!senses.cam) { pose({ squint: 0.8, open: 0.85 }, 900, () => sfx('coo')); }
+  try { await startMic(); setChip(chipMic, 'on'); } catch (e) { setChip(chipMic, 'no'); }
+  if (!senses.cam) { act([{ p: S(EX.sad, {}), d: 900 }, { p: EX.smile, d: 500 }]); sfx('coo'); }
 }
-
-// the eyes go looking for him as soon as the page opens, without waiting for a tap
-setTimeout(() => { if (!started) tryCamera(); }, 400);
 
 let wakeLockRef = null;
 async function wakeLock() {
@@ -503,29 +934,22 @@ async function wakeLock() {
     }
   } catch (e) {}
 }
-
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && started && !wakeLockRef) wakeLock();
-});
+document.addEventListener('visibilitychange', () => { if (!document.hidden && started && !wakeLockRef) wakeLock(); });
 
 cv.addEventListener('pointerdown', (e) => {
   lastInteractAt = performance.now();
-  if (!started) { begin(); }
-  // the eyes go to the finger straight away
+  if (!started) begin();
+  if (asleep) wake();
+  dragging = true; dragStart = performance.now(); dragMoved = 0;
   T.gx = clamp((e.clientX / W - 0.5) * 2.4, -1, 1);
   T.gy = clamp((e.clientY / H - 0.5) * 2.4, -1, 1);
-  dragging = true;
-  dragStart = performance.now();
-  dragMoved = 0;
   clearTimeout(dragTimer);
   dragTimer = setTimeout(() => {
     if (dragging && dragMoved < 14) {
-      // held down: being petted
-      pose({ squint: 1, open: 0.5, scale: 1.05, glow: 1.25 }, 1100);
-      sfx('trill');
-      buzz(10);
+      fire('pet_hold', performance.now());
+      nudge('content', 1.5); setMood('content', 40000, true);
     }
-  }, 620);
+  }, 600);
   try { cv.setPointerCapture(e.pointerId); } catch (err) {}
 }, { passive: true });
 
@@ -541,12 +965,14 @@ cv.addEventListener('pointermove', (e) => {
 cv.addEventListener('pointerup', () => {
   clearTimeout(dragTimer);
   const quick = performance.now() - dragStart < 260 && dragMoved < 14;
-  dragging = false;
-  T.ox = 0; T.oy = 0;
+  dragging = false; T.ox = 0; T.oy = 0;
   if (quick && started) {
-    pose({ squint: 0.9, oy: -4, scale: 1.04, glow: 1.15 }, 620);
-    sfx('boop');
-    if (Math.random() < 0.5) setTimeout(() => sfx('happy'), 140);
+    const now = performance.now();
+    tapCount = now - lastTapAt < 420 ? tapCount + 1 : 1;
+    lastTapAt = now;
+    if (tapCount >= 3) { tapCount = 0; fire('poke_back', now); }
+    else if (mood === 'annoyed' || mood === 'sleepy') fire('pet_away', now);
+    else { fire('tap_happy', now); nudge('content', 0.6); }
   }
 }, { passive: true });
 
@@ -571,6 +997,11 @@ if ('serviceWorker' in navigator) {
   addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
 }
 requestAnimationFrame(frame);
+setTimeout(() => { if (!started) tryCamera(); }, 400);
 
-// a small hook so the build can be checked from outside without touching the page
-window.__emo = { senses, P, T, sfx, mem, debug: sensesDebug, probe, frameShot };
+window.__emo = {
+  senses, P, T, sfx, mem, B, debug: sensesDebug, probe, frameShot,
+  mood: () => mood, hist: () => hist.slice(), fire: (id) => fire(id, performance.now()),
+  state: () => ({ mood, asleep, forcedBlink: +forcedBlink.toFixed(2), sensedBlink: +sensedBlink.toFixed(2), blinkStart: Math.round(blinkStart), open: +P.open.toFixed(2), Topen: +T.open.toFixed(2), squint: +P.squint.toFixed(2), mOpen: +P.mOpen.toFixed(2) }),
+  count: () => Object.keys(B).length
+};
