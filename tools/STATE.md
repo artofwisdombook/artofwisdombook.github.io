@@ -741,3 +741,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d31 done x3: warns his friend about a partnership - something in the papers - and the friend says he trusts the man, then reads the papers again.
 - 32 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
 - Remaining: d32, d33, d34, d35.
+- d32 done x3: writes his father a page he could never say out loud; the father reads it and looks at him without a word. The voice in writing, a different room and a different instrument.
+- 33 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
+- Remaining: d33, d34, d35.

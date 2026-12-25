@@ -6334,5 +6334,203 @@
     "f": "One person gets warned today about something you saw."
    }
   }
+ },
+ "32": {
+  "name": {
+   "m": "The One Who Writes What He Cannot Say",
+   "f": "The One Who Writes What She Cannot Say"
+  },
+  "bridge": {
+   "m": "There is a lot between you and your father that was never said. You sat and wrote him a page. You put it in his hand. He sat and read it. Then he looked at you without a word.",
+   "f": "A lot sits between you and your father, never said. A page got written, in your hand. It was put in his hand. He read it there. Then his eyes came to you, and no word followed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table, writing a page in his own hand.",
+    "f": "A woman at a table, writing a page in her own hand."
+   },
+   "traits": [
+    {
+     "m": "You can write what you cannot say.",
+     "f": "What cannot be said can be written."
+    },
+    {
+     "m": "You keep it to one word.",
+     "f": "One word is what it gets kept to."
+    },
+    {
+     "m": "You say it without cutting.",
+     "f": "It gets said without a cut."
+    },
+    {
+     "m": "You can send it never to be answered.",
+     "f": "Sending it without an answer can be done."
+    },
+    {
+     "m": "You leave it and do not wait.",
+     "f": "It gets left, and the waiting does not happen."
+    },
+    {
+     "m": "You would rather the truth than a long silence.",
+     "f": "The truth is worth more to you than a long silence."
+    },
+    {
+     "m": "You can start without a preamble.",
+     "f": "The starting happens without a preamble."
+    },
+    {
+     "m": "You can wait out a late answer.",
+     "f": "A slow answer gets room, not pressure."
+    },
+    {
+     "m": "You can let it be read alone.",
+     "f": "It being read alone can be let happen."
+    },
+    {
+     "m": "You are learning to say it aloud after.",
+     "f": "Saying it aloud after is coming easier."
+    },
+    {
+     "m": "You remember written words stay.",
+     "f": "That written words stay gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you sent something that will not come back.",
+     "f": "Sending something that will not come back is how it will feel."
+    },
+    {
+     "m": "You will find yourself waiting for an answer.",
+     "f": "Waiting for an answer is where you will end up."
+    },
+    {
+     "m": "You will carry old words afterwards.",
+     "f": "Old words will get carried afterwards."
+    },
+    {
+     "m": "The quiet back from him will sting.",
+     "f": "The quiet that comes back will sting."
+    },
+    {
+     "m": "What good it was will get asked.",
+     "f": "Somebody will ask what good it was."
+    },
+    {
+     "m": "The writing will be the regret.",
+     "f": "Writing it will be what you regret."
+    },
+    {
+     "m": "Writing a second page will come hard.",
+     "f": "A second page will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Write what you cannot say.",
+     "f": "What cannot be said gets written."
+    },
+    {
+     "m": "Keep it to one word.",
+     "f": "One word, and nothing past it."
+    },
+    {
+     "m": "Leave it and do not wait.",
+     "f": "It gets left, and no waiting follows."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you wrote a letter to someone who was upset with you, and the talking came back.",
+     "f": "At work a letter got written to someone upset with you, and the talking came back."
+    },
+    "love": {
+     "m": "You wrote to the one you live with what you could not say, and it brought them close. Once they felt the page was too much.",
+     "f": "What could not be said got written to the one you live with, and closeness followed. Once the page felt like too much."
+    },
+    "pressure": {
+     "m": "When everything presses the written thing comes out truer. Then you sit waiting for an answer.",
+     "f": "With everything pressing, the written thing comes out truer. Then the waiting for an answer starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Wrote",
+      "f": "When You Wrote"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Read",
+      "f": "What He Read"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Came Back",
+      "f": "What Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Page",
+      "f": "The Page"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You wrote what you never said, and your father looked at you without a word.",
+    "f": "The page said what had never been said, and your father's eyes came to you with no word."
+   },
+   "step": {
+    "m": "Write one thing today instead of staying quiet.",
+    "f": "One thing gets written today instead of the quiet."
+   }
+  }
  }
 }
