@@ -727,3 +727,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - 26 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
 - d26 done x3: stops an untrue story about a neighbour at a gathering. Close to d13 in shape (both spoil a table) - the collision cost me a pass; when the room is the same, change the sentence SHAPE in chals[0] too, not just the content.
 - 27 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- d27 done x3: asks forgiveness from a man he cut with a sentence years before, and is told it is not the time; no forgiveness comes.
+- 28 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- English "You are learning to ..." had spread to nine traits[8]/[9] slots. Rewritten with three different shapes. That slot is the next template trap after chals[0].
