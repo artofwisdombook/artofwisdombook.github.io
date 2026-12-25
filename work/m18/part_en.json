@@ -988,5 +988,203 @@
     "f": "One thing gets handed to someone else today."
    }
   }
+ },
+ "5": {
+  "name": {
+   "m": "The One Whose Brother Says He Left",
+   "f": "The One Whose Brother Says She Left"
+  },
+  "bridge": {
+   "m": "Your younger brother told you that you left them. You said nothing. He told you that you went and left the house. You did not defend yourself. You sat with him. Then he told you he is still angry.",
+   "f": "The words came from your younger brother, that you left them. Quiet came from you. That you went and left the house was the next thing said. No defence came. The sitting with him happened. Then he told you the anger is still there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table with his younger brother.",
+    "f": "A woman at a table with her younger brother."
+   },
+   "traits": [
+    {
+     "m": "You hear the accusation without defending.",
+     "f": "The accusation gets heard without a defence."
+    },
+    {
+     "m": "You know there is truth in it.",
+     "f": "That there is truth in it is known to you."
+    },
+    {
+     "m": "You can be resented for years.",
+     "f": "Being resented for years can be taken."
+    },
+    {
+     "m": "You would rather still be there after it.",
+     "f": "Still being there afterwards is worth more to you."
+    },
+    {
+     "m": "You know what is fair from what is unfair.",
+     "f": "What is fair is told apart from what is not."
+    },
+    {
+     "m": "You can carry the guilt.",
+     "f": "The guilt can be carried."
+    },
+    {
+     "m": "You can sit through the blame coming again.",
+     "f": "The blame coming again can be sat through."
+    },
+    {
+     "m": "You can accept an apology not being enough.",
+     "f": "An apology not being enough can be accepted."
+    },
+    {
+     "m": "You can be close while far away.",
+     "f": "Being close while far away is something you know."
+    },
+    {
+     "m": "You are learning to listen longer.",
+     "f": "Listening longer is coming easier."
+    },
+    {
+     "m": "You remember the one who left carries something with him.",
+     "f": "That the one who left carries something gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you did leave them.",
+     "f": "Having left them is how it will feel."
+    },
+    {
+     "m": "Your brother will say it again.",
+     "f": "The saying of it again is coming."
+    },
+    {
+     "m": "You will carry a guilt that does not lift.",
+     "f": "A guilt that does not lift will get carried."
+    },
+    {
+     "m": "Being told you forgot them will sting.",
+     "f": "The telling that you forgot them will sting."
+    },
+    {
+     "m": "The relationship will have changed.",
+     "f": "The relationship will be a different thing."
+    },
+    {
+     "m": "The going will be the regret.",
+     "f": "Going will be the regret."
+    },
+    {
+     "m": "Staying far will come hard.",
+     "f": "The staying far will not come easily."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hear the whole accusation.",
+     "f": "The whole accusation gets heard."
+    },
+    {
+     "m": "Do not defend.",
+     "f": "The defence does not come."
+    },
+    {
+     "m": "Sit with him after it.",
+     "f": "The sitting with him comes after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work one of your old team told you that you left them, and afterwards you sat with him.",
+     "f": "At work one of your old team said you had left them, and afterwards the sitting with him happened."
+    },
+    "love": {
+     "m": "Your partner's brother told you that you took them away, and it upset him. Then the two of you stayed up with it.",
+     "f": "Your partner's brother said you had taken them away, and it upset him. Then came the staying up with it."
+    },
+    "pressure": {
+     "m": "Under pressure you defend yourself. Then you sit hearing what you did not hear.",
+     "f": "Under pressure the defence comes first. Then the hearing of what was missed starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When He Said It",
+      "f": "When He Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Heard",
+      "f": "What You Heard"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed",
+      "f": "What Stayed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Accusation",
+      "f": "The Accusation"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He said you left them, and you did not defend yourself.",
+    "f": "The words were that you left them, and no defence came."
+   },
+   "step": {
+    "m": "Hear one accusation today without defending.",
+    "f": "One accusation gets heard today, no defence."
+   }
+  }
  }
 }
