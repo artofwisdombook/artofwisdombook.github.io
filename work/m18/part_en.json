@@ -1384,5 +1384,203 @@
     "f": "One person gets asked before a decision today."
    }
   }
+ },
+ "7": {
+  "name": {
+   "m": "The Shop You Did Not Take",
+   "f": "The Shop You Did Not Take"
+  },
+  "bridge": {
+   "m": "The shop was waiting for you. The man who trained you had been getting it ready. You told him you would not take it. No argument followed. He opens it alone every morning.",
+   "f": "The shop had been waiting for you. The man who trained you was getting it ready in his head. Word came from you that it would not be taken. Nothing turned into a fight. Mornings now open without you in them."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a shop being opened in the morning.",
+    "f": "A woman standing in front of a shop being opened in the morning."
+   },
+   "traits": [
+    {
+     "m": "You can say no before anyone asks.",
+     "f": "A no can come out before anyone asks."
+    },
+    {
+     "m": "You let what you learned work without you.",
+     "f": "What you learned keeps working without you."
+    },
+    {
+     "m": "You take a hurt with no fight in it.",
+     "f": "A hurt with no fight in it gets taken."
+    },
+    {
+     "m": "You know the difference between what you love and what is owed.",
+     "f": "You know what you love, and you know what is owed."
+    },
+    {
+     "m": "You carry the sense that you let him down.",
+     "f": "The sense of having let him down gets carried."
+    },
+    {
+     "m": "You can stay a friend without becoming a partner.",
+     "f": "You can stay a friend, and not a partner."
+    },
+    {
+     "m": "You sit with the feeling of being less.",
+     "f": "The feeling of being less is one you sit with."
+    },
+    {
+     "m": "You accept a thing done better without you.",
+     "f": "You accept a thing getting done better without you."
+    },
+    {
+     "m": "You keep asking after it from a distance.",
+     "f": "The asking after it happens from a distance."
+    },
+    {
+     "m": "You learn that a refusal is not a hatred.",
+     "f": "A refusal turns out not to be a hatred."
+    },
+    {
+     "m": "You think the one you left keeps carrying it.",
+     "f": "You think the one you left is still carrying it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you let him down.",
+     "f": "The feeling of having let him down will come."
+    },
+    {
+     "m": "He will ask after you in front of people.",
+     "f": "The asking after you will happen in front of people."
+    },
+    {
+     "m": "A weight that is not yours will be put on you.",
+     "f": "A weight that is not yours gets set on your shoulders."
+    },
+    {
+     "m": "You will see the shop doing well without you.",
+     "f": "The shop will be seen doing well without you."
+    },
+    {
+     "m": "You will hear talk about your ingratitude.",
+     "f": "Talk about your ingratitude will reach you."
+    },
+    {
+     "m": "You will regret it the day it opens.",
+     "f": "The day it opens is the day the regret comes."
+    },
+    {
+     "m": "You will feel the man who trained you grew old alone.",
+     "f": "You will feel the man who trained you got old alone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say it before he asks.",
+     "f": "Say it first, before the asking."
+    },
+    {
+     "m": "Ask after him later.",
+     "f": "The asking after him comes later."
+    },
+    {
+     "m": "Let it open without you.",
+     "f": "Let the opening happen without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a role was ready for you. You said you would not take it, and someone else did.",
+     "f": "A role sat ready for you at work. Word went out that it would not be taken, and someone else stepped in."
+    },
+    "love": {
+     "m": "The person beside you was building a life he thought you were in. You told him it was not yours. He was hurt, and then he understood.",
+     "f": "A life was being built beside you, one he thought you were inside. Word came that it was not yours. The hurt landed first, and then he understood."
+    },
+    "pressure": {
+     "m": "Under pressure the no comes fast. Then the asking after what you refused.",
+     "f": "Under pressure the no arrives fast. Then comes the asking after what got refused."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Said No",
+      "f": "The Day You Said No"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Saw After",
+      "f": "What You Saw After"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed With You",
+      "f": "What Stayed With You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "First Telling",
+      "f": "First Telling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Middle Stretch",
+      "f": "The Middle Stretch"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Years Later",
+      "f": "Years Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The shop opened without you, and nobody called that wrong.",
+    "f": "The shop opened without you, and nobody felt it was wrong."
+   },
+   "step": {
+    "m": "Tell the man who trained you that you will not take it, and tell him before he asks.",
+    "f": "Say to the man who trained you that it will not be taken, and say it before he asks."
+   }
+  }
  }
 }
