@@ -176,7 +176,7 @@ function sfx(name) {
 const BASE = {
   open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1,
   mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0,
-  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0, sit: 0, lid: 0
+  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0, sit: 0, lid: 0, eyeStyle: 'square'
 };
 const P = Object.assign({ gx: 0, gy: 0 }, BASE);
 const T = Object.assign({ gx: 0, gy: 0 }, BASE);
@@ -192,11 +192,11 @@ let poseToken = 0, actUntil = 0;
 // in the posture before it does anything at all
 function baseFor(m) {
   const b = Object.assign({}, BASE);
-  if (m === 'bored') { b.oy = 7; b.squash = 0.38; b.open = 0.9; b.mCurve = 0.02; b.tilt = 0.035; b.glow = 0.8; b.lid = 0.42; }
-  else if (m === 'sleepy') { b.oy = 9; b.squash = 0.52; b.open = 0.75; b.mCurve = 0.14; b.glow = 0.7; b.tilt = 0.05; b.lid = 0.60; }
+  if (m === 'bored') { b.oy = 7; b.squash = 0.38; b.open = 0.9; b.mCurve = 0.02; b.tilt = 0.035; b.glow = 0.8; b.eyeStyle = 'line'; }
+  else if (m === 'sleepy') { b.oy = 9; b.squash = 0.52; b.open = 0.75; b.mCurve = 0.14; b.glow = 0.7; b.tilt = 0.05; b.lid = 0.55; }
   else if (m === 'excited') { b.oy = -7; b.squash = -0.26; b.open = 1.18; b.wide = 0.35; b.mCurve = 0.8; b.glow = 1.3; b.lid = 0; }
   else if (m === 'playful') { b.oy = -2; b.squash = -0.10; b.mCurve = 0.75; b.squint = 0.22; b.glow = 1.1; b.lid = 0.08; }
-  else if (m === 'annoyed') { b.oy = 3; b.squash = 0.12; b.open = 0.95; b.mCurve = -0.25; b.glow = 1.05; b.tilt = -0.02; b.lid = 0.34; b.squint = 0.30; }
+  else if (m === 'annoyed') { b.oy = 3; b.squash = 0.12; b.open = 0.95; b.mCurve = -0.25; b.glow = 1.05; b.tilt = -0.02; b.eyeStyle = 'line'; }
   else { b.oy = 0; b.squash = 0.02; b.mCurve = 0.52; b.lid = 0.05; }
   return b;
 }
@@ -294,40 +294,40 @@ function roundedPath(x, y, w, h, r) {
   ctx.closePath();
 }
 
-function drawEye(cx, cy, w, h, dome, gx, gy, glow, col, lid) {
-  const r = Math.min(w, h) * 0.36;
-  const top = Math.min(r, h * 0.5);
-  const bottom = dome ? 0 : Math.min(r, h * 0.5);
+function drawEye(cx, cy, w, h, style, gx, gy, glow, col, lid) {
   ctx.save();
-  ctx.shadowColor = 'rgba(90,220,255,' + (0.5 * glow) + ')';
-  ctx.shadowBlur = 34 * glow;
-  const g = ctx.createLinearGradient(cx, cy - h / 2, cx, cy + h / 2);
-  g.addColorStop(0, col[0]); g.addColorStop(0.28, col[1]); g.addColorStop(0.72, col[2]); g.addColorStop(1, col[3]);
+  ctx.shadowColor = 'rgba(90,235,235,' + (0.7 * glow) + ')';
+  ctx.shadowBlur = 26 * glow;
+  const g = ctx.createLinearGradient(cx, cy - h * 0.6, cx, cy + h * 0.6);
+  g.addColorStop(0, '#a5fdf6');
+  g.addColorStop(0.45, '#4fe6e6');
+  g.addColorStop(1, '#27b8d2');
   ctx.fillStyle = g;
-  roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
-  ctx.fill();
+  if (style === 'heart') { heartPath(cx + gx * w * 0.10, cy, w * 0.62); ctx.fill(); }
+  else if (style === 'sparkle') { sparklePath(cx + gx * w * 0.10, cy, w * 0.62); ctx.fill(); }
+  else if (style === 'line') {
+    roundedPath(cx - w / 2, cy - w * 0.075, w, w * 0.15, [w * 0.075, w * 0.075, w * 0.075, w * 0.075]);
+    ctx.fill();
+  } else if (style === 'arc') {
+    ctx.strokeStyle = g;
+    ctx.lineWidth = Math.max(2.5, w * 0.19);
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.arc(cx, cy - h * 0.55, w * 0.66, Math.PI * 0.20, Math.PI * 0.80);
+    ctx.stroke();
+  } else {
+    const sm = Math.min(w, h);
+    roundedPath(cx - w / 2 + gx * w * 0.06, cy - h / 2, w, h, [sm * 0.30, sm * 0.30, sm * 0.30, sm * 0.30]);
+    ctx.fill();
+  }
   ctx.restore();
-  if (lid > 0.02) {
+  if (lid > 0.02 && (!style || style === 'square')) {
     ctx.save();
-    ctx.fillStyle = '#05070c';
-    roundedPath(cx - w * 0.62, cy - h * 0.62, w * 1.24, h * (0.12 + lid), [2, 2, 2, 2]);
+    ctx.fillStyle = '#050508';
+    roundedPath(cx - w * 0.62, cy - h * 0.62, w * 1.24, h * (0.10 + lid), [2, 2, 2, 2]);
     ctx.fill();
     ctx.restore();
   }
-
-  ctx.save();
-  roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
-  ctx.clip();
-  const px = cx + gx * w * 0.20, py = cy + gy * h * 0.16;
-  ctx.beginPath();
-  ctx.ellipse(px, py, w * 0.175, Math.max(1, h * 0.20), 0, 0, Math.PI * 2);
-  ctx.fillStyle = 'rgba(3,10,15,0.90)';
-  ctx.fill();
-  ctx.beginPath();
-  ctx.arc(px - w * 0.065, py - h * 0.085, Math.max(0.6, w * 0.05), 0, Math.PI * 2);
-  ctx.fillStyle = 'rgba(255,255,255,0.9)';
-  ctx.fill();
-  ctx.restore();
 }
 
 function drawMouth(halfW, open, curve, tongue, wavy, glow, col) {
@@ -379,7 +379,7 @@ function drawGlyph(kind, a, prog) {
   ctx.fillStyle = '#9fe9ff';
   ctx.lineWidth = Math.max(2, W * 0.008);
   ctx.lineCap = 'round';
-  const s = Math.min(W, H) * 0.058;
+  const s = Math.min(W, H) * 0.045;
   if (kind === 'fist') {
     roundedPath(-s * 0.5, -s * 0.42, s, s * 0.84, [s * 0.22, s * 0.22, s * 0.22, s * 0.22]);
     ctx.fill();
@@ -436,149 +436,178 @@ function limb(x1, y1, x2, y2, w, col) {
   ctx.restore();
 }
 
+function heartPath(cx, cy, r) {
+  ctx.beginPath();
+  ctx.moveTo(cx, cy + r * 0.78);
+  ctx.bezierCurveTo(cx - r * 1.55, cy - r * 0.30, cx - r * 0.60, cy - r * 1.35, cx, cy - r * 0.42);
+  ctx.bezierCurveTo(cx + r * 0.60, cy - r * 1.35, cx + r * 1.55, cy - r * 0.30, cx, cy + r * 0.78);
+  ctx.closePath();
+}
+
+function sparklePath(cx, cy, r) {
+  ctx.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const rr = i % 2 ? r * 0.26 : r;
+    const th = -Math.PI / 2 + i * Math.PI / 4;
+    const x = cx + Math.cos(th) * rr, y = cy + Math.sin(th) * rr;
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.closePath();
+}
+
+// The creature: a rounded-square charcoal head with a thick silver bezel,
+// a black screen, headphones over the top, two legs with a joint, and wide
+// platform feet. No torso, no arms.
 function drawCreature(now, ew, blink, col) {
-  // A cuboid head with rounded edges, a framed screen, a forehead camera,
-  // over-ear headphones, two thin legs with cube feet. No arms.
   const sq = P.squash;
-  const hw = ew * 3.00 * (1 + sq * 0.06);
-  const hh = hw * 1.42 * (1 - sq * 0.06);
-  const topY = -hh * 0.44;
-  const botY = topY + hh;
-  const rad = hw * 0.16;
+  const hs = ew * 1.62 * (1 + sq * 0.05);
+  const bez = ew * 0.26;
+  const scr = hs - bez;
+  const rad = hs * 0.34;
   const bob = Math.sin(now * 0.0016) * ew * 0.02;
   const lift = Math.sin(now * 0.0016 + 1.2) * ew * 0.02;
   const sit = P.sit;
+  const topY = -hs, botY = hs;
 
-  // shadow on the table
+  // contact shadow on the table
   ctx.save();
-  const g = ctx.createRadialGradient(0, botY + ew * 0.66, 0, 0, botY + ew * 0.66, hw * 0.70);
-  g.addColorStop(0, 'rgba(150,130,255,0.34)');
-  g.addColorStop(0.55, 'rgba(90,70,190,0.12)');
+  const g = ctx.createRadialGradient(0, botY + ew * 1.8, 0, 0, botY + ew * 1.8, hs * 1.5);
+  g.addColorStop(0, 'rgba(90,80,160,0.30)');
+  g.addColorStop(0.6, 'rgba(60,50,120,0.10)');
   g.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = g;
   ctx.beginPath();
-  ctx.ellipse(0, botY + ew * 0.66, hw * 0.60, ew * 0.20, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = 'rgba(0,0,0,0.55)';
-  ctx.beginPath();
-  ctx.ellipse(-hw * 0.21, botY + ew * 0.52, ew * 0.29, ew * 0.09, 0, 0, Math.PI * 2);
-  ctx.ellipse(hw * 0.21, botY + ew * 0.52, ew * 0.29, ew * 0.09, 0, 0, Math.PI * 2);
+  ctx.ellipse(0, botY + ew * 1.8, hs * 1.25, ew * 0.24, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
-  // thin legs and cube feet
-  const legW = ew * 0.24;
-  const legCol = '#241c4a';
-  const footY = botY + ew * 0.50;
+  // legs: thick, with a joint band at the top and a pin on the shin
+  const legW = ew * 0.50;
+  const legTop = botY - ew * 0.05;
+  const legBot = botY + ew * 1.15;
+  const legX = hs * 0.42;
   if (sit < 0.5) {
-    limb(-hw * 0.20, botY - ew * 0.06, -hw * 0.21, footY + lift, legW, legCol);
-    limb(hw * 0.20, botY - ew * 0.06, hw * 0.21, footY - lift, legW, legCol);
-  }
-  ctx.save();
-  ctx.fillStyle = '#2e2460';
-  const fs = ew * 0.46;
-  if (sit < 0.5) {
-    roundedPath(-hw * 0.21 - fs * 0.5, footY - fs * 0.35 + lift, fs, fs, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
-    ctx.fill();
-    roundedPath(hw * 0.21 - fs * 0.5, footY - fs * 0.35 - lift, fs, fs, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
-    ctx.fill();
+    for (const side of [-1, 1]) {
+      limb(side * legX, legTop, side * legX * 1.02, legBot + (side < 0 ? lift : -lift), legW, '#232329');
+      // joint band
+      ctx.save();
+      ctx.fillStyle = '#33333d';
+      roundedPath(side * legX - legW * 0.58, legTop - ew * 0.02, legW * 1.16, ew * 0.22, [ew * 0.08, ew * 0.08, ew * 0.08, ew * 0.08]);
+      ctx.fill();
+      ctx.restore();
+      // the little pin
+      ctx.save();
+      ctx.fillStyle = 'rgba(150,140,255,0.75)';
+      roundedPath(side * legX - ew * 0.035, legTop + ew * 0.55, ew * 0.07, ew * 0.26, [ew * 0.035, ew * 0.035, ew * 0.035, ew * 0.035]);
+      ctx.fill();
+      ctx.restore();
+    }
   } else {
-    roundedPath(-hw * 0.30, botY - fs * 0.2, fs, fs * 0.8, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
-    ctx.fill();
-    roundedPath(hw * 0.30 - fs, botY - fs * 0.2, fs, fs * 0.8, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
-    ctx.fill();
+    for (const side of [-1, 1]) {
+      limb(side * legX, legTop, side * legX * 1.35, legTop + ew * 0.35, legW, '#232329');
+    }
   }
-  ctx.restore();
 
-  // headphone band, behind the head
+  // feet: wide splayed platform plates
+  for (const side of [-1, 1]) {
+    const fx = side * (hs * 0.52);
+    const fy = botY + ew * 1.22 + (side < 0 ? lift : -lift);
+    ctx.save();
+    ctx.translate(fx, fy);
+    ctx.rotate(side * 0.10);
+    ctx.fillStyle = '#16161d';
+    roundedPath(-ew * 0.78, -ew * 0.02, ew * 1.56, ew * 0.40, [ew * 0.12, ew * 0.12, ew * 0.10, ew * 0.10]);
+    ctx.fill();
+    const fg = ctx.createLinearGradient(0, -ew * 0.10, 0, ew * 0.30);
+    fg.addColorStop(0, '#5b4bc4');
+    fg.addColorStop(1, '#2a2266');
+    ctx.fillStyle = fg;
+    roundedPath(-ew * 0.74, -ew * 0.10, ew * 1.48, ew * 0.30, [ew * 0.10, ew * 0.10, ew * 0.08, ew * 0.08]);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // headphone band, arcing clear above the head
   ctx.save();
-  ctx.strokeStyle = '#3a2d74';
-  ctx.lineWidth = hw * 0.075;
+  ctx.strokeStyle = '#4a3d96';
+  ctx.lineWidth = ew * 0.16;
   ctx.lineCap = 'round';
   ctx.beginPath();
-  ctx.arc(0, topY + hh * 0.34, hw * 0.52, Math.PI * 1.02, Math.PI * 1.98);
+  ctx.moveTo(-hs * 1.14, -hs * 0.30);
+  ctx.quadraticCurveTo(0, -hs * 1.86, hs * 1.14, -hs * 0.30);
+  ctx.stroke();
+  ctx.strokeStyle = 'rgba(110,235,225,0.85)';
+  ctx.lineWidth = ew * 0.045;
+  ctx.beginPath();
+  ctx.moveTo(-hs * 1.08, -hs * 0.38);
+  ctx.quadraticCurveTo(0, -hs * 1.90, hs * 1.08, -hs * 0.38);
   ctx.stroke();
   ctx.restore();
 
-  // the head: a cuboid with rounded edges
+  // the head shell: charcoal, rounded square
   ctx.save();
-  ctx.shadowColor = 'rgba(120,90,255,0.45)';
-  ctx.shadowBlur = 34;
-  const bg = ctx.createLinearGradient(-hw * 0.5, topY, hw * 0.5, botY);
-  bg.addColorStop(0, '#6d5ae0');
-  bg.addColorStop(0.42, '#4a3aa8');
-  bg.addColorStop(1, '#241a58');
-  ctx.fillStyle = bg;
-  roundedPath(-hw / 2, topY, hw, hh, [rad, rad, rad * 0.8, rad * 0.8]);
+  ctx.shadowColor = 'rgba(70,70,110,0.55)';
+  ctx.shadowBlur = 30;
+  const sg = ctx.createLinearGradient(0, topY, 0, botY);
+  sg.addColorStop(0, '#3a3a44');
+  sg.addColorStop(0.45, '#26262e');
+  sg.addColorStop(1, '#141418');
+  ctx.fillStyle = sg;
+  roundedPath(-hs, topY, hs * 2, hs * 2, [rad, rad, rad, rad]);
   ctx.fill();
   ctx.restore();
 
-  // side facet: the cuboid reads as a box, not a blob
+  // the silver bezel
   ctx.save();
-  roundedPath(-hw / 2, topY, hw, hh, [rad, rad, rad * 0.8, rad * 0.8]);
-  ctx.clip();
-  const side = ctx.createLinearGradient(hw * 0.28, 0, hw * 0.5, 0);
-  side.addColorStop(0, 'rgba(0,0,0,0)');
-  side.addColorStop(1, 'rgba(0,0,0,0.35)');
-  ctx.fillStyle = side;
-  ctx.fillRect(0, topY, hw / 2, hh);
-  const side2 = ctx.createLinearGradient(-hw * 0.5, 0, -hw * 0.28, 0);
-  side2.addColorStop(0, 'rgba(255,255,255,0.10)');
-  side2.addColorStop(1, 'rgba(255,255,255,0)');
-  ctx.fillStyle = side2;
-  ctx.fillRect(-hw / 2, topY, hw / 2, hh);
-  ctx.restore();
-
-  // the screen, and the ring around it that follows the head
-  const sw = hw * 0.80, sh = hh * 0.44, sr = rad * 0.85;
-  const sy = topY + hh * 0.42;
-  ctx.save();
-  ctx.fillStyle = '#05070c';
-  roundedPath(-sw / 2, sy - sh / 2, sw, sh, [sr, sr, sr, sr]);
+  const bgr = ctx.createLinearGradient(0, topY, 0, botY);
+  bgr.addColorStop(0, '#d8d8e2');
+  bgr.addColorStop(0.42, '#a9a9b6');
+  bgr.addColorStop(1, '#71717e');
+  ctx.fillStyle = bgr;
+  roundedPath(-scr - bez * 0.55, -scr - bez * 0.55, (scr + bez * 0.55) * 2, (scr + bez * 0.55) * 2, [rad * 0.88, rad * 0.88, rad * 0.88, rad * 0.88]);
   ctx.fill();
-  ctx.strokeStyle = 'rgba(180,170,255,0.30)';
-  ctx.lineWidth = Math.max(1.4, ew * 0.02);
-  roundedPath(-sw / 2 - ew * 0.06, sy - sh / 2 - ew * 0.06, sw + ew * 0.12, sh + ew * 0.12, [sr * 1.1, sr * 1.1, sr * 1.1, sr * 1.1]);
-  ctx.stroke();
   ctx.restore();
 
-  // the little camera on the forehead
+  // the black screen
   ctx.save();
-  ctx.fillStyle = '#0a0d18';
+  ctx.fillStyle = '#050508';
+  roundedPath(-scr, -scr, scr * 2, scr * 2, [rad * 0.78, rad * 0.78, rad * 0.78, rad * 0.78]);
+  ctx.fill();
+  ctx.restore();
+
+  // the camera dot on the bezel above the screen
+  ctx.save();
+  ctx.fillStyle = '#0b0b12';
   ctx.beginPath();
-  ctx.arc(0, topY + hh * 0.15, ew * 0.10, Math.PI, 0);
-  ctx.fill();
-  ctx.fillStyle = 'rgba(140,240,255,0.55)';
-  ctx.beginPath();
-  ctx.arc(0, topY + hh * 0.15, ew * 0.035, 0, Math.PI * 2);
+  ctx.arc(0, -scr - bez * 0.30, ew * 0.09, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
-  // over-ear headphones, the silhouette that gives it away
+  // headphone cups
   for (const side of [-1, 1]) {
-    const cxh = side * (hw * 0.52);
-    const cyh = topY + hh * 0.40;
+    const cxh = side * (hs + ew * 0.16);
+    const cyh = ew * 0.06;
     ctx.save();
-    ctx.shadowColor = 'rgba(120,90,255,0.5)';
-    ctx.shadowBlur = 18;
-    const hg = ctx.createRadialGradient(cxh - hw * 0.06, cyh - hw * 0.08, hw * 0.02, cxh, cyh, hw * 0.20);
-    hg.addColorStop(0, '#9d8bff');
-    hg.addColorStop(0.6, '#5b47c4');
-    hg.addColorStop(1, '#2a1f60');
+    ctx.shadowColor = 'rgba(90,70,220,0.55)';
+    ctx.shadowBlur = 16;
+    const hg = ctx.createLinearGradient(cxh - ew * 0.30, cyh - ew * 0.36, cxh + ew * 0.30, cyh + ew * 0.36);
+    hg.addColorStop(0, '#9a8bf5');
+    hg.addColorStop(0.45, '#6a58d0');
+    hg.addColorStop(1, '#2f2568');
     ctx.fillStyle = hg;
     ctx.beginPath();
-    ctx.ellipse(cxh, cyh, hw * 0.165, hw * 0.195, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh, cyh, ew * 0.40, ew * 0.50, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
     ctx.save();
-    ctx.fillStyle = 'rgba(8,6,26,0.9)';
+    ctx.fillStyle = '#14121f';
     ctx.beginPath();
-    ctx.ellipse(cxh, cyh, hw * 0.095, hw * 0.115, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh + side * ew * 0.06, cyh, ew * 0.24, ew * 0.33, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
   }
 
-  return { bw: hw, bh: hh, topY, botY };
+  return { bw: hs * 2, bh: hs * 2, topY, botY, scr, bez, hs };
 }
 
 function drawArms(ew, bw, botY, col) {
@@ -621,6 +650,7 @@ function drawLedge(ledgeY) {
 function render(now) {
   if (now > actUntil) Object.assign(T, baseFor(mood));
   for (const k in RATE) P[k] += (T[k] - P[k]) * RATE[k];
+  P.eyeStyle = T.eyeStyle;
 
   let ownBlink = 0;
   if (blinkStart > 0) {
@@ -642,7 +672,7 @@ function render(now) {
   const ledgeY = H * 0.80;
   const u0 = Math.min(W * 0.86, H * 0.46);
   const ew0 = u0 * 0.23;
-  const feetH = ew0 * 2.28;
+  const feetH = ew0 * 2.85;
   const cx = W / 2 + P.ox + sway + standX;
   const cy = ledgeY - feetH + P.oy + breath;
   const glowR = Math.max(W, H) * 0.62;
@@ -657,11 +687,11 @@ function render(now) {
 
   const u = Math.min(W * 0.86, H * 0.46);
   const ew = u * 0.23;
-  const gap = ew * 0.62;
+  const gap = ew * 0.30;
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
   const eh = ew * open;
-  const wEye = ew * 0.82 * (1 + P.wide * 0.05);
+  const wEye = ew * 0.96 * (1 + P.wide * 0.05);
   const dome = P.squint > 0.55;
 
   ctx.save();
@@ -672,16 +702,16 @@ function render(now) {
   const off = gap / 2 + wEye / 2;
   const ehL = eh * (1 - P.winkL);
   const ehR = eh * (1 - P.winkR);
-  drawEye(-off, -ew * 0.12, wEye, Math.max(2, ehL), dome || P.winkL > 0.6, P.gx, P.gy, P.glow, col, P.lid);
-  drawEye(off, -ew * 0.12, wEye, Math.max(2, ehR), dome || P.winkR > 0.6, P.gx, P.gy, P.glow, col, P.lid);
-  eyeScreen.l = { x: -off, y: -ew * 0.12, r: wEye * 0.6 };
-  eyeScreen.r = { x: off, y: -ew * 0.12, r: wEye * 0.6 };
+  drawEye(-off, -ew * 0.10, wEye, Math.max(2, ehL), P.eyeStyle, P.gx, P.gy, P.glow, col, P.lid);
+  drawEye(off, -ew * 0.10, wEye, Math.max(2, ehR), P.eyeStyle, P.gx, P.gy, P.glow, col, P.lid);
+  eyeScreen.l = { x: -off, y: -ew * 0.10, r: wEye * 0.6 };
+  eyeScreen.r = { x: off, y: -ew * 0.10, r: wEye * 0.6 };
   faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 };
 
   // the mouth lives under the eyes and moves with them
   ctx.save();
-  ctx.translate(0, ew * 0.66);
-  drawMouth(ew * 0.72 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
+  ctx.translate(0, ew * 0.62);
+  drawMouth(ew * 0.34 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
   ctx.restore();
 
   // candles for the birthday
@@ -713,7 +743,7 @@ function render(now) {
       const left = fx.glyph.until - now;
       const a = Math.min(1, left / 400);
       ctx.save();
-      ctx.translate(0, geom.topY + geom.bh * 0.87);
+      ctx.translate(0, ew * 0.78);
       drawGlyph(fx.glyph.kind, a, fx.glyph.prog);
       ctx.restore();
     }
@@ -750,6 +780,8 @@ function render(now) {
 const EX = {
   smile:  { mOpen: 0.12, mCurve: 0.75, squint: 0.35, open: 0.92 },
   grin:   { mOpen: 0.34, mCurve: 0.95, squint: 0.55, open: 0.85, glow: 1.15 },
+  love:   { mOpen: 0.20, mCurve: 0.90, squint: 0.40, open: 0.95, glow: 1.2, eyeStyle: 'heart' },
+  star:   { mOpen: 0.30, mCurve: 0.90, squint: 0.30, open: 1.0, glow: 1.3, eyeStyle: 'sparkle' },
   laugh:  { mOpen: 0.55, mCurve: 0.90, squint: 0.80, open: 0.50, oy: -4 },
   oh:     { mOpen: 0.62, mW: 0.55, mCurve: 0.00, wide: 1, open: 1.10 },
   flat:   { mOpen: 0.06, mCurve: 0.00, squint: 0.15, open: 0.85 },
@@ -758,7 +790,7 @@ const EX = {
   tongue: { mOpen: 0.45, mCurve: 0.60, tongue: 1, squint: 0.50, open: 0.75 },
   nibble: { mOpen: 0.26, mW: 0.50, mCurve: 0.30, open: 0.80, oy: -2 },
   blow:   { mOpen: 0.30, mW: 0.45, mCurve: 0.00 },
-  sad:    { mOpen: 0.10, mCurve: -0.60, squint: 0.30, open: 0.80, oy: 4 },
+  sad:    { mOpen: 0.10, mCurve: -0.60, squint: 0.30, open: 0.80, oy: 4, eyeStyle: 'arc' },
   shy:    { mOpen: 0.15, mCurve: 0.50, squint: 0.60, open: 0.70, gx: -0.5 },
   sleep:  { mOpen: 0.08, mCurve: 0.15, open: 0.30, oy: 5 },
   peek:   { mOpen: 0.55, mCurve: 0.80, open: 0.60, wide: 0.4 }
