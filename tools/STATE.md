@@ -681,3 +681,5 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - English queue left: m10 (1994), then m11. m16 is another builder's.
 - v384 shipped: en_m10 (1994) English. 4-word before->after: traits 14->7, chals 16->8, boosts 4->4, work 7->7, love 15->7, pressure 26->7. 3-word now 10 12 5 10 9 11, nothing above 20. This year was phrase rotation, not rewriting.
 - English queue: m11 (1995) is the last one. m16 belongs to another builder.
+- en_m11 (1995) English rewritten, NOT yet deployed. 4-word before->after: traits 28->8, chals 5->5, boosts 4->4, work 4->6, love 36->6, pressure 4->6. 3-word now 21 16 9 19 6 7 (traits 21 in band, reported). build ok. Reported to Main and offered to hold it for his read before shipping - waiting on his answer.
+- BUG CAUGHT: an opener-swap script joined opener to rest without a space ("youtake on..."); repaired across 140 lines and re-checked for missing spaces, doubled words and identical m/f. Watch for this in any future mechanical substitution.
