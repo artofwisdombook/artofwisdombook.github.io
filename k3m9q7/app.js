@@ -303,8 +303,8 @@ function drawEye(cx, cy, w, h, style, gx, gy, glow, col, lid) {
   g.addColorStop(0.45, '#4fe6e6');
   g.addColorStop(1, '#27b8d2');
   ctx.fillStyle = g;
-  if (style === 'heart') { heartPath(cx + gx * w * 0.10, cy, w * 0.62); ctx.fill(); }
-  else if (style === 'sparkle') { sparklePath(cx + gx * w * 0.10, cy, w * 0.62); ctx.fill(); }
+  if (style === 'heart') { heartPath(cx + gx * w * 0.10, cy, w * 0.78); ctx.fill(); }
+  else if (style === 'sparkle') { sparklePath(cx + gx * w * 0.10, cy, w * 0.80); ctx.fill(); }
   else if (style === 'line') {
     roundedPath(cx - w / 2, cy - w * 0.075, w, w * 0.15, [w * 0.075, w * 0.075, w * 0.075, w * 0.075]);
     ctx.fill();
@@ -504,7 +504,7 @@ function drawCreature(now, ew, blink, col) {
     }
   } else {
     for (const side of [-1, 1]) {
-      limb(side * legX, legTop, side * legX * 1.35, legTop + ew * 0.35, legW, '#232329');
+      limb(side * legX, legTop, side * legX * 1.55, legTop + ew * 0.18, legW, '#232329');
     }
   }
 
@@ -860,10 +860,10 @@ beh('hiccup', { w: 0.7, cd: 22000, moods: { content: 1, bored: 1, playful: 1, sl
   run: () => { sfx('hiccup'); act([{ p: S(EX.oh, { oy: -8, scale: 1.03 }), d: 140 }, { p: EX.smile, d: 260 }]); } });
 
 beh('kiss', { w: 0.9, cd: 20000, moods: { content: 2, playful: 1.6 },
-  run: () => { showGlyph('heart', 2000); sfx('kiss'); act([{ p: S(EX.shy, { oy: -3 }), d: 600 }, { p: EX.grin, d: 600 }]); } });
+  run: () => { showGlyph('heart', 2000); sfx('kiss'); act([{ p: S(EX.love, { oy: -3 }), d: 800 }, { p: S(EX.grin, { eyeStyle: 'heart' }), d: 600 }, { p: EX.smile, d: 400 }]); } });
 
 beh('cheer', { w: 1, cd: 20000, moods: { excited: 3.2, playful: 2 },
-  run: () => { sfx('cheer'); sparkle(26); act([{ p: S(EX.grin, { oy: -10, scale: 1.06, wide: 0.6 }), d: 400 }, { p: S(EX.grin, { oy: 2, scale: 0.98 }), d: 300 }, { p: EX.grin, d: 500 }]); } });
+  run: () => { sfx('cheer'); sparkle(26); act([{ p: S(EX.star, { oy: -10, scale: 1.06, wide: 0.6 }), d: 700 }, { p: S(EX.star, { oy: 2, scale: 0.98 }), d: 400 }, { p: EX.grin, d: 500 }]); } });
 
 beh('peekaboo', { w: 1.1, cd: 24000, moods: { playful: 3, excited: 1.4 },
   run: () => {
