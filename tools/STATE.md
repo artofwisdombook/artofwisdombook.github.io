@@ -702,3 +702,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Decans 16-17 done x3: d16 says the hard thing to his nephew walking into a marriage, the nephew leaves, and comes back months later to ask; d17 asks for help for himself for the first time - the voice spent on himself, not on the room.
 - English male lines must not contain she/her, so the person being told in d16 is a nephew in all three languages, not a niece. Check this before choosing a gendered character.
 - 18 decans, 0 problems in all three languages; 4-word skeletons under cap 8 in all three; qa_join clean.
+- Decans 18-19 done x3: d18 stands at the funeral of a man nobody liked and says one true thing about him; d19 apologises first to his cousin after two years of bad words - the voice that repairs rather than the voice that wins.
+- 20 decans, 0 problems in all three languages; 4-word skeletons under cap 8; qa_join clean.
+- English chals kept opening with "You will find someone" (12 decans). Rewrote all twelve to varied frames. Same class of fault as "You will get used to" at twelve: watch the chals openers every few decans, not just at the report.

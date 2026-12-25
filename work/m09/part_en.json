@@ -1253,7 +1253,7 @@
      "f": "The one who broke the team's momentum is how it will look."
     },
     {
-     "m": "You will find someone carrying a grudge at work.",
+     "m": "A grudge will be waiting for you at work.",
      "f": "Someone at work will carry a grudge."
     },
     {
@@ -1649,7 +1649,7 @@
      "f": "Coming down a step is how it will feel."
     },
     {
-     "m": "You will find someone using the admission.",
+     "m": "The admission will get used by somebody.",
      "f": "Someone using the admission will turn up."
     },
     {
@@ -2441,7 +2441,7 @@
      "f": "A story that is not yours will be carried."
     },
     {
-     "m": "You will find someone saying you took a side.",
+     "m": "The side you took will get named by somebody.",
      "f": "Someone saying you took a side will turn up."
     },
     {
@@ -2457,7 +2457,7 @@
      "f": "Yourself will get lost in the middle."
     },
     {
-     "m": "You will find someone using your words.",
+     "m": "Your words will get used by somebody.",
      "f": "Someone using your words will turn up."
     },
     {
@@ -2639,7 +2639,7 @@
      "f": "Spoiling the evening is how it will feel."
     },
     {
-     "m": "You will find someone asking what the point is.",
+     "m": "What the point is - somebody will ask you that.",
      "f": "Someone asking what the point is will turn up."
     },
     {
@@ -2837,7 +2837,7 @@
      "f": "Crossing a line is how it will feel."
     },
     {
-     "m": "You will find someone telling you to be quiet.",
+     "m": "Somebody will tell you to be quiet.",
      "f": "Someone telling you to be quiet will turn up."
     },
     {
@@ -2849,7 +2849,7 @@
      "f": "The result of the sentence will get carried."
     },
     {
-     "m": "You will find someone else in your place.",
+     "m": "Your place will have somebody else in it.",
      "f": "Someone else in your place will turn up."
     },
     {
@@ -3035,7 +3035,7 @@
      "f": "Something not yours will feel carried."
     },
     {
-     "m": "You will find someone shouting at you.",
+     "m": "Somebody shouting at you is coming.",
      "f": "Someone shouting at you will turn up."
     },
     {
@@ -3043,7 +3043,7 @@
      "f": "The calming will wear you down."
     },
     {
-     "m": "You will find someone picking the fight up again.",
+     "m": "Somebody will pick the fight back up after you.",
      "f": "Someone picking the fight up again will turn up."
     },
     {
@@ -3233,7 +3233,7 @@
      "f": "Frightening someone young is how it will feel."
     },
     {
-     "m": "You will find someone going quiet and leaving.",
+     "m": "Somebody will go quiet and walk out.",
      "f": "Someone going quiet and leaving will turn up."
     },
     {
@@ -3435,7 +3435,7 @@
      "f": "The embarrassment will come with the asking."
     },
     {
-     "m": "You will find someone saying there is nothing.",
+     "m": "Somebody will tell you there is nothing.",
      "f": "Someone saying there is nothing will turn up."
     },
     {
@@ -3758,6 +3758,204 @@
    "step": {
     "m": "Say one true thing about someone gone today.",
     "f": "One true thing about someone gone gets said today."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "The One Who Says It First",
+   "f": "The One Who Says It First"
+  },
+  "bridge": {
+   "m": "Two years of bad words sit between you and your cousin. Once you told him you were sorry. He went quiet. He said it was over. And the room went back to normal.",
+   "f": "Two years of hard words sit between you and your cousin. Once the sorry came out of you. He went quiet. It was over, he said. Then we drank tea."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in front of his cousin, saying he is sorry.",
+    "f": "A woman in front of her cousin, saying she is sorry."
+   },
+   "traits": [
+    {
+     "m": "You apologise first without waiting.",
+     "f": "The apology comes first, without waiting."
+    },
+    {
+     "m": "You say you are sorry and mean it.",
+     "f": "Sorry gets said, and meant."
+    },
+    {
+     "m": "You know an apology from an excuse.",
+     "f": "An apology is told apart from an excuse."
+    },
+    {
+     "m": "You can accept nobody apologising back.",
+     "f": "Nobody apologising back can be accepted."
+    },
+    {
+     "m": "You apologise for what you did, not what you felt.",
+     "f": "The apology goes to what you did, not what you felt."
+    },
+    {
+     "m": "You wait out a late answer.",
+     "f": "A late answer gets waited out."
+    },
+    {
+     "m": "You would rather the relationship than the right.",
+     "f": "The relationship is what you would rather than being right."
+    },
+    {
+     "m": "You apologise once.",
+     "f": "The apology happens once."
+    },
+    {
+     "m": "You can be thought weak.",
+     "f": "Being thought weak can be taken."
+    },
+    {
+     "m": "You are learning to say it sooner.",
+     "f": "Saying it sooner is being learned."
+    },
+    {
+     "m": "You tell what happened afterwards.",
+     "f": "What happened gets told afterwards."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The apology will make you smaller.",
+     "f": "The apology will make you smaller than you were."
+    },
+    {
+     "m": "No answer is what somebody will give you.",
+     "f": "Someone not answering will turn up."
+    },
+    {
+     "m": "You will be hurt if it is not taken.",
+     "f": "It not being taken will hurt."
+    },
+    {
+     "m": "You will carry the sense you were wrong.",
+     "f": "The sense of being wrong will get carried."
+    },
+    {
+     "m": "You will find people saying you left it late.",
+     "f": "People saying you left it late will turn up."
+    },
+    {
+     "m": "You will be sorry you did not do it sooner.",
+     "f": "Not doing it sooner will be the sorry part."
+    },
+    {
+     "m": "You will be afraid to apologise again.",
+     "f": "Apologising again will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Apologise first today.",
+     "f": "The apology comes first today."
+    },
+    {
+     "m": "Say you are sorry once.",
+     "f": "Sorry gets said once."
+    },
+    {
+     "m": "Leave the answer to them.",
+     "f": "The answer gets left to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you apologised first to someone who was upset with you, and the work went back to normal.",
+     "f": "At work the apology came first to someone upset with you, and the work went back to normal."
+    },
+    "love": {
+     "m": "You apologise to the person beside you first, and it brings them close. Once they felt you apologise without meaning it.",
+     "f": "The apology goes to the person beside you first, and it brings them close. Once it felt like an apology with nothing behind it."
+    },
+    "pressure": {
+     "m": "When the world presses the sorry comes fast. Then you sit counting whether it was whole.",
+     "f": "With the pressure on, the sorry comes out quick. Then the counting starts, whether it was whole."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said Sorry",
+      "f": "When You Said Sorry"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Came Back",
+      "f": "What Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Apology",
+      "f": "The Apology"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry",
+      "f": "What You Carry"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You apologised first, and the room came back.",
+    "f": "The sorry came first, and the room came back."
+   },
+   "step": {
+    "m": "Apologise first to someone waiting for the word today.",
+    "f": "The apology goes first to someone waiting for the word today."
    }
   }
  }
