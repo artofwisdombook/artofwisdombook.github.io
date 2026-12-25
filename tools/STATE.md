@@ -705,3 +705,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Decans 18-19 done x3: d18 stands at the funeral of a man nobody liked and says one true thing about him; d19 apologises first to his cousin after two years of bad words - the voice that repairs rather than the voice that wins.
 - 20 decans, 0 problems in all three languages; 4-word skeletons under cap 8; qa_join clean.
 - English chals kept opening with "You will find someone" (12 decans). Rewrote all twelve to varied frames. Same class of fault as "You will get used to" at twelve: watch the chals openers every few decans, not just at the report.
+- d20 done x3: tells his friend's widow about the debt left behind, in the middle of mourning, and she thanks him for saying it. English needed the widow named rather than "she/her" because male lines cannot carry feminine pronouns - the same trap as the niece in d16.
+- English chals openers "You will find people" (10 decans) rewritten this pass too. This is now the third time: the chals opener is my default template. Check it at every merge from now on.
+- 21 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.

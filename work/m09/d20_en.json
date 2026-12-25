@@ -1,0 +1,200 @@
+{
+ "20": {
+  "name": {
+   "m": "The One Who Tells the Widow",
+   "f": "The One Who Tells the Widow"
+  },
+  "bridge": {
+   "m": "Your friend died and left a debt behind him. The widow did not know. You sat down with the widow. You said it. The widow looked at you. No words came. Then thanks came for saying it.",
+   "f": "A debt was left behind by your friend when he died. No idea of it had reached the widow. The sitting with the widow happened. The fact got said. The widow looked at you, and stayed quiet. Then the thanks came for saying it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his friend's widow, saying a money fact.",
+    "f": "A woman sitting with her friend's widow, saying a money fact."
+   },
+   "traits": [
+    {
+     "m": "You say the hard fact in the middle of grief.",
+     "f": "The hard fact gets said in the middle of grief."
+    },
+    {
+     "m": "You pick the hour when people can hear it.",
+     "f": "The hour when people can hear it gets picked."
+    },
+    {
+     "m": "You say the whole thing without hiding any.",
+     "f": "The whole thing gets said, nothing hidden."
+    },
+    {
+     "m": "You leave the decision with the widow.",
+     "f": "The decision stays with the widow."
+    },
+    {
+     "m": "You can take the upset after it.",
+     "f": "The upset after it can be taken."
+    },
+    {
+     "m": "You would rather the fact than the comfort.",
+     "f": "The fact is what you would rather than comfort."
+    },
+    {
+     "m": "You ask whether help is needed.",
+     "f": "Whether help is needed gets asked."
+    },
+    {
+     "m": "You can sit in a long silence.",
+     "f": "A long silence can be sat in."
+    },
+    {
+     "m": "You can take being blamed for the timing.",
+     "f": "Being blamed for the timing can be taken."
+    },
+    {
+     "m": "You are learning to say it quieter.",
+     "f": "Saying it quieter is being learned."
+    },
+    {
+     "m": "You remember words land better than silence.",
+     "f": "That words land better than silence gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you spoiled the mourning.",
+     "f": "Spoiling the mourning is how it will feel."
+    },
+    {
+     "m": "You will find someone asking why now.",
+     "f": "Someone asking why now will turn up."
+    },
+    {
+     "m": "Her face will hurt you.",
+     "f": "The face she makes will hurt."
+    },
+    {
+     "m": "You will carry the weight of the money after.",
+     "f": "The weight of the money will get carried after."
+    },
+    {
+     "m": "Blame will come at you from some of them.",
+     "f": "People blaming you will turn up."
+    },
+    {
+     "m": "You will be sorry about the day you chose.",
+     "f": "The day you chose will be the sorry part."
+    },
+    {
+     "m": "You will be afraid to say anything again.",
+     "f": "Saying anything again will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the whole fact once.",
+     "f": "The whole fact gets said once."
+    },
+    {
+     "m": "Ask whether help is needed.",
+     "f": "The offer of help gets made."
+    },
+    {
+     "m": "Leave the decision with the widow.",
+     "f": "The decision gets left where it belongs."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told a colleague his project is carrying debt, and the work stopped for a while.",
+     "f": "At work a colleague got told his project is carrying debt, and the work stopped for a while."
+    },
+    "love": {
+     "m": "You tell the person beside you a hard money fact, and it upsets them. Then you sit and count it with them.",
+     "f": "A hard money fact gets said to the person beside you, and it upsets them. Then the counting happens, sitting with them."
+    },
+    "pressure": {
+     "m": "When the world presses the fact comes out fast. Then you sit with what the widow said.",
+     "f": "When the world presses the fact comes out quick. Then the sitting with what the widow said begins."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Told Her",
+      "f": "When You Told Her"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What the Widow Said",
+      "f": "What the Widow Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Fact",
+      "f": "The Fact"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed With You",
+      "f": "What Stayed With You"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your friend's widow, and the thanks came.",
+    "f": "The fact reached your friend's widow, and the thanks came back."
+   },
+   "step": {
+    "m": "Say a hard fact to someone who needs it today.",
+    "f": "A hard fact gets said to someone who needs it today."
+   }
+  }
+ }
+}
