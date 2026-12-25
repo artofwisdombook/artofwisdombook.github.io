@@ -2093,7 +2093,7 @@
      "f": "Your partner gets defended in front of people outside the family, and it brings them close. Once the speaking for them upset them."
     },
     "pressure": {
-     "m": "With everything pressing When pressure lands the words come faster. Then you sit with the sentence you used.",
+     "m": "With everything pressing, the words come faster. Then the sentence you used is what stays.",
      "f": "With the pressure on the words come out quick. Then the sitting with your own sentence starts."
     }
    },
@@ -2291,7 +2291,7 @@
      "f": "The quiet gets kept in an argument that is not yours. Then comes the question about why no word was said."
     },
     "pressure": {
-     "m": "When the pressure lands the quiet comes faster. Then you sit with yourself and count the cost.",
+     "m": "When the pressure lands the quiet comes faster. Then the cost is what gets counted.",
      "f": "Once the pressure lands the quiet comes faster. Then the sitting with yourself starts, counting the cost."
     }
    },
@@ -3083,7 +3083,7 @@
      "f": "A table between your family and your partner's gets calmed. Afterwards your partner feels you stood in the middle."
     },
     "pressure": {
-     "m": "When the pressure lands you talk quieter. Then you sit with what you did not say.",
+     "m": "When the pressure lands you talk quieter. Then the unsaid thing is what stays.",
      "f": "When the world presses the talking goes quieter. Then the sitting with the unsaid starts."
     }
    },
@@ -3229,7 +3229,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you frightened someone young.",
+     "m": "Frightening someone young is what happens.",
      "f": "Frightening someone young is how it will feel."
     },
     {
@@ -3281,7 +3281,7 @@
      "f": "Something hard about their family gets said to the one you live with, and the silence comes. Then the sitting beside them."
     },
     "pressure": {
-     "m": "When the world presses the telling comes fast. Then you sit with the face that heard it.",
+     "m": "When the world presses the telling comes fast. Then the face that heard it is what stays.",
      "f": "When the world presses the telling speeds up. Then the sitting with the face that heard it starts."
     }
    },
@@ -3427,7 +3427,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you are burdening someone.",
+     "m": "Burdening someone - that is the shape of it.",
      "f": "Burdening someone is how it will feel."
     },
     {
@@ -3625,7 +3625,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you spoke at the wrong time.",
+     "m": "The wrong time is what it will feel like.",
      "f": "Speaking at the wrong time is how it will feel."
     },
     {
@@ -4021,7 +4021,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you spoiled the mourning.",
+     "m": "Spoiling the mourning - that is how it lands.",
      "f": "Spoiling the mourning is how it will feel."
     },
     {
@@ -4073,7 +4073,7 @@
      "f": "A hard money fact gets said to the person you chose, and it upsets them. Then the counting happens, sitting with them."
     },
     "pressure": {
-     "m": "When the world presses the fact comes out fast. Then you sit with what the widow said.",
+     "m": "When the world presses the fact comes out fast. Then the widow's words are what stays.",
      "f": "When the world presses the fact comes out quick. Then the sitting with what the widow said begins."
     }
    },
@@ -4219,7 +4219,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you were heavy company.",
+     "m": "Heavy company - that is what you will be.",
      "f": "Heavy company is how it will feel."
     },
     {
@@ -4271,7 +4271,7 @@
      "f": "A word got held back in front of your partner's family, and afterwards the feeling was of being protected."
     },
     "pressure": {
-     "m": "Under pressure the word comes up faster. Then you sit with whether it would have mattered.",
+     "m": "Under pressure the word comes up faster. Then whether it mattered is what stays.",
      "f": "When the world presses the word comes up quicker. Then the sitting starts, on whether it would have mattered."
     }
    },
@@ -4615,7 +4615,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you pushed yourself in.",
+     "m": "Pushing yourself in is what it comes to.",
      "f": "Pushing yourself in is how it will feel."
     },
     {
@@ -4667,7 +4667,7 @@
      "f": "At your partner's family table something they cannot say gets said by you, and closeness follows. Once getting there first upset them."
     },
     "pressure": {
-     "m": "Under pressure you speak in the middle of it. Then you sit with the faces that heard.",
+     "m": "Under pressure you speak in the middle of it. Then the faces that heard are what stay.",
      "f": "Under pressure the middle is where the speaking happens. Then the sitting with the faces that heard starts."
     }
    },
@@ -4813,7 +4813,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you stood in what is not yours.",
+     "m": "Standing in what is not yours is the shape of it.",
      "f": "Standing in what is not yours is how it will feel."
     },
     {
@@ -4865,7 +4865,7 @@
      "f": "Between your partner and their brother you stood in a fight. Afterwards came the feeling of having you on their side."
     },
     "pressure": {
-     "m": "When the pressure lands you get into the middle fast. Then you sit with what happened.",
+     "m": "When the pressure lands you get into the middle fast. Then what happened is what stays.",
      "f": "When the pressure lands the middle gets taken fast. Then the sitting with what happened starts."
     }
    },
@@ -5011,7 +5011,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you frightened him.",
+     "m": "Frightening him is what it comes to.",
      "f": "Frightening him is how it will feel."
     },
     {
@@ -5144,6 +5144,204 @@
    "step": {
     "m": "Ask before you advise today.",
     "f": "The asking comes before the advising today."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "The One Who Stops the Talk",
+   "f": "The One Who Stops the Talk"
+  },
+  "bridge": {
+   "m": "At the table they started on your neighbour. The story was not true. You said what they were saying was not true. They went quiet. Then the talk moved to something else.",
+   "f": "At the table the talk about your neighbour got going. Not one word of it held up. And the untruth of it got said by you. Quiet followed. And the talk moved on to something else."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a gathering stopping talk about a neighbour who is not there.",
+    "f": "A woman at a gathering stopping talk about a neighbour who is not there."
+   },
+   "traits": [
+    {
+     "m": "You stop talk that is not true.",
+     "f": "Talk that is not true gets stopped."
+    },
+    {
+     "m": "You say only what you know.",
+     "f": "Only what you know gets said."
+    },
+    {
+     "m": "You know talk from judgement.",
+     "f": "Talk is told apart from judgement."
+    },
+    {
+     "m": "You stand with the one who is not there.",
+     "f": "The one who is not there gets stood with."
+    },
+    {
+     "m": "You can be told it was not the place.",
+     "f": "Being told it was not the place can be borne."
+    },
+    {
+     "m": "You would rather the truth than a pleasant table.",
+     "f": "The truth is what you would rather than a pleasant table."
+    },
+    {
+     "m": "You keep quiet when you do not know.",
+     "f": "Quiet gets kept when you do not know."
+    },
+    {
+     "m": "You are patient with the one who carries on.",
+     "f": "Patience gets kept with the one who carries on."
+    },
+    {
+     "m": "You can be found heavy company.",
+     "f": "Being found heavy company can be taken."
+    },
+    {
+     "m": "You are learning to put it gently.",
+     "f": "Putting it gently is being learned."
+    },
+    {
+     "m": "You remember talk leaves a mark.",
+     "f": "That talk leaves a mark gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The table going cold is how it lands.",
+     "f": "The table will go cold, and you will be the cause."
+    },
+    {
+     "m": "You will find someone picking the story back up.",
+     "f": "Someone picking the story back up will turn up."
+    },
+    {
+     "m": "You will carry a name you protected.",
+     "f": "A name you protected will get carried."
+    },
+    {
+     "m": "You will be hurt when it looks like you defend the wrong man.",
+     "f": "Looking like you defend the wrong man will hurt."
+    },
+    {
+     "m": "You will find people saying you know nothing.",
+     "f": "People saying you know nothing will turn up."
+    },
+    {
+     "m": "You will be sorry you spoke.",
+     "f": "The speaking will be the sorry part."
+    },
+    {
+     "m": "You will be afraid to stop it again.",
+     "f": "Stopping it again will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say only what you know.",
+     "f": "What you know, and nothing past it."
+    },
+    {
+     "m": "Stop untrue talk once.",
+     "f": "Untrue talk gets stopped once."
+    },
+    {
+     "m": "Be quiet when you do not know.",
+     "f": "The quiet comes when you do not know."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stopped talk about a colleague who was not in the room, and the talk stopped.",
+     "f": "At work talk about a colleague who was not in the room got stopped, and the talk stopped."
+    },
+    "love": {
+     "m": "You stopped talk about your partner's family, and afterwards they felt defended.",
+     "f": "Talk about your partner's family got stopped, and afterwards the feeling was of being defended."
+    },
+    "pressure": {
+     "m": "When everything presses you say what you know fast. Then what you left out is what stays.",
+     "f": "When everything presses what you know comes out fast. Then the sitting with what was left out starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stopped It",
+      "f": "When You Stopped It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Went Quiet",
+      "f": "Who Went Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Got Shielded",
+      "f": "Who Got Shielded"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Stopping",
+      "f": "The Stopping"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stopped an untrue story, and the table moved on.",
+    "f": "The untrue story got stopped, and the table moved on."
+   },
+   "step": {
+    "m": "Stop one untrue story today.",
+    "f": "One untrue story gets stopped today."
    }
   }
  }

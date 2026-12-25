@@ -725,3 +725,5 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d25 done x3: tells his friend's son the truth about a job that will take all his time; the young man needs the money and takes it anyway. Advice to the young - deliberately different from d16 (which is a truth someone does not want to hear about a marriage).
 - Cross-decan lesson: d25 collided with d16 on six lines because both are "advice to someone younger". When two decans share a relationship, the shared lines are the traits and the boosts, not the bridge. Change the trait framing entirely for the second one.
 - 26 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- d26 done x3: stops an untrue story about a neighbour at a gathering. Close to d13 in shape (both spoil a table) - the collision cost me a pass; when the room is the same, change the sentence SHAPE in chals[0] too, not just the content.
+- 27 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.

@@ -1,0 +1,200 @@
+{
+ "26": {
+  "name": {
+   "m": "The One Who Stops the Talk",
+   "f": "The One Who Stops the Talk"
+  },
+  "bridge": {
+   "m": "At the table they started on your neighbour. The story was not true. You said what they were saying was not true. They went quiet. Then the talk moved to something else.",
+   "f": "At the table the talk about your neighbour got going. Not one word of it held up. And the untruth of it got said by you. Quiet followed. And the talk moved on to something else."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a gathering stopping talk about a neighbour who is not there.",
+    "f": "A woman at a gathering stopping talk about a neighbour who is not there."
+   },
+   "traits": [
+    {
+     "m": "You stop talk that is not true.",
+     "f": "Talk that is not true gets stopped."
+    },
+    {
+     "m": "You say only what you know.",
+     "f": "Only what you know gets said."
+    },
+    {
+     "m": "You know talk from judgement.",
+     "f": "Talk is told apart from judgement."
+    },
+    {
+     "m": "You stand with the one who is not there.",
+     "f": "The one who is not there gets stood with."
+    },
+    {
+     "m": "You can be told it was not the place.",
+     "f": "Being told it was not the place can be borne."
+    },
+    {
+     "m": "You would rather the truth than a pleasant table.",
+     "f": "The truth is what you would rather than a pleasant table."
+    },
+    {
+     "m": "You keep quiet when you do not know.",
+     "f": "Quiet gets kept when you do not know."
+    },
+    {
+     "m": "You are patient with the one who carries on.",
+     "f": "Patience gets kept with the one who carries on."
+    },
+    {
+     "m": "You can be found heavy company.",
+     "f": "Being found heavy company can be taken."
+    },
+    {
+     "m": "You are learning to put it gently.",
+     "f": "Putting it gently is being learned."
+    },
+    {
+     "m": "You remember talk leaves a mark.",
+     "f": "That talk leaves a mark gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The table going cold is how it lands.",
+     "f": "The table will go cold, and you will be the cause."
+    },
+    {
+     "m": "You will find someone picking the story back up.",
+     "f": "Someone picking the story back up will turn up."
+    },
+    {
+     "m": "You will carry a name you protected.",
+     "f": "A name you protected will get carried."
+    },
+    {
+     "m": "You will be hurt when it looks like you defend the wrong man.",
+     "f": "Looking like you defend the wrong man will hurt."
+    },
+    {
+     "m": "You will find people saying you know nothing.",
+     "f": "People saying you know nothing will turn up."
+    },
+    {
+     "m": "You will be sorry you spoke.",
+     "f": "The speaking will be the sorry part."
+    },
+    {
+     "m": "You will be afraid to stop it again.",
+     "f": "Stopping it again will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say only what you know.",
+     "f": "What you know, and nothing past it."
+    },
+    {
+     "m": "Stop untrue talk once.",
+     "f": "Untrue talk gets stopped once."
+    },
+    {
+     "m": "Be quiet when you do not know.",
+     "f": "The quiet comes when you do not know."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stopped talk about a colleague who was not in the room, and the talk stopped.",
+     "f": "At work talk about a colleague who was not in the room got stopped, and the talk stopped."
+    },
+    "love": {
+     "m": "You stopped talk about your partner's family, and afterwards they felt defended.",
+     "f": "Talk about your partner's family got stopped, and afterwards the feeling was of being defended."
+    },
+    "pressure": {
+     "m": "When everything presses you say what you know fast. Then what you left out is what stays.",
+     "f": "When everything presses what you know comes out fast. Then the sitting with what was left out starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stopped It",
+      "f": "When You Stopped It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Went Quiet",
+      "f": "Who Went Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Got Shielded",
+      "f": "Who Got Shielded"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Stopping",
+      "f": "The Stopping"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stopped an untrue story, and the table moved on.",
+    "f": "The untrue story got stopped, and the table moved on."
+   },
+   "step": {
+    "m": "Stop one untrue story today.",
+    "f": "One untrue story gets stopped today."
+   }
+  }
+ }
+}
