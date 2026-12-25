@@ -676,3 +676,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Gate: 3-word regression check added (baseline tools/skel_baseline.json, written only on a successful build; proven to fire by making a section worse by hand). CYCLES widened from (8,14,16) to all eight served cycles.
 - English queue remaining: m15 (worst), then m10, m11. m16 is another builder's - do not touch.
 - After that: 1993 (m09) is ours and does not exist yet.
+- v383 shipped: en_m15 (1999) English de-templated. 4-word before->after: traits 34->8, chals 5->5, boosts 4->4, work 6->5, love 36->6, pressure 36->8. 3-word now: 16 18 5 25 6 8 (work 25 = "At work you are", in the 20-25 band, reported and left).
+- Lesson: length must be counted per SENTENCE, not per cell. I split 19 cells on a bad count; no sentence in en_m15 was over 20 words (longest 16). Splits kept, they are closer to the 12-word target.
+- English queue left: m10 (1994), then m11. m16 is another builder's.
