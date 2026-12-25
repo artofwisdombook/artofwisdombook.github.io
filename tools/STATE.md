@@ -613,3 +613,58 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Second read-back (01:58): d29 essence M was gender-broken ("فضلت فلوسه") -> "سيبت فلوسك مكانها"; d18 essence F typo "بتسيبيعهم" -> "بتسيبيهم"; d24 essence F "بيجاملك" -> "بيجاملكي"; d35 bridge F "بإيده" -> "بإيدها". Nine third-person essences (d21,25,27,28,29,31,33,34,35) converted to second person in all three languages, images and short shapes kept.
 - Also caught one Main did not list: d6 essence was third person ("الناس شايفاه راجل واقف لوحده") -> "الناس شايفاك راجل واقف لوحده". Shipped years write essences in second person throughout.
 - All three gate-clean again; qa_dups 0, qa_dupword 0; lengths unchanged (en 1729/11.0, ar 1725/8.0, arz 1725/7.9).
+
+## 01:59 — v380 LIVE: 1994 (m10) published; ask-demo.html deleted
+- Commit f3c0d6d (pushed 01:59). sw.js V='aow-app-v380'. complete.json has 10 under en/ar/arz.
+- Verified from the served files after the Pages rebuild, with a cache-busting query string:
+  sw.js serves v380; complete.json lists 10 in all three languages.
+  arz_m10.json serves 36 decans; decan 3 (20 January 1994) = "اللي بيمسك كلمته", essence "واقف على كلمتك، والدنيا حواليك اتغيرت مرتين."
+  ar_m10.json decan 3 = "الذي يمسك كلمته", essence "واقف على كلمتك، والدنيا حولك تغيرت مرتين."
+  en_m10.json decan 3 = "The One Who Holds His Word", essence "You stand on your word while the world changed twice around you."
+- app/ask-demo.html returns 404. The prototype is out of the repo and off the site (John parked it: it quotes, it cannot compose).
+- Next: 1992 (cycle 8), files m08, same lens discipline (decision not to move), report at the six-decan mark.
+
+## 02:01 — 1992 (m08) prepared, waiting on the lens
+- work/m08 created. Cycle 8 animal: اللاعب / The Player ("بتشيل كذا حياة في نفس الوقت، وبتخليها تبان سهلة"; tension: he may juggle so much he forgets which one matters).
+- No lens for 1992 exists in STATE.md, memory, or a prior m08 file. Asked Main for it in one line, with a proposal: "the performance" - the man keeping several selves running and what holding all of them costs, where the decision is not to drop any.
+- Not writing a decan until Main answers. Everything else is ready: qa_partial takes cycle 8, the year-file shape is unchanged, build.py already reads content files listed in complete.json.
+
+## 02:02 — 1992 (m08) started: lens set by Main, decans 0-1 done x3
+- Main's lens for 1992, verbatim in substance: the performance of having it together - the man who keeps every plate spinning and never looks like he is struggling, and what that costs him. The recurring decision is keep the show running or let one thing be seen failing in front of people. The cost is not exhaustion, it is being unknown: people admire him and no one is close. Never write it as "you are fake" - he is genuinely good at it. Keep clear of 1994 (not moving) and 1993 (the voice that reaches the room).
+- d0 = says he is fine before anyone asks. d1 = handles the household's money crisis alone and tells no one.
+- Both decans written in arz, ar and en; qa_partial 2 decans 0 problems per language. Merged into work/m08/part_{arz,ar,en}.json.
+- Bridge closers so far: d0 an image ("وهتفضل تقول تمام وانت مش تمام"), d1 a flat statement ("والورقة اللي فيها الأرقام مش هتطلع من جيبك"). Essences: d0 short ("تمام، وده آخر كلامك"), d1 two clauses. No "الخطر" closers used yet this year.
+- Next: d2-d5, then report at the six-decan mark as Main asked.
+- 1992 decans 0-5 done x3 languages (d2 = phone at midnight, d3 = never cancels, d4 = fixes the room after a fight, d5 = lets people think it is easy). qa_partial 6 decans 0 problems per language.
+- Shape ledger so far: zero "الخطر" bridge closers used in 1992 (cap 8 for the year). Essence shapes: short single (d0, d3), two-clause cost (d1), question (d2), the والناس skeleton (d4, one use), flat comparison (d5).
+- Recurring gate friction: every sentence must differ between m and f, so the feminine line needs its own wording sentence by sentence, not just verb endings. Cheaper to write f fresh than to patch.
+- Next: d6-d11, report at twelve.
+- 1992 decans 0-7 done x3 (d6 = decides alone at night and presents it as obvious, d7 = the gathering holds because of him). qa_partial 8 decans 0 problems per language. Still zero "الخطر" closers this year.
+- Next: d8-d11, then the twelve-decan report to Main.
+- 1992 decans 0-11 done x3 (d8 = keeps quiet about the pain the doctor named, d9 = does the work and lets someone else present it, d10 = settles everything with money rather than asking, d11 = laughs at himself before anyone else can). qa_partial 12 decans 0 problems per language.
+- Still zero "الخطر" bridge closers in 1992. Essence shapes across 12: short single clause (d0, d3, d10, d11), two-clause cost (d1, d6), question (d2, d8), والناس skeleton (d4 only), flat comparison (d5), what-you-get (d7, d9).
+- Reported at twelve.
+- 1992 decans 12-14 done x3 (d12 = keeps the fight from the kids, d13 = congratulates the man who got the position he wanted, d14 = builds the project in secret and shows it finished). qa_partial 15 decans 0 problems per language. Still zero "الخطر" closers.
+- WARNING for the next decans: the life-section closers are drifting into a rut - "بيبتسم ويثبت الكل / بعدها يقعد لوحده", "بيحس إنه بعيد", "محدش شايف". The merge gate caught three of these colliding across d4/d5/d12/d13/d14. From d15 on, write the work/love/pressure closers as distinct images (a phone left on the table, a chair nobody sits in, a bill paid twice) instead of the smile-then-alone formula.
+- Next: d15-d17, then report at eighteen.
+- 1992 decans 15-17 done x3 (d15 = goes calm in the emergency and falls apart after, d16 = keeps the family's secrets and carries stories that are not his, d17 = everyone asks his advice and he never takes any). qa_partial 18 decans 0 problems per language. Still zero "الخطر" closers.
+- Life-section closers kept as images this stretch (the chair by the door, the shut bag in the head, the paper left in his hands), per the note above.
+- Next: d18-d23, then report at twenty-four.
+- 1992 decans 18-23 done x3 (d18 = says "whatever you like" until he forgets what he likes, d19 = misses his own appointment while keeping everyone's, d20 = turns "how are you" back to the other person, d21 = spends as if nothing changed after the income dropped, d22 = takes the blame that was not his, d23 = drives everyone home and is last). qa_partial 24 decans 0 problems per language.
+- Still zero "الخطر" bridge closers in 1992. Essence shapes now: short clause, two-clause cost, question, والناس skeleton (d4 only), flat comparison, what-you-get, "لحد ما" turn (d18), "و...فضل" (d19).
+- GATE NOTE: the gate rejects a sentence repeated even inside one bridge, so rhetorical repetition ("قلت زي ما تحب" twice) has to be reworded per sentence, and every m/f sentence pair must differ.
+- Next: d24-d29, then report at thirty.
+- 1992 decans 24-29 done x3 (d24 = never asks for what he is owed, d25 = does everyone's paperwork and his own stays in the drawer, d26 = awake before the house, d27 = a plan for everyone and none for himself, d28 = holds people at the funeral and never cries, d29 = says yes to every request the same day). qa_partial 30 decans 0 problems per language.
+- Still zero "الخطر" bridge closers in 1992.
+- Remaining: d30-d35. Plan for the close: the last two decans turn the year - he lets one thing be seen failing instead of holding the plate, and the year ends on being known rather than admired. Keep it earned, not a lecture.
+- 1992 COMPLETE: decans 30-35 done x3 (d30 = hears the news first and hands it out in the size each can carry, d31 = not in the photographs, d32 = swallows the public insult and replays it at home, d33 = his birthday passes as an ordinary day, d34 = says "مش عارف" in front of everyone and someone takes the thing off him, d35 = one person sits next to him on the stairs and afterwards someone knows him). qa_partial 36 decans 0 problems per language; qa_dups and qa_dupword clean on all three parts.
+- Year figures (m lines): en 1337 sentences / 0 over 20 words / mean 9.3 / max 20; ar 1336 / 0 / 6.6 / 14; arz 1336 / 0 / 6.4 / 14. Zero "الخطر" bridge closers used all year.
+- Fixed before the read-back: three essences shared the "وهتفضل تسأل نفسك" opener (d2, d8, d12); d2 and d8 rewritten so one use remains.
+- NOT published. Waiting on Main's full Egyptian read-back before deploy (next version v381). Publish steps: copy work/m08/part_*.json to app/content/{arz,ar,en}_m08.json, add 8 to complete.json under en/ar/arz, build with --version aow-app-v381, pull --rebase, push, verify live with a 1992 birth date after clearing the cache.
+- 1992 section rewrite after Main's skeleton measurement. New tool tools/qa_skel.py: strips each line to a word skeleton, takes every 4-word run, counts how many decans share it, per section; cap 8. Wired into build.py: cycles listed in app/content/complete.json are REPORTED but not gated (they are live), every other cycle is gated. build.py now prints the six numbers per language.
+- arz before -> after: traits 7->7, chals 8->8, boosts 11->4, life.work 9->8, life.love 9->7, life.pressure 15->2.
+- ar before -> after: traits 8->8, chals 10->5, boosts 4->4, life.work 10->8, life.love 9->7, life.pressure 15->3.
+- en before -> after: traits 15->7, chals 17->8, boosts 9->4, life.work 11->7, life.love 29->7, life.pressure 32->7.
+- qa_partial 36 decans 0 problems in all three languages after the rewrite; build.py exits ok.
+- FINDING for Main: the shipped years' ENGLISH sections are far over the cap (m10 14/16/4/7/15/26, m11 28/5/4/4/36/4, m13 36/3/4/8/36/36, m15 34/5/4/6/36/36, m16 7/13/5/3/24/36). Their Egyptian is fine (m10 matches Main's 1994 row). Not touched - needs his ruling.
+- CYCLES in common.py is (14,16); the live app loads app/content/<lang>_m<cycle>.json by cycle and reads complete.json, so out/ is not the served path. Adding a year means app/content files + complete.json + CYCLES + sw bump.
