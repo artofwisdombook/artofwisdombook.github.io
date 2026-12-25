@@ -1,5 +1,5 @@
 // Service worker for /emo/ only. Its scope is this folder; it never touches the rest of the site.
-const V = 'emo-v2';
+const V = 'emo-v3';
 const SHELL = [
   './',
   './index.html',
@@ -56,6 +56,18 @@ self.addEventListener('fetch', e => {
         if (r.ok) { const c = r.clone(); caches.open(V).then(x => x.put(req, c)); }
         return r;
       }))
+    );
+    return;
+  }
+
+  // code: network first, so a new build is live on the next open, cached copy only offline
+  const isCode = /\.(js|css|html|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/emo/');
+  if (isCode) {
+    e.respondWith(
+      fetch(req).then(r => {
+        if (r.ok) { const c = r.clone(); caches.open(V).then(x => x.put(req, c)); }
+        return r;
+      }).catch(() => caches.match(req))
     );
     return;
   }
