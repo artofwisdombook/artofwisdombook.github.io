@@ -35,152 +35,100 @@ function audio() {
     const AC = window.AudioContext || window.webkitAudioContext;
     actx = new AC();
     master = actx.createGain();
-    master.gain.value = 0.5;
+    master.gain.value = 1.6;
     master.connect(actx.destination);
   }
   if (actx.state === 'suspended') actx.resume().catch(() => {});
   return actx;
 }
 function blip(o) {
-  const a = audio(), dur = o.dur || 0.12, t0 = a.currentTime + (o.delay || 0);
+  const a = audio(), dur = o.dur || 0.10, t0 = a.currentTime + (o.delay || 0);
   const osc = a.createOscillator(), g = a.createGain();
   osc.type = o.type || 'sine';
-  osc.frequency.setValueAtTime(o.f0, t0);
-  if (o.f1) osc.frequency.exponentialRampToValueAtTime(Math.max(40, o.f1), t0 + dur);
+  const f0 = o.f0, f1 = o.f1 || o.f0;
+  osc.frequency.setValueAtTime(f0, t0);
+  if (f1 !== f0) osc.frequency.exponentialRampToValueAtTime(Math.max(60, f1), t0 + dur * 0.92);
+  const peak = o.gain || 0.12;
+  const cut = o.cut || 0.012;
   g.gain.setValueAtTime(0.0001, t0);
-  g.gain.linearRampToValueAtTime(o.gain || 0.13, t0 + 0.012);
-  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-  osc.connect(g).connect(master);
-  osc.start(t0); osc.stop(t0 + dur + 0.03);
+  g.gain.linearRampToValueAtTime(peak, t0 + 0.006);
+  g.gain.setValueAtTime(peak, Math.max(t0 + 0.008, t0 + dur - cut));
+  g.gain.exponentialRampToValueAtTime(0.0002, t0 + dur);
+  const lp = a.createBiquadFilter();
+  lp.type = 'lowpass';
+  lp.frequency.value = Math.min(9000, Math.max(2400, f1 * 2.8));
+  osc.connect(lp).connect(g).connect(master);
+  osc.start(t0); osc.stop(t0 + dur + 0.02);
 }
 function noise(o) {
-  const a = audio(), dur = o.dur || 0.2, t0 = a.currentTime + (o.delay || 0);
+  const a = audio(), dur = o.dur || 0.12, t0 = a.currentTime + (o.delay || 0);
   const len = Math.max(1, Math.floor(a.sampleRate * dur));
   const buf = a.createBuffer(1, len, a.sampleRate), d = buf.getChannelData(0);
-  for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+  for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1);
   const src = a.createBufferSource(); src.buffer = buf;
   const f = a.createBiquadFilter();
   f.type = 'bandpass';
-  f.frequency.setValueAtTime(o.f0 || 1200, t0);
-  f.frequency.exponentialRampToValueAtTime(Math.max(80, o.f1 || 300), t0 + dur);
-  f.Q.value = o.q || 1.1;
+  f.frequency.setValueAtTime(o.f0 || 1800, t0);
+  f.frequency.exponentialRampToValueAtTime(Math.max(120, o.f1 || 600), t0 + dur);
+  f.Q.value = o.q || 1.4;
   const g = a.createGain();
-  g.gain.setValueAtTime(o.gain || 0.09, t0);
-  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  g.gain.setValueAtTime(0.0001, t0);
+  g.gain.linearRampToValueAtTime(o.gain || 0.09, t0 + 0.005);
+  g.gain.setValueAtTime(o.gain || 0.09, Math.max(t0 + 0.006, t0 + dur - 0.012));
+  g.gain.exponentialRampToValueAtTime(0.0002, t0 + dur);
   src.connect(f).connect(g).connect(master);
   src.start(t0);
 }
-
 let lastSfx = 0;
+// The voice: short, high, swept, and cut off hard. Nothing here sits in the
+// speaking range and nothing fades out slowly - each sound stops dead.
+const VOX = {
+  greet:   [[1450, 2100, 0.10, 0.00, 0.12], [1800, 2500, 0.10, 0.13, 0.11], [2350, 2350, 0.08, 0.26, 0.09]],
+  warm:    [[1150, 1320, 0.16, 0.00, 0.10]],
+  happy:   [[1350, 2350, 0.12, 0.00, 0.12], [2350, 2600, 0.07, 0.13, 0.09]],
+  trill:   [[1900, 2400, 0.055, 0.00, 0.10], [2100, 2600, 0.055, 0.07, 0.10], [1900, 2400, 0.055, 0.14, 0.10], [2100, 2600, 0.055, 0.21, 0.10]],
+  giggle:  [[2200, 2600, 0.05, 0.00, 0.09], [2050, 2450, 0.05, 0.07, 0.09], [2200, 2600, 0.05, 0.14, 0.09], [2050, 2450, 0.05, 0.21, 0.09], [2200, 2600, 0.05, 0.28, 0.08], [2000, 2300, 0.06, 0.35, 0.07]],
+  coo:     [[1050, 1280, 0.22, 0.00, 0.09], [1280, 1150, 0.13, 0.21, 0.07]],
+  grumble: [[430, 300, 0.17, 0.00, 0.10, 'sawtooth'], [380, 270, 0.13, 0.16, 0.07, 'sawtooth']],
+  squeak:  [[2500, 1150, 0.14, 0.00, 0.12], [1700, 900, 0.10, 0.11, 0.08]],
+  startle: [[2600, 2600, 0.06, 0.00, 0.13], [2400, 1900, 0.09, 0.09, 0.10]],
+  gasp:    [[1600, 2500, 0.14, 0.00, 0.11]],
+  ow:      [[2300, 1200, 0.16, 0.00, 0.13], [1400, 950, 0.12, 0.15, 0.09]],
+  pop:     [[1800, 2600, 0.06, 0.00, 0.11]],
+  boop:    [[1500, 1560, 0.07, 0.00, 0.11]],
+  cheer:   [[1600, 2600, 0.11, 0.00, 0.12], [2600, 2900, 0.09, 0.12, 0.10], [2400, 2800, 0.08, 0.23, 0.09]],
+  kiss:    [[2100, 2600, 0.09, 0.00, 0.10], [2600, 2000, 0.10, 0.10, 0.09]],
+  hum:     [[980, 1150, 0.26, 0.00, 0.08]],
+  hiccup:  [[2200, 1500, 0.07, 0.00, 0.11]],
+  beat:    [[1250, 1250, 0.05, 0.00, 0.09]],
+  whistle: [[1700, 2300, 0.16, 0.00, 0.09], [2300, 1900, 0.12, 0.16, 0.08]],
+  sneeze:  [[2600, 1500, 0.10, 0.00, 0.12], [2000, 1200, 0.12, 0.10, 0.10]],
+  snore:   [[520, 380, 0.28, 0.00, 0.07, 'triangle']],
+  sigh:    [[1000, 700, 0.26, 0.00, 0.08]],
+  hmm:     [[900, 1120, 0.14, 0.00, 0.08]],
+  chomp:   [[700, 520, 0.07, 0.00, 0.10, 'square']],
+  nibble:  [[1100, 900, 0.05, 0.00, 0.08]]
+};
 function sfx(name) {
   const now = performance.now();
   if (now - lastSfx < 110) return;
   lastSfx = now;
-  switch (name) {
-    case 'greet':
-      blip({ f0: 520, f1: 760, dur: 0.09, gain: 0.12 });
-      blip({ f0: 780, f1: 1040, dur: 0.10, delay: 0.10, gain: 0.12 });
-      blip({ f0: 1050, f1: 1200, dur: 0.10, delay: 0.21, gain: 0.10 });
-      break;
-    case 'warm':
-      for (let i = 0; i < 5; i++) blip({ f0: 900 + i * 90, f1: 1000 + i * 95, dur: 0.055, delay: i * 0.055, gain: 0.09 });
-      break;
-    case 'happy':
-      blip({ f0: 880, f1: 1240, dur: 0.075, gain: 0.11 });
-      blip({ f0: 1240, f1: 980, dur: 0.09, delay: 0.08, gain: 0.09 });
-      break;
-    case 'trill':
-      for (let i = 0; i < 4; i++) blip({ f0: 1100 + (i % 2) * 220, f1: 1250 + (i % 2) * 200, dur: 0.05, delay: i * 0.052, gain: 0.08 });
-      break;
-    case 'giggle':
-      for (let i = 0; i < 6; i++) blip({ f0: 700 + (i % 3) * 160, f1: 900 + (i % 3) * 150, dur: 0.045, delay: i * 0.075, gain: 0.07 });
-      break;
-    case 'coo':
-      blip({ f0: 300, f1: 430, dur: 0.28, gain: 0.09 });
-      blip({ f0: 430, f1: 330, dur: 0.34, delay: 0.26, gain: 0.08 });
-      break;
-    case 'grumble':
-      blip({ f0: 130, f1: 92, dur: 0.34, type: 'sawtooth', gain: 0.09 });
-      blip({ f0: 138, f1: 96, dur: 0.34, type: 'sawtooth', gain: 0.07, delay: 0.01 });
-      noise({ dur: 0.3, f0: 500, f1: 180, gain: 0.04, delay: 0.02 });
-      break;
-    case 'squeak':
-      blip({ f0: 1400, f1: 420, dur: 0.20, gain: 0.12 });
-      blip({ f0: 900, f1: 300, dur: 0.16, delay: 0.14, gain: 0.07 });
-      break;
-    case 'ow':
-      blip({ f0: 920, f1: 380, dur: 0.18, type: 'triangle', gain: 0.13 });
-      blip({ f0: 520, f1: 300, dur: 0.22, delay: 0.14, gain: 0.08 });
-      break;
-    case 'thud':
-      noise({ dur: 0.10, f0: 260, f1: 90, gain: 0.16 });
-      blip({ f0: 150, f1: 70, dur: 0.18, type: 'sine', gain: 0.14 });
-      break;
-    case 'shake':
-      for (let i = 0; i < 5; i++) noise({ dur: 0.05, f0: 1300 + i * 180, f1: 520, gain: 0.05, delay: i * 0.07 });
-      break;
-    case 'startle':
-      noise({ dur: 0.12, f0: 2400, f1: 600, gain: 0.12 });
-      blip({ f0: 760, f1: 300, dur: 0.16, delay: 0.02, type: 'triangle', gain: 0.10 });
-      break;
-    case 'gasp':
-      blip({ f0: 380, f1: 900, dur: 0.13, gain: 0.10 });
-      noise({ dur: 0.18, f0: 900, f1: 2400, gain: 0.05 });
-      break;
-    case 'sigh':
-      noise({ dur: 0.55, f0: 900, f1: 260, gain: 0.05 });
-      blip({ f0: 400, f1: 240, dur: 0.5, gain: 0.05, delay: 0.03 });
-      break;
-    case 'hmm':
-      blip({ f0: 620, f1: 540, dur: 0.09, gain: 0.08 });
-      blip({ f0: 560, f1: 470, dur: 0.13, delay: 0.11, gain: 0.07 });
-      break;
-    case 'boop':
-      blip({ f0: 980, f1: 780, dur: 0.07, type: 'triangle', gain: 0.09 });
-      break;
-    case 'nibble':
-      for (let i = 0; i < 3; i++) noise({ dur: 0.07, f0: 1800, f1: 700, gain: 0.07, delay: i * 0.16 });
-      break;
-    case 'chomp':
-      noise({ dur: 0.12, f0: 900, f1: 220, gain: 0.10 });
-      blip({ f0: 200, f1: 120, dur: 0.10, type: 'triangle', gain: 0.07 });
-      break;
-    case 'sneeze':
-      noise({ dur: 0.16, f0: 1800, f1: 400, gain: 0.12 });
-      blip({ f0: 520, f1: 180, dur: 0.18, delay: 0.06, type: 'triangle', gain: 0.09 });
-      break;
-    case 'hiccup':
-      blip({ f0: 700, f1: 380, dur: 0.07, type: 'square', gain: 0.07 });
-      break;
-    case 'kiss':
-      blip({ f0: 600, f1: 900, dur: 0.07, gain: 0.09 });
-      blip({ f0: 900, f1: 1400, dur: 0.08, delay: 0.07, gain: 0.08 });
-      break;
-    case 'cheer':
-      [523, 659, 784, 1046].forEach((f, i) => blip({ f0: f, f1: f * 1.02, dur: 0.11, delay: i * 0.09, type: 'triangle', gain: 0.09 }));
-      noise({ dur: 0.4, f0: 3000, f1: 1200, gain: 0.04, delay: 0.1 });
-      break;
-    case 'hum':
-      [392, 440, 523, 440].forEach((f, i) => blip({ f0: f, f1: f * 0.99, dur: 0.22, delay: i * 0.2, gain: 0.07 }));
-      break;
-    case 'snore':
-      noise({ dur: 0.7, f0: 320, f1: 140, gain: 0.05, q: 2.5 });
-      noise({ dur: 0.5, f0: 200, f1: 420, gain: 0.03, delay: 0.8, q: 2.5 });
-      break;
-    case 'scratch':
-      for (let i = 0; i < 5; i++) noise({ dur: 0.05, f0: 2400 + i * 200, f1: 1600, gain: 0.04, delay: i * 0.14 });
-      break;
-    case 'beat':
-      blip({ f0: 110, f1: 70, dur: 0.10, gain: 0.16 });
-      break;
-    case 'pop':
-      blip({ f0: 900, f1: 1500, dur: 0.05, type: 'triangle', gain: 0.09 });
-      break;
-    case 'whistle':
-      blip({ f0: 900, f1: 1500, dur: 0.16, gain: 0.07 });
-      blip({ f0: 1500, f1: 1100, dur: 0.14, delay: 0.16, gain: 0.06 });
-      break;
+  if (name === 'scratch') {
+    for (let i = 0; i < 4; i++) noise({ dur: 0.05, f0: 2400, f1: 1200, gain: 0.085, delay: i * 0.06 });
+    return;
   }
+  if (name === 'shake') {
+    for (let i = 0; i < 5; i++) noise({ dur: 0.045, f0: 2600 + i * 220, f1: 1400, gain: 0.09, delay: i * 0.055 });
+    return;
+  }
+  if (name === 'thud') {
+    noise({ dur: 0.09, f0: 320, f1: 140, gain: 0.13 });
+    blip({ f0: 220, f1: 120, dur: 0.13, gain: 0.11, type: 'triangle' });
+    return;
+  }
+  const seq = VOX[name];
+  if (!seq) return;
+  for (const st of seq) blip({ f0: st[0], f1: st[1], dur: st[2], delay: st[3], gain: st[4], type: st[5] });
 }
 
 // ---- the expression state ----------------------------------------------
@@ -1672,6 +1620,58 @@ window.__emo = {
   motion: (x, y, z) => onMotion({ accelerationIncludingGravity: { x, y, z } }),
   fall: () => ({ fall, fallTarget, fallen }),
   shakeIt: () => gotShaken(),
+  wav: async (names) => {
+    const AC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const sr = 44100, gap = Math.floor(sr * 0.22);
+    const chunks = [];
+    for (const n of names) {
+      const oc = new AC(1, Math.floor(sr * 0.8), sr);
+      const om = oc.createGain(); om.gain.value = 1.6; om.connect(oc.destination);
+      const pa = actx, pm = master;
+      actx = oc; master = om; lastSfx = 0;
+      sfx(n);
+      const buf = await oc.startRendering();
+      actx = pa; master = pm;
+      let last = 0; const d = buf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) if (Math.abs(d[i]) > 0.004) last = i;
+      chunks.push(d.subarray(0, Math.min(d.length, last + Math.floor(sr * 0.06))));
+    }
+    const total = chunks.reduce((a, c) => a + c.length + gap, 0);
+    const out = new Float32Array(total);
+    let o = 0;
+    for (const c of chunks) { out.set(c, o); o += c.length + gap; }
+    const dv = new DataView(new ArrayBuffer(44 + out.length * 2));
+    const ws = (off, str) => { for (let i = 0; i < str.length; i++) dv.setUint8(off + i, str.charCodeAt(i)); };
+    ws(0, 'RIFF'); dv.setUint32(4, 36 + out.length * 2, true); ws(8, 'WAVE'); ws(12, 'fmt ');
+    dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+    dv.setUint32(24, sr, true); dv.setUint32(28, sr * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true);
+    ws(36, 'data'); dv.setUint32(40, out.length * 2, true);
+    for (let i = 0; i < out.length; i++) dv.setInt16(44 + i * 2, Math.max(-1, Math.min(1, out[i])) * 32767, true);
+    const bytes = new Uint8Array(dv.buffer);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+    return btoa(bin);
+  },
+  offline: async (name) => {
+    const AC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const oc = new AC(1, Math.floor(44100 * 0.8), 44100);
+    const om = oc.createGain(); om.gain.value = 1.6; om.connect(oc.destination);
+    const pa = actx, pm = master;
+    actx = oc; master = om; lastSfx = 0;
+    sfx(name);
+    const buf = await oc.startRendering();
+    actx = pa; master = pm;
+    const d = buf.getChannelData(0);
+    let peak = 0, last = 0, prev = 0, cross = 0;
+    for (let i = 0; i < d.length; i++) {
+      const v = Math.abs(d[i]); if (v > peak) peak = v;
+      if (v > 0.003) last = i;
+      if ((d[i] > 0) !== (prev > 0)) cross++;
+      prev = d[i];
+    }
+    const secs = Math.max(0.001, last / 44100);
+    return { peak: +peak.toFixed(3), ms: Math.round(last / 44.1), hz: Math.round(cross / secs / 2) };
+  },
   walk: (x) => { standTargetX = x; },
   turn: (a) => { yawTarget = a; },
   yaw: () => ({ yaw, walkAmp, walkPhase, standX }),
