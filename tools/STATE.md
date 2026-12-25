@@ -747,3 +747,7 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d33 done x3: at work a labourer's pay is shorted, nobody says anything, he says it, the pay is corrected, and the man walks off without a word. Standing with someone who has no voice, in the workplace.
 - 34 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
 - Remaining: d34, d35.
+- 1993 (m09) COMPLETE: 36 decans in arz, ar and en in work/m09. qa_partial 36 decans 0 problems per language; qa_join 0 problems; 4-word runs all <= 8 in all three (arz 6/4/2/7/4/4, ar 7/6/1/7/5/7, en 8/8/3/8/8/7); 3-word all under 25 (arz 21/10/3/10/8/9, ar 9/12/3/10/9/14, en 20/15/4/13/8/14).
+- The 3-word opener problem: arz and ar life.pressure both sat at 36 because the section opened with the same three words in every decan, exactly as the shipped years do (m12-m16 all 36). Rotated the opener to four forms, which brought it to 9 and 14. This is a deviation from the shipped years' pattern and Main may want to know.
+- d35 closes the year: quiet in a room that does not need him, and the room settles without him. That is the answer to the year's cost - the voice can be put down.
+- NOT PUBLISHED. Waiting on Main's full read of the Egyptian. Deploy route when he says go: copy work/m09/part_*.json to app/content/{arz,ar,en}_m09.json, add 9 to complete.json under all three, add 9 to CYCLES in tools/common.py, build --version aow-app-v386, commit, pull --rebase, push, verify served files with a cache-buster, tell Main to clear his cache.

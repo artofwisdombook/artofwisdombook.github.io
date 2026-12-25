@@ -1,0 +1,200 @@
+{
+ "35": {
+  "name": {
+   "m": "The One Who Is Quiet in a Room That Does Not Need Him",
+   "f": "The One Who Is Quiet in a Room That Does Not Need Her"
+  },
+  "bridge": {
+   "m": "Two of the family started fighting at the table. And you saw that someone else would settle it. So you stayed quiet. And the room settled without you. And you left it easy.",
+   "f": "Two of the family went at each other across the table. And it looked to you like somebody else would settle it. So the quiet was kept. And the room came right on its own. And you left it easy in yourself."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in a room, silent, able to speak.",
+    "f": "A woman sitting in a room, silent, able to speak."
+   },
+   "traits": [
+    {
+     "m": "You know the room that does not need your voice.",
+     "f": "The room that does not need your voice is known to you."
+    },
+    {
+     "m": "You are quiet while able to speak.",
+     "f": "The quiet is kept while the voice is there."
+    },
+    {
+     "m": "You can let someone else settle it.",
+     "f": "Someone else settling it can be let happen."
+    },
+    {
+     "m": "You see who is speaking before you step in.",
+     "f": "Who is speaking gets seen before the stepping in."
+    },
+    {
+     "m": "You are glad when someone does it instead.",
+     "f": "Someone doing it instead is a glad thing."
+    },
+    {
+     "m": "Leaving the room easy is in your reach.",
+     "f": "Leaving the room easy is something you know."
+    },
+    {
+     "m": "You can let the night go without you.",
+     "f": "The night going without you can be let happen."
+    },
+    {
+     "m": "You can sit inside the moment of quiet.",
+     "f": "The moment of quiet can be sat inside."
+    },
+    {
+     "m": "You can let someone take your place.",
+     "f": "Someone taking your place can be let happen."
+    },
+    {
+     "m": "You remember the quiet is not a loss.",
+     "f": "That the quiet is not a loss gets remembered."
+    },
+    {
+     "m": "You thank the one who stood instead.",
+     "f": "The one who stood instead gets thanked."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Being late to your post is how it lands.",
+     "f": "Being late to your post is how it will feel."
+    },
+    {
+     "m": "You will find yourself wanting to speak.",
+     "f": "Wanting to speak is where you will end up."
+    },
+    {
+     "m": "The sense that your turn passed will stay.",
+     "f": "The sense of a turn missed will stay."
+    },
+    {
+     "m": "Someone taking your place will sting.",
+     "f": "The taking of your place will sting."
+    },
+    {
+     "m": "You will discover people asking what is wrong.",
+     "f": "People asking what is wrong will turn up."
+    },
+    {
+     "m": "Staying quiet will be what you regret.",
+     "f": "The quiet will be the regret."
+    },
+    {
+     "m": "A second quiet will come hard.",
+     "f": "A second quiet will not come easily."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Leave one room to someone else today.",
+     "f": "One room, handed to somebody else."
+    },
+    {
+     "m": "See who is speaking before you step in.",
+     "f": "A look at who is speaking, first."
+    },
+    {
+     "m": "Thank the one who stood instead.",
+     "f": "A thank you to whoever stood."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you left a meeting to someone else, and the meeting went well.",
+     "f": "At work you meeting got left to someone else, and it went well."
+    },
+    "love": {
+     "m": "You were quiet at a table with your partner's family, and it rested them. Once they asked why you said nothing.",
+     "f": "At a table with your partner's family the quiet was kept, and it rested them. Once the question came about why nothing was said."
+    },
+    "pressure": {
+     "m": "When everything presses you go quiet faster. Then you sit easy that you did not step in.",
+     "f": "When everything presses the quiet comes faster. Then the sitting easy begins, that you did not step in."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Were Quiet",
+      "f": "When You Were Quiet"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Did It",
+      "f": "Who Did It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Left With",
+      "f": "What You Left With"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Quiet",
+      "f": "The Quiet"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Took Out",
+      "f": "What You Took Out"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You were quiet in a room that needed someone else, and it settled.",
+    "f": "The quiet was kept in a room that needed someone else, and it settled."
+   },
+   "step": {
+    "m": "Hand one room to someone else today.",
+    "f": "One room gets handed to someone else today."
+   }
+  }
+ }
+}
