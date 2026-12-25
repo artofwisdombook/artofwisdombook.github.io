@@ -1,0 +1,200 @@
+{
+ "25": {
+  "name": {
+   "m": "The One Who Bought a Bed",
+   "f": "The One Who Bought a Bed"
+  },
+  "bridge": {
+   "m": "You bought a new bed. The old one folded away. The new one stood in the room. Nobody asked why.",
+   "f": "A new bed got bought. The old one folded up every night. The new one stood in the middle of the room. The why was never asked."
+  },
+  "detail": {
+   "image": {
+    "m": "A new bed in a small room.",
+    "f": "A new bed in a small room, the box beside it."
+   },
+   "traits": [
+    {
+     "m": "You make small decisions that mean a lot.",
+     "f": "Small decisions carry a lot in them."
+    },
+    {
+     "m": "You let a thing say what you do not.",
+     "f": "A thing is allowed to say what you will not."
+    },
+    {
+     "m": "A promise got made in it, and it sits on you.",
+     "f": "The sense of a promise made gets carried."
+    },
+    {
+     "m": "You tell moving from settling.",
+     "f": "Moving and settling are not the same."
+    },
+    {
+     "m": "You can be glad about something small.",
+     "f": "Gladness about something small is available."
+    },
+    {
+     "m": "You sit through questions about intent.",
+     "f": "Questions about intent get sat through."
+    },
+    {
+     "m": "You take being read as settled.",
+     "f": "Being read as settled is yours to take."
+    },
+    {
+     "m": "You accept the room is yours now.",
+     "f": "The room being yours gets accepted."
+    },
+    {
+     "m": "You keep remembering the first night there.",
+     "f": "The first night there keeps coming back."
+    },
+    {
+     "m": "You learn that settling is built from small things.",
+     "f": "Settling turns out to be built from small things."
+    },
+    {
+     "m": "You think buying it left you a traveller.",
+     "f": "You think the buying still leaves you a traveller."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you promised something.",
+     "f": "The feeling of having promised will come."
+    },
+    {
+     "m": "You will find yourself explaining why.",
+     "f": "The explaining of why will happen on its own."
+    },
+    {
+     "m": "You will hear that you are from here now.",
+     "f": "Talk of you being from here will reach you."
+    },
+    {
+     "m": "You will mind it being called a passing thing.",
+     "f": "It being called passing will land badly."
+    },
+    {
+     "m": "You will feel the leaving got harder.",
+     "f": "The leaving will feel harder afterwards."
+    },
+    {
+     "m": "You will remember the old bed.",
+     "f": "The old bed will get remembered."
+    },
+    {
+     "m": "You will ask whether it was a decision.",
+     "f": "The question of whether it was a decision will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Buy it understanding it.",
+     "f": "The buying happens with the meaning understood."
+    },
+    {
+     "m": "Do not explain it much.",
+     "f": "No long explaining of it."
+    },
+    {
+     "m": "Be glad about the small thing.",
+     "f": "Gladness about the small thing is allowed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you did a small thing that keeps you there, and nobody noticed.",
+     "f": "At work a small thing got done that keeps you there, and it went unnoticed."
+    },
+    "love": {
+     "m": "Something to stay with was noticed beside you, and it brought a smile.",
+     "f": "A thing to stay with was noticed beside you, and a smile came with it."
+    },
+    "pressure": {
+     "m": "Under pressure the decision comes out as a small purchase. Then you sit understanding what you did.",
+     "f": "Under pressure the decision arrives as a small purchase. Then comes the understanding of it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Bought It",
+      "f": "The Day You Bought It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The First Night",
+      "f": "The First Night"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before the Buying",
+      "f": "Before the Buying"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "In the Room",
+      "f": "In the Room"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You bought a bed, the bed stood there, and settling started with something small.",
+    "f": "The bed got bought, it stood in the room, and settling began with something small."
+   },
+   "step": {
+    "m": "Buy it understanding it, and do not explain it much.",
+    "f": "The buying happens with the meaning understood, and no long explaining."
+   }
+  }
+ }
+}
