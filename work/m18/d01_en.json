@@ -1,0 +1,200 @@
+{
+ "1": {
+  "name": {
+   "m": "The One Who Leaves Without Explaining",
+   "f": "The One Who Leaves Without Explaining"
+  },
+  "bridge": {
+   "m": "You left the steady job. The reason does not come out in words. Your father heard it from someone else. He sat with you and asked what you think you are doing. You told him you cannot explain it, and that you know it.",
+   "f": "The steady job got left. The reason does not fit into words. Your father heard it from somebody else. He sat down and asked what you think you are doing. And the answer was that the explaining will not come, but the knowing is there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in the street after leaving his job.",
+    "f": "A woman standing in the street after leaving her job."
+   },
+   "traits": [
+    {
+     "m": "You leave what you are not convinced by.",
+     "f": "What you are not convinced by gets left."
+    },
+    {
+     "m": "You know not everything can be explained.",
+     "f": "That not everything can be explained is known to you."
+    },
+    {
+     "m": "You can take the look from someone who does not follow.",
+     "f": "The look from someone who does not follow can be taken."
+    },
+    {
+     "m": "You would rather the truth than a long explanation.",
+     "f": "The truth is worth more to you than a long explanation."
+    },
+    {
+     "m": "You can be thought unsteady.",
+     "f": "Being thought unsteady can be accepted."
+    },
+    {
+     "m": "You know how to start again from nothing.",
+     "f": "Starting again from nothing is something you know."
+    },
+    {
+     "m": "You can sit through the months with no result.",
+     "f": "The months with no result can be sat through."
+    },
+    {
+     "m": "You can let someone be upset at the decision.",
+     "f": "Someone being upset at the decision can be let happen."
+    },
+    {
+     "m": "You know fear from a hunch.",
+     "f": "Fear is told apart from a hunch."
+    },
+    {
+     "m": "You are learning to explain it later.",
+     "f": "The explaining later is coming easier."
+    },
+    {
+     "m": "You remember the one who leaves knows what a thing was worth.",
+     "f": "That the one who leaves knows what a thing was worth gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel safety going.",
+     "f": "Safety going is how it will feel."
+    },
+    {
+     "m": "You will be told you have lost it.",
+     "f": "Being told you have lost it is coming."
+    },
+    {
+     "m": "Your father's look will stay with you.",
+     "f": "The look from your father will stay."
+    },
+    {
+     "m": "Not being understood will sting.",
+     "f": "The not being understood will sting."
+    },
+    {
+     "m": "The money will get thin.",
+     "f": "Thin money is coming."
+    },
+    {
+     "m": "A bad day will bring regret.",
+     "f": "Regret will arrive on a bad day."
+    },
+    {
+     "m": "Explaining it to anyone will come hard.",
+     "f": "The explaining will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Leave one thing you are not convinced by.",
+     "f": "One thing you are not convinced by gets left."
+    },
+    {
+     "m": "Say that you cannot explain it.",
+     "f": "The words that it cannot be explained get said."
+    },
+    {
+     "m": "Take the look from someone who does not follow.",
+     "f": "The look gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you left a steady position, and then came months with nothing to show.",
+     "f": "At work a steady position got left, and then came months with nothing to show."
+    },
+    "love": {
+     "m": "You left a job before asking the person beside you, and it upset them. Then the arguing gave way to talk.",
+     "f": "A job got left before the person beside you was asked, and it upset them. Then came the talking that followed the arguing."
+    },
+    "pressure": {
+     "m": "Under pressure the decision shows up fast. Then you sit explaining it to whoever does not follow.",
+     "f": "Under pressure the decision is made before any talking. Then the explaining starts, for whoever does not follow."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Left",
+      "f": "When You Left"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Was Said",
+      "f": "What Was Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Understood Later",
+      "f": "What He Understood Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Leaving",
+      "f": "The Leaving"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You left the steady job, and the reason stayed unexplained.",
+    "f": "The steady job got left, and the reason stayed unexplained."
+   },
+   "step": {
+    "m": "Leave one thing you are not convinced by today.",
+    "f": "One thing you are not convinced by gets left today."
+   }
+  }
+ }
+}
