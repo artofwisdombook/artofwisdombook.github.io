@@ -2374,5 +2374,203 @@
     "f": "The word gets said with its weight understood."
    }
   }
+ },
+ "12": {
+  "name": {
+   "m": "The One Who Helped and Did Not Ask",
+   "f": "The One Who Helped and Did Not Ask"
+  },
+  "bridge": {
+   "m": "Your friend found out on the last night. He did not ask. He helped you pack. Then he went quiet. That quiet was heavier than any argument.",
+   "f": "On the last night your friend knew. The question never came out of him. The packing happened under his hands. The quiet ran to the bottom of the bag. That calm weighed more than a fight would have."
+  },
+  "detail": {
+   "image": {
+    "m": "An open bag and clothes being folded.",
+    "f": "An open bag, clothes going in side by side."
+   },
+   "traits": [
+    {
+     "m": "You tell the truth at the last minute.",
+     "f": "The truth comes out at the last minute."
+    },
+    {
+     "m": "You take help without a conversation.",
+     "f": "Help gets taken with no conversation in it."
+    },
+    {
+     "m": "You carry the quiet of someone who loves you.",
+     "f": "The quiet of someone who loves you is yours to carry."
+    },
+    {
+     "m": "You tell acceptance from agreement.",
+     "f": "Acceptance and agreement are not the same thing."
+    },
+    {
+     "m": "You can be silent while needing to explain.",
+     "f": "Silence is possible while the explaining is still owed."
+    },
+    {
+     "m": "You let someone help while ashamed.",
+     "f": "Being helped while ashamed gets taken."
+    },
+    {
+     "m": "You sit through a goodbye with no words.",
+     "f": "A goodbye with no words in it gets sat through."
+    },
+    {
+     "m": "You accept no question because the question hurts.",
+     "f": "No question asked, because asking hurts, gets accepted."
+    },
+    {
+     "m": "You stay a friend after leaving.",
+     "f": "A friend stays a friend after the leaving."
+    },
+    {
+     "m": "You learn that quiet is not consent.",
+     "f": "Quiet turns out not to be consent."
+    },
+    {
+     "m": "You think the one who helped stayed in the bag.",
+     "f": "You think the helping stayed packed in the bag."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel he was hurt as you left.",
+     "f": "The hurt in him will be felt as you go."
+    },
+    {
+     "m": "You will find the quiet asks more than words.",
+     "f": "The quiet will be found asking more than any words."
+    },
+    {
+     "m": "You will be ashamed to leave him after the help.",
+     "f": "Leaving him after the help will feel too much."
+    },
+    {
+     "m": "Something taken from him is how it will feel.",
+     "f": "It will feel like a taking, and it came from you."
+    },
+    {
+     "m": "You will remember the bag closing.",
+     "f": "The closing of the bag will get remembered."
+    },
+    {
+     "m": "You will hear one word from him months later.",
+     "f": "One word from him will arrive months later."
+    },
+    {
+     "m": "You will feel the goodbye happened by proxy.",
+     "f": "The goodbye will feel like it happened by proxy."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell the truth before the packing.",
+     "f": "The truth comes before the packing."
+    },
+    {
+     "m": "Thank him for the quiet.",
+     "f": "The quiet is worth thanking him for."
+    },
+    {
+     "m": "Do not fill the quiet with words.",
+     "f": "No filling the quiet with words of your own."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone helped you leave the job, asked nothing, and stayed quiet to the end.",
+     "f": "At work help arrived for leaving the job, no question came with it, and the quiet held to the end."
+    },
+    "love": {
+     "m": "The person beside you packed with you for the trip, asked nothing, and said nothing.",
+     "f": "The packing for the trip happened beside you, with no question in it and no words after."
+    },
+    "pressure": {
+     "m": "Under pressure the truth comes out late. Then you sit and hear the quiet.",
+     "f": "Under pressure the truth arrives late. Then comes the sitting with the quiet."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Last Night",
+      "f": "The Last Night"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While He Helped",
+      "f": "While He Helped"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Going",
+      "f": "After the Going"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Night",
+      "f": "The Night"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Bag",
+      "f": "The Bag"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He helped you pack, asked nothing, and the quiet was heavier than words.",
+    "f": "The packing got help, no question came, and the quiet weighed more than words."
+   },
+   "step": {
+    "m": "Tell the truth before the bag, and thank him for the quiet.",
+    "f": "The truth comes before the bag, and the quiet gets thanked for."
+   }
+  }
  }
 }
