@@ -4750,5 +4750,203 @@
     "f": "The throwing happens with the meaning understood, and the reason stays unhidden."
    }
   }
+ },
+ "24": {
+  "name": {
+   "m": "The One Who Started Giving Directions",
+   "f": "The One Who Started Giving Directions"
+  },
+  "bridge": {
+   "m": "Someone new asked you the way. You told him. While you were explaining, you heard yourself sounding like the people here.",
+   "f": "A newcomer asked you for directions. The explaining came out on its own. Halfway through, your own voice had the local sound in it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man pointing down a street.",
+    "f": "A woman pointing down a street."
+   },
+   "traits": [
+    {
+     "m": "You know the place better than you think.",
+     "f": "The place is known better than you think."
+    },
+    {
+     "m": "You accept that you are from here now.",
+     "f": "Being from here now gets accepted."
+    },
+    {
+     "m": "The first place feels betrayed by this, and you carry it.",
+     "f": "The sense of betraying the first place gets carried."
+    },
+    {
+     "m": "You tell the place you love from the place you are good at.",
+     "f": "The place you love and the place you are good at are not the same."
+    },
+    {
+     "m": "You can give directions with no map.",
+     "f": "Directions can be given with no map."
+    },
+    {
+     "m": "You sit through the newcomers' questions.",
+     "f": "The newcomers' questions get sat through."
+    },
+    {
+     "m": "The sense of drifting from the first place is yours.",
+     "f": "The sense of drifting from the first place gets carried."
+    },
+    {
+     "m": "You accept the road becoming a home.",
+     "f": "The road becoming a home gets accepted."
+    },
+    {
+     "m": "You keep remembering the first day.",
+     "f": "The first day keeps coming back."
+    },
+    {
+     "m": "You learn that belonging gets built.",
+     "f": "Belonging turns out to get built."
+    },
+    {
+     "m": "You think the one giving directions is still a stranger.",
+     "f": "You think the giving of directions still leaves you a stranger."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you betrayed the ones you left.",
+     "f": "The feeling of betraying them will come."
+    },
+    {
+     "m": "You will hear a new accent in your own voice.",
+     "f": "A new accent will turn up in your own voice."
+    },
+    {
+     "m": "You will hear someone from home ask you to come back.",
+     "f": "Someone from home will ask about coming back."
+    },
+    {
+     "m": "You will be ashamed to explain why you like it.",
+     "f": "Explaining why you like it will feel too much."
+    },
+    {
+     "m": "You will feel the first place got far.",
+     "f": "The first place will feel far off."
+    },
+    {
+     "m": "You will mind being taken for a stranger.",
+     "f": "Being taken for a stranger will land badly."
+    },
+    {
+     "m": "You will ask whether this became home.",
+     "f": "The question of whether this is home will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give directions without pride.",
+     "f": "Directions get given with no pride in them."
+    },
+    {
+     "m": "Remember the first day.",
+     "f": "The first day gets remembered."
+    },
+    {
+     "m": "Do not deny the ones you left.",
+     "f": "No denying of the ones left behind."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone new asked you about the place, and you explained it like a local.",
+     "f": "At work a newcomer asked about the place, and the explaining came out like a local's."
+    },
+    "love": {
+     "m": "Knowing the place now was noticed beside you, and it gladdened him and scared you.",
+     "f": "The knowing of the place was noticed beside you, and it gladdened him and scared you."
+    },
+    "pressure": {
+     "m": "Under pressure the local accent comes out. Then you sit remembering your first one.",
+     "f": "Under pressure the local accent wins. Then comes the remembering of the first one."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Directed",
+      "f": "While You Directed"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You gave a newcomer directions, you heard the local accent, and you felt you were from here.",
+    "f": "Directions got given, the local accent came out, and being from here landed on you."
+   },
+   "step": {
+    "m": "Give directions without pride, and remember the first day.",
+    "f": "Directions get given with no pride, and the first day gets remembered."
+   }
+  }
  }
 }
