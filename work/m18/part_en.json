@@ -2968,5 +2968,203 @@
     "f": "One old word a day, before it goes."
    }
   }
+ },
+ "15": {
+  "name": {
+   "m": "The One Whose Money Became the Talk",
+   "f": "The One Whose Money Became the Talk"
+  },
+  "bridge": {
+   "m": "Every call turned into a question about money. You sent. You sent again. What passed between you became numbers. When you said you could not, they went quiet.",
+   "f": "The call began to open on money. A transfer went. A second transfer went after it. Numbers were all that was left in the talking. Saying you could not was met with quiet."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a bed opening a transfer app.",
+    "f": "A woman on a bed with a transfer app open."
+   },
+   "traits": [
+    {
+     "m": "You send without doing the arithmetic.",
+     "f": "The sending happens with no arithmetic first."
+    },
+    {
+     "m": "You accept being loved in money.",
+     "f": "Being loved in money gets accepted."
+    },
+    {
+     "m": "You carry the sense of not being enough.",
+     "f": "The sense of not being enough gets carried."
+    },
+    {
+     "m": "You tell duty from giving.",
+     "f": "Duty and giving are not the same thing."
+    },
+    {
+     "m": "You can say you cannot.",
+     "f": "The words for cannot are available to you."
+    },
+    {
+     "m": "You sit through the quiet after a refusal.",
+     "f": "The quiet after a refusal gets sat through."
+    },
+    {
+     "m": "You take being counted for.",
+     "f": "Being counted for is yours to take."
+    },
+    {
+     "m": "You accept that money is no substitute.",
+     "f": "Money being no substitute gets accepted."
+    },
+    {
+     "m": "You keep asking about the people, not the account.",
+     "f": "The asking goes to the people, not the account."
+    },
+    {
+     "m": "You learn that giving is not buying.",
+     "f": "Giving turns out not to be buying."
+    },
+    {
+     "m": "You think what you sent stayed with them.",
+     "f": "You think the sending stayed with them."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Buying your place is how it will feel.",
+     "f": "The feeling of having bought your place will come."
+    },
+    {
+     "m": "You will find the call opens on the account.",
+     "f": "The call will be found opening on the account."
+    },
+    {
+     "m": "You will carry the guilt of being far.",
+     "f": "The guilt of the distance will be yours to carry."
+    },
+    {
+     "m": "You will hear that money is not everything.",
+     "f": "Talk of money not being everything will reach you."
+    },
+    {
+     "m": "You will fear saying you cannot.",
+     "f": "Saying cannot will feel hard to do."
+    },
+    {
+     "m": "You will feel the quiet was an answer.",
+     "f": "The quiet will feel like an answer."
+    },
+    {
+     "m": "You will add up a year of sending.",
+     "f": "A year of sending will get added up."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Send knowing what it is for.",
+     "f": "The sending happens with its purpose known."
+    },
+    {
+     "m": "Ask about the people before the account.",
+     "f": "The people come before the account."
+    },
+    {
+     "m": "Say you cannot early.",
+     "f": "The cannot gets said early."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you started sending money home, and the talking with them became about costs.",
+     "f": "At work money started going home, and the talking turned into costs."
+    },
+    "love": {
+     "m": "The person beside you began asking about the account first, and it felt like paying.",
+     "f": "The account question came first beside you, and it landed like a payment."
+    },
+    "pressure": {
+     "m": "Under pressure the transfer goes out faster. Then you sit and count what is left.",
+     "f": "Under pressure the transfer gets out ahead of the thinking. Then comes the counting of what is left."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Transfer",
+      "f": "The First Transfer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Became a Habit",
+      "f": "When It Became a Habit"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Said You Could Not",
+      "f": "The Day You Said You Could Not"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Months",
+      "f": "The First Months"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sent the money, the talk became numbers, and the quiet answered for you.",
+    "f": "The money went, the talk turned to numbers, and the quiet answered instead of you."
+   },
+   "step": {
+    "m": "Say you cannot early, and ask about the people first.",
+    "f": "The cannot gets said early, and the people come first."
+   }
+  }
  }
 }
