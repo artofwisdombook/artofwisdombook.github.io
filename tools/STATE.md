@@ -716,3 +716,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - English drift again at d22: the pressure opener and the "person beside you" phrase had crept back in on the new decans. Fixed by re-rotating both across all 23 decans in one scripted pass (three partner phrases, four pressure openers), then re-measured. Now: traits 7, chals 8, boosts 3, work 5, love 8, pressure 6 - all at or under cap 8.
 - Rotation script pattern that works: strip the known opener from the front of the line, reassign from a list by index, then re-gate and re-measure. Do this every 6-8 decans rather than repairing one line at a time.
 - 23 decans, 0 problems in all three languages; qa_join clean.
+- d23 done x3: at the building meeting about the water he speaks for the woman upstairs who cannot come down, and the meeting ends up talking about her problem first. The voice in a public room, not family or work.
+- 24 decans, 0 problems in all three languages; 4-word runs all at or under cap 8; qa_join clean.
+- English family that keeps reappearing and now rewritten a third time: "You will be afraid" (9), "You will be hurt" (9), "and it brings them close. Once they" (9), "the person beside you" (9). Rule going forward: after every decan, before merging, check the four-word measure on the merged file, not only at the report.
