@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Sees What a Thing Could Do",
+   "f": "The One Who Uses What Is on the Table"
+  },
+  "bridge": {
+   "m": "You pick up what is in front of you and find a use it was not made for. The fix holds long enough to matter. The risk is that you build for the pleasure of the build.",
+   "f": "You pick up what is in front of you and see a second use. The fix holds long enough to be worth it. The risk is that you build for the pleasure of building."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a broken hinge and a strip of wire.",
+    "f": "A woman holding two odd parts up to the light."
+   },
+   "traits": [
+    {
+     "m": "You see what a thing could do before you ask what it is for.",
+     "f": "You see a second use before you ask what a thing is for."
+    },
+    {
+     "m": "You fix with what is on the table.",
+     "f": "You fix with whatever is within reach."
+    },
+    {
+     "m": "You put two things together and get a third.",
+     "f": "You join two things and get a third."
+    },
+    {
+     "m": "You know a working fix from a clever one.",
+     "f": "You tell a working fix from a clever one."
+    },
+    {
+     "m": "You learn how a thing works by taking it apart.",
+     "f": "You learn how a thing works by opening it."
+    },
+    {
+     "m": "You keep the broken part in case it is needed.",
+     "f": "You keep the broken part for when it is needed."
+    },
+    {
+     "m": "You say what a thing needs to work and what it does not.",
+     "f": "You say what a thing needs and what it can do without."
+    },
+    {
+     "m": "You test the build before you show it.",
+     "f": "You test the build before showing it."
+    },
+    {
+     "m": "You stop improving when it works.",
+     "f": "You stop improving a thing once it works."
+    },
+    {
+     "m": "You name the problem in one line.",
+     "f": "You name the problem in a single line."
+    },
+    {
+     "m": "You hand the fix over so it can be done again.",
+     "f": "You hand the fix over so someone else can repeat it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You build for the pleasure of the build.",
+     "f": "You build for the pleasure of building."
+    },
+    {
+     "m": "You solve a problem nobody brought you.",
+     "f": "You solve a problem nobody handed you."
+    },
+    {
+     "m": "You keep improving and the thing never ships.",
+     "f": "You keep improving and the thing never leaves the bench."
+    },
+    {
+     "m": "You love the solution and forget the person.",
+     "f": "You love the solution and lose the person."
+    },
+    {
+     "m": "You fix what is loose and leave what is broken.",
+     "f": "You fix what is loose and leave the broken thing."
+    },
+    {
+     "m": "You call it done and the hinge falls off.",
+     "f": "You call it done and the hinge gives way."
+    },
+    {
+     "m": "You explain the build instead of the use.",
+     "f": "You explain how you built it instead of what it does."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Fix one thing this week with what is already in the room.",
+     "f": "Fix one thing this week with what the room already holds."
+    },
+    {
+     "m": "Take one broken thing apart and name the part that failed.",
+     "f": "Take one broken thing apart and name the part that gave out."
+    },
+    {
+     "m": "Ask who the fix is for before you start.",
+     "f": "Ask who the fix is for before you begin."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A problem lands and you solve it before the plan is written. Say who it was for.",
+     "f": "At work you solve what is in front of you before there is a plan. Say who asked."
+    },
+    "love": {
+     "m": "With people close to you the fix comes before the hearing. Ask first what they want done.",
+     "f": "You fix the thing instead of hearing them out. Ask first what they came for."
+    },
+    "pressure": {
+     "m": "A problem arrives at a bad hour. Say what you can do and what you cannot.",
+     "f": "A problem comes at night. Say what you can do and where you stop."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see what a thing could do and you make it work with what is there.",
+    "f": "You see a second use and you make it work with what is on the table."
+   },
+   "step": {
+    "m": "Fix one thing this week with what is already in the room and say what it cost.",
+    "f": "Fix one thing this week with what the room holds and say what it cost."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "The One Who Keeps the Part That Might Be Needed",
+   "f": "The One Who Knows What to Keep"
+  },
+  "bridge": {
+   "m": "You keep the odd part because you can see the day it will be needed. The drawer fills and the day comes for one of them. The risk is that you keep everything and can find nothing.",
+   "f": "You keep the odd part because you can see the day it gets wanted. The drawer fills and the day comes for one thing. The risk is that you keep everything and find nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a tin of screws sorted by size.",
+    "f": "A woman with a box of parts and one hand inside it."
+   },
+   "traits": [
+    {
+     "m": "You know which part will be wanted again.",
+     "f": "You know which part gets wanted again."
+    },
+    {
+     "m": "You keep the spare and the receipt with it.",
+     "f": "You keep the spare and its receipt together."
+    },
+    {
+     "m": "You sort by size and not by hope.",
+     "f": "You sort by size rather than hope."
+    },
+    {
+     "m": "You throw out what has no second use.",
+     "f": "You throw out what has no use left."
+    },
+    {
+     "m": "You can put a hand on a part in the dark.",
+     "f": "You can find a part in the dark."
+    },
+    {
+     "m": "You keep one of everything and two of what breaks.",
+     "f": "You keep one of each and two of what breaks."
+    },
+    {
+     "m": "You know the price of a part against the price of a new one.",
+     "f": "You weigh a part against the price of a new one."
+    },
+    {
+     "m": "You label the box so the next hand can find it.",
+     "f": "You label the box for the next hand."
+    },
+    {
+     "m": "You let a thing go when it has no use.",
+     "f": "You let a thing go when its use is gone."
+    },
+    {
+     "m": "You say what is worth keeping and what is clutter.",
+     "f": "You say what to keep and what is clutter."
+    },
+    {
+     "m": "You keep the part that cannot be bought.",
+     "f": "You keep the part nobody sells."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep everything and can find nothing.",
+     "f": "You keep everything and find nothing."
+    },
+    {
+     "m": "You keep a part for a machine you sold.",
+     "f": "You keep a part for a machine that is gone."
+    },
+    {
+     "m": "You call the clutter a workshop.",
+     "f": "You call a heap of parts a workshop."
+    },
+    {
+     "m": "You buy the spare and never the fix.",
+     "f": "You buy the spare and never the repair."
+    },
+    {
+     "m": "You keep the broken thing and the guilt with it.",
+     "f": "You keep the broken thing and the guilt together."
+    },
+    {
+     "m": "You sort for an hour and build for ten minutes.",
+     "f": "You sort for an hour and build for a minute."
+    },
+    {
+     "m": "You say you will need it and you never do.",
+     "f": "You say it will be needed and it never is."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Empty one drawer this week and keep three things from it.",
+     "f": "Empty one drawer this week and keep three things."
+    },
+    {
+     "m": "Label one box so the next hand can use it.",
+     "f": "Label one box for the next hand."
+    },
+    {
+     "m": "Name the part you keep and the day you will need it.",
+     "f": "Name the part you keep and the day it will be wanted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The things other people threw out end up with you. Say what you are keeping it for.",
+     "f": "What others have thrown out ends up with you. Say what it is for."
+    },
+    "love": {
+     "m": "Old things and old words sit in the same place with you. Clear one of them out.",
+     "f": "You keep old things and old words together. Clear one of the two out."
+    },
+    "pressure": {
+     "m": "The house is full of things kept for a day that came. Give one away.",
+     "f": "The house is full of things kept for later. Give one of them away."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what is worth keeping and you keep it where you can find it.",
+    "f": "You know what will be wanted again and you keep it within reach."
+   },
+   "step": {
+    "m": "Empty one drawer this week and keep only the parts you can name a use for.",
+    "f": "Empty one drawer this week and keep only the parts with a use you can name."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "The One Who Builds What Can Be Mended",
+   "f": "The One Who Leaves Room for the Repair"
+  },
+  "bridge": {
+   "m": "You build a thing so the next hand can open it. The screws show and the parts can be reached. The risk is that you leave it so open that it comes apart on its own.",
+   "f": "You build a thing so the next hand can get inside. The screws show and the parts are within reach. The risk is that you leave it so open that it comes apart."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a panel held by two visible screws.",
+    "f": "A woman turning a panel over to show the join."
+   },
+   "traits": [
+    {
+     "m": "You leave the fastening where a hand can reach it.",
+     "f": "You leave the fastening within reach of a hand."
+    },
+    {
+     "m": "You build for the second owner.",
+     "f": "You build for whoever owns it next."
+    },
+    {
+     "m": "You make the part that fails easy to change.",
+     "f": "You make the part that fails the easy one to change."
+    },
+    {
+     "m": "You say what will wear out first and where to get it.",
+     "f": "You say what wears out first and where to buy it."
+    },
+    {
+     "m": "You keep the seam honest instead of hiding it.",
+     "f": "You keep the seam visible instead of hiding it."
+    },
+    {
+     "m": "You test the repair before you hand it over.",
+     "f": "You test the repair before handing it over."
+    },
+    {
+     "m": "You write the instructions on the thing itself.",
+     "f": "You write the instructions on the thing."
+    },
+    {
+     "m": "You use a screw where a screw can be undone.",
+     "f": "You use a screw where a screw will come out again."
+    },
+    {
+     "m": "You know when a thing should be sealed and left.",
+     "f": "You know when a thing should be sealed for good."
+    },
+    {
+     "m": "You leave one spare in the box with the thing.",
+     "f": "You leave one spare in the box."
+    },
+    {
+     "m": "You say what the repair will cost in an hour and a part.",
+     "f": "You say what the repair costs in time and a part."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You leave it so open that it comes apart.",
+     "f": "You leave it so open that it falls apart."
+    },
+    {
+     "m": "You build for the repair and never finish the thing.",
+     "f": "You build for the repair and the thing never works."
+    },
+    {
+     "m": "You hide the seam and call it clean.",
+     "f": "You hide the seam and call it a clean build."
+    },
+    {
+     "m": "You make it fixable for you and not for anyone else.",
+     "f": "You make it fixable for your hands only."
+    },
+    {
+     "m": "You write no note and the part gets lost.",
+     "f": "You write no note and the spare gets lost."
+    },
+    {
+     "m": "You use a screw nobody stocks.",
+     "f": "You use a screw nobody can buy."
+    },
+    {
+     "m": "You call it permanent and it fails at the joint.",
+     "f": "You call it permanent and the joint fails."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open one thing you own and find the part that will fail first.",
+     "f": "Open one thing you own and find what will fail first."
+    },
+    {
+     "m": "Leave one spare with the thing this week.",
+     "f": "Put one spare in the box this week."
+    },
+    {
+     "m": "Write the fix on the underside where a hand will look.",
+     "f": "Write the fix on the underside where a hand looks."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Handing work over, you pass it to someone who must carry it. Show them where it can break.",
+     "f": "At work you hand over work another person carries. Show them the weak part."
+    },
+    "love": {
+     "m": "A life only you can repair is a life you built alone. Show one person where the screws are.",
+     "f": "The life you build is one only you can repair. Show someone where the screws are."
+    },
+    "pressure": {
+     "m": "Someone asks you to hold their life in order. Say which part is theirs to keep.",
+     "f": "Someone asks you to hold their life together. Say which part is theirs."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build so the next hand can open it and you show where.",
+    "f": "You leave room for the repair and you say where it is."
+   },
+   "step": {
+    "m": "Open one thing you own this week and name the part that will fail first.",
+    "f": "Open one thing you own this week and name what will fail first."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "The One Who Knows What a Tool Asks of the Hand",
+   "f": "The One Who Holds a Tool as It Wants to Be Held"
+  },
+  "bridge": {
+   "m": "You pick a tool up and it tells you how it wants to be held. The work goes faster and the hand does not ache. The risk is that you blame the hand when the tool was wrong.",
+   "f": "You pick a tool up and feel how it wants to be held. The work goes faster and the hand stays easy. The risk is that you blame yourself when the tool was wrong."
+  },
+  "detail": {
+   "image": {
+    "m": "A man turning a chisel to find the flat of the blade.",
+    "f": "A woman with a worn handle resting in her palm."
+   },
+   "traits": [
+    {
+     "m": "You hold the tool the way the work needs and not the way it was sold.",
+     "f": "You hold a tool the way the work needs."
+    },
+    {
+     "m": "You know a bad tool from a bad hand.",
+     "f": "You tell a bad tool from a bad hand."
+    },
+    {
+     "m": "You keep the edge of a tool where it can cut.",
+     "f": "You keep the edge where it can cut."
+    },
+    {
+     "m": "You let the tool do the work and your arm follow.",
+     "f": "You let the tool work and your arm follow."
+    },
+    {
+     "m": "You feel a handle that has gone smooth.",
+     "f": "You feel a handle that has worn smooth."
+    },
+    {
+     "m": "You stop when the tool starts to fight.",
+     "f": "You stop when a tool starts to fight."
+    },
+    {
+     "m": "You sharpen before the work and not during it.",
+     "f": "You sharpen before the work rather than during it."
+    },
+    {
+     "m": "You know which tool is worth repairing.",
+     "f": "You know which tool is worth the repair."
+    },
+    {
+     "m": "You put the tool back where your hand will find it.",
+     "f": "You put the tool back where a hand finds it."
+    },
+    {
+     "m": "You say when a tool has given all it has.",
+     "f": "You say when a tool has given what it has."
+    },
+    {
+     "m": "You learn a tool by the marks it leaves.",
+     "f": "You read a tool by the marks it leaves."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You blame the hand when the tool was wrong.",
+     "f": "You blame yourself when the tool was wrong."
+    },
+    {
+     "m": "You force a tool into a job it was not made for.",
+     "f": "You force a tool into a job it never had."
+    },
+    {
+     "m": "You keep a dull edge and press harder.",
+     "f": "You keep a dull edge and press down harder."
+    },
+    {
+     "m": "You buy the tool and skip the practice.",
+     "f": "You buy the tool and never practice."
+    },
+    {
+     "m": "You hold it too tight and the work shows it.",
+     "f": "You hold on too tight and the work shows it."
+    },
+    {
+     "m": "You call a good tool expensive and buy twice.",
+     "f": "You call a good tool dear and buy it twice."
+    },
+    {
+     "m": "You work with a tool you do not understand.",
+     "f": "You work with a tool you have not learned."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Pick up one tool this week and find how it wants to be held.",
+     "f": "Pick up one tool this week and find the grip it asks for."
+    },
+    {
+     "m": "Sharpen one edge before you use it.",
+     "f": "Sharpen one edge before you start."
+    },
+    {
+     "m": "Put one tool back where your hand looks for it.",
+     "f": "Put one tool back where a hand looks for it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Someone sets the pace and you follow it. Say where you are being hurried.",
+     "f": "Someone sets the pace and you keep up. Say where it hurries you."
+    },
+    "love": {
+     "m": "A person handled like a tool stops answering. Ask how they want to be held.",
+     "f": "You handle a person like a tool. Ask how they want to be handled."
+    },
+    "pressure": {
+     "m": "The edge is dull and the work is heavy. Stop and sharpen.",
+     "f": "A person hands you work and no time. Say what you need to get it done."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what a tool asks and you give it that.",
+    "f": "You know how a tool wants to be held and you hold it so."
+   },
+   "step": {
+    "m": "Pick up one tool this week and name the grip it asks for.",
+    "f": "Pick up one tool this week and say what grip it wants."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "The One Who Knows What a Shortcut Costs",
+   "f": "The One Who Takes the Short Way and Pays for It"
+  },
+  "bridge": {
+   "m": "You find the shorter way before anyone else does. The work finishes early and nobody sees the bill. The risk is that the short way is short once and then costs every time.",
+   "f": "You find the shorter way before anyone else. The work finishes early and the bill comes later. The risk is that the short way is short once and costs after that."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a rope tied to a beam instead of a proper hook.",
+    "f": "A woman with a cut corner in her hand."
+   },
+   "traits": [
+    {
+     "m": "You see the short way and you also see what it leaves.",
+     "f": "You see the short way and what it leaves behind."
+    },
+    {
+     "m": "You know which step can be skipped once.",
+     "f": "You know which step can be skipped one time."
+    },
+    {
+     "m": "You take the shortcut with the cost written down.",
+     "f": "You take the shortcut and write the cost down."
+    },
+    {
+     "m": "You say how long the short way will last.",
+     "f": "You say how long the short way lasts."
+    },
+    {
+     "m": "You keep the proper way for the part that matters.",
+     "f": "You keep the proper way for what matters."
+    },
+    {
+     "m": "You test the short way before you trust it with weight.",
+     "f": "You test the short way before trusting it."
+    },
+    {
+     "m": "You know a saving from a delay.",
+     "f": "You tell a saving from a delay."
+    },
+    {
+     "m": "You say what the shortcut leaves for the next hand.",
+     "f": "You say what it leaves the next hand."
+    },
+    {
+     "m": "You take the long way when the short one has no floor.",
+     "f": "You take the long way when the short way has no floor under it."
+    },
+    {
+     "m": "You keep one rule: nothing that holds people.",
+     "f": "You keep one rule: nothing that holds a person."
+    },
+    {
+     "m": "You pay for the short way and say so.",
+     "f": "You pay for the short way and say it plainly."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You take the short way and call it finished.",
+     "f": "You take the short way and call the work done."
+    },
+    {
+     "m": "You skip the step that keeps it safe.",
+     "f": "You skip the step that made it safe."
+    },
+    {
+     "m": "You save an hour and lose the week.",
+     "f": "You save an hour and lose a week."
+    },
+    {
+     "m": "You hide the cost under the speed.",
+     "f": "You hide the cost beneath the speed."
+    },
+    {
+     "m": "You use the shortcut on a thing that holds weight.",
+     "f": "You use the shortcut where weight is held."
+    },
+    {
+     "m": "You call the proper way slow and skip it.",
+     "f": "You call the proper way slow and drop it."
+    },
+    {
+     "m": "You find the short way and forget who follows.",
+     "f": "You find the short way and forget who comes after."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Name one shortcut you take this week and what it costs.",
+     "f": "Name one shortcut you take this week and what it costs you."
+    },
+    {
+     "m": "Take the long way on one thing that carries weight.",
+     "f": "Take the long way on the one thing that carries weight."
+    },
+    {
+     "m": "Write down what your shortcut leaves behind.",
+     "f": "Write down what the shortcut leaves behind."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the short way is praised and the bill comes later. Say the bill now.",
+     "f": "At work the short way gets praised and the bill arrives later. Say the bill out loud."
+    },
+    "love": {
+     "m": "The short way with people gets called honesty. Slow down once.",
+     "f": "You take the short way with people and name it honesty. Slow down for once."
+    },
+    "pressure": {
+     "m": "Time is short and someone is waiting on you. Say which part you are cutting.",
+     "f": "Time runs short and someone waits on you. Say which part you cut."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what a shortcut costs and you pay it out loud.",
+    "f": "You know what the short way costs and you say it before you take it."
+   },
+   "step": {
+    "m": "Take the long way on one thing this week and say what it saved you.",
+    "f": "Take the long way on one thing this week and say what it saved."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "The One Who Knows What an Hour of Repair Is Worth",
+   "f": "The One Who Counts the Hours a Fix Takes"
+  },
+  "bridge": {
+   "m": "You know what an hour on a small thing costs and you spend it anyway when it is worth it. The work is quiet and the day goes. The risk is that you spend the week on a thing worth an hour.",
+   "f": "You know what an hour on a small thing costs and you give it when it is worth it. The work is quiet and the light goes. The risk is that you give a week to a thing worth an hour."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a clock behind him and a small part in front.",
+    "f": "A woman with a bowl of small parts and the light going."
+   },
+   "traits": [
+    {
+     "m": "You put a price on your own hour and keep it.",
+     "f": "You put a price on your hour and hold to it."
+    },
+    {
+     "m": "You know a fix worth the time from one that is not.",
+     "f": "You know a fix worth the hour from one that is not."
+    },
+    {
+     "m": "You stop when the small thing has eaten the day.",
+     "f": "You stop when a small thing has eaten the day."
+    },
+    {
+     "m": "You say how long a job will take before you start.",
+     "f": "You say how long a job takes before starting it."
+    },
+    {
+     "m": "You do the small repair while it is still small.",
+     "f": "You do the small repair before it grows."
+    },
+    {
+     "m": "You give the cheap fix the cheap hour.",
+     "f": "You give a cheap fix a cheap hour."
+    },
+    {
+     "m": "You know what your hour is worth to someone else.",
+     "f": "You know what your hour is worth to another person."
+    },
+    {
+     "m": "You stop the clock and look at what you have.",
+     "f": "You stop the clock and look at the work."
+    },
+    {
+     "m": "You say when a thing is not worth your hour.",
+     "f": "You say when a thing is not worth the hour."
+    },
+    {
+     "m": "You finish the small thing and leave the big one for morning.",
+     "f": "You finish the small thing and leave the big one until morning."
+    },
+    {
+     "m": "You keep one hour a day for the thing nobody pays for.",
+     "f": "You keep one hour a day for what nobody pays for."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You spend the week on a thing worth an hour.",
+     "f": "You give a week to a thing worth an hour."
+    },
+    {
+     "m": "You fix it yourself and lose the day.",
+     "f": "You fix it alone and lose the day."
+    },
+    {
+     "m": "You count the hours after and not before.",
+     "f": "You count the hours after and never before."
+    },
+    {
+     "m": "You call the time free because nobody billed it.",
+     "f": "You call your time free because nobody billed it."
+    },
+    {
+     "m": "You do the cheap fix in the expensive hour.",
+     "f": "You do the cheap fix in an expensive hour."
+    },
+    {
+     "m": "You keep fixing and never count what it took.",
+     "f": "You keep fixing and never count the cost."
+    },
+    {
+     "m": "You let the small thing take the evening.",
+     "f": "You let a small thing take the evening."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Time one small repair this week and say what it was worth.",
+     "f": "Time one small repair this week and say if it was worth it."
+    },
+    {
+     "m": "Say the hours before you start one job.",
+     "f": "Say the hours before starting one job."
+    },
+    {
+     "m": "Leave one big thing for the morning on purpose.",
+     "f": "Leave one big thing until morning on purpose."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Small jobs eat the paid hours. Say which ones are worth it.",
+     "f": "The small jobs eat the paid hours. Say which ones count."
+    },
+    "love": {
+     "m": "The hour goes to a small thing and the person waits. Say where the hour went.",
+     "f": "You give the hour to a small thing and the person waits. Say where it went."
+    },
+    "pressure": {
+     "m": "Someone wants your hour and you have not counted it. Say what the hour costs.",
+     "f": "Someone asks for your hour and you have not counted it. Say what it costs you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what an hour of repair is worth and you spend it where it counts.",
+    "f": "You know what your hour is worth and you give it where it counts."
+   },
+   "step": {
+    "m": "Time one small repair this week and put a number on it.",
+    "f": "Time one small repair this week and say whether it was worth the hour."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "The One Who Knows What a Failed Part Teaches",
+   "f": "The One Who Reads the Break"
+  },
+  "bridge": {
+   "m": "You keep the part that broke and look at where it gave. The next one is made differently and holds. The risk is that you study the break and never build the next one.",
+   "f": "You keep the part that broke and see where it gave way. The next one is made differently and it holds. The risk is that you study the break and never build again."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding two halves of a broken bracket up to the light.",
+    "f": "A woman with a cracked piece turned over in her hand."
+   },
+   "traits": [
+    {
+     "m": "You look at the break before you sweep it up.",
+     "f": "You look at the break before sweeping it up."
+    },
+    {
+     "m": "You know a bad part from a bad joint.",
+     "f": "You tell a bad part from a bad joint."
+    },
+    {
+     "m": "You find where the crack started and not where it ended.",
+     "f": "You find where the crack started rather than where it ended."
+    },
+    {
+     "m": "You change one thing and test again.",
+     "f": "You change one thing and test it again."
+    },
+    {
+     "m": "You keep the failed piece as a record.",
+     "f": "You keep the failed piece for the record."
+    },
+    {
+     "m": "You say what the break tells you and what it does not.",
+     "f": "You say what the break tells you and what it leaves out."
+    },
+    {
+     "m": "You let a part fail small before it fails big.",
+     "f": "You let a part fail small before it fails badly."
+    },
+    {
+     "m": "You know the difference between a weak part and a hard life.",
+     "f": "You know a weak part from a hard life."
+    },
+    {
+     "m": "You take the failure as a fact and not a verdict.",
+     "f": "You take the failure as a fact rather than a verdict."
+    },
+    {
+     "m": "You build the next one knowing where it will go.",
+     "f": "You build the next one knowing where it will give."
+    },
+    {
+     "m": "You tell the story of the break so nobody repeats it.",
+     "f": "You tell the story of the break so it is not repeated."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You study the break and never build the next one.",
+     "f": "You study the break and never build again."
+    },
+    {
+     "m": "You blame the part and not the way it was used.",
+     "f": "You blame the part and not the use."
+    },
+    {
+     "m": "You keep the broken piece and the story with it.",
+     "f": "You keep the broken piece and its story."
+    },
+    {
+     "m": "You change three things and learn nothing.",
+     "f": "You change three things at once and learn nothing."
+    },
+    {
+     "m": "You call a hard use a bad part.",
+     "f": "You call hard use a bad part."
+    },
+    {
+     "m": "You hide the failure so the work looks clean.",
+     "f": "You hide the failure to keep the work clean."
+    },
+    {
+     "m": "You take one break as proof of everything.",
+     "f": "You take one break as proof of the whole."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Look at one broken thing this week and find where the crack started.",
+     "f": "Look at one broken thing this week and find where the crack began."
+    },
+    {
+     "m": "Change one thing on the next build and say what you changed.",
+     "f": "Change one thing on the next build and name it."
+    },
+    {
+     "m": "Tell one person what the last failure taught you.",
+     "f": "Tell one person what the last failure showed you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A failure gets hidden at work and comes back. Say who it lands on.",
+     "f": "At work the failure gets hidden and comes back. Say who it lands on next."
+    },
+    "love": {
+     "m": "A hard week is not a broken person. Look at where the crack started.",
+     "f": "You treat a hard week like a broken person. Look where the crack began."
+    },
+    "pressure": {
+     "m": "A thing you got wrong comes back to you. Look at it before you answer.",
+     "f": "A thing you got wrong gets mentioned. Look at it before you reply."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read the break and you build the next one differently.",
+    "f": "You read where it gave and you build the next one from that."
+   },
+   "step": {
+    "m": "Look at one broken thing this week and say where the crack started.",
+    "f": "Look at one broken thing this week and say where it began."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "The One Who Knows What a Borrowed Idea Costs",
+   "f": "The One Who Makes an Idea Her Own"
+  },
+  "bridge": {
+   "m": "You see a thing working somewhere and you take it home in your head. It works differently in your hands. The risk is that you carry it off and never say where it came from.",
+   "f": "You see a thing working somewhere and carry it home in your head. It behaves differently in your hands. The risk is that you take it and never say where it came from."
+  },
+  "detail": {
+   "image": {
+    "m": "A man copying a shape onto a scrap of paper.",
+    "f": "A woman with a borrowed drawing and a pencil."
+   },
+   "traits": [
+    {
+     "m": "You take the idea and change it until it fits.",
+     "f": "You take an idea and change it until it fits."
+    },
+    {
+     "m": "You say where you got it.",
+     "f": "You say where an idea came from."
+    },
+    {
+     "m": "You know what to keep and what to leave of another person's way.",
+     "f": "You know what to keep of another person's way."
+    },
+    {
+     "m": "You borrow the shape and not the reason.",
+     "f": "You borrow a shape and not its reason."
+    },
+    {
+     "m": "You test a borrowed way before you trust it.",
+     "f": "You test a borrowed way before trusting it."
+    },
+    {
+     "m": "You give it back better than you took it.",
+     "f": "You give an idea back better than you took it."
+    },
+    {
+     "m": "You know the difference between learning and copying.",
+     "f": "You tell learning from copying."
+    },
+    {
+     "m": "You keep the name of the person you learned it from.",
+     "f": "You keep the name of the one you learned it from."
+    },
+    {
+     "m": "You say when an idea does not fit your hands.",
+     "f": "You say when an idea will not sit in your hands."
+    },
+    {
+     "m": "You make it yours by using it.",
+     "f": "You make an idea yours by using it."
+    },
+    {
+     "m": "You teach it on and name where it started.",
+     "f": "You pass it on and name where it started."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You carry it off and never say where it came from.",
+     "f": "You take it and never say where it came from."
+    },
+    {
+     "m": "You copy the shape and lose the reason.",
+     "f": "You copy a shape and lose its reason."
+    },
+    {
+     "m": "You call it yours because you forgot where you saw it.",
+     "f": "You call an idea yours because you forgot where it came from."
+    },
+    {
+     "m": "You take the credit and leave the work.",
+     "f": "You take the credit and leave the work to them."
+    },
+    {
+     "m": "You use someone's way and blame it when it fails.",
+     "f": "You use someone's way and blame it when it goes wrong."
+    },
+    {
+     "m": "You learn it and never pass it on.",
+     "f": "You learn it and keep it."
+    },
+    {
+     "m": "You borrow three ideas and finish none.",
+     "f": "You borrow three ideas and finish none of them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Name one thing you learned from someone this week and say their name.",
+     "f": "Name one thing you learned this week and say whose it was."
+    },
+    {
+     "m": "Change one borrowed thing until it fits your hand.",
+     "f": "Change one borrowed thing until it fits your hands."
+    },
+    {
+     "m": "Tell one person where your best idea came from.",
+     "f": "Tell one person where your best idea started."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "What you learned from someone who left is still in use. Say their name when it works.",
+     "f": "What someone taught you is still in use. Say their name when it lands."
+    },
+    "love": {
+     "m": "A way of being comes from someone you loved and gets used on someone new. Say whose it is.",
+     "f": "You carry a way of being from someone you loved into a new one. Say whose it was."
+    },
+    "pressure": {
+     "m": "A better way arrives from someone else and you want to argue. Try it once before you answer.",
+     "f": "A better way comes from someone else and you want to argue. Try it once before you reply."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You take an idea and change it until it is yours, and you say where it started.",
+    "f": "You take an idea and change it until it suits you. You say where it came from."
+   },
+   "step": {
+    "m": "Name one thing you learned this week and say who taught you.",
+    "f": "Name one thing you learned this week and say who showed you."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "The One Who Knows What a Question Nobody Asked Costs",
+   "f": "The One Who Checks Who Asked Before Building"
+  },
+  "bridge": {
+   "m": "You build a thing and only later ask who wanted it. The work is good and it sits in a corner. The risk is that you finish something nobody asked for and call it ahead of its time.",
+   "f": "You build a thing and only afterwards ask who wanted it. The work is good and it sits unused. The risk is that you finish something nobody asked for and call it early."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a finished device and no one to show it to.",
+    "f": "A woman with a finished thing in her hands, looking around."
+   },
+   "traits": [
+    {
+     "m": "You ask who asked before you start.",
+     "f": "You ask who asked before you begin."
+    },
+    {
+     "m": "You know the difference between a thing wanted and a thing needed.",
+     "f": "You tell a thing wanted from a thing needed."
+    },
+    {
+     "m": "You build the small version first and let someone use it.",
+     "f": "You build the small version first and hand it over."
+    },
+    {
+     "m": "You check the problem is real before the fix is beautiful.",
+     "f": "You check a problem is real before the fix gets beautiful."
+    },
+    {
+     "m": "You stop when the answer is not being used.",
+     "f": "You stop when the answer sits unused."
+    },
+    {
+     "m": "You say who the work is for.",
+     "f": "You say who the work serves."
+    },
+    {
+     "m": "You let a good idea wait for its person.",
+     "f": "You let a good idea wait for the person it is for."
+    },
+    {
+     "m": "You ask what the person does now without it.",
+     "f": "You ask what the person does today without it."
+    },
+    {
+     "m": "You know when to keep a thing for later.",
+     "f": "You know when a thing is for later."
+    },
+    {
+     "m": "You say the build is early and not wrong.",
+     "f": "You say a build is early rather than wrong."
+    },
+    {
+     "m": "You take the question back to the person who has it.",
+     "f": "You carry the question back to the person who has it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You finish something nobody asked for.",
+     "f": "You finish a thing nobody asked for."
+    },
+    {
+     "m": "You call it ahead of its time.",
+     "f": "You call it early and wait for the world."
+    },
+    {
+     "m": "You build for a person you invented.",
+     "f": "You build for a person you made up."
+    },
+    {
+     "m": "You love the answer and never check the question.",
+     "f": "You love the answer and skip the question."
+    },
+    {
+     "m": "You show it to people who will not use it.",
+     "f": "You show it to people who will never use it."
+    },
+    {
+     "m": "You spend the month on a thing that needed an hour.",
+     "f": "You spend a month on a thing that needed an hour."
+    },
+    {
+     "m": "You call the silence a market.",
+     "f": "You call the silence a market waiting."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask one person what they do now without the thing you want to build.",
+     "f": "Ask one person what they do now without it."
+    },
+    {
+     "m": "Show the small version to one user this week.",
+     "f": "Show the small version to one person this week."
+    },
+    {
+     "m": "Name who asked for the last thing you built.",
+     "f": "Name who asked for the last thing you made."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Nobody asked for what you built and you call it initiative. Ask who needs it.",
+     "f": "At work you make what nobody asked for and call it initiative. Ask who needs it first."
+    },
+    "love": {
+     "m": "What someone needs gets decided before they say it. Ask them once.",
+     "f": "You decide what someone needs before they speak. Ask them once first."
+    },
+    "pressure": {
+     "m": "The room is quiet about your work and you keep going. Ask one person if they want it.",
+     "f": "The room says nothing about your work and you keep going. Ask one person whether they want it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You check who asked before you build and you say the name.",
+    "f": "You find out who asked before you build and you keep their name in front of you."
+   },
+   "step": {
+    "m": "Ask one person what they do today without the thing you want to build.",
+    "f": "Ask one person what they do now without what you want to make."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "The One Who Builds With What the Day Brings",
+   "f": "The One Who Makes Do and Says So"
+  },
+  "bridge": {
+   "m": "You get the wrong material and you build anyway. The thing holds longer than anyone expected. The risk is that you make do so well that nobody buys the right part.",
+   "f": "You get the wrong material and you build with it anyway. The thing holds longer than anyone thought it would. The risk is that you make do so well that the right part is never bought."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a plank that is not the length he asked for.",
+    "f": "A woman with a piece that does not match, turning it."
+   },
+   "traits": [
+    {
+     "m": "You take what is handed to you and start.",
+     "f": "You take what is handed to you and begin."
+    },
+    {
+     "m": "You say what you would have done with the right material.",
+     "f": "You say what the right material would have changed."
+    },
+    {
+     "m": "You know how far a substitute will go.",
+     "f": "You know how far a substitute goes."
+    },
+    {
+     "m": "You keep the work honest about what it is made of.",
+     "f": "You keep the work honest about its parts."
+    },
+    {
+     "m": "You get the thing finished before the material is perfect.",
+     "f": "You finish a thing before the material is perfect."
+    },
+    {
+     "m": "You know what a delay would have cost.",
+     "f": "You know what waiting would have cost."
+    },
+    {
+     "m": "You say when making do is the wrong answer.",
+     "f": "You say when making do would be wrong."
+    },
+    {
+     "m": "You keep the good material for the part that matters.",
+     "f": "You save the good material for what matters."
+    },
+    {
+     "m": "You name what you settled for.",
+     "f": "You name the thing you settled for."
+    },
+    {
+     "m": "You make the substitute look like what it is.",
+     "f": "You let the substitute show what it is."
+    },
+    {
+     "m": "You tell the next person what you used and why.",
+     "f": "You tell the next person what you used."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You make do so well that nobody buys the right part.",
+     "f": "You make do so well that the right part is never bought."
+    },
+    {
+     "m": "You hide what you used and call it the same.",
+     "f": "You hide what you used and call it equal."
+    },
+    {
+     "m": "You settle and never say you settled.",
+     "f": "You settle and never say so."
+    },
+    {
+     "m": "You build with what is wrong and blame the day.",
+     "f": "You build with what is wrong and blame the week."
+    },
+    {
+     "m": "You call a patch a repair.",
+     "f": "You call a patch a proper repair."
+    },
+    {
+     "m": "You wait for perfect material and miss the moment.",
+     "f": "You wait for perfect material and the moment goes."
+    },
+    {
+     "m": "You use the good part where the cheap one would do.",
+     "f": "You use the good part where a cheap one would serve."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Build one small thing this week with what you have and say what you would have changed.",
+     "f": "Build one small thing this week with what you have and say what you would change."
+    },
+    {
+     "m": "Tell one person what you made it from.",
+     "f": "Tell one person what it is made of."
+    },
+    {
+     "m": "Name one place where making do would be wrong.",
+     "f": "Name one place where making do is the wrong answer."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A gap gets covered and nobody says it was a gap. Say what you covered with.",
+     "f": "A gap gets covered and nobody says it was one. Say what you covered it with."
+    },
+    "love": {
+     "m": "Less from someone gets called enough. Say what is missing.",
+     "f": "You make do with less from someone and name it enough. Say what is not there."
+    },
+    "pressure": {
+     "m": "An answer is needed now. Give the honest one and say it is partial.",
+     "f": "The person in front of you wants an answer now. Give the honest one and name what it leaves out."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build with what the day brings and you say what it is.",
+    "f": "You make do with what is in front of you and you say what it is."
+   },
+   "step": {
+    "m": "Build one small thing this week with what you have and name the part you would improve.",
+    "f": "Build one small thing this week with what you have and name what you would change about it."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "The One Who Knows When to Stop Improving",
+   "f": "The One Who Calls It Finished"
+  },
+  "bridge": {
+   "m": "You can see the next improvement before the last one is done. The thing works and you keep going. The risk is that you perfect something that was finished a month ago.",
+   "f": "You see the next improvement before the last one is done. The thing works and you carry on. The risk is that you perfect something that was finished a month back."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a thing in his hands and a file he has not put down.",
+    "f": "A woman with a finished piece and a tool still in her hand."
+   },
+   "traits": [
+    {
+     "m": "You know what finished looks like before you start.",
+     "f": "You know what finished looks like before you begin."
+    },
+    {
+     "m": "You stop when the work does what it was meant to do.",
+     "f": "You stop when the work does what it was meant for."
+    },
+    {
+     "m": "You say which improvement is worth the risk.",
+     "f": "You say which improvement is worth risking."
+    },
+    {
+     "m": "You keep a list of the changes you did not make.",
+     "f": "You keep a list of changes you left out."
+    },
+    {
+     "m": "You let someone use it before it is perfect.",
+     "f": "You let someone use it while it is imperfect."
+    },
+    {
+     "m": "You know the difference between better and different.",
+     "f": "You tell better from different."
+    },
+    {
+     "m": "You say when the improving has become the work.",
+     "f": "You say when improving has become the work."
+    },
+    {
+     "m": "You stop at the point where the thing is useful.",
+     "f": "You stop where the thing becomes useful."
+    },
+    {
+     "m": "You take the file away from your own hand.",
+     "f": "You take the tool out of your own hand."
+    },
+    {
+     "m": "You say what you would do next and leave it for later.",
+     "f": "You say what you would do next and leave it."
+    },
+    {
+     "m": "You let a thing be done and go out into the room.",
+     "f": "You let a thing be done and let it leave the room."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You perfect something that was finished a month ago.",
+     "f": "You perfect something that was done a month ago."
+    },
+    {
+     "m": "You call it not ready and keep it in the drawer.",
+     "f": "You call it not ready and keep it in a drawer."
+    },
+    {
+     "m": "You improve what nobody asked you to improve.",
+     "f": "You improve what nobody asked you to touch."
+    },
+    {
+     "m": "You lose the good version to the better one.",
+     "f": "You lose a good version to a better one."
+    },
+    {
+     "m": "You keep the thing from people until it is too late.",
+     "f": "You keep the thing from people until it is late."
+    },
+    {
+     "m": "You call the last change the important one.",
+     "f": "You call every last change the important one."
+    },
+    {
+     "m": "You finish it and start again on the same day.",
+     "f": "You finish it and begin again the same day."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Take one finished thing out of your hands this week and let it go.",
+     "f": "Take one finished thing from your hands this week and let it go."
+    },
+    {
+     "m": "Name one improvement you are leaving undone.",
+     "f": "Name one improvement you will leave undone."
+    },
+    {
+     "m": "Show one unfinished thing to someone and see if it works for them.",
+     "f": "Show one unfinished thing to someone and ask if it works."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you hold the work back for one more pass. Say what the pass would change.",
+     "f": "At work you keep the work back for one more pass. Say what it would change."
+    },
+    "love": {
+     "m": "The improving goes on before anyone gets close. Let them see the version you have.",
+     "f": "You keep improving yourself before anyone gets close. Let them see this version."
+    },
+    "pressure": {
+     "m": "Someone is waiting to use what you are still polishing. Hand it over now.",
+     "f": "Someone waits to use what you are still polishing. Hand it over as it is."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know when a thing is finished and you stop improving it.",
+    "f": "You know when a thing is finished and you call it so."
+   },
+   "step": {
+    "m": "Take one finished thing out of your hands this week and say it is done.",
+    "f": "Take one finished thing from your hands this week and say it is done."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The One Who Knows What a Rough Version Is For",
+   "f": "The One Who Builds the Throwaway First"
+  },
+  "bridge": {
+   "m": "You make the rough one first and it teaches you what to build. It is ugly and it answers the question. The risk is that you keep the rough one and call it the design.",
+   "f": "You make the rough one first and it tells you what to build. It is ugly and it settles the question. The risk is that you keep the rough one and call it the finished design."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a model made of tape and card.",
+    "f": "A woman holding a rough shape together with one hand."
+   },
+   "traits": [
+    {
+     "m": "You build the throwaway version first.",
+     "f": "You build the throwaway version before the real one."
+    },
+    {
+     "m": "You know what the rough one is asking.",
+     "f": "You know what the rough one is telling you."
+    },
+    {
+     "m": "You keep the rough one ugly on purpose.",
+     "f": "You keep the rough one ugly so nobody loves it."
+    },
+    {
+     "m": "You throw the first one away when it has answered.",
+     "f": "You throw the first one away once it has answered."
+    },
+    {
+     "m": "You test the idea before the finish.",
+     "f": "You test an idea before the finish."
+    },
+    {
+     "m": "You say what the rough one proved and what it did not.",
+     "f": "You say what the rough one proved and what it left open."
+    },
+    {
+     "m": "You let people hold the rough one.",
+     "f": "You let people hold the rough version."
+    },
+    {
+     "m": "You know a bad idea early and cheaply.",
+     "f": "You find a bad idea early and cheaply."
+    },
+    {
+     "m": "You keep the rough one small enough to lose.",
+     "f": "You keep the rough one small enough to throw away."
+    },
+    {
+     "m": "You say the first one is not the last one.",
+     "f": "You say the first is not the last."
+    },
+    {
+     "m": "You build the second one from what the first one said.",
+     "f": "You build the second from what the first told you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep the rough one and call it the design.",
+     "f": "You keep the rough one and call it finished."
+    },
+    {
+     "m": "You polish the first version before it is tested.",
+     "f": "You polish a first version before it is tested."
+    },
+    {
+     "m": "You show the rough one and defend it.",
+     "f": "You show the rough one and start defending it."
+    },
+    {
+     "m": "You skip the rough one and go straight to the finish.",
+     "f": "You skip the rough one and go to the finish."
+    },
+    {
+     "m": "You make the first one too good to throw away.",
+     "f": "You make the first one too good to throw out."
+    },
+    {
+     "m": "You learn the lesson and never build the second.",
+     "f": "You learn the lesson and never build again."
+    },
+    {
+     "m": "You call the tape and card the real thing.",
+     "f": "You call tape and card the real thing."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Make a rough version of one thing this week and throw it away.",
+     "f": "Make a rough version of one thing this week and throw it out."
+    },
+    {
+     "m": "Ask one person to hold the rough one and say what they see.",
+     "f": "Ask one person to hold the rough one and tell you what they see."
+    },
+    {
+     "m": "Name the lesson the last rough one gave you.",
+     "f": "Name the lesson the last rough one gave."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Someone asks for the polished answer first. Say what a rough one would settle.",
+     "f": "Someone asks you for the polished answer first. Say what the rough one would settle."
+    },
+    "love": {
+     "m": "People get shown the finished version. Show one person the rough one.",
+     "f": "You show people your finished version. Show someone the rough one."
+    },
+    "pressure": {
+     "m": "Someone is waiting and the good version is not ready. Give them the rough one today.",
+     "f": "Someone waits and the good version is not ready. Give them the rough one instead."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build the rough one first and learn what the real one needs.",
+    "f": "You make a throwaway first and let it teach you."
+   },
+   "step": {
+    "m": "Make a rough version of one thing this week and say what it taught you.",
+    "f": "Make a rough version of one thing this week and name what it taught you."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "The One Who Knows What a Material Refuses",
+   "f": "The One Who Listens to the Wood"
+  },
+  "bridge": {
+   "m": "You try a thing the material will not do and it tells you so. You change the design and not the wood. The risk is that you force it and the piece fails a month later.",
+   "f": "You try a thing the material will not do and it says so. You change the design rather than the wood. The risk is that you force it and the piece fails in a month."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a plank across two sawhorses, testing the grain.",
+    "f": "A woman running a thumb along the grain of a board."
+   },
+   "traits": [
+    {
+     "m": "You learn what a material will take before you cut it.",
+     "f": "You learn what a material takes before you cut."
+    },
+    {
+     "m": "You work with the grain and not against it.",
+     "f": "You work with the grain rather than across it."
+    },
+    {
+     "m": "You know a material that will split from one that will bend.",
+     "f": "You know a material that splits from one that bends."
+    },
+    {
+     "m": "You say what a material will not do.",
+     "f": "You say what a material refuses to do."
+    },
+    {
+     "m": "You choose the material for the use and not the look.",
+     "f": "You choose the material for the use rather than the look."
+    },
+    {
+     "m": "You keep a piece of the same wood for the repair.",
+     "f": "You keep a piece of the same wood for later."
+    },
+    {
+     "m": "You let a material be what it is.",
+     "f": "You let a material stay what it is."
+    },
+    {
+     "m": "You test a join on an offcut first.",
+     "f": "You test a join on an offcut before the real piece."
+    },
+    {
+     "m": "You say when the design has to change.",
+     "f": "You say when the design must change."
+    },
+    {
+     "m": "You know the difference between a hard material and a wrong one.",
+     "f": "You tell a hard material from a wrong one."
+    },
+    {
+     "m": "You tell the next hand what this material does.",
+     "f": "You tell the next hand how this material behaves."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You force it and the piece fails a month later.",
+     "f": "You force it and the piece fails in a month."
+    },
+    {
+     "m": "You choose the look and fight the material.",
+     "f": "You choose the look and then fight the material."
+    },
+    {
+     "m": "You blame the wood for your design.",
+     "f": "You blame the wood for a design of yours."
+    },
+    {
+     "m": "You cut before you know the grain.",
+     "f": "You cut before reading the grain."
+    },
+    {
+     "m": "You use the expensive board where pine would do.",
+     "f": "You use the expensive board where pine would serve."
+    },
+    {
+     "m": "You call a split a bad batch.",
+     "f": "You call a split a bad batch of wood."
+    },
+    {
+     "m": "You keep buying the same material that fails.",
+     "f": "You keep buying the material that fails."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Run your hand along one material this week before you cut it.",
+     "f": "Run your hand along one material this week before cutting."
+    },
+    {
+     "m": "Name one thing your material will not do.",
+     "f": "Name one thing the material will not do."
+    },
+    {
+     "m": "Change one design to suit the material you have.",
+     "f": "Change one design to suit the material at hand."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Someone wants what the material cannot do. Say what it can.",
+     "f": "Someone asks for what the material cannot do. Say what it can do instead."
+    },
+    "love": {
+     "m": "You ask someone to be something they are not. Say what they are.",
+     "f": "You ask someone to be what they are not. Say what they actually are."
+    },
+    "pressure": {
+     "m": "The person in front of you cannot do what you asked. Ask again differently.",
+     "f": "The person in front of you cannot do what was asked. Ask again another way."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You learn what a material refuses and you build within it.",
+    "f": "You listen to what the material refuses and you build inside that."
+   },
+   "step": {
+    "m": "Run your hand along one material this week and say what it will not do.",
+    "f": "Run your hand along one material this week and name what it refuses."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "The One Who Knows What a Cheap Tool Costs Twice",
+   "f": "The One Who Buys Once"
+  },
+  "bridge": {
+   "m": "You buy the cheap one and it fails on the day you need it. You buy the good one and it lasts. The risk is that you count the price and never the second trip.",
+   "f": "You buy the cheap one and it fails when you need it. You buy the good one and it stays with you. The risk is that you count the price and forget the second trip."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with two hammers, one with a loose head.",
+    "f": "A woman weighing a light tool in one hand."
+   },
+   "traits": [
+    {
+     "m": "You count the second trip and not only the price.",
+     "f": "You count the second trip rather than the price."
+    },
+    {
+     "m": "You know which things are worth the good one.",
+     "f": "You know what is worth the good one."
+    },
+    {
+     "m": "You buy for the years and not the week.",
+     "f": "You buy for years rather than for a week."
+    },
+    {
+     "m": "You know a cheap thing that lasts from a cheap thing that does not.",
+     "f": "You know a cheap thing that lasts from one that will not."
+    },
+    {
+     "m": "You say what the second one will cost.",
+     "f": "You say what buying twice costs."
+    },
+    {
+     "m": "You spend where the work touches the hand.",
+     "f": "You spend where the work meets the hand."
+    },
+    {
+     "m": "You repair the good one instead of replacing it.",
+     "f": "You repair the good one rather than replace it."
+    },
+    {
+     "m": "You keep the receipt for the thing that lasts.",
+     "f": "You keep the receipt for what lasts."
+    },
+    {
+     "m": "You say when the cheap one is the right one.",
+     "f": "You say when the cheap one is right."
+    },
+    {
+     "m": "You know what you are paying for besides the thing.",
+     "f": "You know what you pay for beyond the thing."
+    },
+    {
+     "m": "You tell the next person what lasted and what did not.",
+     "f": "You tell the next person what held up."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You count the price and never the second trip.",
+     "f": "You count the price and miss the second trip."
+    },
+    {
+     "m": "You buy the cheap one twice and call it thrift.",
+     "f": "You buy the cheap one twice and call it saving."
+    },
+    {
+     "m": "You save on the thing your hand uses every day.",
+     "f": "You save on the thing your hand uses daily."
+    },
+    {
+     "m": "You buy the good one and never use it.",
+     "f": "You buy the good one and never take it out."
+    },
+    {
+     "m": "You replace the good one because it looks old.",
+     "f": "You replace the good one because it looks worn."
+    },
+    {
+     "m": "You call the expensive thing the better thing.",
+     "f": "You call the expensive thing the better one."
+    },
+    {
+     "m": "You buy three cheap ones instead of one good one.",
+     "f": "You buy three cheap ones rather than one good one."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Look at one thing you use daily and say what it cost you twice.",
+     "f": "Look at one thing you use daily and say what it cost twice."
+    },
+    {
+     "m": "Repair one good thing instead of replacing it this week.",
+     "f": "Repair one good thing rather than replace it this week."
+    },
+    {
+     "m": "Name one place where the cheap one is right.",
+     "f": "Name one place where cheap is right."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Someone buys the cheap option at work and you carry it. Say what it will cost.",
+     "f": "At work someone picks the cheap option and you carry it. Say what it costs."
+    },
+    "love": {
+     "m": "The cheap version of your attention goes to someone. Give the whole hour once.",
+     "f": "You give someone the cheap version of your time. Give a whole hour once."
+    },
+    "pressure": {
+     "m": "A real answer is needed and the cheap one is ready. Give the real one.",
+     "f": "The person needs a real answer and the easy one is ready. Give the real one first."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what the cheap one costs twice and you buy once.",
+    "f": "You count the second trip and you buy the thing that lasts."
+   },
+   "step": {
+    "m": "Look at one thing you use daily this week and say what it has cost you.",
+    "f": "Look at one thing you use daily this week and say what it has cost."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "The One Who Knows What a Repair Leaves Behind",
+   "f": "The One Who Sees What the Mend Changed"
+  },
+  "bridge": {
+   "m": "You fix the thing and it works again with a mark on it. The mark is where you learned something. The risk is that you fix it and never tell anyone what you changed.",
+   "f": "You mend the thing and it works again with a mark on it. The mark shows where the lesson was. The risk is that you fix it and never say what you changed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a repaired chair, running a hand over the join.",
+    "f": "A woman turning a mended cup to look at the line."
+   },
+   "traits": [
+    {
+     "m": "You point out the mark you left.",
+     "f": "You point out the mark a repair left."
+    },
+    {
+     "m": "You say what you changed and what you did not touch.",
+     "f": "You say what you changed and what you left."
+    },
+    {
+     "m": "You know a repair that will hold from one that will not.",
+     "f": "You know a repair that holds from one that will not."
+    },
+    {
+     "m": "You keep the old part with the thing.",
+     "f": "You keep the old part next to the thing."
+    },
+    {
+     "m": "You test a repair under weight and not on the bench.",
+     "f": "You test a repair under weight rather than on the bench."
+    },
+    {
+     "m": "You say what the repair cannot do.",
+     "f": "You say what the mend will not do."
+    },
+    {
+     "m": "You let the mark show and do not hide it.",
+     "f": "You let the mark show rather than hide it."
+    },
+    {
+     "m": "You know when a repair is a new thing.",
+     "f": "You know when a repair has made a new thing."
+    },
+    {
+     "m": "You tell the next hand what to watch.",
+     "f": "You tell the next hand what to watch for."
+    },
+    {
+     "m": "You leave the thing better than you found it.",
+     "f": "You leave the thing stronger than you found it."
+    },
+    {
+     "m": "You know the difference between fixed and finished.",
+     "f": "You tell fixed from finished."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You fix it and never tell anyone what you changed.",
+     "f": "You fix it and never say what you changed."
+    },
+    {
+     "m": "You hide the mark and call it new.",
+     "f": "You hide the mark and call the thing new."
+    },
+    {
+     "m": "You repair it and it fails where you did not look.",
+     "f": "You repair it and it fails somewhere you did not look."
+    },
+    {
+     "m": "You fix the same thing every month.",
+     "f": "You fix the same thing every single month."
+    },
+    {
+     "m": "You call a patch a new part.",
+     "f": "You call a patch the new part."
+    },
+    {
+     "m": "You do not test it and hand it over.",
+     "f": "You skip the test and hand it over."
+    },
+    {
+     "m": "You leave the old part loose in the drawer.",
+     "f": "You leave the old part loose in a drawer."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Repair one thing this week and say what you changed.",
+     "f": "Repair one thing this week and name what you changed."
+    },
+    {
+     "m": "Show one person the mark a repair left.",
+     "f": "Show one person the mark your repair left."
+    },
+    {
+     "m": "Test one repair under weight before you trust it.",
+     "f": "Test one repair under weight before trusting it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A mistake gets fixed and nobody hears about it. Say what you changed.",
+     "f": "A mistake gets fixed quietly. Say what you altered."
+    },
+    "love": {
+     "m": "A hurt gets repaired and never mentioned. Say the thing is mended.",
+     "f": "You mend a hurt and never say so. Say the thing has been mended."
+    },
+    "pressure": {
+     "m": "Someone hands you something broken and wants it as it was. Say what it will be instead.",
+     "f": "Someone hands you something broken and wants it back as it was. Say what it becomes instead."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You repair a thing and you say what the repair changed.",
+    "f": "You mend a thing and you leave the mark where it can be seen."
+   },
+   "step": {
+    "m": "Repair one thing this week and say what the repair changed.",
+    "f": "Repair one thing this week and name what it changed."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "The One Who Knows What a Second Pair of Hands Sees",
+   "f": "The One Who Asks Someone to Look"
+  },
+  "bridge": {
+   "m": "You hand the thing to someone else and they see the fault in a minute. You had looked at it for an hour. The risk is that you keep working alone because asking feels like a failure.",
+   "f": "You pass the thing to someone else and they see the fault in a minute. You had looked for an hour. The risk is that you work alone because asking feels like a failure."
+  },
+  "detail": {
+   "image": {
+    "m": "Two men with their heads together over a small part.",
+    "f": "Two women with the same piece between them."
+   },
+   "traits": [
+    {
+     "m": "You ask someone to look before you are stuck.",
+     "f": "You ask someone to look before you get stuck."
+    },
+    {
+     "m": "You take the fault they find without arguing.",
+     "f": "You take the fault they point at without arguing."
+    },
+    {
+     "m": "You know what another pair of eyes is worth.",
+     "f": "You know what other eyes are worth."
+    },
+    {
+     "m": "You hand it over with the problem named.",
+     "f": "You hand it over with the problem said out loud."
+    },
+    {
+     "m": "You say what you already tried.",
+     "f": "You say what you have tried."
+    },
+    {
+     "m": "You let someone hold it and say nothing.",
+     "f": "You let someone hold it in silence."
+    },
+    {
+     "m": "You know which jobs need two hands.",
+     "f": "You know which jobs take two pairs of hands."
+    },
+    {
+     "m": "You ask the person who has done it before.",
+     "f": "You go to the person who has done it before."
+    },
+    {
+     "m": "You say thank you and use what they saw.",
+     "f": "You say thank you and use what they found."
+    },
+    {
+     "m": "You know when to stop asking and decide.",
+     "f": "You know when to stop asking and choose."
+    },
+    {
+     "m": "You pass on what someone else taught you about it.",
+     "f": "You pass on what someone else showed you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep working alone because asking feels like failure.",
+     "f": "You work alone because asking feels like failure."
+    },
+    {
+     "m": "You ask five people and decide nothing.",
+     "f": "You ask five people and decide nothing at all."
+    },
+    {
+     "m": "You take the advice and blame it later.",
+     "f": "You take the advice and blame it after."
+    },
+    {
+     "m": "You hand it over without saying what is wrong.",
+     "f": "You hand it over without saying what is wrong with it."
+    },
+    {
+     "m": "You ask the person who will agree with you.",
+     "f": "You ask the one who will agree with you."
+    },
+    {
+     "m": "You call the second look an insult.",
+     "f": "You call a second look an insult."
+    },
+    {
+     "m": "You keep the help out of the credit.",
+     "f": "You leave the help out of the credit."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hand one thing to someone this week and name the problem first.",
+     "f": "Hand one thing to someone this week and say the problem first."
+    },
+    {
+     "m": "Ask one person who has done it before.",
+     "f": "Ask a person who has done it before."
+    },
+    {
+     "m": "Say thank you to one person who saw what you missed.",
+     "f": "Thank one person who saw what you missed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you carry a problem nobody knows about. Say it out loud and let someone look.",
+     "f": "At work you carry a problem nobody knows of. Say it out loud and let a person look."
+    },
+    "love": {
+     "m": "The thing you cannot solve gets hidden from someone close. Show them and let them help.",
+     "f": "You hide what you cannot solve from someone close. Show them and let them in."
+    },
+    "pressure": {
+     "m": "The person in front of you offers help and you refuse it. Say yes once.",
+     "f": "The person in front of you offers help and you turn it down. Say yes for once."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what a second pair of hands finds and you ask for it.",
+    "f": "You ask someone to look and you use what they see."
+   },
+   "step": {
+    "m": "Hand one thing to someone this week and name the problem before they look.",
+    "f": "Hand one thing to someone this week and say the problem before they look."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "The One Who Knows What It Costs to Kill a Bad Idea",
+   "f": "The One Who Stops Before the Money Goes"
+  },
+  "bridge": {
+   "m": "You see the idea will not work and you stop it early. It costs a week and not a year. The risk is that you keep it alive because you already paid for it.",
+   "f": "You see an idea will not work and you stop it early. It costs a week rather than a year. The risk is that you keep it alive because you have already paid."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a half-built frame and a saw in his hand.",
+    "f": "A woman with a half-made thing turned to the wall."
+   },
+   "traits": [
+    {
+     "m": "You stop a bad idea while it is cheap.",
+     "f": "You stop a bad idea while it is still cheap."
+    },
+    {
+     "m": "You count what is already spent as spent.",
+     "f": "You count what is spent as gone."
+    },
+    {
+     "m": "You say the idea is dead and mean it.",
+     "f": "You say an idea is dead and mean it."
+    },
+    {
+     "m": "You keep the good part of a dead idea.",
+     "f": "You keep the useful part of a dead idea."
+    },
+    {
+     "m": "You know when the cost of stopping is smaller.",
+     "f": "You know when stopping costs less."
+    },
+    {
+     "m": "You say what you learned before you close it.",
+     "f": "You say what you learned before closing it."
+    },
+    {
+     "m": "You let someone else kill it if they are right.",
+     "f": "You let someone else kill it when they are right."
+    },
+    {
+     "m": "You do not call the money a reason.",
+     "f": "You never call the money a reason."
+    },
+    {
+     "m": "You stop the build and keep the friendship.",
+     "f": "You stop the build and keep the person."
+    },
+    {
+     "m": "You say the truth about it early.",
+     "f": "You say the truth about it while it is early."
+    },
+    {
+     "m": "You let the thing be dead in public.",
+     "f": "You let the thing be dead where people can see."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep it alive because you already paid for it.",
+     "f": "You keep it alive because you have already paid."
+    },
+    {
+     "m": "You spend the year on a week's mistake.",
+     "f": "You spend a year on a week's mistake."
+    },
+    {
+     "m": "You call the stopping a waste.",
+     "f": "You call stopping a waste of everything."
+    },
+    {
+     "m": "You keep the idea and lose the point of it.",
+     "f": "You keep the idea and lose its point."
+    },
+    {
+     "m": "You let it run to save face.",
+     "f": "You let it run so as not to lose face."
+    },
+    {
+     "m": "You build the second version of a bad idea.",
+     "f": "You build a second version of a bad idea."
+    },
+    {
+     "m": "You blame the market for your own build.",
+     "f": "You blame the market for a build of yours."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Name one thing you are still paying for and say why.",
+     "f": "Name one thing you still pay for and say why."
+    },
+    {
+     "m": "Kill one small idea this week and keep what it taught.",
+     "f": "Kill one small idea this week and keep what it taught you."
+    },
+    {
+     "m": "Say the truth about one project out loud.",
+     "f": "Say the truth about one project where it can be heard."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A project is dying and nobody says it. Say it in the meeting.",
+     "f": "A project is dying and nobody says so. Say it out in the meeting."
+    },
+    "love": {
+     "m": "An old habit of a person stays alive out of what you spent. Let it go.",
+     "f": "You keep an old habit of a person alive out of what you spent. Let the habit go."
+    },
+    "pressure": {
+     "m": "Someone in front of you is wrong and you both know it. Say it kindly and stop.",
+     "f": "The person in front of you is wrong and you both see it. Say it kindly and let it rest."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stop a bad idea while it is cheap and you say why.",
+    "f": "You kill a bad idea early and you keep what it taught you."
+   },
+   "step": {
+    "m": "Kill one small idea this week and say what it taught you.",
+    "f": "Kill one small idea this week and name what it taught you."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "The One Who Knows What a Fix Does to the One Watching",
+   "f": "The One Who Hands Over the Tool"
+  },
+  "bridge": {
+   "m": "You fix it in front of someone and they stop trying. The thing works and the person learns to wait. The risk is that you become the only hands in the house.",
+   "f": "You mend it in front of someone and they stop trying. The thing works and the person learns to sit and wait. The risk is that you become the only pair of hands."
+  },
+  "detail": {
+   "image": {
+    "m": "A man mending a lamp with a child at his elbow.",
+    "f": "A woman with a tool held out to someone else."
+   },
+   "traits": [
+    {
+     "m": "You hand the tool over before you finish.",
+     "f": "You hand the tool over before it is finished."
+    },
+    {
+     "m": "You let someone do it slower than you would.",
+     "f": "You let someone do it slower than you could."
+    },
+    {
+     "m": "You say what you are doing while you do it.",
+     "f": "You say what you are doing as you do it."
+    },
+    {
+     "m": "You know a person learning from a person being helped.",
+     "f": "You tell a person learning from one being helped."
+    },
+    {
+     "m": "You let the first attempt be bad.",
+     "f": "You let a first attempt be bad."
+    },
+    {
+     "m": "You say when to ask for help and when not to.",
+     "f": "You say when help is needed and when it is not."
+    },
+    {
+     "m": "You teach the next hand and not only the fix.",
+     "f": "You teach the next hand rather than doing it yourself."
+    },
+    {
+     "m": "You keep the person's hands in the work.",
+     "f": "You keep their hands in the work."
+    },
+    {
+     "m": "You know what a person loses when you take over.",
+     "f": "You know what someone loses when you take over."
+    },
+    {
+     "m": "You say what you will not do for them again.",
+     "f": "You say what you will not do for them twice."
+    },
+    {
+     "m": "You let them break it and learn the repair.",
+     "f": "You let them break it and learn the mending."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You become the only hands in the house.",
+     "f": "You become the only pair of hands."
+    },
+    {
+     "m": "You take the tool back to do it right.",
+     "f": "You take the tool back to do it properly."
+    },
+    {
+     "m": "You do it in a minute and they learn nothing.",
+     "f": "You do it in a minute and nothing is learned."
+    },
+    {
+     "m": "You help and make them smaller.",
+     "f": "You help and make the person smaller."
+    },
+    {
+     "m": "You call it faster and never call it teaching.",
+     "f": "You call it faster and never call it teaching them."
+    },
+    {
+     "m": "You do the thing they asked to learn.",
+     "f": "You do the very thing they asked to learn."
+    },
+    {
+     "m": "You keep the good work and lose the next hand.",
+     "f": "You keep the good work and lose the next pair of hands."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Show one person how you do one thing this week and stop talking.",
+     "f": "Show one person how you do one thing this week and then stop."
+    },
+    {
+     "m": "Let someone do it badly once.",
+     "f": "Let someone do it badly one time."
+    },
+    {
+     "m": "Name one thing you will not do for them again.",
+     "f": "Name one thing you will not do for them twice."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The task comes back to you because it is faster. Let the person finish.",
+     "f": "The task comes back to you because it is quicker. Let them finish it."
+    },
+    "love": {
+     "m": "Everything gets done for someone and it is called love. Leave one thing for them.",
+     "f": "You do every single thing for someone and call it love. Leave one thing to them."
+    },
+    "pressure": {
+     "m": "Whoever stands in front of you is struggling and you want to take it. Wait one more minute.",
+     "f": "Whoever stands in front of you is struggling and you want to take over. Wait a minute more."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You fix a thing and you hand the tool over so it can be fixed again.",
+    "f": "You fix a thing and you leave the person able to fix it next time."
+   },
+   "step": {
+    "m": "Show one person how you do one thing this week and then let them try.",
+    "f": "Show one person how you do one thing this week and let them try."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "The One Who Keeps the Thing That Works and Looks Wrong",
+   "f": "The One Who Defends the Ugly Fix"
+  },
+  "bridge": {
+   "m": "Your fix works and nobody likes the look of it. It holds for years and the room stays unsure. The risk is that you replace a good thing because it is ugly.",
+   "f": "Your mending works and nobody likes how it looks. It holds for years and the room stays doubtful. The risk is that you replace a good thing for being ugly."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a brace across a door that no one else would fit.",
+    "f": "A woman standing beside an odd repair, waiting."
+   },
+   "traits": [
+    {
+     "m": "You keep a working thing that looks wrong.",
+     "f": "You keep a working thing that looks odd."
+    },
+    {
+     "m": "You say why the odd shape is there.",
+     "f": "You say what the odd shape is for."
+    },
+    {
+     "m": "You know a fix from a finish.",
+     "f": "You tell a fix from a finish."
+    },
+    {
+     "m": "You let people look at it twice.",
+     "f": "You let people look twice."
+    },
+    {
+     "m": "You say what the pretty version would cost.",
+     "f": "You say what the pretty one would cost."
+    },
+    {
+     "m": "You paint it only when it has held a year.",
+     "f": "You paint it after it has held a year."
+    },
+    {
+     "m": "You know when the look matters more.",
+     "f": "You know when the look matters more than the fix."
+    },
+    {
+     "m": "You say the truth about how it looks.",
+     "f": "You say the truth about its looks."
+    },
+    {
+     "m": "You keep the working thing in the room where it is seen.",
+     "f": "You keep the working thing where people see it."
+    },
+    {
+     "m": "You let a visitor ask and you answer plainly.",
+     "f": "You let a visitor ask and answer plainly."
+    },
+    {
+     "m": "You change it when it stops working and not before.",
+     "f": "You change it when it stops working rather than before."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You replace a good thing because it is ugly.",
+     "f": "You replace a good thing for being ugly."
+    },
+    {
+     "m": "You hide the fix behind a panel.",
+     "f": "You hide the fix behind a pretty panel."
+    },
+    {
+     "m": "You let the room talk you out of it.",
+     "f": "You let the room talk you out of a good fix."
+    },
+    {
+     "m": "You make it pretty and it stops working.",
+     "f": "You make it pretty and then it stops working."
+    },
+    {
+     "m": "You call the ugly thing temporary for years.",
+     "f": "You call the ugly thing temporary for ten years."
+    },
+    {
+     "m": "You apologize for the thing that works.",
+     "f": "You apologize for a thing that works."
+    },
+    {
+     "m": "You change the look and not the fault.",
+     "f": "You change the look and leave the fault."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Name one working thing in your life that looks wrong.",
+     "f": "Name one working thing in your life that looks odd."
+    },
+    {
+     "m": "Say why one odd shape is there.",
+     "f": "Say what one odd shape is for."
+    },
+    {
+     "m": "Leave one good fix alone this week.",
+     "f": "Leave a good fix alone this week."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A working process looks clumsy to someone new. Say what it holds.",
+     "f": "At work a working process looks clumsy to a newcomer. Say what it holds up."
+    },
+    "love": {
+     "m": "You keep a way of doing things that someone finds odd. Say what it protects.",
+     "f": "You keep a way of doing things someone finds odd. Say what it guards."
+    },
+    "pressure": {
+     "m": "Someone wants it pretty before the deadline. Say what the pretty costs.",
+     "f": "Someone pushes for pretty before the deadline. Say what the pretty version costs."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep what works and you say why it looks that way.",
+    "f": "You defend a working thing that looks wrong and you say why."
+   },
+   "step": {
+    "m": "Name one working thing that looks wrong and say why it is there.",
+    "f": "Name one working thing that looks odd and say why it is there."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "The One Who Knows What a Small Change Does",
+   "f": "The One Who Moves One Piece at a Time"
+  },
+  "bridge": {
+   "m": "You change one small thing and the whole job goes differently. Nobody sees the change and everyone feels it. The risk is that you keep changing small things and never let it settle.",
+   "f": "You change one small thing and the whole job runs differently. Nobody sees the change and the room feels it. The risk is that you keep changing and never let it settle."
+  },
+  "detail": {
+   "image": {
+    "m": "A man moving one peg and stepping back to look.",
+    "f": "A woman with one finger on a small part, thinking."
+   },
+   "traits": [
+    {
+     "m": "You change one thing and watch what follows.",
+     "f": "You change one thing and see what follows."
+    },
+    {
+     "m": "You know which small part carries the rest.",
+     "f": "You know the small part that carries the rest."
+    },
+    {
+     "m": "You say what the change will touch before you make it.",
+     "f": "You say what a change will touch before making it."
+    },
+    {
+     "m": "You let one change settle before the next.",
+     "f": "You let a change settle before the next one."
+    },
+    {
+     "m": "You know a real improvement from a busy hand.",
+     "f": "You tell an improvement from a busy hand."
+    },
+    {
+     "m": "You say what got worse after it got better.",
+     "f": "You say what got worse once it got better."
+    },
+    {
+     "m": "You keep the old way in mind in case it fails.",
+     "f": "You keep the old way in mind in case this fails."
+    },
+    {
+     "m": "You make the small change where the strain is.",
+     "f": "You make the change where the strain sits."
+    },
+    {
+     "m": "You know when the change has gone too far.",
+     "f": "You know when a change has gone too far."
+    },
+    {
+     "m": "You say thank you to the person who suggested it.",
+     "f": "You say thank you to whoever suggested it."
+    },
+    {
+     "m": "You leave a thing alone once it works.",
+     "f": "You leave it alone once it works."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep changing small things and never let it settle.",
+     "f": "You keep changing and never let it settle."
+    },
+    {
+     "m": "You change three things in a week and learn nothing.",
+     "f": "You change three things at once and learn nothing from them."
+    },
+    {
+     "m": "You make the change to be busy.",
+     "f": "You make a change to look busy."
+    },
+    {
+     "m": "You improve the part nobody complained about.",
+     "f": "You improve a part nobody complained about."
+    },
+    {
+     "m": "You call the change small and rebuild everything.",
+     "f": "You call it small and rebuild everything."
+    },
+    {
+     "m": "You never write down what it was before.",
+     "f": "You never write down how it was before."
+    },
+    {
+     "m": "You blame the small change when the fault was old.",
+     "f": "You blame the small change for an old fault."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Change one small thing this week and watch it for a day.",
+     "f": "Change one small thing this week and watch it a day."
+    },
+    {
+     "m": "Say what the change will touch before you make it.",
+     "f": "Say what it will touch before you make it."
+    },
+    {
+     "m": "Write down how the thing was before you touched it.",
+     "f": "Write down how it was before you touched it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "One small change makes the week easier. Say what it was.",
+     "f": "At work a small change makes the week easier. Say which change."
+    },
+    "love": {
+     "m": "You change one habit for someone and they notice every part of it. Say what the change was.",
+     "f": "You change one habit for someone and they notice every part. Say what it had been."
+    },
+    "pressure": {
+     "m": "Someone in front of you wants it all changed today. Change one thing and say which.",
+     "f": "Someone in front of you wants everything changed today. Change one thing and name it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You move one small piece and the whole thing goes better.",
+    "f": "You know which small change matters and you make only that one."
+   },
+   "step": {
+    "m": "Change one small thing this week and say what followed it.",
+    "f": "Change one small thing this week and name what followed."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "The One Who Knows What a Part You Make Yourself Costs",
+   "f": "The One Who Makes It Because She Can"
+  },
+  "bridge": {
+   "m": "You make the part yourself and it takes a day. The bought one would have come tomorrow. The risk is that you make it for the pleasure and call it saving money.",
+   "f": "You make the part yourself and a day goes into it. The bought one arrives tomorrow. The risk is that you make it for the pleasure and call it saving."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a file and a block of metal, half shaped.",
+    "f": "A woman holding a part she cut herself."
+   },
+   "traits": [
+    {
+     "m": "You know when making it is cheaper than buying it.",
+     "f": "You know when making it costs less than buying it."
+    },
+    {
+     "m": "You count your own hours in the price.",
+     "f": "You count your hours in the price."
+    },
+    {
+     "m": "You make it when nobody sells it.",
+     "f": "You make it when no one sells it."
+    },
+    {
+     "m": "You say what the bought one would have done better.",
+     "f": "You say what the bought one would do better."
+    },
+    {
+     "m": "You keep the first one you made as a measure.",
+     "f": "You keep the first one you made as a pattern."
+    },
+    {
+     "m": "You know a part worth making twice.",
+     "f": "You know a part worth making again."
+    },
+    {
+     "m": "You say when the making has become the point.",
+     "f": "You say when making it has become the point."
+    },
+    {
+     "m": "You finish it well enough to be used.",
+     "f": "You finish it well enough for use."
+    },
+    {
+     "m": "You tell the next person how you made it.",
+     "f": "You tell the next person how it was made."
+    },
+    {
+     "m": "You know the difference between saving and enjoying.",
+     "f": "You tell saving from enjoying."
+    },
+    {
+     "m": "You let the bought one win when it should.",
+     "f": "You let the bought one win when it deserves to."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You make it for the pleasure and call it saving money.",
+     "f": "You make it for the pleasure and call it saving."
+    },
+    {
+     "m": "You make a part that costs more than the tool.",
+     "f": "You make a part that costs more than the whole tool."
+    },
+    {
+     "m": "You spend the day on a thing that sells for nothing.",
+     "f": "You spend a day on a thing that sells cheap."
+    },
+    {
+     "m": "You refuse to buy what you could make.",
+     "f": "You refuse to buy anything you could make."
+    },
+    {
+     "m": "You make it badly and use it anyway.",
+     "f": "You make it badly and still use it."
+    },
+    {
+     "m": "You call the hour free because it was yours.",
+     "f": "You call the hour free because it was your own."
+    },
+    {
+     "m": "You make three of them and use none.",
+     "f": "You make three of them and use not one."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Make one small thing this week and count the hours honestly.",
+     "f": "Make one small thing this week and count your hours honestly."
+    },
+    {
+     "m": "Name one thing worth buying instead of making.",
+     "f": "Name one thing worth buying rather than making."
+    },
+    {
+     "m": "Say what the last thing you made really cost.",
+     "f": "Say what the last thing you made cost you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you build what could have been ordered. Say what it took.",
+     "f": "At work you build what could have been ordered in. Say what it took out of you."
+    },
+    "love": {
+     "m": "Something gets made for someone who would have bought it. Ask if they wanted it.",
+     "f": "You make something for someone they would have bought. Ask whether they wanted it."
+    },
+    "pressure": {
+     "m": "The one in front of you needs it today and you want to make it. Buy it instead.",
+     "f": "The one in front of you needs it today and you would rather make it. Buy the one instead."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what making it yourself costs and you decide with the hours counted.",
+    "f": "You make what is worth making and you count the hours it takes."
+   },
+   "step": {
+    "m": "Make one small thing this week and count the hours it really took.",
+    "f": "Make one small thing this week and count the hours it took."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "The One Who Knows What the Last Mile Costs",
+   "f": "The One Who Finishes What She Starts"
+  },
+  "bridge": {
+   "m": "You see the end of a job and the last part takes as long as the rest. The thing sits at ninety percent for weeks. The risk is that you start the next one and leave this one almost done.",
+   "f": "You see the end of a job and the last stretch costs as much as the rest. It hangs at ninety per cent for weeks. The risk is that you begin the next and leave this one almost done."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a nearly finished frame and a list beside him.",
+    "f": "A woman holding a thing that needs one more screw."
+   },
+   "traits": [
+    {
+     "m": "You finish what is nearly done before you start again.",
+     "f": "You finish what is nearly done before starting again."
+    },
+    {
+     "m": "You know the last part is the slow one.",
+     "f": "You know the last part goes slowly."
+    },
+    {
+     "m": "You say how much is left in hours.",
+     "f": "You say what is left in hours."
+    },
+    {
+     "m": "You keep a list of what remains and cross it off.",
+     "f": "You keep a list of what remains and cross it out."
+    },
+    {
+     "m": "You finish the small jobs nobody sees.",
+     "f": "You finish the small jobs nobody notices."
+    },
+    {
+     "m": "You say when the last part needs someone else.",
+     "f": "You say when the last part needs another hand."
+    },
+    {
+     "m": "You know the difference between done and nearly done.",
+     "f": "You tell done from nearly done."
+    },
+    {
+     "m": "You say what stopping here would cost.",
+     "f": "You say what stopping at ninety would cost."
+    },
+    {
+     "m": "You do the boring end of the work yourself.",
+     "f": "You do the dull end of the work yourself."
+    },
+    {
+     "m": "You let a thing be finished before it is admired.",
+     "f": "You let a thing be finished before anyone admires it."
+    },
+    {
+     "m": "You say when it is done and mean it.",
+     "f": "You say when it is done and you mean it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You start the next one and leave this one almost done.",
+     "f": "You begin the next and leave this one almost done."
+    },
+    {
+     "m": "You call ninety percent finished.",
+     "f": "You call ninety per cent finished."
+    },
+    {
+     "m": "You save the boring part for a day that never comes.",
+     "f": "You save the dull part for a day that never comes."
+    },
+    {
+     "m": "You finish the part people will see.",
+     "f": "You finish the part that people will see."
+    },
+    {
+     "m": "You keep the last screw in a drawer for months.",
+     "f": "You keep the last screw in a drawer for six months."
+    },
+    {
+     "m": "You say it is nearly there for a year.",
+     "f": "You say it is nearly there for a whole year."
+    },
+    {
+     "m": "You let the end of a job go to someone else.",
+     "f": "You let the end of a job pass to someone else."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Finish one nearly done thing this week.",
+     "f": "Finish one nearly done thing this week, before you start another."
+    },
+    {
+     "m": "Say how many hours are left on one job.",
+     "f": "Say how many hours are left on a job."
+    },
+    {
+     "m": "Do the dull last part first this week.",
+     "f": "Do the dull last part first, before anything else."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The job is nearly done and the week ends. Say what is left.",
+     "f": "The job is nearly done and the week is ending. Say what remains."
+    },
+    "love": {
+     "m": "You leave a kindness half done with someone. Finish it with one call.",
+     "f": "A kindness sits half done between you and someone. Finish it with a call."
+    },
+    "pressure": {
+     "m": "A person in front of you is tired of waiting for the end. Say when it comes.",
+     "f": "A person in front of you is tired of waiting. Say when the end comes."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what the last mile costs and you stay for it.",
+    "f": "You finish what you start and you say when it is done."
+   },
+   "step": {
+    "m": "Finish one nearly done thing this week and say what was left.",
+    "f": "Finish one nearly done thing this week and name what was left."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "The One Who Knows What a Borrowed Tool Teaches",
+   "f": "The One Who Returns a Tool Better Than She Got It"
+  },
+  "bridge": {
+   "m": "You use another man's tool for a week and your own hand learns something. The tool goes back and the lesson stays. The risk is that you borrow the answer and call it your own skill.",
+   "f": "You use another person's tool for a week and your own hand learns something. It goes back and the lesson stays. The risk is that you borrow the answer and name it a skill of your own."
+  },
+  "detail": {
+   "image": {
+    "m": "A borrowed plane on a bench with a note under it.",
+    "f": "A woman returning a borrowed drill with a new bit in it."
+   },
+   "traits": [
+    {
+     "m": "You return a borrowed tool sharper than you got it.",
+     "f": "You return a borrowed tool sharper than it came."
+    },
+    {
+     "m": "You watch how the owner holds it before you use it.",
+     "f": "You watch how the owner holds it first."
+    },
+    {
+     "m": "You learn the trick and not only the tool.",
+     "f": "You learn the trick, not just the tool."
+    },
+    {
+     "m": "You say what you learned from another man's kit.",
+     "f": "You say what another person's kit taught you."
+    },
+    {
+     "m": "You ask before you borrow and say when you return.",
+     "f": "You ask before borrowing and say when you return it."
+    },
+    {
+     "m": "You keep the borrowed thing clean and where you found it.",
+     "f": "You keep the borrowed thing clean and put it back where you found it."
+    },
+    {
+     "m": "You know which tools are worth buying after one week.",
+     "f": "You know after a week which tools are worth buying."
+    },
+    {
+     "m": "You give a tool away to someone who needs it more.",
+     "f": "You hand a tool to someone who needs it more."
+    },
+    {
+     "m": "You tell the owner what the tool did well.",
+     "f": "You tell the owner what their tool did well."
+    },
+    {
+     "m": "You replace what you wear out.",
+     "f": "You replace what you wore out."
+    },
+    {
+     "m": "You say what you still do not know how to hold.",
+     "f": "You say what you still cannot hold right."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You borrow the answer and call it your own skill.",
+     "f": "You borrow the answer and name it your own skill."
+    },
+    {
+     "m": "You keep a borrowed tool a month too long.",
+     "f": "You keep a borrowed tool for a month too long."
+    },
+    {
+     "m": "You use the tool and skip the lesson.",
+     "f": "You use the tool and skip the lesson in it."
+    },
+    {
+     "m": "You return it dull and say nothing.",
+     "f": "You return it dull and say nothing about it."
+    },
+    {
+     "m": "You buy the tool and never learn the trick.",
+     "f": "You buy the tool and never learn the trick behind it."
+    },
+    {
+     "m": "You copy a man's method and not his care.",
+     "f": "You copy a method and not the care behind it."
+    },
+    {
+     "m": "You treat a loan as a gift.",
+     "f": "You treat a loan as though it were a gift."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Borrow one tool this week and ask how it is held.",
+     "f": "Borrow one tool this week and ask how the owner holds it."
+    },
+    {
+     "m": "Return something you borrowed long ago.",
+     "f": "Return something you borrowed months ago."
+    },
+    {
+     "m": "Say out loud one thing another man taught your hands.",
+     "f": "Say out loud one thing another person taught your hands."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A borrowed tool goes back to its owner this week. Give it back better and say what it taught.",
+     "f": "A borrowed tool returns to its owner this week. Give it back better and name what it taught."
+    },
+    "love": {
+     "m": "You borrow patience from someone who has more. Tell them what it did.",
+     "f": "You borrow patience from someone who has more of it. Tell them what it did for you."
+    },
+    "pressure": {
+     "m": "The man who lent it is waiting to hear how it went. Tell him the truth about the tool.",
+     "f": "The person who lent it waits to hear how it went. Tell them the truth about the tool."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You learn from what you borrow and you give it back better.",
+    "f": "You learn from what you borrow and hand it back better than it came."
+   },
+   "step": {
+    "m": "Borrow one tool this week and ask how it is held before you return it.",
+    "f": "Borrow one tool this week and ask how it is held before giving it back."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "The One Who Knows What a Tool Cannot Ask For",
+   "f": "The One Who Sees What a Tool Needs"
+  },
+  "bridge": {
+   "m": "A tool cannot say that it is blunt or that the wood is too hard for it. You learn to read the marks it leaves. The risk is that you blame the material for what the edge was doing.",
+   "f": "A tool has no way to tell you that it is blunt or that the wood beats it. You learn to read the marks left behind. The risk is blaming the material for what a bad edge did."
+  },
+  "detail": {
+   "image": {
+    "m": "A chisel with a rolled edge lying beside the wood it chewed.",
+    "f": "A woman turning a plane over to look at the blade."
+   },
+   "traits": [
+    {
+     "m": "You look at the shaving before you blame the wood.",
+     "f": "You look at the shaving before blaming the wood."
+    },
+    {
+     "m": "You know what a tool cannot tell you.",
+     "f": "You know the questions a tool cannot answer."
+    },
+    {
+     "m": "You hear the change in the sound before the cut fails.",
+     "f": "You hear the sound change before a cut fails."
+    },
+    {
+     "m": "You sharpen when the work slows and not when it stops.",
+     "f": "You sharpen when the work slows, not when it stops."
+    },
+    {
+     "m": "You match the tool to the grain in front of you.",
+     "f": "You match the tool to the grain at hand."
+    },
+    {
+     "m": "You say what the tool needs before someone asks.",
+     "f": "You say what a tool needs before anyone asks."
+    },
+    {
+     "m": "You stop and look at what the last ten minutes made.",
+     "f": "You stop and look at what the last ten minutes produced."
+    },
+    {
+     "m": "You keep the edge you use most in reach.",
+     "f": "You keep the tool you use most within reach."
+    },
+    {
+     "m": "You know a dull tool makes more work than a sharp one.",
+     "f": "You know a dull tool costs more time than a sharp one."
+    },
+    {
+     "m": "You tell the difference between a bad tool and a bad hand.",
+     "f": "You name the bad hand when the tool is fine."
+    },
+    {
+     "m": "You take the tool apart when the cut stops making sense.",
+     "f": "You take the tool apart when a cut stops making sense."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You blame the wood for a blunt edge.",
+     "f": "You blame the wood when the edge is blunt."
+    },
+    {
+     "m": "You push harder when the tool is done.",
+     "f": "You push harder when the tool has given up."
+    },
+    {
+     "m": "You keep using it because it was expensive.",
+     "f": "You keep using it because it cost money."
+    },
+    {
+     "m": "You blame the man who lent it.",
+     "f": "You blame whoever lent it to you."
+    },
+    {
+     "m": "You buy a new one before you look at the old one.",
+     "f": "You buy a new one before looking at the old."
+    },
+    {
+     "m": "You call it a bad day instead of a bad edge.",
+     "f": "You call it a bad day when it is a bad edge."
+    },
+    {
+     "m": "You ignore the sound and keep going.",
+     "f": "You ignore the sound and carry on."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Look at the shaving before you blame the wood this week.",
+     "f": "Look at the shaving before blaming the wood this week."
+    },
+    {
+     "m": "Sharpen the tool you use most and time the difference.",
+     "f": "Sharpen the tool you use most and note the difference."
+    },
+    {
+     "m": "Say out loud what your tool needs from you.",
+     "f": "Say out loud what one tool needs from you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work is going badly and the tool is the reason. Look at the edge before the material.",
+     "f": "The work is going badly and everyone blames the material. Check the edge first."
+    },
+    "love": {
+     "m": "You are short with someone and blame the day. Look at what you brought to it.",
+     "f": "You are short with someone and call it a hard day. Look at what you carried in."
+    },
+    "pressure": {
+     "m": "The man in front of you is not the problem. Say what is actually dull.",
+     "f": "The person in front of you is not the problem. Name what has actually gone dull."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read what your tools cannot say and fix it before the work suffers.",
+    "f": "You see what a tool needs and you deal with it before the work suffers."
+   },
+   "step": {
+    "m": "Check one edge this week and say what it told you.",
+    "f": "Check one edge this week and name what it showed you."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "The One Who Knows What a Plan Meets in the Wood",
+   "f": "The One Who Changes the Plan and Not the Wood"
+  },
+  "bridge": {
+   "m": "The drawing is clean and the board is not. The grain runs where it wants and the plan has to move. The risk is that you force the wood to fit a line drawn on paper.",
+   "f": "A drawing is clean and the board is not. Grain runs where it wants and a plan has to move. The risk is forcing wood to fit a line drawn on paper."
+  },
+  "detail": {
+   "image": {
+    "m": "A drawing pinned above a board with one corner cut short.",
+    "f": "A woman holding a marked board against a plan."
+   },
+   "traits": [
+    {
+     "m": "You change the plan before you change the wood.",
+     "f": "You change a plan before touching the wood."
+    },
+    {
+     "m": "You look at the grain before you cut.",
+     "f": "You look at the grain first."
+    },
+    {
+     "m": "You keep the drawing loose enough to move.",
+     "f": "You keep a drawing loose enough to move."
+    },
+    {
+     "m": "You say which part of the plan the material refuses.",
+     "f": "You say which part the material refuses."
+    },
+    {
+     "m": "You mark the board and not only the paper.",
+     "f": "You mark the board, not only the paper."
+    },
+    {
+     "m": "You let the first cut teach you the rest.",
+     "f": "You let one cut teach you the next."
+    },
+    {
+     "m": "You know the difference between a plan and a promise.",
+     "f": "You know a plan from a promise."
+    },
+    {
+     "m": "You tell someone early that the shape will change.",
+     "f": "You tell the person early that a shape will change."
+    },
+    {
+     "m": "You keep what the material gives you.",
+     "f": "You keep what the material offers."
+    },
+    {
+     "m": "You draw again instead of arguing with a board.",
+     "f": "You draw again rather than argue with a board."
+    },
+    {
+     "m": "You finish with the wood you have, not the wood you ordered.",
+     "f": "You finish with the wood at hand, not the wood you ordered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You force the wood to fit the line.",
+     "f": "You force a board to fit the line."
+    },
+    {
+     "m": "You cut before you look at the grain.",
+     "f": "You cut before looking at the grain."
+    },
+    {
+     "m": "You defend the drawing after the material says no.",
+     "f": "You defend a drawing the material has refused."
+    },
+    {
+     "m": "You hide the change until the end.",
+     "f": "You hide a change until the end."
+    },
+    {
+     "m": "You order more wood instead of reading what you have.",
+     "f": "You order more wood instead of reading what is there."
+    },
+    {
+     "m": "You call the wood wrong when the plan is wrong.",
+     "f": "You call the wood wrong when the plan was wrong."
+    },
+    {
+     "m": "You promise a shape before you have cut one.",
+     "f": "You promise a shape before cutting one."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Mark one board before you cut it this week.",
+     "f": "Mark one board before cutting it this week."
+    },
+    {
+     "m": "Change one line of a plan to fit the material.",
+     "f": "Change one line of a plan so it fits the material."
+    },
+    {
+     "m": "Say out loud which part the wood decided.",
+     "f": "Name aloud which part the wood decided."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The plan is approved and the material will not take it. Say so before the deadline.",
+     "f": "The plan is approved and the board will not take it. Say so before the date."
+    },
+    "love": {
+     "m": "A picture of how someone should be sits in your head. Let the person be what they are.",
+     "f": "You carry a picture of how someone should be. Let them be what they are."
+    },
+    "pressure": {
+     "m": "Whoever is in front of you wants the shape they drew. Say what the material gives.",
+     "f": "Whoever stands in front of you wants the shape they drew. Say what the material allows."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You plan for the material and you change the plan, not the board.",
+    "f": "You plan for the material and change the plan rather than the board."
+   },
+   "step": {
+    "m": "Mark one board this week and say what it changed in the plan.",
+    "f": "Mark one board this week and name what it changed in the plan."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "The One Who Knows What a House of Scrap Holds",
+   "f": "The One Who Builds From What Was Thrown Out"
+  },
+  "bridge": {
+   "m": "A pile of offcuts and bent nails looks like waste until a need arrives. You build from it and the thing holds. The risk is that the scrap decides what you make and you stop choosing.",
+   "f": "Offcuts and bent nails look like waste until a need arrives. Things get built from that pile and they hold. The risk is that the scrap decides what gets made."
+  },
+  "detail": {
+   "image": {
+    "m": "A wall of saved boards stacked by length.",
+    "f": "A woman sorting a crate of bent nails."
+   },
+   "traits": [
+    {
+     "m": "You keep offcuts sorted by length.",
+     "f": "You keep offcuts in order of length."
+    },
+    {
+     "m": "You know what is in the pile without looking.",
+     "f": "You know the pile without looking at it."
+    },
+    {
+     "m": "You build a thing that works before you build one that looks right.",
+     "f": "You make something that works before something that looks right."
+    },
+    {
+     "m": "You say what the scrap will not do.",
+     "f": "You say where the scrap gives out."
+    },
+    {
+     "m": "You take a thing apart before you throw it out.",
+     "f": "You take things apart before throwing them out."
+    },
+    {
+     "m": "You keep the screws and the brackets in one box.",
+     "f": "You keep brackets and screws in one box."
+    },
+    {
+     "m": "You use what is at hand before you buy.",
+     "f": "You use what is at hand before spending."
+    },
+    {
+     "m": "You say which part of the build is only temporary.",
+     "f": "You say which part is only meant to last a while."
+    },
+    {
+     "m": "You know a repair made from scrap has a shorter life.",
+     "f": "You know a scrap repair lasts a shorter time."
+    },
+    {
+     "m": "You give away what you saved and never used.",
+     "f": "You give away what you kept and never used."
+    },
+    {
+     "m": "You tell someone what the pile can carry.",
+     "f": "You tell someone what the pile will hold."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You let the scrap choose the shape.",
+     "f": "You let the pile choose a shape."
+    },
+    {
+     "m": "You save everything and build nothing.",
+     "f": "You keep everything and make nothing."
+    },
+    {
+     "m": "You hide that the frame is scrap.",
+     "f": "You hide that a frame came from scrap."
+    },
+    {
+     "m": "You call it free and forget the hours.",
+     "f": "You call it free and forget the time."
+    },
+    {
+     "m": "You build with what is there because it is there.",
+     "f": "You build with what is there only because it is there."
+    },
+    {
+     "m": "You keep a thing that should have been thrown out.",
+     "f": "You keep what should have gone out with the rubbish."
+    },
+    {
+     "m": "You promise a strong thing out of weak parts.",
+     "f": "You promise something strong from weak parts."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sort one pile by length this week.",
+     "f": "Sort a pile by length this week."
+    },
+    {
+     "m": "Build one small thing from what you already have.",
+     "f": "Make one small thing from what you already own."
+    },
+    {
+     "m": "Give away one saved thing you will not use.",
+     "f": "Give away one saved thing you will never use."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The budget is gone and the job still needs a part. Say what you can build instead.",
+     "f": "The budget is gone and a part is still missing. Say what can be built instead."
+    },
+    "love": {
+     "m": "You patch a hurt with whatever is at hand. Say what it is made of.",
+     "f": "A hurt gets patched with whatever is at hand. Say what the patch will hold."
+    },
+    "pressure": {
+     "m": "Someone in front of you needs a thing you cannot buy. Say what you can make.",
+     "f": "The person in front of you needs what cannot be bought. Say what you can build."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build what is needed from what is left and you say what it will not do.",
+    "f": "You build what is needed from what is left and say where it stops."
+   },
+   "step": {
+    "m": "Build one small thing this week from what is already in the pile.",
+    "f": "Build one small thing this week from what is already saved."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "The One Who Knows What a Failure Teaches the Second Time",
+   "f": "The One Who Tries Again With the Lesson in Her Hands"
+  },
+  "bridge": {
+   "m": "The first failure teaches the shape of the problem. The second one teaches whether you listened. The risk is that you repeat the attempt and call it persistence.",
+   "f": "A first failure teaches the shape of a problem. A second teaches whether you listened. The risk is repeating the attempt and calling it persistence."
+  },
+  "detail": {
+   "image": {
+    "m": "Two broken brackets on a bench, one newer than the other.",
+    "f": "A woman holding a second attempt next to the first."
+   },
+   "traits": [
+    {
+     "m": "You change one thing before the second try.",
+     "f": "You change something before trying again."
+    },
+    {
+     "m": "You write down what broke and why.",
+     "f": "You note what broke and why."
+    },
+    {
+     "m": "You know the difference between trying again and repeating.",
+     "f": "You know repeating from trying again."
+    },
+    {
+     "m": "You say what you will do differently before you start.",
+     "f": "You say what will be different before starting."
+    },
+    {
+     "m": "You keep the broken part as evidence.",
+     "f": "You keep the broken part to look at."
+    },
+    {
+     "m": "You ask someone who watched the first attempt.",
+     "f": "You ask whoever watched the first attempt."
+    },
+    {
+     "m": "You stop after the third attempt and say so.",
+     "f": "You stop at the third attempt and say why."
+    },
+    {
+     "m": "You take the lesson even when the failure was not yours.",
+     "f": "You take the lesson when the failure belongs to someone else."
+    },
+    {
+     "m": "You say what the second attempt cost.",
+     "f": "You say what the second attempt took."
+    },
+    {
+     "m": "You know which failures are worth a second try.",
+     "f": "You know which failures deserve another try."
+    },
+    {
+     "m": "You tell someone the failure was yours.",
+     "f": "You tell someone that the failure was your own."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You repeat the same attempt and call it persistence.",
+     "f": "You repeat the same attempt and name it persistence."
+    },
+    {
+     "m": "You change everything at once and learn nothing.",
+     "f": "You change everything at once and learn from none of it."
+    },
+    {
+     "m": "You hide the first failure.",
+     "f": "You hide how the first one failed."
+    },
+    {
+     "m": "You blame the material the second time.",
+     "f": "You blame the material again."
+    },
+    {
+     "m": "You try a fourth time without saying why.",
+     "f": "You try a fourth time and give no reason."
+    },
+    {
+     "m": "You call a lucky second attempt a method.",
+     "f": "You call one lucky second attempt a method."
+    },
+    {
+     "m": "You keep the second failure quiet.",
+     "f": "You keep the second failure to yourself."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Change one thing before your next attempt this week.",
+     "f": "Change a single thing before your next attempt this week."
+    },
+    {
+     "m": "Write down what broke and read it before you start.",
+     "f": "Write down what broke and read it first."
+    },
+    {
+     "m": "Ask someone what they saw the first time.",
+     "f": "Ask someone what they saw the first time round."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The same job fails twice and the second time is on you. Say what changed.",
+     "f": "The same job fails twice and the second failure is yours. Say what was different."
+    },
+    "love": {
+     "m": "The same argument comes back and you know your part. Say it before the third time.",
+     "f": "The same argument returns and you know your part in it. Say it before a third."
+    },
+    "pressure": {
+     "m": "The one who watched you fail once is here. Say what is different now.",
+     "f": "The person in front of you watched the first attempt fail. Say what is different."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You take the lesson from a failure and change one thing the second time.",
+    "f": "You learn from a failure and change one thing before trying again."
+   },
+   "step": {
+    "m": "Change one thing before your next attempt and say what it was.",
+    "f": "Change one thing before your next attempt and name it."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "The One Who Knows What a Door Made by Hand Costs",
+   "f": "The One Who Hangs a Door That Closes Right"
+  },
+  "bridge": {
+   "m": "A door is the one thing in a house everyone touches. Made by hand it takes a week and one hinge decides it. The risk is that you finish the room and leave the door to the last day.",
+   "f": "A door is the one thing in a house that everyone touches. Made by hand it takes a week and one hinge decides whether it closes. The risk is leaving it to the last day."
+  },
+  "detail": {
+   "image": {
+    "m": "A door on two wedges with a plane resting against it.",
+    "f": "A woman lifting a door to check the gap at the bottom."
+   },
+   "traits": [
+    {
+     "m": "You hang the door before you finish the room.",
+     "f": "You hang a door before finishing the room."
+    },
+    {
+     "m": "You check the gap at the bottom and the top.",
+     "f": "You check the gap at top and bottom."
+    },
+    {
+     "m": "You let the wood move before you fit it.",
+     "f": "You let the wood settle before fitting it."
+    },
+    {
+     "m": "You say what the door will do in the wet months.",
+     "f": "You say what it will do in a wet month."
+    },
+    {
+     "m": "You put the hinge where the weight is.",
+     "f": "You put hinges where the weight sits."
+    },
+    {
+     "m": "You open and close it twenty times before you leave.",
+     "f": "You open and shut it twenty times before leaving."
+    },
+    {
+     "m": "You take the door off when the frame is wrong.",
+     "f": "You take a door off when the frame is wrong."
+    },
+    {
+     "m": "You know a door that sticks is a door that was rushed.",
+     "f": "You know a sticking door was rushed."
+    },
+    {
+     "m": "You say who will have to fix it in a year.",
+     "f": "You say who will repair it next year."
+    },
+    {
+     "m": "You finish the edges nobody sees behind the frame.",
+     "f": "You finish the edges hidden behind the frame."
+    },
+    {
+     "m": "You hang it so a child can open it.",
+     "f": "You hang it so a child can reach it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hang the door on the last day.",
+     "f": "You leave the door to the last day."
+    },
+    {
+     "m": "You plane the edge until it rattles.",
+     "f": "You plane an edge until it rattles in the frame."
+    },
+    {
+     "m": "You fit it in the wet month and it jams in the dry one.",
+     "f": "You fit it in the wet month and it jams later."
+    },
+    {
+     "m": "You hide a bad hinge with a good handle.",
+     "f": "You hide a bad hinge behind a good handle."
+    },
+    {
+     "m": "You call it finished when it closes once.",
+     "f": "You call it done when it shuts once."
+    },
+    {
+     "m": "You leave the gap and say it is the frame.",
+     "f": "You leave the gap and blame the frame."
+    },
+    {
+     "m": "You hang a door you would not open twice.",
+     "f": "You hang something you would not open twice."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open and close one door ten times and listen.",
+     "f": "Open and shut one door ten times and listen."
+    },
+    {
+     "m": "Check one hinge this week for a loose screw.",
+     "f": "Check a hinge this week for a loose screw."
+    },
+    {
+     "m": "Fix one door that sticks in your own house.",
+     "f": "Fix one sticking door in your own house."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The job is done except the part everyone uses. Do that part first.",
+     "f": "The job is done except the one part everyone touches. Do it first."
+    },
+    "love": {
+     "m": "A life with someone has a small daily thing left undone. Do it.",
+     "f": "You build a life with someone and leave a small daily thing undone. Do it today."
+    },
+    "pressure": {
+     "m": "Whoever is in front of you will use this daily. Say what will stick.",
+     "f": "The person in front of you will live with this daily. Say where it will catch."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You finish the part everyone touches and you test it before you leave.",
+    "f": "You finish what gets touched daily and test it before leaving."
+   },
+   "step": {
+    "m": "Open and close one thing you made ten times this week.",
+    "f": "Open and shut one thing you made ten times this week."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "The One Who Knows What a Child's Build Proves",
+   "f": "The One Who Lets a Child Hold the Hammer"
+  },
+  "bridge": {
+   "m": "A child builds a thing that leans and stands anyway. What the child learns is that the material answers back. The risk is that you take the tool out of the small hand to make it straight.",
+   "f": "A thing a child builds leans and stands anyway. A child learns that the material answers back. The risk is taking the tool out of a small hand to make it straight."
+  },
+  "detail": {
+   "image": {
+    "m": "A small hand on a saw handle with a bigger hand over it.",
+    "f": "A girl holding a hammer she can barely lift."
+   },
+   "traits": [
+    {
+     "m": "You let a child use the real tool.",
+     "f": "You let a child hold a real tool."
+    },
+    {
+     "m": "You show the safe way once and step back.",
+     "f": "You show the safe way once and then step back."
+    },
+    {
+     "m": "You let the leaning thing stand.",
+     "f": "You let the leaning thing stay standing."
+    },
+    {
+     "m": "You ask the child what it is for.",
+     "f": "You ask the child what the thing is for."
+    },
+    {
+     "m": "You say what the child got right before what went wrong.",
+     "f": "You say what the child got right before the rest."
+    },
+    {
+     "m": "You keep the first thing the child made.",
+     "f": "You keep the first thing a child made."
+    },
+    {
+     "m": "You give the child a job that matters.",
+     "f": "You give a child work that matters."
+    },
+    {
+     "m": "You show your own mistakes in front of them.",
+     "f": "You show your own mistakes in front of a child."
+    },
+    {
+     "m": "You let the child finish even when it is slow.",
+     "f": "You let the child finish at their own speed."
+    },
+    {
+     "m": "You say what the child will remember from this.",
+     "f": "You say what a child takes away from this."
+    },
+    {
+     "m": "You build something with the child and not for them.",
+     "f": "You build something alongside a child and not instead of them."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You take the tool to make it straight.",
+     "f": "You take the tool so the line comes out straight."
+    },
+    {
+     "m": "You correct every mistake out loud.",
+     "f": "You correct every mistake as it happens."
+    },
+    {
+     "m": "You give the child a toy tool and keep the real one.",
+     "f": "You hand a child a toy tool and keep the real one."
+    },
+    {
+     "m": "You finish the thing yourself after they sleep.",
+     "f": "You finish the thing yourself once they are asleep."
+    },
+    {
+     "m": "You praise the result and not the attempt.",
+     "f": "You praise the result rather than the attempt."
+    },
+    {
+     "m": "You tell them it is too hard for them.",
+     "f": "You tell a child it is too hard."
+    },
+    {
+     "m": "You hide your own work from them.",
+     "f": "You hide your own work from a child."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Let one child use a real tool this week.",
+     "f": "Let a child use a real tool this week."
+    },
+    {
+     "m": "Keep the first thing a child made and say why.",
+     "f": "Keep the first thing a child made and say why you kept it."
+    },
+    {
+     "m": "Show a child one mistake of yours this week.",
+     "f": "Show a child one of your mistakes this week."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Someone new is doing the job badly and learning. Say what they got right.",
+     "f": "Someone new is doing the job badly and learning from it. Say which part was right."
+    },
+    "love": {
+     "m": "You want to fix a person the way you fix a joint. Let them do it badly.",
+     "f": "You want to fix a person like a joint. Let them do it their way."
+    },
+    "pressure": {
+     "m": "Someone in front of you is doing it wrong and will learn. Say what is right.",
+     "f": "The person in front of you is doing it wrong and will learn anyway. Say which part is right."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hand over the real tool and let the small hands learn.",
+    "f": "You hand a child the real tool and let the work teach."
+   },
+   "step": {
+    "m": "Let one child or one beginner use the real tool this week.",
+    "f": "Let a child or a beginner use the real tool this week."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "The One Who Knows What a Habit of Making Costs",
+   "f": "The One Who Stops Working and Does Not Feel Lost"
+  },
+  "bridge": {
+   "m": "You make something every week and the week feels wrong without it. The habit keeps the hand ready and it eats the hours. The risk is that you make instead of resting and call the tiredness a price worth paying.",
+   "f": "You make something every week and a week feels wrong without it. The habit keeps the hand ready and eats the hours. The risk is making instead of resting and calling tiredness a fair price."
+  },
+  "detail": {
+   "image": {
+    "m": "A bench light on at ten at night.",
+    "f": "A woman closing a drawer on a half-made thing."
+   },
+   "traits": [
+    {
+     "m": "You keep a set hour for making.",
+     "f": "You keep a fixed hour for making."
+    },
+    {
+     "m": "You stop at a time you set before you start.",
+     "f": "You stop at an hour you set beforehand."
+    },
+    {
+     "m": "You know what the habit costs your week.",
+     "f": "You know what the habit takes from a week."
+    },
+    {
+     "m": "You take a day off without guilt.",
+     "f": "You take a day off without apologising."
+    },
+    {
+     "m": "You say when the work has become a hiding place.",
+     "f": "You say when making has become hiding."
+    },
+    {
+     "m": "You make for someone and not only for the bench.",
+     "f": "You make for a person and not only for the bench."
+    },
+    {
+     "m": "You keep one evening free of tools.",
+     "f": "You keep one evening clear of tools."
+    },
+    {
+     "m": "You know the difference between practice and avoidance.",
+     "f": "You tell practice from avoidance."
+    },
+    {
+     "m": "You say what you would do with the hours instead.",
+     "f": "You say what the hours would hold instead."
+    },
+    {
+     "m": "You let the habit change when your life changes.",
+     "f": "You let the habit shift when life shifts."
+    },
+    {
+     "m": "You finish the week with the bench clean.",
+     "f": "You end the week with the bench clear."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You work every night and call it discipline.",
+     "f": "You work every night and name it discipline."
+    },
+    {
+     "m": "You hide in the work when something is wrong at home.",
+     "f": "You hide in work when something is wrong at home."
+    },
+    {
+     "m": "You say you will rest after this one.",
+     "f": "You promise rest after this one."
+    },
+    {
+     "m": "You measure the week by what you finished.",
+     "f": "You measure a week by what got finished."
+    },
+    {
+     "m": "You keep making what nobody needs to avoid a conversation.",
+     "f": "You keep making what nobody needs so you avoid a conversation."
+    },
+    {
+     "m": "You call the tiredness a fair price.",
+     "f": "You call tiredness a fair price."
+    },
+    {
+     "m": "You let the habit decide your evenings.",
+     "f": "You let the habit take your evenings."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Set one hour this week and stop at the end of it.",
+     "f": "Set one hour this week and stop when it ends."
+    },
+    {
+     "m": "Take one evening away from the bench.",
+     "f": "Take one evening away from tools."
+    },
+    {
+     "m": "Tell someone what the habit costs you.",
+     "f": "Tell someone what the habit costs."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work fills every hour and the rest of life waits. Say what waits.",
+     "f": "Work fills every hour and the rest of life waits. Say what is waiting."
+    },
+    "love": {
+     "m": "You are at the bench and someone is in the next room. Go in.",
+     "f": "You are at the bench and someone sits in the next room. Go to them."
+    },
+    "pressure": {
+     "m": "Whoever is in front of you wants the evening. Put the tool down.",
+     "f": "The person in front of you wants your evening. Set the tool down."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You make every week and you pay for it with hours you choose.",
+    "f": "You make each week and you choose what the hours cost."
+   },
+   "step": {
+    "m": "Set one hour for making this week and stop at the end of it.",
+    "f": "Set one hour for making this week and stop when it is up."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "The One Who Knows What a Machine Cannot Be Asked",
+   "f": "The One Who Knows Which Work Is Hers"
+  },
+  "bridge": {
+   "m": "A machine does the same cut a thousand times and never asks why. You keep the part that needs a reason. The risk is that you hand over the part that needed a person.",
+   "f": "A machine repeats one cut a thousand times and never asks why. The part that needs a reason stays with you. The risk is handing over the part that needed a person."
+  },
+  "detail": {
+   "image": {
+    "m": "A router running along a straight edge with a hand holding the board.",
+    "f": "A woman marking a board a machine has just cut."
+   },
+   "traits": [
+    {
+     "m": "You keep the part that needs a decision.",
+     "f": "You keep the work that needs a decision."
+    },
+    {
+     "m": "You let the machine do the repeats.",
+     "f": "You let the machine handle the repeats."
+    },
+    {
+     "m": "You check the first piece off the machine.",
+     "f": "You check the first piece the machine makes."
+    },
+    {
+     "m": "You say what the machine cannot see.",
+     "f": "You say what a machine cannot see."
+    },
+    {
+     "m": "You know which mistakes come from the setup.",
+     "f": "You know which mistakes come from a bad setup."
+    },
+    {
+     "m": "You keep the hand work where the hand matters.",
+     "f": "You keep the hand work where hands matter."
+    },
+    {
+     "m": "You say when a job has become only feeding a machine.",
+     "f": "You say when a job is only feeding a machine."
+    },
+    {
+     "m": "You learn the machine before you trust it.",
+     "f": "You learn a machine before trusting it."
+    },
+    {
+     "m": "You keep the tool you would need if it stopped.",
+     "f": "You keep the tool needed if it stops."
+    },
+    {
+     "m": "You say what the machine cost in hours saved.",
+     "f": "You say what the machine saved in hours."
+    },
+    {
+     "m": "You tell someone which part of the work is still theirs.",
+     "f": "You tell someone which part stays theirs."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hand over the part that needed a person.",
+     "f": "You hand over the part that wanted a person."
+    },
+    {
+     "m": "You trust the first piece without checking it.",
+     "f": "You trust the first piece and skip the check."
+    },
+    {
+     "m": "You blame the machine for your setup.",
+     "f": "You blame a machine for a bad setup."
+    },
+    {
+     "m": "You stop learning the work once the machine does it.",
+     "f": "You stop learning the work once a machine does it."
+    },
+    {
+     "m": "You call the speed an improvement.",
+     "f": "You call speed an improvement."
+    },
+    {
+     "m": "You keep a machine you cannot repair.",
+     "f": "You keep a machine you cannot fix."
+    },
+    {
+     "m": "You let the repeats decide the design.",
+     "f": "You let the repeats decide what gets designed."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Check the first piece off any machine this week.",
+     "f": "Check the first piece off a machine this week."
+    },
+    {
+     "m": "Do one job by hand that you usually feed to a machine.",
+     "f": "Do one job by hand you usually give to a machine."
+    },
+    {
+     "m": "Say which part of your work only you can do.",
+     "f": "Name the part of your work only you can do."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine does the work and nobody asks what it is for. Ask the question.",
+     "f": "A machine does the work and nobody asks what it is for. Ask why it is done."
+    },
+    "love": {
+     "m": "A person is not a machine that keeps missing. Ask what they need.",
+     "f": "You treat a person as a machine that keeps missing. Ask what they are owed."
+    },
+    "pressure": {
+     "m": "The person in front of you wants the answer a machine would give. Give the other one.",
+     "f": "The person in front of you wants the answer a machine gives. Give the one it cannot."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the work that needs a reason and let the machine have the rest.",
+    "f": "You keep the work that needs a reason and give the machine the rest."
+   },
+   "step": {
+    "m": "Do one job by hand this week that a machine usually does.",
+    "f": "Do one job by hand this week that a machine usually handles."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "The One Who Knows What a Repair Says About the Maker",
+   "f": "The One Who Leaves a Mark She Can Explain"
+  },
+  "bridge": {
+   "m": "A repair shows what the last man thought was enough. The joint you make says whether you expect to be asked. The risk is that you hide the fix and leave the next hand guessing.",
+   "f": "A repair shows what the last man settled for. Your joint says whether you expect to be asked about it. The risk is hiding the fix and leaving the next hand to guess."
+  },
+  "detail": {
+   "image": {
+    "m": "A patch of new wood in an old frame with the screws lined up.",
+    "f": "A woman signing the back of a repaired panel."
+   },
+   "traits": [
+    {
+     "m": "You make a repair you would sign.",
+     "f": "You make a repair you would put your name to."
+    },
+    {
+     "m": "You leave the screws where the next hand can reach them.",
+     "f": "You leave screws where a next hand can reach."
+    },
+    {
+     "m": "You say what you replaced and why.",
+     "f": "You say what got replaced and why."
+    },
+    {
+     "m": "You match the old work where it shows.",
+     "f": "You match old work where it can be seen."
+    },
+    {
+     "m": "You tell the owner the repair has a life.",
+     "f": "You tell the owner the repair will not last forever."
+    },
+    {
+     "m": "You use a better part when it is hidden.",
+     "f": "You use a better part where it is hidden."
+    },
+    {
+     "m": "You write the date under the patch.",
+     "f": "You put the date under the patch."
+    },
+    {
+     "m": "You keep the offcut so the next repair can match.",
+     "f": "You keep the offcut so a later repair can match."
+    },
+    {
+     "m": "You say when a repair is a waste of money.",
+     "f": "You say when fixing it is a waste of money."
+    },
+    {
+     "m": "You leave the tool marks that show the work was done.",
+     "f": "You leave the tool marks that show it was done."
+    },
+    {
+     "m": "You make the repair so it can be undone.",
+     "f": "You make the repair so it can be taken apart."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You hide the fix and say nothing.",
+     "f": "You hide the fix and say nothing about it."
+    },
+    {
+     "m": "You use the wrong screw because it is in the box.",
+     "f": "You use the wrong screw because it was in the box."
+    },
+    {
+     "m": "You make it look new and hide what happened.",
+     "f": "You make it look new and hide what happened to it."
+    },
+    {
+     "m": "You leave a repair nobody can undo.",
+     "f": "You leave a repair no one can undo."
+    },
+    {
+     "m": "You charge for the part and not the thinking.",
+     "f": "You charge for the part and forget the thinking."
+    },
+    {
+     "m": "You promise it will never break again.",
+     "f": "You promise it will never give way again."
+    },
+    {
+     "m": "You sign nothing and take no blame.",
+     "f": "You sign nothing and carry no blame."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Put the date under one repair this week.",
+     "f": "Put a date under one repair this week."
+    },
+    {
+     "m": "Show someone what you replaced and why.",
+     "f": "Show someone what you replaced and tell them why."
+    },
+    {
+     "m": "Leave one repair so it can be undone.",
+     "f": "Leave one repair where it can be undone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A job comes back and the last repair is the problem. Say who did it.",
+     "f": "A job returns and the last repair is the problem. Say who did that repair."
+    },
+    "love": {
+     "m": "You patch an old hurt and hide the seam. Show the seam.",
+     "f": "You patch an old hurt and hide where the seam is. Point it out."
+    },
+    "pressure": {
+     "m": "Someone is looking at your work after you leave. Leave it honest.",
+     "f": "Someone will look at your work after you leave. Leave it honest as it stands."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You make a repair you would sign and you leave it easy to undo.",
+    "f": "You make a repair you would sign and leave it easy to take apart."
+   },
+   "step": {
+    "m": "Put the date and the reason under one repair this week.",
+    "f": "Put a date and a reason under one repair this week."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "The One Who Knows What a Spare Part Is Really For",
+   "f": "The One Who Keeps the Part and Forgets the Reason"
+  },
+  "bridge": {
+   "m": "A spare part is kept for a failure that has not happened yet. Most of them outlive the machine they were bought for. The risk is that you keep a part and forget which thing it fits.",
+   "f": "A spare is kept for a failure that has not happened yet. Most outlive the machine they were bought for. The risk is keeping a part and forgetting what it fits."
+  },
+  "detail": {
+   "image": {
+    "m": "A labelled jar of screws for a machine sold years ago.",
+    "f": "A woman holding a part she cannot name."
+   },
+   "traits": [
+    {
+     "m": "You label a spare with the thing it fits.",
+     "f": "You label a spare with the machine it belongs to."
+    },
+    {
+     "m": "You keep the part that fails most.",
+     "f": "You keep the part that fails often."
+    },
+    {
+     "m": "You throw out a spare for a thing you no longer own.",
+     "f": "You throw out a spare for a thing long gone."
+    },
+    {
+     "m": "You say when a spare is worth its shelf.",
+     "f": "You say when a spare earns its shelf."
+    },
+    {
+     "m": "You buy the second one before the first breaks.",
+     "f": "You buy a second before the first fails."
+    },
+    {
+     "m": "You know which parts are made to be replaced.",
+     "f": "You know which parts were made to be changed."
+    },
+    {
+     "m": "You give a spare to the person who has the machine.",
+     "f": "You give a spare to whoever owns the machine."
+    },
+    {
+     "m": "You say what the spare cost you in waiting.",
+     "f": "You say what the spare saved you in waiting."
+    },
+    {
+     "m": "You keep the old part until the new one works.",
+     "f": "You keep the old part until the new one proves itself."
+    },
+    {
+     "m": "You know a spare that sat too long has dried out.",
+     "f": "You know a spare can go bad on the shelf."
+    },
+    {
+     "m": "You say when it is cheaper to replace the whole thing.",
+     "f": "You say when replacing the whole thing is cheaper."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You keep a part and forget the machine.",
+     "f": "You keep a part and lose track of the machine."
+    },
+    {
+     "m": "You buy spares for a machine you will sell.",
+     "f": "You buy spares for a machine you plan to sell."
+    },
+    {
+     "m": "You keep a shelf of parts you cannot name.",
+     "f": "You keep a shelf of nameless parts."
+    },
+    {
+     "m": "You pay for storage more than the part.",
+     "f": "You pay more for storage than the part is worth."
+    },
+    {
+     "m": "You trust a spare that sat in the damp.",
+     "f": "You trust a spare that sat somewhere damp."
+    },
+    {
+     "m": "You call the part rare and pay anything.",
+     "f": "You call a part rare and pay anything for it."
+    },
+    {
+     "m": "You promise a fix you have no part for.",
+     "f": "You promise a fix with no part for it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Label one spare this week with the thing it fits.",
+     "f": "Label one spare this week with what it fits."
+    },
+    {
+     "m": "Throw out one spare for something you no longer own.",
+     "f": "Throw out a spare for something you no longer own."
+    },
+    {
+     "m": "Tell someone which part fails most on their machine.",
+     "f": "Tell someone which part fails most on the machine they own."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A part is missing and the job waits on it. Say how long it takes.",
+     "f": "A part is missing and the job waits. Say how long the wait is."
+    },
+    "love": {
+     "m": "Something stays ready for a person who may never ask. Say why it stays.",
+     "f": "Something waits for a person who may never ask. Say who it is kept for."
+    },
+    "pressure": {
+     "m": "The customer wants a promise you cannot make yet. Say when the part comes.",
+     "f": "The customer wants a promise not yet in reach. Say when the part arrives."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the parts that fail and you know what each one fits.",
+    "f": "You keep the parts that fail and you know what they belong to."
+   },
+   "step": {
+    "m": "Label one spare this week with the machine it fits.",
+    "f": "Label one spare this week with the machine it belongs to."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "The One Who Knows What an Unfinished Thing Takes With It",
+   "f": "The One Who Finishes the Thing That Follows Her Home"
+  },
+  "bridge": {
+   "m": "An unfinished thing takes up a corner of the mind and a corner of the room. You carry it into other work and it shows there. The risk is that you start a third thing so the second one stops asking.",
+   "f": "An unfinished thing takes a corner of the mind and a corner of the room. It follows you into other work and shows there. The risk is starting a third thing so the second stops asking."
+  },
+  "detail": {
+   "image": {
+    "m": "Three half-built frames leaning in a corner.",
+    "f": "A woman covering a half-made thing with a cloth."
+   },
+   "traits": [
+    {
+     "m": "You finish one thing before you open the next.",
+     "f": "You close one thing before opening the next."
+    },
+    {
+     "m": "You say out loud what is still missing.",
+     "f": "You say aloud what is still missing."
+    },
+    {
+     "m": "You give the unfinished thing a date.",
+     "f": "You give the unfinished thing a day."
+    },
+    {
+     "m": "You put the half-made thing where you will see it.",
+     "f": "You leave the half-made thing where you can see it."
+    },
+    {
+     "m": "You throw out what you will never finish.",
+     "f": "You throw out what you will never get back to."
+    },
+    {
+     "m": "You know which unfinished things are still alive.",
+     "f": "You know which half-made things are still alive."
+    },
+    {
+     "m": "You say what the corner is costing you.",
+     "f": "You say what the corner costs you."
+    },
+    {
+     "m": "You finish the small ones first to clear the room.",
+     "f": "You clear the small ones first to free the room."
+    },
+    {
+     "m": "You tell someone the thing is unfinished.",
+     "f": "You tell someone the thing is not done."
+    },
+    {
+     "m": "You keep one project open and not five.",
+     "f": "You keep one project open rather than five."
+    },
+    {
+     "m": "You take the unfinished thing apart when it is dead.",
+     "f": "You take a dead project apart for its parts."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You start a third thing so the second stops asking.",
+     "f": "You start a third so the second goes quiet."
+    },
+    {
+     "m": "You hide the unfinished thing behind a cloth.",
+     "f": "You hide the unfinished thing under a cloth."
+    },
+    {
+     "m": "You carry it into other work and blame the day.",
+     "f": "You carry it into other work and blame the week."
+    },
+    {
+     "m": "You call it nearly done for a year.",
+     "f": "You call it nearly done for a whole year."
+    },
+    {
+     "m": "You keep a corner full of promises.",
+     "f": "You keep a corner full of old promises."
+    },
+    {
+     "m": "You say you will finish it when things calm down.",
+     "f": "You promise to finish it once things calm down."
+    },
+    {
+     "m": "You let the unfinished thing decide what you may start.",
+     "f": "You let an unfinished thing decide what may be started."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Finish one small unfinished thing this week.",
+     "f": "Finish one small half-made thing this week."
+    },
+    {
+     "m": "Name the one thing you will never finish and throw it out.",
+     "f": "Name the thing you will never finish and throw it out."
+    },
+    {
+     "m": "Give one unfinished thing a date this week.",
+     "f": "Give one unfinished thing a day this week."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A job sits half done and the client has stopped calling. Call them.",
+     "f": "A job sits half done and the client went quiet. Call them first."
+    },
+    "love": {
+     "m": "You leave something unsaid with a person and carry it around. Say it.",
+     "f": "Something stays unsaid with a person and you carry it. Say it now."
+    },
+    "pressure": {
+     "m": "The person waiting has heard nothing for a month. Give them the truth.",
+     "f": "Someone has waited a month and heard nothing. Give them the truth now."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You finish one thing before you open the next and you say what is left.",
+    "f": "You close one thing before opening another and say what is left."
+   },
+   "step": {
+    "m": "Finish one small unfinished thing this week and clear the corner.",
+    "f": "Finish one small half-made thing this week and free the corner."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "The One Who Knows What the Tools Leave in the Hands",
+   "f": "The One Who Reads a Hand and Knows Its Trade"
+  },
+  "bridge": {
+   "m": "Years of one tool leave a mark on the hand that no glove hides. The work writes itself on the worker. The risk is that you stop noticing what your hands have become.",
+   "f": "Years of one tool leave a mark on a hand that no glove hides. Work writes itself on the worker. The risk is not noticing what your hands have become."
+  },
+  "detail": {
+   "image": {
+    "m": "A palm with a line of hard skin where a handle sits.",
+    "f": "A woman rubbing a callus she did not notice."
+   },
+   "traits": [
+    {
+     "m": "You know a trade from the hand before the face.",
+     "f": "You read a trade from a hand before a face."
+    },
+    {
+     "m": "You look after the hand that earns.",
+     "f": "You look after the hand that works."
+    },
+    {
+     "m": "You notice a new callus and ask what caused it.",
+     "f": "You notice a new callus and ask what made it."
+    },
+    {
+     "m": "You keep the hand clean at the end of the day.",
+     "f": "You clean your hands at the end of a day."
+    },
+    {
+     "m": "You change the grip before the pain becomes damage.",
+     "f": "You change a grip before pain turns into damage."
+    },
+    {
+     "m": "You say which tool has shaped your hand.",
+     "f": "You say which tool has shaped a hand of yours."
+    },
+    {
+     "m": "You teach the grip that saves the wrist.",
+     "f": "You teach a grip that saves a wrist."
+    },
+    {
+     "m": "You take a day off when the hand says so.",
+     "f": "You take a day when a hand asks for it."
+    },
+    {
+     "m": "You know the difference between tired and hurt.",
+     "f": "You tell tired hands from hurt hands."
+    },
+    {
+     "m": "You say what your hands can no longer do.",
+     "f": "You say what a hand can no longer do."
+    },
+    {
+     "m": "You let a younger hand do what yours learned slowly.",
+     "f": "You let a younger hand take what took you years."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You work through pain and call it strength.",
+     "f": "You work through pain and name it strength."
+    },
+    {
+     "m": "You hide a hand that shakes.",
+     "f": "You hide a hand when it shakes."
+    },
+    {
+     "m": "You keep the old grip because it is yours.",
+     "f": "You keep an old grip because it belongs to you."
+    },
+    {
+     "m": "You stop noticing what the tool is doing to you.",
+     "f": "You stop noticing what a tool does to a hand."
+    },
+    {
+     "m": "You call the marks a badge.",
+     "f": "You call the marks a badge of honour."
+    },
+    {
+     "m": "You ignore a wrist that hurts every evening.",
+     "f": "You ignore a wrist that hurts each evening."
+    },
+    {
+     "m": "You teach the grip that hurt you.",
+     "f": "You teach a grip that hurt your own hand."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Look at your hands this week and name one mark.",
+     "f": "Look at your hands this week and name a mark."
+    },
+    {
+     "m": "Change one grip that costs you pain.",
+     "f": "Change one grip that costs pain."
+    },
+    {
+     "m": "Ask an older worker what their hands gave up.",
+     "f": "Ask an older worker what a hand gave up."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Work has changed your hands and you have not looked. Look at them.",
+     "f": "Work has changed your hands and nobody told you. Look down at them."
+    },
+    "love": {
+     "m": "Hands that are always tired touch someone at the end of the day. Say what is still there.",
+     "f": "You touch someone with tired hands. Say what is left to give."
+    },
+    "pressure": {
+     "m": "Somebody has noticed your hands and said nothing. Say what they cost you.",
+     "f": "Somebody noticed your hands and said nothing. Say what they cost."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read your own hands and you look after the ones that earn.",
+    "f": "You read your own hands and care for the ones that earn."
+   },
+   "step": {
+    "m": "Look at your hands this week and name one mark the tools left.",
+    "f": "Look at your hands this week and name a mark a tool left."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "The One Who Knows What a Year of Hands Leaves",
+   "f": "The One Who Ends the Year With Hands That Know More"
+  },
+  "bridge": {
+   "m": "A year of making ends with a room that holds more and hands that know more than they can say. The tools are the same and the grip is not. The risk is that you start the next year without looking at what this one built.",
+   "f": "A year of making ends with a room fuller than before and hands that know more than they can say. Tools are the same and the grip is not. The risk is starting the next year without looking at what this one built."
+  },
+  "detail": {
+   "image": {
+    "m": "A bench cleared for the last time in the year with every tool back in place.",
+    "f": "A woman standing in a doorway looking at a year of work."
+   },
+   "traits": [
+    {
+     "m": "You finish the year by naming what you learned to hold.",
+     "f": "You close the year by naming what you learned to hold."
+    },
+    {
+     "m": "You look at what stands in the room and not only what is missing.",
+     "f": "You look at what stands in the room before what is missing."
+    },
+    {
+     "m": "You say which tool you will never use again.",
+     "f": "You say which tool you will not pick up again."
+    },
+    {
+     "m": "You give away the thing you made badly.",
+     "f": "You give away what you made badly."
+    },
+    {
+     "m": "You thank the person who taught your hands.",
+     "f": "You thank the person whose hands taught yours."
+    },
+    {
+     "m": "You say what the year cost and what it paid.",
+     "f": "You say what the year took and what it gave."
+    },
+    {
+     "m": "You keep the first thing you made this year.",
+     "f": "You keep the first thing of the year."
+    },
+    {
+     "m": "You know which habit carried you and which one cost.",
+     "f": "You know which habit carried you and which one drained."
+    },
+    {
+     "m": "You put the bench in order before the next year starts.",
+     "f": "You put the bench in order before a new year starts."
+    },
+    {
+     "m": "You tell someone what you would do differently.",
+     "f": "You tell someone what you would change."
+    },
+    {
+     "m": "You let the year be finished before you plan the next.",
+     "f": "You let the year close before planning another."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You start the next year without looking at this one.",
+     "f": "You start a new year without looking back."
+    },
+    {
+     "m": "You count the failures and not the skills.",
+     "f": "You count failures and forget skills."
+    },
+    {
+     "m": "You keep the bench as it is and carry the mess forward.",
+     "f": "You leave the bench as it is and carry the mess forward."
+    },
+    {
+     "m": "You say the year was wasted.",
+     "f": "You call the year wasted."
+    },
+    {
+     "m": "You plan the next thing before this one is closed.",
+     "f": "You plan the next before closing this one."
+    },
+    {
+     "m": "You thank nobody and call it your own work.",
+     "f": "You thank nobody and call it all your own."
+    },
+    {
+     "m": "You measure the year in things and not in hands.",
+     "f": "You measure a year in things rather than hands."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Name three things your hands learned this year.",
+     "f": "Name three things your hands learned in the year."
+    },
+    {
+     "m": "Clear the bench and put every tool back.",
+     "f": "Clear the bench and put each tool back."
+    },
+    {
+     "m": "Thank one person whose hands taught yours.",
+     "f": "Thank one person whose hands taught you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The year is ending and the work is not. Say what you will carry over.",
+     "f": "The year ends and the work does not. Say what carries over."
+    },
+    "love": {
+     "m": "Someone has lived this year beside your work. Tell them what it cost them.",
+     "f": "Someone lived this year next to your work. Tell them what it took from them."
+    },
+    "pressure": {
+     "m": "Somebody will ask what you made this year. Answer with a person and not a thing.",
+     "f": "Somebody will ask what the year made. Answer with a person rather than a thing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "How you think",
+      "f": "How you think"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "With people",
+      "f": "With people around you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "At work",
+      "f": "At work"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Between wanting and doing",
+      "f": "Between what you want and what you do"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The calm that breaks late",
+      "f": "The calm that ends in a burst"
+     },
+     "items": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "In relationships and work",
+      "f": "In relationships and at work"
+     },
+     "items": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You end the year with hands that know more and a room that shows it.",
+    "f": "You end the year with hands that know more and a room that proves it."
+   },
+   "step": {
+    "m": "Name three things your hands learned this year, then clear the bench.",
+    "f": "Name three things your hands learned this year and clear the bench."
+   }
+  }
+ }
+}
