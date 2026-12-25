@@ -730,3 +730,5 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d27 done x3: asks forgiveness from a man he cut with a sentence years before, and is told it is not the time; no forgiveness comes.
 - 28 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
 - English "You are learning to ..." had spread to nine traits[8]/[9] slots. Rewritten with three different shapes. That slot is the next template trap after chals[0].
+- d28 done x3: tells his family he cannot come every night - the line drawn under always-on duty. The other side of d17 (asking for help): here he admits the limit itself.
+- 29 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.

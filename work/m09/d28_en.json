@@ -1,0 +1,200 @@
+{
+ "28": {
+  "name": {
+   "m": "The One Who Says He Cannot Be There Every Time",
+   "f": "The One Who Says She Cannot Be There Every Time"
+  },
+  "bridge": {
+   "m": "Your family started calling every day. Once you told them you could not come every day. They went quiet. Then one of them said fine.",
+   "f": "The calls from your family came every day. Once the word went out that every day was not possible. Quiet followed. Then came a fine from one of them."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his family, telling them he cannot come every day.",
+    "f": "A woman sitting with her family, telling them she cannot come every day."
+   },
+   "traits": [
+    {
+     "m": "You can draw the line where your strength ends.",
+     "f": "The line gets drawn where your strength ends."
+    },
+    {
+     "m": "You say it without apologising five times.",
+     "f": "It gets said without five apologies."
+    },
+    {
+     "m": "You can let someone be upset.",
+     "f": "Someone being upset can be let happen."
+    },
+    {
+     "m": "You would rather be clear than promise everything.",
+     "f": "Being clear is what you would rather than promising everything."
+    },
+    {
+     "m": "You can say no to your own family.",
+     "f": "A no to your own family can be said."
+    },
+    {
+     "m": "You can be thought to fall short.",
+     "f": "Being thought to fall short can be taken."
+    },
+    {
+     "m": "You can come back afterwards.",
+     "f": "The coming back afterwards happens."
+    },
+    {
+     "m": "You can sit with the upset.",
+     "f": "The upset can be sat with."
+    },
+    {
+     "m": "You can be asked again.",
+     "f": "Being asked again can be taken."
+    },
+    {
+     "m": "The line gets drawn sooner than it used to.",
+     "f": "Sooner than before is when the line goes down."
+    },
+    {
+     "m": "You remember the line protects the relationship.",
+     "f": "That the line protects the relationship gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you let someone down.",
+     "f": "Letting someone down is how it will feel."
+    },
+    {
+     "m": "You will find someone upset with you.",
+     "f": "Someone upset with you will turn up."
+    },
+    {
+     "m": "You will carry the sense of falling short.",
+     "f": "Falling short will be the feeling that follows."
+    },
+    {
+     "m": "Being hard on yourself is what follows.",
+     "f": "Being upset with yourself is coming."
+    },
+    {
+     "m": "You will find people asking what got into you.",
+     "f": "People asking what got into you will turn up."
+    },
+    {
+     "m": "The line will be the thing you regret.",
+     "f": "The line will be the regret."
+    },
+    {
+     "m": "You will be afraid to say no again.",
+     "f": "A no again will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Draw a line on one thing, once.",
+     "f": "A line on one thing, once."
+    },
+    {
+     "m": "Say it without five apologies.",
+     "f": "It comes out without five apologies."
+    },
+    {
+     "m": "Come back afterwards.",
+     "f": "The coming back happens afterwards."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you drew a line at work after hours, and the work got cleaner.",
+     "f": "At work a line got drawn at the hours after work, and the work got cleaner."
+    },
+    "love": {
+     "m": "You told your partner you cannot be there every time, and it upset them a little. Then you both talked.",
+     "f": "Your partner heard that every time was not possible, and it upset them a little. Then the two of you talked."
+    },
+    "pressure": {
+     "m": "When everything presses the line comes late. Then you sit counting what you carried.",
+     "f": "When everything presses the line gets drawn late. Then the counting of what got carried starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Drew It",
+      "f": "When You Drew It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What They Said",
+      "f": "What They Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Changed",
+      "f": "What Changed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Line",
+      "f": "The Line"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said you could not come every day, and they heard it.",
+    "f": "The word went out that every day was not possible, and it was heard."
+   },
+   "step": {
+    "m": "Today, draw a line on one thing.",
+    "f": "Today a line gets drawn on one thing."
+   }
+  }
+ }
+}
