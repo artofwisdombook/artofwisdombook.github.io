@@ -2247,7 +2247,7 @@
      "f": "Someone taking the blame while you stay quiet will be watched."
     },
     {
-     "m": "You will be sorry about a word you never said.",
+     "m": "A word you never said is the one you will regret.",
      "f": "A word never said will be the one you are sorry about."
     },
     {
@@ -2647,7 +2647,7 @@
      "f": "The look from your mother will hurt."
     },
     {
-     "m": "You will be sorry about the timing.",
+     "m": "The timing is what will come back at you.",
      "f": "The timing will be the thing you are sorry about."
     },
     {
@@ -2853,7 +2853,7 @@
      "f": "Someone else in your place will turn up."
     },
     {
-     "m": "You will be sorry about the way you said it.",
+     "m": "The way you put it will be the regret.",
      "f": "The way it was said will be the sorry part."
     },
     {
@@ -3241,7 +3241,7 @@
      "f": "The story will get carried alone afterwards."
     },
     {
-     "m": "You will be sorry about the hour.",
+     "m": "The hour is what you will wish you had chosen.",
      "f": "The hour will be the sorry part."
     },
     {
@@ -3447,7 +3447,7 @@
      "f": "People upset that you asked will turn up."
     },
     {
-     "m": "You will be sorry you waited so long.",
+     "m": "Waiting so long will be the regret.",
      "f": "The long wait will be the sorry part."
     },
     {
@@ -3645,7 +3645,7 @@
      "f": "Saying it again will frighten you."
     },
     {
-     "m": "You will be sorry about a word you added.",
+     "m": "A word you added is what will sit on you.",
      "f": "A word you added will be the sorry part."
     },
     {
@@ -3843,7 +3843,7 @@
      "f": "People saying you left it late will turn up."
     },
     {
-     "m": "You will be sorry you did not do it sooner.",
+     "m": "Not doing it sooner will follow you.",
      "f": "Not doing it sooner will be the sorry part."
     },
     {
@@ -4041,7 +4041,7 @@
      "f": "People blaming you will turn up."
     },
     {
-     "m": "You will be sorry about the day you chose.",
+     "m": "The day you chose is the one you will want back.",
      "f": "The day you chose will be the sorry part."
     },
     {
@@ -4154,6 +4154,204 @@
    "step": {
     "m": "Say a hard fact to someone who needs it today.",
     "f": "A hard fact gets said to someone who needs it today."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "The One Who Holds the Word Back",
+   "f": "The One Who Holds the Word Back"
+  },
+  "bridge": {
+   "m": "Someone at the table told a joke about your cousin. Everyone laughed. And you knew a second story that would get a bigger laugh. You stayed quiet. The evening went on. And your cousin looked at you.",
+   "f": "A joke about your cousin got told at the table. The laugh went round everyone. And a second story was known to you. It stayed unsaid. The evening carried on. And your cousin's eyes came to you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a room with a joke on his tongue that he does not say.",
+    "f": "A woman in a room with a joke on her tongue that she does not say."
+   },
+   "traits": [
+    {
+     "m": "You know when to hold it.",
+     "f": "The holding back is known to you, and when."
+    },
+    {
+     "m": "You hold the word that would get the laugh.",
+     "f": "The word that would get the laugh gets held."
+    },
+    {
+     "m": "You know laughing from cutting.",
+     "f": "Laughing is told apart from cutting."
+    },
+    {
+     "m": "You think of the absent one before speaking.",
+     "f": "The absent one gets thought of before the speaking."
+    },
+    {
+     "m": "You can be called heavy company.",
+     "f": "Being called heavy company can be taken."
+    },
+    {
+     "m": "You would rather shield someone than get the laugh.",
+     "f": "Shielding someone is what you would rather than the laugh."
+    },
+    {
+     "m": "You know what the unsaid word is worth.",
+     "f": "What the unsaid word is worth gets known."
+    },
+    {
+     "m": "You can sit inside the quiet.",
+     "f": "The quiet can be sat inside."
+    },
+    {
+     "m": "You can be thought to have nothing to say.",
+     "f": "Being thought to have nothing to say can be taken."
+    },
+    {
+     "m": "You are learning to catch yourself sooner.",
+     "f": "Catching yourself sooner is being learned."
+    },
+    {
+     "m": "You remember holding it takes nerve.",
+     "f": "That holding it takes nerve gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you were heavy company.",
+     "f": "Heavy company is how it will feel."
+    },
+    {
+     "m": "You will find someone asking why you are quiet.",
+     "f": "Someone asking why you are quiet will turn up."
+    },
+    {
+     "m": "You will carry a laugh that wanted out.",
+     "f": "A laugh that wanted out will get carried."
+    },
+    {
+     "m": "You will be upset at what you said last time.",
+     "f": "What you said last time will come back at you."
+    },
+    {
+     "m": "You will find the evening went on without you.",
+     "f": "The evening going on without you will happen."
+    },
+    {
+     "m": "A word that would have landed, held - the regret is that one.",
+     "f": "A word that would have landed, held, will be the sorry part."
+    },
+    {
+     "m": "You will be afraid of holding too much.",
+     "f": "Holding too much will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hold one word back, once.",
+     "f": "One word, held back once."
+    },
+    {
+     "m": "Think of the absent one before you speak.",
+     "f": "The absent one comes to mind before the speaking."
+    },
+    {
+     "m": "Let the room carry on without you.",
+     "f": "The room gets let carry on without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you held back a remark that would have got the team laughing, and the meeting went on normally.",
+     "f": "At work a remark that would have got the team laughing got held back, and the meeting went on normally."
+    },
+    "love": {
+     "m": "You held a word back in front of your partner's family, and afterwards they felt protected.",
+     "f": "A word got held back in front of your partner's family, and afterwards the feeling was of being protected."
+    },
+    "pressure": {
+     "m": "When the world presses the word comes up faster. Then you sit with whether it would have mattered.",
+     "f": "When the world presses the word comes up quicker. Then the sitting starts, on whether it would have mattered."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Held It",
+      "f": "When You Held It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Laughed",
+      "f": "Who Laughed"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Felt",
+      "f": "What You Felt"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Quiet",
+      "f": "The Quiet"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Kept Out",
+      "f": "What You Kept Out"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You held back a word that would have got the laugh, and your cousin looked at you.",
+    "f": "The word got held, the room laughed without it, and your cousin's eyes came to you."
+   },
+   "step": {
+    "m": "Hold back one word today before it gets out.",
+    "f": "One word gets held back today before it gets out."
    }
   }
  }

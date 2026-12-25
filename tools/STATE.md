@@ -708,3 +708,7 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d20 done x3: tells his friend's widow about the debt left behind, in the middle of mourning, and she thanks him for saying it. English needed the widow named rather than "she/her" because male lines cannot carry feminine pronouns - the same trap as the niece in d16.
 - English chals openers "You will find people" (10 decans) rewritten this pass too. This is now the third time: the chals opener is my default template. Check it at every merge from now on.
 - 21 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- en_m16 (2000 English, other builder's file) PUSHED from here at e5cddb4, only that path in the commit, after pull --rebase (the rebase brought in 8 emo-app commits; no year file touched). Verified from the served file with a cache-buster after ~2.5 min: 36 decans, every decan byte-identical to the file I pushed, 4-word runs traits 7, chals 8, boosts 5, work 3, love 3, pressure 2.
+- Answer to Main's question about the builder's report: origin/main's en_m16.json before my push was already 36 decans (same text the live site served), so there was no 10-decan version on main and nothing is deploying from outside main. The builder's own origin/main ref was stale.
+- d21 done x3: holds back the joke that would have got the room laughing, because his cousin is the target. The voice used by NOT speaking.
+- 22 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
