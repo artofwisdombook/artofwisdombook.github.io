@@ -4156,5 +4156,203 @@
     "f": "The paying comes before the asking, and time gets asked for when needed."
    }
   }
+ },
+ "21": {
+  "name": {
+   "m": "The One Who Refused to Come Back",
+   "f": "The One Who Refused to Come Back"
+  },
+  "bridge": {
+   "m": "They offered you a job back home. It was a good job. You said no. The road became one road.",
+   "f": "A job came up back home and was offered to you. The offer was a good one. The no came from you. What was left was a road with no return in it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing a phone with his hand.",
+    "f": "A woman closing a phone in her hand."
+   },
+   "traits": [
+    {
+     "m": "You can refuse an open door.",
+     "f": "An open door can be refused."
+    },
+    {
+     "m": "You accept the road becoming one road.",
+     "f": "The road becoming one road gets accepted."
+    },
+    {
+     "m": "You carry the sense of having shut a door.",
+     "f": "The sense of a door shut gets carried."
+    },
+    {
+     "m": "You tell a chance from a return.",
+     "f": "A chance and a return are not the same."
+    },
+    {
+     "m": "You can say no without a fight.",
+     "f": "A no can be said with no fight in it."
+    },
+    {
+     "m": "You sit through their questions after it.",
+     "f": "The questions after it get sat through."
+    },
+    {
+     "m": "You take being read as too proud.",
+     "f": "Being read as too proud is yours to take."
+    },
+    {
+     "m": "You accept the offer will not come twice.",
+     "f": "The offer not coming twice gets accepted."
+    },
+    {
+     "m": "You still ask after the ones who offered.",
+     "f": "The asking after them goes on."
+    },
+    {
+     "m": "You learn that a decision closes a road.",
+     "f": "A decision turns out to close a road."
+    },
+    {
+     "m": "You think refusing left you outside.",
+     "f": "You think the no left you outside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you shut a door.",
+     "f": "The feeling of a shut door will come."
+    },
+    {
+     "m": "You will see someone else take the offer.",
+     "f": "Someone else taking the offer will be seen."
+    },
+    {
+     "m": "You will hear that you got proud.",
+     "f": "Talk of you getting proud will reach you."
+    },
+    {
+     "m": "You will feel going back got hard.",
+     "f": "The way back will feel harder."
+    },
+    {
+     "m": "You will fear regret years on.",
+     "f": "Regret years on will be feared."
+    },
+    {
+     "m": "You will mind seeing who took it.",
+     "f": "Seeing who took it will land badly."
+    },
+    {
+     "m": "You will ask if you should have agreed.",
+     "f": "The question of agreeing will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Refuse while you understand it.",
+     "f": "The refusing happens with the meaning understood."
+    },
+    {
+     "m": "Do not explain it away.",
+     "f": "No explaining it away."
+    },
+    {
+     "m": "Accept that the road is one road.",
+     "f": "The road being one road gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work they offered you your old place back, and you turned it down.",
+     "f": "At work the old place was offered back, and the no came from you."
+    },
+    "love": {
+     "m": "The person beside you asked whether you could both go back, and you said no.",
+     "f": "Going back was asked about beside you, and the answer was no."
+    },
+    "pressure": {
+     "m": "Under pressure the door gets shut before you look. Then you sit wondering about it.",
+     "f": "Under pressure the door shuts before it gets looked at. Then comes the wondering."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Offer",
+      "f": "The Offer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Said No",
+      "f": "The Day You Said No"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When It Came",
+      "f": "When It Came"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You refused the way back, the road became one, and nobody minded.",
+    "f": "The way back got refused, the road became one, and nobody minded it."
+   },
+   "step": {
+    "m": "Refuse while you understand it, and do not explain it away.",
+    "f": "The refusing happens with the meaning understood, and no explaining away."
+   }
+  }
  }
 }
