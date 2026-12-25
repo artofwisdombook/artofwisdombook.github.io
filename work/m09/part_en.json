@@ -5938,5 +5938,203 @@
     "f": "Your friend gets asked one plain question about his health today."
    }
   }
+ },
+ "30": {
+  "name": {
+   "m": "The One Who Refuses the Big Man",
+   "f": "The One Who Refuses the Big Man"
+  },
+  "bridge": {
+   "m": "The elder of the family asked you to stay quiet about something his son did. You told him no. He looked at you. He told you that you know what you are doing. You said you do.",
+   "f": "The elder of the family asked you to keep quiet about something his son did. A no came from you. He looked up at you. You know what you are doing, he said. And you said you do."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in front of the family elder, saying no.",
+    "f": "A woman sitting in front of the family elder, saying no."
+   },
+   "traits": [
+    {
+     "m": "You can say no to a big man.",
+     "f": "A no to a big man can be said."
+    },
+    {
+     "m": "You say no without insults.",
+     "f": "The no comes without insults."
+    },
+    {
+     "m": "You know respect from obedience.",
+     "f": "Respect is told apart from obedience."
+    },
+    {
+     "m": "You can take what the refusal costs.",
+     "f": "What the refusal costs can be taken."
+    },
+    {
+     "m": "You would rather what you know than what is comfortable.",
+     "f": "What you know is worth more to you than comfort."
+    },
+    {
+     "m": "You give the reason once.",
+     "f": "The reason gets given once."
+    },
+    {
+     "m": "You can let someone be upset with you.",
+     "f": "Someone being upset with you can be let happen."
+    },
+    {
+     "m": "You can sit through what follows.",
+     "f": "What follows can be sat through."
+    },
+    {
+     "m": "You can let the door close.",
+     "f": "The door closing can be let happen."
+    },
+    {
+     "m": "You can go back to respecting the man you refused.",
+     "f": "Respect for the man you refused can come back."
+    },
+    {
+     "m": "You remember a refusal is not a war.",
+     "f": "That a refusal is not a war gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you lost a big man.",
+     "f": "Losing a big man is how it will feel."
+    },
+    {
+     "m": "The whole family will know.",
+     "f": "The whole family knowing is coming."
+    },
+    {
+     "m": "You will carry what the refusal cost.",
+     "f": "What the refusal cost will get carried."
+    },
+    {
+     "m": "Someone stepping away from you will sting.",
+     "f": "The stepping away will sting."
+    },
+    {
+     "m": "You will be called ungrateful.",
+     "f": "Ungrateful is what you will be called."
+    },
+    {
+     "m": "The refusing will be the regret.",
+     "f": "Refusing will be what you regret."
+    },
+    {
+     "m": "A second refusal will come hard.",
+     "f": "Refusing again will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say no once, clearly.",
+     "f": "A clear no gets said once."
+    },
+    {
+     "m": "Give the reason once.",
+     "f": "The reason, once, and no more."
+    },
+    {
+     "m": "Leave the door open if it can be.",
+     "f": "The door gets left open if it can be."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you refused a request from a senior manager, and the work got quieter.",
+     "f": "At work a request from a senior manager got refused, and the work got quieter."
+    },
+    "love": {
+     "m": "You refused a request from the family elder, and your partner felt defended. Once they were upset you stepped in.",
+     "f": "A request from the family elder got refused, and your partner felt defended. Once the stepping in upset them."
+    },
+    "pressure": {
+     "m": "When everything presses the refusal comes late. Then you sit counting what it cost.",
+     "f": "When everything presses the refusal gets made late. Then the counting of what it cost starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Refused",
+      "f": "When You Refused"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Refusal",
+      "f": "The Refusal"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said no to the elder, and he knew you knew.",
+    "f": "The no went to the elder, and he knew that you knew."
+   },
+   "step": {
+    "m": "Say no to one request today, clearly.",
+    "f": "A clear no goes to one request today."
+   }
+  }
  }
 }

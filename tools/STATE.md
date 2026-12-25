@@ -735,3 +735,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d29 done x3: tells his friend the truth about his health - the friend calls it exhaustion and then admits he is afraid to see a doctor.
 - 30 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
 - English "You would rather the ..." had spread to nine traits. Rewritten as three shapes ("X matters more to you than Y", "X is what you want", plain statement). That is the fourth template slot found (chals[0], chals[6], traits[8/9], traits[4-7]).
+- d30 done x3: refuses the family elder who asks him to stay quiet about something his son did - the no said to someone with power over him.
+- 31 decans, 0 problems in all three languages; 4-word runs all at or under cap 8 (arz max 7, ar max 7, en max 8); qa_join clean.
+- Egyptian pressure closers ("وبعدها بتقعد تفكر في") had also spread to 14 decans - the same template habit in arz, not only English. Rotated to varied closers.
