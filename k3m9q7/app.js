@@ -14,6 +14,8 @@ const chipMic = document.getElementById('chip-mic');
 let W = 0, H = 0, DPR = 1;
 const eyeScreen = { l: null, r: null };
 let standX = 0, standTargetX = 0;
+let walkAmp = 0, walkPhase = 0, lastRenderAt = 0;
+let yaw = 0, yawTarget = 0;
 let faceOrigin = { cx: 0, cy: 0, scale: 1, rot: 0 };
 function resize() {
   DPR = Math.min(window.devicePixelRatio || 1, 2.5);
@@ -506,12 +508,15 @@ function drawCreature(now, ew, blink, col) {
   const kneeY = legTop + (legBot - legTop) * 0.46;
   if (sit < 0.5) {
     for (const side of [-1, 1]) {
-      const endY = legBot + (side < 0 ? lift : -lift);
+      const ph = walkPhase + (side < 0 ? 0 : Math.PI);
+      const stepX = Math.sin(ph) * ew * 0.46 * walkAmp;
+      const stepUp = Math.max(0, Math.sin(ph)) * ew * 0.22 * walkAmp;
+      const endY = legBot + (side < 0 ? lift : -lift) - stepUp;
       const lg = ctx.createLinearGradient(side * legX - legW * 0.6, 0, side * legX + legW * 0.6, 0);
       lg.addColorStop(0, '#3d3d4a');
       lg.addColorStop(0.45, '#292932');
       lg.addColorStop(1, '#15151b');
-      limb(side * legX, legTop, side * legX * 1.02, endY, legW, lg);
+      limb(side * legX, legTop, side * legX * 1.02 + stepX, endY, legW, lg);
       ctx.save();
       ctx.fillStyle = '#43434f';
       roundedPath(side * legX * 1.01 - legW * 0.62, kneeY - ew * 0.17, legW * 1.24, ew * 0.34, [ew * 0.12, ew * 0.12, ew * 0.12, ew * 0.12]);
@@ -539,11 +544,14 @@ function drawCreature(now, ew, blink, col) {
 
   // feet: wide splayed platform plates
   for (const side of [-1, 1]) {
-    const fx = side * (hs * 0.50 + sit * hs * 0.22);
-    const fy = botY + ew * 1.66 - sit * ew * 1.24 + (side < 0 ? lift : -lift) * (1 - sit);
+    const ph = walkPhase + (side < 0 ? 0 : Math.PI);
+    const stepX = Math.sin(ph) * ew * 0.46 * walkAmp;
+    const stepUp = Math.max(0, Math.sin(ph)) * ew * 0.22 * walkAmp;
+    const fx = side * (hs * 0.50 + sit * hs * 0.22) + stepX;
+    const fy = botY + ew * 1.66 - sit * ew * 1.24 - stepUp + (side < 0 ? lift : -lift) * (1 - sit) * (1 - walkAmp);
     ctx.save();
     ctx.translate(fx, fy);
-    ctx.rotate(side * 0.10 - sit * 0.42);
+    ctx.rotate(side * 0.10 - sit * 0.42 + Math.sin(ph) * 0.10 * walkAmp);
     ctx.fillStyle = '#15151c';
     roundedPath(-ew * 0.70, ew * 0.10, ew * 1.40, ew * 0.62, [ew * 0.10, ew * 0.10, ew * 0.16, ew * 0.16]);
     ctx.fill();
@@ -589,7 +597,10 @@ function drawCreature(now, ew, blink, col) {
   ctx.fill();
   ctx.restore();
 
+  const back = Math.abs(yaw) > Math.PI / 2 - 0.06;
+
   // the silver bezel
+  if (!back) {
   ctx.save();
   const bgr = ctx.createLinearGradient(0, topY, 0, botY);
   bgr.addColorStop(0, '#a9a9b6');
@@ -614,6 +625,24 @@ function drawCreature(now, ew, blink, col) {
   ctx.arc(0, -scr - bez * 0.30, ew * 0.09, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
+  } else {
+    // the back plate: plain charcoal, a seam down the middle, no screen
+    ctx.save();
+    const pg = ctx.createLinearGradient(0, topY, 0, botY);
+    pg.addColorStop(0, '#2f2f39');
+    pg.addColorStop(0.5, '#22222a');
+    pg.addColorStop(1, '#121218');
+    ctx.fillStyle = pg;
+    roundedPath(-hs * 0.90, topY + hs * 0.06, hs * 1.80, hs * 1.88, [rad * 0.86, rad * 0.86, rad * 0.86, rad * 0.86]);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(0,0,0,0.35)';
+    roundedPath(-hs * 0.012, topY + hs * 0.20, hs * 0.024, hs * 1.55, [2, 2, 2, 2]);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(120,120,150,0.16)';
+    roundedPath(-hs * 0.34, topY + hs * 1.42, hs * 0.68, hs * 0.12, [hs * 0.06, hs * 0.06, hs * 0.06, hs * 0.06]);
+    ctx.fill();
+    ctx.restore();
+  }
 
   // headphone cups (drawn before the shell so the shell overlaps them)
   for (const side of [-1, 1]) {
@@ -712,8 +741,25 @@ function render(now) {
   const u0 = Math.min(W * 0.86, H * 0.46);
   const ew0 = u0 * 0.205;
   const feetH = ew0 * 4.02;
-  const cx = W / 2 + P.ox + sway + standX;
-  const cy = ledgeY - feetH + P.oy + breath;
+  const dtR = lastRenderAt ? Math.min(60, now - lastRenderAt) : 16;
+  lastRenderAt = now;
+  const dxStand = standTargetX - standX;
+  const wantWalk = Math.abs(dxStand) > 2.5 && !P.sit;
+  walkAmp += ((wantWalk ? 1 : 0) - walkAmp) * 0.08;
+  if (wantWalk) {
+    const step = Math.min(Math.abs(dxStand), 54 * dtR / 1000);
+    standX += Math.sign(dxStand) * step;
+    walkPhase += (dtR / 1000) * 9.2;
+  } else {
+    standX += dxStand * Math.min(1, dtR / 240);
+  }
+  yaw += (yawTarget - yaw) * Math.min(1, dtR / 110);
+  const yawScale = Math.max(0.07, Math.abs(Math.cos(yaw)));
+
+  const walkBob = Math.abs(Math.sin(walkPhase)) * ew0 * 0.10 * walkAmp;
+  const walkShift = Math.sin(walkPhase) * ew0 * 0.16 * walkAmp;
+  const cx = W / 2 + P.ox + sway + standX + walkShift;
+  const cy = ledgeY - feetH + P.oy + breath - walkBob;
   const glowR = Math.max(W, H) * 0.62;
   const rg = ctx.createRadialGradient(cx, cy, 0, cx, cy, glowR);
   rg.addColorStop(0, 'rgba(26,96,124,0.30)');
@@ -747,22 +793,27 @@ function render(now) {
     ctx.translate(-fallDir * ew * 0.92, -ew * 3.95);
   }
   ctx.rotate(P.tilt + P.lean * 0.12 + devTilt);
-  ctx.scale(P.scale, P.scale);
+  ctx.scale(P.scale * yawScale, P.scale);
   const geom = drawCreature(now, ew, blink, col);
   const off = gap / 2 + wEye / 2;
   const ehL = eh * (1 - P.winkL);
   const ehR = eh * (1 - P.winkR);
+  const faceOn = Math.abs(yaw) < Math.PI / 2 - 0.06;
+  if (faceOn) {
   drawEye(-off, -ew * 0.10, wEye, Math.max(2, ehL), P.eyeStyle, P.gx + devGx, P.gy, P.glow, col, P.lid);
   drawEye(off, -ew * 0.10, wEye, Math.max(2, ehR), P.eyeStyle, P.gx + devGx, P.gy, P.glow, col, P.lid);
+  }
   eyeScreen.l = { x: -off, y: -ew * 0.10, r: wEye * 0.6 };
   eyeScreen.r = { x: off, y: -ew * 0.10, r: wEye * 0.6 };
   faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 + devTilt };
 
   // the mouth lives under the eyes and moves with them
-  ctx.save();
-  ctx.translate(0, ew * 0.62);
-  drawMouth(ew * 0.21 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
-  ctx.restore();
+  if (faceOn) {
+    ctx.save();
+    ctx.translate(0, ew * 0.62);
+    drawMouth(ew * 0.21 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
+    ctx.restore();
+  }
 
   // candles for the birthday
   if (fx.candles) {
@@ -949,6 +1000,25 @@ beh('shiver', { w: 0.7, cd: 22000, moods: { sleepy: 1.4, annoyed: 1.2, bored: 0.
 
 beh('proud', { w: 0.9, cd: 24000, moods: { content: 2, excited: 1.4 },
   run: () => { act([{ p: S(EX.grin, { scale: 1.05, oy: -5, glow: 1.25 }), d: 900 }, { p: EX.smile, d: 500 }]); sfx('trill'); } });
+
+beh('turn_about', { w: 1.1, cd: 21000, moods: { content: 1.4, playful: 1.8, bored: 1.2, excited: 1.3 },
+  run: () => {
+    yawTarget = Math.PI;
+    walkPhase += 0.9;
+    sfx('hmm');
+    act([{ p: S(EX.smile, { tilt: 0.05, oy: -2 }), d: 400 }, { p: S(EX.smile, { tilt: -0.03 }), d: 900 }], 600);
+    setTimeout(() => { yawTarget = 0; }, 1700);
+    setTimeout(() => { sfx('trill'); }, 2200);
+  } });
+
+beh('walk_over', { w: 1.3, cd: 13000, moods: { content: 1.6, playful: 2, bored: 1.2, excited: 1.4 },
+  run: () => {
+    const span = W * 0.30;
+    let t = standTargetX + (Math.random() < 0.5 ? -span : span);
+    if (Math.abs(t) > W * 0.40) t = -t;
+    standTargetX = t;
+    act([{ p: S(EX.smile, { tilt: 0.03, oy: -1 }), d: 600 }, { p: EX.smile, d: 600 }], 400);
+  } });
 
 beh('edge_slip', { w: 1.1, cd: 15000, moods: { playful: 2.4, excited: 2, content: 1.2, bored: 1 },
   run: () => {
@@ -1531,7 +1601,6 @@ function frame(now) {
   lastFrame = now;
   if (dt > 120) return;
   if (!frozen) { tick(now); if (started) mind(now); }
-  standX += (standTargetX - standX) * 0.02;
   render(now);
 }
 
@@ -1554,5 +1623,8 @@ window.__emo = {
   motion: (x, y, z) => onMotion({ accelerationIncludingGravity: { x, y, z } }),
   fall: () => ({ fall, fallTarget, fallen }),
   shakeIt: () => gotShaken(),
+  walk: (x) => { standTargetX = x; },
+  turn: (a) => { yawTarget = a; },
+  yaw: () => ({ yaw, walkAmp, walkPhase, standX }),
   pose: (o) => { Object.assign(T, baseFor(mood), o || {}); Object.assign(P, T); }
 };
