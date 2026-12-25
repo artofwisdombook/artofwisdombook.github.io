@@ -4948,5 +4948,203 @@
     "f": "One word that stops a fight gets said today."
    }
   }
+ },
+ "25": {
+  "name": {
+   "m": "The One Who Tells the Young Man",
+   "f": "The One Who Tells the Young Man"
+  },
+  "bridge": {
+   "m": "Your friend's son came to ask you about a job. You told him that job would take all his time. He went quiet. He said he needs the money. You told him to watch what comes next.",
+   "f": "Your friend's son came to ask about a job. The word from you was that it would take all his time. Quiet came. The money, he said, is what he needs. Then came your word about watching what follows."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his friend's son, talking about a new job.",
+    "f": "A woman sitting with her friend's son, talking about a new job."
+   },
+   "traits": [
+    {
+     "m": "You tell the young one the truth about the job.",
+     "f": "The young one gets the truth about the job."
+    },
+    {
+     "m": "You hear the whole question before the advice.",
+     "f": "The whole question gets heard before the advice."
+    },
+    {
+     "m": "You know advice from an order.",
+     "f": "Advice is told apart from an order."
+    },
+    {
+     "m": "You hear the man who needs the money.",
+     "f": "The man who needs the money gets heard."
+    },
+    {
+     "m": "You can let him choose wrong.",
+     "f": "Choosing wrong can be let happen."
+    },
+    {
+     "m": "You would rather say it once.",
+     "f": "Saying it once is what you would rather."
+    },
+    {
+     "m": "The door stays open for him.",
+     "f": "The door stays open, and it is his to walk through."
+    },
+    {
+     "m": "You are patient with a decision you do not like.",
+     "f": "Patience gets kept with a decision you do not like."
+    },
+    {
+     "m": "You can accept the advice not being taken.",
+     "f": "The advice not being taken can be accepted."
+    },
+    {
+     "m": "You are learning to say it softer.",
+     "f": "Saying it softer is being learned."
+    },
+    {
+     "m": "You remember advice said once stays.",
+     "f": "That advice said once stays gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you frightened him.",
+     "f": "Frightening him is how it will feel."
+    },
+    {
+     "m": "You will find someone asking what the point is.",
+     "f": "The point of it will get questioned."
+    },
+    {
+     "m": "You will carry his decision if it goes wrong.",
+     "f": "His decision will get carried if it goes wrong."
+    },
+    {
+     "m": "You will be hurt when he takes the job.",
+     "f": "Him taking the job will hurt."
+    },
+    {
+     "m": "You will find his father upset with you.",
+     "f": "His father upset with you will happen."
+    },
+    {
+     "m": "You will be sorry you said it.",
+     "f": "Saying it will be the sorry part."
+    },
+    {
+     "m": "You will be afraid to advise again.",
+     "f": "Advising again will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask him what he needs first.",
+     "f": "What he needs gets asked first."
+    },
+    {
+     "m": "Say it once.",
+     "f": "Said one time, and left."
+    },
+    {
+     "m": "Leave the door open.",
+     "f": "The door stays open."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a new hire asked you about a job and you told him the truth. Then you watched him leave.",
+     "f": "At work a new hire asked about a job, the truth got told, and then the leaving got watched."
+    },
+    "love": {
+     "m": "You advise your partner's son about a job, and it upsets them. Then you sit and explain.",
+     "f": "Your partner's son gets advised about a job, and it upsets them. Then the explaining starts."
+    },
+    "pressure": {
+     "m": "Under pressure the truth comes out fast. Then you sit and hear his side.",
+     "f": "Under pressure the truth comes out quick. Then the hearing of his side starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Advised Him",
+      "f": "When You Advised Him"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Happened Next",
+      "f": "What Happened Next"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Advice",
+      "f": "The Advice"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your friend's son the truth, and he took the job anyway.",
+    "f": "The truth reached your friend's son, and the job got taken anyway."
+   },
+   "step": {
+    "m": "Ask before you advise today.",
+    "f": "The asking comes before the advising today."
+   }
+  }
  }
 }

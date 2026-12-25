@@ -722,3 +722,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d24 done x3: in the street he steps between two brothers shouting and says the one word that stops them; one walks off without a word.
 - 25 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
 - Note: d24 and d15 both had "a shout will come at you" style chals and "You said one word" bridges - cross-decan repeats now come from the same SUBJECT cluster (calming a room appears in d2, d15, d24). When two decans share a room type, deliberately change the sentence shape, not only the words.
+- d25 done x3: tells his friend's son the truth about a job that will take all his time; the young man needs the money and takes it anyway. Advice to the young - deliberately different from d16 (which is a truth someone does not want to hear about a marriage).
+- Cross-decan lesson: d25 collided with d16 on six lines because both are "advice to someone younger". When two decans share a relationship, the shared lines are the traits and the boosts, not the bridge. Change the trait framing entirely for the second one.
+- 26 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
