@@ -5344,5 +5344,203 @@
     "f": "The house gets opened as it is, and no explaining follows."
    }
   }
+ },
+ "27": {
+  "name": {
+   "m": "The One Who Could Have Gone Back",
+   "f": "The One Who Could Have Gone Back"
+  },
+  "bridge": {
+   "m": "The money for a ticket was finally in your hand. You opened the app. You closed it. You did not buy.",
+   "f": "Enough for a ticket was in your hand at last. The app got opened. It got closed again. The buying never happened."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone closed on a table with money beside it.",
+    "f": "A closed phone, money on the table."
+   },
+   "traits": [
+    {
+     "m": "You can go back and choose not to.",
+     "f": "Going back is possible, and not going is chosen."
+    },
+    {
+     "m": "You accept that being able is not an order.",
+     "f": "Being able not being an order gets accepted."
+    },
+    {
+     "m": "A chance going is a thing you carry.",
+     "f": "The sense of a chance going gets carried."
+    },
+    {
+     "m": "You tell missing home from going home.",
+     "f": "Missing home and going home are not the same."
+    },
+    {
+     "m": "You can close an app with no drama.",
+     "f": "An app gets closed with no drama in it."
+    },
+    {
+     "m": "You sit through your own question later.",
+     "f": "Your own question later gets sat through."
+    },
+    {
+     "m": "You take being called a stranger now.",
+     "f": "Being called a stranger is yours to take."
+    },
+    {
+     "m": "You accept that missing is not enough.",
+     "f": "Missing not being enough gets accepted."
+    },
+    {
+     "m": "You keep asking after the ones you left.",
+     "f": "The asking after them keeps going on."
+    },
+    {
+     "m": "You learn that going back is a decision, not a power.",
+     "f": "Going back turns out to be a decision, not a power."
+    },
+    {
+     "m": "You think being able kept you a traveller.",
+     "f": "You think being able still leaves you a traveller."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you wasted a chance.",
+     "f": "The feeling of a wasted chance will come."
+    },
+    {
+     "m": "You will find yourself opening it again.",
+     "f": "The app will be found opening again."
+    },
+    {
+     "m": "You will hear that you became a stranger.",
+     "f": "Talk of you becoming a stranger will reach you."
+    },
+    {
+     "m": "You will mind being asked why.",
+     "f": "Being asked why will land badly."
+    },
+    {
+     "m": "You will feel the ability was heavy.",
+     "f": "The ability will feel heavy afterwards."
+    },
+    {
+     "m": "You will remember the ticket number.",
+     "f": "The ticket number will get remembered."
+    },
+    {
+     "m": "You will ask if you should have gone.",
+     "f": "The question of going will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open it and close it understanding it.",
+     "f": "The opening and the closing happen with the meaning understood."
+    },
+    {
+     "m": "Do not announce the decision.",
+     "f": "No announcing of the decision."
+    },
+    {
+     "m": "Accept that being able is not an order.",
+     "f": "Being able is not an order, and that gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you could have gone back to your old place, and you stayed.",
+     "f": "At work the old place was available again, and staying is what happened."
+    },
+    "love": {
+     "m": "Going back was asked about beside you, and not yet was the answer.",
+     "f": "The question of going back came beside you, and not yet was the answer."
+    },
+    "pressure": {
+     "m": "Under pressure the decision comes fast. Then you sit thinking about the app.",
+     "f": "Under pressure the decision arrives fast. Then comes the thinking about the app."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Money",
+      "f": "The Money"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The App",
+      "f": "The App"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Opened It",
+      "f": "When You Opened It"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Decision",
+      "f": "The Decision"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You had the fare back, you closed the app, and nobody knew.",
+    "f": "The fare back was there, the app got closed, and nobody knew."
+   },
+   "step": {
+    "m": "Open it and close it understanding it, and do not announce it.",
+    "f": "The opening and closing happen with the meaning understood, and nothing gets announced."
+   }
+  }
  }
 }
