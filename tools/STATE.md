@@ -668,3 +668,11 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - qa_partial 36 decans 0 problems in all three languages after the rewrite; build.py exits ok.
 - FINDING for Main: the shipped years' ENGLISH sections are far over the cap (m10 14/16/4/7/15/26, m11 28/5/4/4/36/4, m13 36/3/4/8/36/36, m15 34/5/4/6/36/36, m16 7/13/5/3/24/36). Their Egyptian is fine (m10 matches Main's 1994 row). Not touched - needs his ruling.
 - CYCLES in common.py is (14,16); the live app loads app/content/<lang>_m<cycle>.json by cycle and reads complete.json, so out/ is not the served path. Adding a year means app/content files + complete.json + CYCLES + sw bump.
+- 1992 SHIPPED at v381. Commit 4198d24, pushed after two pull --rebases. app/content/{arz,ar,en}_m08.json in place, complete.json lists 8 under all three, sw.js V='aow-app-v381', CYCLES in common.py now (8,14,16) and content_path uses %02d so cycle 8 maps to _m08.
+- Verified from the served files with ?cb= cache-busters: arz_m08 36 decans, d0 essence "تمام، وده آخر كلامك."; ar d0 "تمام، وهذا آخر كلامك."; en d0 "Fine, and that is your last word on it."; d35 essence arz "بقى في واحد عارفك، والمدح بقى أهدى." complete.json lists 8; sw.js reads aow-app-v381.
+- Gate now prints skel3 and skel4 per language per cycle; only the 4-word measure fails a build, and only for cycles not in complete.json.
+- NEXT (Main's order): English-only rewrite pass on shipped years, worst first - m13 and m15 (36), then m10, m11, m16. One year at a time, report before each deploy. Do not touch the Egyptian or MSA of shipped years.
+- v382 shipped: en_m13 (1997) English de-templated. 4-word before->after: traits 36->7, chals 3->3, boosts 4->4, work 8->6, love 36->6, pressure 36->8. 3-word now: 24 10 7 17 14 8 (traits 24 is in the 20-25 band Main said to leave and report).
+- Gate: 3-word regression check added (baseline tools/skel_baseline.json, written only on a successful build; proven to fire by making a section worse by hand). CYCLES widened from (8,14,16) to all eight served cycles.
+- English queue remaining: m15 (worst), then m10, m11. m16 is another builder's - do not touch.
+- After that: 1993 (m09) is ours and does not exist yet.
