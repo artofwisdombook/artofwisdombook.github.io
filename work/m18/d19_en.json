@@ -1,0 +1,200 @@
+{
+ "19": {
+  "name": {
+   "m": "The One Who Hid Being Sick",
+   "f": "The One Who Hid Being Sick"
+  },
+  "bridge": {
+   "m": "You got sick far from home. You told nobody. Telling would have brought a demand to come back. You stayed quiet until it passed.",
+   "f": "Sickness found you far from home. Nothing was said to anyone. Saying it would have turned into a call to come back. The quiet held until it passed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting alone in a room with low light.",
+    "f": "A woman alone in a room with low light."
+   },
+   "traits": [
+    {
+     "m": "You hide being tired so nothing is asked of you.",
+     "f": "Being tired gets hidden so nothing gets asked."
+    },
+    {
+     "m": "You accept getting better alone.",
+     "f": "Getting better alone gets accepted."
+    },
+    {
+     "m": "You carry the sense that quiet protects.",
+     "f": "The sense that quiet protects gets carried."
+    },
+    {
+     "m": "You tell pity from demand.",
+     "f": "Pity and a demand are not the same."
+    },
+    {
+     "m": "You can lie on the phone in a steady voice.",
+     "f": "A steady voice can carry a lie down a phone."
+    },
+    {
+     "m": "You sit through a night that is not yours.",
+     "f": "A night that is not yours gets sat through."
+    },
+    {
+     "m": "You take someone noticing without being told.",
+     "f": "Being noticed without telling is yours to take."
+    },
+    {
+     "m": "You accept the news arriving late.",
+     "f": "The news arriving late gets accepted."
+    },
+    {
+     "m": "You still ask about them while sick.",
+     "f": "The asking about them goes on while sick."
+    },
+    {
+     "m": "You learn that protecting has a price.",
+     "f": "Protecting turns out to have a price."
+    },
+    {
+     "m": "You think the silence kept you outside.",
+     "f": "You think the silence left you outside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel more alone.",
+     "f": "The feeling of being more alone will come."
+    },
+    {
+     "m": "You will lie in a steady voice.",
+     "f": "A steady voice will be used to lie."
+    },
+    {
+     "m": "You will hear your family minded learning late.",
+     "f": "Your family minding the late news will reach you."
+    },
+    {
+     "m": "You will fear someone noticing.",
+     "f": "Someone noticing will be feared."
+    },
+    {
+     "m": "You will feel the quiet took something.",
+     "f": "The quiet will feel like it took something."
+    },
+    {
+     "m": "You will remember one particular night.",
+     "f": "One particular night will get remembered."
+    },
+    {
+     "m": "You will ask if you should have said.",
+     "f": "The question of saying it will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tell one person only.",
+     "f": "One person gets told, and no more."
+    },
+    {
+     "m": "Do not lie to whoever asks.",
+     "f": "No lying to whoever asks."
+    },
+    {
+     "m": "Take the help.",
+     "f": "The help gets taken."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you felt ill and kept going, and someone asked, and you said it was nothing.",
+     "f": "At work the illness came and the work went on, and the asking got nothing."
+    },
+    "love": {
+     "m": "The person beside you noticed you were not as usual, and you said you were fine.",
+     "f": "Not being as usual was noticed beside you, and fine is what you said."
+    },
+    "pressure": {
+     "m": "Under pressure you go it alone. Then you sit knowing help was available.",
+     "f": "Under pressure the alone wins. Then comes the knowing that help was there."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Day",
+      "f": "The First Day"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "And the Phone",
+      "f": "And the Phone"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After It Passed",
+      "f": "After It Passed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Illness",
+      "f": "The Illness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midweek",
+      "f": "Midweek"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hid being sick, the quiet kept them off, and the quiet took something.",
+    "f": "The sickness got hidden, the quiet kept them away, and the quiet took something."
+   },
+   "step": {
+    "m": "Tell one person only, and take the help.",
+    "f": "One person gets told, and the help gets taken."
+   }
+  }
+ }
+}
