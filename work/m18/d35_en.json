@@ -1,0 +1,200 @@
+{
+ "35": {
+  "name": {
+   "m": "The One the Room Did Not Ask",
+   "f": "The One the Room Did Not Ask"
+  },
+  "bridge": {
+   "m": "You sat with them after years. Nobody asked why you left. The talk was ordinary. The room was like any other room.",
+   "f": "Years later, a sitting with them happened. The question of why you left never came. The talk stayed ordinary. Nothing in the room stood out."
+  },
+  "detail": {
+   "image": {
+    "m": "A full room of people and one man sitting among them.",
+    "f": "A room full of people, a woman sitting among them."
+   },
+   "traits": [
+    {
+     "m": "You can sit in a place that became ordinary.",
+     "f": "Sitting in a place that became ordinary is possible."
+    },
+    {
+     "m": "You accept the question never coming.",
+     "f": "The question never coming gets accepted."
+    },
+    {
+     "m": "You carry the sense that this is an ending.",
+     "f": "The sense of an ending gets carried."
+    },
+    {
+     "m": "You tell making peace from saying nothing.",
+     "f": "Making peace and saying nothing are not the same."
+    },
+    {
+     "m": "You can tell it with no defence in it.",
+     "f": "The telling happens with no defence in it."
+    },
+    {
+     "m": "You sit with ordinary.",
+     "f": "Ordinary gets sat with."
+    },
+    {
+     "m": "You take nobody asking at all.",
+     "f": "Nobody asking at all is yours to take."
+    },
+    {
+     "m": "You accept the story is finished.",
+     "f": "The story being finished gets accepted."
+    },
+    {
+     "m": "You keep asking about the people.",
+     "f": "The asking about the people goes on."
+    },
+    {
+     "m": "You learn that leaving turns into a memory.",
+     "f": "Leaving turns out to become a memory."
+    },
+    {
+     "m": "You think leaving needed no explanation.",
+     "f": "You think the leaving needed no explanation."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be surprised nobody asked.",
+     "f": "Nobody asking will come as a surprise."
+    },
+    {
+     "m": "You will feel what you did got small.",
+     "f": "What you did will feel small afterwards."
+    },
+    {
+     "m": "The telling of it will feel too much.",
+     "f": "The telling will feel too much."
+    },
+    {
+     "m": "You will mind the ordinary.",
+     "f": "The ordinary will land oddly."
+    },
+    {
+     "m": "You will feel something went unsaid.",
+     "f": "Something unsaid will make itself felt."
+    },
+    {
+     "m": "You will remember the day you went.",
+     "f": "The day you went will get remembered."
+    },
+    {
+     "m": "You will ask if they should have minded.",
+     "f": "Whether they should have minded will be wondered at."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit there ordinary.",
+     "f": "The sitting happens as ordinary."
+    },
+    {
+     "m": "Tell it with no defence.",
+     "f": "The telling happens with no defence."
+    },
+    {
+     "m": "Ask about the people.",
+     "f": "Ask after them while you are there."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back to an old room, nobody asked why you left, and you sat.",
+     "f": "At work an old room took you back, the why was never asked, and the sitting happened."
+    },
+    "love": {
+     "m": "A sitting with the family beside you happened, and nobody raised it.",
+     "f": "The family beside you sat with you, nobody raised it, and the evening was good."
+    },
+    "pressure": {
+     "m": "Under pressure the urge to explain comes. Then you find nobody needs it.",
+     "f": "Under pressure the urge to explain arrives. Then comes the finding that nobody needs it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Room",
+      "f": "The Room"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Talk",
+      "f": "Through the Talk"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "On Your Way Out",
+      "f": "On Your Way Out"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Sat Down",
+      "f": "When You Sat Down"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Years On",
+      "f": "Years On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sat in the room, nobody asked, and the room was ordinary.",
+    "f": "The sitting happened, no question came, and the room was ordinary."
+   },
+   "step": {
+    "m": "Sit there ordinary, and tell what happened with no defence.",
+    "f": "The sitting happens as ordinary, and what happened gets told with no defence."
+   }
+  }
+ }
+}
