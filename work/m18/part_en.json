@@ -2770,5 +2770,203 @@
     "f": "The deciding happens with the price known, and the blessing goes out early."
    }
   }
+ },
+ "14": {
+  "name": {
+   "m": "The One Who Dreamed in Another Language",
+   "f": "The One Who Dreamed in Another Language"
+  },
+  "bridge": {
+   "m": "The first month you translated every word. By the third month you dreamed in the language of the place. When you called home, the words came heavy.",
+   "f": "Every word got translated in the first month. The third month brought the new language into sleep. Calling home was where the words stopped coming easily."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a street with a phone at his ear.",
+    "f": "A woman standing in a street, phone at her ear."
+   },
+   "traits": [
+    {
+     "m": "You learn fast without noticing.",
+     "f": "The learning happens fast and goes unnoticed."
+    },
+    {
+     "m": "You let your tongue change.",
+     "f": "A tongue is allowed to change."
+    },
+    {
+     "m": "You carry being a stranger in your own house.",
+     "f": "Being a stranger in your own house gets carried."
+    },
+    {
+     "m": "You tell the sound from the meaning.",
+     "f": "The sound and the meaning are not the same."
+    },
+    {
+     "m": "You can explain a thing in a tongue not yours.",
+     "f": "A thing can be explained in a tongue that is not yours."
+    },
+    {
+     "m": "You sit through the quiet on a call.",
+     "f": "The quiet on a call gets sat through."
+    },
+    {
+     "m": "You take being told you changed.",
+     "f": "Being told you changed is yours to take."
+    },
+    {
+     "m": "You accept that a dream is not yours to command.",
+     "f": "A dream not being yours to command gets accepted."
+    },
+    {
+     "m": "You keep writing old words to remember.",
+     "f": "Old words keep getting written down."
+    },
+    {
+     "m": "You learn that a language carries people.",
+     "f": "A language turns out to carry people."
+    },
+    {
+     "m": "You think what you learned stayed with you.",
+     "f": "You think the learning stayed put in you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Becoming a stranger is how it will feel.",
+     "f": "The feeling of having become a stranger will come."
+    },
+    {
+     "m": "You will find your family's words heavy.",
+     "f": "Your family's words will be found heavy."
+    },
+    {
+     "m": "You will lose a word mid-sentence.",
+     "f": "A word will go missing mid-sentence."
+    },
+    {
+     "m": "You will feel the dream is not yours.",
+     "f": "The dream will feel like someone else's."
+    },
+    {
+     "m": "You will hear that you changed.",
+     "f": "Talk of your changing will reach you."
+    },
+    {
+     "m": "You will write an old word to get back.",
+     "f": "An old word will get written down to get back."
+    },
+    {
+     "m": "You will feel the road moved into your tongue.",
+     "f": "The road will feel like it moved into the tongue."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Learn without dropping the first.",
+     "f": "The learning goes on without dropping the first."
+    },
+    {
+     "m": "Write one old word a day.",
+     "f": "One old word a day gets written."
+    },
+    {
+     "m": "Listen to your family's voices.",
+     "f": "The family's voices get listened to."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you began speaking another language, and talking to your old team turned heavy.",
+     "f": "At work another language took over, and the old team became hard to talk to."
+    },
+    "love": {
+     "m": "The person beside you began speaking another language with you, and one day an old word was not understood.",
+     "f": "Another language arrived beside you, and one day an old word landed with no understanding."
+    },
+    "pressure": {
+     "m": "Under pressure the work language comes first. Then you sit hunting for the old word.",
+     "f": "Under pressure the work language wins. Then comes the hunting for the old word."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Month",
+      "f": "The First Month"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Third Month",
+      "f": "The Third Month"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When You Called Home",
+      "f": "When You Called Home"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Just Arrived",
+      "f": "Just Arrived"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You dreamed in another language, and the first one grew heavy.",
+    "f": "The dreaming moved to another language, and the first one turned heavy."
+   },
+   "step": {
+    "m": "Write one old word a day before it goes.",
+    "f": "One old word a day, before it goes."
+   }
+  }
  }
 }
