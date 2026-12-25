@@ -1447,7 +1447,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you let him down.",
+     "m": "Letting him down is how it will sit.",
      "f": "The feeling of having let him down will come."
     },
     {
@@ -1645,7 +1645,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you were forgotten fast.",
+     "m": "Being forgotten fast is what will hit first.",
      "f": "The feeling of being forgotten fast will come."
     },
     {
@@ -1778,6 +1778,204 @@
    "step": {
     "m": "Tell one person you left for a reason, before they ask.",
     "f": "Say to one person that the leaving had a reason, before the asking starts."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "The Car You Sold",
+   "f": "The Car You Sold"
+  },
+  "bridge": {
+   "m": "The car was your father's gift. You sold it to pay for the trip. The man who bought it is your neighbour. The street watched it change hands before anyone knew why. Your father heard from outside.",
+   "f": "The car had been a gift from your father. The selling happened to pay for the going. Your neighbour is who took it. The street saw the swap before the reason travelled. Word reached your father from outside the house."
+  },
+  "detail": {
+   "image": {
+    "m": "A car parked in front of a house, a man taking the keys.",
+    "f": "A car parked in front of a house, a hand passing keys."
+   },
+   "traits": [
+    {
+     "m": "You sell what carries your name so you can keep moving.",
+     "f": "What carries your name gets sold so the moving can go on."
+    },
+    {
+     "m": "You do the sum alone.",
+     "f": "The sum gets done alone."
+    },
+    {
+     "m": "You let people see before they understand.",
+     "f": "People see first and understand later."
+    },
+    {
+     "m": "You tell a gift from a rope.",
+     "f": "A gift and a rope are not the same thing."
+    },
+    {
+     "m": "You carry the sense of having sold something dear.",
+     "f": "The sense of having sold something dear gets carried."
+    },
+    {
+     "m": "You can explain after it is done.",
+     "f": "The explaining can happen after it is done."
+    },
+    {
+     "m": "You take the neighbours' look.",
+     "f": "The neighbours' look is one you take."
+    },
+    {
+     "m": "You sit with your father's question.",
+     "f": "Your father's question is one you sit with."
+    },
+    {
+     "m": "You keep walking after the sale.",
+     "f": "The walking goes on after the sale."
+    },
+    {
+     "m": "You learn that a thing is not its owner.",
+     "f": "A thing turns out not to be its owner."
+    },
+    {
+     "m": "You think what you sold stayed on the street.",
+     "f": "You think the sold thing is still out on the street."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Selling what was not yours is how it will land.",
+     "f": "The feeling of having sold what was not yours will come."
+    },
+    {
+     "m": "You will find the street knows before your family.",
+     "f": "The street will be found ahead of your family on the news."
+    },
+    {
+     "m": "You will be ashamed to ask your father's opinion.",
+     "f": "Asking your father's opinion will feel too much."
+    },
+    {
+     "m": "You will see the car on the street every day.",
+     "f": "The car will be seen on the street every day."
+    },
+    {
+     "m": "Taking from the house is how it will feel.",
+     "f": "It will feel like a taking from the house."
+    },
+    {
+     "m": "You will hear talk about your hurry.",
+     "f": "Talk about the hurry will reach you."
+    },
+    {
+     "m": "You will feel the money went fast.",
+     "f": "The money will feel like it went fast."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Do the sum before you sell.",
+     "f": "The sum comes before the selling."
+    },
+    {
+     "m": "Tell your father before the neighbours.",
+     "f": "Your father hears it before the neighbours do."
+    },
+    {
+     "m": "Do not defend the sale.",
+     "f": "No defence of the reason is owed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you sold something you liked to change fields, and someone noticed before you said it.",
+     "f": "At work something you liked got sold to change fields, and it was noticed before you said it."
+    },
+    "love": {
+     "m": "The person beside you thought the thing you sold was shared, and asked after the sale.",
+     "f": "The thing you sold was thought to be shared beside you, and the asking came after the sale."
+    },
+    "pressure": {
+     "m": "Under pressure the sale comes fast. Then the counting of what it cost.",
+     "f": "Under pressure the selling arrives fast. Then comes the counting of the cost."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Sale",
+      "f": "The Day of the Sale"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When They Knew",
+      "f": "When They Knew"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Going",
+      "f": "After the Going"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before",
+      "f": "Before"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sold the car, and the street knew before your father.",
+    "f": "The car got sold, and the street knew before your father."
+   },
+   "step": {
+    "m": "Tell your father before the neighbours know.",
+    "f": "Your father hears it before the neighbours know."
    }
   }
  }
