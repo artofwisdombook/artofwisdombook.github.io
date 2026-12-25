@@ -1,0 +1,200 @@
+{
+ "29": {
+  "name": {
+   "m": "The One Whose Brother Wants to Go",
+   "f": "The One Whose Brother Wants to Go"
+  },
+  "bridge": {
+   "m": "Your younger brother asked you for the money to travel. You gave it. You know what comes next.",
+   "f": "The money for the trip was asked of you by your younger brother. It got given. What comes next is already known to you."
+  },
+  "detail": {
+   "image": {
+    "m": "One hand passing an envelope to another.",
+    "f": "A hand giving an envelope, another taking it."
+   },
+   "traits": [
+    {
+     "m": "You give to whoever needs to leave.",
+     "f": "Whoever needs to leave gets given to."
+    },
+    {
+     "m": "You accept the road repeating itself.",
+     "f": "The road repeating itself gets accepted."
+    },
+    {
+     "m": "You carry having helped him into what hurt you.",
+     "f": "Having helped him into the hurt gets carried."
+    },
+    {
+     "m": "You tell helping from pushing.",
+     "f": "Helping and pushing are not the same."
+    },
+    {
+     "m": "You can say what you know without scaring him.",
+     "f": "What you know gets said with no scaring in it."
+    },
+    {
+     "m": "You sit through his gladness as he goes.",
+     "f": "His gladness as he goes gets sat through."
+    },
+    {
+     "m": "You take being thought pleased.",
+     "f": "Being thought pleased is yours to take."
+    },
+    {
+     "m": "You accept your advice will not be heard.",
+     "f": "Your advice not being heard gets accepted."
+    },
+    {
+     "m": "You keep asking after him every week.",
+     "f": "The asking after him goes on weekly."
+    },
+    {
+     "m": "You learn that you became the one who sees people off.",
+     "f": "You turn out to be the one who sees people off."
+    },
+    {
+     "m": "You think giving it kept you in place.",
+     "f": "You think the giving kept you where you are."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you sent your brother.",
+     "f": "The feeling of having sent your brother will come."
+    },
+    {
+     "m": "You will find yourself where the one who left stood.",
+     "f": "The place the one who left stood will be yours."
+    },
+    {
+     "m": "Talk of pushing him to it will reach you.",
+     "f": "Word of you pushing him will get back to you."
+    },
+    {
+     "m": "You will mind his gladness on the way out.",
+     "f": "His gladness on the way out will land badly."
+    },
+    {
+     "m": "You will feel the words will not help.",
+     "f": "The words will feel like no help."
+    },
+    {
+     "m": "You will remember his first month.",
+     "f": "His first month will get remembered."
+    },
+    {
+     "m": "You will ask if you should have stopped him.",
+     "f": "The question of stopping him will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give it understanding it.",
+     "f": "The giving happens with the meaning understood."
+    },
+    {
+     "m": "Say what you know once.",
+     "f": "What you know gets said once."
+    },
+    {
+     "m": "Do not try to stop him.",
+     "f": "No attempt at stopping him."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone on your team asked for help leaving, and you helped.",
+     "f": "At work help got asked for by a teammate leaving, and it was given."
+    },
+    "love": {
+     "m": "His brother got helped away beside you, and what it did to him was visible.",
+     "f": "A brother got helped away beside you, and the toll showed on his face."
+    },
+    "pressure": {
+     "m": "Under pressure the giving comes fast. Then you sit wondering if it was right.",
+     "f": "Under pressure the giving arrives fast. Then comes the wondering if it was right."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Asking",
+      "f": "The Asking"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day He Goes",
+      "f": "The Day He Goes"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "That Week",
+      "f": "That Week"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You gave your brother the fare, you knew what was coming, and nobody said it was wrong.",
+    "f": "The fare got given to your brother, what was coming was known, and no blame came."
+   },
+   "step": {
+    "m": "Give it understanding it, and say what you know once.",
+    "f": "The giving happens with the meaning understood, and what you know gets said once."
+   }
+  }
+ }
+}
