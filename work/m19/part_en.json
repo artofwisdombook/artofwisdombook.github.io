@@ -1,0 +1,398 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Knew How Much the Chair Would Take",
+   "f": "The One Who Knew How Much the Chair Would Take"
+  },
+  "bridge": {
+   "m": "The chair was working loose. Your hand went to the right place. You tightened until it held. Then you stopped. The chair sat there for years.",
+   "f": "The chair had worked itself loose. The right place is where your hand went. The tightening stopped at the line. Nothing was added after it. The chair lasted years."
+  },
+  "detail": {
+   "image": {
+    "m": "A man tightening a screw with a steady hand.",
+    "f": "A woman tightening a screw with a steady hand."
+   },
+   "traits": [
+    {
+     "m": "You know the load before you start.",
+     "f": "The load gets known before the start."
+    },
+    {
+     "m": "You stop at the line, not past it.",
+     "f": "The stopping happens at the line, not after it."
+    },
+    {
+     "m": "You read the material before you pull.",
+     "f": "The material gets read before anything gets pulled."
+    },
+    {
+     "m": "You tell what can be mended from what will break.",
+     "f": "What mends and what breaks are not the same thing."
+    },
+    {
+     "m": "You work with a light hand.",
+     "f": "The work goes on with a light hand."
+    },
+    {
+     "m": "You hear the voice that says stop.",
+     "f": "The voice saying stop gets heard."
+    },
+    {
+     "m": "You sit with slow work.",
+     "f": "Slow work gets sat with."
+    },
+    {
+     "m": "You accept a thing staying a little short.",
+     "f": "A thing staying a little short gets accepted."
+    },
+    {
+     "m": "You learn from everything that broke.",
+     "f": "Everything that broke leaves something behind."
+    },
+    {
+     "m": "You think extra force is what ruins it.",
+     "f": "Extra force is what ruins it, in your reading."
+    },
+    {
+     "m": "You can leave it once it is done.",
+     "f": "Once it is done, it gets left alone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you pulled too hard.",
+     "f": "The feeling of pulling too hard will come."
+    },
+    {
+     "m": "You will see someone pull far harder.",
+     "f": "Someone pulling far harder will be seen."
+    },
+    {
+     "m": "You will fear it working loose again.",
+     "f": "The fear of it loosening again will come."
+    },
+    {
+     "m": "You will mind it being called flimsy.",
+     "f": "It being called flimsy will land badly."
+    },
+    {
+     "m": "You will be ashamed to say you stopped.",
+     "f": "Saying you stopped will feel too much."
+    },
+    {
+     "m": "You will keep feeling the screw in your hand.",
+     "f": "The screw will keep being felt in the hand."
+    },
+    {
+     "m": "You will ask if a little more was needed.",
+     "f": "A little more may have been needed, you will wonder."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Read the material first.",
+     "f": "The material gets read first."
+    },
+    {
+     "m": "Stop at the line.",
+     "f": "The line is where it stops."
+    },
+    {
+     "m": "Leave it once it is done.",
+     "f": "Once done, it gets left."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone was wearing down under the extra load. You took some off in time, and the break never came.",
+     "f": "At work the extra load was wearing someone down. Some of it came off in time, and the breaking never happened."
+    },
+    "love": {
+     "m": "The person beside you was upset, and you knew when to go quiet, and the quiet turned out right.",
+     "f": "Someone beside you was upset, and the knowing of when to go quiet was there, and the quiet was right."
+    },
+    "pressure": {
+     "m": "Under pressure the force comes before the thinking. The line gets crossed and nothing tells you.",
+     "f": "Under pressure the force arrives ahead of the thinking. The line gets crossed with nobody noticing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Pull",
+      "f": "Before the Pull"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While It Tightened",
+      "f": "While It Tightened"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Years Later",
+      "f": "Years Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Start",
+      "f": "When You Start"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You tightened until it held, you stopped, and the chair sat there for years.",
+    "f": "The tightening stopped when it held, the stopping was the point, and the chair lasted years."
+   },
+   "step": {
+    "m": "Read the material first, stop at the line, and leave it once it is done.",
+    "f": "The material gets read first, the line is where it stops, and once done it gets left."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "The One Who Did Not Say the Word",
+   "f": "The One Who Did Not Say the Word"
+  },
+  "bridge": {
+   "m": "Your friend was close to a line. The word was on your tongue. You did not say it. A year later he came back to you.",
+   "f": "A friend of yours was standing at a line. The word sat on your tongue. The quiet is what got chosen. A year on, he is the one who came back."
+  },
+  "detail": {
+   "image": {
+    "m": "Two men sitting and the talk standing still.",
+    "f": "A woman sitting beside someone, the talk standing still."
+   },
+   "traits": [
+    {
+     "m": "You see the line before anyone reaches it.",
+     "f": "The line gets seen before anyone reaches it."
+    },
+    {
+     "m": "You know when to be quiet.",
+     "f": "The quiet comes at the right time, in your hands."
+    },
+    {
+     "m": "You tell who needs a word from who needs time.",
+     "f": "A word and time are not the same need."
+    },
+    {
+     "m": "You accept that quiet is not abandonment.",
+     "f": "Quiet not being abandonment gets accepted."
+    },
+    {
+     "m": "You carry the sense of having been hard.",
+     "f": "The sense of having been hard gets carried."
+    },
+    {
+     "m": "You sit through a hard scene without stepping in.",
+     "f": "A hard scene gets sat through with no stepping in."
+    },
+    {
+     "m": "You can read the mood in a room.",
+     "f": "The mood in a room gets read."
+    },
+    {
+     "m": "You accept someone leaving with no words.",
+     "f": "Someone leaving with no words gets accepted."
+    },
+    {
+     "m": "You keep asking after it later.",
+     "f": "The asking after it comes later."
+    },
+    {
+     "m": "You learn that a word breaks faster than silence.",
+     "f": "A word turns out to break faster than silence."
+    },
+    {
+     "m": "You think the quiet one stayed close.",
+     "f": "You think the quiet kept him close."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you were hard.",
+     "f": "The feeling of having been hard will come."
+    },
+    {
+     "m": "You will think of the word you did not say.",
+     "f": "The unsaid word will come back to mind."
+    },
+    {
+     "m": "You will hear that you were distant.",
+     "f": "Talk of you being distant will reach you."
+    },
+    {
+     "m": "You will mind learning he was hurt.",
+     "f": "Learning he was hurt will land badly."
+    },
+    {
+     "m": "You will fear you missed something.",
+     "f": "The fear of having missed something will come."
+    },
+    {
+     "m": "You will keep feeling words standing still.",
+     "f": "Words standing still will keep being felt."
+    },
+    {
+     "m": "You will ask if you should have spoken.",
+     "f": "The question of speaking will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Be quiet understanding it.",
+     "f": "The quiet comes with the meaning understood."
+    },
+    {
+     "m": "Ask after it later.",
+     "f": "The asking after it can wait."
+    },
+    {
+     "m": "Do not carry the quiet as guilt.",
+     "f": "The quiet is not carried as guilt."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a colleague was close to a line, and you went quiet, and a year later he thanked you.",
+     "f": "At work a colleague stood at a line, the quiet came from you, and a year later thanks came."
+    },
+    "love": {
+     "m": "The person beside you was close to a line, and you said nothing, and later he came back.",
+     "f": "Someone beside you stood at a line, nothing was said, and the coming back happened later."
+    },
+    "pressure": {
+     "m": "Under pressure the word gets out fast. The quiet comes after it.",
+     "f": "Under pressure the word arrives ahead of the thinking. The quiet comes later."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Moment for the Word",
+      "f": "The Moment for the Word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Were Quiet",
+      "f": "While You Were Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year Later",
+      "f": "A Year Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Saw It",
+      "f": "When You Saw It"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The word was on your tongue, you went quiet, and he came back a year later.",
+    "f": "The word sat on your tongue, the quiet was chosen, and he came back a year on."
+   },
+   "step": {
+    "m": "Be quiet understanding it, and ask after it later.",
+    "f": "The quiet comes with the meaning understood, and the asking comes later."
+   }
+  }
+ }
+}

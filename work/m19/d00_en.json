@@ -1,0 +1,200 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Knew How Much the Chair Would Take",
+   "f": "The One Who Knew How Much the Chair Would Take"
+  },
+  "bridge": {
+   "m": "The chair was working loose. Your hand went to the right place. You tightened until it held. Then you stopped. The chair sat there for years.",
+   "f": "The chair had worked itself loose. The right place is where your hand went. The tightening stopped at the line. Nothing was added after it. The chair lasted years."
+  },
+  "detail": {
+   "image": {
+    "m": "A man tightening a screw with a steady hand.",
+    "f": "A woman tightening a screw with a steady hand."
+   },
+   "traits": [
+    {
+     "m": "You know the load before you start.",
+     "f": "The load gets known before the start."
+    },
+    {
+     "m": "You stop at the line, not past it.",
+     "f": "The stopping happens at the line, not after it."
+    },
+    {
+     "m": "You read the material before you pull.",
+     "f": "The material gets read before anything gets pulled."
+    },
+    {
+     "m": "You tell what can be mended from what will break.",
+     "f": "What mends and what breaks are not the same thing."
+    },
+    {
+     "m": "You work with a light hand.",
+     "f": "The work goes on with a light hand."
+    },
+    {
+     "m": "You hear the voice that says stop.",
+     "f": "The voice saying stop gets heard."
+    },
+    {
+     "m": "You sit with slow work.",
+     "f": "Slow work gets sat with."
+    },
+    {
+     "m": "You accept a thing staying a little short.",
+     "f": "A thing staying a little short gets accepted."
+    },
+    {
+     "m": "You learn from everything that broke.",
+     "f": "Everything that broke leaves something behind."
+    },
+    {
+     "m": "You think extra force is what ruins it.",
+     "f": "Extra force is what ruins it, in your reading."
+    },
+    {
+     "m": "You can leave it once it is done.",
+     "f": "Once it is done, it gets left alone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you pulled too hard.",
+     "f": "The feeling of pulling too hard will come."
+    },
+    {
+     "m": "You will see someone pull far harder.",
+     "f": "Someone pulling far harder will be seen."
+    },
+    {
+     "m": "You will fear it working loose again.",
+     "f": "The fear of it loosening again will come."
+    },
+    {
+     "m": "You will mind it being called flimsy.",
+     "f": "It being called flimsy will land badly."
+    },
+    {
+     "m": "You will be ashamed to say you stopped.",
+     "f": "Saying you stopped will feel too much."
+    },
+    {
+     "m": "You will keep feeling the screw in your hand.",
+     "f": "The screw will keep being felt in the hand."
+    },
+    {
+     "m": "You will ask if a little more was needed.",
+     "f": "A little more may have been needed, you will wonder."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Read the material first.",
+     "f": "The material gets read first."
+    },
+    {
+     "m": "Stop at the line.",
+     "f": "The line is where it stops."
+    },
+    {
+     "m": "Leave it once it is done.",
+     "f": "Once done, it gets left."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone was wearing down under the extra load. You took some off in time, and the break never came.",
+     "f": "At work the extra load was wearing someone down. Some of it came off in time, and the breaking never happened."
+    },
+    "love": {
+     "m": "The person beside you was upset, and you knew when to go quiet, and the quiet turned out right.",
+     "f": "Someone beside you was upset, and the knowing of when to go quiet was there, and the quiet was right."
+    },
+    "pressure": {
+     "m": "Under pressure the force comes before the thinking. The line gets crossed and nothing tells you.",
+     "f": "Under pressure the force arrives ahead of the thinking. The line gets crossed with nobody noticing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Pull",
+      "f": "Before the Pull"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While It Tightened",
+      "f": "While It Tightened"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Years Later",
+      "f": "Years Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Start",
+      "f": "When You Start"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You tightened until it held, you stopped, and the chair sat there for years.",
+    "f": "The tightening stopped when it held, the stopping was the point, and the chair lasted years."
+   },
+   "step": {
+    "m": "Read the material first, stop at the line, and leave it once it is done.",
+    "f": "The material gets read first, the line is where it stops, and once done it gets left."
+   }
+  }
+ }
+}
