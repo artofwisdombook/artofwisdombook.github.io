@@ -719,3 +719,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d23 done x3: at the building meeting about the water he speaks for the woman upstairs who cannot come down, and the meeting ends up talking about her problem first. The voice in a public room, not family or work.
 - 24 decans, 0 problems in all three languages; 4-word runs all at or under cap 8; qa_join clean.
 - English family that keeps reappearing and now rewritten a third time: "You will be afraid" (9), "You will be hurt" (9), "and it brings them close. Once they" (9), "the person beside you" (9). Rule going forward: after every decan, before merging, check the four-word measure on the merged file, not only at the report.
+- d24 done x3: in the street he steps between two brothers shouting and says the one word that stops them; one walks off without a word.
+- 25 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- Note: d24 and d15 both had "a shout will come at you" style chals and "You said one word" bridges - cross-decan repeats now come from the same SUBJECT cluster (calming a room appears in d2, d15, d24). When two decans share a room type, deliberately change the sentence shape, not only the words.

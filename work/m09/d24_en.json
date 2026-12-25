@@ -1,0 +1,200 @@
+{
+ "24": {
+  "name": {
+   "m": "The One Who Says the Word That Stops It",
+   "f": "The One Who Says the Word That Stops It"
+  },
+  "bridge": {
+   "m": "A man started shouting at his brother in the street. And you stood in the middle. One word came out of you. Both of them went quiet. And one of them walked off.",
+   "f": "In the street one man started shouting at his brother. And the middle is where you stood. One word came from you. Quiet landed on both of them. And one walked away."
+  },
+  "detail": {
+   "image": {
+    "m": "A man between two people shouting, saying the word that stops them.",
+    "f": "A woman between two people shouting, saying the word that stops them."
+   },
+   "traits": [
+    {
+     "m": "You know the word that stops both.",
+     "f": "The word that stops both is known to you."
+    },
+    {
+     "m": "You stand in the middle and take no side.",
+     "f": "No side gets taken, standing in the middle."
+    },
+    {
+     "m": "You speak quieter than either of them.",
+     "f": "The speaking goes quieter than either of them."
+    },
+    {
+     "m": "You let the fight end on one word.",
+     "f": "The fight gets let end on one word."
+    },
+    {
+     "m": "You can let someone walk off while you stand there.",
+     "f": "Someone walking off while you stand there can be let happen."
+    },
+    {
+     "m": "You hear what is inside the shouting.",
+     "f": "What is inside the shouting gets heard."
+    },
+    {
+     "m": "You can be quiet after the word.",
+     "f": "The quiet after the word gets kept."
+    },
+    {
+     "m": "You are patient with raised voices.",
+     "f": "Patience gets kept with raised voices."
+    },
+    {
+     "m": "You can be told it is not your business.",
+     "f": "Being told it is not your business can be taken."
+    },
+    {
+     "m": "You are learning to find the word quicker.",
+     "f": "Finding the word quicker is being learned."
+    },
+    {
+     "m": "You remember a fight ends when one man calms.",
+     "f": "That a fight ends when one man calms gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you stood in what is not yours.",
+     "f": "Standing in what is not yours is how it will feel."
+    },
+    {
+     "m": "Someone will shout at you.",
+     "f": "A shout will come at you from somebody."
+    },
+    {
+     "m": "You will carry a fight that is over.",
+     "f": "A fight that is over will get carried."
+    },
+    {
+     "m": "Someone walking off without a word will sting.",
+     "f": "The walking off without a word will sting."
+    },
+    {
+     "m": "You will be told you are interfering.",
+     "f": "Being called an interferer is coming."
+    },
+    {
+     "m": "The word you used will be the regret.",
+     "f": "The word you chose is what will come back at you."
+    },
+    {
+     "m": "Standing in the middle again will be hard.",
+     "f": "A second time in the middle will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say one word that stops both of them.",
+     "f": "One word that stops both gets said."
+    },
+    {
+     "m": "Speak quieter than they are.",
+     "f": "Quieter than they are is how the speaking goes."
+    },
+    {
+     "m": "Be quiet after the word.",
+     "f": "The quiet comes after the word."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stood between two people fighting, and the work carried on.",
+     "f": "At work the standing happened between two people fighting, and the work carried on."
+    },
+    "love": {
+     "m": "You stood between your partner and their brother in a fight, and afterwards they felt you were on their side.",
+     "f": "Between your partner and their brother you stood in a fight. Afterwards came the feeling of having you on their side."
+    },
+    "pressure": {
+     "m": "When the pressure lands you get into the middle fast. Then you sit with what happened.",
+     "f": "When the pressure lands the middle gets taken fast. Then the sitting with what happened starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Went Quiet",
+      "f": "Who Went Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Walked Off",
+      "f": "Who Walked Off"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said one word in the street, and both of them stopped.",
+    "f": "One word got said in the street, and quiet landed on both of them."
+   },
+   "step": {
+    "m": "Say one word that stops a fight today.",
+    "f": "One word that stops a fight gets said today."
+   }
+  }
+ }
+}
