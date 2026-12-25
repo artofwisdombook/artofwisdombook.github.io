@@ -106,6 +106,17 @@ function sfx(name) {
       blip({ f0: 1400, f1: 420, dur: 0.20, gain: 0.12 });
       blip({ f0: 900, f1: 300, dur: 0.16, delay: 0.14, gain: 0.07 });
       break;
+    case 'ow':
+      blip({ f0: 920, f1: 380, dur: 0.18, type: 'triangle', gain: 0.13 });
+      blip({ f0: 520, f1: 300, dur: 0.22, delay: 0.14, gain: 0.08 });
+      break;
+    case 'thud':
+      noise({ dur: 0.10, f0: 260, f1: 90, gain: 0.16 });
+      blip({ f0: 150, f1: 70, dur: 0.18, type: 'sine', gain: 0.14 });
+      break;
+    case 'shake':
+      for (let i = 0; i < 5; i++) noise({ dur: 0.05, f0: 1300 + i * 180, f1: 520, gain: 0.05, delay: i * 0.07 });
+      break;
     case 'startle':
       noise({ dur: 0.12, f0: 2400, f1: 600, gain: 0.12 });
       blip({ f0: 760, f1: 300, dur: 0.16, delay: 0.02, type: 'triangle', gain: 0.10 });
@@ -246,6 +257,10 @@ function setMood(m, ms, quiet) {
 function nudge(m, by) { moodBias[m] = (moodBias[m] || 0) + (by || 1); }
 
 // ---- fx state -----------------------------------------------------------
+
+let fall = 0, fallTarget = 0, fallDir = 1, fallen = false;
+let devTilt = 0, devGx = 0, motionSeen = false, shakeEnergy = 0, lastShakeAt = 0;
+let gestureShakeAt = 0, swipeDir = 0, swipeFlipAt = 0, swipeFlips = 0;
 
 const fx = {
   candles: null,      // {lit:n, at:time}
@@ -718,19 +733,30 @@ function render(now) {
   const wEye = ew * 0.70 * (1 + P.wide * 0.06);
   const dome = P.squint > 0.55;
 
+  fall += (fallTarget - fall) * 0.10;
+  if (fall < 0.002) fall = fallTarget ? fall : 0;
+
   ctx.save();
   ctx.translate(cx, cy);
-  ctx.rotate(P.tilt + P.lean * 0.12);
+  if (fall > 0.002) {
+    const fs = 1 - fall * 0.32;
+    ctx.translate(-fallDir * fall * W * 0.33, 0);
+    ctx.translate(fallDir * ew * 0.92, ew * 3.95);
+    ctx.rotate(fall * 1.28 * fallDir);
+    ctx.scale(fs, fs);
+    ctx.translate(-fallDir * ew * 0.92, -ew * 3.95);
+  }
+  ctx.rotate(P.tilt + P.lean * 0.12 + devTilt);
   ctx.scale(P.scale, P.scale);
   const geom = drawCreature(now, ew, blink, col);
   const off = gap / 2 + wEye / 2;
   const ehL = eh * (1 - P.winkL);
   const ehR = eh * (1 - P.winkR);
-  drawEye(-off, -ew * 0.10, wEye, Math.max(2, ehL), P.eyeStyle, P.gx, P.gy, P.glow, col, P.lid);
-  drawEye(off, -ew * 0.10, wEye, Math.max(2, ehR), P.eyeStyle, P.gx, P.gy, P.glow, col, P.lid);
+  drawEye(-off, -ew * 0.10, wEye, Math.max(2, ehL), P.eyeStyle, P.gx + devGx, P.gy, P.glow, col, P.lid);
+  drawEye(off, -ew * 0.10, wEye, Math.max(2, ehR), P.eyeStyle, P.gx + devGx, P.gy, P.glow, col, P.lid);
   eyeScreen.l = { x: -off, y: -ew * 0.10, r: wEye * 0.6 };
   eyeScreen.r = { x: off, y: -ew * 0.10, r: wEye * 0.6 };
-  faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 };
+  faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 + devTilt };
 
   // the mouth lives under the eyes and moves with them
   ctx.save();
@@ -1261,6 +1287,7 @@ async function begin() {
   hintEl.classList.add('gone');
   chipsEl.classList.add('live');
   audio();
+  askMotion();
   rememberVisit();
   lastInteractAt = performance.now();
   nextIdleAt = performance.now() + 3000;
@@ -1291,9 +1318,11 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && st
 
 cv.addEventListener('pointerdown', (e) => {
   lastInteractAt = performance.now();
+  lastPtrX = touchStartX = e.clientX;
   if (!started) begin();
   if (asleep) wake();
   dragging = true; dragStart = performance.now(); dragMoved = 0;
+  touchEye = eyeHit(e.clientX, e.clientY); touchAt = performance.now();
   T.gx = clamp((e.clientX / W - 0.5) * 2.4, -1, 1);
   T.gy = clamp((e.clientY / H - 0.5) * 2.4, -1, 1);
   clearTimeout(dragTimer);
@@ -1309,6 +1338,7 @@ cv.addEventListener('pointerdown', (e) => {
 cv.addEventListener('pointermove', (e) => {
   if (!dragging) return;
   lastInteractAt = performance.now();
+  lastPtrX = e.clientX;
   dragMoved += Math.abs(e.movementX || 0) + Math.abs(e.movementY || 0);
   T.gx = clamp((e.clientX / W - 0.5) * 2.4, -1, 1);
   T.gy = clamp((e.clientY / H - 0.5) * 2.4, -1, 1);
@@ -1317,8 +1347,38 @@ cv.addEventListener('pointermove', (e) => {
 
 cv.addEventListener('pointerup', () => {
   clearTimeout(dragTimer);
-  const quick = performance.now() - dragStart < 260 && dragMoved < 14;
+  const upAt = performance.now();
+  const quick = upAt - dragStart < 260 && dragMoved < 14;
+  const dur = upAt - touchAt;
   dragging = false; T.ox = 0; T.oy = 0;
+
+  // a finger shake is the fallback when the phone gives us no motion events
+  if (quick && !motionSeen && started) {
+    const dxs = lastPtrX - touchStartX;
+    if (Math.abs(dxs) > 26) {
+      const d = dxs > 0 ? 1 : -1;
+      if (d !== swipeDir) {
+        swipeDir = d;
+        if (upAt - swipeFlipAt < 700) { if (++swipeFlips >= 2) { swipeFlips = 0; gotShaken(); } }
+        else swipeFlips = 0;
+        swipeFlipAt = upAt;
+      }
+    }
+  }
+
+  if (touchEye && started && !fallen) {
+    const hard = dur < 130;
+    const repeat = lastPokeEye === touchEye && upAt - lastPokeAt < 2400;
+    pokeCount = repeat ? pokeCount + 1 : 1;
+    lastPokeEye = touchEye; lastPokeAt = upAt;
+    const side = touchEye;
+    touchEye = null;
+    if (hard || pokeCount >= 3) knockOver(side === 'l' ? -1 : 1);
+    else hurtEye(side);
+    return;
+  }
+  touchEye = null;
+
   if (quick && started) {
     const now = performance.now();
     tapCount = now - lastTapAt < 420 ? tapCount + 1 : 1;
@@ -1330,6 +1390,136 @@ cv.addEventListener('pointerup', () => {
 }, { passive: true });
 
 cv.addEventListener('pointercancel', () => { dragging = false; clearTimeout(dragTimer); }, { passive: true });
+
+// ---- touch on one eye ---------------------------------------------------
+// A gentle tap on an eye hurts that eye only: it shuts, the body flinches away
+// and the other eye glares. A fast hit, or the same eye poked again quickly,
+// knocks the whole thing over. There is no pressure on a phone screen, so the
+// split is speed and repetition, never force.
+
+let touchEye = null, touchAt = 0, lastPokeEye = null, lastPokeAt = 0, pokeCount = 0;
+let touchStartX = 0, lastPtrX = 0;
+
+function eyeHit(x, y) {
+  if (!faceOrigin) return null;
+  const dx = (x - faceOrigin.cx) / faceOrigin.scale;
+  const dy = (y - faceOrigin.cy) / faceOrigin.scale;
+  const c = Math.cos(-faceOrigin.rot), sn = Math.sin(-faceOrigin.rot);
+  const lx = dx * c - dy * sn, ly = dx * sn + dy * c;
+  for (const k of ['l', 'r']) {
+    const e = eyeScreen[k];
+    if (e && Math.abs(lx - e.x) < e.r * 2.0 && Math.abs(ly - e.y) < e.r * 2.2) return k;
+  }
+  return null;
+}
+
+function hurtEye(side) {
+  const w = side === 'l' ? 'winkL' : 'winkR';
+  const o = side === 'l' ? 'winkR' : 'winkL';
+  const away = side === 'l' ? 1 : -1;
+  sfx('ow');
+  act([
+    { p: { [w]: 1, [o]: 0.30, open: 0.75, squint: 0.50, mOpen: 0.40, mCurve: -0.55, oy: 6, tilt: away * 0.10, ox: away * W * 0.045, scale: 0.95, squash: 0.35 }, d: 150 },
+    { p: { [w]: 1, [o]: 0.10, open: 0.95, squint: 0.78, mCurve: -0.78, oy: 7, tilt: away * 0.13, ox: away * W * 0.02, scale: 0.98 }, d: 2000 },
+    { p: { [w]: 0.40, [o]: 0.05, open: 1, squint: 0.22, mCurve: -0.10, oy: 2 }, d: 900 },
+    { p: EX.smile, d: 500 }
+  ]);
+  nudge('annoyed', 2.4);
+}
+
+function shakeOff() {
+  sfx('shake');
+  actUntil = performance.now() + 1100;
+  const seq = [0.13, -0.13, 0.10, -0.10, 0.06, -0.06, 0.03, 0];
+  seq.forEach((t, i) => setTimeout(() => {
+    if (frozen) return;
+    Object.assign(T, S(EX.wavy, { tilt: t, oy: -2, squint: 0.15 }));
+    if (i === seq.length - 1) { Object.assign(T, baseFor(mood)); actUntil = performance.now() + 60; }
+  }, i * 95));
+}
+
+function knockOver(dir) {
+  if (fallen) return;
+  fallen = true;
+  fallDir = dir || (Math.random() < 0.5 ? -1 : 1);
+  sfx('ow');
+  act([{ p: S(EX.oh, { oy: -14, scale: 1.06, wide: 1 }), d: 150 }]);
+  setTimeout(() => { fallTarget = 1; sfx('thud'); }, 130);
+  setTimeout(() => { if (!frozen) act([{ p: S(EX.flat, { open: 0.40, oy: 3, squint: 0.5 }), d: 900 }]); }, 700);
+  setTimeout(() => { fallTarget = 0; sfx('hmm'); }, 2700);
+  setTimeout(() => { fallen = false; shakeOff(); }, 3500);
+}
+
+// ---- shaken, and tilted -------------------------------------------------
+
+function gotShaken() {
+  if (fallen) return;
+  sfx('ow');
+  act([
+    { p: S(EX.oh, { oy: -18, scale: 1.10, wide: 1.5, glow: 1.4 }), d: 170 },
+    { p: S(EX.oh, { oy: -3, scale: 0.94, wide: 0.9, squash: 0.45, tilt: 0.06, glow: 1.2 }), d: 520 },
+    { p: S(EX.wavy, { oy: 3, tilt: -0.07, squash: 0.2 }), d: 620 },
+    { p: EX.smile, d: 500 }
+  ], 200);
+  nudge('excited', 1.2);
+}
+
+let lastRightAt = 0, tiltLatch = false;
+function rightItself() {
+  const now = performance.now();
+  if (now - lastRightAt < 5000 || fallen) return;
+  lastRightAt = now;
+  const away = devTilt > 0 ? -1 : 1;
+  act([
+    { p: S(EX.smile, { tilt: away * 0.10, oy: -3, scale: 1.02 }), d: 260 },
+    { p: S(EX.smile, { tilt: away * 0.03, oy: 2 }), d: 320 },
+    { p: EX.smile, d: 200 }
+  ]);
+  sfx('hmm');
+}
+
+function onMotion(e) {
+  const a = e.accelerationIncludingGravity || e.acceleration;
+  if (!a) return;
+  motionSeen = true;
+  const x = a.x || 0, y = a.y || 0, z = a.z || 0;
+  const mag = Math.hypot(x, y, z);
+  shakeEnergy = shakeEnergy * 0.82 + Math.abs(mag - 9.8) * 0.18;
+  const now = performance.now();
+  if (shakeEnergy > 7.5 && now - lastShakeAt > 2600) { lastShakeAt = now; gotShaken(); }
+  const tx = clamp(x / 9.8, -1, 1);
+  const ty = clamp(y / 9.8, -1, 1);
+  devTilt += (tx * 0.17 - devTilt) * 0.10;
+  devGx += (clamp(tx * 1.3, -1, 1) - devGx) * 0.10;
+  if (Math.abs(devTilt) < 0.06) tiltLatch = false;
+  else if (Math.abs(devTilt) > 0.12 && !tiltLatch) { tiltLatch = true; rightItself(); }
+}
+
+function onOrient(e) {
+  if (motionSeen) return;
+  const g = e.gamma;
+  if (typeof g !== 'number') return;
+  const tx = clamp(g / 35, -1, 1);
+  devTilt += (tx * 0.17 - devTilt) * 0.10;
+  devGx += (clamp(tx * 1.3, -1, 1) - devGx) * 0.10;
+  if (Math.abs(devTilt) < 0.06) tiltLatch = false;
+  else if (Math.abs(devTilt) > 0.12 && !tiltLatch) { tiltLatch = true; rightItself(); }
+}
+
+async function askMotion() {
+  try {
+    if (typeof DeviceMotionEvent !== 'undefined' && typeof DeviceMotionEvent.requestPermission === 'function') {
+      const r = await DeviceMotionEvent.requestPermission();
+      if (r !== 'granted') return false;
+    }
+    if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
+      try { await DeviceOrientationEvent.requestPermission(); } catch (err) {}
+    }
+  } catch (err) { return false; }
+  addEventListener('devicemotion', onMotion, { passive: true });
+  addEventListener('deviceorientation', onOrient, { passive: true });
+  return true;
+}
 
 // ---- loop ---------------------------------------------------------------
 
@@ -1360,5 +1550,9 @@ window.__emo = {
   state: () => ({ mood, asleep, forcedBlink: +forcedBlink.toFixed(2), sensedBlink: +sensedBlink.toFixed(2), blinkStart: Math.round(blinkStart), open: +P.open.toFixed(2), Topen: +T.open.toFixed(2), squint: +P.squint.toFixed(2), mOpen: +P.mOpen.toFixed(2) }),
   count: () => Object.keys(B).length,
   freeze: (v) => { frozen = !!v; },
+  eyes: () => ({ faceOrigin, eyeScreen }),
+  motion: (x, y, z) => onMotion({ accelerationIncludingGravity: { x, y, z } }),
+  fall: () => ({ fall, fallTarget, fallen }),
+  shakeIt: () => gotShaken(),
   pose: (o) => { Object.assign(T, baseFor(mood), o || {}); Object.assign(P, T); }
 };
