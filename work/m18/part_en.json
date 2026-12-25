@@ -1186,5 +1186,203 @@
     "f": "One accusation gets heard today, no defence."
    }
   }
+ },
+ "6": {
+  "name": {
+   "m": "The One Who Moves Without Asking",
+   "f": "The One Who Moves Without Asking"
+  },
+  "bridge": {
+   "m": "You decided to move across town. The rooms started filling with boxes. The day of the move is when your mother heard. Then came the words, that it happened without telling her. You said the decision was taken, and that explaining it would not change it.",
+   "f": "A move across town got decided. The rooms began filling with boxes. Hearing about it came on the day itself, from your mother. Her words were that it happened without a word to her. The decision was taken, you told her, and no explaining would change it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing among boxes in a new flat.",
+    "f": "A woman standing among boxes in a new flat."
+   },
+   "traits": [
+    {
+     "m": "You move without asking.",
+     "f": "The moving happens without the asking."
+    },
+    {
+     "m": "You decide quickly.",
+     "f": "The deciding happens quickly."
+    },
+    {
+     "m": "You know what will not change needs no explaining.",
+     "f": "That what will not change needs no explaining is known to you."
+    },
+    {
+     "m": "You can take your mother's upset.",
+     "f": "Your mother's upset can be taken."
+    },
+    {
+     "m": "You would rather the new flat.",
+     "f": "The new flat is worth more to you."
+    },
+    {
+     "m": "You can take the look of the one not asked.",
+     "f": "The look of the one not asked can be taken."
+    },
+    {
+     "m": "You know how to start in a new place.",
+     "f": "Starting in a new place is something you know."
+    },
+    {
+     "m": "The blame lands and you stay in the room.",
+     "f": "The blame lands, and the room is where you stay."
+    },
+    {
+     "m": "You can accept someone feeling cleared away.",
+     "f": "Someone feeling cleared away can be accepted."
+    },
+    {
+     "m": "You are learning to ask before the next time.",
+     "f": "Asking before the next time is coming easier."
+    },
+    {
+     "m": "You remember a move is not a journey, though it looks like one.",
+     "f": "That a move is not a journey, though it looks like one gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you took someone out of their place.",
+     "f": "Taking someone out of their place is how it will feel."
+    },
+    {
+     "m": "Your mother will go quiet.",
+     "f": "Your mother going quiet is coming."
+    },
+    {
+     "m": "The look of the one not asked will stay.",
+     "f": "The look will stay with you."
+    },
+    {
+     "m": "Being told you rushed will sting.",
+     "f": "The word rushed will sting."
+    },
+    {
+     "m": "The old flat will close behind you.",
+     "f": "The old flat will close."
+    },
+    {
+     "m": "The order will be the thing you wish had been different.",
+     "f": "The order is what you will wish had been different."
+    },
+    {
+     "m": "Moving again will come hard.",
+     "f": "A second move will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask before a move, once.",
+     "f": "The asking comes before the moving, once."
+    },
+    {
+     "m": "Give the reason once.",
+     "f": "The reason gets given once."
+    },
+    {
+     "m": "Take the upset of the one not asked.",
+     "f": "The upset gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you moved your desk without asking anyone, and the team found out the next day.",
+     "f": "At work a desk got moved without asking anyone, and the team found out the next day."
+    },
+    "love": {
+     "m": "You moved the house without consulting the person beside you, and it upset them. Then the two of you went through it together.",
+     "f": "The house got moved without consulting the person beside you, and it upset them. Then came the going through it together."
+    },
+    "pressure": {
+     "m": "Under pressure the decision gets taken fast. Then you sit explaining it to whoever was not asked.",
+     "f": "Under pressure the decision gets taken without asking. Then the explaining starts, for whoever was not asked."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Moved",
+      "f": "When You Moved"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Was Said Back",
+      "f": "What Was Said Back"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Closed Behind You",
+      "f": "What Closed Behind You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Move",
+      "f": "The Move"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You moved, and your mother heard on the day.",
+    "f": "The move happened, and your mother heard on the day."
+   },
+   "step": {
+    "m": "Ask one person before a decision today.",
+    "f": "One person gets asked before a decision today."
+   }
+  }
  }
 }
