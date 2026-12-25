@@ -816,3 +816,5 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - 2003 (m19) d7 done x3: an old thing brought in already past saving, he says so plainly, they are hurt, and it stays true. arz 8 decans 0, ar 8 decans 0, en 8 decans 0, join clean. Next: d8-d11, then the twelve-decan report.
 - 2003 (m19) d8 done x3: his own papers lapse while he finishes another man's job, the car is held at a checkpoint, and the man he helped never knew. The year's drift tension, with no self-care advice in it. arz 9 decans 0, ar 9 decans 0, en 9 decans 0, join clean.
 - Next in m19: d9, d10, d11, then the twelve-decan report to Main.
+- 2003 (m19) d9 done x3: he finishes in half the time, someone says anyone could do it, he says nothing, and the work stays straight. 10 decans 0 problems per language, join clean.
+- d10 Egyptian written and gated: he refuses an impossible deadline, another man takes it, it comes back short, and he still says the same number. ar and en still to write, then d11, then the twelve-decan report.

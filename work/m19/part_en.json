@@ -1780,5 +1780,203 @@
     "f": "Finish your papers on the day, and say no before you begin."
    }
   }
+ },
+ "9": {
+  "name": {
+   "m": "The One Whose Work Looked Easy",
+   "f": "The One Whose Work Looked Easy"
+  },
+  "bridge": {
+   "m": "You finished a thing in half the time. The work came out straight. A man looked and said anyone could do it. You said nothing. And the thing stayed straight.",
+   "f": "You finished a thing fast. It came out straight. A man said in front of you that anyone could do it. You stayed quiet. And the thing stayed as it was."
+  },
+  "detail": {
+   "image": {
+    "m": "Clean work, and no one saw a hand.",
+    "f": "Clean work, with no mark of the hand."
+   },
+   "traits": [
+    {
+     "m": "You finish the work with a steady hand.",
+     "f": "Your hands come off the job calm."
+    },
+    {
+     "m": "The time you take shows less than it took.",
+     "f": "What it cost you does not show in the clock."
+    },
+    {
+     "m": "You let the work speak instead of you.",
+     "f": "You would rather the job did the talking."
+    },
+    {
+     "m": "You can close a gap without showing.",
+     "f": "You close the gap where no one looks."
+    },
+    {
+     "m": "People think easy work came by itself.",
+     "f": "People think the easy look happened by itself."
+    },
+    {
+     "m": "You hear the word and do not answer it.",
+     "f": "The word lands and you leave it alone."
+    },
+    {
+     "m": "You would rather be straight than look it.",
+     "f": "You choose being right over looking right."
+    },
+    {
+     "m": "You spend time on what nobody sees.",
+     "f": "The hidden part gets your hours."
+    },
+    {
+     "m": "You know what the work needs before you start.",
+     "f": "You know the size of the job before you lift a tool."
+    },
+    {
+     "m": "You work on the thing while it is still broken.",
+     "f": "You take on the thing while it is still in pieces."
+    },
+    {
+     "m": "You leave the credit and take the work.",
+     "f": "The thanks goes elsewhere and the job stays with you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will say anyone could do it.",
+     "f": "Someone will say it in front of you."
+    },
+    {
+     "m": "The word will sting and you will keep going.",
+     "f": "It will sting, and you will carry on."
+    },
+    {
+     "m": "You will feel the work counts for nothing with them.",
+     "f": "The work will feel worth nothing to them."
+    },
+    {
+     "m": "You will think of explaining what it cost.",
+     "f": "You will want to explain the effort."
+    },
+    {
+     "m": "There will be a pull to slow down so they see it.",
+     "f": "Something will push you to slow so it shows."
+    },
+    {
+     "m": "You will watch the work get credited to someone else.",
+     "f": "Someone else will be thanked for it."
+    },
+    {
+     "m": "You will keep asking if the effort showed.",
+     "f": "You will wonder whether the cost was visible."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Let the work speak.",
+     "f": "Let the job talk."
+    },
+    {
+     "m": "Do not explain the effort.",
+     "f": "Do not explain what it took."
+    },
+    {
+     "m": "Check the work, not the words.",
+     "f": "Go over the work, not the talk."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a job got done in half the time. A man said anyone could do it, and the job stayed straight.",
+     "f": "A job got finished at work in half the time. A man said anyone could do it, and it stayed straight."
+    },
+    "love": {
+     "m": "The person beside you called the thing easy, and you said nothing, and it stayed as it was.",
+     "f": "The person beside you called the thing you did easy, and you said nothing, and it stayed as it was."
+    },
+    "pressure": {
+     "m": "In the rush the quick work looks small. What looks small gets forgotten.",
+     "f": "In the rush the fast job looks ordinary. What looks ordinary gets forgotten."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When it was done",
+      "f": "When it was done"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The word",
+      "f": "The word"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After that",
+      "f": "After that"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When he said it",
+      "f": "When he said it"
+     },
+     "items": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": {
+      "m": "In the middle",
+      "f": "In the middle"
+     },
+     "items": [
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later on",
+      "f": "Later on"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Half the time, the word easy, and the work still straight.",
+    "f": "Half the time was enough, the word came anyway, and the work held."
+   },
+   "step": {
+    "m": "Let the work speak, and do not explain the effort.",
+    "f": "Let the job talk, and do not explain the cost."
+   }
+  }
  }
 }
