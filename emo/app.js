@@ -12,6 +12,9 @@ const chipCam = document.getElementById('chip-cam');
 const chipMic = document.getElementById('chip-mic');
 
 let W = 0, H = 0, DPR = 1;
+const eyeScreen = { l: null, r: null };
+let standX = 0, standTargetX = 0;
+let faceOrigin = { cx: 0, cy: 0, scale: 1, rot: 0 };
 function resize() {
   DPR = Math.min(window.devicePixelRatio || 1, 2.5);
   W = window.innerWidth; H = window.innerHeight;
@@ -172,24 +175,41 @@ function sfx(name) {
 
 const BASE = {
   open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1,
-  mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0
+  mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0,
+  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0
 };
 const P = Object.assign({ gx: 0, gy: 0 }, BASE);
 const T = Object.assign({ gx: 0, gy: 0 }, BASE);
 const RATE = {
   open: 0.30, wide: 0.14, squint: 0.18, tilt: 0.10, ox: 0.09, oy: 0.09, scale: 0.09, glow: 0.10,
-  gx: 0.16, gy: 0.16, mOpen: 0.34, mCurve: 0.16, mW: 0.20, tongue: 0.20, wavy: 0.20
+  gx: 0.16, gy: 0.16, mOpen: 0.34, mCurve: 0.16, mW: 0.20, tongue: 0.20, wavy: 0.20,
+  winkL: 0.30, winkR: 0.30, armUp: 0.16, squash: 0.12, lean: 0.10
 };
 
-let poseToken = 0;
+let poseToken = 0, actUntil = 0;
+
+// how the creature stands when nothing is happening: the mood has to be visible
+// in the posture before it does anything at all
+function baseFor(m) {
+  const b = Object.assign({}, BASE);
+  if (m === 'bored') { b.oy = 7; b.squash = 0.38; b.open = 0.82; b.mCurve = 0.05; b.armUp = -0.06; b.tilt = 0.035; b.glow = 0.85; }
+  else if (m === 'sleepy') { b.oy = 9; b.squash = 0.52; b.open = 0.55; b.mCurve = 0.18; b.glow = 0.72; b.armUp = -0.10; b.tilt = 0.05; }
+  else if (m === 'excited') { b.oy = -7; b.squash = -0.26; b.open = 1.06; b.mCurve = 0.72; b.armUp = 0.38; b.glow = 1.22; }
+  else if (m === 'playful') { b.oy = -2; b.squash = -0.10; b.mCurve = 0.68; b.armUp = 0.16; b.glow = 1.10; }
+  else if (m === 'annoyed') { b.oy = 3; b.squash = 0.12; b.open = 0.88; b.mCurve = -0.18; b.armUp = 0.04; b.glow = 1.0; b.tilt = -0.02; }
+  else { b.oy = 0; b.squash = 0.02; b.mCurve = 0.48; b.armUp = 0.06; }
+  return b;
+}
+
 function act(steps, tail) {
   const token = ++poseToken;
   let t = 0;
   for (const s of steps) {
-    setTimeout(() => { if (token !== poseToken) return; Object.assign(T, BASE, s.p); }, t);
+    setTimeout(() => { if (token !== poseToken) return; Object.assign(T, baseFor(mood), s.p); }, t);
     t += s.d || 0;
   }
-  setTimeout(() => { if (token !== poseToken) return; Object.assign(T, BASE); }, t + (tail || 0));
+  actUntil = performance.now() + t + (tail || 0);
+  setTimeout(() => { if (token !== poseToken) return; Object.assign(T, baseFor(mood)); }, t + (tail || 0));
 }
 
 // ---- mood ---------------------------------------------------------------
@@ -392,7 +412,132 @@ function drawGlyph(kind, a, prog) {
   ctx.restore();
 }
 
+function bodyShape(bw, bh, r) {
+  roundedPath(-bw / 2, -bh * 0.38, bw, bh, [r, r, r * 0.9, r * 0.9]);
+}
+
+function limb(x1, y1, x2, y2, w, col) {
+  ctx.save();
+  ctx.strokeStyle = col;
+  ctx.lineWidth = w;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(x1, y1);
+  ctx.lineTo(x2, y2);
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawCreature(now, ew, blink, col) {
+  const sq = P.squash;
+  const bw = ew * 2.55 * (1 + sq * 0.10);
+  const bh = ew * 3.00 * (1 - sq * 0.10);
+  const topY = -bh * 0.38;
+  const botY = topY + bh;
+  const r = bw * 0.40;
+  const bob = Math.sin(now * 0.0016) * ew * 0.02;
+  const lift = Math.sin(now * 0.0016 + 1.2) * ew * 0.02;
+
+  // the ground it stands on
+  ctx.save();
+  ctx.globalAlpha = 0.5;
+  const g = ctx.createRadialGradient(0, botY + ew * 0.62, 0, 0, botY + ew * 0.62, bw * 0.62);
+  g.addColorStop(0, 'rgba(70,200,255,0.16)');
+  g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  ctx.ellipse(0, botY + ew * 0.62, bw * 0.55, ew * 0.16, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+
+  // legs
+  const legW = ew * 0.30;
+  const legCol = '#0c2b37';
+  limb(-bw * 0.20, botY - ew * 0.10, -bw * 0.22, botY + ew * 0.42 + lift, legW, legCol);
+  limb(bw * 0.20, botY - ew * 0.10, bw * 0.22, botY + ew * 0.42 - lift, legW, legCol);
+  // feet
+  ctx.save();
+  ctx.fillStyle = legCol;
+  roundedPath(-bw * 0.22 - legW * 0.62, botY + ew * 0.36 + lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+  ctx.fill();
+  roundedPath(bw * 0.22 - legW * 0.88, botY + ew * 0.36 - lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+  ctx.fill();
+  ctx.restore();
+
+  // body
+  ctx.save();
+  ctx.shadowColor = 'rgba(60,190,240,0.28)';
+  ctx.shadowBlur = 40;
+  const bg = ctx.createLinearGradient(0, topY, 0, botY);
+  bg.addColorStop(0, '#14414f');
+  bg.addColorStop(0.55, '#0b2b36');
+  bg.addColorStop(1, '#05141b');
+  ctx.fillStyle = bg;
+  bodyShape(bw, bh, r);
+  ctx.fill();
+  ctx.restore();
+
+  // rim light
+  ctx.save();
+  ctx.strokeStyle = 'rgba(120,230,255,0.22)';
+  ctx.lineWidth = Math.max(1.2, ew * 0.018);
+  bodyShape(bw, bh, r);
+  ctx.stroke();
+  ctx.restore();
+
+  // a soft highlight on the upper left of the shell
+  ctx.save();
+  bodyShape(bw, bh, r);
+  ctx.clip();
+  const hl = ctx.createLinearGradient(-bw * 0.5, topY, bw * 0.2, topY + bh * 0.6);
+  hl.addColorStop(0, 'rgba(150,240,255,0.10)');
+  hl.addColorStop(1, 'rgba(150,240,255,0)');
+  ctx.fillStyle = hl;
+  ctx.fillRect(-bw / 2, topY, bw, bh);
+  ctx.restore();
+
+  return { bw, bh, topY, botY };
+}
+
+function drawArms(ew, bw, botY, col) {
+  const up = P.armUp;
+  const armW = ew * 0.26;
+  const armCol = '#0c2b37';
+  const sx = bw * 0.47, sy = botY - ew * 1.15;
+  const a = 0.55 - up * 2.1;
+  const len = ew * 1.20;
+  for (const side of [-1, 1]) {
+    const ex = side * (sx + Math.cos(a) * len * 0.55);
+    const ey = sy + Math.sin(a) * len + up * (side * 0);
+    limb(side * sx, sy, ex, ey, armW, armCol);
+    ctx.save();
+    ctx.fillStyle = armCol;
+    ctx.beginPath();
+    ctx.arc(ex, ey, armW * 0.62, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+function drawLedge(ledgeY) {
+  const g = ctx.createLinearGradient(0, ledgeY, 0, H);
+  g.addColorStop(0, '#0d2430');
+  g.addColorStop(0.35, '#061520');
+  g.addColorStop(1, '#01060a');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, ledgeY, W, H - ledgeY);
+  // the lit top edge of the table
+  const e = ctx.createLinearGradient(0, ledgeY - 3, 0, ledgeY + 6);
+  e.addColorStop(0, 'rgba(140,235,255,0.35)');
+  e.addColorStop(1, 'rgba(140,235,255,0)');
+  ctx.fillStyle = e;
+  ctx.fillRect(0, ledgeY - 3, W, 9);
+  ctx.fillStyle = 'rgba(150,240,255,0.55)';
+  ctx.fillRect(0, ledgeY - 1, W, 1.6);
+}
+
 function render(now) {
+  if (now > actUntil) Object.assign(T, baseFor(mood));
   for (const k in RATE) P[k] += (T[k] - P[k]) * RATE[k];
 
   let ownBlink = 0;
@@ -412,8 +557,12 @@ function render(now) {
   ctx.fillStyle = '#000';
   ctx.fillRect(0, 0, W, H);
 
-  const cx = W / 2 + P.ox + sway;
-  const cy = H * 0.44 + P.oy + breath;
+  const ledgeY = H * 0.80;
+  const u0 = Math.min(W * 0.86, H * 0.46);
+  const ew0 = u0 * 0.23;
+  const feetH = ew0 * 2.28;
+  const cx = W / 2 + P.ox + sway + standX;
+  const cy = ledgeY - feetH + P.oy + breath;
   const glowR = Math.max(W, H) * 0.62;
   const rg = ctx.createRadialGradient(cx, cy, 0, cx, cy, glowR);
   rg.addColorStop(0, 'rgba(26,96,124,0.30)');
@@ -422,8 +571,10 @@ function render(now) {
   ctx.fillStyle = rg;
   ctx.fillRect(0, 0, W, H);
 
-  const u = Math.min(W * 0.86, H * 0.56);
-  const ew = u * 0.32;
+  drawLedge(ledgeY);
+
+  const u = Math.min(W * 0.86, H * 0.46);
+  const ew = u * 0.23;
   const gap = ew * 0.62;
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
@@ -433,11 +584,18 @@ function render(now) {
 
   ctx.save();
   ctx.translate(cx, cy);
-  ctx.rotate(P.tilt);
+  ctx.rotate(P.tilt + P.lean * 0.12);
   ctx.scale(P.scale, P.scale);
+  const geom = drawCreature(now, ew, blink, col);
   const off = gap / 2 + wEye / 2;
-  drawEye(-off, 0, wEye, eh, dome, P.gx, P.gy, P.glow, col);
-  drawEye(off, 0, wEye, eh, dome, P.gx, P.gy, P.glow, col);
+  const ehL = eh * (1 - P.winkL);
+  const ehR = eh * (1 - P.winkR);
+  drawEye(-off, 0, wEye, Math.max(2, ehL), dome || P.winkL > 0.6, P.gx, P.gy, P.glow, col);
+  drawEye(off, 0, wEye, Math.max(2, ehR), dome || P.winkR > 0.6, P.gx, P.gy, P.glow, col);
+  drawArms(ew, geom.bw, geom.botY, col);
+  eyeScreen.l = { x: -off, y: 0, r: wEye * 0.6 };
+  eyeScreen.r = { x: off, y: 0, r: wEye * 0.6 };
+  faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 };
 
   // the mouth lives under the eyes and moves with them
   ctx.save();
@@ -551,7 +709,7 @@ beh('dance', { w: 1.2, cd: 18000, moods: { playful: 3, excited: 3 },
       fx.squash = i % 2 ? 1 : -1;
       Object.assign(T, S(EX.grin, { tilt: i % 2 ? 0.10 : -0.10, oy: i % 2 ? -8 : 2, gx: i % 2 ? 0.4 : -0.4 }));
       sfx('beat');
-      if (++i > 7) { clearInterval(iv); fx.squash = 0; Object.assign(T, BASE); sfx('trill'); }
+      if (++i > 7) { clearInterval(iv); fx.squash = 0; Object.assign(T, baseFor(mood)); sfx('trill'); }
     }, 300);
   } });
 
@@ -600,7 +758,7 @@ beh('peekaboo', { w: 1.1, cd: 24000, moods: { playful: 3, excited: 1.4 },
     act([{ p: S(EX.sleep, { oy: 2 }), d: 900 }]);
     setTimeout(() => { fx.dark = 0.85; }, 200);
     setTimeout(() => { fx.dark = 0; forcedBlink = 0; sfx('pop'); sparkle(10); Object.assign(T, S(EX.peek, { oy: -6, scale: 1.05 })); }, 1500);
-    setTimeout(() => { Object.assign(T, BASE); sfx('giggle'); }, 2300);
+    setTimeout(() => { Object.assign(T, baseFor(mood)); sfx('giggle'); }, 2300);
   } });
 
 beh('grumble', { w: 1, cd: 14000, moods: { annoyed: 3.4, bored: 1.2 },
@@ -623,7 +781,7 @@ beh('curious', { w: 1.2, cd: 12000, moods: { bored: 1.4, content: 1.2, playful: 
 beh('shiver', { w: 0.7, cd: 22000, moods: { sleepy: 1.4, annoyed: 1.2, bored: 0.8 },
   run: () => {
     let i = 0; sfx('squeak');
-    const iv = setInterval(() => { Object.assign(T, S(EX.wavy, { tilt: i % 2 ? 0.09 : -0.09, ox: i % 2 ? 4 : -4 })); if (++i > 5) { clearInterval(iv); Object.assign(T, BASE); } }, 70);
+    const iv = setInterval(() => { Object.assign(T, S(EX.wavy, { tilt: i % 2 ? 0.09 : -0.09, ox: i % 2 ? 4 : -4 })); if (++i > 5) { clearInterval(iv); Object.assign(T, baseFor(mood)); } }, 70);
   } });
 
 beh('proud', { w: 0.9, cd: 24000, moods: { content: 2, excited: 1.4 },
@@ -814,6 +972,7 @@ function mind(now) {
         T.gx = (Math.random() - 0.5) * 1.1;
         T.gy = (Math.random() - 0.5) * 0.7;
         nextWander = now + 2200 + Math.random() * 3600;
+        if (Math.random() < 0.5) standTargetX = (Math.random() - 0.5) * W * 0.55;
       }
     }
   }
@@ -988,6 +1147,7 @@ function frame(now) {
   if (dt > 120) return;
   tick(now);
   if (started) mind(now);
+  standX += (standTargetX - standX) * 0.02;
   render(now);
 }
 
@@ -1002,6 +1162,7 @@ setTimeout(() => { if (!started) tryCamera(); }, 400);
 window.__emo = {
   senses, P, T, sfx, mem, B, debug: sensesDebug, probe, frameShot,
   mood: () => mood, hist: () => hist.slice(), fire: (id) => fire(id, performance.now()),
+  setMood: (m) => { mood = m; moodUntil = performance.now() + 600000; },
   state: () => ({ mood, asleep, forcedBlink: +forcedBlink.toFixed(2), sensedBlink: +sensedBlink.toFixed(2), blinkStart: Math.round(blinkStart), open: +P.open.toFixed(2), Topen: +T.open.toFixed(2), squint: +P.squint.toFixed(2), mOpen: +P.mOpen.toFixed(2) }),
   count: () => Object.keys(B).length
 };
