@@ -3364,5 +3364,203 @@
     "f": "Any open seat gets taken, and the small things get asked about."
    }
   }
+ },
+ "17": {
+  "name": {
+   "m": "The Story They Told About You",
+   "f": "The Story They Told About You"
+  },
+  "bridge": {
+   "m": "Back home they started saying you left because you thought you were better. The story grew. When someone said it in front of you, you did not correct it.",
+   "f": "The talk back home was that the leaving came from thinking too well of yourself. The story got bigger as it went. It was said to your face, and the correcting never happened."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in a gathering while people talk.",
+    "f": "A woman sitting in a gathering with the talk around her."
+   },
+   "traits": [
+    {
+     "m": "You hear a wrong story about yourself and stay quiet.",
+     "f": "A wrong story about you gets heard in silence."
+    },
+    {
+     "m": "You know a correction does not travel.",
+     "f": "A correction, you know, does not travel."
+    },
+    {
+     "m": "You accept that people need a story.",
+     "f": "People needing a story gets accepted."
+    },
+    {
+     "m": "You tell the truth from the telling.",
+     "f": "The truth and the telling are not the same."
+    },
+    {
+     "m": "You carry your name being said wrong.",
+     "f": "Your name being said wrong is yours to carry."
+    },
+    {
+     "m": "You sit through being pitied.",
+     "f": "Being pitied gets sat through."
+    },
+    {
+     "m": "You take someone defending you badly.",
+     "f": "A bad defence of you is yours to take."
+    },
+    {
+     "m": "You accept your silence being misread.",
+     "f": "Your silence being misread gets accepted."
+    },
+    {
+     "m": "You still greet the ones who tell it.",
+     "f": "The ones who tell it still get greeted."
+    },
+    {
+     "m": "You learn the story is not yours.",
+     "f": "The story turns out not to be yours."
+    },
+    {
+     "m": "You think the quiet one stayed wronged.",
+     "f": "You think the silence left you wronged."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will hear a story that is not true.",
+     "f": "A story that is not true will reach you."
+    },
+    {
+     "m": "You will see people defend you badly.",
+     "f": "People defending you badly will be seen."
+    },
+    {
+     "m": "You will feel your name changed.",
+     "f": "Your name will feel changed by it."
+    },
+    {
+     "m": "You will be ashamed to correct it.",
+     "f": "The correcting will feel too much."
+    },
+    {
+     "m": "You will mind somebody's pity.",
+     "f": "Somebody's pity will land badly."
+    },
+    {
+     "m": "You will find the story reached your family.",
+     "f": "The story will be found ahead of you at home."
+    },
+    {
+     "m": "You will go quiet again next time.",
+     "f": "The quiet will come again next time."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Correct it once.",
+     "f": "One correction, and no more."
+    },
+    {
+     "m": "Do not defend yourself at length.",
+     "f": "No long defending of yourself."
+    },
+    {
+     "m": "Greet them anyway.",
+     "f": "The greeting happens anyway."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a story went round that you left unhappy. No correction came from you.",
+     "f": "At work the story was that you left unhappy, and no correction came."
+    },
+    "love": {
+     "m": "The family of the person beside you said you took him away, and you said nothing.",
+     "f": "The family beside you said he was taken away, and nothing was said back."
+    },
+    "pressure": {
+     "m": "Under pressure the silence comes. Then you sit and hear the story grow.",
+     "f": "Under pressure the quiet takes over. Then comes the hearing of it grow."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "First Hearing",
+      "f": "First Hearing"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While It Grew",
+      "f": "While It Grew"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Was Said to You",
+      "f": "When It Was Said to You"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Time",
+      "f": "The First Time"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The story was told wrong, you stayed quiet, and it grew.",
+    "f": "The telling was wrong, the quiet stayed, and the story grew."
+   },
+   "step": {
+    "m": "Correct it once, then leave it.",
+    "f": "One correction, then it gets left."
+   }
+  }
  }
 }
