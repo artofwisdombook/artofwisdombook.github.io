@@ -1,0 +1,200 @@
+{
+ "16": {
+  "name": {
+   "m": "The One Who Came Back to Visit",
+   "f": "The One Who Came Back to Visit"
+  },
+  "bridge": {
+   "m": "You came back for a visit a year later. The house was smaller. The chair you used to sit in belonged to someone else. You sat on the couch.",
+   "f": "A visit brought you back after a year. The rooms had shrunk. The chair that had been yours was not yours any more. The couch is where you sat."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a couch in a small room.",
+    "f": "A woman on a couch in a narrow room."
+   },
+   "traits": [
+    {
+     "m": "You can come back without claiming your place.",
+     "f": "A return can happen with no claim on the place."
+    },
+    {
+     "m": "You accept the house carried on.",
+     "f": "The house carrying on gets accepted."
+    },
+    {
+     "m": "You carry the sense of being a guest.",
+     "f": "The sense of being a guest gets carried."
+    },
+    {
+     "m": "You tell a home from a spot.",
+     "f": "A home and a spot are not the same thing."
+    },
+    {
+     "m": "You can sit anywhere.",
+     "f": "Any seat will do."
+    },
+    {
+     "m": "You sit through their questions about the absence.",
+     "f": "The questions about the absence get sat through."
+    },
+    {
+     "m": "You take being told what you missed.",
+     "f": "Being told what you missed is yours to take."
+    },
+    {
+     "m": "You accept the room is not yours.",
+     "f": "The room not being yours gets accepted."
+    },
+    {
+     "m": "You keep asking about the small details.",
+     "f": "The small details keep getting asked about."
+    },
+    {
+     "m": "You learn that coming back is not returning.",
+     "f": "Coming back turns out not to be returning."
+    },
+    {
+     "m": "You think the chair remembers you.",
+     "f": "You think the chair holds you in mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Being a guest is how it will feel.",
+     "f": "The feeling of being a guest will come."
+    },
+    {
+     "m": "You will find the chair taken.",
+     "f": "The chair will be found taken."
+    },
+    {
+     "m": "You will hear stories you were not in.",
+     "f": "Stories without you in them will get heard."
+    },
+    {
+     "m": "You will feel the year went fast.",
+     "f": "The year will feel like it went fast."
+    },
+    {
+     "m": "You will be ashamed to say you mind.",
+     "f": "Saying you mind will feel too much."
+    },
+    {
+     "m": "You will take a harmless question badly.",
+     "f": "A harmless question will land badly."
+    },
+    {
+     "m": "You will feel you should leave early.",
+     "f": "Leaving early will feel like the right move."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit wherever there is room.",
+     "f": "Whatever seat is open gets taken."
+    },
+    {
+     "m": "Ask about the small things.",
+     "f": "The small things get asked about."
+    },
+    {
+     "m": "Do not claim your place.",
+     "f": "No claim on the place is made."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back to visit your old office, and someone else was in your spot.",
+     "f": "At work a visit to the old office found someone else in your spot."
+    },
+    "love": {
+     "m": "You visited the home of the person beside you after time away, and the place had moved on.",
+     "f": "The home beside you got visited after time away, and the place had moved on."
+    },
+    "pressure": {
+     "m": "Under pressure the claim comes out. Then you sit feeling like a stranger.",
+     "f": "Under pressure the claiming comes first. Then comes the feeling of being a stranger."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day You Came Back",
+      "f": "The Day You Came Back"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Sitting in the House",
+      "f": "Sitting in the House"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "On Your Way Out",
+      "f": "On Your Way Out"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Hour",
+      "f": "The First Hour"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway Through",
+      "f": "Midway Through"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Before You Go",
+      "f": "Before You Go"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You came back to visit, the chair was someone else's, and you sat on the couch.",
+    "f": "The visit happened, the chair belonged to someone else, and the couch took you."
+   },
+   "step": {
+    "m": "Sit wherever there is room, and ask about the small things.",
+    "f": "Any open seat gets taken, and the small things get asked about."
+   }
+  }
+ }
+}
