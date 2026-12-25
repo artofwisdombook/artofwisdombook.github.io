@@ -1,0 +1,200 @@
+{
+ "18": {
+  "name": {
+   "m": "The One Who Explained Why the Other Left",
+   "f": "The One Who Explained Why the Other Left"
+  },
+  "bridge": {
+   "m": "They asked why your colleague left. You are the one who explained. What you said was true. The room changed after that.",
+   "f": "The room asked why your colleague left. The explaining came from you. Nothing untrue was said in it. The room did not come back the way it was."
+  },
+  "detail": {
+   "image": {
+    "m": "A man talking in a room of quiet people.",
+    "f": "A woman talking in a room of quiet people."
+   },
+   "traits": [
+    {
+     "m": "You say the reason knowing its price.",
+     "f": "The reason gets said with its price known."
+    },
+    {
+     "m": "You accept the truth hurting the room.",
+     "f": "The truth hurting the room gets accepted."
+    },
+    {
+     "m": "You take the look from the ones who said nothing.",
+     "f": "The look from the silent ones is yours to take."
+    },
+    {
+     "m": "You tell defending someone from exposing them.",
+     "f": "Defending someone and exposing them are not the same."
+    },
+    {
+     "m": "You can explain without cutting.",
+     "f": "An explanation can land without cutting."
+    },
+    {
+     "m": "You sit through the quiet after the explaining.",
+     "f": "The quiet after the explaining gets sat through."
+    },
+    {
+     "m": "You take being told you broke a confidence.",
+     "f": "Being told you broke a confidence is yours to take."
+    },
+    {
+     "m": "You accept the colleague will not forgive it.",
+     "f": "The colleague not forgiving it gets accepted."
+    },
+    {
+     "m": "You still greet him afterwards.",
+     "f": "The greeting still happens afterwards."
+    },
+    {
+     "m": "You learn that explaining is not always courage.",
+     "f": "Explaining turns out not to be courage every time."
+    },
+    {
+     "m": "You think the one who stayed quiet was wiser.",
+     "f": "You think the quiet one was the wiser one."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose people for telling the truth.",
+     "f": "People will be lost for the truth being told."
+    },
+    {
+     "m": "You will find the room quiet and cold.",
+     "f": "The room will be found quiet and cold."
+    },
+    {
+     "m": "You will hear that you exposed someone.",
+     "f": "Talk of exposing someone will reach you."
+    },
+    {
+     "m": "You will feel you should have stayed quiet.",
+     "f": "The quiet option will look better afterwards."
+    },
+    {
+     "m": "You will see the colleague at a distance.",
+     "f": "The colleague will be seen at a distance."
+    },
+    {
+     "m": "You will regret the first sentence.",
+     "f": "The first sentence will be regretted."
+    },
+    {
+     "m": "You will ask if the explaining was for you.",
+     "f": "The question of who the explaining was for will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the truth once.",
+     "f": "The truth gets said once."
+    },
+    {
+     "m": "Do not expose anyone further.",
+     "f": "No further exposing of anyone."
+    },
+    {
+     "m": "Accept that the room will cool.",
+     "f": "The room cooling gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work they asked why someone on the team left, and the explaining was yours, and the room changed.",
+     "f": "At work the question came about a teammate leaving, and the explaining came from you, and the room changed."
+    },
+    "love": {
+     "m": "The family beside you asked about a leaving. The reason came from you.",
+     "f": "The family beside you asked about a leaving, and the reason came from you."
+    },
+    "pressure": {
+     "m": "Under pressure the explaining runs long. Then you sit and find the room silent.",
+     "f": "Under pressure the explaining keeps going. Then comes the finding of a silent room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Explained",
+      "f": "While You Explained"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the Room",
+      "f": "After the Room"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Sentence",
+      "f": "The First Sentence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You explained the reason, the reason was true, and the room narrowed.",
+    "f": "The reason got explained, it was true, and the room grew smaller."
+   },
+   "step": {
+    "m": "Say the truth once, and stop explaining.",
+    "f": "The truth gets said once, and the explaining stops."
+   }
+  }
+ }
+}
