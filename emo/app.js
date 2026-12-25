@@ -176,14 +176,14 @@ function sfx(name) {
 const BASE = {
   open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1,
   mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0,
-  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0
+  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0, sit: 0
 };
 const P = Object.assign({ gx: 0, gy: 0 }, BASE);
 const T = Object.assign({ gx: 0, gy: 0 }, BASE);
 const RATE = {
   open: 0.30, wide: 0.14, squint: 0.18, tilt: 0.10, ox: 0.09, oy: 0.09, scale: 0.09, glow: 0.10,
   gx: 0.16, gy: 0.16, mOpen: 0.34, mCurve: 0.16, mW: 0.20, tongue: 0.20, wavy: 0.20,
-  winkL: 0.30, winkR: 0.30, armUp: 0.16, squash: 0.12, lean: 0.10
+  winkL: 0.30, winkR: 0.30, armUp: 0.16, squash: 0.12, lean: 0.10, sit: 0.20
 };
 
 let poseToken = 0, actUntil = 0;
@@ -450,18 +450,33 @@ function drawCreature(now, ew, blink, col) {
   ctx.fill();
   ctx.restore();
 
-  // legs
+  // legs: standing, or forward over the edge when it sits down
   const legW = ew * 0.30;
   const legCol = '#0c2b37';
-  limb(-bw * 0.20, botY - ew * 0.10, -bw * 0.22, botY + ew * 0.42 + lift, legW, legCol);
-  limb(bw * 0.20, botY - ew * 0.10, bw * 0.22, botY + ew * 0.42 - lift, legW, legCol);
+  const sit = P.sit;
+  if (sit < 0.5) {
+    limb(-bw * 0.20, botY - ew * 0.10, -bw * 0.22, botY + ew * 0.42 + lift, legW, legCol);
+    limb(bw * 0.20, botY - ew * 0.10, bw * 0.22, botY + ew * 0.42 - lift, legW, legCol);
+  } else {
+    limb(-bw * 0.20, botY - ew * 0.12, -bw * 0.26, botY + ew * 0.06 + lift, legW, legCol);
+    limb(bw * 0.20, botY - ew * 0.12, bw * 0.26, botY + ew * 0.06 - lift, legW, legCol);
+  }
   // feet
   ctx.save();
   ctx.fillStyle = legCol;
-  roundedPath(-bw * 0.22 - legW * 0.62, botY + ew * 0.36 + lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
-  ctx.fill();
-  roundedPath(bw * 0.22 - legW * 0.88, botY + ew * 0.36 - lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
-  ctx.fill();
+  if (sit < 0.5) {
+    roundedPath(-bw * 0.22 - legW * 0.62, botY + ew * 0.36 + lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+    ctx.fill();
+    roundedPath(bw * 0.22 - legW * 0.88, botY + ew * 0.36 - lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+    ctx.fill();
+  } else {
+    ctx.beginPath();
+    ctx.ellipse(-bw * 0.26, botY + ew * 0.10 + lift, legW * 0.85, legW * 0.62, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(bw * 0.26, botY + ew * 0.10 - lift, legW * 0.85, legW * 0.62, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
   ctx.restore();
 
   // body
@@ -787,6 +802,63 @@ beh('shiver', { w: 0.7, cd: 22000, moods: { sleepy: 1.4, annoyed: 1.2, bored: 0.
 beh('proud', { w: 0.9, cd: 24000, moods: { content: 2, excited: 1.4 },
   run: () => { act([{ p: S(EX.grin, { scale: 1.05, oy: -5, glow: 1.25 }), d: 900 }, { p: EX.smile, d: 500 }]); sfx('trill'); } });
 
+beh('edge_slip', { w: 1.1, cd: 15000, moods: { playful: 2.4, excited: 2, content: 1.2, bored: 1 },
+  run: () => {
+    const dir = standX >= 0 ? 1 : -1;
+    standTargetX = dir * W * 0.42;
+    act([{ p: { lean: dir * 1.6, tilt: dir * 0.14, armUp: 1, open: 1.15, wide: 0.9, mOpen: 0.55, mW: 0.6, mCurve: 0 }, d: 500 },
+         { p: { lean: -dir * 0.8, tilt: -dir * 0.06, armUp: 0.8, open: 1.1, wide: 0.5 }, d: 420 },
+         { p: S(EX.grin, { armUp: 0.2, oy: -3 }), d: 600 }], 200);
+    sfx('gasp'); setTimeout(() => sfx('trill'), 900);
+  } });
+
+beh('dangle', { w: 1, cd: 24000, moods: { playful: 2.6, excited: 2, content: 1 },
+  run: () => {
+    const dir = standX >= 0 ? 1 : -1;
+    standTargetX = dir * W * 0.40;
+    act([{ p: { oy: H * 0.16, tilt: dir * 0.2, lean: dir * 1.2, armUp: 1, open: 0.9, wide: 0.7, mOpen: 0.5, mW: 0.6, mCurve: -0.3 }, d: 900 },
+         { p: { oy: H * 0.20, tilt: dir * 0.24, armUp: 1, wide: 1, open: 1.1, mOpen: 0.62, mW: 0.55, mCurve: 0 }, d: 800 },
+         { p: { oy: H * 0.05, tilt: 0, armUp: 0.9, open: 1.05, mOpen: 0.3, mCurve: 0.3 }, d: 500 },
+         { p: S(EX.grin, { armUp: 0.2 }), d: 500 }], 300);
+    sfx('squeak'); setTimeout(() => sfx('squeak'), 900); setTimeout(() => sfx('cheer'), 2200);
+  } });
+
+beh('peer', { w: 1.2, cd: 16000, moods: { bored: 2.2, content: 1.6, sleepy: 1.4, playful: 1.4 },
+  run: () => {
+    standTargetX = (Math.random() - 0.5) * W * 0.5;
+    act([{ p: { oy: 8, tilt: 0.06, gy: 1, open: 0.85, squint: 0.25, mOpen: 0.22, mW: 0.5, mCurve: 0.1 }, d: 1100 },
+         { p: { oy: 2, gy: 0.8, open: 1.05, wide: 0.5, mOpen: 0.45, mW: 0.55, mCurve: 0 }, d: 600 },
+         { p: S(EX.smile, { gy: 0.2 }), d: 500 }], 200);
+    sfx('hmm'); setTimeout(() => sfx('gasp'), 1200);
+  } });
+
+beh('side_peek', { w: 1.1, cd: 18000, moods: { playful: 3, excited: 1.6, content: 1.2 },
+  run: () => {
+    const dir = Math.random() < 0.5 ? -1 : 1;
+    standTargetX = dir * W * 0.46;
+    act([{ p: { tilt: -dir * 0.16, lean: -dir * 0.8, gx: -dir * 0.9, open: 0.95, mOpen: 0.18, mCurve: 0.5, armUp: 0.3 }, d: 1000 },
+         { p: { tilt: -dir * 0.05, gx: -dir * 0.4, mOpen: 0.35, mCurve: 0.8, squint: 0.5 }, d: 900 }], 600);
+    sfx('pop'); setTimeout(() => sfx('giggle'), 1100);
+  } });
+
+beh('sit_down', { w: 1.4, cd: 26000, moods: { sleepy: 3.4, bored: 2, content: 1 },
+  run: () => {
+    standTargetX = (Math.random() - 0.5) * W * 0.3;
+    act([{ p: { sit: 1, oy: 4, open: 0.62, squint: 0.3, mOpen: 0.10, mCurve: 0.25, armUp: -0.1, glow: 0.85 }, d: 1400 }], 2200);
+    sfx('coo');
+    setTimeout(() => sfx('snore'), 1600);
+  } });
+
+beh('startle_back', { idle: false, cd: 4000,
+  run: () => {
+    const away = standX >= 0 ? 1 : -1;
+    standTargetX = away * W * 0.44;
+    sfx('startle');
+    act([{ p: { lean: away * 1.4, tilt: away * 0.10, oy: 6, open: 1.15, wide: 1, mOpen: 0.6, mW: 0.55, mCurve: 0, armUp: 0.9 }, d: 500 },
+         { p: { lean: away * 0.6, oy: 2, wide: 0.5, open: 1.05, mOpen: 0.3, mCurve: -0.2 }, d: 600 },
+         { p: S(EX.sad, {}), d: 500 }], 200);
+  } });
+
 // triggered behaviours
 beh('gun_duck', { idle: false, cd: 4000,
   run: (now, x) => { const away = x > 0.5 ? -1 : 1; sfx('squeak'); buzz([12, 40, 12]); act([{ p: { ox: away * W * 0.17, oy: H * 0.05, tilt: away * 0.12, scale: 0.87, open: 0.15, squint: 1, wide: 0.9, mOpen: 0.05, mCurve: -0.5, glow: 1.2 }, d: 700 }, { p: S(EX.oh, { ox: away * W * 0.06, scale: 0.95 }), d: 450 }, { p: EX.sad, d: 500 }], 200); setTimeout(() => sfx('grumble'), 1200); } });
@@ -979,7 +1051,7 @@ function mind(now) {
 
   if (!asleep) {
     if (senses.blow > 0.9 && now - (lastTrig.blow || 0) > 2600) { lastTrig.blow = now; lastInteractAt = now; onBlow(now); }
-    if (senses.loud > 0.9 && now - (lastTrig.loud || 0) > 5000) { lastTrig.loud = now; lastInteractAt = now; fire('startle_loud', now); nudge('annoyed', 0.8); }
+    if (senses.loud > 0.9 && now - (lastTrig.loud || 0) > 5000) { lastTrig.loud = now; lastInteractAt = now; fire('startle_back', now); nudge('annoyed', 0.8); }
     if (senses.whisper > 0.9 && now - (lastTrig.whisper || 0) > 9000) { lastTrig.whisper = now; lastInteractAt = now; fire('whisper_lean', now); nudge('content', 1); }
     if (senses.rhythm && mood !== 'sleepy' && now - (lastTrig.dance || 0) > 22000) { lastTrig.dance = now; fire('dance', now); }
     if (hand && hand.gun) {
