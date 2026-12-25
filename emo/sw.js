@@ -64,7 +64,7 @@ self.addEventListener('fetch', e => {
   const isCode = /\.(js|css|html|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/emo/');
   if (isCode) {
     e.respondWith(
-      fetch(req).then(r => {
+      fetch(req, { cache: 'reload' }).then(r => {
         if (r.ok) { const c = r.clone(); caches.open(V).then(x => x.put(req, c)); }
         return r;
       }).catch(() => caches.match(req))
