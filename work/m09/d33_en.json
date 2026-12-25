@@ -1,0 +1,200 @@
+{
+ "33": {
+  "name": {
+   "m": "The One Who Stands With the Man Without a Voice",
+   "f": "The One Who Stands With the Woman Without a Voice"
+  },
+  "bridge": {
+   "m": "At work one of the workers was shorted on his pay. Nobody said anything. You said it. The pay got fixed. And the man walked off without a word.",
+   "f": "One of the workers got shorted on his pay at work. The words came from you. The pay was put right. And the man walked away saying nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an office, asking about a worker's pay.",
+    "f": "A woman standing in an office, asking about a worker's pay."
+   },
+   "traits": [
+    {
+     "m": "You stand with the one who has no voice.",
+     "f": "The one who has no voice gets stood with."
+    },
+    {
+     "m": "You speak for the rights of someone absent.",
+     "f": "The rights of someone absent get spoken for."
+    },
+    {
+     "m": "You know the question to ask.",
+     "f": "The question to ask is known to you."
+    },
+    {
+     "m": "You can go unthanked.",
+     "f": "Going unthanked can be taken."
+    },
+    {
+     "m": "You would rather the right than the quiet.",
+     "f": "The right is worth more to you than the quiet."
+    },
+    {
+     "m": "You can push through the paperwork.",
+     "f": "The paperwork can be pushed through."
+    },
+    {
+     "m": "You know how to go higher.",
+     "f": "Going higher is something you know."
+    },
+    {
+     "m": "You can be thought to be meddling.",
+     "f": "Being thought to be meddling can be taken."
+    },
+    {
+     "m": "You would rather fix it than win it.",
+     "f": "Fixing it is worth more to you than winning it."
+    },
+    {
+     "m": "You are learning to say it at the right hour.",
+     "f": "Saying it at the right hour is coming easier."
+    },
+    {
+     "m": "You remember the right needs no thanks.",
+     "f": "That the right needs no thanks gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you stepped into what is not yours.",
+     "f": "Being outside your own business is how it will feel."
+    },
+    {
+     "m": "You will be told you are not responsible.",
+     "f": "Being told you are not responsible is coming."
+    },
+    {
+     "m": "You will carry another man's case.",
+     "f": "Another man's case will get carried."
+    },
+    {
+     "m": "Going unthanked will sting.",
+     "f": "The going unthanked will sting."
+    },
+    {
+     "m": "You will be told you are showing off.",
+     "f": "Showing off is what you will be told."
+    },
+    {
+     "m": "The speaking will be the regret.",
+     "f": "Speaking will be what you regret."
+    },
+    {
+     "m": "Speaking again will come hard.",
+     "f": "A second speaking will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Speak for the rights of someone absent.",
+     "f": "The rights of the absent, said out loud."
+    },
+    {
+     "m": "Go one level higher.",
+     "f": "One level higher gets gone to."
+    },
+    {
+     "m": "Fix it rather than win it.",
+     "f": "The fixing comes before the winning."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you got a worker's pay corrected after he was shorted, and he walked off without a word.",
+     "f": "At work a worker's pay got corrected after he was shorted, and he walked off without a word."
+    },
+    "love": {
+     "m": "You stood with someone in your partner's family who has no voice, and it brought them close. Once the standing there felt like too much.",
+     "f": "Someone in your partner's family without a voice got stood with, and closeness followed. Once it felt like too much."
+    },
+    "pressure": {
+     "m": "When everything presses you speak for the right fast. Then you sit following up on whether it was done.",
+     "f": "When everything presses the speaking for the right comes fast. Then the following up starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stood",
+      "f": "When You Stood"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Got Done",
+      "f": "What Got Done"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Never Came",
+      "f": "What Never Came"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Standing",
+      "f": "The Standing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You spoke about a worker's pay, and it got fixed.",
+    "f": "The words went out about a worker's pay, and the pay got fixed."
+   },
+   "step": {
+    "m": "Speak for someone with no voice today.",
+    "f": "Someone with no voice gets spoken for today."
+   }
+  }
+ }
+}

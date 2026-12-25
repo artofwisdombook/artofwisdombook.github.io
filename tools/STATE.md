@@ -744,3 +744,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d32 done x3: writes his father a page he could never say out loud; the father reads it and looks at him without a word. The voice in writing, a different room and a different instrument.
 - 33 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
 - Remaining: d33, d34, d35.
+- d33 done x3: at work a labourer's pay is shorted, nobody says anything, he says it, the pay is corrected, and the man walks off without a word. Standing with someone who has no voice, in the workplace.
+- 34 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
+- Remaining: d34, d35.
