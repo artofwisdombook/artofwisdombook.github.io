@@ -592,5 +592,203 @@
     "f": "One ending gets said before it is written today."
    }
   }
+ },
+ "3": {
+  "name": {
+   "m": "The One Who Gives the Short Number",
+   "f": "The One Who Gives the Short Number"
+  },
+  "bridge": {
+   "m": "You went abroad for work. You told your son three months. And you knew it could be a year. You came back after a year. He had been waiting for three months.",
+   "f": "Work took you abroad. Three months is what your son was told. And the knowing was there, that a year was possible. The return came after a year. Three months is what he had been waiting for."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an airport with his phone in his hand.",
+    "f": "A woman standing in an airport with her phone in her hand."
+   },
+   "traits": [
+    {
+     "m": "You give a shorter number than the truth.",
+     "f": "A number shorter than the truth gets given."
+    },
+    {
+     "m": "You know hope gets counted.",
+     "f": "That hope gets counted is known to you."
+    },
+    {
+     "m": "You can take the anger of the one who waited.",
+     "f": "The anger of the one who waited can be taken."
+    },
+    {
+     "m": "You would rather go.",
+     "f": "Going is worth more to you."
+    },
+    {
+     "m": "You can carry the cost of absence.",
+     "f": "The cost of absence can be carried."
+    },
+    {
+     "m": "You know how to explain it later.",
+     "f": "The explaining later is something you know."
+    },
+    {
+     "m": "You can accept trust getting worn.",
+     "f": "Trust getting worn can be accepted."
+    },
+    {
+     "m": "You can take the blame without answering it.",
+     "f": "The blame gets taken without an answer."
+    },
+    {
+     "m": "You can accept not being forgiven.",
+     "f": "Not being forgiven can be accepted."
+    },
+    {
+     "m": "You are learning to give the real number.",
+     "f": "Giving the real number is coming easier."
+    },
+    {
+     "m": "You remember the one who waits pays more than the one who goes.",
+     "f": "That the one who waits pays more than the one who goes gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you promised what you could not keep.",
+     "f": "Promising what you could not keep is how it will feel."
+    },
+    {
+     "m": "You will find your son counting the days.",
+     "f": "Your son counting the days will happen."
+    },
+    {
+     "m": "The look from the one who waited will stay.",
+     "f": "The waiting look will stay with you."
+    },
+    {
+     "m": "Being called a liar will sting.",
+     "f": "The word liar will sting."
+    },
+    {
+     "m": "The trust will get worn.",
+     "f": "The trust will wear."
+    },
+    {
+     "m": "The number you gave will be the regret.",
+     "f": "That number will be what you regret."
+    },
+    {
+     "m": "Going again will come hard.",
+     "f": "A second going will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give the real number.",
+     "f": "The real number gets given."
+    },
+    {
+     "m": "Call every week.",
+     "f": "The call goes out every week."
+    },
+    {
+     "m": "Take the anger of the one who waited.",
+     "f": "The anger gets heard out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you went for a year instead of three months, and the work carried on.",
+     "f": "At work a year got taken instead of three months, and the work carried on."
+    },
+    "love": {
+     "m": "You gave the person beside you a number that was not true, and it upset them. Then the two of you sat with it.",
+     "f": "The person beside you got a number that was not true, and it upset them. Then came the sitting with it."
+    },
+    "pressure": {
+     "m": "Under pressure the number comes out fast. Then you sit counting the days that went.",
+     "f": "Under pressure the number comes out quick. Then the counting of lost days starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went",
+      "f": "When You Went"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Waited",
+      "f": "Who Waited"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Came Back",
+      "f": "What Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Absence",
+      "f": "The Absence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said three months, and came back after a year.",
+    "f": "Three months is what you said, and a year is when the return came."
+   },
+   "step": {
+    "m": "Give the real number today instead of the comfortable one.",
+    "f": "The real number gets given today instead of the comfortable one."
+   }
+  }
  }
 }
