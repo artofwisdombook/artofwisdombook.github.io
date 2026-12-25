@@ -1,0 +1,200 @@
+{
+ "30": {
+  "name": {
+   "m": "The One Who Got a Reference From the Old Place",
+   "f": "The One Who Got a Reference From the Old Place"
+  },
+  "bridge": {
+   "m": "The old job wrote you a reference. The words were warm. You read it more than once.",
+   "f": "A reference came from the old job. The words in it were warm. The reading of it happened more than once."
+  },
+  "detail": {
+   "image": {
+    "m": "A printed page in a hand.",
+    "f": "A printed page on the table."
+   },
+   "traits": [
+    {
+     "m": "You read kind words about yourself more than once.",
+     "f": "Kind words about you get read more than once."
+    },
+    {
+     "m": "You accept that the place you left remembers you well.",
+     "f": "The place you left remembering you well gets accepted."
+    },
+    {
+     "m": "Deserving less is a thing you carry.",
+     "f": "The sense of deserving less gets carried."
+    },
+    {
+     "m": "You tell regard from a return.",
+     "f": "Regard and a return are not the same."
+    },
+    {
+     "m": "You can thank them without going back.",
+     "f": "Thanks can be given with no going back."
+    },
+    {
+     "m": "You sit through questions about the reason.",
+     "f": "Questions about the reason get sat through."
+    },
+    {
+     "m": "You take being called regretful.",
+     "f": "Being called regretful is yours to take."
+    },
+    {
+     "m": "You accept the praise came late.",
+     "f": "The praise coming late gets accepted."
+    },
+    {
+     "m": "You keep the page.",
+     "f": "The page gets kept."
+    },
+    {
+     "m": "You learn that worth does not depend on the place.",
+     "f": "Worth turns out not to depend on the place."
+    },
+    {
+     "m": "You think leaving kept you in their minds.",
+     "f": "You think the leaving kept you in their minds."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Deserving more is how it will feel.",
+     "f": "The feeling of deserving more will come."
+    },
+    {
+     "m": "You will read it again months later.",
+     "f": "The page will get read again months later."
+    },
+    {
+     "m": "Talk of regret will reach you.",
+     "f": "Word of your regret will get back to you."
+    },
+    {
+     "m": "You will mind the praise being late.",
+     "f": "The praise being late will land badly."
+    },
+    {
+     "m": "You will feel words give nothing back.",
+     "f": "Words will feel like they give nothing back."
+    },
+    {
+     "m": "You will remember the first day at the old job.",
+     "f": "The first day at the old job will get remembered."
+    },
+    {
+     "m": "You will ask if you should have stayed.",
+     "f": "The question of staying will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Read it once and say thank you.",
+     "f": "One reading, and thanks after it."
+    },
+    {
+     "m": "Do not hang it up.",
+     "f": "No hanging it on a wall."
+    },
+    {
+     "m": "Thank them without going back.",
+     "f": "Thanks go out with no going back."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work written praise came from an old place, and you read it more than once.",
+     "f": "At work written praise arrived from an old place, and the reading repeated."
+    },
+    "love": {
+     "m": "One of the ones you left said a good word about you, and you kept it.",
+     "f": "A good word about you came from someone left behind, and it got kept."
+    },
+    "pressure": {
+     "m": "Under pressure the doubt grows. Then the page gets read again.",
+     "f": "Under pressure the doubt gets bigger. Then comes the reading of the page."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Page",
+      "f": "The Page"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When You Read It",
+      "f": "When You Read It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Read",
+      "f": "The First Read"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Year",
+      "f": "Through the Year"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Praise came from the ones you left, you read it more than once, and nobody said you were wrong.",
+    "f": "The praise came from the ones left behind, it got read more than once, and no blame came."
+   },
+   "step": {
+    "m": "Read it once, say thank you, and do not go back.",
+    "f": "One reading, thanks after it, and no going back."
+   }
+  }
+ }
+}
