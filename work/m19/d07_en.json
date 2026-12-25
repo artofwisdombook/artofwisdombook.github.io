@@ -1,0 +1,200 @@
+{
+ "7": {
+  "name": {
+   "m": "The One Who Said It Was Finished",
+   "f": "The One Who Said It Was Finished"
+  },
+  "bridge": {
+   "m": "They brought you an old thing and wanted it mended. You looked at it and said it was finished. The words hurt. The thing stayed as it was.",
+   "f": "A man brought you an old thing and asked you to mend it. You looked at it and told him it was finished. The words hurt. The thing was never mended."
+  },
+  "detail": {
+   "image": {
+    "m": "Wood broken inside, the paint still whole.",
+    "f": "Whole paint over wood broken inside."
+   },
+   "traits": [
+    {
+     "m": "You know what can be mended from what goes out.",
+     "f": "You can tell a thing worth mending from one to let go."
+    },
+    {
+     "m": "You say the truth before you try.",
+     "f": "You say it straight before lifting a tool."
+    },
+    {
+     "m": "You see the work coming before you start.",
+     "f": "The hours ahead show themselves before you begin."
+    },
+    {
+     "m": "Your hand refuses dead work.",
+     "f": "Your hands will not work on something dead."
+    },
+    {
+     "m": "You take the anger the news brings.",
+     "f": "You can hold the anger bad news brings."
+    },
+    {
+     "m": "You know who loves the thing and who loves the man.",
+     "f": "You tell apart love for the thing and love for its owner."
+    },
+    {
+     "m": "You turn down work that would have paid.",
+     "f": "You say no to a job that would have paid well."
+    },
+    {
+     "m": "You stay on the words after the anger.",
+     "f": "You hold the same words once the anger lands."
+    },
+    {
+     "m": "You explain once and do not repeat it.",
+     "f": "One explanation, and you do not go round it again."
+    },
+    {
+     "m": "You know some things end while you are still here.",
+     "f": "You know things end and you are still standing."
+    },
+    {
+     "m": "You leave the door open for the owner.",
+     "f": "You keep the door open for whoever brought it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will say you did not try.",
+     "f": "Someone will say you never tried."
+    },
+    {
+     "m": "The hurt on a face will land on you.",
+     "f": "You will feel the hurt written on a face."
+    },
+    {
+     "m": "You will doubt you spoke too early.",
+     "f": "You will wonder if the words came too soon."
+    },
+    {
+     "m": "There will be a pull to try a little.",
+     "f": "Something in you will want to try anyway."
+    },
+    {
+     "m": "You will lose work over the words.",
+     "f": "The words will cost you a job."
+    },
+    {
+     "m": "You will keep seeing the thing after it goes out.",
+     "f": "The thing will stay with you after it is gone."
+    },
+    {
+     "m": "You will go back over every thing a close man brings.",
+     "f": "You will re-check every thing someone dear brings you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say it is finished while you can see it.",
+     "f": "Say it is finished while you can still see it."
+    },
+    {
+     "m": "Explain once and leave it.",
+     "f": "Explain once and let it be."
+    },
+    {
+     "m": "Do not work on what is dead.",
+     "f": "Do not put your hands on dead work."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work an old machine came in. You said it was finished, the manager took it badly, and it stands in the corner.",
+     "f": "An old machine came in at work. You said it was done, and the manager took it badly, and it sits unused."
+    },
+    "love": {
+     "m": "A thing with history came from beside you, and you said it would not mend, and the history stayed.",
+     "f": "A thing with a history came from beside you. You said it would not mend, and the hurt sat in the room."
+    },
+    "pressure": {
+     "m": "In the hard moment the words go dry. The hurt arrives before the reason.",
+     "f": "In the hard moment the truth sounds dry. The hurt lands before anyone asks why."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When you saw it",
+      "f": "When you saw it"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The words",
+      "f": "The words"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After the hurt",
+      "f": "After the hurt"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When you said it",
+      "f": "When you said it"
+     },
+     "items": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": {
+      "m": "In the middle",
+      "f": "In the middle"
+     },
+     "items": [
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Afterwards",
+      "f": "Afterwards"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said it was finished, it was, and the words were not taken.",
+    "f": "It was already finished, the saying cost you, and nothing came back."
+   },
+   "step": {
+    "m": "Say it is finished while you can see it, explain once, and leave the door.",
+    "f": "Say it is finished while you can see it, explain once, and keep the door open."
+   }
+  }
+ }
+}
