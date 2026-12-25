@@ -1,0 +1,200 @@
+{
+ "26": {
+  "name": {
+   "m": "The One a Visitor Came To",
+   "f": "The One a Visitor Came To"
+  },
+  "bridge": {
+   "m": "Someone from home came to see you. He looked at the room and the work. He said nothing. The quiet was a verdict.",
+   "f": "A visitor came from home. The room got looked at, and the work too. No words came out of him. The quiet turned into a verdict."
+  },
+  "detail": {
+   "image": {
+    "m": "Two chairs in a small room and two cups.",
+    "f": "Two cups on a table, two chairs close together."
+   },
+   "traits": [
+    {
+     "m": "You can let someone look without explaining.",
+     "f": "Someone can look with no explaining from you."
+    },
+    {
+     "m": "You take a verdict with no words in it.",
+     "f": "A verdict with no words in it gets taken."
+    },
+    {
+     "m": "Your life looking small is a thing you carry.",
+     "f": "The sense that your life looks small gets carried."
+    },
+    {
+     "m": "You tell pity from a judgement.",
+     "f": "Pity and a judgement are not the same."
+    },
+    {
+     "m": "You can open your house without fear.",
+     "f": "A house can be opened with no fear in it."
+    },
+    {
+     "m": "You sit through a long silence.",
+     "f": "A long silence gets sat through."
+    },
+    {
+     "m": "You take him going home and talking.",
+     "f": "Him going home and talking is yours to take."
+    },
+    {
+     "m": "You accept that he did not understand.",
+     "f": "His not understanding gets accepted."
+    },
+    {
+     "m": "You keep asking after him once he went.",
+     "f": "The asking after him goes on."
+    },
+    {
+     "m": "You learn that quiet is not always refusal.",
+     "f": "Quiet turns out not to be refusal every time."
+    },
+    {
+     "m": "You think the one who looked is still looking.",
+     "f": "You think the looking is still going on."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel your life looks small to him.",
+     "f": "Your life looking small to him will land."
+    },
+    {
+     "m": "You will hear a story he told after going back.",
+     "f": "A story told after he went back will reach you."
+    },
+    {
+     "m": "You will be ashamed to explain.",
+     "f": "The explaining will feel too much."
+    },
+    {
+     "m": "You will mind the quiet.",
+     "f": "The quiet will land badly."
+    },
+    {
+     "m": "You will feel the house was too open.",
+     "f": "The house will feel too open afterwards."
+    },
+    {
+     "m": "You will remember the two cups.",
+     "f": "The two cups will get remembered."
+    },
+    {
+     "m": "You will ask if you should have hidden something.",
+     "f": "The question of hiding something will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Open the house as it is.",
+     "f": "The house gets opened as it is."
+    },
+    {
+     "m": "Do not explain.",
+     "f": "No explaining."
+    },
+    {
+     "m": "Ask after him once he has gone.",
+     "f": "The asking after him comes another day."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone from home saw your desk and said nothing.",
+     "f": "At work a visitor from home saw your desk and said nothing."
+    },
+    "love": {
+     "m": "The family beside you came, saw the house, and no words came.",
+     "f": "The family beside you came, looked at the house, and said nothing."
+    },
+    "pressure": {
+     "m": "Under pressure you talk past what is needed. Then the quiet after it has you.",
+     "f": "Under pressure the talking runs past what is needed. Then comes the quiet after it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Visit",
+      "f": "The Day of the Visit"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Showed Him",
+      "f": "While You Showed Him"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After He Went Back",
+      "f": "After He Went Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Arrived",
+      "f": "When He Arrived"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "He saw your life, said nothing, and the quiet was a verdict.",
+    "f": "Your life got seen, no word came, and the quiet turned into a verdict."
+   },
+   "step": {
+    "m": "Open the house as it is, and do not explain.",
+    "f": "The house gets opened as it is, and no explaining follows."
+   }
+  }
+ }
+}
