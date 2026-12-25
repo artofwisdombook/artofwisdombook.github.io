@@ -1,0 +1,200 @@
+{
+ "31": {
+  "name": {
+   "m": "The One Who Warns Him",
+   "f": "The One Who Warns Him"
+  },
+  "bridge": {
+   "m": "Your friend is going into a partnership. And you saw something in the papers. You told him. He went quiet. He said he trusts the man. And you told him to read the papers again.",
+   "f": "A partnership is what your friend is going into. And something in the papers got seen by you. The word reached him. Quiet came. Trust is what he has in the man, he said. And the papers were read again, on your word."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his friend, reading the papers with him.",
+    "f": "A woman sitting with her friend, reading the papers with him."
+   },
+   "traits": [
+    {
+     "m": "You warn your friend before he loses.",
+     "f": "Your friend gets warned before he loses."
+    },
+    {
+     "m": "You say exactly what you saw.",
+     "f": "Exactly what you saw gets said."
+    },
+    {
+     "m": "You ask before you judge a man.",
+     "f": "The asking comes before judging a man."
+    },
+    {
+     "m": "You can let him trust where you do not.",
+     "f": "His trusting where you do not can be let happen."
+    },
+    {
+     "m": "One time is enough for you.",
+     "f": "Once is enough, as you see it."
+    },
+    {
+     "m": "The papers are his to decide on.",
+     "f": "The deciding stays with him."
+    },
+    {
+     "m": "A no from him does not end it.",
+     "f": "A no does not end it."
+    },
+    {
+     "m": "You can be thought to suspect everyone.",
+     "f": "Being thought to suspect everyone can be taken."
+    },
+    {
+     "m": "You know how to come back and ask.",
+     "f": "Coming back to ask is something you know."
+    },
+    {
+     "m": "You are learning to say it gentler.",
+     "f": "Saying it gentler is coming easier."
+    },
+    {
+     "m": "You remember a warning is not an accusation.",
+     "f": "That a warning is not an accusation gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you are suspecting someone.",
+     "f": "Suspecting someone is how it will feel."
+    },
+    {
+     "m": "You will find your friend defending the man.",
+     "f": "Your friend defending the man will happen."
+    },
+    {
+     "m": "You will carry a worry that is not yours.",
+     "f": "A worry that is not yours will get carried."
+    },
+    {
+     "m": "Not being heard will sting.",
+     "f": "The not being heard will sting."
+    },
+    {
+     "m": "You will be called jealous.",
+     "f": "Jealous is what you will be called."
+    },
+    {
+     "m": "The warning will be what you regret.",
+     "f": "The warning will be the regret."
+    },
+    {
+     "m": "Warning anyone again will come hard.",
+     "f": "A second warning will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say exactly what you saw.",
+     "f": "What you saw, said straight."
+    },
+    {
+     "m": "Leave the reading of it to him.",
+     "f": "The reading of it stays his."
+    },
+    {
+     "m": "Ask again afterwards.",
+     "f": "The asking comes again afterwards."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you warned a colleague about a partner, and he went back over the papers.",
+     "f": "At work a colleague got warned about a partner, and the papers got read again."
+    },
+    "love": {
+     "m": "You warned the one you live with about someone close to him, and it upset him. Then you both talked it through.",
+     "f": "The one you live with got warned about someone close to him, and it upset him. Then came the two of you talking it out."
+    },
+    "pressure": {
+     "m": "When everything presses the warning comes out sharp. Then you sit explaining what you meant.",
+     "f": "With everything pressing, sharp is how the warning lands. Then the explaining of what you meant starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Warned",
+      "f": "When You Warned"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Did After",
+      "f": "What He Did After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Warning",
+      "f": "The Warning"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You warned your friend, and he read the papers again.",
+    "f": "The warning reached your friend, and the papers got read again."
+   },
+   "step": {
+    "m": "Warn one person today about something you saw.",
+    "f": "One person gets warned today about something you saw."
+   }
+  }
+ }
+}

@@ -738,3 +738,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d30 done x3: refuses the family elder who asks him to stay quiet about something his son did - the no said to someone with power over him.
 - 31 decans, 0 problems in all three languages; 4-word runs all at or under cap 8 (arz max 7, ar max 7, en max 8); qa_join clean.
 - Egyptian pressure closers ("وبعدها بتقعد تفكر في") had also spread to 14 decans - the same template habit in arz, not only English. Rotated to varied closers.
+- d31 done x3: warns his friend about a partnership - something in the papers - and the friend says he trusts the man, then reads the papers again.
+- 32 decans, 0 problems in all three languages; 4-word at or under cap 8; qa_join clean.
+- Remaining: d32, d33, d34, d35.
