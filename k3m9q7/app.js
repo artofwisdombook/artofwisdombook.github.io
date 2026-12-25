@@ -331,9 +331,9 @@ function drawEye(cx, cy, w, h, dome, gx, gy, glow, col, lid) {
 }
 
 function drawMouth(halfW, open, curve, tongue, wavy, glow, col) {
-  const h = Math.max(2.2, open * halfW * 1.25);
+  const h = Math.max(2.6, open * halfW * 1.55);
   const N = 18;
-  const edge = (u) => curve * halfW * 0.24 * (1 - u * u) + wavy * halfW * 0.10 * Math.sin(u * Math.PI * 2.4);
+  const edge = (u) => curve * halfW * 0.36 * (1 - u * u) + wavy * halfW * 0.18 * Math.sin(u * Math.PI * 2.4);
   ctx.save();
   ctx.shadowColor = 'rgba(90,220,255,' + (0.42 * glow) + ')';
   ctx.shadowBlur = 22 * glow;
@@ -451,26 +451,32 @@ function drawCreature(now, ew, blink, col) {
 
   // shadow on the table
   ctx.save();
-  const g = ctx.createRadialGradient(0, botY + ew * 0.52, 0, 0, botY + ew * 0.52, hw * 0.62);
-  g.addColorStop(0, 'rgba(140,120,255,0.20)');
+  const g = ctx.createRadialGradient(0, botY + ew * 0.66, 0, 0, botY + ew * 0.66, hw * 0.70);
+  g.addColorStop(0, 'rgba(150,130,255,0.34)');
+  g.addColorStop(0.55, 'rgba(90,70,190,0.12)');
   g.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = g;
   ctx.beginPath();
-  ctx.ellipse(0, botY + ew * 0.52, hw * 0.52, ew * 0.14, 0, 0, Math.PI * 2);
+  ctx.ellipse(0, botY + ew * 0.66, hw * 0.60, ew * 0.20, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = 'rgba(0,0,0,0.55)';
+  ctx.beginPath();
+  ctx.ellipse(-hw * 0.21, botY + ew * 0.52, ew * 0.29, ew * 0.09, 0, 0, Math.PI * 2);
+  ctx.ellipse(hw * 0.21, botY + ew * 0.52, ew * 0.29, ew * 0.09, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
   // thin legs and cube feet
-  const legW = ew * 0.15;
+  const legW = ew * 0.24;
   const legCol = '#241c4a';
-  const footY = botY + ew * 0.34;
+  const footY = botY + ew * 0.50;
   if (sit < 0.5) {
     limb(-hw * 0.20, botY - ew * 0.06, -hw * 0.21, footY + lift, legW, legCol);
     limb(hw * 0.20, botY - ew * 0.06, hw * 0.21, footY - lift, legW, legCol);
   }
   ctx.save();
   ctx.fillStyle = '#2e2460';
-  const fs = ew * 0.30;
+  const fs = ew * 0.46;
   if (sit < 0.5) {
     roundedPath(-hw * 0.21 - fs * 0.5, footY - fs * 0.35 + lift, fs, fs, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
     ctx.fill();
@@ -555,16 +561,19 @@ function drawCreature(now, ew, blink, col) {
     ctx.save();
     ctx.shadowColor = 'rgba(120,90,255,0.5)';
     ctx.shadowBlur = 18;
-    const hg = ctx.createLinearGradient(cxh - hw * 0.12, cyh - hw * 0.14, cxh + hw * 0.12, cyh + hw * 0.14);
-    hg.addColorStop(0, '#8a76ff');
-    hg.addColorStop(1, '#312567');
+    const hg = ctx.createRadialGradient(cxh - hw * 0.06, cyh - hw * 0.08, hw * 0.02, cxh, cyh, hw * 0.20);
+    hg.addColorStop(0, '#9d8bff');
+    hg.addColorStop(0.6, '#5b47c4');
+    hg.addColorStop(1, '#2a1f60');
     ctx.fillStyle = hg;
-    roundedPath(cxh - hw * 0.13, cyh - hw * 0.16, hw * 0.26, hw * 0.32, [hw * 0.12, hw * 0.12, hw * 0.12, hw * 0.12]);
+    ctx.beginPath();
+    ctx.ellipse(cxh, cyh, hw * 0.165, hw * 0.195, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
     ctx.save();
-    ctx.fillStyle = 'rgba(10,8,30,0.85)';
-    roundedPath(cxh - hw * 0.075, cyh - hw * 0.10, hw * 0.15, hw * 0.20, [hw * 0.07, hw * 0.07, hw * 0.07, hw * 0.07]);
+    ctx.fillStyle = 'rgba(8,6,26,0.9)';
+    ctx.beginPath();
+    ctx.ellipse(cxh, cyh, hw * 0.095, hw * 0.115, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
   }
