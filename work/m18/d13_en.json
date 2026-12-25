@@ -1,0 +1,200 @@
+{
+ "13": {
+  "name": {
+   "m": "The One Who Missed the Wedding",
+   "f": "The One Who Missed the Wedding"
+  },
+  "bridge": {
+   "m": "Your sister's wedding fell in the same week as the trip. You chose the trip. The wedding went on without you. The photos reached you in another place.",
+   "f": "The same week held the trip and the wedding. The ticket was in your hand. The going took the room. The wedding carried on without you in it. Photos arrived where you were."
+  },
+  "detail": {
+   "image": {
+    "m": "A wedding photo open on a phone.",
+    "f": "A wedding photo on a phone screen in a distant room."
+   },
+   "traits": [
+    {
+     "m": "You choose the road over the occasion.",
+     "f": "The road gets chosen over the occasion."
+    },
+    {
+     "m": "You accept a celebration without you in it.",
+     "f": "A celebration without you in it gets accepted."
+    },
+    {
+     "m": "You carry your absence in the pictures.",
+     "f": "Your absence in the pictures is yours to carry."
+    },
+    {
+     "m": "You tell being present from being there.",
+     "f": "Being present and being there are not the same."
+    },
+    {
+     "m": "You can bless it from far away.",
+     "f": "A blessing can be sent from far away."
+    },
+    {
+     "m": "You take the look from the ones who came.",
+     "f": "The look from the ones who came is yours to take."
+    },
+    {
+     "m": "You sit with your mother's question on the phone.",
+     "f": "Your mother's question on the phone is one you sit with."
+    },
+    {
+     "m": "You accept that the day did not need you.",
+     "f": "The day not needing you gets accepted."
+    },
+    {
+     "m": "You stay present in words.",
+     "f": "Presence is kept in words."
+    },
+    {
+     "m": "You learn that a choice shows in the pictures.",
+     "f": "A choice turns out to show in the pictures."
+    },
+    {
+     "m": "You think the absent one stays mentioned.",
+     "f": "You think the absent one stays in the telling."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Betraying the day is how it will feel.",
+     "f": "The feeling of having betrayed the day will come."
+    },
+    {
+     "m": "You will look for yourself and not be there.",
+     "f": "Yourself will be looked for in the picture, and not found."
+    },
+    {
+     "m": "You will hear talk about your priorities.",
+     "f": "Talk about your priorities will reach you."
+    },
+    {
+     "m": "You will mind being blessed from a distance.",
+     "f": "Being blessed from a distance will land badly."
+    },
+    {
+     "m": "You will feel the call was not yours alone.",
+     "f": "The call will feel like more than yours to make."
+    },
+    {
+     "m": "You will regret one particular photo.",
+     "f": "One photo in particular will be regretted."
+    },
+    {
+     "m": "You will feel the year went by without you in it.",
+     "f": "The year will feel like it went by without you in it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Decide knowing the price.",
+     "f": "The deciding happens with the price known."
+    },
+    {
+     "m": "Bless it before the day.",
+     "f": "The blessing goes out before the day."
+    },
+    {
+     "m": "Do not over-apologise.",
+     "f": "No long apologising is owed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you travelled in a week that held something important, and the trip is what you chose.",
+     "f": "At work a week held something important, and the travelling is what got chosen."
+    },
+    "love": {
+     "m": "The person beside you had a big day in the week you flew, and you went.",
+     "f": "A big day sat beside you in the week of the flight, and the going happened anyway."
+    },
+    "pressure": {
+     "m": "Under pressure the road gets taken fast. Then you sit and count the days you missed.",
+     "f": "Under pressure the road takes the choosing fast. Then comes the counting of the missed days."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Week of the Wedding",
+      "f": "The Week of the Wedding"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "And It Went On",
+      "f": "And It Went On"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before the Trip",
+      "f": "Before the Trip"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day Itself",
+      "f": "The Day Itself"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The wedding went on without you, the photos arrived, and nobody blamed you.",
+    "f": "The day carried on without you, the photos came, and no blame came with them."
+   },
+   "step": {
+    "m": "Decide knowing the price, and bless it before the day.",
+    "f": "The deciding happens with the price known, and the blessing goes out early."
+   }
+  }
+ }
+}
