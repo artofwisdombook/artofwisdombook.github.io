@@ -1,0 +1,200 @@
+{
+ "16": {
+  "name": {
+   "m": "The One Who Says It Too Early",
+   "f": "The One Who Says It Too Early"
+  },
+  "bridge": {
+   "m": "Your nephew is walking into a marriage and you see something. You told him. He went quiet. He got up and left. Three months later he came back to ask again.",
+   "f": "Your nephew is walking into a marriage, and something got seen by you. The telling reached him. Quiet came, and then he left the room. Three months on, the asking came back to you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his nephew, saying the thing he does not want to hear.",
+    "f": "A woman sitting with her nephew, saying the thing he does not want to hear."
+   },
+   "traits": [
+    {
+     "m": "You say the hard thing at the right hour.",
+     "f": "The hard thing gets said at its own hour."
+    },
+    {
+     "m": "You wait for the other person to finish.",
+     "f": "The other person gets waited out."
+    },
+    {
+     "m": "You let the person in front of you be upset.",
+     "f": "Being upset, in front of you, is allowed."
+    },
+    {
+     "m": "You would rather still be there after it.",
+     "f": "Still being there afterwards is what you would rather."
+    },
+    {
+     "m": "You can say it without judging.",
+     "f": "It can be said without a judgement."
+    },
+    {
+     "m": "You ask before you advise.",
+     "f": "The asking comes before the advising."
+    },
+    {
+     "m": "You can take someone walking out mid-sentence.",
+     "f": "Someone walking out mid-sentence can be taken."
+    },
+    {
+     "m": "You remember it needs time.",
+     "f": "That it needs time gets remembered."
+    },
+    {
+     "m": "You wait out a slow answer.",
+     "f": "A slow answer gets waited out."
+    },
+    {
+     "m": "You are glad when someone comes back to ask.",
+     "f": "Someone coming back to ask is a glad thing."
+    },
+    {
+     "m": "You leave the door open.",
+     "f": "The door gets left open."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you frightened someone young.",
+     "f": "Frightening someone young is how it will feel."
+    },
+    {
+     "m": "You will find someone going quiet and leaving.",
+     "f": "Someone going quiet and leaving will turn up."
+    },
+    {
+     "m": "You will carry the story alone afterwards.",
+     "f": "The story will get carried alone afterwards."
+    },
+    {
+     "m": "You will be sorry about the hour.",
+     "f": "The hour will be the sorry part."
+    },
+    {
+     "m": "You will find people telling you to drop it.",
+     "f": "People telling you to drop it will turn up."
+    },
+    {
+     "m": "You will be afraid you broke something.",
+     "f": "Having broken something is what you will fear."
+    },
+    {
+     "m": "You will wait a long time for the answer.",
+     "f": "A long wait for the answer is coming."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the hard thing once.",
+     "f": "The hard thing gets said once."
+    },
+    {
+     "m": "Ask before you advise.",
+     "f": "Before any advice, the asking."
+    },
+    {
+     "m": "Leave the door open after it.",
+     "f": "The door gets left open after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you tell a new hire their work is not moving, and afterwards you wait for the answer.",
+     "f": "At work a new hire gets told their work is not moving, and afterwards the waiting for an answer starts."
+    },
+    "love": {
+     "m": "You tell the person beside you something hard about their family, and it silences them. Then you sit beside them.",
+     "f": "Something hard about their family gets said to the person beside you, and the silence comes. Then the sitting beside them."
+    },
+    "pressure": {
+     "m": "When the world presses the telling comes fast. Then you sit with the face that heard it.",
+     "f": "When the world presses the telling speeds up. Then the sitting with the face that heard it starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Went Quiet",
+      "f": "Who Went Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Came Back",
+      "f": "Who Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Telling",
+      "f": "The Telling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Left Open",
+      "f": "What You Left Open"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Waited Out",
+      "f": "What You Waited Out"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your nephew, and months later he asked again.",
+    "f": "The telling reached your nephew, and months later the question came back."
+   },
+   "step": {
+    "m": "Say something hard to someone who needs it today.",
+    "f": "Something hard gets said to someone who needs it today."
+   }
+  }
+ }
+}

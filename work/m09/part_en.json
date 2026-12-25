@@ -3166,5 +3166,401 @@
     "f": "One word that settles a room gets said today."
    }
   }
+ },
+ "16": {
+  "name": {
+   "m": "The One Who Says It Too Early",
+   "f": "The One Who Says It Too Early"
+  },
+  "bridge": {
+   "m": "Your nephew is walking into a marriage and you see something. You told him. He went quiet. He got up and left. Three months later he came back to ask again.",
+   "f": "Your nephew is walking into a marriage, and something got seen by you. The telling reached him. Quiet came, and then he left the room. Three months on, the asking came back to you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his nephew, saying the thing he does not want to hear.",
+    "f": "A woman sitting with her nephew, saying the thing he does not want to hear."
+   },
+   "traits": [
+    {
+     "m": "You say the hard thing at the right hour.",
+     "f": "The hard thing gets said at its own hour."
+    },
+    {
+     "m": "You wait for the other person to finish.",
+     "f": "The other person gets waited out."
+    },
+    {
+     "m": "You let the person in front of you be upset.",
+     "f": "Being upset, in front of you, is allowed."
+    },
+    {
+     "m": "You would rather still be there after it.",
+     "f": "Still being there afterwards is what you would rather."
+    },
+    {
+     "m": "You can say it without judging.",
+     "f": "It can be said without a judgement."
+    },
+    {
+     "m": "You ask before you advise.",
+     "f": "The asking comes before the advising."
+    },
+    {
+     "m": "You can take someone walking out mid-sentence.",
+     "f": "Someone walking out mid-sentence can be taken."
+    },
+    {
+     "m": "You remember it needs time.",
+     "f": "That it needs time gets remembered."
+    },
+    {
+     "m": "You wait out a slow answer.",
+     "f": "A slow answer gets waited out."
+    },
+    {
+     "m": "You are glad when someone comes back to ask.",
+     "f": "Someone coming back to ask is a glad thing."
+    },
+    {
+     "m": "You leave the door open.",
+     "f": "The door gets left open."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you frightened someone young.",
+     "f": "Frightening someone young is how it will feel."
+    },
+    {
+     "m": "You will find someone going quiet and leaving.",
+     "f": "Someone going quiet and leaving will turn up."
+    },
+    {
+     "m": "You will carry the story alone afterwards.",
+     "f": "The story will get carried alone afterwards."
+    },
+    {
+     "m": "You will be sorry about the hour.",
+     "f": "The hour will be the sorry part."
+    },
+    {
+     "m": "You will find people telling you to drop it.",
+     "f": "People telling you to drop it will turn up."
+    },
+    {
+     "m": "You will be afraid you broke something.",
+     "f": "Having broken something is what you will fear."
+    },
+    {
+     "m": "You will wait a long time for the answer.",
+     "f": "A long wait for the answer is coming."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the hard thing once.",
+     "f": "The hard thing gets said once."
+    },
+    {
+     "m": "Ask before you advise.",
+     "f": "Before any advice, the asking."
+    },
+    {
+     "m": "Leave the door open after it.",
+     "f": "The door gets left open after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you tell a new hire their work is not moving, and afterwards you wait for the answer.",
+     "f": "At work a new hire gets told their work is not moving, and afterwards the waiting for an answer starts."
+    },
+    "love": {
+     "m": "You tell the person beside you something hard about their family, and it silences them. Then you sit beside them.",
+     "f": "Something hard about their family gets said to the person beside you, and the silence comes. Then the sitting beside them."
+    },
+    "pressure": {
+     "m": "When the world presses the telling comes fast. Then you sit with the face that heard it.",
+     "f": "When the world presses the telling speeds up. Then the sitting with the face that heard it starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Went Quiet",
+      "f": "Who Went Quiet"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Came Back",
+      "f": "Who Came Back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Telling",
+      "f": "The Telling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Left Open",
+      "f": "What You Left Open"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Waited Out",
+      "f": "What You Waited Out"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your nephew, and months later he asked again.",
+    "f": "The telling reached your nephew, and months later the question came back."
+   },
+   "step": {
+    "m": "Say something hard to someone who needs it today.",
+    "f": "Something hard gets said to someone who needs it today."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "The One Who Asks for Himself",
+   "f": "The One Who Asks for Herself"
+  },
+  "bridge": {
+   "m": "The work got heavy and everyone came to you. Once you told the manager you needed help. He went quiet. He said yes. Nobody had expected you to ask.",
+   "f": "The work piled up and everyone came to you. Once the manager heard you needed help. Quiet came first. Then a yes. The asking was the surprise."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in front of his manager, asking for something for himself for the first time.",
+    "f": "A woman in front of her manager, asking for something for herself for the first time."
+   },
+   "traits": [
+    {
+     "m": "You can ask when you need something.",
+     "f": "The asking happens when something is needed."
+    },
+    {
+     "m": "You say what you need plainly.",
+     "f": "What is needed gets said plainly."
+    },
+    {
+     "m": "You let someone help you.",
+     "f": "Someone helping is allowed."
+    },
+    {
+     "m": "You know a request from a complaint.",
+     "f": "A request is told apart from a complaint."
+    },
+    {
+     "m": "You pick who to ask.",
+     "f": "Who gets asked is picked."
+    },
+    {
+     "m": "You give the answer room to come.",
+     "f": "Room gets given for the answer to come."
+    },
+    {
+     "m": "You ask once.",
+     "f": "It gets asked once."
+    },
+    {
+     "m": "You can take a no.",
+     "f": "A no can be taken."
+    },
+    {
+     "m": "You are learning to ask sooner.",
+     "f": "Asking sooner is being learned."
+    },
+    {
+     "m": "You remember people do not know you are tired.",
+     "f": "That people do not know you are tired gets remembered."
+    },
+    {
+     "m": "You tell the person beside you what you asked for.",
+     "f": "What you asked for gets told to the person beside you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you are burdening someone.",
+     "f": "Burdening someone is how it will feel."
+    },
+    {
+     "m": "The asking will embarrass you.",
+     "f": "The embarrassment will come with the asking."
+    },
+    {
+     "m": "You will find someone saying there is nothing.",
+     "f": "Someone saying there is nothing will turn up."
+    },
+    {
+     "m": "You will carry the sense you fell short.",
+     "f": "The sense of falling short will get carried."
+    },
+    {
+     "m": "You will find people upset that you asked.",
+     "f": "People upset that you asked will turn up."
+    },
+    {
+     "m": "You will be sorry you waited so long.",
+     "f": "The long wait will be the sorry part."
+    },
+    {
+     "m": "You will feel the asking came late.",
+     "f": "The asking will feel late."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask for something you need, once.",
+     "f": "Something you need, asked for once."
+    },
+    {
+     "m": "Say it plainly.",
+     "f": "It gets said plainly."
+    },
+    {
+     "m": "Take the help.",
+     "f": "The help gets taken."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you asked for help, and the work got lighter. Once you felt you should have asked earlier.",
+     "f": "At work help got asked for, and the work got lighter. One time the feeling was of asking too late."
+    },
+    "love": {
+     "m": "You asked the person beside you for something you need, and it brought them close. Once they felt you ask a lot.",
+     "f": "Something you need got asked of the person beside you, and it brought them close. One time it felt like a lot of asking."
+    },
+    "pressure": {
+     "m": "When the world presses you ask sooner. Then you sit with the time lost before the asking.",
+     "f": "When the world presses the asking comes sooner. Then the sitting with the time lost before it starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Asked",
+      "f": "When You Asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Changed",
+      "f": "What Changed"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Learned",
+      "f": "What You Learned"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Asking",
+      "f": "The Asking"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Were Told",
+      "f": "What You Were Told"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You asked for help, and the work got lighter.",
+    "f": "Help got asked for, and the work got lighter."
+   },
+   "step": {
+    "m": "Ask for something you need today without waiting.",
+    "f": "Something you need gets asked for today, without waiting."
+   }
+  }
  }
 }

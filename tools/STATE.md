@@ -699,3 +699,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Repair patterns that keep costing me a pass, in order of frequency: f bridge repeating an m sentence verbatim; f chals/traits/step repeating m because I only inflect the verb; cross-decan repeats in traits[7] ("بتنسى إن حد ممكن") and traits[10] ("بتحكي للي معاك") and in the life.love/life.pressure openers. Vary the FRAME, not just the verb, and check qa_partial on the merged file every decan.
 - English 4-word repeats broke again at d15 (chals "You will feel you" x9) because nine decans opened chals[0] the same way. Rewritten. Rule for the rest of the year: no two decans may open the same section with the same four words.
 - 16 decans, 0 problems in all three languages; 4-word skeletons under cap 8 in all three; qa_join clean.
+- Decans 16-17 done x3: d16 says the hard thing to his nephew walking into a marriage, the nephew leaves, and comes back months later to ask; d17 asks for help for himself for the first time - the voice spent on himself, not on the room.
+- English male lines must not contain she/her, so the person being told in d16 is a nephew in all three languages, not a niece. Check this before choosing a gendered character.
+- 18 decans, 0 problems in all three languages; 4-word skeletons under cap 8 in all three; qa_join clean.
