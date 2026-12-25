@@ -4417,8 +4417,8 @@
    ],
    "chals": [
     {
-     "m": "You will feel you were not there.",
-     "f": "The feeling of not being there will come."
+     "m": "The feeling of not being there will come.",
+     "f": "Not being there is how it will feel."
     },
     {
      "m": "You will find a screen is no substitute.",
@@ -4813,7 +4813,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you betrayed the ones you left.",
+     "m": "Betraying the ones you left is how it will land.",
      "f": "The feeling of betraying them will come."
     },
     {
@@ -5209,8 +5209,8 @@
    ],
    "chals": [
     {
-     "m": "You will feel your life looks small to him.",
-     "f": "Your life looking small to him will land."
+     "m": "Your life looking small to him will land.",
+     "f": "Looking small to him is how it will land."
     },
     {
      "m": "You will hear a story he told after going back.",
@@ -5803,7 +5803,7 @@
    ],
    "chals": [
     {
-     "m": "You will feel you sent your brother.",
+     "m": "Sending your brother is how it will sit.",
      "f": "The feeling of having sent your brother will come."
     },
     {
@@ -6134,6 +6134,204 @@
    "step": {
     "m": "Read it once, say thank you, and do not go back.",
     "f": "One reading, thanks after it, and no going back."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "The One Who Spoke at the School",
+   "f": "The One Who Spoke at the School"
+  },
+  "bridge": {
+   "m": "They asked you to talk at a school about going abroad. You told the truth. The faces changed.",
+   "f": "A school asked you to speak about going abroad. The truth is what came out. The faces in the room changed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a classroom of boys.",
+    "f": "A woman standing in front of a classroom."
+   },
+   "traits": [
+    {
+     "m": "You tell the truth to people who want a story.",
+     "f": "The truth gets told to people who want a story."
+    },
+    {
+     "m": "You accept the enthusiasm breaking.",
+     "f": "The enthusiasm breaking gets accepted."
+    },
+    {
+     "m": "Something taken from them is a thing you carry.",
+     "f": "The sense of having taken something gets carried."
+    },
+    {
+     "m": "You tell encouraging from promising.",
+     "f": "Encouraging and promising are not the same."
+    },
+    {
+     "m": "You can explain the price without frightening them.",
+     "f": "The price gets explained with no frightening in it."
+    },
+    {
+     "m": "You sit through the quiet after it.",
+     "f": "The quiet after it gets sat through."
+    },
+    {
+     "m": "You take being told you let them down.",
+     "f": "Being told you let them down is yours to take."
+    },
+    {
+     "m": "You accept some of them going anyway.",
+     "f": "Some of them going anyway gets accepted."
+    },
+    {
+     "m": "You keep asking after the ones who went.",
+     "f": "The asking after the ones who went goes on."
+    },
+    {
+     "m": "You learn that the truth is not always a gift.",
+     "f": "The truth turns out not to be a gift every time."
+    },
+    {
+     "m": "You think saying it left you responsible.",
+     "f": "You think the saying left you responsible."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A dream taken off them is how it will feel.",
+     "f": "The feeling of taking a dream will come."
+    },
+    {
+     "m": "You will see the faces change.",
+     "f": "The faces will be seen changing."
+    },
+    {
+     "m": "Talk of letting them down will reach you.",
+     "f": "Word that you let them down will get back to you."
+    },
+    {
+     "m": "You will mind if nobody goes because of it.",
+     "f": "Nobody going because of it will land badly."
+    },
+    {
+     "m": "You will feel the words were heavy.",
+     "f": "The words will feel heavy afterwards."
+    },
+    {
+     "m": "Softer words will be wondered about.",
+     "f": "The softening of it will be wondered about."
+    },
+    {
+     "m": "You will remember one face in the room.",
+     "f": "One face in the room will get remembered."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "The truth gets said one time.",
+     "f": "One telling of the truth, and no more."
+    },
+    {
+     "m": "Do not frighten them.",
+     "f": "No frightening of them."
+    },
+    {
+     "m": "Let them choose.",
+     "f": "The choosing is left to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone new asked about the way, and you told the truth, and he went quiet.",
+     "f": "At work a newcomer asked about the way, the truth got told, and the quiet came."
+    },
+    "love": {
+     "m": "The family beside you asked about the trip, and you told them what actually happened.",
+     "f": "Questions about the trip came beside you, and what actually happened is what got told."
+    },
+    "pressure": {
+     "m": "Under pressure the whole account comes out. Then you sit looking at the faces.",
+     "f": "Under pressure the whole account arrives. Then comes the looking at faces."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Talk",
+      "f": "Before the Talk"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "While You Spoke",
+      "f": "While You Spoke"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Sentence",
+      "f": "The First Sentence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "In the Room",
+      "f": "In the Room"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told the truth to a school that wanted a story, the faces changed, and nobody thanked you.",
+    "f": "The truth got told where a story was wanted, the faces changed, and no thanks came."
+   },
+   "step": {
+    "m": "Say the truth once, do not frighten them, and let them choose.",
+    "f": "The truth gets said once, no frightening follows, and the choosing is theirs."
    }
   }
  }
