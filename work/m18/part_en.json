@@ -790,5 +790,203 @@
     "f": "The real number gets given today instead of the comfortable one."
    }
   }
+ },
+ "4": {
+  "name": {
+   "m": "The One Who Leaves What He Built",
+   "f": "The One Who Leaves What She Built"
+  },
+  "bridge": {
+   "m": "You gathered a small group and built it for years. Then you left it. The people in it were hurt. They told you that you build them and then leave. You told them the time had come to go, and that the thing would carry on without you.",
+   "f": "A small group got gathered and built over years. Then it got left. Hurt is what the people in it felt. Their words were that you build them and then leave. The time had come to go, you told them, and the thing would carry on without you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an empty room he built himself.",
+    "f": "A woman standing in an empty room she built herself."
+   },
+   "traits": [
+    {
+     "m": "You leave a thing once it stands.",
+     "f": "A thing gets left once it stands."
+    },
+    {
+     "m": "You know the builder does not have to stay.",
+     "f": "That the builder does not have to stay is known to you."
+    },
+    {
+     "m": "You can take the hurt of the ones you raised.",
+     "f": "The hurt of the ones you raised can be taken."
+    },
+    {
+     "m": "You would rather it carried on without you.",
+     "f": "It carrying on without you is worth more to you."
+    },
+    {
+     "m": "You can carry being called a traitor.",
+     "f": "Being called a traitor can be carried."
+    },
+    {
+     "m": "You know how to hand over the key.",
+     "f": "Handing over the key is something you know."
+    },
+    {
+     "m": "You can sit under the accusation.",
+     "f": "The accusation can be sat under."
+    },
+    {
+     "m": "You can be doubted.",
+     "f": "Being doubted can be taken."
+    },
+    {
+     "m": "You can stay away and be at peace.",
+     "f": "Staying away and being at peace is something you know."
+    },
+    {
+     "m": "You are learning to leave earlier.",
+     "f": "Leaving earlier is coming easier."
+    },
+    {
+     "m": "You remember the thing that stands on you is not a thing.",
+     "f": "That the thing that stands on you is not a thing gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you left people you built.",
+     "f": "Leaving people you built is how it will feel."
+    },
+    {
+     "m": "You will be told you got bored.",
+     "f": "Being told you got bored is coming."
+    },
+    {
+     "m": "You will carry the sense of betrayal.",
+     "f": "The sense of betrayal will get carried."
+    },
+    {
+     "m": "Having your reasons doubted will sting.",
+     "f": "The doubting of your reasons will sting."
+    },
+    {
+     "m": "The group will change after you.",
+     "f": "The group will change behind you."
+    },
+    {
+     "m": "A day will come with regret in it.",
+     "f": "Regret will arrive on some day."
+    },
+    {
+     "m": "Building anything again will come hard.",
+     "f": "A second building will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Hand the key to someone else.",
+     "f": "The key gets handed to somebody else."
+    },
+    {
+     "m": "Say that the time has come to go.",
+     "f": "The words about the time get said."
+    },
+    {
+     "m": "Let it carry on without you.",
+     "f": "It gets let carry on without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you left a team you had built, and the team carried on without you.",
+     "f": "At work a team you had built got left, and it carried on without you."
+    },
+    "love": {
+     "m": "You left something in the house you were responsible for, and the person beside you was upset. Then the two of you sat down over it.",
+     "f": "Something in the house you were responsible for got left, and the person beside you was upset. Then came the sitting down over it."
+    },
+    "pressure": {
+     "m": "Under pressure the decision gets taken faster. Then you sit hearing the accusation.",
+     "f": "Under pressure the decision gets taken without discussion. Then the hearing of the accusation starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Left It",
+      "f": "When You Left It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What They Said",
+      "f": "What They Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Carried On",
+      "f": "What Carried On"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Handing Over",
+      "f": "The Handing Over"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You handed over the key, and the group carried on without you.",
+    "f": "The key got handed over, and the group carried on without you."
+   },
+   "step": {
+    "m": "Hand one thing to someone else today.",
+    "f": "One thing gets handed to someone else today."
+   }
+  }
  }
 }
