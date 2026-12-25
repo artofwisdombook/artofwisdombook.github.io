@@ -317,7 +317,7 @@ function drawEye(cx, cy, w, h, style, gx, gy, glow, col, lid) {
     ctx.stroke();
   } else {
     const sm = Math.min(w, h);
-    roundedPath(cx - w / 2 + gx * w * 0.06, cy - h / 2, w, h, [sm * 0.30, sm * 0.30, sm * 0.30, sm * 0.30]);
+    roundedPath(cx - w / 2 + gx * w * 0.06, cy - h / 2, w, h, [sm * 0.26, sm * 0.26, sm * 0.26, sm * 0.26]);
     ctx.fill();
   }
   ctx.restore();
@@ -461,7 +461,7 @@ function sparklePath(cx, cy, r) {
 function drawCreature(now, ew, blink, col) {
   const sq = P.squash;
   const hs = ew * 1.62 * (1 + sq * 0.05);
-  const bez = ew * 0.26;
+  const bez = ew * 0.17;
   const scr = hs - bez;
   const rad = hs * 0.34;
   const bob = Math.sin(now * 0.0016) * ew * 0.02;
@@ -516,13 +516,13 @@ function drawCreature(now, ew, blink, col) {
     ctx.translate(fx, fy);
     ctx.rotate(side * 0.10);
     ctx.fillStyle = '#16161d';
-    roundedPath(-ew * 0.78, -ew * 0.02, ew * 1.56, ew * 0.40, [ew * 0.12, ew * 0.12, ew * 0.10, ew * 0.10]);
+    roundedPath(-ew * 0.72, -ew * 0.02, ew * 1.44, ew * 0.52, [ew * 0.10, ew * 0.10, ew * 0.10, ew * 0.10]);
     ctx.fill();
     const fg = ctx.createLinearGradient(0, -ew * 0.10, 0, ew * 0.30);
     fg.addColorStop(0, '#5b4bc4');
     fg.addColorStop(1, '#2a2266');
     ctx.fillStyle = fg;
-    roundedPath(-ew * 0.74, -ew * 0.10, ew * 1.48, ew * 0.30, [ew * 0.10, ew * 0.10, ew * 0.08, ew * 0.08]);
+    roundedPath(-ew * 0.68, -ew * 0.10, ew * 1.36, ew * 0.34, [ew * 0.10, ew * 0.10, ew * 0.08, ew * 0.08]);
     ctx.fill();
     ctx.restore();
   }
@@ -530,17 +530,17 @@ function drawCreature(now, ew, blink, col) {
   // headphone band, arcing clear above the head
   ctx.save();
   ctx.strokeStyle = '#4a3d96';
-  ctx.lineWidth = ew * 0.16;
+  ctx.lineWidth = ew * 0.22;
   ctx.lineCap = 'round';
   ctx.beginPath();
-  ctx.moveTo(-hs * 1.14, -hs * 0.30);
-  ctx.quadraticCurveTo(0, -hs * 1.86, hs * 1.14, -hs * 0.30);
+  ctx.moveTo(-hs * 1.06, -hs * 0.16);
+  ctx.quadraticCurveTo(0, -hs * 1.52, hs * 1.06, -hs * 0.16);
   ctx.stroke();
   ctx.strokeStyle = 'rgba(110,235,225,0.85)';
   ctx.lineWidth = ew * 0.045;
   ctx.beginPath();
-  ctx.moveTo(-hs * 1.08, -hs * 0.38);
-  ctx.quadraticCurveTo(0, -hs * 1.90, hs * 1.08, -hs * 0.38);
+  ctx.moveTo(-hs * 1.02, -hs * 0.24);
+  ctx.quadraticCurveTo(0, -hs * 1.56, hs * 1.02, -hs * 0.24);
   ctx.stroke();
   ctx.restore();
 
@@ -560,9 +560,9 @@ function drawCreature(now, ew, blink, col) {
   // the silver bezel
   ctx.save();
   const bgr = ctx.createLinearGradient(0, topY, 0, botY);
-  bgr.addColorStop(0, '#d8d8e2');
-  bgr.addColorStop(0.42, '#a9a9b6');
-  bgr.addColorStop(1, '#71717e');
+  bgr.addColorStop(0, '#a9a9b6');
+  bgr.addColorStop(0.45, '#84848f');
+  bgr.addColorStop(1, '#5b5b66');
   ctx.fillStyle = bgr;
   roundedPath(-scr - bez * 0.55, -scr - bez * 0.55, (scr + bez * 0.55) * 2, (scr + bez * 0.55) * 2, [rad * 0.88, rad * 0.88, rad * 0.88, rad * 0.88]);
   ctx.fill();
@@ -583,10 +583,10 @@ function drawCreature(now, ew, blink, col) {
   ctx.fill();
   ctx.restore();
 
-  // headphone cups
+  // headphone cups (drawn before the shell so the shell overlaps them)
   for (const side of [-1, 1]) {
-    const cxh = side * (hs + ew * 0.16);
-    const cyh = ew * 0.06;
+    const cxh = side * (hs + ew * 0.10);
+    const cyh = ew * 0.10;
     ctx.save();
     ctx.shadowColor = 'rgba(90,70,220,0.55)';
     ctx.shadowBlur = 16;
@@ -596,13 +596,13 @@ function drawCreature(now, ew, blink, col) {
     hg.addColorStop(1, '#2f2568');
     ctx.fillStyle = hg;
     ctx.beginPath();
-    ctx.ellipse(cxh, cyh, ew * 0.40, ew * 0.50, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh, cyh, ew * 0.46, ew * 0.56, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
     ctx.save();
     ctx.fillStyle = '#14121f';
     ctx.beginPath();
-    ctx.ellipse(cxh + side * ew * 0.06, cyh, ew * 0.24, ew * 0.33, 0, 0, Math.PI * 2);
+    ctx.ellipse(cxh + side * ew * 0.08, cyh, ew * 0.27, ew * 0.36, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
   }
@@ -671,7 +671,7 @@ function render(now) {
 
   const ledgeY = H * 0.80;
   const u0 = Math.min(W * 0.86, H * 0.46);
-  const ew0 = u0 * 0.23;
+  const ew0 = u0 * 0.205;
   const feetH = ew0 * 2.85;
   const cx = W / 2 + P.ox + sway + standX;
   const cy = ledgeY - feetH + P.oy + breath;
@@ -686,12 +686,12 @@ function render(now) {
   drawLedge(ledgeY);
 
   const u = Math.min(W * 0.86, H * 0.46);
-  const ew = u * 0.23;
-  const gap = ew * 0.30;
+  const ew = u * 0.205;
+  const gap = ew * 0.40;
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
   const eh = ew * open;
-  const wEye = ew * 0.96 * (1 + P.wide * 0.05);
+  const wEye = ew * 0.66 * (1 + P.wide * 0.06);
   const dome = P.squint > 0.55;
 
   ctx.save();
