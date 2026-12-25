@@ -1,0 +1,200 @@
+{
+ "10": {
+  "name": {
+   "m": "The One Who Refused the Date",
+   "f": "The One Who Refused the Date"
+  },
+  "bridge": {
+   "m": "A job was asked of you on an impossible date. You said it could not be done in that time. It went to another man. It came back short. And you said the same number again.",
+   "f": "A job came in with an impossible date. You said it could not hold in that time. It went to someone else. What came back was short. And you gave the same number again."
+  },
+  "detail": {
+   "image": {
+    "m": "A written order with a date that does not exist.",
+    "f": "A written order, and a date that is not there."
+   },
+   "traits": [
+    {
+     "m": "You say the real date, not the one they want.",
+     "f": "You give the true date, not the one they like."
+    },
+    {
+     "m": "You stay on the number after another man falls.",
+     "f": "You hold the number after someone else fails."
+    },
+    {
+     "m": "You know hurry apart from speed.",
+     "f": "You can tell hurrying from working fast."
+    },
+    {
+     "m": "You measure the job before you promise.",
+     "f": "You size the job before making a promise."
+    },
+    {
+     "m": "You do not carry a promise you cannot keep.",
+     "f": "A promise you cannot keep does not leave your mouth."
+    },
+    {
+     "m": "You can watch another man take the job.",
+     "f": "You let the job go to someone else."
+    },
+    {
+     "m": "When a man comes back sorry, you say the same thing.",
+     "f": "When he comes back sorry, the words do not change."
+    },
+    {
+     "m": "Your name matters less to you than the work.",
+     "f": "The work matters to you more than the name."
+    },
+    {
+     "m": "You work on real time, not hopeful time.",
+     "f": "Real hours, not hopeful ones."
+    },
+    {
+     "m": "You know a short job costs more.",
+     "f": "You know what comes back short costs more."
+    },
+    {
+     "m": "You leave the door open to the man you refused.",
+     "f": "The door stays open for the one you turned down."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Another man will take the job.",
+     "f": "Someone else will take it in front of you."
+    },
+    {
+     "m": "It will come back short and you will have to say the same thing again.",
+     "f": "It will come back short and the words will be yours again."
+    },
+    {
+     "m": "People will say you would not help.",
+     "f": "Someone will call you unhelpful."
+    },
+    {
+     "m": "You will doubt the number you gave.",
+     "f": "You will question the number you gave."
+    },
+    {
+     "m": "You will fear the work goes elsewhere for good.",
+     "f": "You will fear the job is gone for good."
+    },
+    {
+     "m": "You will see the man who fell and think you could have helped.",
+     "f": "You will watch him fall and think you could have stepped in."
+    },
+    {
+     "m": "You will keep asking if you could have gone faster.",
+     "f": "You will wonder if faster was possible."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the real date.",
+     "f": "Give the true date."
+    },
+    {
+     "m": "Do not promise a time you cannot hold.",
+     "f": "Do not promise hours you cannot keep."
+    },
+    {
+     "m": "When he comes back, say the same number.",
+     "f": "When he returns, the number is the same."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The date was impossible and you said no. Another man took it, it came back short, the number stayed.",
+     "f": "You said no to a date that could not hold. Someone else took it, it came back short, the number stayed."
+    },
+    "love": {
+     "m": "The ask did not fit the time. You said so, it hurt, and the ask came back unchanged.",
+     "f": "The time asked for was not there. You said so, and it hurt, and the same ask returned."
+    },
+    "pressure": {
+     "m": "Pressure brings promises nobody counted. A promise that cannot hold becomes a debt.",
+     "f": "Pressure brings promises made in a hurry. One that cannot hold turns into a debt."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When it was asked",
+      "f": "When it was asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "When it went elsewhere",
+      "f": "When it went elsewhere"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When it came back",
+      "f": "When it came back"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When you refused",
+      "f": "When you refused"
+     },
+     "items": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": {
+      "m": "In the middle",
+      "f": "In the middle"
+     },
+     "items": [
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "After it came back",
+      "f": "After it came back"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The date was impossible, another man took it, it came back short, and the number held.",
+    "f": "The date could not hold, the job went elsewhere, it came back short, and the number stood."
+   },
+   "step": {
+    "m": "Say the real date, and when he comes back say the same number.",
+    "f": "Give the true date, and when he returns the number is the same."
+   }
+  }
+ }
+}

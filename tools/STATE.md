@@ -818,3 +818,5 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Next in m19: d9, d10, d11, then the twelve-decan report to Main.
 - 2003 (m19) d9 done x3: he finishes in half the time, someone says anyone could do it, he says nothing, and the work stays straight. 10 decans 0 problems per language, join clean.
 - d10 Egyptian written and gated: he refuses an impossible deadline, another man takes it, it comes back short, and he still says the same number. ar and en still to write, then d11, then the twelve-decan report.
+- 2003 (m19) d10 done x3: he refuses an impossible deadline, another man takes it, it comes back short, and he still says the same number. 11 decans 0 problems per language, join clean, skel 4-word max 3 (cap 8).
+- Next in m19: d11 in all three, then the twelve-decan report to Main.
