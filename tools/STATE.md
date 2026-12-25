@@ -757,3 +757,7 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   3. ESSENCE SHAPE: all 36 were "act, and consequence" with the comma-and-waw. Broke 16 into single clauses, images, flat costs (d1 d3 d5 d7 d9 d11 d13 d16 d18 d21 d24 d26 d28 d30 d32 d34). Now arz 20 two-clause, ar 10, en 20.
 - The gate forbids question marks in any line, so the "one or two as a question" idea had to become flat statements instead. Worth remembering.
 - 36 decans, 0 problems, 4-word and join clean after the fixes. Still NOT published; back with Main for his read of the changed decans.
+- Main's four small fixes, all done, and the same four were present in MSA and English and are fixed there too:
+  d8 essence m "إني" -> "إنك"; d22 essence m "إني" -> "إنك"; d19 bridge f "شربنا شاي" -> "شربتوا شاي" (MSA "شربنا" -> "شربتم"; English "Then we drank tea" -> "Then the tea came out"); d28 essence f "الحد جات" -> "الحد جه" (masculine).
+  Note: "أنا آسف" inside dialogue is correct and stays - the narration is second person, a character's quoted speech is not.
+- 36 decans, 0 problems, all gates clean. Back with Main for the deploy.
