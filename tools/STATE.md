@@ -820,3 +820,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - d10 Egyptian written and gated: he refuses an impossible deadline, another man takes it, it comes back short, and he still says the same number. ar and en still to write, then d11, then the twelve-decan report.
 - 2003 (m19) d10 done x3: he refuses an impossible deadline, another man takes it, it comes back short, and he still says the same number. 11 decans 0 problems per language, join clean, skel 4-word max 3 (cap 8).
 - Next in m19: d11 in all three, then the twelve-decan report to Main.
+- 25 Dec, Main: 2003 (m19) belongs to ANOTHER BUILDER. My m19 draft (work/m19, d6-d10 in three languages) is superseded and must not ship. Do not push m19 content. My lane from here: deploy and verify years other builders finish (m17 went out that way at v389), and any m18 leftovers Main names. 2004 and beyond stay out of my hands until Main says otherwise.
+- Confirmed at handover: app/content has no m19 file (0), complete.json is arz [8..18 with 17] and ar/en [8..16, 18] both on disk and served, and https://artofwisdombook.github.io/app/content/arz_m19.json is a 404.
+- m18 is fully closed: love section rebuilt in all three languages at v390, English male love column to they/them in m18 and m12 at v391, verified off the served files.
