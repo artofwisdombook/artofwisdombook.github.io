@@ -379,7 +379,7 @@ function drawGlyph(kind, a, prog) {
   ctx.fillStyle = '#9fe9ff';
   ctx.lineWidth = Math.max(2, W * 0.008);
   ctx.lineCap = 'round';
-  const s = Math.min(W, H) * 0.075;
+  const s = Math.min(W, H) * 0.058;
   if (kind === 'fist') {
     roundedPath(-s * 0.5, -s * 0.42, s, s * 0.84, [s * 0.22, s * 0.22, s * 0.22, s * 0.22]);
     ctx.fill();
@@ -440,8 +440,8 @@ function drawCreature(now, ew, blink, col) {
   // A cuboid head with rounded edges, a framed screen, a forehead camera,
   // over-ear headphones, two thin legs with cube feet. No arms.
   const sq = P.squash;
-  const hw = ew * 3.30 * (1 + sq * 0.06);
-  const hh = hw * 1.24 * (1 - sq * 0.06);
+  const hw = ew * 3.00 * (1 + sq * 0.06);
+  const hh = hw * 1.42 * (1 - sq * 0.06);
   const topY = -hh * 0.44;
   const botY = topY + hh;
   const rad = hw * 0.16;
@@ -530,7 +530,7 @@ function drawCreature(now, ew, blink, col) {
   ctx.restore();
 
   // the screen, and the ring around it that follows the head
-  const sw = hw * 0.76, sh = hh * 0.46, sr = rad * 0.85;
+  const sw = hw * 0.80, sh = hh * 0.44, sr = rad * 0.85;
   const sy = topY + hh * 0.42;
   ctx.save();
   ctx.fillStyle = '#05070c';
@@ -661,7 +661,7 @@ function render(now) {
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
   const eh = ew * open;
-  const wEye = ew * 0.86 * (1 + P.wide * 0.05);
+  const wEye = ew * 0.82 * (1 + P.wide * 0.05);
   const dome = P.squint > 0.55;
 
   ctx.save();
@@ -713,7 +713,7 @@ function render(now) {
       const left = fx.glyph.until - now;
       const a = Math.min(1, left / 400);
       ctx.save();
-      ctx.translate(0, ew * 1.55);
+      ctx.translate(0, geom.topY + geom.bh * 0.87);
       drawGlyph(fx.glyph.kind, a, fx.glyph.prog);
       ctx.restore();
     }
