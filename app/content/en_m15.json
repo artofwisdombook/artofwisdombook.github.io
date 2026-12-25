@@ -23,8 +23,8 @@
      "f": "You set a portion of the week aside for the work."
     },
     {
-     "m": "You would rather show a finished thing than a plan.",
-     "f": "You would rather show the thing than the plan."
+     "m": "Showing a finished thing beats showing a plan.",
+     "f": "A finished thing gets shown before a plan does."
     },
     {
      "m": "You keep each part of your life on its own plate.",
@@ -105,7 +105,7 @@
    ],
    "life": {
     "work": {
-     "m": "At work you feed the thing until it is whole and take the last portion. Take yours first once this week.",
+     "m": "At work you feed the thing until it is whole. Then you take the last portion. Take yours first once this week.",
      "f": "At work you feed the thing until it is whole and eat last. Take your portion first once this week."
     },
     "love": {
@@ -114,7 +114,7 @@
     },
     "pressure": {
      "m": "When the pressure grows you eat less and build more. Name what you are hungry for before you go on.",
-     "f": "When the pressure rises you eat less and build more. Name what you are hungry for out loud before you go on."
+     "f": "When the pressure rises you eat less and build more. Name what you are hungry for out loud. Say it before you go on."
     }
    },
    "themes": [
@@ -217,8 +217,8 @@
      "f": "You know the worth before anyone names a price."
     },
     {
-     "m": "You would rather own one good thing than rent five.",
-     "f": "You would rather hold one good thing than taste five."
+     "m": "Owning one good thing beats renting five.",
+     "f": "One good thing owned beats five rented."
     },
     {
      "m": "You measure the portion before you sit down.",
@@ -241,8 +241,8 @@
      "f": "You keep the receipts and the reasons for them."
     },
     {
-     "m": "You would rather be full once than pleased five times.",
-     "f": "You would rather be full once than pleased in five small ways."
+     "m": "Being full once beats being pleased five times.",
+     "f": "Being full once is worth more to you than being pleased five times."
     },
     {
      "m": "You hold a good thing for years without touching it.",
@@ -253,8 +253,8 @@
      "f": "You know when a price insults the thing."
     },
     {
-     "m": "You would rather be slow and fed than fast and hungry.",
-     "f": "You would rather be slow and fed than quick and hungry."
+     "m": "Being slow and fed beats being fast and hungry.",
+     "f": "Being slow and fed is worth more to you than being fast and hungry."
     }
    ],
    "chals": [
@@ -304,7 +304,7 @@
    "life": {
     "work": {
      "m": "At work you wait for the right moment and miss the meal. Take one good portion this week.",
-     "f": "At work you wait for the right moment and the meal goes by. Take one good portion before the week ends."
+     "f": "At work you wait for the right moment. The meal goes by. Take one good portion before the week ends."
     },
     "love": {
      "m": "With people close to you, the measure can look like distance. Give one thing without counting it.",
@@ -427,8 +427,8 @@
      "f": "You weigh people by what they said they would do."
     },
     {
-     "m": "You would rather be exact than be liked.",
-     "f": "You would rather be exact than liked for it."
+     "m": "Being exact beats being liked.",
+     "f": "Being exact is worth more to you than being liked."
     },
     {
      "m": "You know who ate and who was left out.",
@@ -447,8 +447,8 @@
      "f": "You see the small portion someone was handed."
     },
     {
-     "m": "You would rather be trusted with the count than be thanked.",
-     "f": "You would rather hold the count than be thanked."
+     "m": "Being trusted with the count beats being thanked.",
+     "f": "Being trusted with the count is worth more to you than being thanked."
     },
     {
      "m": "You carry a fair measure and it is heavy.",
@@ -506,7 +506,7 @@
     },
     "love": {
      "m": "With people close to you, the record can win and the evening still loses. Leave one old thing uncounted.",
-     "f": "With people close to you, the count can win the evening and lose the year. Let one old thing go uncounted."
+     "f": "With people close to you, the count can win the evening. It can lose the year. Let one old thing go uncounted."
     },
     "pressure": {
      "m": "When the pressure grows you count more and say less. Say what you actually want from the person.",
@@ -637,8 +637,8 @@
      "f": "You see where the meal will run short before it does."
     },
     {
-     "m": "You would rather be right about the whole than warm at the table.",
-     "f": "You would rather be right about the whole meal than warm at it."
+     "m": "Being right about the whole beats being warm at the table.",
+     "f": "Being right about the whole is worth more to you than being warm at the table."
     },
     {
      "m": "You keep your distance and call it clarity.",
@@ -699,7 +699,7 @@
    ],
    "life": {
     "work": {
-     "m": "At work you see the whole system and stay out of the room. Sit in it as a person once this week.",
+     "m": "At work you see the whole system. You stay out of the room. Sit in it as a person once this week.",
      "f": "At work you see the system and stay outside the room. Sit in it once this week as a person."
     },
     "love": {
@@ -839,16 +839,16 @@
      "f": "You hold a portion back until it is checked."
     },
     {
-     "m": "You would rather serve it right than serve it first.",
-     "f": "You would rather serve it right than fast."
+     "m": "Serving it right beats serving it first.",
+     "f": "Served right matters more than served first."
     },
     {
      "m": "You know which person is hungry for which news.",
      "f": "You know who is hungry for which news."
     },
     {
-     "m": "You would rather be trusted with the dish than praised for it.",
-     "f": "You would rather carry the dish than be thanked for it."
+     "m": "Being trusted with the dish beats being praised for it.",
+     "f": "Being trusted with the dish is worth more to you than being praised for it."
     }
    ],
    "chals": [
@@ -1235,16 +1235,16 @@
      "f": "You take the real sentence and leave the polite one."
     },
     {
-     "m": "You would rather be trusted with the truth than told a nice version.",
-     "f": "You would rather hear the truth than a nice version."
+     "m": "Being trusted with the truth beats being told a nice version.",
+     "f": "Being trusted with the truth is worth more to you than being told a nice version."
     },
     {
      "m": "You keep a portion of yourself out of the room.",
      "f": "You keep a portion of yourself back."
     },
     {
-     "m": "You would rather be quiet and full than loud and empty.",
-     "f": "You would rather be quiet and full than loud and thin."
+     "m": "Being quiet and full beats being loud and empty.",
+     "f": "Being quiet and full is worth more to you than being loud and empty."
     }
    ],
    "chals": [
@@ -1297,8 +1297,8 @@
      "f": "At work you hear what the meeting keeps back. Put one thing down before you leave."
     },
     "love": {
-     "m": "With people close to you, the listening can be one way. Let someone hear you for once.",
-     "f": "With people close to you, the listening runs one way. Let someone hear you once."
+     "m": "At home, the listening can be one way. Let someone hear you for once.",
+     "f": "At home, the listening runs one way. Let someone hear you once."
     },
     "pressure": {
      "m": "When the pressure grows you swallow more and say less. Say one true thing about your own day.",
@@ -1429,8 +1429,8 @@
      "f": "You feed the guest before your own plate."
     },
     {
-     "m": "You would rather be a house than a name.",
-     "f": "You would rather be a house than a name people mention."
+     "m": "Being a house beats being a name.",
+     "f": "Being a house is worth more to you than being a name."
     },
     {
      "m": "You keep the pot on the fire in case someone comes.",
@@ -1441,8 +1441,8 @@
      "f": "You hand out a key and never count what it costs."
     },
     {
-     "m": "You would rather be used than be empty.",
-     "f": "You would rather be used up than empty."
+     "m": "Being used beats being empty.",
+     "f": "Being used is worth more to you than being empty."
     }
    ],
    "chals": [
@@ -1495,8 +1495,8 @@
      "f": "At work you are the room people come to when it breaks. Take your portion before you serve the table."
     },
     "love": {
-     "m": "With people close to you, the open house can hide your own hunger. Say what you need on the plate.",
-     "f": "With people close to you, the open house can hide your hunger. Say what you need on your plate."
+     "m": "With the people you live with, the open house can hide your hunger. Say what you need on the plate.",
+     "f": "With the people you live with, the open house can hide your hunger. Say what you need on your plate."
     },
     "pressure": {
      "m": "When the pressure grows you set more plates. Set one plate for yourself first.",
@@ -1627,16 +1627,16 @@
      "f": "You know who is pretending to be full."
     },
     {
-     "m": "You would rather say what you noticed than act on it.",
-     "f": "You would rather say what you noticed than use it."
+     "m": "Saying what you noticed beats acting on it.",
+     "f": "What you noticed gets said before it gets acted on."
     },
     {
      "m": "You notice the plate nobody is passing.",
      "f": "You see the plate nobody passes."
     },
     {
-     "m": "You would rather be trusted with the hidden than praised for finding it.",
-     "f": "You would rather hold the hidden thing than be praised for finding it."
+     "m": "Being trusted with the hidden beats being praised for finding it.",
+     "f": "Being trusted with the hidden is worth more to you than being praised for finding it."
     },
     {
      "m": "You keep the water still and read what moves under it.",
@@ -1693,11 +1693,11 @@
      "f": "At work you hear what is under the meeting and stay quiet. Say one thing plainly instead."
     },
     "love": {
-     "m": "With people close to you, the unspoken thing grows. Name the thing under the table once.",
-     "f": "With people close to you, the unspoken thing gets heavier. Name what is under the table once."
+     "m": "At your own table, the unspoken thing grows. Name the thing under the table once.",
+     "f": "At your own table, the unspoken thing gets heavier. Name what is under the table once."
     },
     "pressure": {
-     "m": "When the pressure grows you go silent and read the room. Say what you see before you act on it.",
+     "m": "Under pressure you go silent and read the room. Say what you see before you act on it.",
      "f": "When the pressure rises you go quiet and read the room. Say what you see before you move."
     }
    },
@@ -1809,16 +1809,16 @@
      "f": "A silent meeting feels like a slight."
     },
     {
-     "m": "You would rather be wrong early than right late.",
-     "f": "You would rather be wrong early than late and right."
+     "m": "Being wrong early beats being right late.",
+     "f": "Being wrong early is worth more to you than being right late."
     },
     {
      "m": "Your energy lands before your judgement does.",
      "f": "Your energy gets there before your judgement."
     },
     {
-     "m": "You would rather apologise for a wrong start.",
-     "f": "You would rather say sorry for a start than for a stall."
+     "m": "Apologising for a wrong start comes first.",
+     "f": "An apology for a wrong start comes before anything else."
     },
     {
      "m": "You keep the second step slower than the first.",
@@ -1829,8 +1829,8 @@
      "f": "You know the first bite tells you about the pot."
     },
     {
-     "m": "You would rather be fed first than seated first.",
-     "f": "You would rather eat first than sit first."
+     "m": "Being fed first beats being seated first.",
+     "f": "Being fed first is worth more to you than being seated first."
     },
     {
      "m": "You carry the group's hunger before it speaks.",
@@ -1891,11 +1891,11 @@
      "f": "At work you begin before the meeting closes. Slow the second step deliberately."
     },
     "love": {
-     "m": "With people close to you, your speed can leave them at the door. Wait for one person at the start.",
-     "f": "With people close to you, your speed leaves them at the door. Wait at the door for one person."
+     "m": "In the house, your speed can leave them at the door. Wait for one person at the start.",
+     "f": "In the house, your speed leaves them at the door. Wait at the door for one person."
     },
     "pressure": {
-     "m": "When the pressure grows you move faster and eat less. Take the first bite slowly this week.",
+     "m": "In a heavy week you move faster and eat less. Take the first bite slowly this week.",
      "f": "When the pressure rises you move faster and eat less. Take the first bite slowly."
     }
    },
@@ -2027,16 +2027,16 @@
      "f": "You eat faster with someone behind you."
     },
     {
-     "m": "You would rather be chased than comfortable.",
-     "f": "You would rather be chased than settle."
+     "m": "Being chased beats being comfortable.",
+     "f": "Being chased is worth more to you than being comfortable."
     },
     {
      "m": "You keep the second helping for the person behind you.",
      "f": "You keep the second helping for whoever is behind."
     },
     {
-     "m": "You would rather be measured against someone than against nothing.",
-     "f": "You would rather be measured against someone than nothing."
+     "m": "Being measured against someone beats being against nothing.",
+     "f": "Being measured against someone is worth more to you than being against nothing."
     }
    ],
    "chals": [
@@ -2089,11 +2089,11 @@
      "f": "At work you run on a room with people in it. Put the work in plain sight."
     },
     "love": {
-     "m": "With people close to you, the race can become the meal. Share one win before you eat.",
-     "f": "With people close to you, the race can take the evening. Share one win at the table."
+     "m": "With the ones at home, the race can become the meal. Share one win before you eat.",
+     "f": "With the ones at home, the race can take the evening. Share one win at the table."
     },
     "pressure": {
-     "m": "When the pressure grows you eat faster and share less. Slow down at the next plate.",
+     "m": "When things get heavy you eat faster and share less. Slow down at the next plate.",
      "f": "When the pressure rises you eat faster and share less. Eat one bite slowly at the next plate."
     }
    },
@@ -2287,11 +2287,11 @@
      "f": "At work the far plan keeps you moving and your food goes cold. Finish one meal before the next move."
     },
     "love": {
-     "m": "With people close to you, the horizon can look like leaving. Say where you are headed before you leave.",
-     "f": "With people close to you, the horizon looks like leaving. Say where you are going first."
+     "m": "At home with them, the horizon can look like leaving. Say where you are headed before you leave.",
+     "f": "At home with them, the horizon looks like leaving. Say where you are going first."
     },
     "pressure": {
-     "m": "When the pressure grows you move further out and eat less. Sit down for one meal this week.",
+     "m": "At the worst of it you move further out and eat less. Sit down for one meal this week.",
      "f": "When the pressure rises you move further out and eat less. Sit down for one meal."
     }
    },
@@ -2423,8 +2423,8 @@
      "f": "You keep a full pantry and a small plate."
     },
     {
-     "m": "You would rather save the portion than eat it now.",
-     "f": "You would rather keep the portion than eat it now."
+     "m": "Saving the portion beats eating it now.",
+     "f": "The portion gets saved before it gets eaten."
     },
     {
      "m": "You count what you have and not what you want.",
@@ -2481,15 +2481,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work you compound the small thing and the small thing is not always the right one. Check one habit for growth this week.",
-     "f": "At work you compound the small thing and it is not always the right thing. Look at one habit and ask if it grows."
+     "m": "At work you compound the small thing. It is not always the right one. Check one habit for growth this week.",
+     "f": "At work you compound the small thing. It is not always the right thing. Look at one habit and ask if it grows."
     },
     "love": {
-     "m": "With people close to you, the quiet waiting can look like no appetite. Say what you want at the table.",
-     "f": "With people close to you, the waiting looks like having no appetite. Say what you want across the table."
+     "m": "In your own rooms, the quiet waiting can look like no appetite. Say what you want at the table.",
+     "f": "In your own rooms, the waiting looks like having no appetite. Say what you want across the table."
     },
     "pressure": {
-     "m": "When the pressure grows you hold the routine tighter. Check whether the routine still feeds you.",
+     "m": "On the hard days you hold the routine tighter. Check whether the routine still feeds you.",
      "f": "When the pressure rises you grip the routine harder. Ask whether it still feeds you."
     }
    },
@@ -2679,15 +2679,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work the standard is the whole asset and it costs you speed. Choose one project for the standard it allows.",
-     "f": "At work your standard is the whole asset and it costs you speed. Pick one project for the standard it allows."
+     "m": "At work the standard is the whole asset. It costs you speed. Choose one project for the standard it allows.",
+     "f": "At work your standard is the whole asset. It costs you speed. Pick one project for the standard it allows."
     },
     "love": {
-     "m": "With people close to you, the fault-finding can land as contempt. Eat one meal without correcting it.",
-     "f": "With people close to you, the fault-finding lands as contempt. Eat one meal and leave it alone."
+     "m": "With the people nearest you, the fault-finding can land as contempt. Eat one meal without correcting it.",
+     "f": "With the people nearest you, the fault-finding lands as contempt. Eat one meal and leave it alone."
     },
     "pressure": {
-     "m": "When the pressure grows the standard tightens and the plate empties. Eat something you did not make.",
+     "m": "In the tight weeks the standard tightens and the plate empties. Eat something you did not make.",
      "f": "When the pressure rises the standard tightens and the plate empties. Eat something someone else made."
     }
    },
@@ -2815,16 +2815,16 @@
      "f": "You do not explain choices that do not touch anyone."
     },
     {
-     "m": "You would rather own the pantry than rent it.",
-     "f": "You would rather own the pantry than borrow it."
+     "m": "Owning the pantry beats renting it.",
+     "f": "The pantry gets owned, not rented."
     },
     {
      "m": "You measure a portion against the whole store.",
      "f": "You measure the portion against the whole store."
     },
     {
-     "m": "You would rather be called cold than careless.",
-     "f": "You would rather be called cold than loose."
+     "m": "Being called cold beats being careless.",
+     "f": "Being called cold is worth more to you than being careless."
     },
     {
      "m": "You keep the door shut and the table full.",
@@ -2881,11 +2881,11 @@
      "f": "At work owning the thing keeps you steady. Look once a year at whether it still grows."
     },
     "love": {
-     "m": "With people close to you, the shut door can read as no appetite for them. Open it once this week.",
-     "f": "With people close to you, the shut door reads as no appetite. Leave it open for one evening."
+     "m": "At the family table, the shut door can read as no appetite for them. Open it once this week.",
+     "f": "At the family table, the shut door reads as no appetite. Leave it open for one evening."
     },
     "pressure": {
-     "m": "When the pressure grows you hold tighter and share less. Move one boundary on purpose.",
+     "m": "When it piles up you hold tighter and share less. Move one boundary on purpose.",
      "f": "When the pressure rises you hold tighter and share less. Loosen one boundary this week."
     }
    },
@@ -3075,15 +3075,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work the speed is real and it is not depth. Give one idea a full week before you call it.",
+     "m": "At work the speed is real. It is not depth. Give one idea a full week before you call it.",
      "f": "At work your speed is real and it is not depth. Give one idea a week before you call it."
     },
     "love": {
-     "m": "With people close to you, the leaving lands as no appetite for them. Stay for one whole meal.",
-     "f": "With people close to you, the leaving reads as no appetite. Stay through the whole meal."
+     "m": "Where you live, the leaving lands as no appetite for them. Stay for one whole meal.",
+     "f": "Where you live, the leaving reads as no appetite. Stay through the whole meal."
     },
     "pressure": {
-     "m": "When the pressure grows you open more plates. Close three before you open another.",
+     "m": "The pressure arrives and you open more plates. Close three before you open another.",
      "f": "When the pressure rises you open more plates. Close three before opening another."
     }
    },
@@ -3215,16 +3215,16 @@
      "f": "You fill plates before you fill your own."
     },
     {
-     "m": "You would rather be liked than counted.",
-     "f": "You would rather be liked than counted and you know it."
+     "m": "Being liked beats being counted.",
+     "f": "Being liked is worth more to you than being counted."
     },
     {
      "m": "You season a room until it opens.",
      "f": "You season a room until people talk."
     },
     {
-     "m": "You would rather be delightful than right.",
-     "f": "You would rather be delightful than right at the table."
+     "m": "Being delightful beats being right.",
+     "f": "Being delightful is worth more to you than being right."
     }
    ],
    "chals": [
@@ -3277,11 +3277,11 @@
      "f": "At work the room enjoys you and stops counting you. Say the unpopular thing once and stay in the room."
     },
     "love": {
-     "m": "With people close to you, the charm can stand where the truth should be. Tell one of them something plain.",
-     "f": "With people close to you, the charm stands where the truth should be. Tell one of them one plain thing."
+     "m": "At home, the charm can stand where the truth should be. Tell one of them something plain.",
+     "f": "At home, the charm stands where the truth should be. Tell one of them one plain thing."
     },
     "pressure": {
-     "m": "When the pressure grows you feed everyone and eat nothing. Take one plate for yourself.",
+     "m": "In the tight weeks you feed everyone and eat nothing. Take one plate for yourself.",
      "f": "When the pressure rises you feed everyone and eat nothing. Take one plate for yourself tonight."
     }
    },
@@ -3471,15 +3471,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work you are the one who makes the two sides hear each other. Take one meal at your own table.",
+     "m": "At work you make the two sides hear each other. Take one meal at your own table.",
      "f": "At work you make the two sides hear each other. Eat one meal at your own table."
     },
     "love": {
-     "m": "With people close to you, the moving reads as no appetite for them. Say where you are and stay for the answer.",
-     "f": "With people close to you, the moving reads as no appetite. Say where you are and wait for the answer."
+     "m": "With the people you live with, the moving reads as no appetite. Say where you are and stay for the answer.",
+     "f": "With the people you live with, moving reads as no appetite. Say where you are and wait for the answer."
     },
     "pressure": {
-     "m": "When the pressure grows you move tables again. Sit at one for a whole meal.",
+     "m": "When the money is short you move tables again. Sit at one for a whole meal.",
      "f": "When the pressure rises you change tables again. Sit at one table for a whole meal."
     }
    },
@@ -3595,8 +3595,8 @@
      "f": "You do it quietly and nobody asks."
     },
     {
-     "m": "You would rather be tired than watch someone stand out there.",
-     "f": "You would rather be hungry than let someone stand exposed."
+     "m": "Being tired beats being watch someone stand out there.",
+     "f": "Being tired is worth more to you than being watch someone stand out there."
     },
     {
      "m": "You feed the room before you sit down.",
@@ -3615,8 +3615,8 @@
      "f": "You never ask for a turn."
     },
     {
-     "m": "You would rather be needed than known.",
-     "f": "You would rather be needed than truly known."
+     "m": "Being needed beats being known.",
+     "f": "Being needed is worth more to you than being known."
     },
     {
      "m": "You measure a meal by who else ate.",
@@ -3673,11 +3673,11 @@
      "f": "At work you take the load nobody assigned. Ask first what is wanted."
     },
     "love": {
-     "m": "With people close to you, the guarding can starve the table. Let them feed you once.",
-     "f": "With people close to you, the guarding starves the table. Let them feed you for once."
+     "m": "At your own table, the guarding can starve the table. Let them feed you once.",
+     "f": "At your own table, the guarding starves the table. Let them feed you for once."
     },
     "pressure": {
-     "m": "When the pressure grows you put yourself in front of more. Eat before you stand there.",
+     "m": "Under pressure you put yourself in front of more. Eat before you stand there.",
      "f": "When the pressure rises you stand in front of more. Eat before you take your place."
     }
    },
@@ -3809,16 +3809,16 @@
      "f": "You keep the last jar and never open it."
     },
     {
-     "m": "You would rather store than serve.",
-     "f": "You would rather store the good thing than serve it."
+     "m": "Storing beats serving, as you see it.",
+     "f": "Storing comes before serving, in your view."
     },
     {
      "m": "You measure a year by what you kept.",
      "f": "You measure a year by what you kept of it."
     },
     {
-     "m": "You would rather be the archive than the guest.",
-     "f": "You would rather be the archive than the guest at the table."
+     "m": "Being the archive beats being the guest.",
+     "f": "Being the archive is worth more to you than being the guest."
     }
    ],
    "chals": [
@@ -3867,15 +3867,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work you are the memory of the place and it can swallow the work. Write the important part down and hand it on.",
-     "f": "At work you are the memory of the place and it can eat the work. Write it down and hand it on."
+     "m": "At work you are the memory of the place. It can swallow the work. Write the important part down. Hand it on.",
+     "f": "At work you are the memory of the place. It can eat the work. Write it down and hand it on."
     },
     "love": {
-     "m": "With people close to you, the kept history can stand in for the meal. Give one story back.",
-     "f": "With people close to you, the kept history stands in for the meal. Hand one story back."
+     "m": "In the house, the kept history can stand in for the meal. Give one story back.",
+     "f": "In the house, the kept history stands in for the meal. Hand one story back."
     },
     "pressure": {
-     "m": "When the pressure grows you keep more and give less. Give one thing back this week.",
+     "m": "In a heavy week you keep more and give less. Give one thing back this week.",
      "f": "When the pressure rises you keep more and give less. Give one thing back."
     }
    },
@@ -4011,8 +4011,8 @@
      "f": "You eat last and call it easy."
     },
     {
-     "m": "You would rather be calm than fed.",
-     "f": "You would rather be calm than fed yourself."
+     "m": "Being calm beats being fed.",
+     "f": "Being calm is worth more to you than being fed."
     },
     {
      "m": "You measure the evening by how settled it felt.",
@@ -4069,11 +4069,11 @@
      "f": "At work you keep the room steady and nobody notices. Spend the calm where it counts."
     },
     "love": {
-     "m": "With people close to you, the leftovers arrive first. Say the true answer once.",
-     "f": "With people close to you, the leftovers come first. Tell them one true thing."
+     "m": "With the ones at home, the leftovers arrive first. Say the true answer once.",
+     "f": "With the ones at home, the leftovers come first. Tell them one true thing."
     },
     "pressure": {
-     "m": "When the pressure grows you hold the mood of everyone in the room. Put one mood down.",
+     "m": "When things get heavy you hold the mood of everyone in the room. Put one mood down.",
      "f": "When the pressure rises you hold everyone's mood. Set one mood down."
     }
    },
@@ -4205,16 +4205,16 @@
      "f": "You eat better when someone is watching."
     },
     {
-     "m": "You would rather be seen than comfortable.",
-     "f": "You would rather be seen than settled."
+     "m": "Being seen beats being comfortable.",
+     "f": "Being seen is worth more to you than being comfortable."
     },
     {
      "m": "You measure a meal by the noise at the table.",
      "f": "You measure the meal by the noise at the table."
     },
     {
-     "m": "You would rather feed a crowd than one person.",
-     "f": "You would rather cook for a full house than for one."
+     "m": "Feeding a crowd beats feeding one person.",
+     "f": "A crowd gets fed before one person does."
     }
    ],
    "chals": [
@@ -4263,15 +4263,15 @@
    ],
    "life": {
     "work": {
-     "m": "At work you are better with an audience and the audience is not always there. Build one part of the work nobody sees.",
-     "f": "At work you are better with an audience and it is not always there. Keep one part of the work unseen."
+     "m": "At work you are better with an audience. The audience is not always there. Build one part of the work nobody sees.",
+     "f": "At work you are better with an audience. It is not always there. Keep one part of the work unseen."
     },
     "love": {
-     "m": "With people close to you, the leftovers arrive at the door. Give them the best plate once.",
-     "f": "With people close to you, the leftovers come home. Hand them the best plate once."
+     "m": "At home with them, the leftovers arrive at the door. Give them the best plate once.",
+     "f": "At home with them, the leftovers come home. Hand them the best plate once."
     },
     "pressure": {
-     "m": "When the pressure grows you fill the room and empty yourself. Do one unseen thing.",
+     "m": "At the worst of it you fill the room and empty yourself. Do one unseen thing.",
      "f": "When the pressure rises you fill the room and empty yourself. Do one thing unseen."
     }
    },
@@ -4403,16 +4403,16 @@
      "f": "You remember it later with dread."
     },
     {
-     "m": "You would rather be generous than safe.",
-     "f": "You would rather be generous than careful."
+     "m": "Being generous beats being safe.",
+     "f": "Being generous is worth more to you than being safe."
     },
     {
      "m": "You measure a month by what you gave.",
      "f": "You measure a month by what went out."
     },
     {
-     "m": "You would rather have a full room than a full purse.",
-     "f": "You would rather have a full room than a heavy purse."
+     "m": "A full room beats a full purse.",
+     "f": "A full purse is worth less to you than a full room."
     }
    ],
    "chals": [
@@ -4465,11 +4465,11 @@
      "f": "At work you make the room bigger and the bill lands on you. Put a number on the giving."
     },
     "love": {
-     "m": "With people close to you, the generosity can run past the pantry. Say the number out loud.",
-     "f": "With people close to you, the giving can outrun the pantry. Say the number out loud once."
+     "m": "In your own rooms, the generosity can run past the pantry. Say the number out loud.",
+     "f": "In your own rooms, the giving can outrun the pantry. Say the number out loud once."
     },
     "pressure": {
-     "m": "When the pressure grows you give more and count less. Stay inside the number.",
+     "m": "On the hard days you give more and count less. Stay inside the number.",
      "f": "When the pressure rises you give more and count less. Keep to the number."
     }
    },
@@ -4663,11 +4663,11 @@
      "f": "At work you take the front and nobody stops you. Choose the fight worth it."
     },
     "love": {
-     "m": "With people close to you, the defending can land as noise. Ask first whether they want it.",
-     "f": "With people close to you, the defending lands as noise. Ask first if they want it."
+     "m": "With the people nearest you, the defending can land as noise. Ask first whether they want it.",
+     "f": "With the people nearest you, the defending lands as noise. Ask first if they want it."
     },
     "pressure": {
-     "m": "When the pressure grows you fight more and eat less. Stand for one thing only.",
+     "m": "The load grows and you fight more and eat less. Stand for one thing only.",
      "f": "When the pressure rises you fight more and eat less. Stand for one thing."
     }
    },
@@ -4803,8 +4803,8 @@
      "f": "You measure twice before you serve."
     },
     {
-     "m": "You would rather be exact than easy.",
-     "f": "You would rather be exact than easy to live with."
+     "m": "Being exact beats being easy.",
+     "f": "Being exact is worth more to you than being easy."
     },
     {
      "m": "You taste for the fault before the flavour.",
@@ -4861,11 +4861,11 @@
      "f": "At work the eye for the error is the asset. Fix one thing and leave the rest alone."
     },
     "love": {
-     "m": "With people close to you, the checking can land as coldness. Eat one meal and say nothing about it.",
-     "f": "With people close to you, the checking lands as coldness. Eat one meal and hold your tongue."
+     "m": "At the family table, the checking can land as coldness. Eat one meal and say nothing about it.",
+     "f": "At the family table, the checking lands as coldness. Eat one meal and hold your tongue."
     },
     "pressure": {
-     "m": "When the pressure grows you weigh everything twice. Put the scale down at one meal.",
+     "m": "When it piles up you weigh everything twice. Put the scale down at one meal.",
      "f": "When the pressure rises you weigh everything twice. Set the scale down at one meal."
     }
    },
@@ -4997,16 +4997,16 @@
      "f": "You have been told to wait before saying it."
     },
     {
-     "m": "You would rather be exact than liked.",
-     "f": "You would rather be exact than liked at the table."
+     "m": "Being exact beats being liked.",
+     "f": "Being exact is worth more to you than being liked."
     },
     {
      "m": "You weigh the plate against the promise.",
      "f": "You weigh the plate against what was promised."
     },
     {
-     "m": "You would rather be right than comfortable.",
-     "f": "You would rather be right than comfortable at the table."
+     "m": "Being right beats being comfortable.",
+     "f": "Being right is worth more to you than being comfortable."
     }
    ],
    "chals": [
@@ -5059,11 +5059,11 @@
      "f": "At work your accuracy is the asset and the manner is the cost. Say what works before what does not."
     },
     "love": {
-     "m": "With people close to you, the checking can land as cold. Praise one thing out loud.",
-     "f": "With people close to you, the checking lands as cold. Praise one thing at the table."
+     "m": "Where you live, the checking can land as cold. Praise one thing out loud.",
+     "f": "Where you live, the checking lands as cold. Praise one thing at the table."
     },
     "pressure": {
-     "m": "When the pressure grows you audit the whole table. Eat one meal without counting.",
+     "m": "The pressure arrives and you audit the whole table. Eat one meal without counting.",
      "f": "When the pressure rises you audit the whole table. Eat one meal and do not count it."
     }
    },
@@ -5195,16 +5195,16 @@
      "f": "You call that a principle."
     },
     {
-     "m": "You would rather mend than buy.",
-     "f": "You would rather restore than replace anything."
+     "m": "Mending beats buying.",
+     "f": "Mending gets chosen over buying."
     },
     {
      "m": "You measure a thing by what it has survived.",
      "f": "You measure a thing by what it has been through."
     },
     {
-     "m": "You would rather be patient than new.",
-     "f": "You would rather wait than start fresh."
+     "m": "Being patient beats being new.",
+     "f": "Being patient is worth more to you than being new."
     }
    ],
    "chals": [
@@ -5257,11 +5257,11 @@
      "f": "At work you are the one who keeps the old system alive. Ask whether it should live."
     },
     "love": {
-     "m": "With people close to you, the mending can turn into keeping. Ask what they want for themselves.",
-     "f": "With people close to you, the mending turns into keeping. Ask them what they want."
+     "m": "At home, the mending can turn into keeping. Ask what they want for themselves.",
+     "f": "At home, the mending turns into keeping. Ask them what they want."
     },
     "pressure": {
-     "m": "When the pressure grows you repair more and eat less. Fix one thing and stop.",
+     "m": "In the tight weeks you repair more and eat less. Fix one thing and stop.",
      "f": "When the pressure rises you repair more and eat less. Fix one thing and stop there."
     }
    },
@@ -5393,16 +5393,16 @@
      "f": "You divide the plate before you take any."
     },
     {
-     "m": "You would rather be fair than full.",
-     "f": "You would rather be fair than fed."
+     "m": "Being fair beats being full.",
+     "f": "Being fair is worth more to you than being full."
     },
     {
      "m": "You measure the table before you measure your plate.",
      "f": "You measure the table before your own plate."
     },
     {
-     "m": "You would rather carry the cost than the argument.",
-     "f": "You would rather carry the cost than start the argument."
+     "m": "Carrying the cost beats carrying the argument.",
+     "f": "The cost gets carried rather than the argument."
     }
    ],
    "chals": [
@@ -5455,11 +5455,11 @@
      "f": "At work you keep the room level and nobody notices. Say what you want before anyone else."
     },
     "love": {
-     "m": "With people close to you, the fairness can starve the table. Take your portion first.",
-     "f": "With people close to you, the fairness starves the table. Serve yourself first."
+     "m": "With the people you live with, the fairness can starve the table. Take your portion first.",
+     "f": "With the people you live with, the fairness starves the table. Serve yourself first."
     },
     "pressure": {
-     "m": "When the pressure grows you balance more and eat less. Leave one plate uneven.",
+     "m": "When the money is short you balance more and eat less. Leave one plate uneven.",
      "f": "When the pressure rises you balance more and eat less. Leave one plate crooked."
     }
    },
@@ -5595,8 +5595,8 @@
      "f": "You cut the portion by the rule."
     },
     {
-     "m": "You would rather be correct than warm.",
-     "f": "You would rather be correct than kind."
+     "m": "Being correct beats being warm.",
+     "f": "Being correct is worth more to you than being warm."
     },
     {
      "m": "You measure the table by what is fair.",
@@ -5653,11 +5653,11 @@
      "f": "At work the rule is your spine and the cold is the price. Name your side before the rule."
     },
     "love": {
-     "m": "With people close to you, the fairness can land as distance. Say which side you are on.",
-     "f": "With people close to you, the fairness lands as distance. Say whose side you are on."
+     "m": "At your own table, the fairness can land as distance. Say which side you are on.",
+     "f": "At your own table, the fairness lands as distance. Say whose side you are on."
     },
     "pressure": {
-     "m": "When the pressure grows you referee more and eat less. Sit at the table you divided.",
+     "m": "Under pressure you referee more and eat less. Sit at the table you divided.",
      "f": "When the pressure rises you referee more and eat less. Sit down at the table you divided."
     }
    },
@@ -5851,11 +5851,11 @@
      "f": "At work the smoothness opens doors and buries your position. Say one thing without the wrapping."
     },
     "love": {
-     "m": "With people close to you, the softening can hide the ask. Say the plain version once.",
-     "f": "With people close to you, the softening hides the ask. Say it plainly once."
+     "m": "In the house, the softening can hide the ask. Say the plain version once.",
+     "f": "In the house, the softening hides the ask. Say it plainly once."
     },
     "pressure": {
-     "m": "When the pressure grows you soften more and ask for less. Ask plainly once.",
+     "m": "In a heavy week you soften more and ask for less. Ask plainly once.",
      "f": "When the pressure rises you soften more and ask for less. Ask plainly for one portion."
     }
    },
@@ -5987,16 +5987,16 @@
      "f": "You serve it with nothing on top."
     },
     {
-     "m": "You would rather be plain than pleasant.",
-     "f": "You would rather be plain than liked."
+     "m": "Being plain beats being pleasant.",
+     "f": "Being plain is worth more to you than being pleasant."
     },
     {
      "m": "You measure a sentence by what it costs to say.",
      "f": "You measure a sentence by what it costs to say it."
     },
     {
-     "m": "You would rather lose the room than lie to it.",
-     "f": "You would rather lose the room than soften it."
+     "m": "Losing the room beats lying to it.",
+     "f": "The room gets lost before it gets lied to."
     }
    ],
    "chals": [
@@ -6049,11 +6049,11 @@
      "f": "At work saying it plain saves time and costs you the room. Say why before the plain part."
     },
     "love": {
-     "m": "With people close to you, the plain thing can land as a slap. Say why you are saying it.",
-     "f": "With people close to you, the plain thing lands as a slap. Say why you say it."
+     "m": "With the ones at home, the plain thing can land as a slap. Say why you are saying it.",
+     "f": "With the ones at home, the plain thing lands as a slap. Say why you say it."
     },
     "pressure": {
-     "m": "When the pressure grows you go blunter and the room goes quiet. Say it plain and stop.",
+     "m": "When things get heavy you go blunter and the room goes quiet. Say it plain and stop.",
      "f": "When the pressure rises you go blunter and the room goes quiet. Say it plain and stop there."
     }
    },
@@ -6181,16 +6181,16 @@
      "f": "You can be soft and relentless in one conversation."
     },
     {
-     "m": "You would rather be trusted than known.",
-     "f": "You would rather be trusted than seen."
+     "m": "Being trusted beats being known.",
+     "f": "Being trusted is worth more to you than being known."
     },
     {
      "m": "You measure a conversation by what comes out.",
      "f": "You measure a conversation by what comes out of it."
     },
     {
-     "m": "You would rather hear the truth than tell yours.",
-     "f": "You would rather hear the truth than tell your own."
+     "m": "Hearing the truth beats telling yours.",
+     "f": "The truth gets heard before yours gets told."
     },
     {
      "m": "You eat last at a table you are holding.",
@@ -6247,11 +6247,11 @@
      "f": "At work everyone tells you and nobody sees you. Say one true thing about you."
     },
     "love": {
-     "m": "With people close to you, the listening can stand where the meal should be. Let them feed you.",
-     "f": "With people close to you, the listening stands where the meal should be. Let them put a plate in front of you."
+     "m": "At home with them, the listening can stand where the meal should be. Let them feed you.",
+     "f": "At home with them, the listening stands where the meal should be. Let them put a plate before you."
     },
     "pressure": {
-     "m": "When the pressure grows you hold more of other people and less of yourself. Put one thing down.",
+     "m": "At the worst of it you hold more of other people and less of yourself. Put one thing down.",
      "f": "When the pressure rises you hold more of others and less of yourself. Set one thing down."
     }
    },
@@ -6383,16 +6383,16 @@
      "f": "People feel the line before they name it."
     },
     {
-     "m": "You would rather be closed than careless.",
-     "f": "You would rather keep it shut than be careless."
+     "m": "Being closed beats being careless.",
+     "f": "Being closed is worth more to you than being careless."
     },
     {
      "m": "You measure a guest by how they treat the waiter.",
      "f": "You measure a guest by how they treat whoever serves."
     },
     {
-     "m": "You would rather have four at the table than twelve.",
-     "f": "You would rather seat four than twelve."
+     "m": "Four at the table beats twelve.",
+     "f": "Four at the table is worth more to you than twelve."
     }
    ],
    "chals": [
@@ -6445,11 +6445,11 @@
      "f": "At work you decide who is in the room and it shows. Open one door deliberately."
     },
     "love": {
-     "m": "With people close to you, the door can stay shut past its reason. Open it once and say why.",
-     "f": "With people close to you, the door stays shut past its reason. Open it once and explain."
+     "m": "In your own rooms, the door can stay shut past its reason. Open it once and say why.",
+     "f": "In your own rooms, the door stays shut past its reason. Open it once and explain."
     },
     "pressure": {
-     "m": "When the pressure grows you close the door wider. Leave one chair out.",
+     "m": "On the hard days you close the door wider. Leave one chair out.",
      "f": "When the pressure rises you close the door further. Leave a chair empty."
     }
    },
@@ -6585,8 +6585,8 @@
      "f": "You measure a week by what it builds toward."
     },
     {
-     "m": "You would rather be early than ready.",
-     "f": "You would rather be early than comfortable."
+     "m": "Being early beats being ready.",
+     "f": "Being early is worth more to you than being ready."
     },
     {
      "m": "You eat cold food and call it investment.",
@@ -6643,11 +6643,11 @@
      "f": "At work the five-year plan is the engine. Name the ninety-day piece of it."
     },
     "love": {
-     "m": "With people close to you, the future can take the evening. Eat one meal that is only tonight.",
-     "f": "With people close to you, the future takes the evening. Eat one meal that belongs to tonight."
+     "m": "With the people nearest you, the future can take the evening. Eat one meal that is only tonight.",
+     "f": "With the people nearest you, the future takes the evening. Eat one meal that belongs to tonight."
     },
     "pressure": {
-     "m": "When the pressure grows you move further ahead. Sit at the table you are at.",
+     "m": "The load grows and you move further ahead. Sit at the table you are at.",
      "f": "When the pressure rises you move further ahead. Sit at the table you are sitting at."
     }
    },
@@ -6779,8 +6779,8 @@
      "f": "You put it on the table and stand there."
     },
     {
-     "m": "You would rather be loud than false.",
-     "f": "You would rather be loud than agreeable."
+     "m": "Being loud beats being false.",
+     "f": "Being loud is worth more to you than being false."
     },
     {
      "m": "You measure a meal by how honest it was.",
@@ -6841,11 +6841,11 @@
      "f": "At work the sentence lands and the room goes silent. Stay through the quiet."
     },
     "love": {
-     "m": "With people close to you, the fast anger leaves a mark. Stay for the meal after it.",
-     "f": "With people close to you, quick anger leaves a mark. Stay for the meal after."
+     "m": "At the family table, the fast anger leaves a mark. Stay for the meal after it.",
+     "f": "At the family table, quick anger leaves a mark. Stay for the meal after."
     },
     "pressure": {
-     "m": "When the pressure grows you say more and stay less. Sit down after the sentence.",
+     "m": "When it piles up you say more and stay less. Sit down after the sentence.",
      "f": "When the pressure rises you say more and stay less. Sit down once you have said it."
     }
    },
@@ -7039,11 +7039,11 @@
      "f": "At work you teach the room and it learns. Leave one thing untaught."
     },
     "love": {
-     "m": "With people close to you, the lesson can stand where the meal should be. Eat first and teach later.",
-     "f": "With people close to you, the lesson stands where the meal should be. Eat first and teach after."
+     "m": "Where you live, the lesson can stand where the meal should be. Eat first and teach later.",
+     "f": "Where you live, the lesson stands where the meal should be. Eat first and teach after."
     },
     "pressure": {
-     "m": "When the pressure grows you teach more and eat less. Put the lesson down at one meal.",
+     "m": "The pressure arrives and you teach more and eat less. Put the lesson down at one meal.",
      "f": "When the pressure rises you teach more and eat less. Put the lesson down once."
     }
    },
