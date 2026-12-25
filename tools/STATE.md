@@ -778,3 +778,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - 18 decans, 0 problems per language, 4-word under cap, join clean. Reported to Main at eighteen.
 - d18 done x3: they ask why a colleague left, he explains, the reason is true, and the room narrows afterwards.
 - 19 decans, 0 problems per language, 4-word under cap, join clean.
+- m18 decans 19-23: d19 hides being sick abroad so nobody calls him back; d20 pays back the man who lent him the fare, at a bad time, and the room afterwards is empty; d21 turns down a job back home and the road becomes one road; d22 his nephew is born and he sees him on a screen; d23 throws away the return ticket he kept in a drawer for two years.
+- 24 decans, 0 problems per language, 4-word under cap, join clean. Report at twenty-four due.
+- Drift watch for the rest of the year: English traits[2] "You carry the sense ..." and life.love "The person beside you ..." both climbed to 9 at decan 23 and had to be rotated. arz/ar life.pressure opener also collides with earlier decans if left alone.

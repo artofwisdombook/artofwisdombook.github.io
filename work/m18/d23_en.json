@@ -1,0 +1,200 @@
+{
+ "23": {
+  "name": {
+   "m": "The One Who Threw the Return Ticket Away",
+   "f": "The One Who Threw the Return Ticket Away"
+  },
+  "bridge": {
+   "m": "The ticket sat in a drawer for two years. The day you cleared the drawer, you threw it out. Nobody knew.",
+   "f": "A drawer held that ticket for two years. The clearing out is when it went. Word of it reached nobody."
+  },
+  "detail": {
+   "image": {
+    "m": "An open drawer and old paper.",
+    "f": "An open drawer, old paper being lifted out."
+   },
+   "traits": [
+    {
+     "m": "You close a door quietly.",
+     "f": "A door gets closed quietly."
+    },
+    {
+     "m": "You accept a decision ending with no words.",
+     "f": "A decision ending with no words gets accepted."
+    },
+    {
+     "m": "The hiding of it is something you carry.",
+     "f": "The sense of having hidden it gets carried."
+    },
+    {
+     "m": "You tell hope from hanging on.",
+     "f": "Hope and hanging on are not the same."
+    },
+    {
+     "m": "You can finish without announcing it.",
+     "f": "The finishing happens with no announcement."
+    },
+    {
+     "m": "You sit through the question if anyone saw.",
+     "f": "The question, if anyone saw, gets sat through."
+    },
+    {
+     "m": "You take being read as cold.",
+     "f": "Being read as cold is yours to take."
+    },
+    {
+     "m": "You accept the drawer is empty now.",
+     "f": "The drawer being empty gets accepted."
+    },
+    {
+     "m": "You keep remembering the shape of it.",
+     "f": "The shape of it keeps coming back."
+    },
+    {
+     "m": "You learn that going back is a decision, not a paper.",
+     "f": "Going back turns out to be a decision, not a paper."
+    },
+    {
+     "m": "You think throwing it away kept you quiet.",
+     "f": "You think the throwing kept you quiet."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you threw hope away.",
+     "f": "The feeling of throwing hope away will come."
+    },
+    {
+     "m": "You will think of the ticket later.",
+     "f": "The ticket will come back to mind later."
+    },
+    {
+     "m": "You will hear that you got cold.",
+     "f": "Talk of you going cold will reach you."
+    },
+    {
+     "m": "You will mind the empty drawer.",
+     "f": "The empty drawer will land badly."
+    },
+    {
+     "m": "You will fear asking yourself why.",
+     "f": "Asking yourself why will be feared."
+    },
+    {
+     "m": "You will feel the decision was made alone.",
+     "f": "The decision will feel made alone."
+    },
+    {
+     "m": "You will ask if you should have kept it.",
+     "f": "The question of keeping it will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Throw it away understanding it.",
+     "f": "The throwing happens with the meaning understood."
+    },
+    {
+     "m": "Do not hide the reason.",
+     "f": "No hiding of the reason."
+    },
+    {
+     "m": "Accept the empty drawer.",
+     "f": "The empty drawer gets accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you kept a door open for years, and the day you closed it nobody knew.",
+     "f": "At work a door stayed open for years, and the closing went unnoticed."
+    },
+    "love": {
+     "m": "Going back was still thought possible beside you, and an ordinary day is when it closed.",
+     "f": "The going back was still alive in his head, and an ordinary day is when it closed."
+    },
+    "pressure": {
+     "m": "Under pressure the closing comes fast. Then you sit remembering what you threw out.",
+     "f": "Under pressure the closing wins. Then comes the remembering of what went out."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Drawer",
+      "f": "The Drawer"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Cleared It",
+      "f": "The Day You Cleared It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Opening the Drawer",
+      "f": "Opening the Drawer"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midday",
+      "f": "Midday"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You threw the return ticket out, the drawer stayed open, and nobody knew.",
+    "f": "The return ticket went out, the drawer stayed open, and nobody knew."
+   },
+   "step": {
+    "m": "Throw it out understanding it, and do not hide the reason.",
+    "f": "The throwing happens with the meaning understood, and the reason stays unhidden."
+   }
+  }
+ }
+}
