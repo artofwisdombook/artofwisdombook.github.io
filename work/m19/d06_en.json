@@ -1,0 +1,200 @@
+{
+ "6": {
+  "name": {
+   "m": "The One Who Knew What the Boy Could Carry",
+   "f": "The One Who Knew What the Boy Could Carry"
+  },
+  "bridge": {
+   "m": "The new boy wanted to carry with you. You gave him a load the size of his hands. You did not help him with it. A year on he carried double that alone.",
+   "f": "The new boy asked to carry with you. You gave him a small load. You left him to carry it alone. A year on he carried double in front of you."
+  },
+  "detail": {
+   "image": {
+    "m": "A big hand lets a small hand carry.",
+    "f": "A small hand carrying, a big hand beside it not helping."
+   },
+   "traits": [
+    {
+     "m": "You size the load to the hands that carry it.",
+     "f": "You match the weight to the hands holding it."
+    },
+    {
+     "m": "You let the one learning get it wrong alone.",
+     "f": "You leave a learner to try it alone."
+    },
+    {
+     "m": "You know helping apart from carrying.",
+     "f": "You can tell helping from taking it over."
+    },
+    {
+     "m": "Your thumb knows before your eye does.",
+     "f": "Your fingers know before your eyes catch up."
+    },
+    {
+     "m": "You stop at the first sound the material makes.",
+     "f": "You stop the moment the wood complains."
+    },
+    {
+     "m": "The work looks easy and people think it was.",
+     "f": "Your hands stay light and the work reads as nothing."
+    },
+    {
+     "m": "You let another man take the credit.",
+     "f": "You stand back and let someone else be thanked."
+    },
+    {
+     "m": "You remember the last thing that broke while you pull.",
+     "f": "What broke before is in your hands while you work."
+    },
+    {
+     "m": "You know when to hand the job over.",
+     "f": "You know the point where it stops being yours."
+    },
+    {
+     "m": "You see the limit in another man's face before he does.",
+     "f": "You read the limit on a face before it is spoken."
+    },
+    {
+     "m": "Your hand stays open when the work is done.",
+     "f": "Your hands do not close after the job."
+    }
+   ],
+   "chals": [
+    {
+     "m": "It will sit badly that you left the boy alone.",
+     "f": "It will sit badly, walking off and leaving him."
+    },
+    {
+     "m": "People will say you did not help.",
+     "f": "Someone will tell you that was no help."
+    },
+    {
+     "m": "You will watch him get it wrong and say nothing.",
+     "f": "You will see the mistake forming and stay quiet."
+    },
+    {
+     "m": "You will worry about the next load he takes.",
+     "f": "The weight he picks up next will worry you."
+    },
+    {
+     "m": "You will think someone should have told him.",
+     "f": "You will think a word was owed to him."
+    },
+    {
+     "m": "He will ask for more than his hands can take.",
+     "f": "He will want more than his hands can hold."
+    },
+    {
+     "m": "You will look at his hands and ask yourself if it was too much.",
+     "f": "You will check his hands and wonder if you gave him too much."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Size the load to the hands.",
+     "f": "Give him what his hands can take."
+    },
+    {
+     "m": "Let the learner try it.",
+     "f": "Leave the learning to him."
+    },
+    {
+     "m": "Do not carry it for him.",
+     "f": "Do not lift it for him."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A young one was learning. You gave him what his hands could take, and a year on he carries more.",
+     "f": "At work a young one was learning. He got a job his hands could take, and a year on he carries more than you."
+    },
+    "love": {
+     "m": "Something hard was being done beside you. You did not step in, and afterwards it was done without you.",
+     "f": "A hard thing was being done next to you. You stayed out of it, and it was finished on its own."
+    },
+    "pressure": {
+     "m": "When the clock tightens the hand wants to help. The one learning stands still.",
+     "f": "When the clock tightens you want to take it from him. The boy stands there waiting for a sign."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The first load",
+      "f": "The first load"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The year after",
+      "f": "The year after"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "The big hand",
+      "f": "The big hand"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When you let go",
+      "f": "When you let go"
+     },
+     "items": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": {
+      "m": "In the middle",
+      "f": "In the middle"
+     },
+     "items": [
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A year on",
+      "f": "A year on"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "A load the size of small hands, and a year on a bigger hand.",
+    "f": "A small load for his hands, and the hands grew."
+   },
+   "step": {
+    "m": "Size the load to the hands, and let the boy carry it alone.",
+    "f": "Size the load to his hands, and let the boy carry it himself."
+   }
+  }
+ }
+}
