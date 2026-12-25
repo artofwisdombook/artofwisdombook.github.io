@@ -1,0 +1,200 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Says What No One Says",
+   "f": "The One Who Says What Nobody Else Will"
+  },
+  "bridge": {
+   "m": "At the table everyone is talking about ordinary things. There is one thing no one goes near. You put the fork down and asked. The table went quiet for a moment. Then the talk came back, different. Nobody thanked you for the question, and everyone knew it had been said.",
+   "f": "At the table the talk is all ordinary things. One thing gets left alone by everyone. The fork went down and the question came from you. For a moment the table was quiet. Then the talk returned, different. No thank you arrived, and everyone knew it had been said."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the table saying the thing everyone is quiet about.",
+    "f": "A woman at the table saying the thing everyone is quiet about."
+   },
+   "traits": [
+    {
+     "m": "You know the thing everyone circles.",
+     "f": "The thing everyone circles is known to you."
+    },
+    {
+     "m": "You ask the question no one wants asked.",
+     "f": "The question no one wants gets asked by you."
+    },
+    {
+     "m": "You say the truth quietly, not loudly.",
+     "f": "The truth comes out quietly, not loudly."
+    },
+    {
+     "m": "You know when talking helps.",
+     "f": "When talking helps is something you know."
+    },
+    {
+     "m": "You hear the answer before you reply.",
+     "f": "The answer gets heard before the reply."
+    },
+    {
+     "m": "You accept that someone may be upset by the words.",
+     "f": "Someone being upset by the words is accepted."
+    },
+    {
+     "m": "You tell the one who needs to know from the one who is not ready.",
+     "f": "The one who needs to know is told apart from the one who is not ready."
+    },
+    {
+     "m": "You say what you see, not what people want.",
+     "f": "What you see gets said, not what people want."
+    },
+    {
+     "m": "You would rather say it once and leave it.",
+     "f": "Saying it once and leaving it is what you prefer."
+    },
+    {
+     "m": "You know how to be quiet after you speak.",
+     "f": "Being quiet after speaking is something you know."
+    },
+    {
+     "m": "You carry the reaction alone.",
+     "f": "The reaction gets carried alone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be the one who said it, and no one will thank you.",
+     "f": "The one who said it will be you, and no thanks will come."
+    },
+    {
+     "m": "You will be hurt by the reaction you did not expect.",
+     "f": "The reaction will hurt, because you expected another one."
+    },
+    {
+     "m": "You will get used to the truth and forget it can frighten people.",
+     "f": "Saying the truth will become habit, and its fear will be forgotten."
+    },
+    {
+     "m": "You will find yourself talking about things that are not yours.",
+     "f": "Talking about things that are not yours will happen."
+    },
+    {
+     "m": "You will be afraid to say one thing and stay quiet after.",
+     "f": "One thing will frighten you, and the quiet will follow it."
+    },
+    {
+     "m": "You will feel your voice is what runs the house.",
+     "f": "Your voice will start to feel like what runs the house."
+    },
+    {
+     "m": "You will find people who love your words and people who fear them.",
+     "f": "Some will love your words, and some will fear them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the thing in the room that no one says.",
+     "f": "The thing in the room that no one says gets said."
+    },
+    {
+     "m": "Ask one hard question calmly.",
+     "f": "One hard question gets asked calmly."
+    },
+    {
+     "m": "After you speak, be quiet and listen.",
+     "f": "After the speaking, the quiet and the listening."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you are the one who says in the meeting that the plan is not working. After the meeting you sit wondering whether you should have kept quiet.",
+     "f": "At work the one who says in the meeting that the plan is not working is you. After the meeting the wondering starts about whether the quiet would have been better."
+    },
+    "love": {
+     "m": "You tell the person beside you the truth they do not want, and it hurts them. At night they ask themselves why you are the only one who says it.",
+     "f": "The truth they do not want gets told to the person beside you, and it hurts them. At night the question comes to them, why you are the only one who says it."
+    },
+    "pressure": {
+     "m": "When the world presses the voice rises, and people wait for your word. Afterwards you sit in the car and say nothing.",
+     "f": "When the world presses the voice goes up, and everyone waits for the word from you. Afterwards the car and the silence in it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Asked",
+      "f": "When You Asked"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said what no one said, and no one thanked you.",
+    "f": "The words nobody else would say came from you, and the thanks did not come."
+   },
+   "step": {
+    "m": "Say one thing today you have been quiet about.",
+    "f": "One thing you have been quiet about gets said today."
+   }
+  }
+ }
+}

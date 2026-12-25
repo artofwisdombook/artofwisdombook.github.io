@@ -1,0 +1,200 @@
+{
+ "6": {
+  "name": {
+   "m": "The One Who Says the Idea Will Not Work",
+   "f": "The One Who Says the Idea Will Not Hold"
+  },
+  "bridge": {
+   "m": "Your colleague put his idea up in the meeting. Everyone said it was good. You said it will not work and why. The meeting went quiet. Your colleague looked at you. Afterwards you went to him and the two of you rebuilt it from the start. You did not leave until it was moving.",
+   "f": "In the meeting your colleague put his idea up in front of everyone. Everyone thought it was good. The words it will not work came from you, with the reason. Nobody spoke for a moment. His eyes came to you. Afterwards his desk is where you went, and the two of you rebuilt it from the start. Nobody left until it was moving."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a meeting telling a colleague the idea will not work.",
+    "f": "A woman in a meeting telling a colleague the idea will not work."
+   },
+   "traits": [
+    {
+     "m": "You give your view in the meeting, not after it.",
+     "f": "The view goes out in the meeting, not after it."
+    },
+    {
+     "m": "You explain why, not just that.",
+     "f": "The why gets explained, not just the that."
+    },
+    {
+     "m": "You would rather tell your colleague the truth than watch him go wrong.",
+     "f": "Telling your colleague the truth beats watching him go wrong."
+    },
+    {
+     "m": "You sit after the meeting and fix it with the one you disagreed with.",
+     "f": "The fixing happens after the meeting, with the one you disagreed with."
+    },
+    {
+     "m": "You separate the idea from the person.",
+     "f": "The idea gets separated from the person."
+    },
+    {
+     "m": "You take the objection to your own idea the same way.",
+     "f": "An objection to your own idea gets taken the same way."
+    },
+    {
+     "m": "You can disagree without embarrassing anyone.",
+     "f": "Disagreeing without embarrassing anyone is something you can do."
+    },
+    {
+     "m": "You forget people can be upset with you at work.",
+     "f": "That people can be upset with you at work gets forgotten."
+    },
+    {
+     "m": "You would rather argue the idea than stay quiet and watch.",
+     "f": "Arguing the idea beats staying quiet and watching."
+    },
+    {
+     "m": "You can go back to the one you disagreed with the same day.",
+     "f": "Going back the same day to the one you disagreed with is possible."
+    },
+    {
+     "m": "You are glad when a better idea comes out of the argument.",
+     "f": "A better idea coming out of the argument is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will look like the one who broke the team's momentum.",
+     "f": "The one who broke the team's momentum is how it will look."
+    },
+    {
+     "m": "You will find someone carrying a grudge at work.",
+     "f": "Someone at work will carry a grudge."
+    },
+    {
+     "m": "You will need longer to repair what you said.",
+     "f": "Repairing what you said will take longer."
+    },
+    {
+     "m": "You will get used to speaking and forget who is not ready.",
+     "f": "Speaking will become habit, and who is not ready gets forgotten."
+    },
+    {
+     "m": "You will feel you carry the result of the words alone.",
+     "f": "The result of the words will get carried alone."
+    },
+    {
+     "m": "You will find yourself explaining until someone is bored.",
+     "f": "The explaining will go on until someone is bored."
+    },
+    {
+     "m": "You will be afraid to speak once, and stay quiet.",
+     "f": "One silence will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Give your view in the meeting and say why.",
+     "f": "The view goes out in the meeting with the why attached."
+    },
+    {
+     "m": "Sit with the one you disagreed with after the meeting.",
+     "f": "After the meeting, the sitting with the one you disagreed with."
+    },
+    {
+     "m": "Ask your colleague what they see in the idea.",
+     "f": "Your colleague gets asked what they see in the idea."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you give your view in front of everyone, and it stops a lot of work before it starts. After the meeting you sit repairing what you said.",
+     "f": "At work the view goes out in front of everyone, and a lot of work stops before it starts. After the meeting the repairing of what you said begins."
+    },
+    "love": {
+     "m": "You tell the person beside you your view of their decision, and it upsets them. Afterwards you sit with them and count it again from the start.",
+     "f": "Your view of their decision gets told to the person beside you, and it upsets them. Afterwards the counting starts again from the beginning, sitting with them."
+    },
+    "pressure": {
+     "m": "When the world presses the view comes out fast. Then you sit wondering whether the hour was wrong.",
+     "f": "When the world presses the view arrives quickly. Then the wondering starts about whether the hour was wrong."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The View",
+      "f": "The View"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said it would not work, and stayed to build it with him.",
+    "f": "The view was said in the meeting, and the sitting afterwards was yours."
+   },
+   "step": {
+    "m": "Give your view on one thing today, and say why.",
+    "f": "One view gets given today, with the why attached."
+   }
+  }
+ }
+}

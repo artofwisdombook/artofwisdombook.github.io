@@ -1,0 +1,200 @@
+{
+ "10": {
+  "name": {
+   "m": "The One Who Speaks for a Stranger",
+   "f": "The One Who Speaks for a Stranger"
+  },
+  "bridge": {
+   "m": "In the queue a man was being treated badly. Nobody said a thing. You told the man shouting: enough. The whole queue looked at you. He stopped. And the one treated badly walked off without a thank you.",
+   "f": "In the queue a man was getting treated badly. Not a person spoke. Enough, you told the shouting man. The queue turned and looked at you. He stopped. The one treated badly walked off, no thanks."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a queue speaking up for someone he does not know.",
+    "f": "A woman in a queue speaking up for someone she does not know."
+   },
+   "traits": [
+    {
+     "m": "You speak up for someone you do not know.",
+     "f": "Speaking up for someone unknown is what happens."
+    },
+    {
+     "m": "You stop ugly talk in the middle.",
+     "f": "Ugly talk gets stopped in the middle."
+    },
+    {
+     "m": "You say one word and leave it.",
+     "f": "One word gets said, and left."
+    },
+    {
+     "m": "You stand in the middle even when it is not yours.",
+     "f": "The middle gets stood in, even when it is not yours."
+    },
+    {
+     "m": "You are afraid after it, not before.",
+     "f": "The fear comes after, not before."
+    },
+    {
+     "m": "You know shouting from talking.",
+     "f": "Shouting is told apart from talking."
+    },
+    {
+     "m": "You would rather speak than leave someone alone.",
+     "f": "Speaking is preferred to leaving someone alone."
+    },
+    {
+     "m": "You forget someone may be upset with you.",
+     "f": "That someone may be upset with you gets forgotten."
+    },
+    {
+     "m": "You can take being told to stay out of it.",
+     "f": "Being told to stay out of it can be taken."
+    },
+    {
+     "m": "You stand with the person who cannot speak.",
+     "f": "The person who cannot speak gets stood with."
+    },
+    {
+     "m": "You come home not pleased with yourself.",
+     "f": "Coming home not pleased with yourself is how it ends."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you stepped into what is not yours.",
+     "f": "Stepping into what is not yours is how it will feel."
+    },
+    {
+     "m": "The whole queue will look at you.",
+     "f": "The whole queue will turn and look."
+    },
+    {
+     "m": "You will be afraid someone shouts at you.",
+     "f": "Someone shouting at you will frighten you."
+    },
+    {
+     "m": "You will be hurt when the one you defended walks off.",
+     "f": "The one you defended walking off will hurt."
+    },
+    {
+     "m": "You will get used to speaking about everything.",
+     "f": "Speaking about everything will become habit."
+    },
+    {
+     "m": "You will find yourself alone in the middle.",
+     "f": "Alone in the middle is where you will end up."
+    },
+    {
+     "m": "You will feel the words did nothing.",
+     "f": "The words will feel like nothing."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say one word when someone is treated badly.",
+     "f": "One word gets said when someone is treated badly."
+    },
+    {
+     "m": "Ask the one treated badly if they need anything.",
+     "f": "The one treated badly gets asked what they need."
+    },
+    {
+     "m": "Stand in the middle once.",
+     "f": "The middle gets stood in, once."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stop someone shouting at a new hire. Afterwards you sit wondering about keeping quiet.",
+     "f": "At work someone shouting at a new hire gets stopped, and afterwards the wondering starts about keeping quiet."
+    },
+    "love": {
+     "m": "You defend the person beside you in front of people outside the family, and it brings them close. Once they were upset you spoke for them.",
+     "f": "The person beside you gets defended in front of people outside the family, and it brings them close. Once the speaking for them upset them."
+    },
+    "pressure": {
+     "m": "When the world presses the words come faster. Then you sit with the sentence you used.",
+     "f": "When the world presses, the words come out quick. Then the sitting with your own sentence starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Spoke",
+      "f": "When You Spoke"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Looked",
+      "f": "Who Looked"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Walked Off",
+      "f": "Who Walked Off"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry",
+      "f": "What You Carry"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said one word in a queue, and nobody thanked you.",
+    "f": "One word got said in a queue, and no thanks came."
+   },
+   "step": {
+    "m": "Say one word when someone is treated badly today.",
+    "f": "One word gets said when someone is treated badly today."
+   }
+  }
+ }
+}

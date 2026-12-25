@@ -1,0 +1,200 @@
+{
+ "8": {
+  "name": {
+   "m": "The One Who Admits It to Someone Younger",
+   "f": "The One Who Admits It to Her Son"
+  },
+  "bridge": {
+   "m": "Your son asked about something you did years ago. You wanted to say you were right. You told him you got it wrong. He sat quiet. You told him what you should have done. Then we talked normally. Since that day he asks you other questions.",
+   "f": "Your son asked about something you did years back. The wish was to say you had been right. I got it wrong, you told him. He sat quiet. What you should have done came next. Then the talk went back to normal. Since that day the questions have kept coming."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his son, admitting an old mistake.",
+    "f": "A woman sitting with her son, admitting an old mistake."
+   },
+   "traits": [
+    {
+     "m": "You can admit a mistake in front of someone younger.",
+     "f": "A mistake gets admitted in front of someone younger."
+    },
+    {
+     "m": "You say what you should have done instead of defending yourself.",
+     "f": "What you should have done gets said instead of a defence."
+    },
+    {
+     "m": "You hear the whole question before answering.",
+     "f": "The whole question gets heard before the answer."
+    },
+    {
+     "m": "You know an apology from an explanation.",
+     "f": "An apology is told apart from an explanation."
+    },
+    {
+     "m": "You accept being seen as wrong.",
+     "f": "Being seen as wrong is accepted."
+    },
+    {
+     "m": "You would rather learn from someone younger.",
+     "f": "Learning from someone younger is what you would rather do."
+    },
+    {
+     "m": "You can say the truth without making yourself small.",
+     "f": "The truth gets said without making yourself small."
+    },
+    {
+     "m": "You forget someone might admit something to you.",
+     "f": "That someone might admit something to you gets forgotten."
+    },
+    {
+     "m": "You would rather let your son decide.",
+     "f": "Letting your son decide is what you prefer."
+    },
+    {
+     "m": "You can take the hard question from your own children.",
+     "f": "The hard question from your own children gets taken."
+    },
+    {
+     "m": "You are glad when someone asks you something real.",
+     "f": "Something real getting asked is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you came down a step.",
+     "f": "Coming down a step is how it will feel."
+    },
+    {
+     "m": "You will find someone using the admission.",
+     "f": "Someone using the admission will turn up."
+    },
+    {
+     "m": "You will be hurt when someone thinks you are weak.",
+     "f": "Being thought weak will hurt."
+    },
+    {
+     "m": "You will get used to admitting and forget who will not respect it.",
+     "f": "Admitting will become habit, and who will not respect it gets forgotten."
+    },
+    {
+     "m": "You will feel the admitting has become a habit.",
+     "f": "The admitting will start to feel like a habit."
+    },
+    {
+     "m": "You will find yourself telling everyone your mistakes.",
+     "f": "Your mistakes will get told to everyone."
+    },
+    {
+     "m": "You will be afraid to admit once, and stay quiet.",
+     "f": "One admission will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Admit one mistake to someone younger.",
+     "f": "One mistake gets admitted to someone younger."
+    },
+    {
+     "m": "Say what you should have done.",
+     "f": "What you should have done gets said."
+    },
+    {
+     "m": "Ask your son something real.",
+     "f": "Your son gets asked something real."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you admit your decision was wrong in front of the team, and it stops things. Afterwards you sit wondering whether you should have said it sooner.",
+     "f": "At work the wrong decision gets admitted in front of the team, and things stop. Afterwards the wondering starts about saying it sooner."
+    },
+    "love": {
+     "m": "You admit an old mistake to the person beside you, and it brings them close. Once they felt you apologise too often.",
+     "f": "An old mistake gets admitted to the person beside you, and it brings them close. One time it felt like too much apologising."
+    },
+    "pressure": {
+     "m": "When the world presses you admit it fast. Then you sit wondering whether the hour was right.",
+     "f": "When the world presses the admission comes fast. Then the wondering starts about the hour."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Admitted It",
+      "f": "When You Admitted It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Admission",
+      "f": "The Admission"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your son you got it wrong, and the talk went back to normal.",
+    "f": "The admission reached your son, and the talk after it was ordinary."
+   },
+   "step": {
+    "m": "Admit one mistake to someone younger today.",
+    "f": "One mistake gets admitted to someone younger today."
+   }
+  }
+ }
+}

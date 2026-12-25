@@ -1,0 +1,200 @@
+{
+ "1": {
+  "name": {
+   "m": "The One Who Defends the Absent",
+   "f": "The One Who Speaks for the Absent"
+  },
+  "bridge": {
+   "m": "The room was talking about your cousin and he was not there. The talk was easy with him far away. You said what he would have said. The room went quiet and someone said he is not here. You said that is why I am saying it. The talk changed after that.",
+   "f": "The room was talking about your cousin, who was not in it. Easy talk, with him far away. What he would have said came out of you. The room went quiet, and someone said he is not here. That is why I am saying it, you said. After that the talk was a different thing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a gathering talking about someone who is not there.",
+    "f": "A woman at a gathering talking about someone who is not there."
+   },
+   "traits": [
+    {
+     "m": "You defend the one who cannot defend himself.",
+     "f": "The one who cannot defend himself gets defended by you."
+    },
+    {
+     "m": "You say someone's right in front of people who do not like him.",
+     "f": "Someone's right gets said in front of people who do not like him."
+    },
+    {
+     "m": "You would rather lose the evening than let a man be insulted while absent.",
+     "f": "Losing the evening is better than an absent man being insulted."
+    },
+    {
+     "m": "You remember what people say about the one who is gone.",
+     "f": "What people say about the one who is gone stays with you."
+    },
+    {
+     "m": "You say the truth without cutting someone else.",
+     "f": "The truth gets said without cutting anyone else."
+    },
+    {
+     "m": "You stand in the middle when neither side can hear.",
+     "f": "The middle is where you stand when neither side can hear."
+    },
+    {
+     "m": "You would rather tell the whole story.",
+     "f": "The whole story is what you would rather tell."
+    },
+    {
+     "m": "You forget that someone could defend you.",
+     "f": "That someone could defend you gets forgotten."
+    },
+    {
+     "m": "You know who is being talked about while they are away.",
+     "f": "Who is being talked about while away is known to you."
+    },
+    {
+     "m": "You say the name while everyone else says him.",
+     "f": "The name gets said while everyone else says him."
+    },
+    {
+     "m": "You would rather be tired from talking than be quiet.",
+     "f": "Tired from talking beats being quiet."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose some people over a sentence you said.",
+     "f": "Some people will be lost over a sentence you said."
+    },
+    {
+     "m": "You will find the one you defended does not know you did.",
+     "f": "The one you defended will turn out not to know."
+    },
+    {
+     "m": "You will feel like the lawyer for everyone.",
+     "f": "The lawyer for everyone is how it will feel."
+    },
+    {
+     "m": "You will get used to talking about people you are not with.",
+     "f": "Talking about people you are not with will become habit."
+    },
+    {
+     "m": "You will be afraid to stay quiet once, and you will blame yourself.",
+     "f": "One silence will frighten you, and the blame will land on you."
+    },
+    {
+     "m": "You will find people who use you to be defended.",
+     "f": "People who use you to be defended will turn up."
+    },
+    {
+     "m": "You will feel your voice is older than you are.",
+     "f": "Your voice will start to feel older than you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the absent man's name instead of him.",
+     "f": "The absent man's name gets said instead of him."
+    },
+    {
+     "m": "Ask the room what he would say if he were here.",
+     "f": "The room gets asked what he would say if he were here."
+    },
+    {
+     "m": "Write down one name that needs someone to stand up.",
+     "f": "One name that needs standing up for gets written down."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you defend the person who is not in the meeting, and it stops a lot. After the meeting the thanks arrive quietly.",
+     "f": "At work the person who is not in the meeting gets defended, and a lot gets stopped. After the meeting the thanks come without a sound."
+    },
+    "love": {
+     "m": "You defend the person beside you in front of your family, and it brings them close. Once they did not hear you doing it.",
+     "f": "The person beside you gets defended in front of your family, and it brings them close. One time the defending happened where they could not hear it."
+    },
+    "pressure": {
+     "m": "When the world presses you stand in the middle between two sides. Afterwards you sit wondering who is upset with you.",
+     "f": "When the world presses the middle is where you end up, between two sides. Afterwards the wondering starts about who is upset with you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stood Up",
+      "f": "When You Stood Up"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Standing",
+      "f": "The Standing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stood with an absent man, and the standing cost you.",
+    "f": "The standing with the absent man came from you, and the cost landed on you."
+   },
+   "step": {
+    "m": "Defend someone who is not there today, and say their name.",
+    "f": "Someone who is not there gets defended today, and their name gets said."
+   }
+  }
+ }
+}

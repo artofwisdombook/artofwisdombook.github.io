@@ -1,0 +1,200 @@
+{
+ "4": {
+  "name": {
+   "m": "The One Who Speaks for the One Who Cannot",
+   "f": "The One Who Speaks Instead"
+  },
+  "bridge": {
+   "m": "Your mother is sitting beside you in the clinic saying nothing. The doctor asks her and her eyes come to you. The whole story got told in detail. The question your mother cannot ask came from you. He answered her while looking at her. Then you sat quiet.",
+   "f": "In the clinic your mother sits beside you and says nothing. The question was aimed at her, and her eyes came to you. The whole story got told, in detail. What she could not ask got asked by you. The doctor answered her, looking at her. After that the quiet was yours."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a clinic talking to the doctor while his mother sits beside him.",
+    "f": "A woman in a clinic talking to the doctor while her mother sits beside her."
+   },
+   "traits": [
+    {
+     "m": "You can tell someone else's story right.",
+     "f": "Someone else's story gets told right by you."
+    },
+    {
+     "m": "You ask the question another person cannot.",
+     "f": "The question another person cannot ask gets asked."
+    },
+    {
+     "m": "You would rather hear it from them first.",
+     "f": "Hearing it from them first is what you prefer."
+    },
+    {
+     "m": "You can talk to the doctor without frightening anyone.",
+     "f": "Talking to the doctor without frightening anyone is something you can do."
+    },
+    {
+     "m": "You take the test results and read them.",
+     "f": "The test results get taken and read."
+    },
+    {
+     "m": "You would rather sit beside whoever needs someone.",
+     "f": "Sitting beside whoever needs someone is what you would rather do."
+    },
+    {
+     "m": "You know when to be quiet, when they can speak alone.",
+     "f": "The quiet is known, when they can speak alone."
+    },
+    {
+     "m": "You forget that someone could speak for you.",
+     "f": "That someone could speak for you gets forgotten."
+    },
+    {
+     "m": "You would rather tell it in detail than in fear.",
+     "f": "The detail comes before the fear."
+    },
+    {
+     "m": "You ask the thing nobody asked.",
+     "f": "The thing nobody asked gets asked."
+    },
+    {
+     "m": "You are glad when someone leaves the clinic understanding.",
+     "f": "Someone leaving the clinic understanding is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will speak for so many that you forget your own voice.",
+     "f": "So many will be spoken for that your own voice goes missing."
+    },
+    {
+     "m": "You will carry stories that are not yours.",
+     "f": "Stories that are not yours will get carried."
+    },
+    {
+     "m": "You will be upset when someone speaks for you and you did not want it.",
+     "f": "Being spoken for, unwanted, will upset you."
+    },
+    {
+     "m": "You will feel responsible for everyone who cannot.",
+     "f": "Responsible for everyone who cannot is how it will feel."
+    },
+    {
+     "m": "You will get used to saying the hard thing for other people.",
+     "f": "The hard thing will get said for other people, by habit."
+    },
+    {
+     "m": "You will find yourself talking about things that are not yours to say.",
+     "f": "Things that are not yours to say will come out of you."
+    },
+    {
+     "m": "You will be afraid to stay quiet once and lose someone.",
+     "f": "One silence will frighten you, and someone will get lost in it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask the person in front of you whether they want to speak.",
+     "f": "The person in front of you gets asked whether they want to speak."
+    },
+    {
+     "m": "Write down the question someone cannot ask.",
+     "f": "The question someone cannot ask gets written down."
+    },
+    {
+     "m": "Sit beside someone silent without talking.",
+     "f": "A silent person gets sat beside, with no talking."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you speak for the one who cannot say it, and a lot gets moved. By the end of the day your voice is finished.",
+     "f": "At work the one who cannot say it gets spoken for, and a lot gets moved. By the end of the day the voice is spent."
+    },
+    "love": {
+     "m": "You speak for the person beside you in front of their family, and it rests them. Once they felt you left them a small thing.",
+     "f": "The person beside you gets spoken for in front of their family, and it rests them. One time a small thing felt left to them."
+    },
+    "pressure": {
+     "m": "When the world presses you speak for everyone. Afterwards you sit in the room and do not want to talk.",
+     "f": "When the world presses everyone gets spoken for. Afterwards the room is yours and the talking is not wanted."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Spoke",
+      "f": "When You Spoke"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Voice",
+      "f": "The Voice"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You spoke for the one who could not, and came home without a voice.",
+    "f": "The speaking for the one who could not was yours, and the coming home was silent."
+   },
+   "step": {
+    "m": "Ask someone today whether they want to speak or you should.",
+    "f": "Someone gets asked today whether they want to speak instead."
+   }
+  }
+ }
+}

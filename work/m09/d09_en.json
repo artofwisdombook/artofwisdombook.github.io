@@ -1,0 +1,200 @@
+{
+ "9": {
+  "name": {
+   "m": "The One Who Stops It Before the Room Agrees",
+   "f": "The One Who Stops It Before the Room Agrees"
+  },
+  "bridge": {
+   "m": "The team was happy about the deal. And you saw something that did not sit right. You asked for a week. The room got tired of you. A week later a problem showed up in the papers. The deal went back. Nobody said a word to you.",
+   "f": "The deal had the whole team pleased. Something uncomfortable had been seen by you. A week, you said, let us wait. And the room got tired of you. Seven days on, the papers gave up a problem. The deal came back on its own. Your name was not mentioned."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a meeting, stopping a deal while the room is excited.",
+    "f": "A woman standing in a meeting, stopping a deal while the room is excited."
+   },
+   "traits": [
+    {
+     "m": "You stop the decision the room is excited about.",
+     "f": "The decision the room is excited about gets stopped."
+    },
+    {
+     "m": "You ask for time instead of agreeing straight away.",
+     "f": "Time gets asked for instead of a quick yes."
+    },
+    {
+     "m": "You read the papers before you sign.",
+     "f": "The papers get read before the signing."
+    },
+    {
+     "m": "You say your mind while the thing is still open.",
+     "f": "Your mind gets said while the thing is still open."
+    },
+    {
+     "m": "You accept people getting tired of you.",
+     "f": "People getting tired of you is accepted."
+    },
+    {
+     "m": "You see the problem before it shows.",
+     "f": "The problem gets seen before it shows."
+    },
+    {
+     "m": "You ask the question nobody wants asked.",
+     "f": "The question nobody wants gets asked."
+    },
+    {
+     "m": "You would rather wait than be sorry.",
+     "f": "Waiting is what you would rather do than be sorry."
+    },
+    {
+     "m": "You can explain the reason without frightening people.",
+     "f": "The reason gets explained without frightening anyone."
+    },
+    {
+     "m": "You can take back your own words.",
+     "f": "Your own words can be taken back."
+    },
+    {
+     "m": "You stand with the right call even alone.",
+     "f": "The right call gets stood with, even alone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you are spoiling the good mood.",
+     "f": "Spoiling the good mood is how it will feel."
+    },
+    {
+     "m": "You will find people saying you are afraid.",
+     "f": "People saying you are afraid will turn up."
+    },
+    {
+     "m": "You will watch them do it without you.",
+     "f": "Them doing it without you will get watched."
+    },
+    {
+     "m": "You will tire of stopping things.",
+     "f": "Stopping things will wear you down."
+    },
+    {
+     "m": "You will be hurt when you were right and nobody thanks you.",
+     "f": "Being right without thanks will hurt."
+    },
+    {
+     "m": "You will find yourself stopping everything.",
+     "f": "Everything getting stopped will start to be your habit."
+    },
+    {
+     "m": "One time you will keep the words in and pay for it.",
+     "f": "One time the speaking will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask for time before you agree.",
+     "f": "Time gets asked for before the yes."
+    },
+    {
+     "m": "Read the papers again.",
+     "f": "The papers get read again."
+    },
+    {
+     "m": "Ask the question nobody wants.",
+     "f": "The question nobody wants, asked out loud."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stop a deal and the room tires of you. Afterwards you sit wondering about a quieter way.",
+     "f": "At work a deal gets stopped and the room tires of you. Afterwards the wondering starts about a quieter way."
+    },
+    "love": {
+     "m": "You ask for time on a decision about the house, and it upsets the person beside you. Then you explain, calm.",
+     "f": "Time gets asked for on a decision about the house, and it upsets the person beside you. Then the explanation comes, calm."
+    },
+    "pressure": {
+     "m": "When the world presses you stop everything. Then you sit wondering whether something should have been let through.",
+     "f": "When the world presses everything gets stopped. Then the wondering starts about letting something through."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stopped It",
+      "f": "When You Stopped It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Got Tired",
+      "f": "Who Got Tired"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Showed Later",
+      "f": "What Showed Later"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Stopping",
+      "f": "The Stopping"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Pay",
+      "f": "What You Pay"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stopped the deal for a week, and the problem showed itself.",
+    "f": "The deal waited a week, and the problem came out on its own."
+   },
+   "step": {
+    "m": "Ask for time before you agree to anything today.",
+    "f": "Time gets asked for before any yes today."
+   }
+  }
+ }
+}

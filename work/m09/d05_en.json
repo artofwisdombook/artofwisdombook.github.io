@@ -1,0 +1,200 @@
+{
+ "5": {
+  "name": {
+   "m": "The One Who Says the Money Is Not There",
+   "f": "The One Who Says It Out Loud About the Money"
+  },
+  "bridge": {
+   "m": "The whole family is planning your son's wedding. The hall has been discussed and the band has been discussed. Everyone is happy. You said the numbers you actually have. The table went quiet. Someone said then we will cut it down. You sat through what came after, holding the number alone.",
+   "f": "The family sat down to plan your son's wedding. The hall and the band were the first things discussed. Everyone was happy. The numbers you actually have came out of you. The room went silent. Then we will cut it down, someone said. What came after got listened to, with the number held alone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with the family saying the thing no one wants said about money.",
+    "f": "A woman sitting with the family saying the thing no one wants said about money."
+   },
+   "traits": [
+    {
+     "m": "You know the numbers you have exactly.",
+     "f": "The numbers you have are known to you exactly."
+    },
+    {
+     "m": "You say the truth about money in front of everyone.",
+     "f": "The truth about money gets said in front of everyone."
+    },
+    {
+     "m": "You would rather embarrass yourself than watch money wasted.",
+     "f": "Embarrassing yourself beats watching money wasted."
+    },
+    {
+     "m": "You can tell what is needed from what is extra.",
+     "f": "What is needed gets told apart from what is extra."
+    },
+    {
+     "m": "You say no to an expensive thing without upsetting anyone.",
+     "f": "An expensive thing gets a no, with no one upset."
+    },
+    {
+     "m": "You would rather plan on what is there than on what you want.",
+     "f": "Planning on what is there beats planning on what you want."
+    },
+    {
+     "m": "You know how to ask someone to share the cost.",
+     "f": "Asking someone to share the cost is something you know."
+    },
+    {
+     "m": "You forget someone could carry it with you.",
+     "f": "That someone could carry it with you gets forgotten."
+    },
+    {
+     "m": "You would rather count before you promise.",
+     "f": "The counting comes before the promise."
+    },
+    {
+     "m": "You can say a number without frightening anyone.",
+     "f": "A number gets said without frightening anyone."
+    },
+    {
+     "m": "You are glad when it works with what is there.",
+     "f": "It working with what is there is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will look like the one who spoiled it.",
+     "f": "The one who spoiled it is how it will look."
+    },
+    {
+     "m": "You will be hurt that someone thought you did not want it.",
+     "f": "Being thought unwilling will hurt."
+    },
+    {
+     "m": "You will carry the number alone after everyone forgets.",
+     "f": "The number will get carried alone once everyone forgets."
+    },
+    {
+     "m": "You will get used to saying no and forget someone could help.",
+     "f": "Saying no will become habit, and help will be forgotten."
+    },
+    {
+     "m": "You will find yourself counting at a time meant for joy.",
+     "f": "The counting will happen at a time meant for joy."
+    },
+    {
+     "m": "You will be afraid to say the truth too late.",
+     "f": "The truth will frighten you, arriving late."
+    },
+    {
+     "m": "You will feel everything happens because of you and no one sees.",
+     "f": "Everything happening because of you, unseen, is how it will feel."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the real number in the room.",
+     "f": "The real number gets said in the room."
+    },
+    {
+     "m": "Ask the person beside you to share the count.",
+     "f": "The person beside you gets asked to share the count."
+    },
+    {
+     "m": "Write down what you have before you plan.",
+     "f": "What you have gets written down before the planning."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you say the budget is not enough, and it stops a project. Afterwards you sit wondering if there was another way.",
+     "f": "At work the budget gets called not enough, and a project stops. Afterwards the wondering starts about another way."
+    },
+    "love": {
+     "m": "You tell the person beside you the truth about the money, and it upsets them at first. In the end they ask who is carrying the number.",
+     "f": "The truth about the money gets told to the person beside you, and it upsets them at first. In the end the question comes, who is carrying the number."
+    },
+    "pressure": {
+     "m": "When the world presses you open the numbers in front of everyone. Afterwards you sit counting alone until dawn.",
+     "f": "When the world presses the numbers get opened in front of everyone. Afterwards the counting happens alone until dawn."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Number",
+      "f": "The Number"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said the number in the middle of the celebration, and the celebration got smaller.",
+    "f": "The number got said in the middle of the celebration, and the celebration got smaller."
+   },
+   "step": {
+    "m": "Say one real number at the next gathering.",
+    "f": "One real number gets said at the next gathering."
+   }
+  }
+ }
+}

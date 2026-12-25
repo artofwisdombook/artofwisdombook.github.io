@@ -1,0 +1,200 @@
+{
+ "3": {
+  "name": {
+   "m": "The One Who Tells His Friend the Truth",
+   "f": "The One Who Tells Her Friend the Truth"
+  },
+  "bridge": {
+   "m": "Your friend is talking about his wife and how everything is fine. You listened, sat with it, then told him the way he talks is not the way a settled man talks. He went quiet. You said I am here. We sat two hours while he talked. When he left he was still not happy, but he was not alone.",
+   "f": "Everything is fine with his wife, your friend keeps saying. The listening came first, then the sentence: the way he talks is not the way a settled man talks. The quiet followed. I am here, you said. Two hours of him talking came after that. He left still not happy, and not alone either."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a cafe with his friend, saying something heavy.",
+    "f": "A woman at a cafe with her friend, saying something heavy."
+   },
+   "traits": [
+    {
+     "m": "You know the talk that helps from the talk that cuts.",
+     "f": "The talk that helps is told apart from the talk that cuts."
+    },
+    {
+     "m": "You say it once and do not repeat it.",
+     "f": "It gets said once, and not repeated."
+    },
+    {
+     "m": "You would rather sit after the words than leave.",
+     "f": "Sitting after the words beats leaving."
+    },
+    {
+     "m": "You hear the whole story before judging.",
+     "f": "The whole story gets heard before the judging."
+    },
+    {
+     "m": "You can say the hard thing at a quiet hour.",
+     "f": "The hard thing gets said at a quiet hour."
+    },
+    {
+     "m": "You would rather be the friend of the truth than of the comfort.",
+     "f": "The friend of the truth beats the friend of comfort."
+    },
+    {
+     "m": "You ask before you say, when you are not sure.",
+     "f": "The asking comes before the saying, when it is not certain."
+    },
+    {
+     "m": "You let the person in front of you know you are not leaving.",
+     "f": "That you are not leaving gets known by the person in front of you."
+    },
+    {
+     "m": "You accept being the one they are upset with.",
+     "f": "Being the one they are upset with is accepted."
+    },
+    {
+     "m": "You would rather tell what you saw than what you heard.",
+     "f": "What you saw gets told before what you heard."
+    },
+    {
+     "m": "You know when to be quiet, when it is not the hour.",
+     "f": "The quiet hour is known to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose a friend if the words land at the wrong hour.",
+     "f": "A friend will be lost if the words land at the wrong hour."
+    },
+    {
+     "m": "You will feel you stepped into something that is not yours.",
+     "f": "Stepping into something not yours is how it will feel."
+    },
+    {
+     "m": "You will sit after the words with nothing to say.",
+     "f": "The sitting after will come with nothing to say."
+    },
+    {
+     "m": "You will find yourself carrying a story that is not yours.",
+     "f": "A story that is not yours will get carried."
+    },
+    {
+     "m": "You will get used to the truth and forget it hurts.",
+     "f": "The truth will become habit, and its hurt forgotten."
+    },
+    {
+     "m": "You will be afraid to say it and carry it instead.",
+     "f": "The words will frighten you, and get carried instead."
+    },
+    {
+     "m": "You will feel responsible for your friend.",
+     "f": "Responsible for your friend is how it will feel."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the truth you saw, once, to your friend.",
+     "f": "The truth you saw gets said once to your friend."
+    },
+    {
+     "m": "After you say it, sit instead of leaving.",
+     "f": "After the saying, the sitting, not the leaving."
+    },
+    {
+     "m": "Ask your friend whether they want a view or an ear.",
+     "f": "Your friend gets asked whether a view or an ear is wanted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you tell a colleague his work is not moving, and it hurts him. Then you sit with him and fix it.",
+     "f": "At work a colleague gets told his work is not moving, and it hurts him. Then the fixing happens with him, sitting there."
+    },
+    "love": {
+     "m": "You tell the person beside you the truth they do not want, and it hurts. Afterwards you stay.",
+     "f": "The truth they do not want gets told to the person beside you, and it hurts. Afterwards the staying happens."
+    },
+    "pressure": {
+     "m": "When the world presses you say it fast and wait for the reaction. Then you sit counting whether you were hard.",
+     "f": "When the world presses the words come out fast and the reaction gets waited for. Then the counting starts, whether you were hard."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Words",
+      "f": "The Words"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your friend the truth, and sat with him after it.",
+    "f": "The hard words reached your friend, and the sitting with him came from you."
+   },
+   "step": {
+    "m": "Tell your friend the truth today, and sit after it.",
+    "f": "The truth gets told to your friend today, and the sitting follows."
+   }
+  }
+ }
+}

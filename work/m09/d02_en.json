@@ -1,0 +1,200 @@
+{
+ "2": {
+  "name": {
+   "m": "The One Who Calms the Room Before It Breaks",
+   "f": "The One Who Steadies the Room Before It Breaks"
+  },
+  "bridge": {
+   "m": "At the wedding someone in the family said a word about another one. Both stood up. Everyone froze. You stood in the middle and said one sentence. Both sat down. The wedding carried on and the dancing came back. No one knew you were frightened.",
+   "f": "At the wedding a word about one of them came from another. Both of them stood. The room went still. Into the middle you stepped, with one sentence. Both sat back down. The dancing came back and the wedding carried on. That you were frightened was not known."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at a wedding while two people come close to fighting.",
+    "f": "A woman standing at a wedding while two people come close to fighting."
+   },
+   "traits": [
+    {
+     "m": "You see the fight before it starts.",
+     "f": "The fight gets seen before it starts."
+    },
+    {
+     "m": "You know the sentence that settles it.",
+     "f": "The sentence that settles it is yours."
+    },
+    {
+     "m": "You stand in the middle with nothing guaranteed.",
+     "f": "The middle is where you stand, with nothing guaranteed."
+    },
+    {
+     "m": "You speak low while everyone gets loud.",
+     "f": "The voice stays low while everyone gets loud."
+    },
+    {
+     "m": "You separate the two without judging either.",
+     "f": "The two get separated without a judgement."
+    },
+    {
+     "m": "You protect the celebration more than your own share.",
+     "f": "The celebration gets protected beyond your share."
+    },
+    {
+     "m": "You can put the room back the way it was.",
+     "f": "Putting the room back is something you can do."
+    },
+    {
+     "m": "You forget someone could settle you.",
+     "f": "That someone could settle you gets forgotten."
+    },
+    {
+     "m": "You stand in the middle even when both are your friends.",
+     "f": "The middle gets taken even when both are your friends."
+    },
+    {
+     "m": "You say one sentence and go quiet.",
+     "f": "One sentence, and then the quiet."
+    },
+    {
+     "m": "You are glad when the room comes back.",
+     "f": "The room coming back is a glad thing."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will stand in the middle and one of them will see you against him.",
+     "f": "The middle will be yours, and one of them will count you against him."
+    },
+    {
+     "m": "You will carry the tension in your body after the room settles.",
+     "f": "The tension will end up in your body after the room settles."
+    },
+    {
+     "m": "You will get used to being the one who calms it.",
+     "f": "Being the one who calms it will become the habit."
+    },
+    {
+     "m": "You will find you cannot do it for yourself.",
+     "f": "Doing it for yourself will turn out to be impossible."
+    },
+    {
+     "m": "You will fear the day you stand and no one hears.",
+     "f": "The day you stand and no one hears will be feared."
+    },
+    {
+     "m": "You will feel the celebration is theirs and not yours.",
+     "f": "The celebration will feel like theirs, not yours."
+    },
+    {
+     "m": "You will hear the words you calmed it with turned on you.",
+     "f": "The calming words will come back at you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Stand in the middle once without judging anyone.",
+     "f": "The middle gets taken once, with no judgement."
+    },
+    {
+     "m": "Say one sentence calmly and leave the rest.",
+     "f": "One calm sentence, and the rest left alone."
+    },
+    {
+     "m": "After it settles, ask one of them how they are.",
+     "f": "One of them gets asked how they are, after it settles."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you separate two people who are fighting, and the work keeps moving. At the end of the day your shoulder carries the tiredness.",
+     "f": "At work the two who are fighting get separated, and the work keeps moving. At the end of the day the tiredness shows up in your shoulder."
+    },
+    "love": {
+     "m": "You stand between the person beside you and their family without taking a side, and it rests them. Once they felt you were standing far off.",
+     "f": "Between the person beside you and their family you stand, taking no side, and it rests them. One time it felt like standing far off."
+    },
+    "pressure": {
+     "m": "When the world presses you stay in the middle. Afterwards you sit in the room alone listening to your own heart.",
+     "f": "When the world presses the middle is where you stay. Afterwards the room is yours alone, and the heart is loud in it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Stood",
+      "f": "When You Stood"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost",
+      "f": "What It Cost"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Bought",
+      "f": "What It Bought"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Standing",
+      "f": "The Standing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted",
+      "f": "What Gets Counted"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stood in the middle, the wedding carried on, and no one knew the price.",
+    "f": "The standing in the middle was yours, and the celebration went on at your cost."
+   },
+   "step": {
+    "m": "Stand in the middle once today, and say one sentence only.",
+    "f": "One stand in the middle today, with a single sentence."
+   }
+  }
+ }
+}
