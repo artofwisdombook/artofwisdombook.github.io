@@ -176,14 +176,14 @@ function sfx(name) {
 const BASE = {
   open: 1, wide: 0, squint: 0, tilt: 0, ox: 0, oy: 0, scale: 1, glow: 1,
   mOpen: 0.10, mCurve: 0.45, mW: 1, tongue: 0, wavy: 0,
-  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0, sit: 0
+  winkL: 0, winkR: 0, armUp: 0, squash: 0, lean: 0, sit: 0, lid: 0
 };
 const P = Object.assign({ gx: 0, gy: 0 }, BASE);
 const T = Object.assign({ gx: 0, gy: 0 }, BASE);
 const RATE = {
   open: 0.30, wide: 0.14, squint: 0.18, tilt: 0.10, ox: 0.09, oy: 0.09, scale: 0.09, glow: 0.10,
   gx: 0.16, gy: 0.16, mOpen: 0.34, mCurve: 0.16, mW: 0.20, tongue: 0.20, wavy: 0.20,
-  winkL: 0.30, winkR: 0.30, armUp: 0.16, squash: 0.12, lean: 0.10, sit: 0.20
+  winkL: 0.30, winkR: 0.30, armUp: 0.16, squash: 0.12, lean: 0.10, sit: 0.20, lid: 0.20
 };
 
 let poseToken = 0, actUntil = 0;
@@ -192,12 +192,12 @@ let poseToken = 0, actUntil = 0;
 // in the posture before it does anything at all
 function baseFor(m) {
   const b = Object.assign({}, BASE);
-  if (m === 'bored') { b.oy = 7; b.squash = 0.38; b.open = 0.82; b.mCurve = 0.05; b.armUp = -0.06; b.tilt = 0.035; b.glow = 0.85; }
-  else if (m === 'sleepy') { b.oy = 9; b.squash = 0.52; b.open = 0.55; b.mCurve = 0.18; b.glow = 0.72; b.armUp = -0.10; b.tilt = 0.05; }
-  else if (m === 'excited') { b.oy = -7; b.squash = -0.26; b.open = 1.06; b.mCurve = 0.72; b.armUp = 0.38; b.glow = 1.22; }
-  else if (m === 'playful') { b.oy = -2; b.squash = -0.10; b.mCurve = 0.68; b.armUp = 0.16; b.glow = 1.10; }
-  else if (m === 'annoyed') { b.oy = 3; b.squash = 0.12; b.open = 0.88; b.mCurve = -0.18; b.armUp = 0.04; b.glow = 1.0; b.tilt = -0.02; }
-  else { b.oy = 0; b.squash = 0.02; b.mCurve = 0.48; b.armUp = 0.06; }
+  if (m === 'bored') { b.oy = 7; b.squash = 0.38; b.open = 0.9; b.mCurve = 0.02; b.tilt = 0.035; b.glow = 0.8; b.lid = 0.42; }
+  else if (m === 'sleepy') { b.oy = 9; b.squash = 0.52; b.open = 0.75; b.mCurve = 0.14; b.glow = 0.7; b.tilt = 0.05; b.lid = 0.60; }
+  else if (m === 'excited') { b.oy = -7; b.squash = -0.26; b.open = 1.18; b.wide = 0.35; b.mCurve = 0.8; b.glow = 1.3; b.lid = 0; }
+  else if (m === 'playful') { b.oy = -2; b.squash = -0.10; b.mCurve = 0.75; b.squint = 0.22; b.glow = 1.1; b.lid = 0.08; }
+  else if (m === 'annoyed') { b.oy = 3; b.squash = 0.12; b.open = 0.95; b.mCurve = -0.25; b.glow = 1.05; b.tilt = -0.02; b.lid = 0.34; b.squint = 0.30; }
+  else { b.oy = 0; b.squash = 0.02; b.mCurve = 0.52; b.lid = 0.05; }
   return b;
 }
 
@@ -294,7 +294,7 @@ function roundedPath(x, y, w, h, r) {
   ctx.closePath();
 }
 
-function drawEye(cx, cy, w, h, dome, gx, gy, glow, col) {
+function drawEye(cx, cy, w, h, dome, gx, gy, glow, col, lid) {
   const r = Math.min(w, h) * 0.36;
   const top = Math.min(r, h * 0.5);
   const bottom = dome ? 0 : Math.min(r, h * 0.5);
@@ -307,6 +307,14 @@ function drawEye(cx, cy, w, h, dome, gx, gy, glow, col) {
   roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
   ctx.fill();
   ctx.restore();
+  if (lid > 0.02) {
+    ctx.save();
+    ctx.fillStyle = '#05070c';
+    roundedPath(cx - w * 0.62, cy - h * 0.62, w * 1.24, h * (0.12 + lid), [2, 2, 2, 2]);
+    ctx.fill();
+    ctx.restore();
+  }
+
   ctx.save();
   roundedPath(cx - w / 2, cy - h / 2, w, h, [top, top, bottom, bottom]);
   ctx.clip();
@@ -429,89 +437,139 @@ function limb(x1, y1, x2, y2, w, col) {
 }
 
 function drawCreature(now, ew, blink, col) {
+  // A cuboid head with rounded edges, a framed screen, a forehead camera,
+  // over-ear headphones, two thin legs with cube feet. No arms.
   const sq = P.squash;
-  const bw = ew * 2.55 * (1 + sq * 0.10);
-  const bh = ew * 3.00 * (1 - sq * 0.10);
-  const topY = -bh * 0.38;
-  const botY = topY + bh;
-  const r = bw * 0.40;
+  const hw = ew * 3.30 * (1 + sq * 0.06);
+  const hh = hw * 1.24 * (1 - sq * 0.06);
+  const topY = -hh * 0.44;
+  const botY = topY + hh;
+  const rad = hw * 0.16;
   const bob = Math.sin(now * 0.0016) * ew * 0.02;
   const lift = Math.sin(now * 0.0016 + 1.2) * ew * 0.02;
+  const sit = P.sit;
 
-  // the ground it stands on
+  // shadow on the table
   ctx.save();
-  ctx.globalAlpha = 0.5;
-  const g = ctx.createRadialGradient(0, botY + ew * 0.62, 0, 0, botY + ew * 0.62, bw * 0.62);
-  g.addColorStop(0, 'rgba(70,200,255,0.16)');
+  const g = ctx.createRadialGradient(0, botY + ew * 0.52, 0, 0, botY + ew * 0.52, hw * 0.62);
+  g.addColorStop(0, 'rgba(140,120,255,0.20)');
   g.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = g;
   ctx.beginPath();
-  ctx.ellipse(0, botY + ew * 0.62, bw * 0.55, ew * 0.16, 0, 0, Math.PI * 2);
+  ctx.ellipse(0, botY + ew * 0.52, hw * 0.52, ew * 0.14, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
-  // legs: standing, or forward over the edge when it sits down
-  const legW = ew * 0.30;
-  const legCol = '#0c2b37';
-  const sit = P.sit;
+  // thin legs and cube feet
+  const legW = ew * 0.15;
+  const legCol = '#241c4a';
+  const footY = botY + ew * 0.34;
   if (sit < 0.5) {
-    limb(-bw * 0.20, botY - ew * 0.10, -bw * 0.22, botY + ew * 0.42 + lift, legW, legCol);
-    limb(bw * 0.20, botY - ew * 0.10, bw * 0.22, botY + ew * 0.42 - lift, legW, legCol);
-  } else {
-    limb(-bw * 0.20, botY - ew * 0.12, -bw * 0.26, botY + ew * 0.06 + lift, legW, legCol);
-    limb(bw * 0.20, botY - ew * 0.12, bw * 0.26, botY + ew * 0.06 - lift, legW, legCol);
+    limb(-hw * 0.20, botY - ew * 0.06, -hw * 0.21, footY + lift, legW, legCol);
+    limb(hw * 0.20, botY - ew * 0.06, hw * 0.21, footY - lift, legW, legCol);
   }
-  // feet
   ctx.save();
-  ctx.fillStyle = legCol;
+  ctx.fillStyle = '#2e2460';
+  const fs = ew * 0.30;
   if (sit < 0.5) {
-    roundedPath(-bw * 0.22 - legW * 0.62, botY + ew * 0.36 + lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+    roundedPath(-hw * 0.21 - fs * 0.5, footY - fs * 0.35 + lift, fs, fs, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
     ctx.fill();
-    roundedPath(bw * 0.22 - legW * 0.88, botY + ew * 0.36 - lift, legW * 1.5, legW * 0.9, [legW * 0.45, legW * 0.45, legW * 0.45, legW * 0.45]);
+    roundedPath(hw * 0.21 - fs * 0.5, footY - fs * 0.35 - lift, fs, fs, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
     ctx.fill();
   } else {
-    ctx.beginPath();
-    ctx.ellipse(-bw * 0.26, botY + ew * 0.10 + lift, legW * 0.85, legW * 0.62, 0, 0, Math.PI * 2);
+    roundedPath(-hw * 0.30, botY - fs * 0.2, fs, fs * 0.8, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
     ctx.fill();
-    ctx.beginPath();
-    ctx.ellipse(bw * 0.26, botY + ew * 0.10 - lift, legW * 0.85, legW * 0.62, 0, 0, Math.PI * 2);
+    roundedPath(hw * 0.30 - fs, botY - fs * 0.2, fs, fs * 0.8, [fs * 0.22, fs * 0.22, fs * 0.22, fs * 0.22]);
     ctx.fill();
   }
   ctx.restore();
 
-  // body
+  // headphone band, behind the head
   ctx.save();
-  ctx.shadowColor = 'rgba(60,190,240,0.28)';
-  ctx.shadowBlur = 40;
-  const bg = ctx.createLinearGradient(0, topY, 0, botY);
-  bg.addColorStop(0, '#14414f');
-  bg.addColorStop(0.55, '#0b2b36');
-  bg.addColorStop(1, '#05141b');
-  ctx.fillStyle = bg;
-  bodyShape(bw, bh, r);
-  ctx.fill();
-  ctx.restore();
-
-  // rim light
-  ctx.save();
-  ctx.strokeStyle = 'rgba(120,230,255,0.22)';
-  ctx.lineWidth = Math.max(1.2, ew * 0.018);
-  bodyShape(bw, bh, r);
+  ctx.strokeStyle = '#3a2d74';
+  ctx.lineWidth = hw * 0.075;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.arc(0, topY + hh * 0.34, hw * 0.52, Math.PI * 1.02, Math.PI * 1.98);
   ctx.stroke();
   ctx.restore();
 
-  // a soft highlight on the upper left of the shell
+  // the head: a cuboid with rounded edges
   ctx.save();
-  bodyShape(bw, bh, r);
-  ctx.clip();
-  const hl = ctx.createLinearGradient(-bw * 0.5, topY, bw * 0.2, topY + bh * 0.6);
-  hl.addColorStop(0, 'rgba(150,240,255,0.10)');
-  hl.addColorStop(1, 'rgba(150,240,255,0)');
-  ctx.fillStyle = hl;
-  ctx.fillRect(-bw / 2, topY, bw, bh);
+  ctx.shadowColor = 'rgba(120,90,255,0.45)';
+  ctx.shadowBlur = 34;
+  const bg = ctx.createLinearGradient(-hw * 0.5, topY, hw * 0.5, botY);
+  bg.addColorStop(0, '#6d5ae0');
+  bg.addColorStop(0.42, '#4a3aa8');
+  bg.addColorStop(1, '#241a58');
+  ctx.fillStyle = bg;
+  roundedPath(-hw / 2, topY, hw, hh, [rad, rad, rad * 0.8, rad * 0.8]);
+  ctx.fill();
   ctx.restore();
 
-  return { bw, bh, topY, botY };
+  // side facet: the cuboid reads as a box, not a blob
+  ctx.save();
+  roundedPath(-hw / 2, topY, hw, hh, [rad, rad, rad * 0.8, rad * 0.8]);
+  ctx.clip();
+  const side = ctx.createLinearGradient(hw * 0.28, 0, hw * 0.5, 0);
+  side.addColorStop(0, 'rgba(0,0,0,0)');
+  side.addColorStop(1, 'rgba(0,0,0,0.35)');
+  ctx.fillStyle = side;
+  ctx.fillRect(0, topY, hw / 2, hh);
+  const side2 = ctx.createLinearGradient(-hw * 0.5, 0, -hw * 0.28, 0);
+  side2.addColorStop(0, 'rgba(255,255,255,0.10)');
+  side2.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.fillStyle = side2;
+  ctx.fillRect(-hw / 2, topY, hw / 2, hh);
+  ctx.restore();
+
+  // the screen, and the ring around it that follows the head
+  const sw = hw * 0.76, sh = hh * 0.46, sr = rad * 0.85;
+  const sy = topY + hh * 0.42;
+  ctx.save();
+  ctx.fillStyle = '#05070c';
+  roundedPath(-sw / 2, sy - sh / 2, sw, sh, [sr, sr, sr, sr]);
+  ctx.fill();
+  ctx.strokeStyle = 'rgba(180,170,255,0.30)';
+  ctx.lineWidth = Math.max(1.4, ew * 0.02);
+  roundedPath(-sw / 2 - ew * 0.06, sy - sh / 2 - ew * 0.06, sw + ew * 0.12, sh + ew * 0.12, [sr * 1.1, sr * 1.1, sr * 1.1, sr * 1.1]);
+  ctx.stroke();
+  ctx.restore();
+
+  // the little camera on the forehead
+  ctx.save();
+  ctx.fillStyle = '#0a0d18';
+  ctx.beginPath();
+  ctx.arc(0, topY + hh * 0.15, ew * 0.10, Math.PI, 0);
+  ctx.fill();
+  ctx.fillStyle = 'rgba(140,240,255,0.55)';
+  ctx.beginPath();
+  ctx.arc(0, topY + hh * 0.15, ew * 0.035, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+
+  // over-ear headphones, the silhouette that gives it away
+  for (const side of [-1, 1]) {
+    const cxh = side * (hw * 0.52);
+    const cyh = topY + hh * 0.40;
+    ctx.save();
+    ctx.shadowColor = 'rgba(120,90,255,0.5)';
+    ctx.shadowBlur = 18;
+    const hg = ctx.createLinearGradient(cxh - hw * 0.12, cyh - hw * 0.14, cxh + hw * 0.12, cyh + hw * 0.14);
+    hg.addColorStop(0, '#8a76ff');
+    hg.addColorStop(1, '#312567');
+    ctx.fillStyle = hg;
+    roundedPath(cxh - hw * 0.13, cyh - hw * 0.16, hw * 0.26, hw * 0.32, [hw * 0.12, hw * 0.12, hw * 0.12, hw * 0.12]);
+    ctx.fill();
+    ctx.restore();
+    ctx.save();
+    ctx.fillStyle = 'rgba(10,8,30,0.85)';
+    roundedPath(cxh - hw * 0.075, cyh - hw * 0.10, hw * 0.15, hw * 0.20, [hw * 0.07, hw * 0.07, hw * 0.07, hw * 0.07]);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  return { bw: hw, bh: hh, topY, botY };
 }
 
 function drawArms(ew, bw, botY, col) {
@@ -594,7 +652,7 @@ function render(now) {
   const openRaw = P.open * (1 - blink) * (1 - P.squint * 0.58) + P.wide * 0.12;
   const open = Math.max(0.045, Math.min(1.2, openRaw));
   const eh = ew * open;
-  const wEye = ew * (1 + P.wide * 0.05);
+  const wEye = ew * 0.86 * (1 + P.wide * 0.05);
   const dome = P.squint > 0.55;
 
   ctx.save();
@@ -605,16 +663,15 @@ function render(now) {
   const off = gap / 2 + wEye / 2;
   const ehL = eh * (1 - P.winkL);
   const ehR = eh * (1 - P.winkR);
-  drawEye(-off, 0, wEye, Math.max(2, ehL), dome || P.winkL > 0.6, P.gx, P.gy, P.glow, col);
-  drawEye(off, 0, wEye, Math.max(2, ehR), dome || P.winkR > 0.6, P.gx, P.gy, P.glow, col);
-  drawArms(ew, geom.bw, geom.botY, col);
-  eyeScreen.l = { x: -off, y: 0, r: wEye * 0.6 };
-  eyeScreen.r = { x: off, y: 0, r: wEye * 0.6 };
+  drawEye(-off, -ew * 0.12, wEye, Math.max(2, ehL), dome || P.winkL > 0.6, P.gx, P.gy, P.glow, col, P.lid);
+  drawEye(off, -ew * 0.12, wEye, Math.max(2, ehR), dome || P.winkR > 0.6, P.gx, P.gy, P.glow, col, P.lid);
+  eyeScreen.l = { x: -off, y: -ew * 0.12, r: wEye * 0.6 };
+  eyeScreen.r = { x: off, y: -ew * 0.12, r: wEye * 0.6 };
   faceOrigin = { cx, cy, scale: P.scale, rot: P.tilt + P.lean * 0.12 };
 
   // the mouth lives under the eyes and moves with them
   ctx.save();
-  ctx.translate(0, ew * 0.80);
+  ctx.translate(0, ew * 0.66);
   drawMouth(ew * 0.72 * P.mW, P.mOpen, P.mCurve, P.tongue, P.wavy, P.glow, col);
   ctx.restore();
 
