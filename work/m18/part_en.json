@@ -1582,5 +1582,203 @@
     "f": "Say to the man who trained you that it will not be taken, and say it before he asks."
    }
   }
+ },
+ "8": {
+  "name": {
+   "m": "The One Who Stopped Coming",
+   "f": "The One Who Stopped Coming"
+  },
+  "bridge": {
+   "m": "The gathering was every Thursday. You missed one, and nobody asked. You missed a second and a third. Months later the why came, and the answer you had did not hold.",
+   "f": "Thursday after Thursday, the gathering happened. The first absence passed with no question in it. A second and a third kept the road going. Months later the why arrived, and the answer on hand was not enough."
+  },
+  "detail": {
+   "image": {
+    "m": "An empty chair in a full gathering.",
+    "f": "An empty chair among people sitting."
+   },
+   "traits": [
+    {
+     "m": "You can leave a place with no announcement.",
+     "f": "A place can be left with no announcement."
+    },
+    {
+     "m": "You take it when nobody asks.",
+     "f": "Nobody asking is something you take."
+    },
+    {
+     "m": "You see the gathering working without you.",
+     "f": "The gathering is seen working without you."
+    },
+    {
+     "m": "You tell apart what was loved from what was habit.",
+     "f": "What was loved and what was habit are not the same."
+    },
+    {
+     "m": "You go quiet when the question comes late.",
+     "f": "The late question gets met with quiet."
+    },
+    {
+     "m": "You know an absence is not a betrayal.",
+     "f": "An absence is not a betrayal, and you know it."
+    },
+    {
+     "m": "You carry being thought upset.",
+     "f": "Being thought upset is yours to carry."
+    },
+    {
+     "m": "You sit with the feeling of having been forgotten.",
+     "f": "The feeling of having been forgotten is one you sit with."
+    },
+    {
+     "m": "You keep asking after them from a distance.",
+     "f": "The asking after them happens from a distance."
+    },
+    {
+     "m": "You learn that silence looks like absence.",
+     "f": "Silence turns out to look like absence."
+    },
+    {
+     "m": "You think the one who stopped is still remembered.",
+     "f": "You think the stopping is still noticed by someone."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you were forgotten fast.",
+     "f": "The feeling of being forgotten fast will come."
+    },
+    {
+     "m": "You will think somebody should have asked.",
+     "f": "Somebody should have asked, you will think."
+    },
+    {
+     "m": "You will find the gathering running with other people.",
+     "f": "The gathering will be found running with other people."
+    },
+    {
+     "m": "You will mind being read as upset.",
+     "f": "Being read as upset will land badly."
+    },
+    {
+     "m": "You will feel the question came too late.",
+     "f": "The question will feel late when it arrives."
+    },
+    {
+     "m": "You will keep working on the answer.",
+     "f": "The answer will keep getting worked on."
+    },
+    {
+     "m": "You will feel a place was lost for nothing.",
+     "f": "A place lost for nothing is how it will feel."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say you left for a reason.",
+     "f": "Say the leaving had a reason."
+    },
+    {
+     "m": "Ask after them later.",
+     "f": "The asking after them can wait."
+    },
+    {
+     "m": "Accept that the question came late.",
+     "f": "A late question can be accepted."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you stopped going to a weekly meeting, and nobody asked why.",
+     "f": "At work a weekly meeting stopped seeing you, and the why was never asked."
+    },
+    "love": {
+     "m": "The person beside you was waiting on a certain Thursday, and you stopped coming. Then the question came, and you had no answer.",
+     "f": "A certain Thursday was being waited on beside you, and the coming stopped. Then the question arrived, and no answer was ready."
+    },
+    "pressure": {
+     "m": "Under pressure you go missing instead of explaining. Then you sit and count the absences.",
+     "f": "Under pressure the missing comes before the explaining. Then comes the counting of absences."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Absence",
+      "f": "The First Absence"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Months On",
+      "f": "Months On"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When the Question Came",
+      "f": "When the Question Came"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Absence",
+      "f": "The First Absence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "They Carried On",
+      "f": "They Carried On"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year Later",
+      "f": "A Year Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sat it out, the gathering carried on, and the question came late.",
+    "f": "The sitting out happened, the gathering carried on, and the question came late."
+   },
+   "step": {
+    "m": "Tell one person you left for a reason, before they ask.",
+    "f": "Say to one person that the leaving had a reason, before the asking starts."
+   }
+  }
  }
 }
