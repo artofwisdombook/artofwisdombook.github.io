@@ -1,0 +1,200 @@
+{
+ "14": {
+  "name": {
+   "m": "The One Who Tells the Older Man",
+   "f": "The One Who Tells the Older Man"
+  },
+  "bridge": {
+   "m": "The manager decided something and you saw it would not work. You told him. He looked at you and said nothing. The talk after it was different. And the promotion went to someone else.",
+   "f": "A decision came from the manager, and it looked to you like it would fail. The telling happened. He looked, and stayed silent. The talk changed after it. And the promotion went to somebody else."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in front of his manager, saying the decision will not work.",
+    "f": "A woman sitting in front of her manager, saying the decision will not work."
+   },
+   "traits": [
+    {
+     "m": "You tell the manager your view with respect.",
+     "f": "The manager gets your view, with respect."
+    },
+    {
+     "m": "You know an opinion from a challenge.",
+     "f": "An opinion is told apart from a challenge."
+    },
+    {
+     "m": "You choose whether to say it in front of people or alone.",
+     "f": "Whether it is said in company or alone gets chosen."
+    },
+    {
+     "m": "You accept your own decision being argued.",
+     "f": "Your own decision being argued is accepted."
+    },
+    {
+     "m": "You ask before you speak.",
+     "f": "The asking comes before the speaking."
+    },
+    {
+     "m": "You can be quiet when talking will not help.",
+     "f": "Quiet gets kept when talking will not help."
+    },
+    {
+     "m": "You say it once.",
+     "f": "It gets said once."
+    },
+    {
+     "m": "You wait out the answer.",
+     "f": "The answer gets waited out."
+    },
+    {
+     "m": "You can take the loss after saying it.",
+     "f": "The loss after saying it can be taken."
+    },
+    {
+     "m": "You learn from the man who is older.",
+     "f": "The older man gets learned from."
+    },
+    {
+     "m": "You tell the person beside you what came of it.",
+     "f": "The person beside you gets told what came of it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you crossed a line.",
+     "f": "Crossing a line is how it will feel."
+    },
+    {
+     "m": "You will find someone telling you to be quiet.",
+     "f": "Someone telling you to be quiet will turn up."
+    },
+    {
+     "m": "You will be afraid for your job.",
+     "f": "Your job will be the thing you fear for."
+    },
+    {
+     "m": "You will carry the result of the sentence.",
+     "f": "The result of the sentence will get carried."
+    },
+    {
+     "m": "You will find someone else in your place.",
+     "f": "Someone else in your place will turn up."
+    },
+    {
+     "m": "You will be sorry about the way you said it.",
+     "f": "The way it was said will be the sorry part."
+    },
+    {
+     "m": "You will feel the words did no good.",
+     "f": "The words will feel like no good."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say your view once, with respect.",
+     "f": "Your view gets said once, with respect."
+    },
+    {
+     "m": "Ask before you say it.",
+     "f": "The asking comes before the saying."
+    },
+    {
+     "m": "Take the answer without defending.",
+     "f": "The answer gets taken without a defence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told the manager the decision was wrong, and afterwards you sit with the cost.",
+     "f": "At work the manager was told the decision was wrong, and afterwards the sitting with the cost starts."
+    },
+    "love": {
+     "m": "Your view of a decision in the house gets said, and it upsets the person beside you. Then the two of you sit down with it.",
+     "f": "A decision in the house gets your view, and the person beside you is upset. Then a sitting follows, the two of you and the decision."
+    },
+    "pressure": {
+     "m": "When the world presses your view comes out fast. Then you sit with the timing.",
+     "f": "When the world presses the view comes out quick. Then the sitting with the timing starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Who Heard",
+      "f": "Who Heard"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Paid",
+      "f": "What You Paid"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Words",
+      "f": "The Words"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Changed",
+      "f": "What Changed"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed",
+      "f": "What Stayed"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told the manager the decision was wrong, and he heard it.",
+    "f": "The word reached the manager, and it was heard."
+   },
+   "step": {
+    "m": "Say your view once to someone older today.",
+    "f": "Your view gets said once to someone older today."
+   }
+  }
+ }
+}

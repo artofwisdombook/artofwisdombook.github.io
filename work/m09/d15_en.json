@@ -1,0 +1,200 @@
+{
+ "15": {
+  "name": {
+   "m": "The One Who Calms the Room",
+   "f": "The One Who Calms the Room"
+  },
+  "bridge": {
+   "m": "After the funeral they sat talking about the inheritance. The voices went up. One of them stood. You said one word. The room came back. And nobody thanked you.",
+   "f": "After the funeral the sitting turned into talk about the inheritance. Voices were up. One got up out of his chair. One word got said by you. And the room came back again."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a room with raised voices, settling it with one word.",
+    "f": "A woman in a room with raised voices, settling it with one word."
+   },
+   "traits": [
+    {
+     "m": "You can settle a room with one word.",
+     "f": "A room gets settled with one word."
+    },
+    {
+     "m": "You hear the raised voice without answering it.",
+     "f": "The raised voice gets heard without an answer."
+    },
+    {
+     "m": "You know what is being said from what needs saying.",
+     "f": "What is said is told apart from what needs saying."
+    },
+    {
+     "m": "You let everyone speak.",
+     "f": "Everyone gets let speak."
+    },
+    {
+     "m": "You stay in the middle and take nobody's side.",
+     "f": "The middle is kept, with nobody's side taken."
+    },
+    {
+     "m": "You know which word calms it.",
+     "f": "The word that calms it is known to you."
+    },
+    {
+     "m": "You can take being sworn at.",
+     "f": "Being sworn at can be taken."
+    },
+    {
+     "m": "You would rather the room than the right.",
+     "f": "The room is what you would rather than being right."
+    },
+    {
+     "m": "You are patient with people talking loud.",
+     "f": "Patience gets kept with people talking loud."
+    },
+    {
+     "m": "You are afraid the word will do nothing.",
+     "f": "The word doing nothing is what you fear."
+    },
+    {
+     "m": "You come home tired.",
+     "f": "Tired is how you come home."
+    }
+   ],
+   "chals": [
+    {
+     "m": "What is not yours will end up carried by you.",
+     "f": "Something not yours will feel carried."
+    },
+    {
+     "m": "You will find someone shouting at you.",
+     "f": "Someone shouting at you will turn up."
+    },
+    {
+     "m": "You will tire of calming it.",
+     "f": "The calming will wear you down."
+    },
+    {
+     "m": "You will find someone picking the fight up again.",
+     "f": "Someone picking the fight up again will turn up."
+    },
+    {
+     "m": "You will carry another person's words.",
+     "f": "Another person's words will get carried."
+    },
+    {
+     "m": "You will be hurt when nobody knows you calmed it.",
+     "f": "Nobody knowing you calmed it will hurt."
+    },
+    {
+     "m": "You will be afraid to step in again.",
+     "f": "Stepping in again will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say one word that settles the room.",
+     "f": "One word that settles the room gets said."
+    },
+    {
+     "m": "Let each of them speak.",
+     "f": "Each of them gets let speak."
+    },
+    {
+     "m": "Sit with the one who was hurt after it.",
+     "f": "The one who was hurt gets sat with after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you calm a fight between two teams, and afterwards you sit wondering who even heard you.",
+     "f": "At work a fight between two teams gets calmed, and afterwards the wondering starts about who heard."
+    },
+    "love": {
+     "m": "You calm a table between your family and your partner's, and afterwards your partner feels you stood in the middle.",
+     "f": "A table between your family and your partner's gets calmed. Afterwards your partner feels you stood in the middle."
+    },
+    "pressure": {
+     "m": "When the world presses you talk quieter. Then you sit with what you did not say.",
+     "f": "When the world presses the talking goes quieter. Then the sitting with the unsaid starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Calmed It",
+      "f": "When You Calmed It"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Got Said",
+      "f": "What Got Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Went Quiet",
+      "f": "What Went Quiet"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Calm",
+      "f": "The Calm"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Counted Against You",
+      "f": "What Gets Counted Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry",
+      "f": "What You Carry"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "One word settled the room, and nobody noticed.",
+    "f": "With one word the room settled, and nobody noticed."
+   },
+   "step": {
+    "m": "Say one word that settles a room today.",
+    "f": "One word that settles a room gets said today."
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "12": {
+  "name": {
+   "m": "The One Who Translates Between Two",
+   "f": "The One Who Translates Between Two"
+  },
+  "bridge": {
+   "m": "Your brother and your uncle have not spoken in two years. You sat with both of them. You told your brother what your uncle said. You told your uncle what your brother feels. Nobody apologised. But the sitting became possible.",
+   "f": "Two years of quiet sit between your brother and your uncle. Each one got sat with, alone. Your uncle's words were carried to your brother. What your brother feels was carried to your uncle. No apology came. But the door on the talking opened."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in the middle between two people who are not speaking.",
+    "f": "A woman sitting in the middle between two people who are not speaking."
+   },
+   "traits": [
+    {
+     "m": "You understand both of them before you speak.",
+     "f": "Both of them get understood before the talking."
+    },
+    {
+     "m": "You say what brings them closer, not what is accurate.",
+     "f": "What brings them closer gets said, not what is accurate."
+    },
+    {
+     "m": "You can carry a thing without adding to it.",
+     "f": "A thing gets carried without anything added."
+    },
+    {
+     "m": "You stand in the middle without taking a side.",
+     "f": "The middle gets stood in, no side taken."
+    },
+    {
+     "m": "You are patient with people who do not listen.",
+     "f": "Patience gets kept with people who do not listen."
+    },
+    {
+     "m": "You remember the words have to be said in their own way.",
+     "f": "The words being said in their own way gets remembered."
+    },
+    {
+     "m": "You would rather the two of them talked.",
+     "f": "The two of them talking is what you would rather."
+    },
+    {
+     "m": "You forget someone can take you wrong.",
+     "f": "That someone can take you wrong gets forgotten."
+    },
+    {
+     "m": "You can take being doubted.",
+     "f": "Being doubted can be taken."
+    },
+    {
+     "m": "You can be quiet while the two of them talk.",
+     "f": "Quiet gets kept while the two of them talk."
+    },
+    {
+     "m": "You go home knowing the story is not over.",
+     "f": "Home comes with the story still open."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you are carrying a story that is not yours.",
+     "f": "A story that is not yours will be carried."
+    },
+    {
+     "m": "You will find someone saying you took a side.",
+     "f": "Someone saying you took a side will turn up."
+    },
+    {
+     "m": "You will tire of saying it over.",
+     "f": "Saying it over will wear you down."
+    },
+    {
+     "m": "You will find both of them upset with you.",
+     "f": "Both of them being upset with you will happen."
+    },
+    {
+     "m": "You will lose yourself in the middle.",
+     "f": "Yourself will get lost in the middle."
+    },
+    {
+     "m": "You will find someone using your words.",
+     "f": "Someone using your words will turn up."
+    },
+    {
+     "m": "You will feel nothing has changed.",
+     "f": "Nothing having changed is how it will feel."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Sit with both of them once.",
+     "f": "Both of them get sat with once."
+    },
+    {
+     "m": "Carry one side's words over without adding.",
+     "f": "One side's words get carried over, nothing added."
+    },
+    {
+     "m": "Ask each of them what they need.",
+     "f": "Each of them gets asked what they need."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you translate between two teams that are fighting, and afterwards you sit wondering who is upset with you.",
+     "f": "At work the translating happens between two fighting teams, and afterwards the wondering starts about who is upset with you."
+    },
+    "love": {
+     "m": "You explain your family's side to the person beside you, and it brings them close. Once they felt you were defending them more than your partner.",
+     "f": "Your family's side gets explained to the person beside you, and it brings them close. One time it felt like more defending than partnership."
+    },
+    "pressure": {
+     "m": "When the world presses you translate faster. Then you sit with the word you added.",
+     "f": "When the world presses the translating speeds up. Then the sitting with the added word starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Translated",
+      "f": "When You Translated"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What Got Said",
+      "f": "What Got Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Stayed",
+      "f": "What Stayed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Translating",
+      "f": "The Translating"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said About You",
+      "f": "What Gets Said About You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carry",
+      "f": "What You Carry"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sat them at one table, and the talking started.",
+    "f": "The two of them got sat at one table, and the talking started."
+   },
+   "step": {
+    "m": "Carry one person's words to another without adding today.",
+    "f": "One person's words get carried to another without adding today."
+   }
+  }
+ }
+}
