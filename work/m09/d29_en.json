@@ -1,0 +1,200 @@
+{
+ "29": {
+  "name": {
+   "m": "The One Who Tells His Friend",
+   "f": "The One Who Tells Her Friend"
+  },
+  "bridge": {
+   "m": "Your friend gets tired fast now. He calls it exhaustion. One evening the two of you were alone. You told him he needs a doctor. He went quiet. Then he said he is afraid to go.",
+   "f": "The tiredness comes on your friend fast now. Exhaustion is what he calls it. Once the two of you sat. The doctor came into it from you. Quiet followed. Then the fear of going came out."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his friend, saying something about his tiredness.",
+    "f": "A woman sitting with her friend, saying something about his tiredness."
+   },
+   "traits": [
+    {
+     "m": "You tell your friend the truth about his health.",
+     "f": "Your friend gets the truth about his health."
+    },
+    {
+     "m": "You pick the hour when he is calm.",
+     "f": "The hour when he is calm gets picked."
+    },
+    {
+     "m": "You say it once, not five times.",
+     "f": "It gets said once, not five times."
+    },
+    {
+     "m": "You hear his fear without making it small.",
+     "f": "His fear gets heard without being made small."
+    },
+    {
+     "m": "The truth matters more to you than the polite thing.",
+     "f": "The truth is what you would rather than the polite thing."
+    },
+    {
+     "m": "You can ask the plain question.",
+     "f": "The plain question gets asked."
+    },
+    {
+     "m": "You can let him be upset.",
+     "f": "Him being upset can be let happen."
+    },
+    {
+     "m": "You can sit with a refusal.",
+     "f": "A refusal can be sat with."
+    },
+    {
+     "m": "You can accept it not being heard.",
+     "f": "It not being heard can be accepted."
+    },
+    {
+     "m": "You know how to stay after it.",
+     "f": "Staying after it is something you know."
+    },
+    {
+     "m": "You remember the friend who tells the truth is rare.",
+     "f": "That the friend who tells the truth is rare gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you are in his business.",
+     "f": "Being in his business is how it will feel."
+    },
+    {
+     "m": "You will find someone saying it is not your place.",
+     "f": "Someone saying it is not your place will turn up."
+    },
+    {
+     "m": "You will carry his fear afterwards.",
+     "f": "His fear will get carried afterwards."
+    },
+    {
+     "m": "His silence will sting.",
+     "f": "The silence from him will sting."
+    },
+    {
+     "m": "What good it did will get asked.",
+     "f": "Somebody will ask what good it did."
+    },
+    {
+     "m": "The telling will be the regret.",
+     "f": "The telling will be what you regret."
+    },
+    {
+     "m": "The question a second time will be hard.",
+     "f": "A second question will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Ask him about his health plainly.",
+     "f": "His health gets asked about plainly."
+    },
+    {
+     "m": "Hear his fear.",
+     "f": "His fear gets heard."
+    },
+    {
+     "m": "Sit with him after it.",
+     "f": "The sitting with him comes after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told a colleague he looked tired, and he went to the doctor.",
+     "f": "At work a colleague got told he looked tired, and the doctor got seen."
+    },
+    "love": {
+     "m": "You told the one you live with the truth about his health, and it upset him. Then the two of you talked it through.",
+     "f": "The truth about his health reached the one you live with, and it upset him. Then came the talking it through."
+    },
+    "pressure": {
+     "m": "When everything presses the word comes out blunt. Then you sit apologising for the way.",
+     "f": "With the pressure on, blunt is how the word comes. Then the apologising for the way begins."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Told Him",
+      "f": "When You Told Him"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Said",
+      "f": "What He Said"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Did After",
+      "f": "What You Did After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told your friend, and he said he was afraid.",
+    "f": "The truth reached your friend, and the fear came out on his tongue."
+   },
+   "step": {
+    "m": "Ask your friend one plain question about his health today.",
+    "f": "Your friend gets asked one plain question about his health today."
+   }
+  }
+ }
+}

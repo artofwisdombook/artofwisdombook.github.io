@@ -732,3 +732,6 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - English "You are learning to ..." had spread to nine traits[8]/[9] slots. Rewritten with three different shapes. That slot is the next template trap after chals[0].
 - d28 done x3: tells his family he cannot come every night - the line drawn under always-on duty. The other side of d17 (asking for help): here he admits the limit itself.
 - 29 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- d29 done x3: tells his friend the truth about his health - the friend calls it exhaustion and then admits he is afraid to see a doctor.
+- 30 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- English "You would rather the ..." had spread to nine traits. Rewritten as three shapes ("X matters more to you than Y", "X is what you want", plain statement). That is the fourth template slot found (chals[0], chals[6], traits[8/9], traits[4-7]).
