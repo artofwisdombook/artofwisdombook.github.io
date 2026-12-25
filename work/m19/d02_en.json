@@ -1,0 +1,200 @@
+{
+ "2": {
+  "name": {
+   "m": "The One Who Said the Team Could Not Take It",
+   "f": "The One Who Said the Team Could Not Take It"
+  },
+  "bridge": {
+   "m": "The team was taking on more dates than it could carry. You told the manager it would not hold. The deadline moved. The manager did not forgive you.",
+   "f": "More dates were landing on the team than it could carry. The words went to the manager. The deadline moved. The forgiveness never came."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a closed office.",
+    "f": "A woman standing in front of a closed office."
+   },
+   "traits": [
+    {
+     "m": "You say the line in a clear voice.",
+     "f": "The line gets said in a clear voice."
+    },
+    {
+     "m": "You take the price of saying it.",
+     "f": "The price of saying it gets taken."
+    },
+    {
+     "m": "You carry the look from the ones who fell behind.",
+     "f": "The look from the ones who fell behind gets carried."
+    },
+    {
+     "m": "You tell a complaint from a line.",
+     "f": "A complaint and a line are not the same."
+    },
+    {
+     "m": "You know how much a team holds.",
+     "f": "How much a team holds is known to you."
+    },
+    {
+     "m": "You sit with losing a place.",
+     "f": "Losing a place gets sat with."
+    },
+    {
+     "m": "You take being called unhelpful.",
+     "f": "Being called unhelpful is yours to take."
+    },
+    {
+     "m": "You accept the team never knowing.",
+     "f": "The team never knowing gets accepted."
+    },
+    {
+     "m": "You keep asking after them later.",
+     "f": "The asking after them comes later."
+    },
+    {
+     "m": "You learn that a line gets said once.",
+     "f": "A line turns out to be said once."
+    },
+    {
+     "m": "You think the one who said it paid.",
+     "f": "You think the saying is what cost you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose ground with the manager.",
+     "f": "Ground will be lost with the manager."
+    },
+    {
+     "m": "You will watch your own work slip.",
+     "f": "Your own work will be seen slipping."
+    },
+    {
+     "m": "You will hear that you were unhelpful.",
+     "f": "Talk of you being unhelpful will reach you."
+    },
+    {
+     "m": "You will mind that the team never knew.",
+     "f": "The team never knowing will land badly."
+    },
+    {
+     "m": "You will feel you paid it alone.",
+     "f": "The paying will feel like yours alone."
+    },
+    {
+     "m": "You will ask if silence was possible.",
+     "f": "Whether silence was possible will be wondered at."
+    },
+    {
+     "m": "You will keep seeing the manager's face.",
+     "f": "The manager's face will keep coming back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the line once.",
+     "f": "The line gets said once."
+    },
+    {
+     "m": "Do not hedge it.",
+     "f": "No hedging of it."
+    },
+    {
+     "m": "Take the price.",
+     "f": "The price gets taken."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told the manager the team could not take it. The deadline moved, and your standing changed.",
+     "f": "At work the manager heard that the team could not take it, the deadline moved, and your standing changed."
+    },
+    "love": {
+     "m": "More was being asked of you than you had. You said so, he was hurt, and no apology came.",
+     "f": "More was being asked of you than you had, and the saying of it hurt him, and no apology came."
+    },
+    "pressure": {
+     "m": "In the tight moment the line comes out blunt. The price arrives after it.",
+     "f": "In the tight moment the line arrives before any phrasing does. The price follows on."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Words",
+      "f": "Before the Words"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Said It",
+      "f": "The Day You Said It"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Said It",
+      "f": "When You Said It"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Months",
+      "f": "Through the Months"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said the team could not take it, the deadline moved, and you lost your place.",
+    "f": "The team could not take it, the deadline moved, and the place was lost."
+   },
+   "step": {
+    "m": "Say the line once, do not hedge it, and take the price.",
+    "f": "The line gets said once, no hedging follows, and the price gets taken."
+   }
+  }
+ }
+}

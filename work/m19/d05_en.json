@@ -1,0 +1,200 @@
+{
+ "5": {
+  "name": {
+   "m": "The One Who Did Not Sign",
+   "f": "The One Who Did Not Sign"
+  },
+  "bridge": {
+   "m": "They asked you to sign off on a load. You said it would not hold. You did not sign. Two days later it came down on its own.",
+   "f": "A sheet was put in front of you to sign off on a load. It would not hold, you said. The signing never happened. Two days on, it came down by itself."
+  },
+  "detail": {
+   "image": {
+    "m": "A sheet on a table and a pen beside it.",
+    "f": "A sheet on a table, a pen left beside it."
+   },
+   "traits": [
+    {
+     "m": "You know the load before it falls.",
+     "f": "The load gets known before it falls."
+    },
+    {
+     "m": "You say no standing alone.",
+     "f": "The no gets said while standing alone."
+    },
+    {
+     "m": "You take their doubt about you.",
+     "f": "Their doubt about you gets taken."
+    },
+    {
+     "m": "You tell who is asking from who is pushing.",
+     "f": "Who asks and who pushes are not the same."
+    },
+    {
+     "m": "You read the number, not the face.",
+     "f": "The number gets read, not the face."
+    },
+    {
+     "m": "You sit through the look of doubt.",
+     "f": "The look of doubt gets sat through."
+    },
+    {
+     "m": "You take being called afraid.",
+     "f": "Being called afraid is yours to take."
+    },
+    {
+     "m": "You accept that being right is no comfort.",
+     "f": "Being right not comforting gets accepted."
+    },
+    {
+     "m": "You keep asking after what came down.",
+     "f": "The asking after what came down goes on."
+    },
+    {
+     "m": "You learn that refusing is work.",
+     "f": "Refusing turns out to be work."
+    },
+    {
+     "m": "You think not signing left you outside.",
+     "f": "You think the not signing left you outside."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will doubt yourself before it falls.",
+     "f": "The doubt will come before it falls."
+    },
+    {
+     "m": "You will see people upset at the no.",
+     "f": "People upset at the no will be seen."
+    },
+    {
+     "m": "You will hear that you were afraid.",
+     "f": "Talk of you being afraid will reach you."
+    },
+    {
+     "m": "You will feel alone in the decision.",
+     "f": "The decision will feel like yours alone."
+    },
+    {
+     "m": "You will mind that it could have been stopped.",
+     "f": "It could have been stopped, and that will sit badly."
+    },
+    {
+     "m": "You will remember the sheet you did not sign.",
+     "f": "The sheet you did not sign will get remembered."
+    },
+    {
+     "m": "You will ask if you explained enough.",
+     "f": "The question of explaining enough will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the number, not the fear.",
+     "f": "The number gets said, not the fear."
+    },
+    {
+     "m": "Do not sign what you do not believe.",
+     "f": "Nothing gets signed that is not believed."
+    },
+    {
+     "m": "The asking comes later.",
+     "f": "The asking comes later on."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work they wanted your signature on a shipment. You did not give it, and it came down two days later.",
+     "f": "At work a signature was wanted on a shipment. It was not given, and the thing came down two days on."
+    },
+    "love": {
+     "m": "Agreement was asked of you beside him, for something you did not trust. The no hurt him.",
+     "f": "The person beside you asked for agreement on something you did not trust. The no is what hurt him."
+    },
+    "pressure": {
+     "m": "The squeeze brings the signature fast. Whoever questions it gets doubted.",
+     "f": "The squeeze brings the signing before anyone reads. Whoever questions it gets doubted for it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Signature",
+      "f": "Before the Signature"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day You Refused",
+      "f": "The Day You Refused"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "When It Came Down",
+      "f": "When It Came Down"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When They Asked",
+      "f": "When They Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Two Days Later",
+      "f": "Two Days Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You did not sign, it came down two days later, and being right gave you nothing.",
+    "f": "The signing never happened, it came down two days on, and being right gave you nothing."
+   },
+   "step": {
+    "m": "Say the number, not the fear, and do not sign what you do not believe.",
+    "f": "The number gets said, not the fear, and nothing gets signed that is not believed."
+   }
+  }
+ }
+}

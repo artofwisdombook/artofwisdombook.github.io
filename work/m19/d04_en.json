@@ -1,0 +1,200 @@
+{
+ "4": {
+  "name": {
+   "m": "The One Who Pulled Too Hard This Time",
+   "f": "The One Who Pulled Too Hard This Time"
+  },
+  "bridge": {
+   "m": "You said it would take it. You pulled a little further. It broke. This time was not like the others.",
+   "f": "It would take it, you said. A little more got added. It broke. This one did not turn out like the rest."
+  },
+  "detail": {
+   "image": {
+    "m": "A hand holding something broken.",
+    "f": "A hand holding something that broke."
+   },
+   "traits": [
+    {
+     "m": "You know the reading was wrong once it happens.",
+     "f": "The reading turns out wrong once it happens."
+    },
+    {
+     "m": "You accept that your hand was wrong.",
+     "f": "Your hand being wrong gets accepted."
+    },
+    {
+     "m": "You carry the face of the one who broke.",
+     "f": "The face of the one who broke gets carried."
+    },
+    {
+     "m": "You tell the mistake from the intent.",
+     "f": "The mistake and the intent are not the same."
+    },
+    {
+     "m": "You can apologise with no explaining.",
+     "f": "An apology goes out with no explaining in it."
+    },
+    {
+     "m": "You sit with the sense of being imprecise.",
+     "f": "The sense of being imprecise gets sat with."
+    },
+    {
+     "m": "You take someone not trusting you again.",
+     "f": "Someone not trusting you again is yours to take."
+    },
+    {
+     "m": "You accept a thing not coming back.",
+     "f": "A thing not coming back gets accepted."
+    },
+    {
+     "m": "You keep asking after the one who broke.",
+     "f": "The asking after the one who broke goes on."
+    },
+    {
+     "m": "You learn that a limit is measured, not guessed.",
+     "f": "A limit turns out to be measured, not guessed."
+    },
+    {
+     "m": "You think this one taught you.",
+     "f": "This one is what taught you, you think."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you caused it.",
+     "f": "The feeling of having caused it will come."
+    },
+    {
+     "m": "You will find what broke does not come back.",
+     "f": "What broke will be found not coming back."
+    },
+    {
+     "m": "You will hear that you hurried.",
+     "f": "Talk of hurrying will reach you."
+    },
+    {
+     "m": "You will mind someone stepping away.",
+     "f": "Someone stepping away will land badly."
+    },
+    {
+     "m": "You will be ashamed to apologise.",
+     "f": "The apologising will feel too much."
+    },
+    {
+     "m": "You will keep seeing the broken thing.",
+     "f": "The broken thing will keep being seen."
+    },
+    {
+     "m": "You will ask if you should have left it.",
+     "f": "The question of leaving it will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Apologise with no explaining.",
+     "f": "The apology goes out with no explaining."
+    },
+    {
+     "m": "Measure the limit next time.",
+     "f": "The limit gets measured next time."
+    },
+    {
+     "m": "Do not defend the mistake.",
+     "f": "No defending of the mistake."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you pressed someone you thought could take it, and he broke, and the mistake was yours.",
+     "f": "At work the pressing went to someone thought to hold, and the breaking came, and the mistake was yours."
+    },
+    "love": {
+     "m": "One word too many went out beside you. He closed, and the word did not come back.",
+     "f": "One word too many went out beside you, the closing came, and the word never came back."
+    },
+    "pressure": {
+     "m": "At the hard hour the force goes up with no measuring. What breaks stays broken.",
+     "f": "At the hard hour the force rises before anything is measured. What breaks stays broken in your hand."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Pull",
+      "f": "Before the Pull"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Moment It Broke",
+      "f": "The Moment It Broke"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When It Broke",
+      "f": "When It Broke"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "The Talking",
+      "f": "The Talking"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You said it would take it, you pulled further, and it broke.",
+    "f": "It would take it, more was added, and the breaking came."
+   },
+   "step": {
+    "m": "Apologise with no explaining, and measure the limit next time.",
+    "f": "The apology goes out with no explaining, and the limit gets measured next time."
+   }
+  }
+ }
+}

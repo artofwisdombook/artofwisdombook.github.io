@@ -1,0 +1,200 @@
+{
+ "3": {
+  "name": {
+   "m": "The One Who Got the Dinner Through",
+   "f": "The One Who Got the Dinner Through"
+  },
+  "bridge": {
+   "m": "Someone at dinner was close to going off. You moved the subject twice. The talk passed. The dinner ended ordinary.",
+   "f": "One person at the dinner sat close to going off. The subject got moved twice. The talk went by without landing. The evening ended ordinary anyway."
+  },
+  "detail": {
+   "image": {
+    "m": "A full table and a hand setting down a plate.",
+    "f": "A full table, a hand setting down a plate."
+   },
+   "traits": [
+    {
+     "m": "You read the mood before the words.",
+     "f": "The mood gets read before any words."
+    },
+    {
+     "m": "You move the subject at the right moment.",
+     "f": "The subject gets moved at the right moment."
+    },
+    {
+     "m": "You know the limit before the explosion.",
+     "f": "The limit is known before the explosion."
+    },
+    {
+     "m": "You tell who needs to hear from who needs quiet.",
+     "f": "Who needs to hear and who needs quiet are not the same."
+    },
+    {
+     "m": "You work without anyone noticing.",
+     "f": "The work goes on with nobody noticing."
+    },
+    {
+     "m": "You sit through a heavy table.",
+     "f": "A heavy table gets sat through."
+    },
+    {
+     "m": "You let someone finish talking.",
+     "f": "Someone gets let finish talking."
+    },
+    {
+     "m": "You accept someone being upset while you stay quiet.",
+     "f": "Someone being upset while you stay quiet gets accepted."
+    },
+    {
+     "m": "You carry the room's tension out with you.",
+     "f": "The room's tension gets carried out with you."
+    },
+    {
+     "m": "You learn that talking is not always help.",
+     "f": "Talking turns out not to be help every time."
+    },
+    {
+     "m": "You think the one who got it through stayed awake.",
+     "f": "You think getting it through keeps you awake."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you carried the dinner alone.",
+     "f": "The dinner will feel carried alone."
+    },
+    {
+     "m": "You will hear it called an ordinary evening.",
+     "f": "It will be called an ordinary evening."
+    },
+    {
+     "m": "You will be tired once it ends.",
+     "f": "Tired is what you will be once it ends."
+    },
+    {
+     "m": "You will mind that nobody saw.",
+     "f": "Nobody seeing will land badly."
+    },
+    {
+     "m": "You will fear it was only postponed.",
+     "f": "The fear that it was only postponed will come."
+    },
+    {
+     "m": "You will remember the face near going off.",
+     "f": "The face near going off will get remembered."
+    },
+    {
+     "m": "You will ask if you should have said nothing.",
+     "f": "The question of saying nothing will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Move the subject once.",
+     "f": "The subject gets moved once."
+    },
+    {
+     "m": "Do not explain what you did.",
+     "f": "No explaining of what you did."
+    },
+    {
+     "m": "Let the dinner end.",
+     "f": "The dinner gets let end."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the meeting was close to turning, and you moved the subject, and it ended.",
+     "f": "At work the meeting sat close to turning, the subject got moved, and it ended."
+    },
+    "love": {
+     "m": "At the family dinner someone was close to going off, and you got it through, and nobody knew.",
+     "f": "Someone sat close to going off at the family dinner, it got through, and nobody knew."
+    },
+    "pressure": {
+     "m": "When it tightens the talk slips out. Whoever stops the explosion goes quiet.",
+     "f": "When it tightens the talking slips before anyone notices. Whoever stops the explosion goes quiet inside."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Before the Dinner",
+      "f": "Before the Dinner"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Meal",
+      "f": "Through the Meal"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After It Ended",
+      "f": "After It Ended"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Sat Down",
+      "f": "When You Sat Down"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midway",
+      "f": "Midway"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Later On",
+      "f": "Later On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You got the dinner through, it ended ordinary, and nobody knew.",
+    "f": "The dinner got through, it ended ordinary, and nobody knew."
+   },
+   "step": {
+    "m": "Move the subject once, do not explain, and let the dinner end.",
+    "f": "The subject gets moved once, no explaining follows, and the dinner gets let end."
+   }
+  }
+ }
+}
