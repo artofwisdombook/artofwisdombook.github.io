@@ -1,0 +1,200 @@
+{
+ "20": {
+  "name": {
+   "m": "The One Who Paid the Loan Back",
+   "f": "The One Who Paid the Loan Back"
+  },
+  "bridge": {
+   "m": "The man who lent you the fare asked for it at a bad time. You paid it. The room afterwards was empty.",
+   "f": "The fare had been lent to you, and the asking came at a bad time. The paying happened. What was left in the room was nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "An open wallet on a table.",
+    "f": "An open wallet, money being counted."
+   },
+   "traits": [
+    {
+     "m": "You pay when you cannot afford it.",
+     "f": "The paying happens when it cannot be afforded."
+    },
+    {
+     "m": "You accept that a debt has a clock.",
+     "f": "A debt having its own clock gets accepted."
+    },
+    {
+     "m": "You carry the sense that leaving was a loan.",
+     "f": "The sense that the leaving was a loan gets carried."
+    },
+    {
+     "m": "You tell a right from a demand.",
+     "f": "A right and a demand are not the same."
+    },
+    {
+     "m": "You can ask for time.",
+     "f": "Time can be asked for."
+    },
+    {
+     "m": "You sit through the lender's look.",
+     "f": "The lender's look gets sat through."
+    },
+    {
+     "m": "You take being thought ungrateful.",
+     "f": "Being thought ungrateful is yours to take."
+    },
+    {
+     "m": "You accept money going in a day.",
+     "f": "Money going in a day gets accepted."
+    },
+    {
+     "m": "You still greet the man who lent it.",
+     "f": "The man who lent it still gets greeted."
+    },
+    {
+     "m": "You learn that freedom gets paid for twice.",
+     "f": "Freedom turns out to be paid for twice."
+    },
+    {
+     "m": "You think paying left you a debtor.",
+     "f": "You think the paying left you owing still."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel paid for twice.",
+     "f": "The feeling of paying twice will come."
+    },
+    {
+     "m": "You will find your pocket empty after.",
+     "f": "An empty pocket will be found afterwards."
+    },
+    {
+     "m": "You will be ashamed to ask for time.",
+     "f": "Asking for time will feel too much."
+    },
+    {
+     "m": "You will mind the timing of it.",
+     "f": "The timing will land badly."
+    },
+    {
+     "m": "You will feel the lender did not understand.",
+     "f": "The lender will feel like he never understood."
+    },
+    {
+     "m": "You will carry the guilt of going.",
+     "f": "The guilt of the going will be carried."
+    },
+    {
+     "m": "You will keep counting what is left.",
+     "f": "The counting of what is left will go on."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Pay before it is asked for.",
+     "f": "The paying comes before the asking."
+    },
+    {
+     "m": "Ask for time if you need it.",
+     "f": "Time gets asked for when needed."
+    },
+    {
+     "m": "Do not mind the timing.",
+     "f": "No minding of the timing."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone lent you money to leave the job, and asked for it back in a tight month.",
+     "f": "At work a loan came to cover the leaving, and the asking back landed in a tight month."
+    },
+    "love": {
+     "m": "The person beside you helped you go, and then asked for something at a bad moment.",
+     "f": "Help with the going came beside you, and the asking came later at a bad moment."
+    },
+    "pressure": {
+     "m": "Under pressure everything gets paid at once. Then you sit with an empty hand.",
+     "f": "Under pressure the paying takes everything. Then comes the empty hand."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Asking",
+      "f": "The Asking"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "The Day It Was Paid",
+      "f": "The Day It Was Paid"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When He Asked",
+      "f": "When He Asked"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Through the Months",
+      "f": "Through the Months"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You paid the loan, your pocket stayed empty, and the trip got expensive again.",
+    "f": "The loan got paid, the pocket stayed empty, and the trip turned costly a second time."
+   },
+   "step": {
+    "m": "Pay before it is asked, and ask for time if you need it.",
+    "f": "The paying comes before the asking, and time gets asked for when needed."
+   }
+  }
+ }
+}
