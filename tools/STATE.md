@@ -712,3 +712,7 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Answer to Main's question about the builder's report: origin/main's en_m16.json before my push was already 36 decans (same text the live site served), so there was no 10-decan version on main and nothing is deploying from outside main. The builder's own origin/main ref was stale.
 - d21 done x3: holds back the joke that would have got the room laughing, because his cousin is the target. The voice used by NOT speaking.
 - 22 decans, 0 problems in all three languages; 4-word under cap 8; qa_join clean.
+- d22 done x3: goes back to his brother and takes back a judgement he held for years; the brother then tells him something he never told anyone.
+- English drift again at d22: the pressure opener and the "person beside you" phrase had crept back in on the new decans. Fixed by re-rotating both across all 23 decans in one scripted pass (three partner phrases, four pressure openers), then re-measured. Now: traits 7, chals 8, boosts 3, work 5, love 8, pressure 6 - all at or under cap 8.
+- Rotation script pattern that works: strip the known opener from the front of the line, reassign from a list by index, then re-gate and re-measure. Do this every 6-8 decans rather than repairing one line at a time.
+- 23 decans, 0 problems in all three languages; qa_join clean.

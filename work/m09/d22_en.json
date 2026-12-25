@@ -1,0 +1,200 @@
+{
+ "22": {
+  "name": {
+   "m": "The One Who Takes It Back",
+   "f": "The One Who Takes It Back"
+  },
+  "bridge": {
+   "m": "Years you had him down as a man who could not carry anything. Once you sat with him. You told him you had been wrong about him. He went quiet. Then he told you something he had never told anyone.",
+   "f": "Years of thinking your brother could not carry anything. Once the two of you sat alone. The hard words came out of you: that you had been wrong about him. Quiet came. Then a story came that he had never told."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with his brother, taking back an old judgement.",
+    "f": "A woman sitting with her brother, taking back an old judgement."
+   },
+   "traits": [
+    {
+     "m": "You go back and say you were wrong about someone.",
+     "f": "Going back happens, and the wrong gets said."
+    },
+    {
+     "m": "You can put an old judgement down.",
+     "f": "An old judgement can be put down."
+    },
+    {
+     "m": "You say it without explaining it away.",
+     "f": "It gets said without being explained away."
+    },
+    {
+     "m": "You can be thought to have treated someone badly.",
+     "f": "Being thought to have treated someone badly can be taken."
+    },
+    {
+     "m": "You hear what comes after it.",
+     "f": "What comes after it gets heard."
+    },
+    {
+     "m": "You would rather the relationship than your pride.",
+     "f": "The relationship is what you would rather than pride."
+    },
+    {
+     "m": "You know how to start the hard talk.",
+     "f": "The hard talk gets started, and you know how."
+    },
+    {
+     "m": "You give the answer its time.",
+     "f": "Time gets given to the answer."
+    },
+    {
+     "m": "You can accept not being forgiven.",
+     "f": "Not being forgiven can be accepted."
+    },
+    {
+     "m": "You are learning to see someone fresh.",
+     "f": "Seeing someone fresh is being learned."
+    },
+    {
+     "m": "You remember the old judgement kept you safe.",
+     "f": "That the old judgement kept you safe gets remembered."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel smaller in your own eyes.",
+     "f": "Smaller in your own eyes is how it will feel."
+    },
+    {
+     "m": "You will find your brother saying nothing.",
+     "f": "Your brother saying nothing will happen."
+    },
+    {
+     "m": "You will carry years of the wrong judgement.",
+     "f": "Years of the wrong judgement will get carried."
+    },
+    {
+     "m": "You will be hurt remembering the lost time.",
+     "f": "The lost time will hurt when it comes back."
+    },
+    {
+     "m": "You will find someone asking what the point is now.",
+     "f": "Someone asking what the point is now will turn up."
+    },
+    {
+     "m": "You will be sorry you left it so long.",
+     "f": "Leaving it so long will be the sorry part."
+    },
+    {
+     "m": "Anything further will be hard to say.",
+     "f": "Saying anything further will come hard."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Go back and say you were wrong about someone.",
+     "f": "The going back happens, and the wrong gets said."
+    },
+    {
+     "m": "Put an old judgement down today.",
+     "f": "An old judgement gets put down today."
+    },
+    {
+     "m": "Hear what comes after it.",
+     "f": "The hearing comes after it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told a colleague your judgement of him had been wrong. The work got easier.",
+     "f": "At work the going back happened with a colleague, and the judgement was called wrong. Then the work got easier."
+    },
+    "love": {
+     "m": "You told the one you live with that you had been wrong about someone in their family. It brought them close. Once they felt you were always correcting yourself.",
+     "f": "The person beside you heard that you had been wrong about someone in their family, and closeness followed. Once it felt like endless self-correcting."
+    },
+    "pressure": {
+     "m": "With everything pressing the hard word comes out. Then you sit and listen.",
+     "f": "With the pressure on, the hard word comes out. Then the sitting and listening starts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "When You Went Back",
+      "f": "When You Went Back"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What He Told You",
+      "f": "What He Told You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What Changed",
+      "f": "What Changed"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Going Back",
+      "f": "The Going Back"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Gets Said to You",
+      "f": "What Gets Said to You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Carried",
+      "f": "What You Carried"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You went back to your brother and said you were wrong, and he told you something.",
+    "f": "The going back reached your brother, and the story that had never been told got told."
+   },
+   "step": {
+    "m": "Go back and tell someone you were wrong about them today.",
+    "f": "The going back happens today, and the wrong gets said."
+   }
+  }
+ }
+}
