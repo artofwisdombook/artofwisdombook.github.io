@@ -1978,5 +1978,401 @@
     "f": "Your father hears it before the neighbours know."
    }
   }
+ },
+ "10": {
+  "name": {
+   "m": "The One Who Did Not Go Back",
+   "f": "The One Who Did Not Go Back"
+  },
+  "bridge": {
+   "m": "Your uncle got sick while you were in another country. You sent the money. The flight was yours to take. You did not take it. The decision turned out right. The sitting that followed was heavy.",
+   "f": "Your uncle got sick and you were far off. The money went before you did. A plane was available. The going back never happened. The right call is what it was. What came after was not light."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone on a table in a distant room.",
+    "f": "A phone left on a table, and the room far away."
+   },
+   "traits": [
+    {
+     "m": "You can decide from far away.",
+     "f": "A decision can be made from far away."
+    },
+    {
+     "m": "You tell presence from money.",
+     "f": "Presence and money are not the same thing."
+    },
+    {
+     "m": "You carry a right decision that is heavy.",
+     "f": "A right decision that is heavy gets carried."
+    },
+    {
+     "m": "You can keep working while pulled at.",
+     "f": "The work goes on while the pulling happens."
+    },
+    {
+     "m": "You accept someone needing you while you stay put.",
+     "f": "Someone needing you, with you not coming, gets accepted."
+    },
+    {
+     "m": "You ask every day and hear the same words.",
+     "f": "Every day the asking happens, and the same words come back."
+    },
+    {
+     "m": "You take the look from the ones who went back.",
+     "f": "The look from the ones who went back is yours to take."
+    },
+    {
+     "m": "You sit with the sense of not having done enough.",
+     "f": "The sense of not having done enough is one you sit with."
+    },
+    {
+     "m": "You stay honest on the phone.",
+     "f": "Honesty on the phone is what stays."
+    },
+    {
+     "m": "You learn that a right decision hurts.",
+     "f": "A right decision turns out to hurt."
+    },
+    {
+     "m": "You think the one far off stays remembered.",
+     "f": "You think distance keeps you in someone's mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you should have gone.",
+     "f": "The feeling of owing the trip will come."
+    },
+    {
+     "m": "You will hear your uncle's voice and not be beside him.",
+     "f": "Your uncle's voice will come down a phone with you nowhere near."
+    },
+    {
+     "m": "You will carry the guilt of the right call.",
+     "f": "The guilt of the right call will be yours to carry."
+    },
+    {
+     "m": "You will see the others went and you did not.",
+     "f": "The others went back, and the not going will show."
+    },
+    {
+     "m": "You will fear you went hard.",
+     "f": "Going hard is what you will fear in yourself."
+    },
+    {
+     "m": "You will feel money is not a substitute.",
+     "f": "Money will feel like no substitute at all."
+    },
+    {
+     "m": "You will replay the last call.",
+     "f": "The last call will get replayed."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Decide while you can see all of it.",
+     "f": "The deciding belongs to when all of it is visible."
+    },
+    {
+     "m": "Ask every day.",
+     "f": "The asking happens daily."
+    },
+    {
+     "m": "Do not lie on the phone.",
+     "f": "No lying on the phone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone on your team got sick while you were in another country, and you stayed with the job.",
+     "f": "At work a sick teammate was in another country from you, and the job is what got stayed with."
+    },
+    "love": {
+     "m": "The person beside you needed you at a hard time, and you were away in body.",
+     "f": "A hard time arrived beside you needing you, and the body was somewhere else."
+    },
+    "pressure": {
+     "m": "Under pressure the job gets chosen. Then you sit and listen to the voice.",
+     "f": "Under pressure the job takes the choosing. Then comes the sitting with the voice."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Days at a Distance",
+      "f": "Days at a Distance"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The First Call",
+      "f": "The First Call"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "Midweek",
+      "f": "Midweek"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months On",
+      "f": "Months On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You did not go back, the decision was right, and the room was heavy.",
+    "f": "The trip back never happened, the decision held, and the room did not get lighter."
+   },
+   "step": {
+    "m": "Decide while you can see all of it, not while you are afraid.",
+    "f": "Do the deciding with all of it visible, not with fear in the chair."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The One You Told to Go",
+   "f": "The One You Told to Go"
+  },
+  "bridge": {
+   "m": "Somebody was waiting on a sign from you. You are the one who said go. He went. You stayed. The place you stayed in became his.",
+   "f": "A sign from you was being waited on. The word came out that the waiting was real, and the go was yours to say. The going happened. The place you sat in turned into his."
+  },
+  "detail": {
+   "image": {
+    "m": "An open door and a bag on the floor.",
+    "f": "An open door, a bag standing beside it."
+   },
+   "traits": [
+    {
+     "m": "You see who needs to leave before they do.",
+     "f": "Who needs to leave is visible to you before it is to them."
+    },
+    {
+     "m": "You say the word that opens the road.",
+     "f": "The word that opens the road is one you say."
+    },
+    {
+     "m": "You sit in the place he left.",
+     "f": "The place he left is where you sit."
+    },
+    {
+     "m": "You tell pushing from encouraging.",
+     "f": "Pushing and encouraging are not the same."
+    },
+    {
+     "m": "You carry the sense of having sent him.",
+     "f": "The sense of having sent him gets carried."
+    },
+    {
+     "m": "You accept him doing well far off.",
+     "f": "Him doing well far off gets accepted."
+    },
+    {
+     "m": "You sit with his questions about home.",
+     "f": "His questions about home are ones you sit with."
+    },
+    {
+     "m": "You can be glad with no arithmetic.",
+     "f": "Gladness can come with no arithmetic in it."
+    },
+    {
+     "m": "You learn that a word carries weight.",
+     "f": "A word turns out to carry weight."
+    },
+    {
+     "m": "You keep reading about him from a distance.",
+     "f": "The reading about him happens from a distance."
+    },
+    {
+     "m": "You think the one who went carries you along.",
+     "f": "You think the going carries you with him."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you sent him.",
+     "f": "The feeling of having sent him will come."
+    },
+    {
+     "m": "You will find his place became your job.",
+     "f": "His place will be found sitting on your shoulders."
+    },
+    {
+     "m": "You will hear that you pushed someone away.",
+     "f": "Talk of a pushing away will reach you."
+    },
+    {
+     "m": "You will watch him rise while you stay put.",
+     "f": "His rising will be watched from where you still are."
+    },
+    {
+     "m": "You will fear he does not come back.",
+     "f": "The fear that he stays away will come."
+    },
+    {
+     "m": "You will feel the word was heavy.",
+     "f": "The word will feel heavy afterwards."
+    },
+    {
+     "m": "You will ask yourself if silence was owed.",
+     "f": "The question of whether silence was owed will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Say the word understanding it.",
+     "f": "The word gets said with the weight understood."
+    },
+    {
+     "m": "Do not carry his place.",
+     "f": "His place is not yours to carry."
+    },
+    {
+     "m": "Be glad with no arithmetic.",
+     "f": "Gladness comes with no arithmetic."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a scared teammate was facing the door. The push was yours, and he went.",
+     "f": "At work a scared teammate was facing the door, and the pushing came from you, and the leaving happened."
+    },
+    "love": {
+     "m": "Something far off was waiting to be finished beside you. The go came from you, and he took it.",
+     "f": "Something far off was waiting to be finished beside you, and the go came from you, and he took it."
+    },
+    "pressure": {
+     "m": "Under pressure the word comes out fast. Then you sit and carry it.",
+     "f": "Under pressure the word gets out ahead of the thinking. Then comes the carrying of it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Day of the Word",
+      "f": "The Day of the Word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Him, Far Off",
+      "f": "Him, Far Off"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "You, In His Place",
+      "f": "You, In His Place"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Before He Went",
+      "f": "Before He Went"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "After He Went",
+      "f": "After He Went"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "A Year On",
+      "f": "A Year On"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You told him to go, he went, and you sat in his place.",
+    "f": "The go was said, the going happened, and the sitting was in his place."
+   },
+   "step": {
+    "m": "Say the word knowing it carries weight.",
+    "f": "The word gets said with its weight understood."
+   }
+  }
  }
 }
