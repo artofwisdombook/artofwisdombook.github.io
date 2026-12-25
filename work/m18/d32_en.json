@@ -1,0 +1,200 @@
+{
+ "32": {
+  "name": {
+   "m": "The One Who Found Out Late",
+   "f": "The One Who Found Out Late"
+  },
+  "bridge": {
+   "m": "Your friend died while you were away. The news reached you two days later. The funeral was already over.",
+   "f": "A friend died with you far off. Two days passed before the news arrived. The funeral had finished by then."
+  },
+  "detail": {
+   "image": {
+    "m": "A phone on the bed in the middle of the night.",
+    "f": "A phone lighting up on the bed at midnight."
+   },
+   "traits": [
+    {
+     "m": "You can grieve where nobody sees.",
+     "f": "Grieving happens where nobody sees it."
+    },
+    {
+     "m": "You accept news arriving late.",
+     "f": "News arriving late gets accepted."
+    },
+    {
+     "m": "Not having been there is a thing you carry.",
+     "f": "The sense of not having been there gets carried."
+    },
+    {
+     "m": "You tell presence from loyalty.",
+     "f": "Presence and loyalty are not the same."
+    },
+    {
+     "m": "You can call his family from far off.",
+     "f": "A call to his family can go out from far off."
+    },
+    {
+     "m": "You sit with what distance takes.",
+     "f": "What distance takes gets sat with."
+    },
+    {
+     "m": "You take being told you did not come.",
+     "f": "Being told you did not come is yours to take."
+    },
+    {
+     "m": "You accept the mourning did not need you.",
+     "f": "The mourning not needing you gets accepted."
+    },
+    {
+     "m": "You keep his voice in mind.",
+     "f": "His voice gets kept in mind."
+    },
+    {
+     "m": "You learn that grief needs no funeral.",
+     "f": "Grief turns out to need no funeral."
+    },
+    {
+     "m": "You think distance kept you remembered.",
+     "f": "You think distance kept you in his mind."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you were not there.",
+     "f": "The feeling of not having been there will come."
+    },
+    {
+     "m": "You will hear the funeral finished.",
+     "f": "Word that the funeral finished will reach you."
+    },
+    {
+     "m": "You will mind not having seen him.",
+     "f": "Not having seen him will land badly."
+    },
+    {
+     "m": "You will feel distance took something.",
+     "f": "Distance will feel like it took something."
+    },
+    {
+     "m": "You will be afraid to call.",
+     "f": "The call will be feared."
+    },
+    {
+     "m": "You will remember the last call.",
+     "f": "The last call will get remembered."
+    },
+    {
+     "m": "You will ask if you should have gone back sooner.",
+     "f": "The question of going back sooner will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Call his family today.",
+     "f": "The call to his family goes out today."
+    },
+    {
+     "m": "Do not apologise for the absence.",
+     "f": "No apologising for the absence."
+    },
+    {
+     "m": "Remember his voice as it was.",
+     "f": "His voice gets remembered as it was."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work someone you liked died, and you found out after the burial.",
+     "f": "At work a death came of someone you liked, and the finding out came after the burial."
+    },
+    "love": {
+     "m": "A close loss came beside you, and that day found you far off.",
+     "f": "A close loss came beside you, and the day found you far off."
+    },
+    "pressure": {
+     "m": "Under pressure the quiet comes. Then the grieving happens alone.",
+     "f": "Under pressure the quiet takes hold. Then the grief goes its own way."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "Two Days Later",
+      "f": "Two Days Later"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "After",
+      "f": "After"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "When You Knew",
+      "f": "When You Knew"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "That Week",
+      "f": "That Week"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "Months Later",
+      "f": "Months Later"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You found out late, the funeral was over, and the grief sat alone.",
+    "f": "The finding out came late, the funeral was done, and the grief sat alone."
+   },
+   "step": {
+    "m": "Call his family today, and do not apologise for the absence.",
+    "f": "The call to his family goes out today, and no apologising for the absence."
+   }
+  }
+ }
+}
