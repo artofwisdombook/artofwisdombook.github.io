@@ -925,3 +925,14 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - arz_m07 1e0d859d / ar_m07 9a4c604c untouched. Gate: accepted arz_m16 run only.
 - Reminder for every deploy: push to the SSH URL, not `origin` (origin is https and
   fails with "could not read Username").
+
+## HOLD: 1995 English staged but NOT committed (2026-12-26 23:21)
+- app/content/en_m11.json in the working tree is builder 3's 209e3561 (ddf6bda4),
+  awaiting Main's decision. It is NOT part of any commit and must not ship until he says so.
+- Why it is held: build.py flags two NEW style-run regressions in it -
+  en_m11 life.love 3-word runs 6 -> 10 ('to home the'), life.pressure 7 -> 9
+  ('the pressure rises'). The new file rotates 4-5 frames over 36 decans (19 distinct
+  openers for pressure vs 7 before; 'You keep the' 44 -> commonest opener now 17),
+  so each frame repeats 8-9 times and trips a baseline set at 6.
+- WARNING for the next deploy: do not `git add -A` / `git add app/content` while this
+  file is dirty. Stage the specific files the deploy is for, then check `git status`.
