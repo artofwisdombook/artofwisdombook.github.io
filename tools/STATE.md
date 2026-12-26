@@ -936,3 +936,23 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   so each frame repeats 8-9 times and trips a baseline set at 6.
 - WARNING for the next deploy: do not `git add -A` / `git add app/content` while this
   file is dirty. Stage the specific files the deploy is for, then check `git status`.
+
+## v416 - 1995 English de-stamped (2026-12-26 23:23)
+- en_m11 ddf6bda4 (builder 3's 209e3561). 506 fields vs live, 245 f-side.
+  arz_m11 60243006 / ar_m11 66d95051 untouched.
+- Gate flagged two NEW style runs (life.love 6 -> 10 'to home the', life.pressure
+  7 -> 9 'the pressure rises'). Main accepted: the baseline came from the stamped
+  file, the gate only sees the maximum, and a 4-5 frame rotation over 36 decans must
+  repeat each frame 8-9 times. Distinct openers 7 -> 19, commonest 44 -> 17.
+
+## Gate baseline re-derived + coverage fixed (2026-12-26 23:24, commit 27073b2)
+- common.CYCLES was (8..16,18): build.py gated only 10 of 21 live years. Cycles 7,
+  17 and 19-27 were never measured. Now 7..27; build.py passes clean on 63 files.
+- skel_baseline.json regenerated from the tree after v416 (63 entries).
+- Years at the ceiling (3-word run shared by all 36 decans) in life.pressure:
+  en_m12, en_m14, en_m27, arz_m12, arz_m13, arz_m14, arz_m15, ar_m16. A repair
+  there will read as a regression on the first build that sees it.
+- 28 of 63 live files exceed the 4-word cap of 8 in some section; shipped years are
+  exempt so nothing blocks. It is the same stamp pattern 1995 had.
+- build.py saves the baseline on every successful build, so it self-updates. Asked
+  Main whether to put save_base behind --save-base; awaiting his call.
