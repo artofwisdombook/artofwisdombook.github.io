@@ -993,3 +993,19 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   Builder 3's stale a0b7bd6 is a stale fetch or a fork - asked it for `git remote -v`.
 - Seen now that f is gated: en_m09 f still stamped ('You would rather' 26x,
   'You will feel' 29x), no-address 21.1%. Rotation candidate, not started.
+
+## v418 - 1993 de-stamped English (2026-12-26 23:37)
+- en_m09 c3edf966 (dc657750): 179 fields, all f-side. 'You would rather' 37 -> 4,
+  'You will feel' 34 -> 0, 'You can let' 21 -> 0, 'You can tell'/'You can take' 18 -> 0.
+
+## v419 - 2002 de-stamped English (2026-12-26 23:37)
+- en_m18 21de0ba4 (3729bf83): 191 fields, 189 f, 2 m (his two not inspected).
+  Top f frame 42 -> 9. Sixteen identical bridges kept - neutral situations, Main closed it.
+
+## Frame inventory on the served tree (v419) - /downloads/aow_frame_inventory.md
+- 63 files fetched cache-busted, both columns, 1,008 lines per column per year.
+- Worst no-address (en f): m27 44%, m08 42%, m26 40%, m25 38%, m07 30%; worst m: m25 29%.
+- Heaviest single frames: en_m17.m 'You say the' 68, en_m17.f 53, en_m21.m 'You keep the' 50,
+  en_m19.m 'You say when' 47, en_m16 m/f 'At work you' 45/46, en_m20.m 'You keep the' 46.
+- 156 phrases carried by 6+ decans in two or more files; label-mid total 650 lines.
+- Caveat kept with the numbers: no-address is English only, label-mid is a proxy.
