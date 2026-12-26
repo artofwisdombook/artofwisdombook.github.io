@@ -911,3 +911,17 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   'In relationships and' 72x - the same profile builder 3 attributed to 'the repo'.
   Served m09 (1993) shares 0 long lines with m08/m10 in en and ar (4 of 1542 in arz).
 - Diagnosis: builder 3 is diffing a stale clone taken before 25 Dec.
+
+## v413 - 2002 English rewritten (2026-12-26 23:10)
+- en_m18 63fef4c0 (builder 3's 1be03803): her column rebuilt from his line and from
+  the Egyptian; 67 fixes in his column. arz_m18 4e74dd53 / ar_m18 c0aa8c94 untouched.
+- Gate flagged nothing in en_m18; only the accepted arz_m16 style run.
+- Measured after (tools/qa_passive.py, same rule as the audit): passive 4.2% (was 34.4%),
+  no-you 20.5% (was 70.5%), addressed 801 (was 297).
+
+## v414 - 1991 three apostrophe fixes (2026-12-26 23:12)
+- en_m07 bc5b5b64 (builder 3's 3e9f00bb): exactly 3 fields vs live - d26 traits[0] f
+  grandfather's, d35 chals[0] f father's, d24 chals[1] f somebody else's + over -> on.
+- arz_m07 1e0d859d / ar_m07 9a4c604c untouched. Gate: accepted arz_m16 run only.
+- Reminder for every deploy: push to the SSH URL, not `origin` (origin is https and
+  fails with "could not read Username").
