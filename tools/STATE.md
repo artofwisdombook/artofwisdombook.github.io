@@ -956,3 +956,20 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   exempt so nothing blocks. It is the same stamp pattern 1995 had.
 - build.py saves the baseline on every successful build, so it self-updates. Asked
   Main whether to put save_base behind --save-base; awaiting his call.
+
+## Gate: --save-base + per-build shape print (2026-12-26 23:26)
+- build.py no longer rewrites skel_baseline.json on every successful build; the save
+  sits behind --save-base and prints "baseline unchanged" otherwise. Verified: a plain
+  build leaves the file byte-identical, --save-base rewrites it (63 files).
+- Every build now prints the top 3 shared 3-word runs per section per file, passing or
+  failing, so the shape of a year is visible without running anything else.
+- NOTE: qa_skel.SECTIONS measures the MALE column only. A stamp in her column would
+  not be caught by this gate at all. Offered Main an f-side measure; not done yet.
+- NOTE: tools/build.py, qa_skel.py, qa_join.py and most other gate scripts are NOT
+  tracked in the repo (only common.py, qa_pair.py, qa_passive.py, STATE.md,
+  DEFECTS.md, skel_baseline.json are). A fresh clone cannot run build.py.
+- Ceiling years (3-word run shared by all 36 decans, male column):
+  life.pressure 36/36 - en_m27 'Under pressure you', en_m14 + en_m12 'the pressure
+  grows', arz_m15 'لما الضغط يزيد', arz_m14 + arz_m12 'لما الضغط بيزيد', arz_m13
+  'لما الضغط يزيد', ar_m16 + ar_m15 + ar_m14 + ar_m13 'حين يزيد الضغط', ar_m12 35/36.
+  life.love 36/36 - en_m14, arz_m15, arz_m14, arz_m11, ar_m15, ar_m14, ar_m11.
