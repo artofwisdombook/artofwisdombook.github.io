@@ -1,0 +1,116 @@
+"""Shared helpers for the AOW content build and gates.
+
+Content model
+-------------
+app/content/<lang>_m<cycle>.json   lang in {arz, ar, en}, cycle 14 (born 1998) or 16 (born 2000)
+    { "<decan 0..35>": { name:{m,f}, bridge:{m,f}, detail:{ image:{m,f},
+        traits:[11 x {name,m,f}], chals:[7 x {name,m,f}], boosts:[3 x {m,f}],
+        life:{work:{m,f}, love:{m,f}, pressure:{m,f}},
+        themes:[3 x {name:{m,f}, items:[ints]}],
+        chalThemes:[3 x {name:{m,f}, items:[ints]}],
+        essence:{m,f}, step:{m,f} } } }
+
+app/content/dates.json   { "<d>-<m>-<yyyy>": { gender:"m"|"f"|"both",
+                             arz?: block, ar?: block, en?: block } }
+
+A block is name/bridge/detail, each leaf either a string (current plain style)
+or a list of strings (legacy style, still rendered by the app).
+"""
+
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, "app", "content")
+LANGS = ("arz", "ar", "en")
+CYCLES = tuple(range(7, 28))
+DECANS = [str(i) for i in range(36)]
+
+FIELDS = ("name", "bridge", "detail")
+DETAIL_FIELDS = ("image", "traits", "chals", "boosts", "life", "themes",
+                 "chalThemes", "essence", "step")
+
+SENT = re.compile(r"(?<=[.!?\u061f])\s+")
+
+
+def load(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def content_path(lang, cycle):
+    return os.path.join(CONTENT, "%s_m%02d.json" % (lang, cycle))
+
+
+def load_content(lang, cycle):
+    return load(content_path(lang, cycle))
+
+
+def load_dates():
+    return load(os.path.join(CONTENT, "dates.json"))
+
+
+def leaves(block, path=""):
+    """Yield (path, gender, value) for every m/f leaf under a decan block."""
+    if isinstance(block, dict):
+        for k in ("m", "f"):
+            if k in block and not isinstance(block[k], dict) and k not in ("name",):
+                pass
+        for k, v in block.items():
+            p = path + "/" + k
+            if isinstance(v, dict):
+                yield from leaves(v, p)
+            elif isinstance(v, list):
+                for i, item in enumerate(v):
+                    yield from leaves(item, "%s[%d]" % (p, i))
+            else:
+                # a leaf keyed by m/f is the last dict key on the path
+                gender = None
+                parts = p.rsplit("/", 1)
+                if parts[-1] in ("m", "f"):
+                    gender = parts[-1]
+                yield (p, gender, v)
+
+
+def text_lines(text):
+    """Split a leaf value (string or legacy list) into sentences (lines)."""
+    if isinstance(text, list):
+        chunks = []
+        for t in text:
+            chunks.extend(text_lines(t))
+        return chunks
+    if not isinstance(text, str):
+        return []
+    return [s.strip() for s in SENT.split(text.strip()) if s.strip()]
+
+
+def words(line):
+    return [w for w in re.split(r"\s+", line.strip()) if w]
+
+
+def decan_lines(block, gender):
+    """All lines of one gender of a decan block, with a path label."""
+    out = []
+
+    def walk(node, path):
+        if isinstance(node, dict):
+            if set(node.keys()) & {"m", "f"} and not isinstance(node.get("m"), (dict, list)) and not isinstance(node.get("f"), (dict, list)):
+                val = node.get(gender)
+                if val is None:
+                    return
+                for i, ln in enumerate(text_lines(val)):
+                    out.append((path + "/" + gender, ln))
+                return
+            for k, v in node.items():
+                walk(v, path + "/" + k)
+        elif isinstance(node, list):
+            for i, v in enumerate(node):
+                walk(v, "%s[%d]" % (path, i))
+
+    walk(block, "")
+    return out
+
+
+def gender_lines(block):
+    return {"m": decan_lines(block, "m"), "f": decan_lines(block, "f")}
