@@ -886,3 +886,28 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - 2000 (m16) SHIPPED as v411, commit 4485062..8f2b30b, option 3 from Main: Egyptian and English rebuilt, MSA held on the live column until Main reads the new one. sw.js bumped BY HAND because the build gate flags arz_m16 traits "من غير ما" 7->8 (Main accepted the one style run); the commit message records that.
 - Verified served at aow-app-v411: sw reads aow-app-v411; arz_m16 sha 089ce35c... equals the attachment byte for byte; en_m16 sha 0e37ecf9... equals the attachment; ar_m16 sha 97efa980... equals the OLD live column exactly, so it is the whole old column and not half of a new one. Manifest [7..27] in all three. Each file 36 decans, keys 0-35, 11/7/3 plus step, and zero Latin lines inside arz and ar so nothing falls back to English. The 1998 carry-over is gone: served arz_m16 shares only 5 long lines with served arz_m14 (1998) out of 2005.
 - MSA is back with builder 3 and does not ship until Main has read decans of it. When the new ar_m16 arrives, expect the same gate complaint (ar_m16 chals 10->13, life.work 9->16, life.love 4->5) and treat it as a real frame problem, not a style run.
+
+## v412 - 2000 complete, all three columns (2026-12-26 23:00)
+- Shipped: arz_m16 089ce35c (byte-identical to v411), en_m16 0e37ecf9 (byte-identical
+  to v411), ar_m16 ee5dccdf (builder 3's repaired column, verified against 1db3c23;
+  three fields differ from the old served column: d18 traits[10] m/f and d1 traits[2] f).
+- sw.js hand-bumped v411 -> v412: build.py still refuses on the accepted style run
+  arz_m16 traits 3-word runs 7 -> 8 ('من غير ما'). Nothing else fails.
+- Note: v411 went out with arz+en only because the hold arrived a second after that
+  push completed; ar_m16 stayed on the old column at v411. No content was lost.
+- Served check after ~95s: sw = aow-app-v412; all three m16 files 36 decans, keys 0-35,
+  11 traits / 7 chals / 3 boosts / step; zero Latin lines in arz and ar.
+
+## Repo-vs-served drift audit (2026-12-26 23:00) - repo is NOT behind
+- All 81 files in app/content (63 cycle files arz/ar/en m07-m27, plus complete, dates,
+  rel, decans, animals, merge, library_*) are BYTE-IDENTICAL to what the site serves
+  (curl with cache-buster, 10 min after the v411 change, so the fetch is current).
+- Deploy route: GitHub Pages from main. No .github/workflows, no CNAME, no
+  netlify/vercel config, single branch. Push to main is the only way anything reaches
+  the site, so served cannot be ahead of a commit.
+- Builder 3's drift claims do not hold against this repo: m18 (2002, b8e09d6),
+  m08 (1992, arz 4198d24) and m10 (1994, f3c0d6d) all exist, added 25 Dec.
+  Served 1995 English repeats 'You keep the' 91x, 'The calm that' 72x,
+  'In relationships and' 72x - the same profile builder 3 attributed to 'the repo'.
+  Served m09 (1993) shares 0 long lines with m08/m10 in en and ar (4 of 1542 in arz).
+- Diagnosis: builder 3 is diffing a stale clone taken before 25 Dec.
