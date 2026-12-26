@@ -1,0 +1,215 @@
+"""Assemble and validate the app content, then set the service-worker version.
+
+usage: build.py [--version aow-app-vNNN]
+
+Reads app/content/*.json, validates structure, writes out/content/*.json and,
+when --version is given, writes that version into app/sw.js. Prints "build ok"
+or "build stopped: <reason>" and exits non-zero on a stop.
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import sys
+
+import common
+import qa_join
+import qa_skel
+
+OUT = os.path.join(common.ROOT, "out", "content")
+
+
+def stop(reason):
+    print("build stopped: " + reason)
+    sys.exit(1)
+
+
+def check_block(block, where):
+    problems = []
+    for field in ("name", "bridge"):
+        v = block.get(field)
+        if not isinstance(v, dict) or not isinstance(v.get("m"), (str, list)) or not isinstance(v.get("f"), (str, list)):
+            problems.append("%s: %s needs m and f" % (where, field))
+    d = block.get("detail")
+    if not isinstance(d, dict):
+        problems.append("%s: detail missing" % where)
+        return problems
+    for field in common.DETAIL_FIELDS:
+        if field not in d:
+            problems.append("%s: detail.%s missing" % (where, field))
+    for field in ("image", "essence", "step"):
+        v = d.get(field) or {}
+        if not isinstance(v, dict) or not v.get("m") or not v.get("f"):
+            problems.append("%s: detail.%s needs m and f" % (where, field))
+    for field, want in (("traits", 11), ("chals", 7), ("boosts", 3)):
+        items = d.get(field)
+        if not isinstance(items, list) or len(items) != want:
+            problems.append("%s: detail.%s has %s items, want %d" % (
+                where, field, len(items) if isinstance(items, list) else "no", want))
+            continue
+        for i, item in enumerate(items):
+            if isinstance(item, str):
+                continue  # legacy shape, rendered as-is
+            if not item.get("m") or not item.get("f"):
+                problems.append("%s: detail.%s[%d] needs m and f" % (where, field, i))
+    life = d.get("life") or {}
+    for field in ("work", "love", "pressure"):
+        v = life.get(field) or {}
+        if not v.get("m") or not v.get("f"):
+            problems.append("%s: detail.life.%s needs m and f" % (where, field))
+    for field in ("themes", "chalThemes"):
+        groups = d.get(field) or []
+        if len(groups) != 3:
+            problems.append("%s: detail.%s has %d groups, want 3" % (where, field, len(groups)))
+        for i, grp in enumerate(groups):
+            nm = grp.get("name") or {}
+            if not nm.get("m") or not nm.get("f"):
+                problems.append("%s: detail.%s[%d].name needs m and f" % (where, field, i))
+            if not grp.get("items"):
+                problems.append("%s: detail.%s[%d].items empty" % (where, field, i))
+    return problems
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--version")
+    ap.add_argument("--save-base", action="store_true",
+                    help="rewrite tools/skel_baseline.json from the current tree; "
+                         "run only when the reference is deliberately re-derived")
+    args = ap.parse_args()
+
+    problems = []
+    files = {}
+    for lang in common.LANGS:
+        for cycle in common.CYCLES:
+            path = common.content_path(lang, cycle)
+            if not os.path.exists(path):
+                problems.append("missing %s" % os.path.basename(path))
+                continue
+            try:
+                data = common.load(path)
+            except json.JSONDecodeError as exc:
+                stop("%s is not valid JSON (%s)" % (os.path.basename(path), exc))
+            files[(lang, cycle)] = data
+            if len(data) != 36:
+                print("note: %s_m%d covers %d of 36 decans" % (lang, cycle, len(data)))
+            for decan in data:
+                if not decan.isdigit() or not (0 <= int(decan) <= 35):
+                    problems.append("%s_m%d: bad decan key %r" % (lang, cycle, decan))
+                    continue
+                problems.extend(check_block(data[decan], "%s_m%d d%s" % (lang, cycle, decan)))
+
+    # section skeletons: no section may let more than 8 decans share any 4-word run.
+    # Cycles already listed in complete.json are reported but not gated: they are
+    # live content and cannot be rewritten by a build. New cycles are gated.
+    shipped = set()
+    try:
+        comp = common.load(os.path.join(common.CONTENT, "complete.json"))
+        for lang, cycles in comp.items():
+            for c in cycles:
+                shipped.add((lang, int(c)))
+    except (OSError, json.JSONDecodeError):
+        pass
+    base = qa_skel.load_base()
+    regressions = []
+    for (lang, cycle), data in files.items():
+        if len(data) < 2:
+            continue
+        prev = base.get("%s_m%02d" % (lang, cycle), {})
+        for g in qa_skel.COLUMNS:
+            sk = qa_skel.measure(data, 4, g)
+            sk3 = qa_skel.measure(data, 3, g)
+            for section, info in sk3.items():
+                key = "%s.%s" % (section, g)
+                was = prev.get(key)
+                if was is not None and info["count"] > was:
+                    regressions.append("%s_m%d %s: 3-word runs %d -> %d (%r)" % (
+                        lang, cycle, key, was, info["count"], info["run"]))
+            for section, info in sk.items():
+                if info["count"] > qa_skel.MAX_SHARED and (lang, cycle) not in shipped:
+                    problems.append("%s_m%d %s.%s: %d decans share %r (cap %d)" % (
+                        lang, cycle, section, g, info["count"], info["run"], qa_skel.MAX_SHARED))
+
+    try:
+        dates = common.load_dates()
+    except json.JSONDecodeError as exc:
+        stop("dates.json is not valid JSON (%s)" % exc)
+    if not isinstance(dates, dict) or not dates:
+        stop("dates.json is empty")
+    for key, entry in dates.items():
+        if not re.match(r"^\d{1,2}-\d{1,2}-\d{4}$", key):
+            problems.append("dates.json: bad key %r" % key)
+            continue
+        if entry.get("gender") not in ("m", "f", "both"):
+            problems.append("dates.json %s: bad gender" % key)
+        for lang in ("arz", "ar", "en"):
+            if lang in entry:
+                problems.extend(check_block(entry[lang], "dates %s/%s" % (key, lang)))
+
+    if regressions:
+        for r in regressions:
+            print("  regression: " + r)
+        problems.append("%d three-word regressions" % len(regressions))
+    # join / punctuation: no line may carry two words run together, start
+    # lower-case, or end without punctuation
+    for (lang, cycle), data in files.items():
+        for decan, block in data.items():
+            for sub, text in qa_join.cells(block, "/d%s" % decan):
+                for msg, kind in qa_join.check(text, bool(qa_join.LABEL.search(sub)), None):
+                    if kind != "suspect":
+                        problems.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
+
+    if problems:
+        for p in problems[:60]:
+            print("  " + p)
+        stop("%d content problems" % len(problems))
+
+    os.makedirs(OUT, exist_ok=True)
+    for (lang, cycle), data in files.items():
+        with open(os.path.join(OUT, "%s_m%d.json" % (lang, cycle)), "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=1)
+    shutil.copyfile(os.path.join(common.CONTENT, "dates.json"), os.path.join(OUT, "dates.json"))
+
+    if args.version:
+        if not re.match(r"^aow-app-v\d+$", args.version):
+            stop("bad version string %r" % args.version)
+        sw = os.path.join(common.ROOT, "app", "sw.js")
+        with open(sw, encoding="utf-8") as fh:
+            text = fh.read()
+        new = re.sub(r"const V='[^']*'", "const V='%s'" % args.version, text, count=1)
+        if new == text:
+            stop("sw.js has no version constant to bump")
+        with open(sw, "w", encoding="utf-8") as fh:
+            fh.write(new)
+
+    print("section shape (top 3 shared 3-word runs per section, male column):")
+    for (lang, cycle), data in sorted(files.items()):
+        if len(data) < 2:
+            continue
+        tpm = qa_skel.top(data, 3, 3, "m")
+        tpf = qa_skel.top(data, 3, 3, "f")
+        for section in qa_skel.ORDER:
+            cm = "  ".join("%dx %r" % (c, r) for c, r in tpm[section] if c)
+            cf = "  ".join("%dx %r" % (c, r) for c, r in tpf[section] if c)
+            print("  %-7s %-14s m: %s | f: %s" % ("%s_m%02d" % (lang, cycle), section, cm, cf))
+    if args.save_base:
+        for (lang, cycle), data in sorted(files.items()):
+            if len(data) < 2:
+                continue
+            entry = {}
+            for g in qa_skel.COLUMNS:
+                for k, v in qa_skel.measure(data, 3, g).items():
+                    entry["%s.%s" % (k, g)] = v["count"]
+            base["%s_m%02d" % (lang, cycle)] = entry
+        qa_skel.save_base(base)
+        print("baseline saved: %d files" % len(base))
+    else:
+        print("baseline unchanged (pass --save-base to re-derive it)")
+    print("build ok: %d content files, %d dates%s" % (
+        len(files), len(dates), (", " + args.version) if args.version else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,54 @@
+# tools/
+
+The gates and helpers behind `app/content`. Run them from the repo root.
+
+    python3 tools/build.py              # the gate that matters: everything below, plus shape
+    python3 tools/build.py --version aow-app-vNNN   # same, and set app/sw.js
+    python3 tools/build.py --save-base  # re-derive tools/skel_baseline.json (only on purpose)
+
+`build.py` exits non-zero on any problem and prints "build stopped: <reason>".
+Nothing ships unless it prints "build ok".
+
+## What the site is right now
+
+    version           aow-app-v417
+    content manifest  sha256 a7f8af8c83f300f23ddaa3e62c5c346ed64d0b312c3b15dcc67a1efaecdbd1c5
+                      (app/content/complete.json; the served copy has the same hash)
+
+Every file in `app/content` is byte-identical to what
+https://artofwisdombook.github.io/app/content/ serves. If a clone's
+`complete.json` hash differs from the line above, that clone is not the site.
+
+## The scripts
+
+| file | what it checks |
+| --- | --- |
+| `build.py` | the whole gate: structure, shape, section skeletons, join/punctuation, plus the per-build shape print. Writes `out/content`, sets the sw version on request. |
+| `common.py` | shared paths, language and cycle lists, block/label helpers, `decan_lines`. |
+| `qa_skel.py` | section skeletons: for each section, the longest run of N words shared by the most decans, per column. Cap is 8 decans on a 4-word run (shipped years are reported, not gated). `skel_baseline.json` holds each file's 3-word maximum per section per column; a build refuses when a count rises above its baseline. |
+| `qa_join.py` | words run together, lines starting lower-case, lines with no closing punctuation. |
+| `qa_partial.py` | gate a year file while it is still being written: line rules plus DUP checks across decans and genders. |
+| `qa_dups.py` | duplicate lines inside a year. |
+| `qa_dupword.py` | doubled words in any language. |
+| `qa_rep.py` | repetition between date combinations. |
+| `qa_len.py` | sentence and word counts per line. |
+| `qa_en.py` | English reading rules for one cycle file. |
+| `qa_read.py` | line rules on a corpus file. |
+| `qa_dates.py` | `dates.json` integrity and coverage. |
+| `qa_dates_read.py` | readability and gender rules on the exact-date readings. |
+| `qa_merge.py` | the cycle pair file. |
+| `qa_pair.py` | the pair table (`content/rel.json`). |
+| `rules.py` | the line-level style rules the gates share. |
+| `review.py` | prints one reading the way a person reads it, with word counts. |
+| `qa_passive.py` | measurement, not a gate: passive load and reader-addressing in the English f column (1,008 slots per year). |
+| `qa_shape.py` | measurement, not a gate: per year, per column, how many lines never address the reader and how many carry a section label anywhere but the start. |
+
+`skel_baseline.json` is a ratchet, not a snapshot: it is only rewritten when
+someone runs `--save-base`, so a repair cannot quietly become the new reference.
+When the reference is deliberately re-derived, say so in the commit.
+
+## Known gaps
+
+- `qa_shape`'s no-address measure is English only. Arabic carries the person on the
+  verb and the suffix, so a regex cannot count it honestly.
+- The 4-word skeleton cap is reported for shipped years but does not block them.
