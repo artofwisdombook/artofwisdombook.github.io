@@ -973,3 +973,23 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   grows', arz_m15 'لما الضغط يزيد', arz_m14 + arz_m12 'لما الضغط بيزيد', arz_m13
   'لما الضغط يزيد', ar_m16 + ar_m15 + ar_m14 + ar_m13 'حين يزيد الضغط', ar_m12 35/36.
   life.love 36/36 - en_m14, arz_m15, arz_m14, arz_m11, ar_m15, ar_m14, ar_m11.
+
+## v417 - duplicate lines removed, 1995 + 1993 (2026-12-26 23:32)
+- en_m11 a7fa2589 (585d12cd): 2 f fields, d18 traits[6] f and d31 traits[2] f.
+- en_m09 ba9f0f2d (b62289ec): 6 m fields - d3 traits[1], d16 traits[3], d22 traits[8],
+  d17 boosts[2], d29 boosts[2], d30 boosts[1]. Arabic untouched in both years.
+- Manifest unchanged 7-27; build.py clean on 63 files.
+
+## Gate committed as a toolset (commit 3f6a8dd)
+- All gate scripts tracked now (they were untracked; a fresh clone could not build).
+  tools/README.md: one line per script, the live version string, and the sha256 of
+  the served complete.json so a clone can check whether it is the site.
+- qa_skel is column-aware (m and f), baseline re-derived to .m/.f keys (63 files).
+  build.py prints top-3 3-word runs per section per column every build.
+- qa_shape.py added: no-address (English only) and label-mid counts per column.
+- Fixed a shadowing bug in qa_skel where the run loop reused the column name; it made
+  the first shape print come out empty.
+- origin/main verified current via ls-remote on both https and ssh; deploys do push.
+  Builder 3's stale a0b7bd6 is a stale fetch or a fork - asked it for `git remote -v`.
+- Seen now that f is gated: en_m09 f still stamped ('You would rather' 26x,
+  'You will feel' 29x), no-address 21.1%. Rotation candidate, not started.
