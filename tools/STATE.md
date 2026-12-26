@@ -1009,3 +1009,13 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   en_m19.m 'You say when' 47, en_m16 m/f 'At work you' 45/46, en_m20.m 'You keep the' 46.
 - 156 phrases carried by 6+ decans in two or more files; label-mid total 650 lines.
 - Caveat kept with the numbers: no-address is English only, label-mid is a proxy.
+
+## v420 - 1997 de-stamped English (2026-12-27 00:21)
+- en_m17 2b0ea182 (64ccc9f2): 149 f-side fields, none of his. 96 of the moved lines
+  restructured rather than re-framed. Her top frame 'You say the' 53 -> under 5,
+  'You give the' 36 -> 13; eleven frames between five and nine.
+- His column is untouched: en_m17.m still carries 'You say the' 68x - now the
+  heaviest single frame in the book, and the next obvious rotation.
+- tools/qa_inventory.py added (reusable): per year per column no-address, label-mid,
+  top three 3-word frames, plus every frame carried by 6+ decans and where.
+  Usage: python3 tools/qa_inventory.py --served --version vNNN --out FILE
