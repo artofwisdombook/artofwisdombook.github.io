@@ -1452,3 +1452,18 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Egyptian 5 Jan 1992 -> bridge card renders in Arabic, section hidden (the guard);
   Start over hides the section.
   Screenshot: /downloads/cloud-browser-20261227-182951.png
+
+## v477 - same-day Arabic strings and the {n} template (2026-12-27 20:34)
+- Main forwarded the builder's second patch, same-day-i18n-db8dd58e.patch (sha 078837c2, md5
+  244e7fa7). Applied clean on the tree at 677c486's app/index.html (my HEAD was 0ae717a, which
+  differs only in tools/STATE.md). 7 lines added, 2 changed: SAME_DAY_UI gains ar and arz with the
+  count inside the phrase, en's apart becomes '{n} years apart', the row replaces {n} with the real
+  gap, and one CSS line right-aligns the three text lines under html[lang^="ar"].
+- The guard is untouched: e.line[state.lang] with no fallback, zero occurrences of e.line.en.
+- commit 6efbe55: app/index.html, app/sw.js (v476 -> v477). Gate pass on 84 content files.
+- Served after the push: ar title 'وُلدوا في نفس اليوم', arz title 'اتولدو في نفس اليوم',
+  'بفارق {n} عامًا', 'بفارق {n} سنة', the en template, the align rule, the guard, and no e.line.en.
+  sw.js v477. data file still 200 / 287411 bytes.
+- Live checks: English 5 Jan 1992 still 'Umberto Eco | 1932 · 60 years apart' then 'Yves Tanguy
+  1900'; Egyptian 5 Jan 1992 reaches the last card and the section stays hidden, which is correct
+  until the ar/arz line columns exist.
