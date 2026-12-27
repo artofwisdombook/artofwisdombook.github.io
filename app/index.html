@@ -119,6 +119,17 @@ html[lang^="ar"] .strong{font-size:19.5px;line-height:1.95}
 .nav .ghost{flex:0 0 auto}
 .nav[hidden]{display:none}
 
+/* same day */
+.sameday{margin-top:18px}
+.sameday[hidden]{display:none}
+.sdrow{margin:0 0 18px}
+.sdrow:last-child{margin-bottom:0}
+.sdname{font-size:17px;font-weight:700;color:var(--gold2);margin:0 0 3px}
+.sdmeta{font-size:12.5px;letter-spacing:.05em;color:var(--mute);margin:0 0 8px}
+html[lang^="ar"] .sdmeta{letter-spacing:.01em;font-size:13.5px}
+.sdline{font-size:16px;line-height:1.55;color:#dfe3f2;margin:0}
+html[lang^="ar"] .sdline{font-size:17px;line-height:1.9}
+
 /* poll + offer */
 .opts{display:grid;gap:9px;margin-top:4px}
 .opt{appearance:none;width:100%;text-align:start;background:rgba(9,16,45,.8);border:1px solid var(--line);color:var(--ink);border-radius:14px;padding:15px 16px;font:inherit;font-weight:600;cursor:pointer;transition:.18s}
@@ -243,6 +254,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     <div class="wrap narrow">
       <div class="prog"><i id="progBar"></i></div>
       <article class="card" id="card" tabindex="-1"></article>
+      <section class="card sameday" id="sameDay" aria-labelledby="sameDayTitle" hidden></section>
       <div class="nav" id="nav">
         <button type="button" class="btn" id="nextBtn"></button>
         <button type="button" class="ghost" id="backBtn"></button>
@@ -617,6 +629,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
   function renderLoading() {
     var u = t().ui;
+    hideSameDay();
     var c = el('card');
     c.innerHTML = '<p class="eyebrow">' + esc(u.eyebrowCore) + '</p><p class="essence">' + esc(u.loading) + '</p>';
     el('progBar').style.width = '4%';
@@ -683,6 +696,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     return list.indexOf(state.cyc) === -1;
   }
   function renderPending() {
+    hideSameDay();
     var u = t().ui, alt = altCycle(state.lang, state.cyc);
     var html = card(u.yearPendingTitle, '',
       '<p class="note">' + esc(u.yearPending.replace('{year}', String(state.year || ''))) + '</p>' +
@@ -1054,6 +1068,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     fitCard();
     el('progBar').style.width = (((state.step + 1) / state.steps.length) * 100) + '%';
     paintSlot();
+    paintSameDay();
 
     if (kind === 'poll') {
       el('opts').addEventListener('click', function (ev) {
@@ -1143,6 +1158,85 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     updateNav();
     c.focus({ preventScroll: true });
     autoMaybeSpeak();
+  }
+
+  /* ---------- same day ----------
+     One to three real people born on the reader's month and day, shown after the last
+     card. The people live in their own date-keyed file, fetched after the card is on
+     screen: a missing, slow or broken file hides this section and leaves the reading
+     exactly as it was. Nothing here can hold up a card. The only thing printed about a
+     person is the factual line from the file, as written. */
+  var SAME_DAY = { data: null, tried: false };
+  var SAME_DAY_UI = {
+    en: { title: 'Born on the same day as', apart: 'years apart' }
+  };
+
+  function sameDayStrings() { return SAME_DAY_UI[state.lang] || SAME_DAY_UI.en; }
+
+  function hideSameDay() {
+    var b = el('sameDay');
+    if (b) { b.hidden = true; b.innerHTML = ''; }
+  }
+
+  function loadSameDay() {
+    if (SAME_DAY.tried) return Promise.resolve(SAME_DAY.data);
+    SAME_DAY.tried = true;
+    return fetch('../data/same-day-people.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { SAME_DAY.data = (j && j.dates) || null; return SAME_DAY.data; })
+      .catch(function () { SAME_DAY.data = null; return null; });
+  }
+
+  function sameDayKey() {
+    var p = String(state.dkey || '').split('-');
+    var d = parseInt(p[0], 10), m = parseInt(p[1], 10);
+    if (!d || !m || d < 1 || m < 1) return '';
+    return ('0' + m).slice(-2) + '-' + ('0' + d).slice(-2);
+  }
+
+  /* The cycle repeats every sixty years, so a person born a multiple of sixty years
+     from the reader is the match, and that is the only case that may be described as a
+     gap. Everything else is offered by nearest birth year, and never more than three
+     people in all. */
+  function sameDayPick(list, year) {
+    var exact = [], near = [];
+    (list || []).forEach(function (e) {
+      var by = parseInt(e && e.birth_year, 10);
+      if (!by) return;
+      var diff = year - by, gap = Math.abs(diff);
+      var row = { e: e, gap: gap, apart: (diff !== 0 && diff % 60 === 0) ? gap : 0 };
+      if (row.apart) exact.push(row); else near.push(row);
+    });
+    var byGap = function (a, b) { return a.gap - b.gap; };
+    exact.sort(byGap);
+    near.sort(byGap);
+    return exact.concat(near).slice(0, 3);
+  }
+
+  function paintSameDay() {
+    if (!SAME_DAY.tried) loadSameDay().then(function () { paintSameDay(); });
+    var box = el('sameDay');
+    if (!box) return;
+    if (!state.year || el('sRead').hidden || state.steps[state.step] !== 'bridge') { hideSameDay(); return; }
+    var rows = SAME_DAY.data ? sameDayPick(SAME_DAY.data[sameDayKey()], state.year) : [];
+    if (!rows.length) { hideSameDay(); return; }
+    var s = sameDayStrings();
+    var html = '<p class="eyebrow" id="sameDayTitle" dir="auto">' + esc(s.title) + '</p>';
+    var shown = 0;
+    rows.forEach(function (r) {
+      var e = r.e, line = (e.line && e.line[state.lang]) || '';
+      if (!line) return;
+      shown += 1;
+      /* dir="auto" on every piece of text: the section sits inside an Arabic page when
+         the reader is in Arabic, and a Latin name or line inside a right-to-left
+         paragraph otherwise has its full stops and dates rearranged. */
+      html += '<div class="sdrow"><p class="sdname" dir="auto">' + esc(e.name) + '</p>' +
+        '<p class="sdmeta" dir="auto">' + esc(String(e.birth_year) + (r.apart ? ' · ' + r.apart + ' ' + s.apart : '')) + '</p>' +
+        '<p class="sdline" dir="auto">' + esc(line) + '</p></div>';
+    });
+    if (!shown) { hideSameDay(); return; }
+    box.innerHTML = html;
+    box.hidden = false;
   }
 
   /* ---------- read aloud ----------
@@ -1502,6 +1596,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
   }
   function restart() {
     el('sRead').hidden = true;
+    hideSameDay();
     el('sIntro').hidden = false;
     el('form').reset();
     setGender('');
