@@ -1426,3 +1426,29 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   'اللي بيصحى بدري'; arz 2005 female -> 'اللي بتصحى بدري'.
   Full flow after the card still works: use, cost, step, poll, offer, card, partner all render.
   Screenshot: /downloads/cloud-browser-20261227-142238.png
+
+## v476 - same-day people section live (2026-12-27 20:21)
+- Main sent same-day-section.patch (7d80e2ed) and same-day-people-29a2eef2.json (3ce0b069).
+  Both shas matched; the patch applied clean on 562b769 with git apply --check, no re-cut.
+- HELD the push first: the patch had no language guard. sameDayStrings fell back to SAME_DAY_UI.en
+  and the line fell back to e.line.en, and all 605 entries have ar:null and arz:null, so an Arabic
+  or Egyptian reading would have shown an English headline and English lines at the end. Main
+  authorised the smallest fix: `var e = r.e, line = (e.line && e.line[state.lang]) || '';` - no
+  en fallback, so entries without a line in that language are skipped and the existing
+  if (!shown) hideSameDay() hides the card. Nothing else in the patch was touched, and no Arabic
+  styling/alignment was added (the builder's follow-up carries text-align:right for those lines).
+- Published the data file at the repo root, data/same-day-people.json (not under app/), because the
+  app fetches ../data/same-day-people.json. 366 date keys, 605 entries, 287411 bytes.
+- commit 677c486: app/index.html, app/sw.js (v475 -> v476), data/same-day-people.json. Gate pass on
+  84 content files.
+- Verified after the push, on the served bytes and in the browser:
+  served app document has id="sameDay", paintSameDay x3, ../data/same-day-people.json, and the
+  guarded line with zero occurrences of e.line.en;
+  https://artofwisdombook.github.io/data/same-day-people.json returns 200, 287411 bytes, sha
+  3ce0b069, 366 date keys, 605 entries;
+  English 5 Jan 1992 -> bridge card shows 'Umberto Eco 1932 - 60 years apart' then 'Yves Tanguy
+  1900'; English 15 Jan 1998 -> 'Gene Krupa 1909' (only entry on that date);
+  English with window.fetch failing for same-day-people -> bridge card renders, section hidden;
+  Egyptian 5 Jan 1992 -> bridge card renders in Arabic, section hidden (the guard);
+  Start over hides the section.
+  Screenshot: /downloads/cloud-browser-20261227-182951.png
