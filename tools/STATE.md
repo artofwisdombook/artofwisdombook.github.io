@@ -1385,3 +1385,24 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Note for the lane: a file arriving with more changed cells than Main names is worth a stop even
   when the answer turns out to be go - he said as much. Keep diffing every attachment against the
   served file before copying; it is the only thing that catches an unasked change.
+
+## v474 - 1984 (cycle 0) live, and the wrap begins (2026-12-27 16:10)
+- arz_m00 528244b3, ar_m00 40c6af5c, en_m00 f4ebdaa4 - the exact bytes Main verified at 16:09.
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / essence both columns; zero Latin in
+  arz/ar values, zero Arabic in en, zero lower-case sentence starts, zero clause repeats.
+- complete.json lists cycle 0 under en/ar/arz: the app now serves 0-27, 28 cycles, no gap.
+  CYCLES range(0,28). const V v473 -> v474. Commit d77823f carries all six files.
+- Gate: pass on 84 content files, 31 dates. TARGET stays 224 sections over nine (ar 70, arz 74,
+  en 80) - it did not move for 1985-1990 either; m00 has no frame over target (worst 9x
+  'will call you' en chals, 8x 'By Sunday count' en boosts, 6x 'هيقولوا إنك مش' arz chals).
+- Browser proof, on the served page (cloud browser, config-c):
+  1984-01-05 -> fetches content/en_m00.json, card 'He Brings The News Back' (m00 decan 1);
+  MSA -> ar_m00.json, 'الذي يعود بالخبر'; Egyptian -> arz_m00.json, 'اللي بيرجع بالخبر'.
+  1985-01-05 -> en_m01.json, 'Watering Every Day' (unchanged from v470), MSA -> ar_m01.json.
+  Screenshot: /downloads/cloud-browser-20261227-141552.png
+- FINDING: the year archetype is not shown anywhere on the live page. en_animals.json[0].title
+  is 'The Scout' and [1] 'The Grower' in the served bytes, but index.html renders ANI.title only
+  in the 'second' branch and 'second' never enters state.steps (served index.html: one occurrence
+  of 'second', steps = core use cost traits chals merge boosts life step poll offer ask share
+  partner daily bridge). So no reader sees 'The Scout' for 1984, and no reader has ever seen
+  'The Grower' for 1985 either. Reachability of cycle 0 is proved by m00 loading, not by that title.
