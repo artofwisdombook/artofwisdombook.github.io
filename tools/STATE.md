@@ -1543,3 +1543,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   run end to end in en, ar and arz (fetched m58 / m09 respectively in each language).
 - NAMING NOTE for Main: the file m09 is cycle 9 = birth year 1993, not 2009. 2009 is m25. Main's
   message called it "2009", so any report or todo that says 2009 will point at the wrong year.
+
+## 1981 (cycle 57) REFUSED by the gate, nothing shipped (2026-12-27 23:46)
+- Shas matched Main's three values; the files copied clean. Then build.py stopped:
+  GATE: FAIL - 216 problem(s); nothing may ship from this tree.
+- All 216 are en_m57, all one rule: "no closing punctuation", and they are every boost in the
+  file - 3 boosts x 2 columns x 36 decans = 216, none of which ends in a full stop. Examples:
+  'Today ask for the number a second time', 'Tonight write down the numbers you heard',
+  'Before you pay read the receipt once more'. The step slot is fine (0), and en_m58, the year
+  shipped an hour earlier, has 0 of 216. arz_m57 and ar_m57 are fine: their boosts end in «.».
+- build.py prints only the first 60 problems (problems[:60]), which is why the log showed 60.
+- Tree restored to live state by writing the HEAD blobs out by hand (cat-file, because checkout
+  no-ops here): m57 files removed, complete.json / common.py / sw.js back, build.py GATE pass on
+  90 files. Live is still aow-app-v486. Waiting on a corrected en_m57.
