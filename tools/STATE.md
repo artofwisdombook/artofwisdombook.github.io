@@ -1481,3 +1481,21 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   card with the section hidden.
 - Main says one more English swap is coming, then the ar/arz columns. Same shape: replace the file,
   bump const V, push, verify the served sha.
+
+## v480 then v481 - same-day data trilingual (2026-12-27 21:08 and 21:10)
+- v480 (199e709): 347f54ed, 446593 bytes, all 676 entries carry en, ar and arz. Deployed, then
+  superseded by Main's final file two minutes later.
+- v481 (711033e): ca6cb52a, 446807 bytes - the one that must stay served. Diffed against v480 before
+  copying: 30 fields changed, 26 Egyptian lines (work titles moved to their established Arabic form,
+  e.g. «الجنس الآخر» for The Second Sex, «كانت أعينهم تراقب الإله» for Their Eyes Were Watching God)
+  and 2 English lines that now end in a full stop (Albee, Peggy Lee - both had ended on the question
+  mark of a work title). 366 dates, 676 entries, no missing line, no empty date, no cut name.
+- Served: data/same-day-people.json 200, 446807 bytes, sha ca6cb52a; sw.js v481. Gate pass.
+- Live, same date in all three languages (5 January 1992, reader 1992):
+  en 'BORN ON THE SAME DAY AS / Umberto Eco / 1932 · 60 years apart / Wrote the novel The Name of
+  the Rose...' then 'Yves Tanguy / 1900';
+  ar 'وُلدوا في نفس اليوم / ... / 1932 · بفارق 60 عامًا / كتب رواية «اسم الوردة» ودرّس السيميائيات...';
+  arz 'اتولدو في نفس اليوم / ... / 1932 · بفارق 60 سنة / كتب رواية «اسم الوردة» ودرّس السيميوطيقا...'.
+  Screenshot of the Egyptian card (RTL alignment) /downloads/cloud-browser-20261227-191624.png.
+- The Arabic columns are now visible in the app: the language guard opens by itself because every
+  entry carries a line in every language.
