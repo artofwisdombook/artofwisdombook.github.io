@@ -73,6 +73,53 @@ September October November December""".split())
 
 _MISSING_STOP = re.compile(r"([A-Za-z0-9']+)\s+([A-Z][a-z']+)")
 
+# A life slot is read as an instruction, not only as a sentence. Its last
+# sentence has to ask something: an act opens on a verb, not on a subject, an
+# article or a pronoun. A leading adverbial ("Each month, ...", "Before you
+# speak, ...") is skipped, so the clause after the comma is what gets judged.
+# A line that only describes passes every count in this file and tells the
+# reader nothing to do, so it is checked directly.
+_ACT_NON = set("""
+you the a an it they he she people some there this that those these everyone nobody no not one his her their your
+my we i anyone someone nothing everything everybody anybody somebody neither either both all most many few
+""".split())
+
+_ACT_LEAD = set("""
+each every before after when if once while until since then now later still even and but so because though although
+at in on for with without by from to of as only just first last next again also too
+""".split())
+
+
+def _has_act(text):
+    parts = [p for p in re.split(r"(?<=[.!?])\s+", text.strip()) if p.strip()]
+    sentence = parts[-1] if parts else ""
+    words = sentence.split()
+    if not words:
+        return True
+    first = words[0].lower().strip(".,")
+    if first in _ACT_LEAD and "," in sentence:
+        rest = sentence.split(",", 1)[1].strip().split()
+        if rest:
+            first = rest[0].lower().strip(".,")
+    return first not in _ACT_NON
+
+
+def check_imperative(block, where):
+    """English only: every life slot must end on an act."""
+    problems = []
+    life = (block.get("detail") or {}).get("life") or {}
+    for field in ("work", "love", "pressure"):
+        v = life.get(field) or {}
+        for g in ("m", "f"):
+            text = v.get(g)
+            if not isinstance(text, str) or not text.strip():
+                continue
+            if not _has_act(text):
+                last = [p for p in re.split(r"(?<=[.!?])\s+", text.strip()) if p][-1]
+                problems.append("%s detail.life.%s.%s: last sentence is not an act %r"
+                                % (where, field, g, last[:90]))
+    return problems
+
 
 def check_punctuation(node, where):
     problems = []
@@ -107,8 +154,10 @@ def check_punctuation(node, where):
     return problems
 
 
-def check_block(block, where):
+def check_block(block, where, lang=None):
     problems = check_punctuation(block, where)
+    if lang == "en":
+        problems.extend(check_imperative(block, where))
     for field in ("name", "bridge"):
         v = block.get(field)
         if not isinstance(v, dict) or not isinstance(v.get("m"), (str, list)) or not isinstance(v.get("f"), (str, list)):
@@ -180,7 +229,7 @@ def main():
                 if not decan.isdigit() or not (0 <= int(decan) <= 35):
                     problems.append("%s_m%d: bad decan key %r" % (lang, cycle, decan))
                     continue
-                problems.extend(check_block(data[decan], "%s_m%d d%s" % (lang, cycle, decan)))
+                problems.extend(check_block(data[decan], "%s_m%d d%s" % (lang, cycle, decan), lang))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are
@@ -227,7 +276,7 @@ def main():
             problems.append("dates.json %s: bad gender" % key)
         for lang in ("arz", "ar", "en"):
             if lang in entry:
-                problems.extend(check_block(entry[lang], "dates %s/%s" % (key, lang)))
+                problems.extend(check_block(entry[lang], "dates %s/%s" % (key, lang), lang))
 
     if regressions:
         for r in regressions:
