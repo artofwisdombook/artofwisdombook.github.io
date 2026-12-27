@@ -1046,3 +1046,22 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - The nine-per-frame rule is the work target and MAX_SHARED (8 decans on a 4-word run)
   is the gate for new years; the baseline only records current values, it never raises
   a cap.
+
+## v424 - 2011 both columns (2026-12-27 05:25)
+- en_m27 e1e70c4f (665a24b7, superseding 0d5cf678 which was never pushed): 476 fields,
+  373 hers, 103 his. Hers 43.9% -> 24.6% no-address, passive 22.8% -> 7.5%. His 22.2%
+  by design (new openings you-free). Nothing above nine; his worst 9 'the pressure on'.
+- The superseded file was amended, not stacked, because it had not been pushed.
+
+## v425 - 2010 life-slot rotation (2026-12-27 05:26)
+- en_m26 1831e900 (6c6a8eb1): 157 fields (79 his, 78 hers), openings only, you-free.
+  Addressing unchanged. His traits still 'You would rather' 20x - over target, untouched.
+
+## Gate reporting split (commit 2f747d3)
+- Every build ends with two verdicts: GATE: pass/fail (regressions and hard problems)
+  and TARGET: sections over nine, by slot, with the worst one.
+- README states: build ok means nothing regressed, NOT that the year is clean. A file
+  passed the gate at v425 while six sections of 2010 were over nine; builder 3 read the
+  pass as approval.
+- Current tree: 286 sections over nine - en 142, arz 74, ar 70; by slot traits 73,
+  chals 55, life.pressure 52, life.love 41, life.work 36, boosts 29.
