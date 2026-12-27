@@ -9,6 +9,16 @@ The gates and helpers behind `app/content`. Run them from the repo root.
 `build.py` exits non-zero on any problem and prints "build stopped: <reason>".
 Nothing ships unless it prints "build ok".
 
+**What "build ok" means, exactly: nothing regressed.** It does not mean the year is
+clean, or that its frames are within the nine target, or that anyone has read it. The
+build prints two separate verdicts and they must not be read as one:
+
+    GATE: pass   - no regressions against skel_baseline.json, no structural problems
+    TARGET: 286 sections over nine (worst 36x '...' in en_m15 life.pressure.f), by slot ...
+
+A year can pass the gate while every one of its slots is stamped. Report a year as
+clean only from the TARGET line and a reading, never from "build ok".
+
 ## What the site is right now
 
     version           aow-app-v423

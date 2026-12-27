@@ -195,9 +195,39 @@ def main():
               % ("%s_m%02d" % (lang, cycle), best[0], best[2], best[1], best[3], FRAME_TARGET,
                  "ok" if best[0] <= FRAME_TARGET else "OVER"))
 
+    # TARGET and GATE are two different verdicts and are printed as such:
+    # GATE is regressions and hard problems only; TARGET is the nine-per-frame rule,
+    # which most of the book is still over and which does not block a build.
+    over = []
+    for (lang, cycle), data in sorted(files.items()):
+        if len(data) < 2:
+            continue
+        for g in qa_skel.COLUMNS:
+            for section, best in qa_skel.top(data, 3, 1, g).items():
+                if best and best[0][0] > FRAME_TARGET:
+                    over.append((best[0][0], "%s_m%02d" % (lang, cycle), section, g, best[0][1]))
+    over.sort(reverse=True)
+    slots = {}
+    for count, f, section, g, run in over:
+        slots[section] = slots.get(section, 0) + 1
+    by_lang = {}
+    for count, f, section, g, run in over:
+        by_lang[f.split("_")[0]] = by_lang.get(f.split("_")[0], 0) + 1
+    print("")
+    if over:
+        print("TARGET: %d sections over nine (worst %dx %r in %s %s.%s)%s"
+              % (len(over), over[0][0], over[0][4], over[0][1], over[0][2], over[0][3],
+                 "".join(", %s %d" % (k, v) for k, v in sorted(by_lang.items()))))
+        print("        by slot: " + ", ".join("%s %d" % (k, v) for k, v in
+                                              sorted(slots.items(), key=lambda t: -t[1])))
+        print("        this is the work target, not a failure: most of the book is still over it")
+    else:
+        print("TARGET: every section is at nine or under - the rotation is finished")
+
     if problems:
         for p in problems[:60]:
             print("  " + p)
+        print("GATE: FAIL - %d problem(s); nothing may ship from this tree" % len(problems))
         if args.save_base:
             saved = write_base(files, base)
             print("baseline saved: %d files - the reference now includes these problems" % saved)
@@ -225,6 +255,9 @@ def main():
         print("baseline saved: %d files" % write_base(files, base))
     else:
         print("baseline unchanged (pass --save-base to re-derive it)")
+    print("GATE: pass - %d content files, %d dates%s - nothing regressed. This is not a "
+          "statement that the years are clean; see TARGET above."
+          % (len(files), len(dates), (", " + args.version) if args.version else ""))
     print("build ok: %d content files, %d dates%s" % (
         len(files), len(dates), (", " + args.version) if args.version else ""))
     return 0
