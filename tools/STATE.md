@@ -1314,3 +1314,20 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   reporting success. Only `git cat-file blob HEAD:<path> > <path>` restored the files. Third
   appearance of the same stat-cache lie today (13:41 corrupt object, 14:37 skipped add, 15:03
   skipped checkout). When a restore or stage "does nothing", write the blob out by hand.
+
+## v469 - 1986 (cycle 2) live (2026-12-27 15:04)
+- arz_m02 c8669c6b, ar_m02 f383a115 (unchanged from the first send), en_m02 7ea44f44 (corrected).
+  Diffed the corrected English against the refused file 5233a246: exactly four strings changed, all
+  detail/boosts/[2] of decans 6 and 21, now "By Sunday, ..." single instructions. Nothing else moved.
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / essence for both columns in all 36.
+  Zero Latin in arz/ar values, zero Arabic in en values.
+- complete.json lists cycle 2 under en/ar/arz (2-27, 26 cycles); CYCLES range(2,28); const V v469.
+- Gate: pass on 78 content files, 31 dates. TARGET 224 sections over nine (ar 70, arz 74, en 80).
+  m02 frames inside target (worst 7x 'Somebody will ask' en chals, 7x 'In the office' en life.work,
+  7x 'في يوم طويل' arz life.pressure).
+- Served cache-busted and byte-identical; sw.js read back as v469. Commit 37b0bae carries all six
+  files (verified with git show --stat).
+- Reachability from the app's own mapping, read out of the served files:
+  1986-04-12 -> decan 11 'Ahead Of The One Beside Him' / 'الذي يسبق من بجانبه' /
+  'اللي بيعدي اللي جنبه'; 1986-07-15 -> decan 20 'Sleep He Borrowed';
+  1986-09-30 -> decan 27 'The Stop He Took'; 1986-12-31 -> decan 0 'The One Who Moves Before He Knows'.
