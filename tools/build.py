@@ -16,6 +16,7 @@ import sys
 import common
 import qa_join
 import qa_skel
+import qa_text
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -43,8 +44,37 @@ def stop(reason):
     sys.exit(1)
 
 
-def check_block(block, where):
+# A line is read as a sentence, not as a number. No doubled period, no space
+# before a period, no double space, no stray leading or trailing space. This is
+# cheap, it is absolute, and it catches the class of error that no frame count,
+# no pair ratio and no regression check can see.
+_PUNCT_BAD = ("..", " .")
+
+
+def check_punctuation(node, where):
     problems = []
+
+    def walk(obj, path):
+        if isinstance(obj, str):
+            for bad in _PUNCT_BAD:
+                if bad in obj:
+                    problems.append("%s %s: %r" % (where, path, obj[:90]))
+                    return
+            if "  " in obj or obj != obj.strip():
+                problems.append("%s %s: stray whitespace %r" % (where, path, obj[:90]))
+        elif isinstance(obj, dict):
+            for k, v in obj.items():
+                walk(v, "%s.%s" % (path, k))
+        elif isinstance(obj, list):
+            for i, v in enumerate(obj):
+                walk(v, "%s[%d]" % (path, i))
+
+    walk(node, "")
+    return problems
+
+
+def check_block(block, where):
+    problems = check_punctuation(block, where)
     for field in ("name", "bridge"):
         v = block.get(field)
         if not isinstance(v, dict) or not isinstance(v.get("m"), (str, list)) or not isinstance(v.get("f"), (str, list)):
