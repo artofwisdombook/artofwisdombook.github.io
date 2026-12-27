@@ -1499,3 +1499,21 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Screenshot of the Egyptian card (RTL alignment) /downloads/cloud-browser-20261227-191624.png.
 - The Arabic columns are now visible in the app: the language guard opens by itself because every
   entry carries a line in every language.
+
+## v482 - 1983 (cycle 59) live, first year below 1985 (2026-12-27 22:36)
+- arz_m59 48e012a5, ar_m59 8331223b, en_m59 995d2659 - the exact bytes Main verified at 22:34.
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / essence both columns; 0 identical life
+  cells between his and her column in all three languages; 0 lower-case starts, 0 clause repeats.
+- complete.json lists 59 under en/ar/arz (0-27 plus 59, 29 cycles); tools/common.py CYCLES is now
+  tuple(range(0, 28)) + (59,) so the build still gates every file. const V v481 -> v482.
+  commit 986a5f6 carries all six files.
+- Gate: pass on 87 content files, 31 dates. TARGET unchanged at 224 sections. arz_m59 pressure
+  opens 6/6/6 on three phrases as Main asked; worst frame 9x 'من غير ما' arz traits.
+- Served cache-busted: all three m59 files byte-identical to the attachments, complete.json serves
+  59 in all three languages, sw.js v482.
+- Live: 1983 fetched en_m59, ar_m59 and arz_m59 in turn and each ran end to end to the last card,
+  with the same-day section rendering in each language.
+- DEFECT FOUND IN THE SERVED FILE, reported to Main, not fixed (deploy exactly as sent):
+  arz_m59 decan 21 bridge, both columns, reads "الساعة بقت eleven. الضيف لسه قاعد. الكلام بقى بطيء.
+  ومحدش بيقوم." - the English word eleven is left in the Egyptian line. It is the only Latin text
+  in the file. Every other arz year in the book has zero Latin. The gate has no rule for it.
