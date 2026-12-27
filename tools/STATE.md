@@ -1331,3 +1331,21 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   1986-04-12 -> decan 11 'Ahead Of The One Beside Him' / 'الذي يسبق من بجانبه' /
   'اللي بيعدي اللي جنبه'; 1986-07-15 -> decan 20 'Sleep He Borrowed';
   1986-09-30 -> decan 27 'The Stop He Took'; 1986-12-31 -> decan 0 'The One Who Moves Before He Knows'.
+
+## v470 - 1985 (cycle 1) live (2026-12-27 15:17) - the run is complete
+- arz_m01 1a540273, ar_m01 573e8510, en_m01 e3277220 - the exact bytes Main verified at 15:16.
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / essence for both columns in all 36.
+  Zero Latin in arz/ar values, zero Arabic in en values, zero lower-case sentence starts, zero
+  clause repeated inside a string (the two new English checks Main added, run here too).
+- complete.json lists cycle 1 under en/ar/arz (1-27, 27 cycles); CYCLES range(1,28); const V v470.
+- Gate: pass on 81 content files, 31 dates. TARGET 224 sections over nine (ar 70, arz 74, en 80).
+  m01 frames inside target (worst 9x 'will call you' en chals, 9x 'One person will', 6x 'By Sunday
+  name' en boosts, 5x 'بتفرحي لما حد' arz traits).
+- Served cache-busted and byte-identical; sw.js read back as v470. Commit 0145009 carries all six
+  files (verified with git show --stat).
+- Reachability from the app's own mapping, read out of the served files:
+  1985-03-20 -> decan 8 'Work That Leaves No Trace' / 'الذي عمله لا يبان' / 'اللي شغله مش بيبان';
+  1985-07-15 -> decan 20 'The One Dividing the Crop'; 1985-10-10 -> decan 28 'The One Planting
+  After Loss'; 1985-12-31 -> decan 0 'The One Who Plants What Will Not Pay'.
+- END STATE: every birth year 1985-2011 (cycles 1-27) is served in all three languages. The next
+  build wraps the sixty-year cycle (1984 and below) and is a different shape - Main briefs it.
