@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Keeps the Ledger",
+   "f": "The Keeper of the Ledger"
+  },
+  "bridge": {
+   "m": "You count what people do, not what they say. What was paid to you and what was said in a hard hour. The ledger sits in your head and nobody sees it. People think you forget easily. You have forgotten nothing.",
+   "f": "You count what people do, not what they say. What was paid to you and what was said in a hard hour. The ledger sits in your head and nobody sees it. People think you forget easily. You have forgotten nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table counting on his fingers in his head.",
+    "f": "A woman in her kitchen counting something nobody can see."
+   },
+   "traits": [
+    {
+     "m": "Service and betrayal are remembered with the same precision.",
+     "f": "Service and betrayal are remembered with the same precision."
+    },
+    {
+     "m": "What was done is counted, not what was said.",
+     "f": "What was done is counted, not what was said."
+    },
+    {
+     "m": "The list of people inside the line is short.",
+     "f": "The list of people inside the line is short."
+    },
+    {
+     "m": "Forgiveness is given and forgetting is not.",
+     "f": "Forgiveness is given and forgetting is not."
+    },
+    {
+     "m": "A promise that never arrived keeps its date.",
+     "f": "A promise that never arrived keeps its date."
+    },
+    {
+     "m": "Giving happens without a word about it.",
+     "f": "Giving happens without a word about it."
+    },
+    {
+     "m": "The ledger lives in your head and nobody can read it.",
+     "f": "The ledger lives in your head and nobody can read it."
+    },
+    {
+     "m": "Who paid and who took is known to you.",
+     "f": "Who paid and who took is known to you."
+    },
+    {
+     "m": "Kind words do not work on you.",
+     "f": "Kind words do not work on you."
+    },
+    {
+     "m": "The door gets closed on somebody without a word.",
+     "f": "The door gets closed on somebody without a word."
+    },
+    {
+     "m": "What was done for you weighs more than what was said.",
+     "f": "What was done for you weighs more than what was said."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will be remembered by you for years and nobody else will remember them.",
+     "f": "Somebody will be remembered by you for years and nobody else will remember them."
+    },
+    {
+     "m": "The ledger will start to matter more than the people in it.",
+     "f": "The ledger will start to matter more than the people in it."
+    },
+    {
+     "m": "People will say you count everything.",
+     "f": "People will say you count everything."
+    },
+    {
+     "m": "A right of yours will go unsaid and stay in the ledger.",
+     "f": "A right of yours will go unsaid and stay in the ledger."
+    },
+    {
+     "m": "Forgiving will scare you in case it looks weak.",
+     "f": "Forgiving will scare you in case it looks weak."
+    },
+    {
+     "m": "An insult its owner forgot will stay with you.",
+     "f": "An insult its owner forgot will stay with you."
+    },
+    {
+     "m": "People will be left outside the ledger and the reason will go unsaid.",
+     "f": "People will be left outside the ledger and the reason will go unsaid."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, write down one thing somebody did for you.",
+     "f": "Today, say thank you out loud for one old favour."
+    },
+    {
+     "m": "This week, tell one person you remember an old favour.",
+     "f": "This week, send a note to somebody whose favour you still use."
+    },
+    {
+     "m": "At some point, forgive somebody today and say nothing.",
+     "f": "At some point, let one old debt go today without a word."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you count what was done rather than what was said in the meetings. The talk is loud and the result is what settles it. Log one thing that was done for you at work today.",
+     "f": "At work you count what was done rather than what was said in the meetings. The talk is loud and the result is what settles it. Ask one person who helped you this month."
+    },
+    "love": {
+     "m": "The house keeps the ledger open. The person beside you does not feel counted. Tell them one thing they did that you liked.",
+     "f": "The house keeps the ledger open. The person beside you does not feel counted. Ask them what they still remember."
+    },
+    "pressure": {
+     "m": "Under pressure the ledger is what steers you. Silence is what people see. Ask somebody for one small thing today.",
+     "f": "Under pressure the ledger is what steers you. Silence is what people see. Call one person today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Ledger",
+      "f": "The Ledger"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What Is Counted",
+      "f": "What Is Counted"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You count what people do and keep it, and nobody sees the ledger.",
+    "f": "You count what people do and keep it, and nobody sees the ledger."
+   },
+   "step": {
+    "m": "Write down the name of one person who carried you and thank them today.",
+    "f": "Say out loud what one person did for you and why it mattered."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "Counting the Favour",
+   "f": "The Favour Counter"
+  },
+  "bridge": {
+   "m": "When somebody does something for you it gets written down. You do not say thank you and move on; you count it. It stays with you until a day comes when you need it. People forget what you did and you remember what they did.",
+   "f": "When somebody does something for you it gets written down. You do not say thank you and move on; you count it. It stays with you until a day comes when you need it. People forget what you did and you remember what they did."
+  },
+  "detail": {
+   "image": {
+    "m": "A man thanking somebody while counting in his head.",
+    "f": "A woman writing in a small notebook after a visit."
+   },
+   "traits": [
+    {
+     "m": "A favour done for you is remembered in detail.",
+     "f": "A favour done for you is remembered in detail."
+    },
+    {
+     "m": "More comes back than went out.",
+     "f": "More comes back than went out."
+    },
+    {
+     "m": "Anyone who helped once is in the ledger.",
+     "f": "Anyone who helped once is in the ledger."
+    },
+    {
+     "m": "Thank you is not enough on its own.",
+     "f": "Thank you is not enough on its own."
+    },
+    {
+     "m": "Who stood with you on a bad day is known.",
+     "f": "Who stood with you on a bad day is known."
+    },
+    {
+     "m": "What you did for somebody never gets mentioned.",
+     "f": "What you did for somebody never gets mentioned."
+    },
+    {
+     "m": "Money is only part of what the ledger holds.",
+     "f": "Money is only part of what the ledger holds."
+    },
+    {
+     "m": "Returning something is welcome.",
+     "f": "Returning something is welcome."
+    },
+    {
+     "m": "Counting is done quietly.",
+     "f": "Counting is done quietly."
+    },
+    {
+     "m": "An old favour does not fade.",
+     "f": "An old favour does not fade."
+    },
+    {
+     "m": "The question of who is owed something comes back.",
+     "f": "The question of who is owed something comes back."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A person will be remembered when you need them and they will be gone.",
+     "f": "A person will be remembered when you need them and they will be gone."
+    },
+    {
+     "m": "Giving more than you get will start to show.",
+     "f": "Giving more than you get will start to show."
+    },
+    {
+     "m": "You will be told you count the favour.",
+     "f": "You will be told you count the favour."
+    },
+    {
+     "m": "Something you did will be forgotten by the person it was for.",
+     "f": "Something you did will be forgotten by the person it was for."
+    },
+    {
+     "m": "Cold is how you will look while you are remembering.",
+     "f": "Cold is how you will look while you are remembering."
+    },
+    {
+     "m": "A favour will be returned to somebody who no longer needs it.",
+     "f": "A favour will be returned to somebody who no longer needs it."
+    },
+    {
+     "m": "It will turn out the ledger is not even.",
+     "f": "It will turn out the ledger is not even."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, thank somebody and tell them what they did.",
+     "f": "Today, write to somebody and say what their help changed."
+    },
+    {
+     "m": "This week, sit down and write five things people did for you.",
+     "f": "This week, count five favours out loud that came to you this year."
+    },
+    {
+     "m": "Once this month, do something for somebody without them knowing.",
+     "f": "Once this month, help somebody today without saying so."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the office you remember who helped you first. People forget and you keep it. Thank one person by name at work.",
+     "f": "In the office you remember who helped you first. People forget and you keep it. Write one person a note of thanks."
+    },
+    "love": {
+     "m": "At the table the person beside you has done a lot and it is all kept. Name one of those things out loud.",
+     "f": "At the table the person beside you has done a lot and it is all kept. Bring up one thing you still remember."
+    },
+    "pressure": {
+     "m": "When the week tightens you count who helped and who did not. Closeness itself gets counted. Ring one person who helped you before.",
+     "f": "When the week tightens you count who helped and who did not. Closeness itself gets counted. Visit one person who helped you before."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Favour",
+      "f": "The Favour"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Debt of Kindness",
+      "f": "The Debt of Kindness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You count the favour done for you and it stays.",
+    "f": "You count the favour done for you and it stays."
+   },
+   "step": {
+    "m": "Tell one person by name what they did and what it changed.",
+    "f": "Write a note of thanks to one person who helped you."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "Remembering the Crossing",
+   "f": "The Day That Does Not Close"
+  },
+  "bridge": {
+   "m": "Betrayal comes from somebody close and it gets kept. It is not talked about much but it is not lost. You still know the date it happened. People say forgive and you say the ledger is still open.",
+   "f": "Betrayal comes from somebody close and it gets kept. It is not talked about much but it is not lost. You still know the date it happened. People say forgive and you say the ledger is still open."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at somebody in front of him without a word.",
+    "f": "A woman closing her door on somebody who used to be close."
+   },
+   "traits": [
+    {
+     "m": "Betrayal is filed as carefully as service.",
+     "f": "Betrayal is filed as carefully as service."
+    },
+    {
+     "m": "Somebody who crossed you once does not come back the same.",
+     "f": "Somebody who crossed you once does not come back the same."
+    },
+    {
+     "m": "The quiet comes and the explanation does not.",
+     "f": "The quiet comes and the explanation does not."
+    },
+    {
+     "m": "The date is still known.",
+     "f": "The date is still known."
+    },
+    {
+     "m": "Forgiveness is not free.",
+     "f": "Forgiveness is not free."
+    },
+    {
+     "m": "Names get taken off the list without a word.",
+     "f": "Names get taken off the list without a word."
+    },
+    {
+     "m": "Betrayal teaches who to keep away from.",
+     "f": "Betrayal teaches who to keep away from."
+    },
+    {
+     "m": "Kind words after a crossing do not land.",
+     "f": "Kind words after a crossing do not land."
+    },
+    {
+     "m": "The door is shut and the question stays.",
+     "f": "The door is shut and the question stays."
+    },
+    {
+     "m": "Revenge is not what the ledger is for; order is.",
+     "f": "Revenge is not what the ledger is for; order is."
+    },
+    {
+     "m": "The crossing is remembered more than the event.",
+     "f": "The crossing is remembered more than the event."
+    }
+   ],
+   "chals": [
+    {
+     "m": "One day will be kept for years.",
+     "f": "One day will be kept for years."
+    },
+    {
+     "m": "A person close to you will be lost over a small crossing.",
+     "f": "A person close to you will be lost over a small crossing."
+    },
+    {
+     "m": "Hard is what people will call you.",
+     "f": "Hard is what people will call you."
+    },
+    {
+     "m": "A chance to forgive will be refused.",
+     "f": "A chance to forgive will be refused."
+    },
+    {
+     "m": "Coming close to anybody else will get harder.",
+     "f": "Coming close to anybody else will get harder."
+    },
+    {
+     "m": "People will be dropped and the reason will not be given.",
+     "f": "People will be dropped and the reason will not be given."
+    },
+    {
+     "m": "Everything will start to be counted.",
+     "f": "Everything will start to be counted."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, write the name of whoever crossed you and close the page.",
+     "f": "Today, put the name of whoever crossed you away in a drawer."
+    },
+    {
+     "m": "This week, tell one person something that hurt you and went unsaid.",
+     "f": "This week, say one thing that hurt you that you never said."
+    },
+    {
+     "m": "Before the week ends, forgive somebody in your head and close it.",
+     "f": "Before the week ends, let one crossing go today without speaking to them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The job keeps a record of who promised and did not come. The work fell to somebody else. Tell your manager exactly what happened.",
+     "f": "The job keeps a record of who promised and did not come. The work fell to somebody else. Send your manager what happened in writing."
+    },
+    "love": {
+     "m": "Beside you the crossing happened once and it is still open. The distance is felt. Put into words what hurt you.",
+     "f": "Beside you the crossing happened once and it is still open. The distance is felt. Sit with them and listen."
+    },
+    "pressure": {
+     "m": "In a hard week the crossing gets remembered instead of solved, and the ledger shows. Write what happened and leave it.",
+     "f": "In a hard week the crossing gets remembered instead of solved, and the ledger shows. Call one person who will stand with you today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Betrayal",
+      "f": "The Betrayal"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Crossing",
+      "f": "The Crossing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You remember betrayal precisely and you do not lose it, and people say forgive.",
+    "f": "You remember betrayal precisely and you do not lose it, and people say forgive."
+   },
+   "step": {
+    "m": "Write down what hurt you a year ago and close the page.",
+    "f": "Say one thing that hurt you to somebody you trust."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "Measuring the Word",
+   "f": "Weighing Talk Against Action"
+  },
+  "bridge": {
+   "m": "You hear the words and watch what follows them. Fine talk is easy and the deed shows up later. You put the two side by side. People talk a lot and do little, and you see the gap.",
+   "f": "You hear the words and watch what follows them. Fine talk is easy and the deed shows up later. You put the two side by side. People talk a lot and do little, and you see the gap."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in a gathering, listening and saying nothing.",
+    "f": "A woman watching what happens after a promise is made."
+   },
+   "traits": [
+    {
+     "m": "Promises are kept with their dates.",
+     "f": "Promises are kept with their dates."
+    },
+    {
+     "m": "A lot of talk makes you doubt the person.",
+     "f": "A lot of talk makes you doubt the person."
+    },
+    {
+     "m": "Silence is preferred while the counting goes on.",
+     "f": "Silence is preferred while the counting goes on."
+    },
+    {
+     "m": "Who means it is known to you.",
+     "f": "Who means it is known to you."
+    },
+    {
+     "m": "The one who says and does stays on the list.",
+     "f": "The one who says and does stays on the list."
+    },
+    {
+     "m": "A promise put off gets counted twice.",
+     "f": "A promise put off gets counted twice."
+    },
+    {
+     "m": "The day the talk changed is remembered.",
+     "f": "The day the talk changed is remembered."
+    },
+    {
+     "m": "A small deed tells you more than a speech.",
+     "f": "A small deed tells you more than a speech."
+    },
+    {
+     "m": "Nobody knows the comparing is happening.",
+     "f": "Nobody knows the comparing is happening."
+    },
+    {
+     "m": "Trust gets built out of deeds.",
+     "f": "Trust gets built out of deeds."
+    },
+    {
+     "m": "Kind words without a deed are noted.",
+     "f": "Kind words without a deed are noted."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A promise will break in front of you.",
+     "f": "A promise will break in front of you."
+    },
+    {
+     "m": "Fine words with no deed behind them will hurt.",
+     "f": "Fine words with no deed behind them will hurt."
+    },
+    {
+     "m": "You will be told you doubt everything.",
+     "f": "You will be told you doubt everything."
+    },
+    {
+     "m": "A disappointment will be swallowed and kept.",
+     "f": "A disappointment will be swallowed and kept."
+    },
+    {
+     "m": "Talk will start to weigh more than the work.",
+     "f": "Talk will start to weigh more than the work."
+    },
+    {
+     "m": "Hard is how you will look while you measure.",
+     "f": "Hard is how you will look while you measure."
+    },
+    {
+     "m": "Somebody will say something big and walk away.",
+     "f": "Somebody will say something big and walk away."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, write down one promise and whether it was kept.",
+     "f": "Tonight, check one promise from last month and mark it."
+    },
+    {
+     "m": "Tomorrow, say one thing and do it the same day.",
+     "f": "Tomorrow, make one small promise and keep it before dark."
+    },
+    {
+     "m": "This month, ask somebody a question and stay quiet for the answer.",
+     "f": "This month, let somebody finish a promise before you judge it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the meeting the talk is loud and the deed is thin. You watch who follows through. Note one person who said and did.",
+     "f": "In the meeting the talk is loud and the deed is thin. You watch who follows through. Ask one person how they did what they promised."
+    },
+    "love": {
+     "m": "Around the table what was said gets compared with what was done. The measuring is felt. Tell them one promise you are waiting on.",
+     "f": "Around the table what was said gets compared with what was done. The measuring is felt. Put the promise you are waiting on in writing."
+    },
+    "pressure": {
+     "m": "Pressure brings more talk and less work. The gap shows. Choose one deed for today.",
+     "f": "Pressure brings more talk and less work. The gap shows. Say no to one thing today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Word and the Deed",
+      "f": "The Word and the Deed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Promises",
+      "f": "Promises"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You weigh the word against the deed and the gap stays with you.",
+    "f": "You weigh the word against the deed and the gap stays with you."
+   },
+   "step": {
+    "m": "Write one promise you were given and whether it was kept.",
+    "f": "Make one small promise today and keep it before the day ends."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "Counting Who Came",
+   "f": "The One Who Counts the Chairs"
+  },
+  "bridge": {
+   "m": "Who came on an important day and who did not is remembered. Apologies get said; presence is what stays. You notice who asks after you in a hard time. The counting is invisible to everybody.",
+   "f": "Who came on an important day and who did not is remembered. Apologies get said; presence is what stays. You notice who asks after you in a hard time. The counting is invisible to everybody."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at the empty chairs in a room.",
+    "f": "A woman counting the chairs in a room, saying nothing."
+   },
+   "traits": [
+    {
+     "m": "An apology and a seat are not the same thing.",
+     "f": "An apology and a seat are not the same thing."
+    },
+    {
+     "m": "Presence weighs more than words.",
+     "f": "Presence weighs more than words."
+    },
+    {
+     "m": "The ones who ask after you are counted.",
+     "f": "The ones who ask after you are counted."
+    },
+    {
+     "m": "A missed day gets filed.",
+     "f": "A missed day gets filed."
+    },
+    {
+     "m": "Gladness at somebody showing up is kept quiet.",
+     "f": "Gladness at somebody showing up is kept quiet."
+    },
+    {
+     "m": "The counting runs in your head and nobody notices.",
+     "f": "The counting runs in your head and nobody notices."
+    },
+    {
+     "m": "Who came on the day you needed somebody is known.",
+     "f": "Who came on the day you needed somebody is known."
+    },
+    {
+     "m": "A pretty apology does not replace a missed evening.",
+     "f": "A pretty apology does not replace a missed evening."
+    },
+    {
+     "m": "Why they did not come is asked again.",
+     "f": "Why they did not come is asked again."
+    },
+    {
+     "m": "A small gathering shows you people.",
+     "f": "A small gathering shows you people."
+    },
+    {
+     "m": "Who came once and came back stays on the list.",
+     "f": "Who came once and came back stays on the list."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Empty chairs will be counted on a day that matters.",
+     "f": "Empty chairs will be counted on a day that matters."
+    },
+    {
+     "m": "Somebody who did not come will hurt you and never say.",
+     "f": "Somebody who did not come will hurt you and never say."
+    },
+    {
+     "m": "Word will get back that you keep score of absence.",
+     "f": "Word will get back that you keep score of absence."
+    },
+    {
+     "m": "A person will be cut off the list over one day.",
+     "f": "A person will be cut off the list over one day."
+    },
+    {
+     "m": "Few will be the ones who ask, and you will feel it.",
+     "f": "Few will be the ones who ask, and you will feel it."
+    },
+    {
+     "m": "The need for somebody will go unsaid.",
+     "f": "The need for somebody will go unsaid."
+    },
+    {
+     "m": "A missed day will be remembered when they need you.",
+     "f": "A missed day will be remembered when they need you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, count who asked after you this week.",
+     "f": "Today, name the people who checked on you this month."
+    },
+    {
+     "m": "This week, call somebody who missed and say nothing about it.",
+     "f": "This week, visit somebody whose evening you missed."
+    },
+    {
+     "m": "At the end of the month, go to a gathering you skipped.",
+     "f": "At the end of the month, show up at one place you have been avoiding."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office shows who turns up for the hard meetings. People talk and stay away. Count who came today.",
+     "f": "The office shows who turns up for the hard meetings. People talk and stay away. Put one absent name on paper."
+    },
+    "love": {
+     "m": "In the house the presence of one person on a bad day is remembered. The gap is felt. Bring up a day you needed them.",
+     "f": "In the house the presence of one person on a bad day is remembered. The gap is felt. Ask them for one day of their time."
+    },
+    "pressure": {
+     "m": "Under pressure who asks and who does not becomes visible. The absence shows. Get one person to be there.",
+     "f": "Under pressure who asks and who does not becomes visible. The absence shows. Visit one person today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Presence",
+      "f": "Presence"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Absence",
+      "f": "Absence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You count who came and who did not, and the list shortens itself.",
+    "f": "You count who came and who did not, and the list shortens itself."
+   },
+   "step": {
+    "m": "Count who was there in a hard year.",
+    "f": "Call somebody who stayed away without blaming them."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "The Short List",
+   "f": "The Keeper of the Short List"
+  },
+  "bridge": {
+   "m": "The people inside the line are few. The rest are treated well and kept outside. Where the line runs is not written anywhere. Loyalty goes to those few. Whoever is outside stays outside whatever they do.",
+   "f": "The people inside the line are few. The rest are treated well and kept outside. Where the line runs is not written anywhere. Loyalty goes to those few. Whoever is outside stays outside whatever they do."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with two people while the world stays outside the room.",
+    "f": "A woman opening the door to one person and closing it on another."
+   },
+   "traits": [
+    {
+     "m": "Being treated well and being inside are two different things.",
+     "f": "Being treated well and being inside are two different things."
+    },
+    {
+     "m": "Whoever is outside stays outside.",
+     "f": "Whoever is outside stays outside."
+    },
+    {
+     "m": "Everybody gets good manners.",
+     "f": "Everybody gets good manners."
+    },
+    {
+     "m": "Time goes to a few.",
+     "f": "Time goes to a few."
+    },
+    {
+     "m": "The line is invisible and unwritten.",
+     "f": "The line is invisible and unwritten."
+    },
+    {
+     "m": "The ones inside get protected without a word.",
+     "f": "The ones inside get protected without a word."
+    },
+    {
+     "m": "A wrong done to somebody inside is counted.",
+     "f": "A wrong done to somebody inside is counted."
+    },
+    {
+     "m": "A win for somebody inside is felt as your own.",
+     "f": "A win for somebody inside is felt as your own."
+    },
+    {
+     "m": "A stranger stays a stranger however close they get.",
+     "f": "A stranger stays a stranger however close they get."
+    },
+    {
+     "m": "The list is not discussed.",
+     "f": "The list is not discussed."
+    },
+    {
+     "m": "Loyalty does not get spread around.",
+     "f": "Loyalty does not get spread around."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Protecting somebody inside will cost you.",
+     "f": "Protecting somebody inside will cost you."
+    },
+    {
+     "m": "Playing favourites is what people will say you do.",
+     "f": "Playing favourites is what people will say you do."
+    },
+    {
+     "m": "Somebody outside will be lost and you will not notice.",
+     "f": "Somebody outside will be lost and you will not notice."
+    },
+    {
+     "m": "A mistake by somebody inside will hurt more.",
+     "f": "A mistake by somebody inside will hurt more."
+    },
+    {
+     "m": "The list will get shorter.",
+     "f": "The list will get shorter."
+    },
+    {
+     "m": "Protection will go to somebody who did not need it.",
+     "f": "Protection will go to somebody who did not need it."
+    },
+    {
+     "m": "Many will stay outside and the reason will not be said.",
+     "f": "Many will stay outside and the reason will not be said."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, tell one person inside that they are inside.",
+     "f": "Today, put one name on the list in front of them."
+    },
+    {
+     "m": "This week, do something for somebody outside the line.",
+     "f": "This week, help somebody you have kept at a distance."
+    },
+    {
+     "m": "At some point, write the names inside and count them.",
+     "f": "At some point, read the list of names you keep close."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The team gets the same manners and the trust goes to a few. The difference is felt. Tell one person inside that you trust them.",
+     "f": "The team gets the same manners and the trust goes to a few. The difference is felt. Name one person you trust."
+    },
+    "love": {
+     "m": "At home the list is short and the person beside you wants in. Tell them where they stand.",
+     "f": "At home the list is short and the person beside you wants in. Put their name on the list today."
+    },
+    "pressure": {
+     "m": "Pressure makes the list shorter still. The borders show. Talk to one person inside.",
+     "f": "Pressure makes the list shorter still. The borders show. Write one name on the list today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The List",
+      "f": "The List"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Line",
+      "f": "The Line"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your list is short, the loyalty in it is whole, and the rest stay outside.",
+    "f": "Your list is short, the loyalty in it is whole, and the rest stay outside."
+   },
+   "step": {
+    "m": "Tell one person today that they are inside.",
+    "f": "Do one thing for somebody outside the line."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "The One Who Writes Nothing",
+   "f": "The Memory Without Paper"
+  },
+  "bridge": {
+   "m": "There is no paper on you and no notebook. Names and dates all sit in your head. Something somebody said years ago comes back as if it were yesterday. People think you have forgotten and you have lost nothing.",
+   "f": "There is no paper on you and no notebook. Names and dates all sit in your head. Something somebody said years ago comes back as if it were yesterday. People think you have forgotten and you have lost nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a meeting with no notebook in his hand.",
+    "f": "A woman talking about an old detail nobody else remembers."
+   },
+   "traits": [
+    {
+     "m": "Nothing needs a receipt with you.",
+     "f": "Nothing needs a receipt with you."
+    },
+    {
+     "m": "A detail from years back is kept whole.",
+     "f": "A detail from years back is kept whole."
+    },
+    {
+     "m": "People think you have forgotten.",
+     "f": "People think you have forgotten."
+    },
+    {
+     "m": "Words said in a tight hour get filed.",
+     "f": "Words said in a tight hour get filed."
+    },
+    {
+     "m": "What somebody said about somebody else is remembered.",
+     "f": "What somebody said about somebody else is remembered."
+    },
+    {
+     "m": "The memory does not ask for proof.",
+     "f": "The memory does not ask for proof."
+    },
+    {
+     "m": "A question asked once and its answer stay together.",
+     "f": "A question asked once and its answer stay together."
+    },
+    {
+     "m": "Nobody notices you are keeping it.",
+     "f": "Nobody notices you are keeping it."
+    },
+    {
+     "m": "The good and the bad are held at the same strength.",
+     "f": "The good and the bad are held at the same strength."
+    },
+    {
+     "m": "Forgetting does not come easily.",
+     "f": "Forgetting does not come easily."
+    },
+    {
+     "m": "The file in your head opens without a sound.",
+     "f": "The file in your head opens without a sound."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something people forgot will still be with you.",
+     "f": "Something people forgot will still be with you."
+    },
+    {
+     "m": "An insult will come back while you are trying to forgive.",
+     "f": "An insult will come back while you are trying to forgive."
+    },
+    {
+     "m": "You will be told you never forget anything.",
+     "f": "You will be told you never forget anything."
+    },
+    {
+     "m": "The memory will get heavy one day.",
+     "f": "The memory will get heavy one day."
+    },
+    {
+     "m": "A detail will come back and the question with it.",
+     "f": "A detail will come back and the question with it."
+    },
+    {
+     "m": "Cold is how you will look while you remember.",
+     "f": "Cold is how you will look while you remember."
+    },
+    {
+     "m": "Remembering will start to feel like work.",
+     "f": "Remembering will start to feel like work."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, write down one thing you are afraid to lose.",
+     "f": "Tonight, copy one thing from your head onto paper."
+    },
+    {
+     "m": "This week, tell somebody something you remember that they forgot.",
+     "f": "This week, remind one person of a detail they lost."
+    },
+    {
+     "m": "Once, ask somebody a question and keep the answer for a week.",
+     "f": "Once, hold one answer in your head for seven days."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office keeps no file on the project; you are the file. People come back to you for details. Put one thing on paper today.",
+     "f": "The office keeps no file on the project; you are the file. People come back to you for details. Say one thing out loud to somebody on the team."
+    },
+    "love": {
+     "m": "At home what was said years ago is still here. It has been lost on the other side. Explain one thing they have forgotten.",
+     "f": "At home what was said years ago is still here. It has been lost on the other side. Open one detail with them."
+    },
+    "pressure": {
+     "m": "Under pressure the memory brings everything back at once. The silence is what shows. Write one thing down and leave it.",
+     "f": "Under pressure the memory brings everything back at once. The silence is what shows. Talk about one thing only."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Memory",
+      "f": "Memory"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Forgetting",
+      "f": "Forgetting"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "There is no paper on you, and everything is kept in your head.",
+    "f": "There is no paper on you, and everything is kept in your head."
+   },
+   "step": {
+    "m": "Write one thing today that nobody else remembers.",
+    "f": "Tell one old detail to one person today."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "Letting One Debt Go",
+   "f": "The Quiet Forgiver"
+  },
+  "bridge": {
+   "m": "One thing gets left off the account. Somebody took from you and you will not chase it. The ledger stays open but you do not call it in. People are surprised when they hear you let it go.",
+   "f": "One thing gets left off the account. Somebody took from you and you will not chase it. The ledger stays open but you do not call it in. People are surprised when they hear you let it go."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing a page in his head without a word.",
+    "f": "A woman wiping a name off a list without speaking."
+   },
+   "traits": [
+    {
+     "m": "Forgiveness is given and not announced.",
+     "f": "Forgiveness is given and not announced."
+    },
+    {
+     "m": "A debt owed to you can be forgotten.",
+     "f": "A debt owed to you can be forgotten."
+    },
+    {
+     "m": "The ledger does not have to be closed.",
+     "f": "The ledger does not have to be closed."
+    },
+    {
+     "m": "Getting something back is a glad day.",
+     "f": "Getting something back is a glad day."
+    },
+    {
+     "m": "Silence is kinder than asking.",
+     "f": "Silence is kinder than asking."
+    },
+    {
+     "m": "A second chance gets given quietly.",
+     "f": "A second chance gets given quietly."
+    },
+    {
+     "m": "What was taken is let go and what was given is kept.",
+     "f": "What was taken is let go and what was given is kept."
+    },
+    {
+     "m": "Nobody is told the forgiveness happened.",
+     "f": "Nobody is told the forgiveness happened."
+    },
+    {
+     "m": "The ledger sits in your head and is not called in.",
+     "f": "The ledger sits in your head and is not called in."
+    },
+    {
+     "m": "Somebody returning on their own is the better ending.",
+     "f": "Somebody returning on their own is the better ending."
+    },
+    {
+     "m": "Mercy is not spoken about.",
+     "f": "Mercy is not spoken about."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A large debt will be forgotten by you.",
+     "f": "A large debt will be forgotten by you."
+    },
+    {
+     "m": "You will think you forgave while still sore.",
+     "f": "You will think you forgave while still sore."
+    },
+    {
+     "m": "Easy to take advantage of is what people will call you.",
+     "f": "Easy to take advantage of is what people will call you."
+    },
+    {
+     "m": "Forgiveness will go to somebody who never knows.",
+     "f": "Forgiveness will go to somebody who never knows."
+    },
+    {
+     "m": "Losing will be how letting go feels.",
+     "f": "Losing will be how letting go feels."
+    },
+    {
+     "m": "Days will come when the ledger returns.",
+     "f": "Days will come when the ledger returns."
+    },
+    {
+     "m": "Somebody will come back and remind you that you forgave.",
+     "f": "Somebody will come back and remind you that you forgave."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, let one small debt go and tell nobody.",
+     "f": "Today, cross one small debt off in private."
+    },
+    {
+     "m": "This month, tell somebody you are done with it.",
+     "f": "This month, write one line to somebody you forgave."
+    },
+    {
+     "m": "Before the month ends, write the name of somebody you forgave and close the page.",
+     "f": "Before the month ends, put one forgiven name away where you cannot see it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office owes you work somebody took and you will not bill it. The work goes on. Tell your manager the matter is closed.",
+     "f": "The office owes you work somebody took and you will not bill it. The work goes on. Note in a book that the matter is closed."
+    },
+    "love": {
+     "m": "At home one old thing was let go and it is not discussed. It went unsaid. Put the forgiveness into words once.",
+     "f": "At home one old thing was let go and it is not discussed. It went unsaid. Write them a line that says it."
+    },
+    "pressure": {
+     "m": "A hard week brings the old debt back. The face stays calm. Close the matter today.",
+     "f": "A hard week brings the old debt back. The face stays calm. Set one thing down on paper and forgive it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Forgiveness",
+      "f": "Forgiveness"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Debt",
+      "f": "The Debt"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You let a large debt go without an account, and the ledger stays open.",
+    "f": "You let a large debt go without an account, and the ledger stays open."
+   },
+   "step": {
+    "m": "Forgive one small debt today and tell nobody.",
+    "f": "Write the name of somebody you forgave and put it away."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "The One Who Asks for the Account",
+   "f": "The Standing Claim"
+  },
+  "bridge": {
+   "m": "When the right is yours you ask for it. There is no shouting, only standing still. People learn that you do not drop it. Whoever owes you knows the day is coming.",
+   "f": "When the right is yours you ask for it. There is no shouting, only standing still. People learn that you do not drop it. Whoever owes you knows the day is coming."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of somebody asking one question.",
+    "f": "A woman remembering a promise and staying where she stands."
+   },
+   "traits": [
+    {
+     "m": "A right is claimed once and then held in silence.",
+     "f": "A right is claimed once and then held in silence."
+    },
+    {
+     "m": "Standing still lasts until the account closes.",
+     "f": "Standing still lasts until the account closes."
+    },
+    {
+     "m": "A low voice is stronger than shouting.",
+     "f": "A low voice is stronger than shouting."
+    },
+    {
+     "m": "The promise is kept with its date.",
+     "f": "The promise is kept with its date."
+    },
+    {
+     "m": "Not now is not an answer you take.",
+     "f": "Not now is not an answer you take."
+    },
+    {
+     "m": "Dropping it is not something you have done.",
+     "f": "Dropping it is not something you have done."
+    },
+    {
+     "m": "The claim is made once and then the quiet comes.",
+     "f": "The claim is made once and then the quiet comes."
+    },
+    {
+     "m": "The account is order, not revenge.",
+     "f": "The account is order, not revenge."
+    },
+    {
+     "m": "Who will pay and who will run is known to you.",
+     "f": "Who will pay and who will run is known to you."
+    },
+    {
+     "m": "Years on the same right are possible.",
+     "f": "Years on the same right are possible."
+    },
+    {
+     "m": "Nobody can say you let it go.",
+     "f": "Nobody can say you let it go."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A right will be claimed and you will be called heavy.",
+     "f": "A right will be claimed and you will be called heavy."
+    },
+    {
+     "m": "Somebody will be lost while you claim.",
+     "f": "Somebody will be lost while you claim."
+    },
+    {
+     "m": "An apology that never comes will be waited for.",
+     "f": "An apology that never comes will be waited for."
+    },
+    {
+     "m": "A place somebody forgot will be stood in.",
+     "f": "A place somebody forgot will be stood in."
+    },
+    {
+     "m": "The right will turn out not to be enough.",
+     "f": "The right will turn out not to be enough."
+    },
+    {
+     "m": "Claiming will become a habit more than a result.",
+     "f": "Claiming will become a habit more than a result."
+    },
+    {
+     "m": "People will tell you to drop it and you will not be able to.",
+     "f": "People will tell you to drop it and you will not be able to."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, ask for one small thing and say why.",
+     "f": "Today, claim one small right and explain it."
+    },
+    {
+     "m": "This week, write the right that is yours and who owes it.",
+     "f": "This week, list what you are owed and by whom."
+    },
+    {
+     "m": "At the end of the week, ask somebody about a promise they made.",
+     "f": "At the end of the week, remind one person of a promise in writing."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office has work in your name and the credit has not followed. You ask quietly. Put the right in one message today.",
+     "f": "The office has work in your name and the credit has not followed. You ask quietly. Raise your right with your manager in the meeting."
+    },
+    "love": {
+     "m": "At home an old promise is still hanging. It is known on the other side. Name the promise and its date.",
+     "f": "At home an old promise is still hanging. It is known on the other side. Ask whether they still remember it."
+    },
+    "pressure": {
+     "m": "Under pressure the claim gets made calmly. The calm is what worries people. Drop one account today.",
+     "f": "Under pressure the claim gets made calmly. The calm is what worries people. Forgive one account today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Right",
+      "f": "The Right"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Claim",
+      "f": "The Claim"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You claim the right quietly and you stay standing.",
+    "f": "You claim the right quietly and you stay standing."
+   },
+   "step": {
+    "m": "Ask for one small right today and say it once.",
+    "f": "Write down what is yours and who owes it."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "Counting the Gift",
+   "f": "The Gift Ledger"
+  },
+  "bridge": {
+   "m": "A gift is not just a gift with you. It gets written down with its date. The occasion and who paid for it stay. People think you are only pleased, and you are counting.",
+   "f": "A gift is not just a gift with you. It gets written down with its date. The occasion and who paid for it stay. People think you are only pleased, and you are counting."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening a gift and asking what it cost.",
+    "f": "A woman putting a gift away and remembering who brought it."
+   },
+   "traits": [
+    {
+     "m": "The price of a present is remembered as long as the present.",
+     "f": "The price of a present is remembered as long as the present."
+    },
+    {
+     "m": "Who brought what is kept.",
+     "f": "Who brought what is kept."
+    },
+    {
+     "m": "An expensive gift gets weighed against the giver.",
+     "f": "An expensive gift gets weighed against the giver."
+    },
+    {
+     "m": "What goes out is better than what came in.",
+     "f": "What goes out is better than what came in."
+    },
+    {
+     "m": "The occasion is kept with the date.",
+     "f": "The occasion is kept with the date."
+    },
+    {
+     "m": "Nobody knows the counting is happening.",
+     "f": "Nobody knows the counting is happening."
+    },
+    {
+     "m": "A gift with no meaning still gets written down.",
+     "f": "A gift with no meaning still gets written down."
+    },
+    {
+     "m": "A small present pleases you more.",
+     "f": "A small present pleases you more."
+    },
+    {
+     "m": "Whoever takes and never gives stays in the account.",
+     "f": "Whoever takes and never gives stays in the account."
+    },
+    {
+     "m": "The one who brought something on a bad day is remembered.",
+     "f": "The one who brought something on a bad day is remembered."
+    },
+    {
+     "m": "A gift is a debt, not a surprise.",
+     "f": "A gift is a debt, not a surprise."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An old gift will be remembered when nobody else remembers it.",
+     "f": "An old gift will be remembered when nobody else remembers it."
+    },
+    {
+     "m": "The account will turn out uneven.",
+     "f": "The account will turn out uneven."
+    },
+    {
+     "m": "You will be told you count the presents.",
+     "f": "You will be told you count the presents."
+    },
+    {
+     "m": "A small present will hurt you.",
+     "f": "A small present will hurt you."
+    },
+    {
+     "m": "Asking what it cost will look rude.",
+     "f": "Asking what it cost will look rude."
+    },
+    {
+     "m": "An expensive present from you will go unvalued.",
+     "f": "An expensive present from you will go unvalued."
+    },
+    {
+     "m": "Presents will start to feel like accounts.",
+     "f": "Presents will start to feel like accounts."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, give something without counting it.",
+     "f": "Today, hand over one gift and forget the price."
+    },
+    {
+     "m": "This month, write down a gift that came to you and leave it uncompared.",
+     "f": "This month, keep one present without weighing it against another."
+    },
+    {
+     "m": "Before the week is out, thank somebody for something small they brought.",
+     "f": "Before the week is out, name one small gift out loud and thank them for it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office files favours like gifts. Who helped on a project gets remembered. Write one name of somebody who brought you something at work.",
+     "f": "The office files favours like gifts. Who helped on a project gets remembered. Visit one person who gave you a gift."
+    },
+    "love": {
+     "m": "In the house the presents get filed. The person beside you is far from the account. Talk about one gift you still remember.",
+     "f": "In the house the presents get filed. The person beside you is far from the account. Write to them about a small present that pleased you."
+    },
+    "pressure": {
+     "m": "A hard week makes presents look like accounts. The counting shows. Give something today without counting it.",
+     "f": "A hard week makes presents look like accounts. The counting shows. Do one thing for somebody with nothing back."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Gift",
+      "f": "The Gift"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Account",
+      "f": "The Account"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You file the gift in the account, and the pleasure gets counted too.",
+    "f": "You file the gift in the account, and the pleasure gets counted too."
+   },
+   "step": {
+    "m": "Give one small present today without counting it.",
+    "f": "Write down a gift that came to you and thank the giver."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "Weighing Two People",
+   "f": "The Measurer"
+  },
+  "bridge": {
+   "m": "A comparison runs in your head between people you know. Who stood longer and who said the kind thing. Nobody knows it is happening. It does not come out in words; it comes out in how you treat them.",
+   "f": "A comparison runs in your head between people you know. Who stood longer and who said the kind thing. Nobody knows it is happening. It does not come out in words; it comes out in how you treat them."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at two people and weighing them in his head.",
+    "f": "A woman thinking of two people and comparing without a word."
+   },
+   "traits": [
+    {
+     "m": "Standing longer is what decides it.",
+     "f": "Standing longer is what decides it."
+    },
+    {
+     "m": "The kind words do not buy anything with you.",
+     "f": "The kind words do not buy anything with you."
+    },
+    {
+     "m": "Treatment changes after the weighing.",
+     "f": "Treatment changes after the weighing."
+    },
+    {
+     "m": "What was said and what was done get weighed separately.",
+     "f": "What was said and what was done get weighed separately."
+    },
+    {
+     "m": "Being fair in the comparison matters to you.",
+     "f": "Being fair in the comparison matters to you."
+    },
+    {
+     "m": "Whoever loses it feels the difference.",
+     "f": "Whoever loses it feels the difference."
+    },
+    {
+     "m": "Others get measured against you often.",
+     "f": "Others get measured against you often."
+    },
+    {
+     "m": "Envy is not what this is.",
+     "f": "Envy is not what this is."
+    },
+    {
+     "m": "Whoever stands with you gets chosen every time.",
+     "f": "Whoever stands with you gets chosen every time."
+    },
+    {
+     "m": "The scales are kept out of sight.",
+     "f": "The scales are kept out of sight."
+    },
+    {
+     "m": "Whoever stands with you is chosen every time.",
+     "f": "Whoever stands with you is chosen every time."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will accuse you of playing sides.",
+     "f": "People will accuse you of playing sides."
+    },
+    {
+     "m": "Somebody will be lost over a comparison in your head.",
+     "f": "Somebody will be lost over a comparison in your head."
+    },
+    {
+     "m": "Comparing will become a habit.",
+     "f": "Comparing will become a habit."
+    },
+    {
+     "m": "A person will be measured against strangers.",
+     "f": "A person will be measured against strangers."
+    },
+    {
+     "m": "Unfair is how you will look while you weigh.",
+     "f": "Unfair is how you will look while you weigh."
+    },
+    {
+     "m": "A moment will come when the comparison is said out loud.",
+     "f": "A moment will come when the comparison is said out loud."
+    },
+    {
+     "m": "People will be lost over something in your head.",
+     "f": "People will be lost over something in your head."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, compare one thing only and say why.",
+     "f": "Today, weigh one choice and name the reason."
+    },
+    {
+     "m": "This week, tell somebody you compared them and not with whom.",
+     "f": "This week, say to one person that you measured them against another."
+    },
+    {
+     "m": "Before the month turns, sit with somebody and compare nothing.",
+     "f": "Before the month turns, spend an evening with one person and leave the scales alone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Colleagues get weighed in your head at the office. Nobody feels it yet. Note the comparison that is in your head.",
+     "f": "Colleagues get weighed in your head at the office. Nobody feels it yet. Tell one person you have been comparing them."
+    },
+    "love": {
+     "m": "At home the person beside you gets measured against others. It shows. Admit out loud that you compare.",
+     "f": "At home the person beside you gets measured against others. It shows. Say nothing about the comparison in front of them."
+    },
+    "pressure": {
+     "m": "Pressure raises the comparing. The change in treatment gets noticed. Close the comparison today.",
+     "f": "Pressure raises the comparing. The change in treatment gets noticed. Pick one thing to measure and stop there."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Comparison",
+      "f": "The Comparison"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Scales",
+      "f": "The Scales"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You weigh people in your head, and your treatment gives the comparison away.",
+    "f": "You weigh people in your head, and your treatment gives the comparison away."
+   },
+   "step": {
+    "m": "Tell one person today that you compared them with somebody.",
+    "f": "Sit with one person today and compare nothing."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The Keeper of Secrets",
+   "f": "The One Who Says Nothing"
+  },
+  "bridge": {
+   "m": "A secret reaches you and stops there. Nothing is heard from you. Who said what and who knows what stays with you. People trust you more than they trust anybody.",
+   "f": "A secret reaches you and stops there. Nothing is heard from you. Who said what and who knows what stays with you. People trust you more than they trust anybody."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a gathering hearing a secret and not answering.",
+    "f": "A woman hearing a secret and closing the subject."
+   },
+   "traits": [
+    {
+     "m": "A secret sits still once it reaches you.",
+     "f": "A secret sits still once it reaches you."
+    },
+    {
+     "m": "A word of it never leaves your mouth.",
+     "f": "A word of it never leaves your mouth."
+    },
+    {
+     "m": "Who said what is kept.",
+     "f": "Who said what is kept."
+    },
+    {
+     "m": "Trust is treated as a duty.",
+     "f": "Trust is treated as a duty."
+    },
+    {
+     "m": "More is heard than said.",
+     "f": "More is heard than said."
+    },
+    {
+     "m": "A secret does not come out even in a fight.",
+     "f": "A secret does not come out even in a fight."
+    },
+    {
+     "m": "Who can be told and who cannot is known to you.",
+     "f": "Who can be told and who cannot is known to you."
+    },
+    {
+     "m": "People bring you what they tell nobody else.",
+     "f": "People bring you what they tell nobody else."
+    },
+    {
+     "m": "Secrets stay for years with nobody knowing.",
+     "f": "Secrets stay for years with nobody knowing."
+    },
+    {
+     "m": "Somebody else's risk matters more to you than your own.",
+     "f": "Somebody else's risk matters more to you than your own."
+    },
+    {
+     "m": "The mouth stays shut.",
+     "f": "The mouth stays shut."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A heavy secret will be carried alone.",
+     "f": "A heavy secret will be carried alone."
+    },
+    {
+     "m": "Cold is how people will read you.",
+     "f": "Cold is how people will read you."
+    },
+    {
+     "m": "A day will come when you need to talk and there is nobody.",
+     "f": "A day will come when you need to talk and there is nobody."
+    },
+    {
+     "m": "Being told another secret will get frightening.",
+     "f": "Being told another secret will get frightening."
+    },
+    {
+     "m": "What you know will start to weigh.",
+     "f": "What you know will start to weigh."
+    },
+    {
+     "m": "A secret of yours will be let out and it will hurt.",
+     "f": "A secret of yours will be let out and it will hurt."
+    },
+    {
+     "m": "Something that matters to you will stay unsaid.",
+     "f": "Something that matters to you will stay unsaid."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, hear one secret and keep it.",
+     "f": "Today, listen to one thing and carry it quietly."
+    },
+    {
+     "m": "This month, tell one person something you have carried for years.",
+     "f": "This month, put one long-held thing into words with somebody you trust."
+    },
+    {
+     "m": "By the weekend, write a secret down and name nobody.",
+     "f": "By the weekend, keep one secret on paper with no names on it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office tells you things and you do not repeat them. Trust follows you. Tell your manager one thing you have been carrying.",
+     "f": "The office tells you things and you do not repeat them. Trust follows you. Ask your manager whether they need to know something."
+    },
+    "love": {
+     "m": "At home secrets are known and not repeated. What is unsaid keeps you apart. Tell them one thing you have been carrying.",
+     "f": "At home secrets are known and not repeated. What is unsaid keeps you apart. Write down one thing you have been holding."
+    },
+    "pressure": {
+     "m": "Pressure makes the secret heavier. The silence is seen from a distance. Talk to somebody you trust about one thing.",
+     "f": "Pressure makes the secret heavier. The silence is seen from a distance. Listen to somebody you trust for half an hour."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Secret",
+      "f": "The Secret"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Silence Kept",
+      "f": "Silence Kept"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The secret stops with you, and nothing is heard from you.",
+    "f": "The secret stops with you, and nothing is heard from you."
+   },
+   "step": {
+    "m": "Hear one secret today and keep it.",
+    "f": "Tell one thing you have carried to somebody you trust."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "Knowing Without Being Told",
+   "f": "The Reader of Rooms"
+  },
+  "bridge": {
+   "m": "A thing reaches you before anybody says it. A look, a delay, a change in the way somebody talks. You go quiet and you do not ask. The people around you do not know that you know.",
+   "f": "A thing reaches you before anybody says it. A look, a delay, a change in the way somebody talks. You go quiet and you do not ask. The people around you do not know that you know."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting quiet in a room while understanding everything.",
+    "f": "A woman looking at two people and working it out without a question."
+   },
+   "traits": [
+    {
+     "m": "A story gets read from small details.",
+     "f": "A story gets read from small details."
+    },
+    {
+     "m": "A look and a delay tell you what words do not.",
+     "f": "A look and a delay tell you what words do not."
+    },
+    {
+     "m": "Questions are not asked.",
+     "f": "Questions are not asked."
+    },
+    {
+     "m": "What is known stays in your head.",
+     "f": "What is known stays in your head."
+    },
+    {
+     "m": "Nobody notices that you understood.",
+     "f": "Nobody notices that you understood."
+    },
+    {
+     "m": "A change in the way somebody talks gets caught.",
+     "f": "A change in the way somebody talks gets caught."
+    },
+    {
+     "m": "You are a week ahead of the news.",
+     "f": "You are a week ahead of the news."
+    },
+    {
+     "m": "Confirmation is not needed.",
+     "f": "Confirmation is not needed."
+    },
+    {
+     "m": "Silence is not ignorance with you.",
+     "f": "Silence is not ignorance with you."
+    },
+    {
+     "m": "The knowing gets carried on your own.",
+     "f": "The knowing gets carried on your own."
+    },
+    {
+     "m": "People talk and you listen for the gaps.",
+     "f": "People talk and you listen for the gaps."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A thing that hurts will be known and not said.",
+     "f": "A thing that hurts will be known and not said."
+    },
+    {
+     "m": "Knowledge will be carried alone.",
+     "f": "Knowledge will be carried alone."
+    },
+    {
+     "m": "People will say you suspect everything.",
+     "f": "People will say you suspect everything."
+    },
+    {
+     "m": "Something will be seen coming and it will not be stoppable.",
+     "f": "Something will be seen coming and it will not be stoppable."
+    },
+    {
+     "m": "Knowing will be done in silence.",
+     "f": "Knowing will be done in silence."
+    },
+    {
+     "m": "The question of how you knew will come back.",
+     "f": "The question of how you knew will come back."
+    },
+    {
+     "m": "Far away is how you will look while understanding everything.",
+     "f": "Far away is how you will look while understanding everything."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, tell one person something you know that nobody said.",
+     "f": "Tonight, say out loud one thing you worked out on your own."
+    },
+    {
+     "m": "Next week, ask one question about the thing you already know.",
+     "f": "Next week, put one question about it in writing."
+    },
+    {
+     "m": "Before long, write down what you know and tell nobody.",
+     "f": "Before long, keep what you know on paper with no names."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting shows what is coming before it is said. You sit and read it. Ask one question in the meeting.",
+     "f": "The meeting shows what is coming before it is said. You sit and read it. Note what you understood after the meeting."
+    },
+    "love": {
+     "m": "Beside you something is unsaid and you know it. Nobody beside you has any idea. Let them know that you know.",
+     "f": "Beside you something is unsaid and you know it. Nobody beside you has any idea. Ask them one question."
+    },
+    "pressure": {
+     "m": "The knowing gets heavier under pressure. The quiet is noticed. Tell somebody you trust what you know.",
+     "f": "The knowing gets heavier under pressure. The quiet is noticed. Put what you know on paper."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "What You Know",
+      "f": "What You Know"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Quiet",
+      "f": "The Quiet"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know before anybody says it, and the quiet keeps it.",
+    "f": "You know before anybody says it, and the quiet keeps it."
+   },
+   "step": {
+    "m": "Tell one person something you know that nobody told you.",
+    "f": "Write down what you worked out without being told."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "The Truth at the Wrong Hour",
+   "f": "The One Who Says It Anyway"
+  },
+  "bridge": {
+   "m": "The truth gets said without waiting for the right hour. The evening is pleasant and the thing that should wait gets said. People take it badly. You think honesty matters more than timing.",
+   "f": "The truth gets said without waiting for the right hour. The evening is pleasant and the thing that should wait gets said. People take it badly. You think honesty matters more than timing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man saying something at a table and the room going quiet.",
+    "f": "A woman saying the true thing in the middle of a celebration."
+   },
+   "traits": [
+    {
+     "m": "The cost of the sentence is seen before it is said.",
+     "f": "The cost of the sentence is seen before it is said."
+    },
+    {
+     "m": "Timing is not weighed.",
+     "f": "Timing is not weighed."
+    },
+    {
+     "m": "Honesty outranks comfort.",
+     "f": "Honesty outranks comfort."
+    },
+    {
+     "m": "The pleasant evening is where it comes out.",
+     "f": "The pleasant evening is where it comes out."
+    },
+    {
+     "m": "Why people take it badly is a puzzle.",
+     "f": "Why people take it badly is a puzzle."
+    },
+    {
+     "m": "The one who stays quiet is remembered.",
+     "f": "The one who stays quiet is remembered."
+    },
+    {
+     "m": "The truth is preferred early.",
+     "f": "The truth is preferred early."
+    },
+    {
+     "m": "Small talk is not your work.",
+     "f": "Small talk is not your work."
+    },
+    {
+     "m": "It gets said once.",
+     "f": "It gets said once."
+    },
+    {
+     "m": "People get used to your way of talking.",
+     "f": "People get used to your way of talking."
+    },
+    {
+     "m": "Honesty is believed to protect.",
+     "f": "Honesty is believed to protect."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A truth will be told at a table and people will be hurt.",
+     "f": "A truth will be told at a table and people will be hurt."
+    },
+    {
+     "m": "Rude is what you will be called.",
+     "f": "Rude is what you will be called."
+    },
+    {
+     "m": "An evening will be lost over one sentence.",
+     "f": "An evening will be lost over one sentence."
+    },
+    {
+     "m": "The truth will be said and nobody will hear it.",
+     "f": "The truth will be said and nobody will hear it."
+    },
+    {
+     "m": "Honesty will get costly.",
+     "f": "Honesty will get costly."
+    },
+    {
+     "m": "The wrong hour will keep being chosen.",
+     "f": "The wrong hour will keep being chosen."
+    },
+    {
+     "m": "People will be afraid to ask you things.",
+     "f": "People will be afraid to ask you things."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, say one true thing and pick the hour for it.",
+     "f": "Tomorrow, choose when to say one true thing and write it down first."
+    },
+    {
+     "m": "In a few days, ask before the truth comes out.",
+     "f": "In a few days, check the moment before you speak."
+    },
+    {
+     "m": "One evening this week, write the truth down and leave it a day.",
+     "f": "One evening this week, keep one hard sentence on paper for a day."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the truth gets said in the meeting and the room goes quiet. Pick the hour for one hard thing today.",
+     "f": "At the office the truth gets said in the meeting and the room goes quiet. Write down the hour you will speak."
+    },
+    "love": {
+     "m": "At home the truth lands in a good evening. Somebody gets hurt. Ask whether this is the hour.",
+     "f": "At home the truth lands in a good evening. Somebody gets hurt. Say the truth in a calm hour."
+    },
+    "pressure": {
+     "m": "Pressure lets the whole truth out. The hardness is seen. Choose one hour for the talking.",
+     "f": "Pressure lets the whole truth out. The hardness is seen. Write the truth down and leave it two days."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Honesty",
+      "f": "Honesty"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Timing",
+      "f": "Timing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You say the truth at the wrong hour, and the hour stays your problem.",
+    "f": "You say the truth at the wrong hour, and the hour stays your problem."
+   },
+   "step": {
+    "m": "Say one true thing today at the right hour.",
+    "f": "Ask before you say the true thing."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "Silence at the Right Hour",
+   "f": "The Holder of the Sentence"
+  },
+  "bridge": {
+   "m": "Knowing when to be quiet is a skill you have. The room is full of talk and the thing gets held back. Silence is not fear with you. People think you have not understood, and you have understood more than they have.",
+   "f": "Knowing when to be quiet is a skill you have. The room is full of talk and the thing gets held back. Silence is not fear with you. People think you have not understood, and you have understood more than they have."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting quiet in a room while others talk.",
+    "f": "A woman listening in a meeting without speaking."
+   },
+   "traits": [
+    {
+     "m": "The thing held back is chosen, not lost.",
+     "f": "The thing held back is chosen, not lost."
+    },
+    {
+     "m": "Quiet is not fear.",
+     "f": "Quiet is not fear."
+    },
+    {
+     "m": "Words that come too early get left.",
+     "f": "Words that come too early get left."
+    },
+    {
+     "m": "Listening runs longer than talking here.",
+     "f": "Listening runs longer than talking here."
+    },
+    {
+     "m": "People take the quiet for slowness.",
+     "f": "People take the quiet for slowness."
+    },
+    {
+     "m": "What was held back stays with you.",
+     "f": "What was held back stays with you."
+    },
+    {
+     "m": "The word that gets used is picked.",
+     "f": "The word that gets used is picked."
+    },
+    {
+     "m": "Silence protects better than talk.",
+     "f": "Silence protects better than talk."
+    },
+    {
+     "m": "A loud room is where you say least.",
+     "f": "A loud room is where you say least."
+    },
+    {
+     "m": "What was unsaid comes out later.",
+     "f": "What was unsaid comes out later."
+    },
+    {
+     "m": "Talk is weighed before it leaves.",
+     "f": "Talk is weighed before it leaves."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A right will go unsaid and pass.",
+     "f": "A right will go unsaid and pass."
+    },
+    {
+     "m": "People will think you do not care.",
+     "f": "People will think you do not care."
+    },
+    {
+     "m": "A lot of talk will be carried inside.",
+     "f": "A lot of talk will be carried inside."
+    },
+    {
+     "m": "The hour that needed a voice will pass in silence.",
+     "f": "The hour that needed a voice will pass in silence."
+    },
+    {
+     "m": "Silence will become a habit.",
+     "f": "Silence will become a habit."
+    },
+    {
+     "m": "Somebody will take your place in the talking.",
+     "f": "Somebody will take your place in the talking."
+    },
+    {
+     "m": "The words will come out after their hour.",
+     "f": "The words will come out after their hour."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, say one thing today that you would have kept.",
+     "f": "Tonight, let one held sentence out today."
+    },
+    {
+     "m": "Next month, sit in a room and listen to the end.",
+     "f": "Next month, stay quiet through one meeting and hear it out."
+    },
+    {
+     "m": "Before the month is out, write the thing you did not say.",
+     "f": "Before the month is out, put the unsaid sentence on paper."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the office the talking is left to others. The decision gets made elsewhere. Give your view once today.",
+     "f": "In the office the talking is left to others. The decision gets made elsewhere. Put your view in a note and send it after the meeting."
+    },
+    "love": {
+     "m": "In the house the quiet comes during arguments. It gets read as not caring. Speak once during the argument.",
+     "f": "In the house the quiet comes during arguments. It gets read as not caring. Write your view and read it out once things calm."
+    },
+    "pressure": {
+     "m": "Pressure turns silence into armour. The distance shows. Talk to somebody today.",
+     "f": "Pressure turns silence into armour. The distance shows. Say nothing about the rest today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Silence",
+      "f": "Silence"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Talking",
+      "f": "Talking"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You are quiet at the right hour, and what you held back stays with you.",
+    "f": "You are quiet at the right hour, and what you held back stays with you."
+   },
+   "step": {
+    "m": "Speak one sentence today that you were going to keep.",
+    "f": "Sit through one meeting today and only listen."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "Saying the Number",
+   "f": "The Plain Figure"
+  },
+  "bridge": {
+   "m": "The numbers are not hidden with you. Money, time and distance get said plainly. People are taken aback by the figure. That plainness makes dealing with you easier and harder at once.",
+   "f": "The numbers are not hidden with you. Money, time and distance get said plainly. People are taken aback by the figure. That plainness makes dealing with you easier and harder at once."
+  },
+  "detail": {
+   "image": {
+    "m": "A man saying a figure at a table while people look at each other.",
+    "f": "A woman opening a sheet of numbers in front of somebody."
+   },
+   "traits": [
+    {
+     "m": "What a thing costs gets said before the question.",
+     "f": "What a thing costs gets said before the question."
+    },
+    {
+     "m": "Money is not an embarrassing subject.",
+     "f": "Money is not an embarrassing subject."
+    },
+    {
+     "m": "Time is counted in hours.",
+     "f": "Time is counted in hours."
+    },
+    {
+     "m": "The price comes out before anybody asks.",
+     "f": "The price comes out before anybody asks."
+    },
+    {
+     "m": "Plainness is a comfort.",
+     "f": "Plainness is a comfort."
+    },
+    {
+     "m": "A figure cuts the talk short.",
+     "f": "A figure cuts the talk short."
+    },
+    {
+     "m": "The cost of everything you do is known to you.",
+     "f": "The cost of everything you do is known to you."
+    },
+    {
+     "m": "Vague talk gets on your nerves.",
+     "f": "Vague talk gets on your nerves."
+    },
+    {
+     "m": "A clear account is preferred.",
+     "f": "A clear account is preferred."
+    },
+    {
+     "m": "People learn to bring numbers with them.",
+     "f": "People learn to bring numbers with them."
+    },
+    {
+     "m": "A number is not a threat.",
+     "f": "A number is not a threat."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A figure will be said and somebody will flinch.",
+     "f": "A figure will be said and somebody will flinch."
+    },
+    {
+     "m": "Plainness will close doors.",
+     "f": "Plainness will close doors."
+    },
+    {
+     "m": "Dry is what you will be called.",
+     "f": "Dry is what you will be called."
+    },
+    {
+     "m": "A number will be hard to say at a bad moment.",
+     "f": "A number will be hard to say at a bad moment."
+    },
+    {
+     "m": "Bluntness will cost you a deal.",
+     "f": "Bluntness will cost you a deal."
+    },
+    {
+     "m": "The figure will be all the talking before long.",
+     "f": "The figure will be all the talking before long."
+    },
+    {
+     "m": "People will prefer vague talk about you.",
+     "f": "People will prefer vague talk about you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, say one number plainly.",
+     "f": "Today, put one figure in writing."
+    },
+    {
+     "m": "This week, ask somebody what a thing cost and wait for it.",
+     "f": "This week, ask the price of one thing and stay for the answer."
+    },
+    {
+     "m": "By Friday, write the month's spending in figures.",
+     "f": "By Friday, add up the month and write the total."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the meeting the price and the hours get said plainly. The room reacts. Say the price in the meeting without circling it.",
+     "f": "In the meeting the price and the hours get said plainly. The room reacts. Send the figure in a message."
+    },
+    "love": {
+     "m": "At home money gets named with its numbers. Somebody beside you is still learning. Give one figure straight.",
+     "f": "At home money gets named with its numbers. Somebody beside you is still learning. Ask about the month's spending."
+    },
+    "pressure": {
+     "m": "Pressure makes the number urgent. People are afraid to ask. Write the figure today.",
+     "f": "Pressure makes the number urgent. People are afraid to ask. Work out the numbers before you say them."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Figure",
+      "f": "The Figure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Plainness",
+      "f": "Plainness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You say the figure as it is, and people learn to bring their own.",
+    "f": "You say the figure as it is, and people learn to bring their own."
+   },
+   "step": {
+    "m": "Say one figure today that you have been hiding.",
+    "f": "Write out the month's numbers today."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "Rounding the Account",
+   "f": "The Friendly Figure"
+  },
+  "bridge": {
+   "m": "The account is not always exact. A figure gets rounded your way sometimes. It is not lying; it is tidying. Nobody notices the small gap. The gap stays in your head.",
+   "f": "The account is not always exact. A figure gets rounded your way sometimes. It is not lying; it is tidying. Nobody notices the small gap. The gap stays in your head."
+  },
+  "detail": {
+   "image": {
+    "m": "A man turning a sheet of numbers and smiling.",
+    "f": "A woman working out a sum and rounding it up."
+   },
+   "traits": [
+    {
+     "m": "The small difference is not counted as a fault.",
+     "f": "The small difference is not counted as a fault."
+    },
+    {
+     "m": "A thing gets said in the way that suits.",
+     "f": "A thing gets said in the way that suits."
+    },
+    {
+     "m": "Nothing is invented and plenty is left out.",
+     "f": "Nothing is invented and plenty is left out."
+    },
+    {
+     "m": "The account gets straightened in your head.",
+     "f": "The account gets straightened in your head."
+    },
+    {
+     "m": "The full figure is said when it has to be.",
+     "f": "The full figure is said when it has to be."
+    },
+    {
+     "m": "What works for you is remembered first.",
+     "f": "What works for you is remembered first."
+    },
+    {
+     "m": "The gap is kept to yourself.",
+     "f": "The gap is kept to yourself."
+    },
+    {
+     "m": "The answer that pleases is preferred.",
+     "f": "The answer that pleases is preferred."
+    },
+    {
+     "m": "Nobody asks for the detail.",
+     "f": "Nobody asks for the detail."
+    },
+    {
+     "m": "Tidying is not lying.",
+     "f": "Tidying is not lying."
+    },
+    {
+     "m": "The rounded figure gets told with a straight face.",
+     "f": "The rounded figure gets told with a straight face."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will ask about a rounded figure.",
+     "f": "Somebody will ask about a rounded figure."
+    },
+    {
+     "m": "Rounding will become a habit.",
+     "f": "Rounding will become a habit."
+    },
+    {
+     "m": "You will be told you pad the numbers.",
+     "f": "You will be told you pad the numbers."
+    },
+    {
+     "m": "Somebody checking the account will worry you.",
+     "f": "Somebody checking the account will worry you."
+    },
+    {
+     "m": "The gap will grow.",
+     "f": "The gap will grow."
+    },
+    {
+     "m": "The whole figure will have to be said once.",
+     "f": "The whole figure will have to be said once."
+    },
+    {
+     "m": "Somebody will know the account better than you.",
+     "f": "Somebody will know the account better than you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, say one figure exactly as it is.",
+     "f": "Tonight, read one number out with no rounding."
+    },
+    {
+     "m": "Next week, go through a whole month's account.",
+     "f": "Next week, check one month line by line."
+    },
+    {
+     "m": "By Sunday, own up to a small gap in an old account.",
+     "f": "By Sunday, write down one small gap you have been keeping."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the figures get rounded towards the project. The manager does not notice. Give the real figure today.",
+     "f": "At the office the figures get rounded towards the project. The manager does not notice. Check the numbers before the meeting."
+    },
+    "love": {
+     "m": "At home the account gets worked out to suit the mood. The difference is visible. State the whole figure.",
+     "f": "At home the account gets worked out to suit the mood. The difference is visible. Write the account out in full."
+    },
+    "pressure": {
+     "m": "Pressure adds to the rounding. The numbers get seen. Go through one account today.",
+     "f": "Pressure adds to the rounding. The numbers get seen. Say the figure without rounding."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Rounding",
+      "f": "Rounding"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Numbers",
+      "f": "The Numbers"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You round the account your way, and the gap stays in your head.",
+    "f": "You round the account your way, and the gap stays in your head."
+   },
+   "step": {
+    "m": "Put the figure down exactly as it is today.",
+    "f": "Go through a whole month's account today."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "Losing Yourself in the Account",
+   "f": "The One Who Pays the Difference"
+  },
+  "bridge": {
+   "m": "The account sometimes gets rounded against you. More than your share gets carried and nothing is said. People get used to it. In your head this is what keeps the account straight.",
+   "f": "The account sometimes gets rounded against you. More than your share gets carried and nothing is said. People get used to it. In your head this is what keeps the account straight."
+  },
+  "detail": {
+   "image": {
+    "m": "A man paying more than his share and saying nothing.",
+    "f": "A woman carrying somebody else's work without a word."
+   },
+   "traits": [
+    {
+     "m": "Saying it out loud feels like making a scene.",
+     "f": "Saying it out loud feels like making a scene."
+    },
+    {
+     "m": "More than your share gets carried.",
+     "f": "More than your share gets carried."
+    },
+    {
+     "m": "A straight account means losing something.",
+     "f": "A straight account means losing something."
+    },
+    {
+     "m": "People get used to what you do.",
+     "f": "People get used to what you do."
+    },
+    {
+     "m": "This is what fairness means here.",
+     "f": "This is what fairness means here."
+    },
+    {
+     "m": "The upset comes later and stays quiet.",
+     "f": "The upset comes later and stays quiet."
+    },
+    {
+     "m": "What comes in is less than what goes out.",
+     "f": "What comes in is less than what goes out."
+    },
+    {
+     "m": "The split is not argued.",
+     "f": "The split is not argued."
+    },
+    {
+     "m": "Nobody knows you lost.",
+     "f": "Nobody knows you lost."
+    },
+    {
+     "m": "The account looks even and is not.",
+     "f": "The account looks even and is not."
+    },
+    {
+     "m": "The difference gets paid rather than raised.",
+     "f": "The difference gets paid rather than raised."
+    }
+   ],
+   "chals": [
+    {
+     "m": "More than your share will be paid for years.",
+     "f": "More than your share will be paid for years."
+    },
+    {
+     "m": "The upset will come and stay unsaid.",
+     "f": "The upset will come and stay unsaid."
+    },
+    {
+     "m": "Easy is what people will take you for.",
+     "f": "Easy is what people will take you for."
+    },
+    {
+     "m": "Losing every time will show eventually.",
+     "f": "Losing every time will show eventually."
+    },
+    {
+     "m": "People will turn out to be used to it.",
+     "f": "People will turn out to be used to it."
+    },
+    {
+     "m": "Saying no will have to happen once.",
+     "f": "Saying no will have to happen once."
+    },
+    {
+     "m": "The split will stay wrong while you stay quiet.",
+     "f": "The split will stay wrong while you stay quiet."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, name one thing that is not your share.",
+     "f": "Tomorrow, put one thing down that is not yours to carry."
+    },
+    {
+     "m": "Next month, ask for your share in one small thing.",
+     "f": "Next month, claim one small piece of what is yours."
+    },
+    {
+     "m": "By Monday, write down what you paid extra this month.",
+     "f": "By Monday, add up the extra you covered this month."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office hands you work that is not yours. The manager is pleased. Tell your manager that this is not your job.",
+     "f": "The office hands you work that is not yours. The manager is pleased. Note what you are doing extra."
+    },
+    "love": {
+     "m": "At home more than your share gets paid. It has become habit on the other side. Name the split as wrong.",
+     "f": "At home more than your share gets paid. It has become habit on the other side. Leave the split to them to make."
+    },
+    "pressure": {
+     "m": "Under pressure the extra gets paid. People see it. Ask for your share today.",
+     "f": "Under pressure the extra gets paid. People see it. Refuse one thing today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Your Share",
+      "f": "Your Share"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Split",
+      "f": "The Split"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The rounding goes against you and the difference goes unsaid.",
+    "f": "The rounding goes against you and the difference goes unsaid."
+   },
+   "step": {
+    "m": "Say no today to one thing that is not your share.",
+    "f": "Ask for your share in one small thing today."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "Giving Without Saying",
+   "f": "The Quiet Giver"
+  },
+  "bridge": {
+   "m": "A lot gets given and nobody knows. Money, time and service. The silence is kept. The account closes without anybody seeing it.",
+   "f": "A lot gets given and nobody knows. Money, time and service. The silence is kept. The account closes without anybody seeing it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man leaving money on a table and saying nothing.",
+    "f": "A woman paying somebody's bill in silence."
+   },
+   "traits": [
+    {
+     "m": "A kindness done is not left with a name on it.",
+     "f": "A kindness done is not left with a name on it."
+    },
+    {
+     "m": "Service needs no witnesses.",
+     "f": "Service needs no witnesses."
+    },
+    {
+     "m": "A bill gets paid and forgotten.",
+     "f": "A bill gets paid and forgotten."
+    },
+    {
+     "m": "Time given is not counted.",
+     "f": "Time given is not counted."
+    },
+    {
+     "m": "Whoever receives does not know how to answer.",
+     "f": "Whoever receives does not know how to answer."
+    },
+    {
+     "m": "Thanks is kept at a distance.",
+     "f": "Thanks is kept at a distance."
+    },
+    {
+     "m": "Money is a tool, not a subject.",
+     "f": "Money is a tool, not a subject."
+    },
+    {
+     "m": "Hard times get more, not less.",
+     "f": "Hard times get more, not less."
+    },
+    {
+     "m": "The one helped does not know it happened.",
+     "f": "The one helped does not know it happened."
+    },
+    {
+     "m": "Taking without knowing who paid is the better version.",
+     "f": "Taking without knowing who paid is the better version."
+    },
+    {
+     "m": "Covering for somebody is part of the giving.",
+     "f": "Covering for somebody is part of the giving."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A lot will be given and nobody will know.",
+     "f": "A lot will be given and nobody will know."
+    },
+    {
+     "m": "The giving will go unseen.",
+     "f": "The giving will go unseen."
+    },
+    {
+     "m": "Uncaring is how people will read you.",
+     "f": "Uncaring is how people will read you."
+    },
+    {
+     "m": "A bill will be paid and forgotten.",
+     "f": "A bill will be paid and forgotten."
+    },
+    {
+     "m": "Help will go unthanked.",
+     "f": "Help will go unthanked."
+    },
+    {
+     "m": "Covering for people will get tiring.",
+     "f": "Covering for people will get tiring."
+    },
+    {
+     "m": "Giving will happen in an hour when you need something yourself.",
+     "f": "Giving will happen in an hour when you need something yourself."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, help somebody without them knowing.",
+     "f": "Today, do one thing for somebody and leave it unnamed."
+    },
+    {
+     "m": "This week, ask what somebody needs and do it.",
+     "f": "This week, find out what one person needs and see it done."
+    },
+    {
+     "m": "By Tuesday, write down what you paid and tell nobody.",
+     "f": "By Tuesday, keep a note of what you covered and name nobody."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the extra gets done and nobody knows who did it. The team gains. Own up to one thing you did that was not asked for.",
+     "f": "At work the extra gets done and nobody knows who did it. The team gains. Ask somebody on the team what they need."
+    },
+    "love": {
+     "m": "At home things get paid and helped and not mentioned. This is how it goes now. Point out one thing you did.",
+     "f": "At home things get paid and helped and not mentioned. This is how it goes now. Ask whether they know one thing you did."
+    },
+    "pressure": {
+     "m": "The helping goes unseen when the pressure is on. People take. Take one service for yourself today.",
+     "f": "The helping goes unseen when the pressure is on. People take. Sit half an hour alone today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Giving",
+      "f": "Giving"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Cover",
+      "f": "Cover"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You give and do not say, and the account closes in silence.",
+    "f": "You give and do not say, and the account closes in silence."
+   },
+   "step": {
+    "m": "Help somebody today without them knowing.",
+    "f": "Pay one bill for somebody today and say nothing."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "Giving and Saying",
+   "f": "The One Who Mentions It"
+  },
+  "bridge": {
+   "m": "Giving gets done and then said. Not for show; the account needs saying. It lands badly with people. What was paid gets forgotten and the words stay.",
+   "f": "Giving gets done and then said. Not for show; the account needs saying. It lands badly with people. What was paid gets forgotten and the words stay."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table saying that he paid.",
+    "f": "A woman recalling in company that she helped somebody."
+   },
+   "traits": [
+    {
+     "m": "The telling matters as much as the giving.",
+     "f": "The telling matters as much as the giving."
+    },
+    {
+     "m": "The account needs to be spoken.",
+     "f": "The account needs to be spoken."
+    },
+    {
+     "m": "Talking about the giving settles you.",
+     "f": "Talking about the giving settles you."
+    },
+    {
+     "m": "What was done gets recalled in front of people.",
+     "f": "What was done gets recalled in front of people."
+    },
+    {
+     "m": "A reward is not asked for; recognition is.",
+     "f": "A reward is not asked for; recognition is."
+    },
+    {
+     "m": "The words are what upset people.",
+     "f": "The words are what upset people."
+    },
+    {
+     "m": "What was paid fades and the sentence stays.",
+     "f": "What was paid fades and the sentence stays."
+    },
+    {
+     "m": "A thank you makes the day.",
+     "f": "A thank you makes the day."
+    },
+    {
+     "m": "The giving is not private.",
+     "f": "The giving is not private."
+    },
+    {
+     "m": "Clarity about what was done is preferred.",
+     "f": "Clarity about what was done is preferred."
+    },
+    {
+     "m": "The account has to show.",
+     "f": "The account has to show."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will say what you gave and somebody will be hurt.",
+     "f": "You will say what you gave and somebody will be hurt."
+    },
+    {
+     "m": "It will end up as talk in the end.",
+     "f": "It will end up as talk in the end."
+    },
+    {
+     "m": "Showing off is what you will be called.",
+     "f": "Showing off is what you will be called."
+    },
+    {
+     "m": "Giving will go without recognition.",
+     "f": "Giving will go without recognition."
+    },
+    {
+     "m": "Somebody will tell you that you keep reminding them.",
+     "f": "Somebody will tell you that you keep reminding them."
+    },
+    {
+     "m": "The silence will come too late.",
+     "f": "The silence will come too late."
+    },
+    {
+     "m": "A friendship will be lost over a sentence.",
+     "f": "A friendship will be lost over a sentence."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, give something today and name it to nobody.",
+     "f": "Tomorrow, hand something over today with no mention of it."
+    },
+    {
+     "m": "Next month, ask yourself what the recognition is for.",
+     "f": "Next month, work out why the telling matters to you."
+    },
+    {
+     "m": "By Thursday, write down what you paid and tell nobody who.",
+     "f": "By Thursday, keep a private note of what you gave."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the work gets claimed out loud. The manager hears it. Let the work speak for you today.",
+     "f": "At the office the work gets claimed out loud. The manager hears it. Name one thing you did in the meeting."
+    },
+    "love": {
+     "m": "At home what was done gets recalled. Somebody is upset by it. Ask what they need instead of telling.",
+     "f": "At home what was done gets recalled. Somebody is upset by it. Drop the telling for once."
+    },
+    "pressure": {
+     "m": "Under pressure the talk about giving grows. Everybody noticed. Do one thing without a word today.",
+     "f": "Under pressure the talk about giving grows. Everybody noticed. Write one thing you did in private."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Recognition",
+      "f": "Recognition"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Words",
+      "f": "The Words"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The giving gets done and then said, and it turns into talk.",
+    "f": "The giving gets done and then said, and it turns into talk."
+   },
+   "step": {
+    "m": "Give something today and tell nobody.",
+    "f": "Do one thing today in private and leave it there."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "Lending to Those Who Will Not Pay",
+   "f": "The Open Purse"
+  },
+  "bridge": {
+   "m": "Money goes out to somebody who will not pay it back. It is not foolishness; there is another entry in the account. The money goes and the relationship stays. People wonder why it happens again.",
+   "f": "Money goes out to somebody who will not pay it back. It is not foolishness; there is another entry in the account. The money goes and the relationship stays. People wonder why it happens again."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing over money knowing it will not return.",
+    "f": "A woman opening her purse to somebody and knowing."
+   },
+   "traits": [
+    {
+     "m": "The loss is worked out before the money goes.",
+     "f": "The loss is worked out before the money goes."
+    },
+    {
+     "m": "Money is not the measure.",
+     "f": "Money is not the measure."
+    },
+    {
+     "m": "The relationship outranks the sum.",
+     "f": "The relationship outranks the sum."
+    },
+    {
+     "m": "The loss is counted in advance.",
+     "f": "The loss is counted in advance."
+    },
+    {
+     "m": "A second loan follows a first that never came back.",
+     "f": "A second loan follows a first that never came back."
+    },
+    {
+     "m": "There is an entry in the account that is not money.",
+     "f": "There is an entry in the account that is not money."
+    },
+    {
+     "m": "What went out is remembered and not asked for.",
+     "f": "What went out is remembered and not asked for."
+    },
+    {
+     "m": "This generosity surprises people.",
+     "f": "This generosity surprises people."
+    },
+    {
+     "m": "Somebody who lends without thinking is admired.",
+     "f": "Somebody who lends without thinking is admired."
+    },
+    {
+     "m": "The loss is not a disaster.",
+     "f": "The loss is not a disaster."
+    },
+    {
+     "m": "A second chance goes to whoever took.",
+     "f": "A second chance goes to whoever took."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Money will go out and never come back.",
+     "f": "Money will go out and never come back."
+    },
+    {
+     "m": "Losing while giving will get familiar.",
+     "f": "Losing while giving will get familiar."
+    },
+    {
+     "m": "Foolish is what people will call you.",
+     "f": "Foolish is what people will call you."
+    },
+    {
+     "m": "One loan too many will be regretted.",
+     "f": "One loan too many will be regretted."
+    },
+    {
+     "m": "The money will be needed and gone.",
+     "f": "The money will be needed and gone."
+    },
+    {
+     "m": "Saying no will be hard.",
+     "f": "Saying no will be hard."
+    },
+    {
+     "m": "The account will end up inside the relationship.",
+     "f": "The account will end up inside the relationship."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, lend a small sum and expect nothing.",
+     "f": "Today, hand over a small amount with no date on it."
+    },
+    {
+     "m": "This month, say no to one loan today.",
+     "f": "This month, turn down one request for money today."
+    },
+    {
+     "m": "By Saturday, write down what went out and will not return.",
+     "f": "By Saturday, list the money you have let go."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work time gets lent to people who will not give it back. The project moves. Set one limit on lending today.",
+     "f": "At work time gets lent to people who will not give it back. The project moves. Write down the hours you lent this month."
+    },
+    "love": {
+     "m": "At home money gets lent and not asked for. The pattern is old by now. Name the amount you lent.",
+     "f": "At home money gets lent and not asked for. The pattern is old by now. Ask whether they remember the loan."
+    },
+    "pressure": {
+     "m": "When the pressure is on the lending grows. Everybody asks. Say no once today.",
+     "f": "When the pressure is on the lending grows. Everybody asks. Fix a sum you will not lend."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Loan",
+      "f": "The Loan"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Debt",
+      "f": "The Debt"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You lend to somebody who will not pay, and the relationship carries the account.",
+    "f": "You lend to somebody who will not pay, and the relationship carries the account."
+   },
+   "step": {
+    "m": "Lend a small sum today and expect nothing.",
+    "f": "Refuse one loan today and hold it."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "Refusing the Loan",
+   "f": "The One Who Says No"
+  },
+  "bridge": {
+   "m": "Somebody asks for a loan and the money is there and does not go. Meanness is not the reason; the account has one. The refusal gets said calmly. People think you are stingy and you are seeing something else.",
+   "f": "Somebody asks for a loan and the money is there and does not go. Meanness is not the reason; the account has one. The refusal gets said calmly. People think you are stingy and you are seeing something else."
+  },
+  "detail": {
+   "image": {
+    "m": "A man saying no calmly while he could easily say yes.",
+    "f": "A woman turning a request down and giving the reason."
+   },
+   "traits": [
+    {
+     "m": "The reason stays in your head and out of the answer.",
+     "f": "The reason stays in your head and out of the answer."
+    },
+    {
+     "m": "Refusing is not meanness.",
+     "f": "Refusing is not meanness."
+    },
+    {
+     "m": "Who will pay and who will not is known to you.",
+     "f": "Who will pay and who will not is known to you."
+    },
+    {
+     "m": "A loan can spoil a friendship.",
+     "f": "A loan can spoil a friendship."
+    },
+    {
+     "m": "No gets said without hurting anybody.",
+     "f": "No gets said without hurting anybody."
+    },
+    {
+     "m": "The account carries an entry for the future.",
+     "f": "The account carries an entry for the future."
+    },
+    {
+     "m": "Losing the money is better than losing the person.",
+     "f": "Losing the money is better than losing the person."
+    },
+    {
+     "m": "The refusal gets understood later.",
+     "f": "The refusal gets understood later."
+    },
+    {
+     "m": "No gets said once.",
+     "f": "No gets said once."
+    },
+    {
+     "m": "The reason gets explained if somebody asks.",
+     "f": "The reason gets explained if somebody asks."
+    },
+    {
+     "m": "Not everybody gets the money.",
+     "f": "Not everybody gets the money."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A loan will be refused and somebody will be hurt.",
+     "f": "A loan will be refused and somebody will be hurt."
+    },
+    {
+     "m": "Stingy is what you will be called.",
+     "f": "Stingy is what you will be called."
+    },
+    {
+     "m": "A friendship will be lost over money.",
+     "f": "A friendship will be lost over money."
+    },
+    {
+     "m": "Standing alone in the refusal will be the feeling.",
+     "f": "Standing alone in the refusal will be the feeling."
+    },
+    {
+     "m": "A day will come when you need somebody and they remember the no.",
+     "f": "A day will come when you need somebody and they remember the no."
+    },
+    {
+     "m": "You will doubt yourself after refusing.",
+     "f": "You will doubt yourself after refusing."
+    },
+    {
+     "m": "Another no will have to be said.",
+     "f": "Another no will have to be said."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, say no to one request and give the reason.",
+     "f": "Today, turn one request down and explain it."
+    },
+    {
+     "m": "Next week, write down the requests you refused and why.",
+     "f": "Next week, list the asks you said no to this year."
+    },
+    {
+     "m": "By Wednesday, ask somebody who refused a loan before what it cost.",
+     "f": "By Wednesday, find out from one person what refusing cost them."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The office asks for time and the answer is no even though it could be yes. The colleague is upset. Give the reason once.",
+     "f": "The office asks for time and the answer is no even though it could be yes. The colleague is upset. Put the reason in a message."
+    },
+    "love": {
+     "m": "At home the requests repeat and the refusal hurts. The gap grows. Tell them the refusal is not about money.",
+     "f": "At home the requests repeat and the refusal hurts. The gap grows. Give the reason calmly."
+    },
+    "pressure": {
+     "m": "Pressure brings more requests. The refusal is visible. Refuse one request calmly.",
+     "f": "Pressure brings more requests. The refusal is visible. Write the reason down for yourself."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Refusal",
+      "f": "The Refusal"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Loan",
+      "f": "The Loan"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You refuse the loan while you could lend, and the reason stays unsaid.",
+    "f": "You refuse the loan while you could lend, and the reason stays unsaid."
+   },
+   "step": {
+    "m": "Refuse one request today and give the reason.",
+    "f": "Write down one request you refused and why."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "Owed Money Forgotten",
+   "f": "The Keeper of the Sum"
+  },
+  "bridge": {
+   "m": "Somebody owes you and has forgotten. The money will not be chased but the account is running. The sum comes back at odd moments. People say let it go and it does not go.",
+   "f": "Somebody owes you and has forgotten. The money will not be chased but the account is running. The sum comes back at odd moments. People say let it go and it does not go."
+  },
+  "detail": {
+   "image": {
+    "m": "A man seeing somebody in the street and remembering the sum.",
+    "f": "A woman recalling an amount in the middle of a conversation."
+   },
+   "traits": [
+    {
+     "m": "The forgetting matters more than the amount.",
+     "f": "The forgetting matters more than the amount."
+    },
+    {
+     "m": "Asking is not what happens.",
+     "f": "Asking is not what happens."
+    },
+    {
+     "m": "The sum stays in the account for years.",
+     "f": "The sum stays in the account for years."
+    },
+    {
+     "m": "The one who owes gets seen and nothing is said.",
+     "f": "The one who owes gets seen and nothing is said."
+    },
+    {
+     "m": "The forgetting hurts more than the money.",
+     "f": "The forgetting hurts more than the money."
+    },
+    {
+     "m": "An apology is waited for, not the cash.",
+     "f": "An apology is waited for, not the cash."
+    },
+    {
+     "m": "The account runs and nobody sees it.",
+     "f": "The account runs and nobody sees it."
+    },
+    {
+     "m": "The sum arrives in the head at odd hours.",
+     "f": "The sum arrives in the head at odd hours."
+    },
+    {
+     "m": "Money is not forgiven easily.",
+     "f": "Money is not forgiven easily."
+    },
+    {
+     "m": "Money is not the real problem.",
+     "f": "Money is not the real problem."
+    },
+    {
+     "m": "The details are kept.",
+     "f": "The details are kept."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody who owes you will be seen and nothing will be said.",
+     "f": "Somebody who owes you will be seen and nothing will be said."
+    },
+    {
+     "m": "The forgetting will hurt more than the sum.",
+     "f": "The forgetting will hurt more than the sum."
+    },
+    {
+     "m": "A sorry that never arrives will be waited for.",
+     "f": "A sorry that never arrives will be waited for."
+    },
+    {
+     "m": "Counting alone will be the feeling.",
+     "f": "Counting alone will be the feeling."
+    },
+    {
+     "m": "The sum will be forgiven and still remembered.",
+     "f": "The sum will be forgiven and still remembered."
+    },
+    {
+     "m": "The words will come out at the wrong moment.",
+     "f": "The words will come out at the wrong moment."
+    },
+    {
+     "m": "The account will end up steering you.",
+     "f": "The account will end up steering you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, forgive a small sum today and say so.",
+     "f": "Tomorrow, wipe one small amount off and tell them."
+    },
+    {
+     "m": "This month, ask somebody who owes you whether they remember.",
+     "f": "This month, put the question of an old loan to one person."
+    },
+    {
+     "m": "By Sunday, write down the sums people are holding.",
+     "f": "By Sunday, list every amount that is still out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody took the credit and forgot. The file stays in your head. Point out that the file is still with you.",
+     "f": "At work somebody took the credit and forgot. The file stays in your head. Note the file that is yours."
+    },
+    "love": {
+     "m": "At home an old debt sits with somebody. It is not mentioned. Open the subject once.",
+     "f": "At home an old debt sits with somebody. It is not mentioned. Wait for them to open it."
+    },
+    "pressure": {
+     "m": "Pressure brings the old sum back. The calm is what shows. Close the file today.",
+     "f": "Pressure brings the old sum back. The calm is what shows. Work out the sum and forgive it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Debt Owed",
+      "f": "The Debt Owed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Forgetting",
+      "f": "Forgetting"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Somebody owes you and has forgotten, and the account runs in your head.",
+    "f": "Somebody owes you and has forgotten, and the account runs in your head."
+   },
+   "step": {
+    "m": "Tell one person today that they owe you something.",
+    "f": "Forgive a small sum today and say it out loud."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "Owing Somebody Who Forgot",
+   "f": "The One Who Pays Back"
+  },
+  "bridge": {
+   "m": "Somebody helped you and does not remember. The amount and the thing are both kept. In your head the account has to close. People say there is nothing and you are not convinced.",
+   "f": "Somebody helped you and does not remember. The amount and the thing are both kept. In your head the account has to close. People say there is nothing and you are not convinced."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening his wallet to somebody who forgot he helped.",
+    "f": "A woman trying to return a favour to somebody who has moved on."
+   },
+   "traits": [
+    {
+     "m": "Paying back matters more than being thanked.",
+     "f": "Paying back matters more than being thanked."
+    },
+    {
+     "m": "The debt is kept in detail.",
+     "f": "The debt is kept in detail."
+    },
+    {
+     "m": "Being owed to somebody who forgot is the position.",
+     "f": "Being owed to somebody who forgot is the position."
+    },
+    {
+     "m": "The account has to close.",
+     "f": "The account has to close."
+    },
+    {
+     "m": "The paying back outranks the talking.",
+     "f": "The paying back outranks the talking."
+    },
+    {
+     "m": "More than is owed gets paid.",
+     "f": "More than is owed gets paid."
+    },
+    {
+     "m": "People say there is nothing and it does not settle it.",
+     "f": "People say there is nothing and it does not settle it."
+    },
+    {
+     "m": "A kindness turns into a debt.",
+     "f": "A kindness turns into a debt."
+    },
+    {
+     "m": "The account gets carried alone.",
+     "f": "The account gets carried alone."
+    },
+    {
+     "m": "The thing that was done is remembered.",
+     "f": "The thing that was done is remembered."
+    },
+    {
+     "m": "Asking yourself whether you paid comes back.",
+     "f": "Asking yourself whether you paid comes back."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A debt to somebody who forgot will stay.",
+     "f": "A debt to somebody who forgot will stay."
+    },
+    {
+     "m": "More than is owed will be paid.",
+     "f": "More than is owed will be paid."
+    },
+    {
+     "m": "It will not close.",
+     "f": "It will not close."
+    },
+    {
+     "m": "Being told there is nothing will be frightening.",
+     "f": "Being told there is nothing will be frightening."
+    },
+    {
+     "m": "The question of whether you paid will return.",
+     "f": "The question of whether you paid will return."
+    },
+    {
+     "m": "A debt nobody remembers will tire you.",
+     "f": "A debt nobody remembers will tire you."
+    },
+    {
+     "m": "Carrying something that is not yours will be the feeling.",
+     "f": "Carrying something that is not yours will be the feeling."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, pay back one kindness today even if it is forgotten.",
+     "f": "Tonight, return one old favour today and say nothing."
+    },
+    {
+     "m": "Next week, ask the person who helped what they need.",
+     "f": "Next week, find out what the one who helped you wants."
+    },
+    {
+     "m": "By Friday, write down what you owe and who helped.",
+     "f": "By Friday, put the debt and the name on one page."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "In the office somebody stood with you and forgot. The debt stays. Do something that helps them without being asked.",
+     "f": "In the office somebody stood with you and forgot. The debt stays. Write what they need and do it."
+    },
+    "love": {
+     "m": "In the house an old kindness is remembered by one person only. Thank them in detail.",
+     "f": "In the house an old kindness is remembered by one person only. Bring up the thing itself."
+    },
+    "pressure": {
+     "m": "Pressure makes the debt heavier. The busyness shows. Leave one file today.",
+     "f": "Pressure makes the debt heavier. The busyness shows. Note one thing and pay it back."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Favour Owed",
+      "f": "The Favour Owed"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Debt",
+      "f": "The Debt"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay in debt to somebody who forgot, and the account does not close.",
+    "f": "You stay in debt to somebody who forgot, and the account does not close."
+   },
+   "step": {
+    "m": "Pay back one kindness today that was forgotten.",
+    "f": "Do one thing today for somebody who helped you and forgot."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "Closing the Book on Somebody",
+   "f": "The Quiet Closing"
+  },
+  "bridge": {
+   "m": "A page gets closed on somebody at some point. Not a fight; a quiet close. The name stays in the book and stops counting. People notice later that the person is gone.",
+   "f": "A page gets closed on somebody at some point. Not a fight; a quiet close. The name stays in the book and stops counting. People notice later that the person is gone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing a notebook and putting it in a drawer.",
+    "f": "A woman crossing a name off a page without a word."
+   },
+   "traits": [
+    {
+     "m": "The decision gets made once and not revisited.",
+     "f": "The decision gets made once and not revisited."
+    },
+    {
+     "m": "The closing is quiet.",
+     "f": "The closing is quiet."
+    },
+    {
+     "m": "The name stays and stops counting.",
+     "f": "The name stays and stops counting."
+    },
+    {
+     "m": "One decision and no return.",
+     "f": "One decision and no return."
+    },
+    {
+     "m": "Nobody knows when the closing happened.",
+     "f": "Nobody knows when the closing happened."
+    },
+    {
+     "m": "Whoever is out gets no news.",
+     "f": "Whoever is out gets no news."
+    },
+    {
+     "m": "The closing is not revenge.",
+     "f": "The closing is not revenge."
+    },
+    {
+     "m": "Manners stay the same.",
+     "f": "Manners stay the same."
+    },
+    {
+     "m": "The borders are clear.",
+     "f": "The borders are clear."
+    },
+    {
+     "m": "Once out, always out.",
+     "f": "Once out, always out."
+    },
+    {
+     "m": "The decision gets no explanation.",
+     "f": "The decision gets no explanation."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A page will be closed and the room will be empty.",
+     "f": "A page will be closed and the room will be empty."
+    },
+    {
+     "m": "Cutting people off is what will be said of you.",
+     "f": "Cutting people off is what will be said of you."
+    },
+    {
+     "m": "Closing will become a habit.",
+     "f": "Closing will become a habit."
+    },
+    {
+     "m": "Somebody will come back asking why.",
+     "f": "Somebody will come back asking why."
+    },
+    {
+     "m": "Reopening the page will frighten you.",
+     "f": "Reopening the page will frighten you."
+    },
+    {
+     "m": "Needing somebody outside the closed page will happen.",
+     "f": "Needing somebody outside the closed page will happen."
+    },
+    {
+     "m": "The book will get heavy.",
+     "f": "The book will get heavy."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, open one page you closed today.",
+     "f": "Today, reopen one page you shut on somebody."
+    },
+    {
+     "m": "Next month, write the name you closed and the reason.",
+     "f": "Next month, list every name you closed on this year."
+    },
+    {
+     "m": "By Saturday, ask somebody outside the closed page what they think.",
+     "f": "By Saturday, get the view of one person who is outside it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the dealing with a colleague gets closed and nobody knows. The work carries on regardless. Open one page today.",
+     "f": "At the office the dealing with a colleague gets closed and nobody knows. The work carries on regardless. Note one name you closed on."
+    },
+    "love": {
+     "m": "At home a page was closed and never discussed. Nobody noticed. Tell them the page is closed.",
+     "f": "At home a page was closed and never discussed. Nobody noticed. Write to them that the page is shut."
+    },
+    "pressure": {
+     "m": "Pressure closes the door on somebody. The quiet is what people notice. Talk to somebody about one page only today.",
+     "f": "Pressure closes the door on somebody. The quiet is what people notice. Let one name go and forgive it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Closing",
+      "f": "The Closing"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Border",
+      "f": "The Border"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You close the book on somebody and the closing shows later.",
+    "f": "You close the book on somebody and the closing shows later."
+   },
+   "step": {
+    "m": "Open today one page you closed.",
+    "f": "Write down the name you closed on and why."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "Opening the Book Again",
+   "f": "The One Who Goes Back"
+  },
+  "bridge": {
+   "m": "After years a page on somebody gets opened again. Not a full reconciliation; the question comes back. The closed name returns to the account. People are surprised that it is still remembered.",
+   "f": "After years a page on somebody gets opened again. Not a full reconciliation; the question comes back. The closed name returns to the account. People are surprised that it is still remembered."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening an old drawer and taking out a notebook.",
+    "f": "A woman opening an old letter and reading it."
+   },
+   "traits": [
+    {
+     "m": "The question matters more than the making up.",
+     "f": "The question matters more than the making up."
+    },
+    {
+     "m": "The closed name comes back into the account.",
+     "f": "The closed name comes back into the account."
+    },
+    {
+     "m": "The question comes before any forgiveness.",
+     "f": "The question comes before any forgiveness."
+    },
+    {
+     "m": "The details are all still there.",
+     "f": "The details are all still there."
+    },
+    {
+     "m": "Reconciliation is not complete with you.",
+     "f": "Reconciliation is not complete with you."
+    },
+    {
+     "m": "People are surprised at the memory.",
+     "f": "People are surprised at the memory."
+    },
+    {
+     "m": "The old book is still in the house.",
+     "f": "The old book is still in the house."
+    },
+    {
+     "m": "The asking comes before the forgiving.",
+     "f": "The asking comes before the forgiving."
+    },
+    {
+     "m": "Opening it hurts sometimes.",
+     "f": "Opening it hurts sometimes."
+    },
+    {
+     "m": "The reason is what you want.",
+     "f": "The reason is what you want."
+    },
+    {
+     "m": "The account gets rearranged from the start.",
+     "f": "The account gets rearranged from the start."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An old page will be opened and an old hurt found.",
+     "f": "An old page will be opened and an old hurt found."
+    },
+    {
+     "m": "A question will be asked with no answer.",
+     "f": "A question will be asked with no answer."
+    },
+    {
+     "m": "Still remembering is what will be said.",
+     "f": "Still remembering is what will be said."
+    },
+    {
+     "m": "The opening will turn out not to help.",
+     "f": "The opening will turn out not to help."
+    },
+    {
+     "m": "The page will be closed again.",
+     "f": "The page will be closed again."
+    },
+    {
+     "m": "Somebody will be found to have changed completely.",
+     "f": "Somebody will be found to have changed completely."
+    },
+    {
+     "m": "The account will feel like it never closes.",
+     "f": "The account will feel like it never closes."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, open an old notebook and read it.",
+     "f": "Tomorrow, go through one old letter and read it to the end."
+    },
+    {
+     "m": "This month, ask somebody from the old days what happened.",
+     "f": "This month, put one old question to somebody who was there."
+    },
+    {
+     "m": "By Thursday, write what you understood after years.",
+     "f": "By Thursday, set down what you worked out after all this time."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work an old file comes back and gets opened from the start. Go through the file and write what you understood.",
+     "f": "At work an old file comes back and gets opened from the start. Talk to the person it belongs to about what happened."
+    },
+    "love": {
+     "m": "At home an old subject returns. The subject is far from them. Open the subject from the beginning.",
+     "f": "At home an old subject returns. The subject is far from them. Ask them what they understood."
+    },
+    "pressure": {
+     "m": "Pressure opens the list again. The weight shows. Close one page again.",
+     "f": "Pressure opens the list again. The weight shows. Write what you understood and forgive it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Opening",
+      "f": "The Opening"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Making Up",
+      "f": "Making Up"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You open the book after years, and the question comes before the making up.",
+    "f": "You open the book after years, and the question comes before the making up."
+   },
+   "step": {
+    "m": "Open an old notebook today and read it.",
+    "f": "Write down what you understood after years."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "Reviewing the Year",
+   "f": "The Year's Account"
+  },
+  "bridge": {
+   "m": "At the end of the year the counting gets done. What was paid and what was taken. The names that came in and the names that went out. The result shows on a page. Nobody knows the review is happening.",
+   "f": "At the end of the year the counting gets done. What was paid and what was taken. The names that came in and the names that went out. The result shows on a page. Nobody knows the review is happening."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table with paper and a pen at the end of the year.",
+    "f": "A woman counting names on a page at the end of the year."
+   },
+   "traits": [
+    {
+     "m": "A whole year gets done in one sitting.",
+     "f": "A whole year gets done in one sitting."
+    },
+    {
+     "m": "The names in and out are written down.",
+     "f": "The names in and out are written down."
+    },
+    {
+     "m": "The result shows on paper.",
+     "f": "The result shows on paper."
+    },
+    {
+     "m": "The review is not a complaint.",
+     "f": "The review is not a complaint."
+    },
+    {
+     "m": "Whether the year was won or lost is known.",
+     "f": "Whether the year was won or lost is known."
+    },
+    {
+     "m": "Each month's spending is remembered.",
+     "f": "Each month's spending is remembered."
+    },
+    {
+     "m": "The review happens quietly.",
+     "f": "The review happens quietly."
+    },
+    {
+     "m": "The review is done out of sight.",
+     "f": "The review is done out of sight."
+    },
+    {
+     "m": "The numbers tell the truth.",
+     "f": "The numbers tell the truth."
+    },
+    {
+     "m": "The review changes the next year.",
+     "f": "The review changes the next year."
+    },
+    {
+     "m": "Where you stand is known to you.",
+     "f": "Where you stand is known to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A losing year will show on the page.",
+     "f": "A losing year will show on the page."
+    },
+    {
+     "m": "The review will get heavy.",
+     "f": "The review will get heavy."
+    },
+    {
+     "m": "Counting everything is what will be said.",
+     "f": "Counting everything is what will be said."
+    },
+    {
+     "m": "Names that went out will be remembered.",
+     "f": "Names that went out will be remembered."
+    },
+    {
+     "m": "The months will have gone fast.",
+     "f": "The months will have gone fast."
+    },
+    {
+     "m": "An entry you do not understand will be found.",
+     "f": "An entry you do not understand will be found."
+    },
+    {
+     "m": "Changes will be planned and not made.",
+     "f": "Changes will be planned and not made."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, sit down and count the whole month.",
+     "f": "Tonight, go through one month and add it up."
+    },
+    {
+     "m": "Next week, write three things you gained this year.",
+     "f": "Next week, count three gains out loud from this year."
+    },
+    {
+     "m": "By Monday, ask somebody about their year and compare.",
+     "f": "By Monday, find out how one person's year went."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the work gets reviewed at the end of the month. The figures do not lie. Write the month's result.",
+     "f": "At the office the work gets reviewed at the end of the month. The figures do not lie. Put the result in front of your manager."
+    },
+    "love": {
+     "m": "At home the year gets reviewed with the person beside you. It is an account, not a complaint. Tell them the result.",
+     "f": "At home the year gets reviewed with the person beside you. It is an account, not a complaint. Write the result down and leave it where they will see it."
+    },
+    "pressure": {
+     "m": "Pressure makes the review grow. The hours are visible. Review one entry only.",
+     "f": "Pressure makes the review grow. The hours are visible. Pick one entry and leave it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Review",
+      "f": "The Review"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Year",
+      "f": "The Year"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You review the whole year on one page, and the result stays in a drawer.",
+    "f": "You review the whole year on one page, and the result stays in a drawer."
+   },
+   "step": {
+    "m": "Count the whole month today on paper.",
+    "f": "Write down three things this year gave you."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "The Same Item Every Day",
+   "f": "The Daily Reckoning"
+  },
+  "bridge": {
+   "m": "One entry gets returned to every day. The same account and the same figure. Not because it is needed but because it has not been put down. People see the quiet and do not know what it is.",
+   "f": "One entry gets returned to every day. The same account and the same figure. Not because it is needed but because it has not been put down. People see the quiet and do not know what it is."
+  },
+  "detail": {
+   "image": {
+    "m": "A man counting the same page every day.",
+    "f": "A woman opening the same message every day."
+   },
+   "traits": [
+    {
+     "m": "The figure gets read whether or not it changed.",
+     "f": "The figure gets read whether or not it changed."
+    },
+    {
+     "m": "The entry is not needed and is not dropped.",
+     "f": "The entry is not needed and is not dropped."
+    },
+    {
+     "m": "The reviewing gets done alone.",
+     "f": "The reviewing gets done alone."
+    },
+    {
+     "m": "The details come back every time.",
+     "f": "The details come back every time."
+    },
+    {
+     "m": "The entry is not known to anybody.",
+     "f": "The entry is not known to anybody."
+    },
+    {
+     "m": "The figure does not move.",
+     "f": "The figure does not move."
+    },
+    {
+     "m": "The page gets opened anyway.",
+     "f": "The page gets opened anyway."
+    },
+    {
+     "m": "The entry has become a habit.",
+     "f": "The entry has become a habit."
+    },
+    {
+     "m": "It is known that this helps nothing.",
+     "f": "It is known that this helps nothing."
+    },
+    {
+     "m": "It gets returned to all the same.",
+     "f": "It gets returned to all the same."
+    },
+    {
+     "m": "The repetition is not a decision.",
+     "f": "The repetition is not a decision."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The same entry will be counted for years.",
+     "f": "The same entry will be counted for years."
+    },
+    {
+     "m": "The figure will end up steering you.",
+     "f": "The figure will end up steering you."
+    },
+    {
+     "m": "Never letting go is what will be said.",
+     "f": "Never letting go is what will be said."
+    },
+    {
+     "m": "The page will wear out from opening.",
+     "f": "The page will wear out from opening."
+    },
+    {
+     "m": "The entry will arrive during a good day.",
+     "f": "The entry will arrive during a good day."
+    },
+    {
+     "m": "Everything will feel stuck.",
+     "f": "Everything will feel stuck."
+    },
+    {
+     "m": "The entry will have to be closed once.",
+     "f": "The entry will have to be closed once."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, close one entry today and leave it closed.",
+     "f": "Today, file one entry away where it stays."
+    },
+    {
+     "m": "This week, put the entry on paper and lock it in a drawer.",
+     "f": "This week, write the entry down and put it away."
+    },
+    {
+     "m": "By Friday, ask somebody what their own entry is.",
+     "f": "By Friday, find out which entry one person keeps returning to."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the same file gets opened every day. The file does not move. Leave the file today.",
+     "f": "At work the same file gets opened every day. The file does not move. Mark it closed in one word."
+    },
+    "love": {
+     "m": "At home one old entry gets opened every week. It has worn the other side out. Mark this as the last time for it.",
+     "f": "At home one old entry gets opened every week. It has worn the other side out. Put the entry on paper and show them."
+    },
+    "pressure": {
+     "m": "The entry gets louder under pressure. The page is seen. Close the entry even if it is temporary.",
+     "f": "The entry gets louder under pressure. The page is seen. Note the entry and give it a date."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Entry",
+      "f": "The Entry"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Repetition",
+      "f": "Repetition"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You return to the same entry every day, and the figure does not move.",
+    "f": "You return to the same entry every day, and the figure does not move."
+   },
+   "step": {
+    "m": "Close one entry today and do not open it.",
+    "f": "Write an old entry down and shut it in a drawer."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "Letting Somebody Else Count",
+   "f": "The One Who Hands It Over"
+  },
+  "bridge": {
+   "m": "Somebody else does the counting. The account gets handed over and left. The figure comes out without you. People think you do not care and you are not sure of the figure.",
+   "f": "Somebody else does the counting. The account gets handed over and left. The figure comes out without you. People think you do not care and you are not sure of the figure."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing a page to somebody and sitting down.",
+    "f": "A woman letting somebody else add it up while she drinks tea."
+   },
+   "traits": [
+    {
+     "m": "Trust in somebody else's counting is given easily.",
+     "f": "Trust in somebody else's counting is given easily."
+    },
+    {
+     "m": "The total arrives with somebody else's name on it.",
+     "f": "The total arrives with somebody else's name on it."
+    },
+    {
+     "m": "Somebody else's adding gets trusted.",
+     "f": "Somebody else's adding gets trusted."
+    },
+    {
+     "m": "Distance from the paper is preferred.",
+     "f": "Distance from the paper is preferred."
+    },
+    {
+     "m": "No check is made on the figure.",
+     "f": "No check is made on the figure."
+    },
+    {
+     "m": "People read it as not caring.",
+     "f": "People read it as not caring."
+    },
+    {
+     "m": "The decision gets left to the figure.",
+     "f": "The decision gets left to the figure."
+    },
+    {
+     "m": "The account is not yours alone.",
+     "f": "The account is not yours alone."
+    },
+    {
+     "m": "A tidy account makes the day.",
+     "f": "A tidy account makes the day."
+    },
+    {
+     "m": "Responsibility gets shared out.",
+     "f": "Responsibility gets shared out."
+    },
+    {
+     "m": "The result gets asked about later.",
+     "f": "The result gets asked about later."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A wrong figure will come out and go unnoticed.",
+     "f": "A wrong figure will come out and go unnoticed."
+    },
+    {
+     "m": "Somebody else's count will have to be carried.",
+     "f": "Somebody else's count will have to be carried."
+    },
+    {
+     "m": "Careless is what you will be taken for.",
+     "f": "Careless is what you will be taken for."
+    },
+    {
+     "m": "Being far from your own life will be the feeling.",
+     "f": "Being far from your own life will be the feeling."
+    },
+    {
+     "m": "The mistake will be found too late.",
+     "f": "The mistake will be found too late."
+    },
+    {
+     "m": "Counting it yourself will have to happen once.",
+     "f": "Counting it yourself will have to happen once."
+    },
+    {
+     "m": "The question of why it was handed over will come back.",
+     "f": "The question of why it was handed over will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, count one thing yourself today.",
+     "f": "Tomorrow, add up one thing on your own today."
+    },
+    {
+     "m": "This month, ask the person counting about the figure.",
+     "f": "This month, put one question to whoever did the counting."
+    },
+    {
+     "m": "By Sunday, write the figure you are sure of.",
+     "f": "By Sunday, set down the one number you trust."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody counts your output and you let them. The manager takes the figure. Check one figure yourself.",
+     "f": "At work somebody counts your output and you let them. The manager takes the figure. Ask about one number."
+    },
+    "love": {
+     "m": "At home somebody else adds up the money. The person there is comfortable. Ask for the figure at the end.",
+     "f": "At home somebody else adds up the money. The person there is comfortable. Say that the figure matters to you."
+    },
+    "pressure": {
+     "m": "Pressure hands the account to anybody. Everybody sees. Count one figure yourself.",
+     "f": "Pressure hands the account to anybody. Everybody sees. Write down one figure you are sure of."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Handing Over",
+      "f": "Handing Over"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Responsibility",
+      "f": "Responsibility"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You let somebody else count, and the figure comes out without you.",
+    "f": "You let somebody else count, and the figure comes out without you."
+   },
+   "step": {
+    "m": "Do one sum yourself today.",
+    "f": "Set down one number you are certain of."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "Walking on Somebody Else's Account",
+   "f": "The Borrowed Measure"
+  },
+  "bridge": {
+   "m": "Somebody else's account is what you walk on. Their measures have become yours. You weigh yourself against their paper. People compare you to them and you do not notice.",
+   "f": "Somebody else's account is what you walk on. Their measures have become yours. You weigh yourself against their paper. People compare you to them and you do not notice."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding somebody else's page and reading it as his own.",
+    "f": "A woman measuring herself against somebody in her head."
+   },
+   "traits": [
+    {
+     "m": "Their numbers are known better than your own.",
+     "f": "Their numbers are known better than your own."
+    },
+    {
+     "m": "Their measures have become the measure.",
+     "f": "Their measures have become the measure."
+    },
+    {
+     "m": "Their paper is what you weigh against.",
+     "f": "Their paper is what you weigh against."
+    },
+    {
+     "m": "People put you beside them.",
+     "f": "People put you beside them."
+    },
+    {
+     "m": "Their figures are remembered more clearly.",
+     "f": "Their figures are remembered more clearly."
+    },
+    {
+     "m": "Their success is the standard.",
+     "f": "Their success is the standard."
+    },
+    {
+     "m": "Reaching their figure is the glad day.",
+     "f": "Reaching their figure is the glad day."
+    },
+    {
+     "m": "Your own numbers are not known to you.",
+     "f": "Your own numbers are not known to you."
+    },
+    {
+     "m": "Their account sits in your head.",
+     "f": "Their account sits in your head."
+    },
+    {
+     "m": "The comparing happens without noticing.",
+     "f": "The comparing happens without noticing."
+    },
+    {
+     "m": "Their paper has become the map.",
+     "f": "Their paper has become the map."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Their figure will be reached and emptiness found.",
+     "f": "Their figure will be reached and emptiness found."
+    },
+    {
+     "m": "Copying is what people will say.",
+     "f": "Copying is what people will say."
+    },
+    {
+     "m": "Your life will be measured on their paper.",
+     "f": "Your life will be measured on their paper."
+    },
+    {
+     "m": "Your own numbers will be lost.",
+     "f": "Your own numbers will be lost."
+    },
+    {
+     "m": "Doing something outside their paper will frighten you.",
+     "f": "Doing something outside their paper will frighten you."
+    },
+    {
+     "m": "Living a life that is not yours will be the feeling.",
+     "f": "Living a life that is not yours will be the feeling."
+    },
+    {
+     "m": "Your own figure will turn out different.",
+     "f": "Your own figure will turn out different."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, write three figures that are yours.",
+     "f": "Tonight, put three of your own numbers on paper."
+    },
+    {
+     "m": "Next week, ask yourself who set the measure.",
+     "f": "Next week, work out where the measure came from."
+    },
+    {
+     "m": "By Wednesday, measure one thing by your own standard.",
+     "f": "By Wednesday, use a rule of your own on one decision today."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you measure yourself against a successful colleague. Their numbers live in your head. Put one figure that is yours on paper.",
+     "f": "At work you measure yourself against a successful colleague. Their numbers live in your head. Tell your manager about one number of your own."
+    },
+    "love": {
+     "m": "At home the relationship gets measured against another one. The person beside you is far from it. Name the measure that is in your head.",
+     "f": "At home the relationship gets measured against another one. The person beside you is far from it. Admit that you measure by somebody else."
+    },
+    "pressure": {
+     "m": "Pressure raises the measuring. The tiredness shows. Put their paper down.",
+     "f": "Pressure raises the measuring. The tiredness shows. Note one figure that is yours."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Measure",
+      "f": "The Measure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Comparison",
+      "f": "The Comparison"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You walk on somebody else's account, and your own numbers are not known.",
+    "f": "You walk on somebody else's account, and your own numbers are not known."
+   },
+   "step": {
+    "m": "Write one figure today that is yours.",
+    "f": "Measure one thing today by your own standard."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "Returning to the Old Entries",
+   "f": "The Old Ledger"
+  },
+  "bridge": {
+   "m": "At a certain hour the book gets opened from the start. Old entries come back with their figures. Not to count again but to understand. Nobody knows the review is still going.",
+   "f": "At a certain hour the book gets opened from the start. Old entries come back with their figures. Not to count again but to understand. Nobody knows the review is still going."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening an old book on a table.",
+    "f": "A woman reading old paper in the middle of the night."
+   },
+   "traits": [
+    {
+     "m": "The reason is what is being looked for, not the sum.",
+     "f": "The reason is what is being looked for, not the sum."
+    },
+    {
+     "m": "The figures from those years still line up.",
+     "f": "The figures from those years still line up."
+    },
+    {
+     "m": "The reading is for understanding, not for counting.",
+     "f": "The reading is for understanding, not for counting."
+    },
+    {
+     "m": "The old names are still on the paper.",
+     "f": "The old names are still on the paper."
+    },
+    {
+     "m": "The going back explains a lot.",
+     "f": "The going back explains a lot."
+    },
+    {
+     "m": "The book gets opened in the quiet.",
+     "f": "The book gets opened in the quiet."
+    },
+    {
+     "m": "Not every entry has an answer.",
+     "f": "Not every entry has an answer."
+    },
+    {
+     "m": "What happened gets counted again.",
+     "f": "What happened gets counted again."
+    },
+    {
+     "m": "Decisions shift after the going back.",
+     "f": "Decisions shift after the going back."
+    },
+    {
+     "m": "The old book does not settle.",
+     "f": "The old book does not settle."
+    },
+    {
+     "m": "The cause is what you want.",
+     "f": "The cause is what you want."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An old entry will be returned to and it will tire you.",
+     "f": "An old entry will be returned to and it will tire you."
+    },
+    {
+     "m": "An explanation that does not comfort will be found.",
+     "f": "An explanation that does not comfort will be found."
+    },
+    {
+     "m": "Hours will go into old paper.",
+     "f": "Hours will go into old paper."
+    },
+    {
+     "m": "The past will end up steering you.",
+     "f": "The past will end up steering you."
+    },
+    {
+     "m": "An entry everybody forgot will be opened.",
+     "f": "An entry everybody forgot will be opened."
+    },
+    {
+     "m": "An old explanation will hurt.",
+     "f": "An old explanation will hurt."
+    },
+    {
+     "m": "The paper will have to be left alone once.",
+     "f": "The paper will have to be left alone once."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, open an old book and read one entry.",
+     "f": "Today, go through one old page and read a single entry."
+    },
+    {
+     "m": "This month, write one new explanation.",
+     "f": "This month, put one fresh reading of an old thing on paper."
+    },
+    {
+     "m": "By Saturday, ask somebody from back then about an entry you do not follow.",
+     "f": "By Saturday, put an old question to somebody who was there."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work an old file gets opened from the start. The figures come back. Note one explanation for what happened.",
+     "f": "At work an old file gets opened from the start. The figures come back. Ask the person it belongs to for one explanation."
+    },
+    "love": {
+     "m": "At home old paper gets opened. Nobody beside you follows it. Explain one reading you have of it.",
+     "f": "At home old paper gets opened. Nobody beside you follows it. Hear their reading without answering."
+    },
+    "pressure": {
+     "m": "Pressure returns to the old entries. The paper is seen. Open one entry only.",
+     "f": "Pressure returns to the old entries. The paper is seen. Close the paper after an hour."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Old Entries",
+      "f": "The Old Entries"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Going Back",
+      "f": "Going Back"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You go back to the old entries to understand, and the figures come with them.",
+    "f": "You go back to the old entries to understand, and the figures come with them."
+   },
+   "step": {
+    "m": "Open an old entry today and write one explanation.",
+    "f": "Read one old page today and write what you understood."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "Closing the Year with a Figure",
+   "f": "The Late Figure"
+  },
+  "bridge": {
+   "m": "At the end of the year one figure comes out. The figure is not the one that should have been. The right number gets said after the hour has passed. People hear it and can do nothing.",
+   "f": "At the end of the year one figure comes out. The figure is not the one that should have been. The right number gets said after the hour has passed. People hear it and can do nothing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man saying a figure at the end of the year while people sit silent.",
+    "f": "A woman writing the right number on a page, too late."
+   },
+   "traits": [
+    {
+     "m": "The gap is what gets understood, not the number.",
+     "f": "The gap is what gets understood, not the number."
+    },
+    {
+     "m": "The right figure shows up late.",
+     "f": "The right figure shows up late."
+    },
+    {
+     "m": "What should have happened gets said.",
+     "f": "What should have happened gets said."
+    },
+    {
+     "m": "People listen and act on nothing.",
+     "f": "People listen and act on nothing."
+    },
+    {
+     "m": "The figure is not a scolding.",
+     "f": "The figure is not a scolding."
+    },
+    {
+     "m": "The difference is what you want to know.",
+     "f": "The difference is what you want to know."
+    },
+    {
+     "m": "The close happens without ceremony.",
+     "f": "The close happens without ceremony."
+    },
+    {
+     "m": "The figure gets said once.",
+     "f": "The figure gets said once."
+    },
+    {
+     "m": "Whoever comes next takes the paper.",
+     "f": "Whoever comes next takes the paper."
+    },
+    {
+     "m": "The new year starts from this figure.",
+     "f": "The new year starts from this figure."
+    },
+    {
+     "m": "Not every gap gets mended.",
+     "f": "Not every gap gets mended."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The figure will be said late and nothing will be done.",
+     "f": "The figure will be said late and nothing will be done."
+    },
+    {
+     "m": "The year will feel wasted.",
+     "f": "The year will feel wasted."
+    },
+    {
+     "m": "Judging after the battle is what will be said.",
+     "f": "Judging after the battle is what will be said."
+    },
+    {
+     "m": "The gap will turn out large.",
+     "f": "The gap will turn out large."
+    },
+    {
+     "m": "One figure will hurt.",
+     "f": "One figure will hurt."
+    },
+    {
+     "m": "The page will have to be closed and the work continued.",
+     "f": "The page will have to be closed and the work continued."
+    },
+    {
+     "m": "The figure will stay for the whole new year.",
+     "f": "The figure will stay for the whole new year."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, write last year's figure today.",
+     "f": "Tomorrow, put last year's total on paper today."
+    },
+    {
+     "m": "Next month, say the right figure to one person.",
+     "f": "Next month, give one person the number they should have had."
+    },
+    {
+     "m": "By Thursday, ask somebody about their own figure.",
+     "f": "By Thursday, find out what one person's year came to."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the year gets closed with a figure. Something is missing from it. Write the right figure in one report.",
+     "f": "At the office the year gets closed with a figure. Something is missing from it. Put the figure in front of your manager."
+    },
+    "love": {
+     "m": "At home the year gets closed with an account. It is heard and nothing more. Name what was missing.",
+     "f": "At home the year gets closed with an account. It is heard and nothing more. Hold back what was missing this time."
+    },
+    "pressure": {
+     "m": "Pressure closes the figures fast. The number is seen. Name the right figure once.",
+     "f": "Pressure closes the figures fast. The number is seen. Note the figure and leave it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Figure",
+      "f": "The Figure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Closing",
+      "f": "The Closing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You close the year with a figure, and the right one arrives late.",
+    "f": "You close the year with a figure, and the right one arrives late."
+   },
+   "step": {
+    "m": "Write last year's total down today.",
+    "f": "Give one person the right number today."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "Staying on the Book",
+   "f": "The Last One Counting"
+  },
+  "bridge": {
+   "m": "People left the account and went. The counting carries on. The figures sit alone on the page. Nobody asks about this account. It gets closed every month all the same.",
+   "f": "People left the account and went. The counting carries on. The figures sit alone on the page. Nobody asks about this account. It gets closed every month all the same."
+  },
+  "detail": {
+   "image": {
+    "m": "A man counting in an empty office.",
+    "f": "A woman opening a book in a place where nobody is."
+   },
+   "traits": [
+    {
+     "m": "The loyalty goes to the paper, not the people.",
+     "f": "The loyalty goes to the paper, not the people."
+    },
+    {
+     "m": "The page holds figures with nobody beside them.",
+     "f": "The page holds figures with nobody beside them."
+    },
+    {
+     "m": "The account gets closed every month.",
+     "f": "The account gets closed every month."
+    },
+    {
+     "m": "Nobody asks about these numbers.",
+     "f": "Nobody asks about these numbers."
+    },
+    {
+     "m": "Being alone is not a problem here.",
+     "f": "Being alone is not a problem here."
+    },
+    {
+     "m": "The ones who left are remembered by name.",
+     "f": "The ones who left are remembered by name."
+    },
+    {
+     "m": "The counting goes on unobserved.",
+     "f": "The counting goes on unobserved."
+    },
+    {
+     "m": "This account will not close itself.",
+     "f": "This account will not close itself."
+    },
+    {
+     "m": "Somebody else's work gets finished.",
+     "f": "Somebody else's work gets finished."
+    },
+    {
+     "m": "The book has become yours.",
+     "f": "The book has become yours."
+    },
+    {
+     "m": "The work outlasts the people.",
+     "f": "The work outlasts the people."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Years will be counted with nobody there.",
+     "f": "Years will be counted with nobody there."
+    },
+    {
+     "m": "The paper will go damp and nobody will ask.",
+     "f": "The paper will go damp and nobody will ask."
+    },
+    {
+     "m": "The tiredness will go unseen.",
+     "f": "The tiredness will go unseen."
+    },
+    {
+     "m": "The ones who left will come back to mind on a good day.",
+     "f": "The ones who left will come back to mind on a good day."
+    },
+    {
+     "m": "The account will feel heavy alone.",
+     "f": "The account will feel heavy alone."
+    },
+    {
+     "m": "Somebody will be said to be coming.",
+     "f": "Somebody will be said to be coming."
+    },
+    {
+     "m": "The book will have to be handed to somebody.",
+     "f": "The book will have to be handed to somebody."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, finish one entry everybody left today.",
+     "f": "Tonight, complete one entry the others abandoned."
+    },
+    {
+     "m": "Next week, call one of the people who left.",
+     "f": "Next week, ring somebody who walked away."
+    },
+    {
+     "m": "By Monday, write the name of one person who left and keep it.",
+     "f": "By Monday, put one departed name on paper."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the team left the file and the counting continues. The manager does not ask. Tell your manager the file is still running.",
+     "f": "At work the team left the file and the counting continues. The manager does not ask. Ask your manager whether to finish it or close it."
+    },
+    "love": {
+     "m": "At home people left and the paper is still there. The room feels empty. Talk about one of the people who left.",
+     "f": "At home people left and the paper is still there. The room feels empty. Ask them who they remember."
+    },
+    "pressure": {
+     "m": "Pressure leaves you counting alone. The paper is seen in your hand. Ask somebody to count with you.",
+     "f": "Pressure leaves you counting alone. The paper is seen in your hand. Check the page before you start counting."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Staying",
+      "f": "Staying"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Being Alone",
+      "f": "Being Alone"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You stay on the book after everybody left, and the page is yours.",
+    "f": "You stay on the book after everybody left, and the page is yours."
+   },
+   "step": {
+    "m": "Finish one entry today that everybody left.",
+    "f": "Write down the name of one person who left."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "Teaching the Account",
+   "f": "The One Who Shows How"
+  },
+  "bridge": {
+   "m": "Somebody asks how the counting is done and the explanation begins. The book gets opened in front of a new person. The figures get walked through one by one. The account has moved into other hands.",
+   "f": "Somebody asks how the counting is done and the explanation begins. The book gets opened in front of a new person. The figures get walked through one by one. The account has moved into other hands."
+  },
+  "detail": {
+   "image": {
+    "m": "A man drawing a table of figures for somebody younger.",
+    "f": "A woman explaining a page of numbers to somebody in front of her."
+   },
+   "traits": [
+    {
+     "m": "Patience shows in the explaining.",
+     "f": "Patience shows in the explaining."
+    },
+    {
+     "m": "The book gets opened in front of a stranger.",
+     "f": "The book gets opened in front of a stranger."
+    },
+    {
+     "m": "The figures get walked through in order.",
+     "f": "The figures get walked through in order."
+    },
+    {
+     "m": "Gladness comes when somebody picks up a page.",
+     "f": "Gladness comes when somebody picks up a page."
+    },
+    {
+     "m": "More detail gets given than was asked for.",
+     "f": "More detail gets given than was asked for."
+    },
+    {
+     "m": "A changed method is upsetting.",
+     "f": "A changed method is upsetting."
+    },
+    {
+     "m": "The account has become a lesson, not a secret.",
+     "f": "The account has become a lesson, not a secret."
+    },
+    {
+     "m": "The explaining goes on until it lands.",
+     "f": "The explaining goes on until it lands."
+    },
+    {
+     "m": "Somebody asks how it started.",
+     "f": "Somebody asks how it started."
+    },
+    {
+     "m": "Teaching completes the account again.",
+     "f": "Teaching completes the account again."
+    },
+    {
+     "m": "The way of counting gets handed on.",
+     "f": "The way of counting gets handed on."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The explanation will be given and nobody will follow it.",
+     "f": "The explanation will be given and nobody will follow it."
+    },
+    {
+     "m": "More time will go out than was given.",
+     "f": "More time will go out than was given."
+    },
+    {
+     "m": "The figures will get changed and it will hurt.",
+     "f": "The figures will get changed and it will hurt."
+    },
+    {
+     "m": "Somebody will take your place.",
+     "f": "Somebody will take your place."
+    },
+    {
+     "m": "The explaining will go on until somebody is bored.",
+     "f": "The explaining will go on until somebody is bored."
+    },
+    {
+     "m": "The questions will tire you.",
+     "f": "The questions will tire you."
+    },
+    {
+     "m": "It will be forgotten that nobody has to count like you.",
+     "f": "It will be forgotten that nobody has to count like you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, explain your account to one person.",
+     "f": "Today, walk one person through your way of counting."
+    },
+    {
+     "m": "Next month, ask the person you taught what they did with it.",
+     "f": "Next month, find out what the one you taught has done since."
+    },
+    {
+     "m": "By Tuesday, let somebody count their own way.",
+     "f": "By Tuesday, leave one person to their own method."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work a new colleague asks how the counting is done. The sitting takes an hour. Explain the mistake you made first.",
+     "f": "At work a new colleague asks how the counting is done. The sitting takes an hour. Put your steps on paper for them."
+    },
+    "love": {
+     "m": "At home your life gets explained in figures. It is heard. Ask whether they follow.",
+     "f": "At home your life gets explained in figures. It is heard. Leave them to add it up once."
+    },
+    "pressure": {
+     "m": "Pressure brings explaining instead of counting. The questions grow. Close the explaining and start counting.",
+     "f": "Pressure brings explaining instead of counting. The questions grow. Put the explanation on paper and leave it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Teaching",
+      "f": "Teaching"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Explaining",
+      "f": "The Explaining"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You teach the account to anybody who asks, and the book moves to other hands.",
+    "f": "You teach the account to anybody who asks, and the book moves to other hands."
+   },
+   "step": {
+    "m": "Show one person how the count is done.",
+    "f": "Write your way of counting on paper and give it to somebody."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "Counting With Whoever Comes Next",
+   "f": "The Two Hands"
+  },
+  "bridge": {
+   "m": "Somebody younger counts beside you. Half the page gets handed over. A month gets counted together. Now two people have their hands on it. People see one figure.",
+   "f": "Somebody younger counts beside you. Half the page gets handed over. A month gets counted together. Now two people have their hands on it. People see one figure."
+  },
+  "detail": {
+   "image": {
+    "m": "A man counting with somebody younger on the same page.",
+    "f": "A woman leaving a page for somebody behind her."
+   },
+   "traits": [
+    {
+     "m": "The page is shared before it is finished.",
+     "f": "The page is shared before it is finished."
+    },
+    {
+     "m": "Half the page goes to somebody else.",
+     "f": "Half the page goes to somebody else."
+    },
+    {
+     "m": "Watching them count alone will hurt.",
+     "f": "Watching them count alone will hurt."
+    },
+    {
+     "m": "Teaching and learning go both ways.",
+     "f": "Teaching and learning go both ways."
+    },
+    {
+     "m": "Pleasure comes from the second hand on the page.",
+     "f": "Pleasure comes from the second hand on the page."
+    },
+    {
+     "m": "Your own work gets forgotten while counting with them.",
+     "f": "Your own work gets forgotten while counting with them."
+    },
+    {
+     "m": "Numbers they need get given.",
+     "f": "Numbers they need get given."
+    },
+    {
+     "m": "Somebody asks who they are.",
+     "f": "Somebody asks who they are."
+    },
+    {
+     "m": "Another way of counting gets corrected by you.",
+     "f": "Another way of counting gets corrected by you."
+    },
+    {
+     "m": "The company outranks the accuracy.",
+     "f": "The company outranks the accuracy."
+    },
+    {
+     "m": "The page has become two people's.",
+     "f": "The page has become two people's."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The counting will be slower and the finish later.",
+     "f": "The counting will be slower and the finish later."
+    },
+    {
+     "m": "Time will go to somebody else.",
+     "f": "Time will go to somebody else."
+    },
+    {
+     "m": "Them counting alone will hurt.",
+     "f": "Them counting alone will hurt."
+    },
+    {
+     "m": "It will feel as though your place has been taken.",
+     "f": "It will feel as though your place has been taken."
+    },
+    {
+     "m": "Responsibility will get tiring.",
+     "f": "Responsibility will get tiring."
+    },
+    {
+     "m": "Yourself will get forgotten while counting with them.",
+     "f": "Yourself will get forgotten while counting with them."
+    },
+    {
+     "m": "Them being faster will frighten you.",
+     "f": "Them being faster will frighten you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tomorrow, take somebody younger into the counting.",
+     "f": "Tomorrow, sit somebody younger beside you at the page."
+    },
+    {
+     "m": "This month, ask them what they want to learn.",
+     "f": "This month, find out what they need to be shown."
+    },
+    {
+     "m": "By Wednesday, leave one entry for them to do alone.",
+     "f": "By Wednesday, let them close one entry without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the one who comes next is new. The teaching makes you late. Teach them to count alone tomorrow.",
+     "f": "At work the one who comes next is new. The teaching makes you late. Lay the whole page in front of them."
+    },
+    "love": {
+     "m": "At home somebody in the family counts with you. More time goes to them. Talk to them about what they need.",
+     "f": "At home somebody in the family counts with you. More time goes to them. Tell the person beside you that you need time."
+    },
+    "pressure": {
+     "m": "Pressure hands the page to whoever comes next. People know. Finish the entry you stopped at.",
+     "f": "Pressure hands the page to whoever comes next. People know. Do one entry together with them."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Company",
+      "f": "Company"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Responsibility",
+      "f": "Responsibility"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You count with whoever comes next, and the page belongs to two.",
+    "f": "You count with whoever comes next, and the page belongs to two."
+   },
+   "step": {
+    "m": "Let somebody younger close one entry today.",
+    "f": "Do one entry today with somebody younger."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "Handing Over the Book",
+   "f": "The Last Page"
+  },
+  "bridge": {
+   "m": "The last page has been reached and the hour for handing over is here. Somebody is standing and waiting. The explaining happens before the leaving. The book is in their hands and you are standing. It is theirs now, and that was the point.",
+   "f": "The last page has been reached and the hour for handing over is here. Somebody is standing and waiting. The explaining happens before the leaving. The book is in their hands and you are standing. It is theirs now, and that was the point."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing a book to somebody younger at the last page.",
+    "f": "A woman closing a drawer and leaving the key for whoever comes."
+   },
+   "traits": [
+    {
+     "m": "The book matters more than holding it.",
+     "f": "The book matters more than holding it."
+    },
+    {
+     "m": "The last instruction gets given standing up.",
+     "f": "The last instruction gets given standing up."
+    },
+    {
+     "m": "Standing still is done so somebody else can count.",
+     "f": "Standing still is done so somebody else can count."
+    },
+    {
+     "m": "Gladness comes when somebody arrives behind you.",
+     "f": "Gladness comes when somebody arrives behind you."
+    },
+    {
+     "m": "Somebody asks about something else entirely.",
+     "f": "Somebody asks about something else entirely."
+    },
+    {
+     "m": "What is held gets given without an account.",
+     "f": "What is held gets given without an account."
+    },
+    {
+     "m": "Handing over costs a little.",
+     "f": "Handing over costs a little."
+    },
+    {
+     "m": "A mark gets left before leaving.",
+     "f": "A mark gets left before leaving."
+    },
+    {
+     "m": "The book gets handed on, not stored.",
+     "f": "The book gets handed on, not stored."
+    },
+    {
+     "m": "Whoever comes next is believed to do better.",
+     "f": "Whoever comes next is believed to do better."
+    },
+    {
+     "m": "The end of the page is not the end of the work.",
+     "f": "The end of the page is not the end of the work."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something worked on for years will be handed over.",
+     "f": "Something worked on for years will be handed over."
+    },
+    {
+     "m": "The feeling after finishing will be not knowing what to do next.",
+     "f": "The feeling after finishing will be not knowing what to do next."
+    },
+    {
+     "m": "The figures will be changed and it will hurt.",
+     "f": "The figures will be changed and it will hurt."
+    },
+    {
+     "m": "The last page will be stood on alone.",
+     "f": "The last page will be stood on alone."
+    },
+    {
+     "m": "Nobody continuing will be the fear.",
+     "f": "Nobody continuing will be the fear."
+    },
+    {
+     "m": "The work will stop being yours.",
+     "f": "The work will stop being yours."
+    },
+    {
+     "m": "The thought of having stayed will come back.",
+     "f": "The thought of having stayed will come back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Tonight, hand one thing over today.",
+     "f": "Tonight, pass one thing on to somebody today."
+    },
+    {
+     "m": "Next week, write down what you understood.",
+     "f": "Next week, put what you know on one page."
+    },
+    {
+     "m": "By Friday, tell somebody you trust they will finish it.",
+     "f": "By Friday, say to one person that you believe they will carry it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work gets handed over this week and the explaining takes time. Pick one thing they must know before you go.",
+     "f": "The work gets handed over this week and the explaining takes time. Ask the one coming in what they need first."
+    },
+    "love": {
+     "m": "At home the household account gets handed to somebody else. They ask where you are going. Explain what you are handing over and why.",
+     "f": "At home the household account gets handed to somebody else. They ask where you are going. Ask them what they intend to take on."
+    },
+    "pressure": {
+     "m": "Pressure stops you at the last entry and the handover does not happen. People wait. Hand the entry over today.",
+     "f": "Pressure stops you at the last entry and the handover does not happen. People wait. Write what is missing and leave it to whoever finishes."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Handing Over",
+      "f": "Handing Over"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The End",
+      "f": "The End"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hand the book over at its end, and it carries on without you.",
+    "f": "You hand the book over at its end, and it carries on without you."
+   },
+   "step": {
+    "m": "Hand one thing you have held alone to somebody else.",
+    "f": "Write down what is missing and leave it to whoever finishes."
+   }
+  }
+ }
+}
