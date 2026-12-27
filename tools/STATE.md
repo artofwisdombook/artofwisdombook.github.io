@@ -1202,3 +1202,24 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   (windowIndex/windowDays/dayOffset/decanIndex), then the served m06 fetched per language.
   1990-03-15 -> decan 8, 1990-08-02 -> decan 21: 36 decans, 11 traits, 7 chals, 3 boosts,
   life work/love/pressure, essence and step present in all three languages.
+
+## REPO INCIDENT 2026-12-27 13:41-13:46 - corrupt object, recovered by re-clone
+- A loose object (.git/objects/6d/90647d0...) went corrupt mid-run; it was HEAD's tree, so
+  `git add`/`commit` failed with "bad tree object HEAD" and status silently showed nothing.
+- Recovery: cloned the remote fresh (https, depth 1, clean fsck), committed the pending
+  sw.js bump there (ffb221d) and pushed, then restored /workspace/aow from that clone and
+  set core.fileMode=false (copied files had come across with exec bits).
+- The corrupt repo is parked at /tmp/aow_corrupt_old. Nothing was lost: every commit had
+  been pushed, and the only uncommitted change (sw.js v465) is now ffb221d.
+- Lesson: push to the URL leaves refs/remotes/origin/main stale, so "ahead by N" is not
+  evidence. Use `git ls-remote <ssh url> refs/heads/main` to see the real remote.
+
+## v465 - speak row always rebuilt from the current language (2026-12-27 13:43)
+- index.html 2dc4585: renderPending() and applyLang() both call paintSlot().
+- sw.js ffb221d: const V v464 -> v465 (the cache name; activate deletes non-V caches).
+- History: paintSlot came with the speak row (b0c19b3, 23 Dec); applyLang did not re-render
+  the reading until 75b4eed "app v314" (24 Dec). Before v314 a language switch left the
+  whole reading and the row in the old language: released range v18-v313, live 23-24 Dec.
+- sw.js is served with cache-control max-age=600, so an installed app can take up to ten
+  minutes to see a new SW; index.html is fetched network-first, so the fix itself lands on
+  the next page load regardless.
