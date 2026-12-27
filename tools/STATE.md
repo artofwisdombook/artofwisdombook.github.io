@@ -1263,3 +1263,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Repo is now full history (788 commits), .git/shallow gone, fsck clean apart from dangling
   objects, and main...origin/main tracks correctly. No force push, nothing rewritten.
 - So the pull-before-push step was silently unavailable from 13:46 to 14:21. It works now.
+
+## CORRECTION 2026-12-27 14:37 - the index silently skipped sw.js and common.py
+- df89d28 (the v467 content commit) contained only the four content files. `git add app/sw.js
+  tools/common.py` had reported nothing to add and `git status` showed clean, while the
+  worktree really held const V v467 and CYCLES range(4,28) - HEAD still had v466 and range(5,28).
+  Both files kept the same byte length across the edit, and the stat cache matched, so git
+  skipped the content comparison. `git update-index --really-refresh` did NOT fix it.
+- Fix that works: `git rm --cached <files> && git add <files>`, then confirm with
+  `git diff --cached --stat` before committing. 78db57f carries both; sw.js now serves v467.
+- RULE, from two failures in one afternoon (corrupt object 13:41, lying index 14:37): after any
+  commit, read `git show --stat --oneline HEAD` and check the file list is what you meant to
+  commit. Do not trust `git status` alone, and never trust "nothing to commit" for a file you
+  just edited. Same-size edits are the dangerous ones.
