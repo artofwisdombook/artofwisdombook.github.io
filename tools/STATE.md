@@ -1295,3 +1295,22 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   1987-03-08 -> decan 7 'The Walk to the Edge' / 'الذي يكلم من لا يكلمه أحد' /
   'اللي بيكلم اللي محدش بيكلمه'; 1987-07-15 -> decan 20 'The Night That Costs';
   1987-10-20 -> decan 29 'The First Thing You Set Down'; 1987-01-05 -> decan 1 'The Face Builder'.
+
+## v469 BLOCKED - 1986 (cycle 2) refused by the gate (2026-12-27 15:03)
+- All three shas matched Main (arz_m02 c8669c6b, ar_m02 f383a115, en_m02 5233a246). Files copied,
+  complete.json took cycle 2, CYCLES range(2,28), const V v469 - then build.py stopped:
+  GATE: FAIL - 8 problem(s); nothing may ship from this tree.
+- All eight in en_m02, rule "sentence starts lower-case", all in detail/boosts/[2] of decans 6
+  and 21, both columns. Each is two lower-case fragments run together, where every other boost
+  in the file is one "Today, ..." / "This week, ..." sentence. d21.f repeats the same clause
+  inside the one string ("sleep without an alarm. sleep without an alarm."), which a line-level
+  repeat check cannot see.
+- arz_m02 and ar_m02 have no such slot. Shipped en_m03 and en_m04: 0 lower-case starts and
+  0 internal repeats across 72 slots each.
+- Tree restored to live state (v468, CYCLES 3-28, complete 3-27, m02 files removed) and build.py
+  is back to GATE pass on 75 files. Nothing about 1986 is in the repo. Waiting on a corrected
+  en_m02 from Main.
+- `git checkout -- <file>` ALSO silently no-ops here: it left v469 and range(2,28) in place while
+  reporting success. Only `git cat-file blob HEAD:<path> > <path>` restored the files. Third
+  appearance of the same stat-cache lie today (13:41 corrupt object, 14:37 skipped add, 15:03
+  skipped checkout). When a restore or stage "does nothing", write the blob out by hand.
