@@ -1026,3 +1026,10 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Gate: one style run rose, en_m08 life.work.f 6 -> 7 ('and the work'), one decan more
   than the v420 baseline. Shipped with the reason in the commit; it is inside the frame
   counts Main verified (top three 8, 8, 7).
+
+## v422 - 2009 her English rewritten on his line (2026-12-27 05:12)
+- en_m25 cbf796dd (7e499a6f): 231 f-side fields. no-address 38.5% -> 29.2% (his 28.9%),
+  passive 16.7% -> 4.7%. Seven challenge lines re-angled off his sentence.
+- Gate: one new single-line run, en_m25 chals.f 4 -> 5 ('came out of'). Shipped with the
+  reason recorded. The en_m08 life.work.f flag from v421 still shows because the baseline
+  predates it - a --save-base run would clear both, awaiting Main's word.
