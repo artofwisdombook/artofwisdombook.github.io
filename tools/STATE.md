@@ -1223,3 +1223,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - sw.js is served with cache-control max-age=600, so an installed app can take up to ten
   minutes to see a new SW; index.html is fetched network-first, so the fix itself lands on
   the next page load regardless.
+
+## v466 - 1989 (cycle 5) live (2026-12-27 13:55)
+- arz_m05 344b2eea, ar_m05 b8c2c663, en_m05 8edf2044 - the exact bytes Main verified.
+- complete.json lists cycle 5 under en/ar/arz (5-27, 23 cycles); CYCLES range(5,28).
+- const V v465 -> v466. Gate pass on 69 content files. m05 frames within target
+  (worst 9x 'At home the' en life.love.m, 6x 'لا أحد يعلم' ar traits).
+- Reachability from the app's own mapping: 1989-04-10 -> decan 11 'The Keeper of Secrets' /
+  'اللي بيحفظ السر' / 'الذي يحفظ السر'; 1989-09-25 -> decan 27; 1989-12-31 -> decan 0.
+  Full slot set in all three languages, read from the served files.
+- New-year checklist that worked twice now (1990, 1989): shas vs attachments, complete.json,
+  CYCLES, copy, build, const V bump, commit, pull --rebase, push by SSH URL, wait ~95s,
+  verify served shas, then compute a birth date's decan from index.html's mapping and read
+  the served decan.
