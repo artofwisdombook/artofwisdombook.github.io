@@ -31,7 +31,7 @@
      "f": "You send offered help back with a nearly done."
     },
     {
-     "m": "You would rather owe nobody than be owed.",
+     "m": "Being owed is the position you avoid, and owing is the other one.",
      "f": "Owing nobody matters more to you than being owed."
     },
     {
@@ -419,7 +419,7 @@
      "f": "You do what you said you would and you quietly downgrade the ones who do not."
     },
     {
-     "m": "You would rather be correct than liked.",
+     "m": "Correct is what you aim at; liked is what happens or does not.",
      "f": "Being correct matters to you more than being liked."
     },
     {
@@ -481,8 +481,8 @@
      "f": "You downgraded somebody quietly over a thing they never knew about."
     },
     {
-     "m": "You found out the record had made you the one keeping score.",
-     "f": "The record had made you the one keeping score and you found out."
+     "m": "The record had made you the one keeping score and you learned it late.",
+     "f": "The record had made you the one keeping score and you saw it late."
     }
    ],
    "boosts": [
@@ -505,8 +505,8 @@
      "f": "On the job you keep the record as a weapon. Draw it once and put it back."
     },
     "love": {
-     "m": "At the table, the ledger is open at dinner. Close it once.",
-     "f": "At the table, you keep the ledger open at dinner. Shut it once."
+     "m": "Over dinner, the ledger is open at dinner. Close it once.",
+     "f": "Over dinner, you keep the ledger open at dinner. Shut it once."
     },
     "pressure": {
      "m": "With the pressure on, you produce the dates. Give one date back.",
@@ -1495,8 +1495,8 @@
      "f": "On the job nobody pays for the open door."
     },
     "love": {
-     "m": "At the table, the spare room is always made and nobody asks who it is for.",
-     "f": "At the table, the spare room stays made and nobody asks who it is for."
+     "m": "Over dinner, the spare room is always made and nobody asks who it is for.",
+     "f": "Over dinner, the spare room stays made and nobody asks who it is for."
     },
     "pressure": {
      "m": "Squeezed, you take in one more thing and go quiet.",
@@ -2065,8 +2065,8 @@
      "f": "You won and made sure a share went round."
     },
     {
-     "m": "You found out you had been running against somebody who was not racing.",
-     "f": "You found out the person you were racing was not in it."
+     "m": "Nobody was racing you and it took you a while to see it.",
+     "f": "The person you were racing was never in it and it came to you later."
     }
    ],
    "boosts": [
@@ -2485,8 +2485,8 @@
      "f": "On the job the compounding stays invisible and the year end does not."
     },
     "love": {
-     "m": "At the table, the routine is the affection and nobody says so.",
-     "f": "At the table, the routine is the affection and nobody says it."
+     "m": "Over dinner, the routine is the affection and nobody says so.",
+     "f": "Over dinner, the routine is the affection and nobody says it."
     },
     "pressure": {
      "m": "Under pressure you go back to the week and do it again.",
@@ -2659,7 +2659,7 @@
      "f": "You called a remake a small change straight to somebody's face."
     },
     {
-     "m": "You found out the flaw you kept fixing was the point for them.",
+     "m": "The flaw you kept fixing turned out to be the point for them.",
      "f": "The flaw you kept fixing turned out to be the point for them."
     }
    ],
@@ -3254,7 +3254,7 @@
     },
     {
      "m": "It turned out somebody had compared notes about you.",
-     "f": "Somebody compared notes about you and you found out."
+     "f": "Somebody had been comparing notes about you and it reached you."
     }
    ],
    "boosts": [
@@ -3475,8 +3475,8 @@
      "f": "On the job the version gets paid for and the original does not."
     },
     "love": {
-     "m": "At the table, somebody wants the untranslated you and gets the one who fits.",
-     "f": "At the table, the untranslated you is wanted and the one who fits turns up."
+     "m": "Over dinner, somebody wants the untranslated you and gets the one who fits.",
+     "f": "Over dinner, the untranslated you is wanted and the one who fits turns up."
     },
     "pressure": {
      "m": "Pressed, you translate faster and lose your own sentence.",
@@ -3642,7 +3642,7 @@
     },
     {
      "m": "Later you found out nobody had known there was a threat.",
-     "f": "Nobody had known there was a threat and you found out."
+     "f": "Nobody had known there was a threat and that reached you too."
     },
     {
      "m": "You were the only one who noticed and you said nothing.",
@@ -4038,7 +4038,7 @@
     },
     {
      "m": "You learned later you had been the harbor for a year.",
-     "f": "A year of being the harbor went by and you found out."
+     "f": "A year of being the harbor went by before anybody said so."
     },
     {
      "m": "You were the last to notice you had done it again.",
@@ -4243,7 +4243,7 @@
      "f": "You were told the need was too much and you believed that too."
     },
     {
-     "m": "Later you found out the room version was the one people wanted.",
+     "m": "The room version turned out to be the one people wanted.",
      "f": "The room version turned out to be the one people wanted."
     }
    ],
@@ -4465,8 +4465,8 @@
      "f": "On the job backing is the work and credit is the receipt."
     },
     "love": {
-     "m": "At the table, the table is always bigger than the people at it.",
-     "f": "At the table, the table is bigger than the people around it."
+     "m": "Over dinner, the table is always bigger than the people at it.",
+     "f": "Over dinner, the table is bigger than the people around it."
     },
     "pressure": {
      "m": "With the pressure on, you promise the room something.",
@@ -5455,8 +5455,8 @@
      "f": "On the job the job nobody asked for comes to you and the good one goes."
     },
     "love": {
-     "m": "At the table, you are the one adjusting and the adjustment is invisible.",
-     "f": "At the table, the adjusting is yours and it stays invisible."
+     "m": "Over dinner, you are the one adjusting and the adjustment is invisible.",
+     "f": "Over dinner, the adjusting is yours and it stays invisible."
     },
     "pressure": {
      "m": "Squeezed, you make yourself the flexible one.",
@@ -6445,8 +6445,8 @@
      "f": "On the job who is in the room is your call and nobody asks why."
     },
     "love": {
-     "m": "At the table, the line is still up and somebody is standing on the wrong side of it.",
-     "f": "At the table, the line is still up and somebody stands on the wrong side."
+     "m": "Over dinner, the line is still up and somebody is standing on the wrong side of it.",
+     "f": "Over dinner, the line is still up and somebody stands on the wrong side."
     },
     "pressure": {
      "m": "Under pressure you close the door and answer for it later.",
