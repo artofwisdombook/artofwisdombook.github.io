@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "same-day-people",
-  "version": "1.1-english-pass2-inprogress",
+  "version": "1.2-english-pass2",
   "generated": "2026-12-26",
   "purpose": "People born on the same month and day as the reader, shown at the end of a reading.",
   "rule": "At display time pick entries whose birth_year differs from the reader's birth year by a multiple of 60 (the fusion repeats every 60 years, so 120 or 180 years apart also match); otherwise show the nearest birth year on the same date.",
@@ -19,12 +19,12 @@
   "sample_dates": 39,
   "sample_entries": 74,
   "dates_done": 366,
-  "entries": 674,
+  "entries": 676,
   "match_note": "Every entry matches at least one reader year in 1961-2026, because the window is wider than 60 years; the fallback case is a reader whose year is not that entry's residue.",
   "display_rule": "Headline says born on the same day. Mention the same combination only when the birth years differ by a multiple of 60; never promise the fusion otherwise.",
   "selection_rule": "When a date has more candidates than slots, prefer birth years in different residues mod 60, so three names cover up to six reader years instead of two.",
   "living_flag": "living: true = alive in December 2026, false = dead, null = not established. Determined from Wikidata date-of-death; anyone born before 1880 is set false.",
-  "living_count": 99,
+  "living_count": 90,
   "empty_dates": [],
   "removed": [
    {
@@ -36,6 +36,76 @@
     "date": "11-13",
     "name": "Whoopi Goldberg",
     "reason": "living public profile is political commentary / active public fight (main ruling 27 Dec)"
+   },
+   {
+    "date": "02-09",
+    "name": "Carole King",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "05-02",
+    "name": "Dwayne Johnson",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "07-13",
+    "name": "Wole Soyinka",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "08-02",
+    "name": "Isabel Allende",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "08-17",
+    "name": "Robert De Niro",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "08-31",
+    "name": "Van Morrison",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "09-04",
+    "name": "Beyonce",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "09-21",
+    "name": "Stephen King",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "09-23",
+    "name": "Bruce Springsteen",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "10-09",
+    "name": "Jackson Browne",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "11-12",
+    "name": "Neil Young",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "11-18",
+    "name": "Margaret Atwood",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "11-30",
+    "name": "David Mamet",
+    "reason": "living public profile political (main ruling 27 Dec)"
+   },
+   {
+    "date": "12-01",
+    "name": "Bette Midler",
+    "reason": "living public profile political (main ruling 27 Dec)"
    }
   ]
  },
@@ -647,6 +717,25 @@
    }
   ],
   "01-16": [
+   {
+    "name": "Anthony Hecht",
+    "birth_date": "1923-01-16",
+    "birth_year": 1923,
+    "category": "poet",
+    "line": {
+     "en": "Poet; won the 1968 Pulitzer Prize for The Hard Hours.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Anthony_Hecht",
+     "https://www.britannica.com/biography/Anthony-Hecht"
+    ],
+    "matched_reader_years": [
+     1983
+    ],
+    "living": false
+   },
    {
     "name": "Susan Sontag",
     "birth_date": "1933-01-16",
@@ -1555,25 +1644,6 @@
     ],
     "matched_reader_years": [
      1983
-    ]
-   },
-   {
-    "name": "Carole King",
-    "birth_date": "1942-02-09",
-    "birth_year": 1942,
-    "category": "musician",
-    "living": true,
-    "line": {
-     "en": "Singer-songwriter; wrote You've Got a Friend and recorded Tapestry.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Carole_King",
-     "https://www.britannica.com/biography/carole-king"
-    ],
-    "matched_reader_years": [
-     2002
     ]
    }
   ],
@@ -3673,6 +3743,25 @@
      1980
     ],
     "living": false
+   },
+   {
+    "name": "Donald Barthelme",
+    "birth_date": "1931-04-07",
+    "birth_year": 1931,
+    "category": "short-story writer",
+    "line": {
+     "en": "Short-story writer; wrote Sixty Stories and Snow White.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Donald_Barthelme",
+     "https://www.britannica.com/biography/Donald-Barthelme"
+    ],
+    "matched_reader_years": [
+     1991
+    ],
+    "living": false
    }
   ],
   "04-08": [
@@ -4604,25 +4693,6 @@
    }
   ],
   "05-02": [
-   {
-    "name": "Dwayne Johnson",
-    "birth_date": "1972-05-02",
-    "birth_year": 1972,
-    "category": "actor",
-    "living": true,
-    "line": {
-     "en": "Actor and former professional wrestler; starred in the Fast and Furious films.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Dwayne_Johnson",
-     "https://www.britannica.com/biography/dwayne-johnson"
-    ],
-    "matched_reader_years": [
-     1972
-    ]
-   },
    {
     "name": "David Beckham",
     "birth_date": "1975-05-02",
@@ -6396,6 +6466,25 @@
      2010
     ],
     "living": false
+   },
+   {
+    "name": "Tom Harrell",
+    "birth_date": "1946-06-16",
+    "birth_year": 1946,
+    "category": "trumpeter",
+    "line": {
+     "en": "Trumpeter and composer; recorded Passages.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tom_Harrell",
+     "https://www.britannica.com/biography/Tom-Harrell"
+    ],
+    "matched_reader_years": [
+     2006
+    ],
+    "living": true
    }
   ],
   "06-17": [
@@ -6618,6 +6707,25 @@
     "matched_reader_years": [
      1966,
      2026
+    ],
+    "living": false
+   },
+   {
+    "name": "Ada Yonath",
+    "birth_date": "1939-06-22",
+    "birth_year": 1939,
+    "category": "crystallographer",
+    "line": {
+     "en": "Crystallographer; shared the 2009 Nobel Prize in Chemistry for work on the ribosome.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ada_Yonath",
+     "https://www.britannica.com/biography/Ada-Yonath"
+    ],
+    "matched_reader_years": [
+     1999
     ],
     "living": false
    }
@@ -6984,6 +7092,25 @@
      1997
     ],
     "living": false
+   },
+   {
+    "name": "Richard Axel",
+    "birth_date": "1946-07-02",
+    "birth_year": 1946,
+    "category": "neuroscientist",
+    "line": {
+     "en": "Neuroscientist; shared the 2004 Nobel Prize in Medicine for work on odorant receptors.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Richard_Axel",
+     "https://www.britannica.com/biography/Richard-Axel"
+    ],
+    "matched_reader_years": [
+     2006
+    ],
+    "living": true
    }
   ],
   "07-03": [
@@ -7003,6 +7130,26 @@
     ],
     "matched_reader_years": [
      2003
+    ],
+    "living": false
+   },
+   {
+    "name": "Ruth Crawford Seeger",
+    "birth_date": "1901-07-03",
+    "birth_year": 1901,
+    "category": "composer",
+    "line": {
+     "en": "Composer; wrote the String Quartet 1931.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ruth_Crawford_Seeger",
+     "https://www.britannica.com/biography/Ruth-Crawford-Seeger"
+    ],
+    "matched_reader_years": [
+     1961,
+     2021
     ],
     "living": false
    }
@@ -7351,25 +7498,6 @@
    }
   ],
   "07-13": [
-   {
-    "name": "Wole Soyinka",
-    "birth_date": "1934-07-13",
-    "birth_year": 1934,
-    "category": "playwright",
-    "line": {
-     "en": "Playwright and novelist; won the 1986 Nobel Prize in Literature.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Wole_Soyinka",
-     "https://www.britannica.com/biography/Wole-Soyinka"
-    ],
-    "matched_reader_years": [
-     1994
-    ],
-    "living": true
-   },
    {
     "name": "Harrison Ford",
     "birth_date": "1942-07-13",
@@ -8092,6 +8220,25 @@
     "matched_reader_years": [
      1972
     ]
+   },
+   {
+    "name": "Stephanie Kwolek",
+    "birth_date": "1923-07-31",
+    "birth_year": 1923,
+    "category": "chemist",
+    "line": {
+     "en": "Chemist; invented the fibre Kevlar.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+     "https://www.britannica.com/biography/Stephanie-Kwolek"
+    ],
+    "matched_reader_years": [
+     1983
+    ],
+    "living": false
    }
   ],
   "08-01": [
@@ -8153,25 +8300,6 @@
      1984
     ],
     "living": false
-   },
-   {
-    "name": "Isabel Allende",
-    "birth_date": "1942-08-02",
-    "birth_year": 1942,
-    "category": "writer",
-    "line": {
-     "en": "Novelist; wrote The House of the Spirits.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Isabel_Allende",
-     "https://www.britannica.com/biography/isabel-allende"
-    ],
-    "matched_reader_years": [
-     2002
-    ],
-    "living": true
    }
   ],
   "08-03": [
@@ -8458,6 +8586,25 @@
      2017
     ],
     "living": false
+   },
+   {
+    "name": "Aaron Klug",
+    "birth_date": "1926-08-11",
+    "birth_year": 1926,
+    "category": "chemist",
+    "line": {
+     "en": "Chemist and biophysicist; won the 1982 Nobel Prize in Chemistry for work on crystallographic electron microscopy.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aaron_Klug",
+     "https://www.britannica.com/biography/Aaron-Klug"
+    ],
+    "matched_reader_years": [
+     1986
+    ],
+    "living": false
    }
   ],
   "08-12": [
@@ -8679,25 +8826,6 @@
      2013
     ],
     "living": false
-   },
-   {
-    "name": "Robert De Niro",
-    "birth_date": "1943-08-17",
-    "birth_year": 1943,
-    "category": "actor",
-    "line": {
-     "en": "Actor; won Academy Awards for The Godfather Part II and Raging Bull.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Robert_De_Niro",
-     "https://www.britannica.com/biography/robert-de-niro"
-    ],
-    "matched_reader_years": [
-     2003
-    ],
-    "living": true
    }
   ],
   "08-18": [
@@ -8840,6 +8968,25 @@
      1992
     ],
     "living": false
+   },
+   {
+    "name": "Endre Szemerédi",
+    "birth_date": "1940-08-21",
+    "birth_year": 1940,
+    "category": "mathematician",
+    "line": {
+     "en": "Mathematician; won the 2012 Abel Prize.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Endre_Szemerédi",
+     "https://www.britannica.com/biography/Endre-Szemeredi"
+    ],
+    "matched_reader_years": [
+     2000
+    ],
+    "living": true
    }
   ],
   "08-22": [
@@ -9183,25 +9330,6 @@
      1990
     ],
     "living": false
-   },
-   {
-    "name": "Van Morrison",
-    "birth_date": "1945-08-31",
-    "birth_year": 1945,
-    "category": "musician",
-    "line": {
-     "en": "Singer-songwriter; recorded Brown Eyed Girl and Astral Weeks.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Van_Morrison",
-     "https://www.britannica.com/biography/van-morrison"
-    ],
-    "matched_reader_years": [
-     2005
-    ],
-    "living": true
    }
   ],
   "09-01": [
@@ -9327,23 +9455,23 @@
   ],
   "09-04": [
    {
-    "name": "Beyonce",
-    "birth_date": "1981-09-04",
-    "birth_year": 1981,
-    "category": "musician",
-    "living": true,
+    "name": "Kenzō Tange",
+    "birth_date": "1913-09-04",
+    "birth_year": 1913,
+    "category": "architect",
     "line": {
-     "en": "Singer; recorded Lemonade and Renaissance, and co-founded Destiny's Child.",
+     "en": "Architect; designed the Yoyogi National Gymnasium for the 1964 Tokyo Olympics.",
      "ar": null,
      "arz": null
     },
     "sources": [
-     "https://en.wikipedia.org/wiki/Beyonce",
-     "https://www.britannica.com/biography/beyonce"
+     "https://en.wikipedia.org/wiki/Kenz%C5%8D_Tange",
+     "https://www.britannica.com/biography/Tange-Kenzo"
     ],
     "matched_reader_years": [
-     1981
-    ]
+     1973
+    ],
+    "living": false
    }
   ],
   "09-05": [
@@ -9970,28 +10098,28 @@
     "matched_reader_years": [
      1986
     ]
-   },
+   }
+  ],
+  "09-22": [
    {
-    "name": "Stephen King",
-    "birth_date": "1947-09-21",
-    "birth_year": 1947,
-    "category": "writer",
-    "living": true,
+    "name": "Dannie Abse",
+    "birth_date": "1923-09-22",
+    "birth_year": 1923,
+    "category": "poet",
     "line": {
-     "en": "Writer; wrote Carrie and The Shining.",
+     "en": "Poet and physician; wrote White Coat, Purple Coat.",
      "ar": null,
      "arz": null
     },
     "sources": [
-     "https://en.wikipedia.org/wiki/Stephen_King",
-     "https://www.britannica.com/biography/stephen-king"
+     "https://en.wikipedia.org/wiki/Dannie_Abse",
+     "https://www.britannica.com/biography/Dannie-Abse"
     ],
     "matched_reader_years": [
-     2007
-    ]
-   }
-  ],
-  "09-22": [
+     1983
+    ],
+    "living": false
+   },
    {
     "name": "Andrea Bocelli",
     "birth_date": "1958-09-22",
@@ -10030,25 +10158,6 @@
     ],
     "matched_reader_years": [
      1990
-    ]
-   },
-   {
-    "name": "Bruce Springsteen",
-    "birth_date": "1949-09-23",
-    "birth_year": 1949,
-    "category": "musician",
-    "living": true,
-    "line": {
-     "en": "Singer-songwriter; recorded Born to Run and Born in the U.S.A.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Bruce_Springsteen",
-     "https://www.britannica.com/biography/bruce-springsteen"
-    ],
-    "matched_reader_years": [
-     2009
     ]
    }
   ],
@@ -10315,6 +10424,25 @@
     "matched_reader_years": [
      1995
     ]
+   },
+   {
+    "name": "Aaron Ciechanover",
+    "birth_date": "1947-10-01",
+    "birth_year": 1947,
+    "category": "biologist",
+    "line": {
+     "en": "Biologist; shared the 2004 Nobel Prize in Chemistry for work on protein degradation.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aaron_Ciechanover",
+     "https://www.britannica.com/biography/Aaron-Ciechanover"
+    ],
+    "matched_reader_years": [
+     2007
+    ],
+    "living": true
    }
   ],
   "10-02": [
@@ -10456,6 +10584,25 @@
     "matched_reader_years": [
      2013
     ]
+   },
+   {
+    "name": "Reinhard Selten",
+    "birth_date": "1930-10-05",
+    "birth_year": 1930,
+    "category": "economist",
+    "line": {
+     "en": "Economist; shared the 1994 Nobel Prize in Economics for work on game theory.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Reinhard_Selten",
+     "https://www.britannica.com/biography/Reinhard-Selten"
+    ],
+    "matched_reader_years": [
+     1990
+    ],
+    "living": false
    }
   ],
   "10-06": [
@@ -10597,25 +10744,6 @@
     "matched_reader_years": [
      2000
     ]
-   },
-   {
-    "name": "Jackson Browne",
-    "birth_date": "1948-10-09",
-    "birth_year": 1948,
-    "category": "singer-songwriter",
-    "line": {
-     "en": "Singer-songwriter; wrote These Days and Running on Empty.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Jackson_Browne",
-     "https://www.britannica.com/biography/Jackson-Browne"
-    ],
-    "matched_reader_years": [
-     2008
-    ],
-    "living": true
    }
   ],
   "10-10": [
@@ -11847,25 +11975,6 @@
      1989
     ],
     "living": false
-   },
-   {
-    "name": "Neil Young",
-    "birth_date": "1945-11-12",
-    "birth_year": 1945,
-    "category": "musician",
-    "line": {
-     "en": "Singer-songwriter; recorded Harvest and After the Gold Rush.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Neil_Young",
-     "https://www.britannica.com/biography/neil-young"
-    ],
-    "matched_reader_years": [
-     2005
-    ],
-    "living": true
    }
   ],
   "11-13": [
@@ -12051,25 +12160,6 @@
    }
   ],
   "11-18": [
-   {
-    "name": "Margaret Atwood",
-    "birth_date": "1939-11-18",
-    "birth_year": 1939,
-    "category": "writer",
-    "living": true,
-    "line": {
-     "en": "Novelist; wrote The Handmaid's Tale and Alias Grace.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Margaret_Atwood",
-     "https://www.britannica.com/biography/margaret-atwood"
-    ],
-    "matched_reader_years": [
-     1999
-    ]
-   },
    {
     "name": "Ana Mendieta",
     "birth_date": "1948-11-18",
@@ -12532,25 +12622,6 @@
     "matched_reader_years": [
      2015
     ]
-   },
-   {
-    "name": "David Mamet",
-    "birth_date": "1947-11-30",
-    "birth_year": 1947,
-    "category": "writer",
-    "living": true,
-    "line": {
-     "en": "Playwright; wrote Glengarry Glen Ross and American Buffalo.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/David_Mamet",
-     "https://www.britannica.com/biography/david-mamet"
-    ],
-    "matched_reader_years": [
-     2007
-    ]
    }
   ],
   "12-01": [
@@ -12572,25 +12643,6 @@
      1972
     ],
     "living": false
-   },
-   {
-    "name": "Bette Midler",
-    "birth_date": "1945-12-01",
-    "birth_year": 1945,
-    "category": "singer",
-    "living": true,
-    "line": {
-     "en": "Singer and actress; recorded The Rose and starred in Beaches.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Bette_Midler",
-     "https://www.britannica.com/biography/bette-midler"
-    ],
-    "matched_reader_years": [
-     2005
-    ]
    }
   ],
   "12-02": [
@@ -12955,6 +13007,25 @@
     "matched_reader_years": [
      1991
     ]
+   },
+   {
+    "name": "Thomas McGuane",
+    "birth_date": "1939-12-11",
+    "birth_year": 1939,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote Ninety-Two in the Shade.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Thomas_McGuane",
+     "https://www.britannica.com/biography/Thomas-McGuane"
+    ],
+    "matched_reader_years": [
+     1999
+    ],
+    "living": true
    }
   ],
   "12-12": [
@@ -13157,6 +13228,25 @@
     "matched_reader_years": [
      2014
     ]
+   },
+   {
+    "name": "Kenneth E. Iverson",
+    "birth_date": "1920-12-17",
+    "birth_year": 1920,
+    "category": "computer scientist",
+    "line": {
+     "en": "Computer scientist; developed the APL programming language and won the 1979 Turing Award.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kenneth_E._Iverson",
+     "https://www.britannica.com/biography/Kenneth-E-Iverson"
+    ],
+    "matched_reader_years": [
+     1980
+    ],
+    "living": false
    }
   ],
   "12-18": [
@@ -13258,6 +13348,25 @@
     "matched_reader_years": [
      2018
     ]
+   },
+   {
+    "name": "Mitsuko Uchida",
+    "birth_date": "1948-12-20",
+    "birth_year": 1948,
+    "category": "pianist",
+    "line": {
+     "en": "Pianist; recorded the complete Mozart and Schubert sonatas.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mitsuko_Uchida",
+     "https://www.britannica.com/biography/Mitsuko-Uchida"
+    ],
+    "matched_reader_years": [
+     2008
+    ],
+    "living": false
    }
   ],
   "12-21": [
