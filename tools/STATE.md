@@ -1528,3 +1528,18 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   arz_m59 and reaches the last card.
 - Main's note: the builder has added a Latin-letter-run check over the ar/arz columns to its gate,
   with a planted failure to prove it fires. That is the third check tonight a gate was missing.
+
+## v484-v486 (2026-12-27 23:16-23:21)
+- v484 (1429df5): 1982 (cycle 58) live - arz_m58 255ee3ce, ar_m58 24083aa4, en_m58 7afdfc23.
+  complete.json now 0-27 plus 58 and 59 (30 cycles); CYCLES = range(0,28) + (58,59). Gate 90 files.
+- v485 (ef0b312): en_m58 replaced before Main's correction arrived? No - 7afdfc23 had shipped, so the
+  corrected 95a21554 went on top. Diff: exactly two strings, decan 11 challenge 5, both columns,
+  'Her brother will tell you live in the past.' -> 'They will say you live in the past.'
+- v486 (0e57b6e): m09 decan 20 challenge 2, his column, all three languages. en 839d0169 (from
+  'Her face will hurt you.' to 'The look on her face will hurt you.'), ar 443c2bd0 ('ستزعل من وجهها'
+  -> 'نظرتها ستزعلك'), arz 49a39ec0 ('هتزعل من وشها' -> 'نظرتها هتزعلك'). One string per file, her
+  column untouched. Found by Main's new SHEM count over all 66 live year files; it was the only hit.
+- Served verified after each push: shas match, sw.js v484 / v485 / v486. Live: 1982 and 1993 readings
+  run end to end in en, ar and arz (fetched m58 / m09 respectively in each language).
+- NAMING NOTE for Main: the file m09 is cycle 9 = birth year 1993, not 2009. 2009 is m25. Main's
+  message called it "2009", so any report or todo that says 2009 will point at the wrong year.
