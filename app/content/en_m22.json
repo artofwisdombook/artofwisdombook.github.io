@@ -114,7 +114,7 @@
     },
     "pressure": {
      "m": "Your people are in trouble and you are working already. Say what you need from the room.",
-     "f": "Your people are in trouble and you are already working. Say what you need from them."
+     "f": "Your people are in trouble and you are already working. Name who in the room owes them."
     }
    },
    "themes": [
@@ -312,7 +312,7 @@
     },
     "pressure": {
      "m": "Your people need money and you have some. Say what it takes from you.",
-     "f": "Your people are short of money and you have some. Say what it takes out of you."
+     "f": "Your people are short of money and you have some. Ask them what they would give."
     }
    },
    "themes": [
@@ -902,11 +902,11 @@
     },
     "love": {
      "m": "You know something about a person your friend loves. Decide before you speak.",
-     "f": "You know a thing about someone your friend loves. Decide before speaking."
+     "f": "You know a thing about someone your friend loves. Ask your friend what they already know."
     },
     "pressure": {
      "m": "You are holding news your people need. Say it while they can still act on it.",
-     "f": "You are carrying news your people need. Say it while they can still act."
+     "f": "You are carrying news your people need. Ask them what they will do with it."
     }
    },
    "themes": [
@@ -1492,7 +1492,7 @@
    "life": {
     "work": {
      "m": "The team is short and someone needs a place. Say what it costs the team.",
-     "f": "The team is thin and someone needs a place. Say what it costs the others."
+     "f": "The team is thin and someone needs a place. Ask the team what it needs."
     },
     "love": {
      "m": "Your partner's friend needs the spare room for a month. Ask your partner first.",
@@ -1895,8 +1895,8 @@
      "f": "You had your partner's problem fixed before they finished the sentence. Ask whether they wanted you to."
     },
     "pressure": {
-     "m": "Someone crossed your friend. You are already moving. Tell them what you did.",
-     "f": "Someone crossed your friend and you are already moving. Tell them what you did before they hear it."
+     "m": "It was your friend who was crossed. You are already moving. Tell them what you did.",
+     "f": "It was your friend who was crossed. Tell them what you did before they hear it."
     }
    },
    "themes": [
@@ -2090,11 +2090,11 @@
     },
     "love": {
      "m": "Your partner had a good week and you counted yours. Ask about theirs.",
-     "f": "Your partner had a good week and you counted your own. Ask about theirs first."
+     "f": "Your partner had a good week and you counted your own. Say what your week was."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you want to win. Ask what your friend wants.",
-     "f": "Someone crossed your friend and you want the win. Ask your friend what they want."
+     "m": "A friend was crossed in front of you and you want to win. Ask what your friend wants.",
+     "f": "A friend was crossed in front of you and you want the win. Ask your friend what they want."
     }
    },
    "themes": [
@@ -2284,15 +2284,15 @@
    "life": {
     "work": {
      "m": "The job is good and the road is calling. Say what you would leave behind.",
-     "f": "The work is good and the road is calling. Say who you would leave behind."
+     "f": "The work is good and the road is calling. Ask what would make you stay."
     },
     "love": {
      "m": "You are planning the next move and your partner is not in it. Ask them.",
      "f": "You are planning the next move without your partner in it. Ask before you book anything."
     },
     "pressure": {
-     "m": "Someone crossed your friend while you were away. Say where you were.",
-     "f": "Someone crossed your friend while you were gone. Say where you were when it happened."
+     "m": "The crossing came while you were away. Say where you were.",
+     "f": "The crossing came while you were gone. Say where you were when it happened."
     }
    },
    "themes": [
@@ -2482,7 +2482,7 @@
    "life": {
     "work": {
      "m": "You have carried the team's quiet work for two years. Say it out loud.",
-     "f": "You have carried the team's quiet work for two years now. Say it once out loud."
+     "f": "You have carried the team's quiet work for two years now. Ask for it to be written down."
     },
     "love": {
      "m": "You have been keeping something going and never said why. Tell your partner.",
@@ -2687,8 +2687,8 @@
      "f": "You fixed the thing your partner made without asking. Next time ask first."
     },
     "pressure": {
-     "m": "Someone crossed your friend with sloppy work. Tell them what you saw.",
-     "f": "Someone crossed your friend with work you would not sign. Tell them plainly."
+     "m": "A friend of yours was crossed with sloppy work. Tell them what you saw.",
+     "f": "A friend of yours was crossed with work you would not sign. Tell them plainly."
     }
    },
    "themes": [
@@ -2885,8 +2885,8 @@
      "f": "Your partner wants their friend inside the boundary. Say where your line is."
     },
     "pressure": {
-     "m": "Someone crossed your friend and wants a way back. Name the price.",
-     "f": "Someone crossed your friend and asks for a way back. Name the price first."
+     "m": "The one who crossed your friend wants a way back. Name the price.",
+     "f": "The one who crossed your friend asks for a way back. Name the price first."
     }
    },
    "themes": [
@@ -3076,7 +3076,7 @@
    "life": {
     "work": {
      "m": "A meeting needs one decision and you have five. Say which one you checked.",
-     "f": "A meeting needs a decision and you have five ready. Say which one you actually checked."
+     "f": "A meeting needs a decision and you have five ready. Ask which decision they want."
     },
     "love": {
      "m": "Your partner is starting a hard sentence. Hear the whole of it.",
@@ -3281,8 +3281,8 @@
      "f": "Your partner is annoyed and you are making jokes. Stop and let it land."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are smoothing it. Name what they did.",
-     "f": "Someone crossed your friend and you are smoothing it over. Say the thing they did."
+     "m": "A friend was crossed and you are smoothing it. Name what they did.",
+     "f": "A friend was crossed and you are smoothing it over. Say the thing they did."
     }
    },
    "themes": [
@@ -3472,15 +3472,15 @@
    "life": {
     "work": {
      "m": "Two teams are talking past each other. Say who was wrong.",
-     "f": "Two teams are talking over each other. Say which one was wrong."
+     "f": "Two teams are talking over each other. Ask each side what it heard."
     },
     "love": {
      "m": "Your partner and your friend do not get on. Stop translating them.",
      "f": "Your partner and your friend cannot stand each other. Stop translating between them."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are explaining them. Say the fact.",
-     "f": "Someone crossed your friend and you are explaining them away. Say the plain fact."
+     "m": "You are explaining the crossing away. Say the fact.",
+     "f": "You are explaining the crossing away. Say the plain fact."
     }
    },
    "themes": [
@@ -3670,15 +3670,15 @@
    "life": {
     "work": {
      "m": "A junior is being handled badly. Ask before you take it over.",
-     "f": "A junior is being treated badly. Ask them before you take it over."
+     "f": "A junior is being treated badly. Give the junior the choice."
     },
     "love": {
      "m": "Your partner's problem is on your desk again. Ask before you open it.",
      "f": "Your partner's problem has landed on you again. Ask what they actually want."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are already in front. Wait to be asked.",
-     "f": "Someone crossed your friend and you are already out in front. Ask what they want done."
+     "m": "Somebody crossed your friend and you are already in front. Wait to be asked.",
+     "f": "Somebody crossed your friend and you are already out in front. Ask what they want done."
     }
    },
    "themes": [
@@ -3872,11 +3872,11 @@
     },
     "love": {
      "m": "Your partner does not know why you went quiet. Tell them the reason.",
-     "f": "Your partner cannot tell why you went quiet. Tell them the actual reason."
+     "f": "Your partner cannot tell why you went quiet. Ask what they thought it was."
     },
     "pressure": {
-     "m": "Someone crossed your friend and apologised. Say what you kept.",
-     "f": "Somebody crossed your friend and apologised. Say what you are still holding."
+     "m": "Your friend was crossed and they apologised. Say what you kept.",
+     "f": "Your friend was crossed and they apologised. Say what you are still holding."
     }
    },
    "themes": [
@@ -4066,15 +4066,15 @@
    "life": {
     "work": {
      "m": "The team is tense and you are already smoothing. Say whose mood it is.",
-     "f": "The team has gone tense and you are already smoothing. Name whose mood it is."
+     "f": "The team has gone tense and you are already smoothing. Name what the tension is about."
     },
     "love": {
      "m": "You came home with somebody else's day. Tell your partner whose it was.",
      "f": "You brought somebody else's day home with you. Tell your partner where it came from."
     },
     "pressure": {
-     "m": "Someone crossed your friend and the room stayed calm. Say what you felt.",
-     "f": "Somebody crossed your friend and the room stayed calm. Say what you actually felt."
+     "m": "The room stayed calm through the crossing. Say what you felt.",
+     "f": "The room stayed calm through the crossing. Say what you actually felt."
     }
    },
    "themes": [
@@ -4271,8 +4271,8 @@
      "f": "Your partner gets whatever is left after the room. Say what it has cost them."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you want it public. Ask your friend.",
-     "f": "Somebody crossed your friend and you want it public. Ask your friend first."
+     "m": "The crossing is one you want public. Ask your friend.",
+     "f": "The crossing is one you want public. Ask your friend first."
     }
    },
    "themes": [
@@ -4469,8 +4469,8 @@
      "f": "You keep paying for a friend who crossed your partner. Ask them before you renew it."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you still back them. Say what the backing buys you.",
-     "f": "Someone crossed your friend and you are still backing them. Say what you are getting out of it."
+     "m": "Somebody crossed your friend and you still back them. Say what the backing buys you.",
+     "f": "Somebody crossed your friend and you are still backing them. Say what you are getting out of it."
     }
    },
    "themes": [
@@ -4667,8 +4667,8 @@
      "f": "You defended your partner in front of everyone and made it worse. Ask what they would have chosen."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are already in it. Ask if they want it.",
-     "f": "Somebody crossed your friend and you are already in it. Ask whether they want that."
+     "m": "Your friend was crossed and you are already in it. Ask if they want it.",
+     "f": "Your friend was crossed and you are already in it. Ask whether they want that."
     }
    },
    "themes": [
@@ -4865,8 +4865,8 @@
      "f": "You spotted the error in what your partner made. Say it gently and do not let it go."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you have the receipt. Put it on the table once.",
-     "f": "Somebody crossed your friend and you kept the receipt. Lay it out once and stop."
+     "m": "The crossing is on paper and you have the receipt. Put it on the table once.",
+     "f": "The crossing is on paper and you kept the receipt. Lay it out once and stop."
     }
    },
    "themes": [
@@ -5063,8 +5063,8 @@
      "f": "You audited your partner's plan over dinner. Say what worked first next time."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you have the dates. Say them once.",
-     "f": "Somebody crossed your friend and you kept the dates. Say them once, then listen."
+     "m": "The dates are yours and you kept them. Say them once.",
+     "f": "The dates are yours and you kept them. Say them once, then listen."
     }
    },
    "themes": [
@@ -5261,8 +5261,8 @@
      "f": "You are rebuilding a friendship that crossed your partner. Ask what they think."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you want to restore it. Ask if that is wanted.",
-     "f": "Someone crossed your friend and you want the friendship back. Ask whether they do."
+     "m": "Somebody crossed your friend and you want to restore it. Ask if that is wanted.",
+     "f": "Somebody crossed your friend and you want the friendship back. Ask whether they do."
     }
    },
    "themes": [
@@ -5452,15 +5452,15 @@
    "life": {
     "work": {
      "m": "Two colleagues will not work together. Name the side you take.",
-     "f": "Two colleagues refuse to work together. Name the side you are on."
+     "f": "Two colleagues refuse to work together. Ask both what they would give up."
     },
     "love": {
      "m": "You gave up what you wanted to keep the evening calm. Say it out.",
      "f": "You surrendered what you wanted for a calm evening. Say it before tomorrow."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are balancing. Choose a side.",
-     "f": "Someone crossed your friend and you are still balancing. Choose a side and stay on it."
+     "m": "Your friend was crossed and you are balancing. Choose a side.",
+     "f": "Your friend was crossed and you are still balancing. Choose a side and stay on it."
     }
    },
    "themes": [
@@ -5657,8 +5657,8 @@
      "f": "You refereed a fight between your partner and your friend. Say whose side you take."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you are weighing it. Stand with them.",
-     "f": "Somebody crossed your friend and you are still weighing it. Stand with them first."
+     "m": "The crossing left you weighing it. Stand with them.",
+     "f": "The crossing left you weighing it. Stand with them first."
     }
    },
    "themes": [
@@ -5848,15 +5848,15 @@
    "life": {
     "work": {
      "m": "A deal is being shaped around everyone but your team. Say your interest.",
-     "f": "A deal is being shaped around everybody but your team. Say your interest first."
+     "f": "A deal is being shaped around everybody but your team. Ask where the team's share is."
     },
     "love": {
      "m": "You wrapped a hard thing for your partner again. Say it plain.",
      "f": "You softened a hard thing for your partner again. Say it flat this time."
     },
     "pressure": {
-     "m": "Somebody crossed your friend and you are negotiating. Ask them what the point is.",
-     "f": "Someone crossed your friend and you are negotiating. Ask what they want first."
+     "m": "There is a point in it you cannot see. Ask them what the point is.",
+     "f": "There is a point in it you cannot see. Ask what they want first."
     }
    },
    "themes": [
@@ -6053,7 +6053,7 @@
      "f": "You handed your partner a hard fact at breakfast. Ask whether the hour was yours."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you know the facts. Say them where they help.",
+     "m": "Somebody crossed your friend and you know the facts. Say them where they help.",
      "f": "Somebody crossed your friend and you know the facts. Say them where they can be used."
     }
    },
@@ -6251,8 +6251,8 @@
      "f": "You know a thing your partner does not. Decide whether it belongs to them."
     },
     "pressure": {
-     "m": "You know who crossed your friend and you never said it. Put it out.",
-     "f": "You know who crossed your friend and you have never said it. Put it out tonight."
+     "m": "Your friend was crossed and you never said who. Put it out.",
+     "f": "Your friend was crossed and you never said who. Put it out tonight."
     }
    },
    "themes": [
@@ -6446,11 +6446,11 @@
     },
     "love": {
      "m": "Your partner's friend is still outside. Say what would change that.",
-     "f": "Your partner's friend is still on the step. Say what could change it."
+     "f": "Your partner's friend is still on the step. Ask your partner what they promised."
     },
     "pressure": {
-     "m": "Someone crossed your friend and is at the door. Name your condition.",
-     "f": "Someone crossed your friend and stands at the door. Name the condition out loud."
+     "m": "The crossing is at the door. Name your condition.",
+     "f": "The crossing stands at the door. Name the condition out loud."
     }
    },
    "themes": [
@@ -6647,8 +6647,8 @@
      "f": "You have planned the next two years by yourself. Lay the plan out."
     },
     "pressure": {
-     "m": "Someone crossed your friend and you see where it leads. Describe it.",
-     "f": "Somebody crossed your friend and you see where it leads. Say where it goes."
+     "m": "You can see where the crossing goes. Describe it.",
+     "f": "You can see where the crossing goes. Say where it goes."
     }
    },
    "themes": [
@@ -6838,15 +6838,15 @@
    "life": {
     "work": {
      "m": "The room is polite and you have the sentence. Say it and stay.",
-     "f": "The room has gone polite and you have the sentence. Say it and stay put."
+     "f": "The room has gone polite and you have the sentence. Ask the room one question."
     },
     "love": {
      "m": "You said the hard thing at dinner and left. Come back and sit.",
-     "f": "You said the hard thing over dinner and walked out. Come back and sit down."
+     "f": "You said the hard thing over dinner and walked out. Name what they heard."
     },
     "pressure": {
      "m": "Someone crossed your friend and you have named it. Stay in the room.",
-     "f": "Somebody crossed your friend and you have named it. Stay in the room after."
+     "f": "Somebody crossed your friend and you have named it. Ask your friend what they want said."
     }
    },
    "themes": [
