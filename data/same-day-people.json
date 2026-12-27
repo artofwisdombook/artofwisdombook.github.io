@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "same-day-people",
-  "version": "1.0-english-complete",
+  "version": "1.1-english-pass2-inprogress",
   "generated": "2026-12-26",
   "purpose": "People born on the same month and day as the reader, shown at the end of a reading.",
   "rule": "At display time pick entries whose birth_year differs from the reader's birth year by a multiple of 60 (the fusion repeats every 60 years, so 120 or 180 years apart also match); otherwise show the nearest birth year on the same date.",
@@ -19,13 +19,25 @@
   "sample_dates": 39,
   "sample_entries": 74,
   "dates_done": 366,
-  "entries": 605,
+  "entries": 674,
   "match_note": "Every entry matches at least one reader year in 1961-2026, because the window is wider than 60 years; the fallback case is a reader whose year is not that entry's residue.",
   "display_rule": "Headline says born on the same day. Mention the same combination only when the birth years differ by a multiple of 60; never promise the fusion otherwise.",
   "selection_rule": "When a date has more candidates than slots, prefer birth years in different residues mod 60, so three names cover up to six reader years instead of two.",
   "living_flag": "living: true = alive in December 2026, false = dead, null = not established. Determined from Wikidata date-of-death; anyone born before 1880 is set false.",
-  "living_count": 87,
-  "empty_dates": []
+  "living_count": 99,
+  "empty_dates": [],
+  "removed": [
+   {
+    "date": "07-31",
+    "name": "J. K. Rowling",
+    "reason": "living public profile is political commentary / active public fight (main ruling 27 Dec)"
+   },
+   {
+    "date": "11-13",
+    "name": "Whoopi Goldberg",
+    "reason": "living public profile is political commentary / active public fight (main ruling 27 Dec)"
+   }
+  ]
  },
  "dates": {
   "01-01": [
@@ -192,25 +204,6 @@
   ],
   "01-05": [
    {
-    "name": "Umberto Eco",
-    "birth_date": "1932-01-05",
-    "birth_year": 1932,
-    "category": "writer",
-    "line": {
-     "en": "Wrote the novel The Name of the Rose and taught semiotics at the University of Bologna.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Umberto_Eco",
-     "https://www.britannica.com/biography/umberto-eco"
-    ],
-    "matched_reader_years": [
-     1992
-    ],
-    "living": false
-   },
-   {
     "name": "Yves Tanguy",
     "birth_date": "1900-01-05",
     "birth_year": 1900,
@@ -226,6 +219,25 @@
     ],
     "matched_reader_years": [
      2020
+    ],
+    "living": false
+   },
+   {
+    "name": "Umberto Eco",
+    "birth_date": "1932-01-05",
+    "birth_year": 1932,
+    "category": "writer",
+    "line": {
+     "en": "Wrote the novel The Name of the Rose and taught semiotics at the University of Bologna.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Umberto_Eco",
+     "https://www.britannica.com/biography/umberto-eco"
+    ],
+    "matched_reader_years": [
+     1992
     ],
     "living": false
    }
@@ -247,6 +259,25 @@
     ],
     "matched_reader_years": [
      1973
+    ],
+    "living": false
+   },
+   {
+    "name": "E. L. Doctorow",
+    "birth_date": "1931-01-06",
+    "birth_year": 1931,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote Ragtime.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/E._L._Doctorow",
+     "https://www.britannica.com/biography/E-L-Doctorow"
+    ],
+    "matched_reader_years": [
+     1991
     ],
     "living": false
    }
@@ -391,6 +422,25 @@
      2023
     ],
     "living": false
+   },
+   {
+    "name": "Donald Knuth",
+    "birth_date": "1938-01-10",
+    "birth_year": 1938,
+    "category": "computer scientist",
+    "line": {
+     "en": "Computer scientist; wrote The Art of Computer Programming.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Donald_Knuth",
+     "https://www.britannica.com/biography/Donald-Knuth"
+    ],
+    "matched_reader_years": [
+     1998
+    ],
+    "living": true
    }
   ],
   "01-11": [
@@ -411,6 +461,25 @@
     "matched_reader_years": [
      1962,
      2022
+    ],
+    "living": false
+   },
+   {
+    "name": "Roger Guillemin",
+    "birth_date": "1924-01-11",
+    "birth_year": 1924,
+    "category": "physician",
+    "line": {
+     "en": "Physician and endocrinologist; shared the 1977 Nobel Prize in Medicine for work on brain hormones.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Roger_Guillemin",
+     "https://www.britannica.com/biography/Roger-Guillemin"
+    ],
+    "matched_reader_years": [
+     1984
     ],
     "living": false
    }
@@ -434,6 +503,25 @@
      1996
     ],
     "living": false
+   },
+   {
+    "name": "Haruki Murakami",
+    "birth_date": "1949-01-12",
+    "birth_year": 1949,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote Norwegian Wood and Kafka on the Shore.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Haruki_Murakami",
+     "https://www.britannica.com/biography/Haruki-Murakami"
+    ],
+    "matched_reader_years": [
+     2009
+    ],
+    "living": true
    }
   ],
   "01-13": [
@@ -453,6 +541,25 @@
     ],
     "matched_reader_years": [
      2012
+    ],
+    "living": false
+   },
+   {
+    "name": "Edmund White",
+    "birth_date": "1940-01-13",
+    "birth_year": 1940,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist and essayist; wrote A Boy's Own Story.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Edmund_White",
+     "https://www.britannica.com/biography/Edmund-White"
+    ],
+    "matched_reader_years": [
+     2000
     ],
     "living": false
    }
@@ -516,6 +623,25 @@
     ],
     "matched_reader_years": [
      1969
+    ],
+    "living": false
+   },
+   {
+    "name": "Lee Bontecou",
+    "birth_date": "1931-01-15",
+    "birth_year": 1931,
+    "category": "sculptor",
+    "line": {
+     "en": "Sculptor; made welded steel and canvas wall reliefs.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lee_Bontecou",
+     "https://www.britannica.com/biography/Lee-Bontecou"
+    ],
+    "matched_reader_years": [
+     1991
     ],
     "living": false
    }
@@ -719,6 +845,25 @@
     ],
     "matched_reader_years": [
      1982
+    ],
+    "living": false
+   },
+   {
+    "name": "Jack Nicklaus",
+    "birth_date": "1940-01-21",
+    "birth_year": 1940,
+    "category": "golfer",
+    "line": {
+     "en": "Golfer; won 18 major championships.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jack_Nicklaus",
+     "https://www.britannica.com/biography/Jack-Nicklaus"
+    ],
+    "matched_reader_years": [
+     2000
     ],
     "living": false
    }
@@ -945,6 +1090,25 @@
      1972
     ],
     "living": false
+   },
+   {
+    "name": "Claes Oldenburg",
+    "birth_date": "1929-01-28",
+    "birth_year": 1929,
+    "category": "sculptor",
+    "line": {
+     "en": "Sculptor; made large public sculptures of everyday objects.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Claes_Oldenburg",
+     "https://www.britannica.com/biography/Claes-Oldenburg"
+    ],
+    "matched_reader_years": [
+     1989
+    ],
+    "living": false
    }
   ],
   "01-29": [
@@ -1007,6 +1171,25 @@
      1971
     ],
     "living": false
+   },
+   {
+    "name": "Douglas Engelbart",
+    "birth_date": "1925-01-30",
+    "birth_year": 1925,
+    "category": "engineer",
+    "line": {
+     "en": "Engineer; invented the computer mouse.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Douglas_Engelbart",
+     "https://www.britannica.com/biography/Douglas-Engelbart"
+    ],
+    "matched_reader_years": [
+     1985
+    ],
+    "living": false
    }
   ],
   "01-31": [
@@ -1067,6 +1250,25 @@
     "matched_reader_years": [
      1961,
      2021
+    ],
+    "living": false
+   },
+   {
+    "name": "Muriel Spark",
+    "birth_date": "1918-02-01",
+    "birth_year": 1918,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Prime of Miss Jean Brodie.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Muriel_Spark",
+     "https://www.britannica.com/biography/Muriel-Spark"
+    ],
+    "matched_reader_years": [
+     1978
     ],
     "living": false
    }
@@ -1297,6 +1499,25 @@
   ],
   "02-08": [
    {
+    "name": "Elizabeth Bishop",
+    "birth_date": "1911-02-08",
+    "birth_year": 1911,
+    "category": "poet",
+    "line": {
+     "en": "Poet; wrote One Art and The Fish.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Elizabeth_Bishop",
+     "https://www.britannica.com/biography/Elizabeth-Bishop"
+    ],
+    "matched_reader_years": [
+     1971
+    ],
+    "living": false
+   },
+   {
     "name": "Lana Turner",
     "birth_date": "1921-02-08",
     "birth_year": 1921,
@@ -1358,26 +1579,6 @@
   ],
   "02-10": [
    {
-    "name": "Walter Brattain",
-    "birth_date": "1902-02-10",
-    "birth_year": 1902,
-    "category": "physicist",
-    "line": {
-     "en": "Physicist; co-invented the transistor at Bell Labs and shared the 1956 Nobel Prize in Physics.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Walter_Brattain",
-     "https://www.nobelprize.org/prizes/physics/1956/brattain/facts/"
-    ],
-    "matched_reader_years": [
-     1962,
-     2022
-    ],
-    "living": false
-   },
-   {
     "name": "Stella Adler",
     "birth_date": "1901-02-10",
     "birth_year": 1901,
@@ -1394,6 +1595,26 @@
     "matched_reader_years": [
      1961,
      2021
+    ],
+    "living": false
+   },
+   {
+    "name": "Walter Brattain",
+    "birth_date": "1902-02-10",
+    "birth_year": 1902,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; co-invented the transistor at Bell Labs and shared the 1956 Nobel Prize in Physics.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Walter_Brattain",
+     "https://www.nobelprize.org/prizes/physics/1956/brattain/facts/"
+    ],
+    "matched_reader_years": [
+     1962,
+     2022
     ],
     "living": false
    }
@@ -1602,6 +1823,25 @@
      2023
     ],
     "living": false
+   },
+   {
+    "name": "Richard Ford",
+    "birth_date": "1944-02-16",
+    "birth_year": 1944,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote the Frank Bascombe books, including Independence Day.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Richard_Ford",
+     "https://www.britannica.com/biography/Richard-Ford"
+    ],
+    "matched_reader_years": [
+     2004
+    ],
+    "living": true
    }
   ],
   "02-17": [
@@ -1723,6 +1963,25 @@
     ],
     "matched_reader_years": [
      1987
+    ],
+    "living": false
+   },
+   {
+    "name": "George Smoot",
+    "birth_date": "1945-02-20",
+    "birth_year": 1945,
+    "category": "astrophysicist",
+    "line": {
+     "en": "Astrophysicist; shared the 2006 Nobel Prize in Physics for mapping the cosmic microwave background.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/George_Smoot",
+     "https://www.britannica.com/biography/George-Smoot"
+    ],
+    "matched_reader_years": [
+     2005
     ],
     "living": false
    }
@@ -2396,6 +2655,25 @@
      1970
     ],
     "living": false
+   },
+   {
+    "name": "Ornette Coleman",
+    "birth_date": "1930-03-09",
+    "birth_year": 1930,
+    "category": "saxophonist",
+    "line": {
+     "en": "Saxophonist and composer; a founder of free jazz.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ornette_Coleman",
+     "https://www.britannica.com/biography/Ornette-Coleman"
+    ],
+    "matched_reader_years": [
+     1990
+    ],
+    "living": false
    }
   ],
   "03-10": [
@@ -2496,6 +2774,25 @@
     ],
     "matched_reader_years": [
      1982
+    ],
+    "living": false
+   },
+   {
+    "name": "Edward Albee",
+    "birth_date": "1928-03-12",
+    "birth_year": 1928,
+    "category": "playwright",
+    "line": {
+     "en": "Playwright; wrote Who's Afraid of Virginia Woolf?",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Edward_Albee",
+     "https://www.britannica.com/biography/Edward-Albee"
+    ],
+    "matched_reader_years": [
+     1988
     ],
     "living": false
    }
@@ -2929,6 +3226,25 @@
      1994
     ],
     "living": false
+   },
+   {
+    "name": "Bernard Katz",
+    "birth_date": "1911-03-26",
+    "birth_year": 1911,
+    "category": "biophysicist",
+    "line": {
+     "en": "Biophysicist; shared the 1970 Nobel Prize in Medicine for work on nerve signals.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bernard_Katz",
+     "https://www.britannica.com/biography/Bernard-Katz"
+    ],
+    "matched_reader_years": [
+     1971
+    ],
+    "living": false
    }
   ],
   "03-27": [
@@ -2949,6 +3265,25 @@
     "matched_reader_years": [
      1965,
      2025
+    ],
+    "living": false
+   },
+   {
+    "name": "Jules Olitski",
+    "birth_date": "1922-03-27",
+    "birth_year": 1922,
+    "category": "painter",
+    "line": {
+     "en": "Painter; used spray guns to lay colour on large canvases.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jules_Olitski",
+     "https://www.britannica.com/biography/Jules-Olitski"
+    ],
+    "matched_reader_years": [
+     1982
     ],
     "living": false
    }
@@ -3018,25 +3353,6 @@
   ],
   "03-30": [
    {
-    "name": "Vincent van Gogh",
-    "birth_date": "1853-03-30",
-    "birth_year": 1853,
-    "category": "painter",
-    "line": {
-     "en": "Painter; made The Starry Night and Sunflowers.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
-     "https://www.britannica.com/biography/vincent-van-gogh"
-    ],
-    "matched_reader_years": [
-     1973
-    ],
-    "living": false
-   },
-   {
     "name": "Francisco Goya",
     "birth_date": "1746-03-30",
     "birth_year": 1746,
@@ -3052,6 +3368,25 @@
     ],
     "matched_reader_years": [
      1986
+    ],
+    "living": false
+   },
+   {
+    "name": "Vincent van Gogh",
+    "birth_date": "1853-03-30",
+    "birth_year": 1853,
+    "category": "painter",
+    "line": {
+     "en": "Painter; made The Starry Night and Sunflowers.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+     "https://www.britannica.com/biography/vincent-van-gogh"
+    ],
+    "matched_reader_years": [
+     1973
     ],
     "living": false
    }
@@ -3460,6 +3795,25 @@
      1968
     ],
     "living": false
+   },
+   {
+    "name": "Mark Strand",
+    "birth_date": "1934-04-11",
+    "birth_year": 1934,
+    "category": "poet",
+    "line": {
+     "en": "Poet; wrote Reasons for Moving and Blizzard of One.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mark_Strand",
+     "https://www.britannica.com/biography/Mark-Strand"
+    ],
+    "matched_reader_years": [
+     1994
+    ],
+    "living": false
    }
   ],
   "04-12": [
@@ -3519,6 +3873,25 @@
     ],
     "matched_reader_years": [
      1969
+    ],
+    "living": false
+   },
+   {
+    "name": "Seamus Heaney",
+    "birth_date": "1939-04-13",
+    "birth_year": 1939,
+    "category": "poet",
+    "line": {
+     "en": "Poet; won the 1995 Nobel Prize in Literature.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Seamus_Heaney",
+     "https://www.britannica.com/biography/Seamus-Heaney"
+    ],
+    "matched_reader_years": [
+     1999
     ],
     "living": false
    }
@@ -3581,6 +3954,25 @@
     ],
     "matched_reader_years": [
      1992
+    ],
+    "living": false
+   },
+   {
+    "name": "Tomas Tranströmer",
+    "birth_date": "1931-04-15",
+    "birth_year": 1931,
+    "category": "poet",
+    "line": {
+     "en": "Poet; won the 2011 Nobel Prize in Literature.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tomas_Tranströmer",
+     "https://www.britannica.com/biography/Tomas-Transtromer"
+    ],
+    "matched_reader_years": [
+     1991
     ],
     "living": false
    }
@@ -3665,6 +4057,25 @@
      2002
     ],
     "living": false
+   },
+   {
+    "name": "Joseph L. Goldstein",
+    "birth_date": "1940-04-18",
+    "birth_year": 1940,
+    "category": "physician",
+    "line": {
+     "en": "Physician and geneticist; shared the 1985 Nobel Prize in Medicine for work on cholesterol.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Joseph_L._Goldstein",
+     "https://www.britannica.com/biography/Joseph-L-Goldstein"
+    ],
+    "matched_reader_years": [
+     2000
+    ],
+    "living": true
    }
   ],
   "04-19": [
@@ -3804,6 +4215,25 @@
     ],
     "matched_reader_years": [
      2019
+    ],
+    "living": false
+   },
+   {
+    "name": "Charles Mingus",
+    "birth_date": "1922-04-22",
+    "birth_year": 1922,
+    "category": "bassist",
+    "line": {
+     "en": "Bassist and composer; wrote Pithecanthropus Erectus and Epitaph.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Charles_Mingus",
+     "https://www.britannica.com/biography/Charles-Mingus"
+    ],
+    "matched_reader_years": [
+     1982
     ],
     "living": false
    }
@@ -3950,6 +4380,25 @@
      1977
     ],
     "living": false
+   },
+   {
+    "name": "Anne McLaren",
+    "birth_date": "1927-04-26",
+    "birth_year": 1927,
+    "category": "biologist",
+    "line": {
+     "en": "Developmental biologist; her embryo research led to methods used in IVF.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Anne_McLaren",
+     "https://www.britannica.com/biography/Anne-McLaren"
+    ],
+    "matched_reader_years": [
+     1987
+    ],
+    "living": false
    }
   ],
   "04-27": [
@@ -3971,6 +4420,25 @@
     "matched_reader_years": [
      1971
     ]
+   },
+   {
+    "name": "August Wilson",
+    "birth_date": "1945-04-27",
+    "birth_year": 1945,
+    "category": "playwright",
+    "line": {
+     "en": "Playwright; wrote the ten-play Pittsburgh Cycle.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/August_Wilson",
+     "https://www.britannica.com/biography/August-Wilson"
+    ],
+    "matched_reader_years": [
+     2005
+    ],
+    "living": false
    }
   ],
   "04-28": [
@@ -4195,6 +4663,25 @@
      2023
     ],
     "living": false
+   },
+   {
+    "name": "Yehuda Amichai",
+    "birth_date": "1924-05-03",
+    "birth_year": 1924,
+    "category": "poet",
+    "line": {
+     "en": "Poet; among the first to write poetry in modern Hebrew.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Yehuda_Amichai",
+     "https://www.britannica.com/biography/Yehuda-Amichai"
+    ],
+    "matched_reader_years": [
+     1984
+    ],
+    "living": false
    }
   ],
   "05-04": [
@@ -4214,6 +4701,25 @@
     ],
     "matched_reader_years": [
      1989
+    ],
+    "living": false
+   },
+   {
+    "name": "Dick Dale",
+    "birth_date": "1937-05-04",
+    "birth_year": 1937,
+    "category": "guitarist",
+    "line": {
+     "en": "Guitarist; developed the surf rock sound of Misirlou.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Dick_Dale",
+     "https://www.britannica.com/biography/Dick-Dale"
+    ],
+    "matched_reader_years": [
+     1997
     ],
     "living": false
    }
@@ -4278,6 +4784,25 @@
      1975
     ],
     "living": false
+   },
+   {
+    "name": "Paul Lauterbur",
+    "birth_date": "1929-05-06",
+    "birth_year": 1929,
+    "category": "chemist",
+    "line": {
+     "en": "Chemist; shared the 2003 Nobel Prize in Medicine for magnetic resonance imaging.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Paul_Lauterbur",
+     "https://www.britannica.com/biography/Paul-Lauterbur"
+    ],
+    "matched_reader_years": [
+     1989
+    ],
+    "living": false
    }
   ],
   "05-07": [
@@ -4297,6 +4822,25 @@
     ],
     "matched_reader_years": [
      2013
+    ],
+    "living": false
+   },
+   {
+    "name": "Angela Carter",
+    "birth_date": "1940-05-07",
+    "birth_year": 1940,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Bloody Chamber and Nights at the Circus.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Angela_Carter",
+     "https://www.britannica.com/biography/Angela-Carter"
+    ],
+    "matched_reader_years": [
+     2000
     ],
     "living": false
    }
@@ -4399,6 +4943,25 @@
     ],
     "matched_reader_years": [
      2019
+    ],
+    "living": false
+   },
+   {
+    "name": "George E. Smith",
+    "birth_date": "1930-05-10",
+    "birth_year": 1930,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; shared the 2009 Nobel Prize in Physics for the CCD image sensor.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/George_E._Smith",
+     "https://www.britannica.com/biography/George-E-Smith"
+    ],
+    "matched_reader_years": [
+     1990
     ],
     "living": false
    }
@@ -4889,6 +5452,25 @@
   ],
   "05-24": [
    {
+    "name": "William Trevor",
+    "birth_date": "1928-05-24",
+    "birth_year": 1928,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist and short-story writer; wrote Felicia's Journey.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/William_Trevor",
+     "https://www.britannica.com/biography/William-Trevor"
+    ],
+    "matched_reader_years": [
+     1988
+    ],
+    "living": false
+   },
+   {
     "name": "Bob Dylan",
     "birth_date": "1941-05-24",
     "birth_year": 1941,
@@ -4967,6 +5549,25 @@
      1980
     ],
     "living": false
+   },
+   {
+    "name": "Miles Davis",
+    "birth_date": "1926-05-26",
+    "birth_year": 1926,
+    "category": "trumpeter",
+    "line": {
+     "en": "Trumpeter and bandleader; recorded Kind of Blue.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Miles_Davis",
+     "https://www.britannica.com/biography/Miles-Davis"
+    ],
+    "matched_reader_years": [
+     1986
+    ],
+    "living": false
    }
   ],
   "05-27": [
@@ -4986,6 +5587,25 @@
     ],
     "matched_reader_years": [
      1967
+    ],
+    "living": false
+   },
+   {
+    "name": "John Cheever",
+    "birth_date": "1912-05-27",
+    "birth_year": 1912,
+    "category": "short-story writer",
+    "line": {
+     "en": "Short-story writer and novelist; wrote The Swimmer.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/John_Cheever",
+     "https://www.britannica.com/biography/John-Cheever"
+    ],
+    "matched_reader_years": [
+     1972
     ],
     "living": false
    }
@@ -5169,6 +5789,25 @@
     ],
     "matched_reader_years": [
      1986
+    ],
+    "living": false
+   },
+   {
+    "name": "Colleen McCullough",
+    "birth_date": "1937-06-01",
+    "birth_year": 1937,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Thorn Birds.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Colleen_McCullough",
+     "https://www.britannica.com/biography/Colleen-McCullough"
+    ],
+    "matched_reader_years": [
+     1997
     ],
     "living": false
    }
@@ -5395,6 +6034,25 @@
      1968
     ],
     "living": false
+   },
+   {
+    "name": "Gwendolyn Brooks",
+    "birth_date": "1917-06-07",
+    "birth_year": 1917,
+    "category": "poet",
+    "line": {
+     "en": "Poet; won the 1950 Pulitzer Prize for Annie Allen.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gwendolyn_Brooks",
+     "https://www.britannica.com/biography/Gwendolyn-Brooks"
+    ],
+    "matched_reader_years": [
+     1977
+    ],
+    "living": false
    }
   ],
   "06-08": [
@@ -5456,28 +6114,28 @@
      2011
     ],
     "living": false
-   }
-  ],
-  "06-10": [
+   },
    {
-    "name": "Judy Garland",
-    "birth_date": "1922-06-10",
-    "birth_year": 1922,
-    "category": "singer",
+    "name": "Patrick Steptoe",
+    "birth_date": "1913-06-09",
+    "birth_year": 1913,
+    "category": "physician",
     "line": {
-     "en": "Singer and actress; played Dorothy in The Wizard of Oz.",
+     "en": "Physician; with Robert Edwards developed in vitro fertilisation.",
      "ar": null,
      "arz": null
     },
     "sources": [
-     "https://en.wikipedia.org/wiki/Judy_Garland",
-     "https://www.britannica.com/biography/judy-garland"
+     "https://en.wikipedia.org/wiki/Patrick_Steptoe",
+     "https://www.britannica.com/biography/Patrick-Steptoe"
     ],
     "matched_reader_years": [
-     1982
+     1973
     ],
     "living": false
-   },
+   }
+  ],
+  "06-10": [
    {
     "name": "Terence Rattigan",
     "birth_date": "1911-06-10",
@@ -5494,6 +6152,25 @@
     ],
     "matched_reader_years": [
      1971
+    ],
+    "living": false
+   },
+   {
+    "name": "Judy Garland",
+    "birth_date": "1922-06-10",
+    "birth_year": 1922,
+    "category": "singer",
+    "line": {
+     "en": "Singer and actress; played Dorothy in The Wizard of Oz.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Judy_Garland",
+     "https://www.britannica.com/biography/judy-garland"
+    ],
+    "matched_reader_years": [
+     1982
     ],
     "living": false
    }
@@ -5597,6 +6274,25 @@
      2012
     ],
     "living": false
+   },
+   {
+    "name": "Leonard Kleinrock",
+    "birth_date": "1934-06-13",
+    "birth_year": 1934,
+    "category": "computer scientist",
+    "line": {
+     "en": "Computer scientist; wrote the first paper on packet switching.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leonard_Kleinrock",
+     "https://www.britannica.com/biography/Leonard-Kleinrock"
+    ],
+    "matched_reader_years": [
+     1994
+    ],
+    "living": true
    }
   ],
   "06-14": [
@@ -5721,9 +6417,47 @@
      2018
     ],
     "living": false
+   },
+   {
+    "name": "Burt Rutan",
+    "birth_date": "1943-06-17",
+    "birth_year": 1943,
+    "category": "engineer",
+    "line": {
+     "en": "Engineer; designed Voyager, the first aircraft to fly around the world without refuelling.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Burt_Rutan",
+     "https://www.britannica.com/biography/Burt-Rutan"
+    ],
+    "matched_reader_years": [
+     2003
+    ],
+    "living": true
    }
   ],
   "06-18": [
+   {
+    "name": "Allan Sandage",
+    "birth_date": "1926-06-18",
+    "birth_year": 1926,
+    "category": "astronomer",
+    "line": {
+     "en": "Astronomer; measured the Hubble constant and the age of the universe.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Allan_Sandage",
+     "https://www.britannica.com/biography/Allan-Sandage"
+    ],
+    "matched_reader_years": [
+     1986
+    ],
+    "living": false
+   },
    {
     "name": "Paul McCartney",
     "birth_date": "1942-06-18",
@@ -5786,6 +6520,25 @@
    }
   ],
   "06-20": [
+   {
+    "name": "Eric Dolphy",
+    "birth_date": "1928-06-20",
+    "birth_year": 1928,
+    "category": "saxophonist",
+    "line": {
+     "en": "Saxophonist and flautist; recorded Out to Lunch.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Eric_Dolphy",
+     "https://www.britannica.com/biography/Eric-Dolphy"
+    ],
+    "matched_reader_years": [
+     1988
+    ],
+    "living": false
+   },
    {
     "name": "Lionel Richie",
     "birth_date": "1949-06-20",
@@ -5927,6 +6680,25 @@
     "matched_reader_years": [
      1962,
      2022
+    ],
+    "living": false
+   },
+   {
+    "name": "Martin Lewis Perl",
+    "birth_date": "1927-06-24",
+    "birth_year": 1927,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; won the 1995 Nobel Prize in Physics for discovering the tau lepton.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Martin_Lewis_Perl",
+     "https://www.britannica.com/biography/Martin-Lewis-Perl"
+    ],
+    "matched_reader_years": [
+     1987
     ],
     "living": false
    }
@@ -6109,6 +6881,25 @@
     ],
     "matched_reader_years": [
      2020
+    ],
+    "living": false
+   },
+   {
+    "name": "Rafael Kubelík",
+    "birth_date": "1914-06-29",
+    "birth_year": 1914,
+    "category": "conductor",
+    "line": {
+     "en": "Conductor; led the Czech Philharmonic and the Bavarian Radio Symphony.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rafael_Kubelík",
+     "https://www.britannica.com/biography/Rafael-Kubelik"
+    ],
+    "matched_reader_years": [
+     1974
     ],
     "living": false
    }
@@ -6315,6 +7106,25 @@
      1967
     ],
     "living": false
+   },
+   {
+    "name": "Vladimir Ashkenazy",
+    "birth_date": "1937-07-06",
+    "birth_year": 1937,
+    "category": "pianist",
+    "line": {
+     "en": "Pianist and conductor; shared first prize at the 1962 Tchaikovsky Competition.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vladimir_Ashkenazy",
+     "https://www.britannica.com/biography/Vladimir-Ashkenazy"
+    ],
+    "matched_reader_years": [
+     1997
+    ],
+    "living": true
    }
   ],
   "07-07": [
@@ -6381,6 +7191,25 @@
   ],
   "07-09": [
    {
+    "name": "John Archibald Wheeler",
+    "birth_date": "1911-07-09",
+    "birth_year": 1911,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; coined the term black hole.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/John_Archibald_Wheeler",
+     "https://www.britannica.com/biography/John-Archibald-Wheeler"
+    ],
+    "matched_reader_years": [
+     1971
+    ],
+    "living": false
+   },
+   {
     "name": "Tom Hanks",
     "birth_date": "1956-07-09",
     "birth_year": 1956,
@@ -6419,6 +7248,25 @@
      1991
     ],
     "living": false
+   },
+   {
+    "name": "Lee Morgan",
+    "birth_date": "1938-07-10",
+    "birth_year": 1938,
+    "category": "trumpeter",
+    "line": {
+     "en": "Trumpeter; recorded The Sidewinder.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lee_Morgan",
+     "https://www.britannica.com/biography/Lee-Morgan"
+    ],
+    "matched_reader_years": [
+     1998
+    ],
+    "living": false
    }
   ],
   "07-11": [
@@ -6438,6 +7286,25 @@
     ],
     "matched_reader_years": [
      2019
+    ],
+    "living": false
+   },
+   {
+    "name": "Theodore Maiman",
+    "birth_date": "1927-07-11",
+    "birth_year": 1927,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; built the first working laser.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Theodore_Maiman",
+     "https://www.britannica.com/biography/Theodore-Maiman"
+    ],
+    "matched_reader_years": [
+     1987
     ],
     "living": false
    }
@@ -6484,6 +7351,25 @@
    }
   ],
   "07-13": [
+   {
+    "name": "Wole Soyinka",
+    "birth_date": "1934-07-13",
+    "birth_year": 1934,
+    "category": "playwright",
+    "line": {
+     "en": "Playwright and novelist; won the 1986 Nobel Prize in Literature.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wole_Soyinka",
+     "https://www.britannica.com/biography/Wole-Soyinka"
+    ],
+    "matched_reader_years": [
+     1994
+    ],
+    "living": true
+   },
    {
     "name": "Harrison Ford",
     "birth_date": "1942-07-13",
@@ -6882,6 +7768,25 @@
     "matched_reader_years": [
      2002
     ]
+   },
+   {
+    "name": "Alan Menken",
+    "birth_date": "1949-07-22",
+    "birth_year": 1949,
+    "category": "composer",
+    "line": {
+     "en": "Composer; wrote the scores for The Little Mermaid and Beauty and the Beast.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Alan_Menken",
+     "https://www.britannica.com/biography/Alan-Menken"
+    ],
+    "matched_reader_years": [
+     2009
+    ],
+    "living": true
    }
   ],
   "07-23": [
@@ -6945,6 +7850,25 @@
     "matched_reader_years": [
      1980
     ]
+   },
+   {
+    "name": "John B. Goodenough",
+    "birth_date": "1922-07-25",
+    "birth_year": 1922,
+    "category": "materials scientist",
+    "line": {
+     "en": "Materials scientist; shared the 2019 Nobel Prize in Chemistry for the lithium-ion battery.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/John_B._Goodenough",
+     "https://www.britannica.com/biography/John-B-Goodenough"
+    ],
+    "matched_reader_years": [
+     1982
+    ],
+    "living": false
    }
   ],
   "07-26": [
@@ -6966,6 +7890,25 @@
     "matched_reader_years": [
      1995
     ]
+   },
+   {
+    "name": "James Lovelock",
+    "birth_date": "1919-07-26",
+    "birth_year": 1919,
+    "category": "chemist",
+    "line": {
+     "en": "Chemist and biologist; formulated the Gaia hypothesis.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/James_Lovelock",
+     "https://www.britannica.com/biography/James-Lovelock"
+    ],
+    "matched_reader_years": [
+     1979
+    ],
+    "living": false
    }
   ],
   "07-27": [
@@ -7069,6 +8012,25 @@
      1965,
      2025
     ]
+   },
+   {
+    "name": "Jenny Holzer",
+    "birth_date": "1950-07-29",
+    "birth_year": 1950,
+    "category": "artist",
+    "line": {
+     "en": "Artist; made text works such as Truisms.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jenny_Holzer",
+     "https://www.britannica.com/biography/Jenny-Holzer"
+    ],
+    "matched_reader_years": [
+     2010
+    ],
+    "living": true
    }
   ],
   "07-30": [
@@ -7130,26 +8092,6 @@
     "matched_reader_years": [
      1972
     ]
-   },
-   {
-    "name": "J. K. Rowling",
-    "birth_date": "1965-07-31",
-    "birth_year": 1965,
-    "category": "writer",
-    "living": true,
-    "line": {
-     "en": "Writer; wrote the Harry Potter series.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/J._K._Rowling",
-     "https://www.britannica.com/biography/j-k-rowling"
-    ],
-    "matched_reader_years": [
-     1965,
-     2025
-    ]
    }
   ],
   "08-01": [
@@ -7169,6 +8111,25 @@
     ],
     "matched_reader_years": [
      1999
+    ],
+    "living": false
+   },
+   {
+    "name": "Georges Charpak",
+    "birth_date": "1924-08-01",
+    "birth_year": 1924,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; won the 1992 Nobel Prize in Physics for the multiwire proportional chamber.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Georges_Charpak",
+     "https://www.britannica.com/biography/Georges-Charpak"
+    ],
+    "matched_reader_years": [
+     1984
     ],
     "living": false
    }
@@ -7252,6 +8213,25 @@
     "matched_reader_years": [
      1961,
      2021
+    ],
+    "living": false
+   },
+   {
+    "name": "Saunders Mac Lane",
+    "birth_date": "1909-08-04",
+    "birth_year": 1909,
+    "category": "mathematician",
+    "line": {
+     "en": "Mathematician; co-founded category theory.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Saunders_Mac_Lane",
+     "https://www.britannica.com/biography/Saunders-Mac-Lane"
+    ],
+    "matched_reader_years": [
+     1969
     ],
     "living": false
    }
@@ -7377,6 +8357,25 @@
      2022
     ],
     "living": false
+   },
+   {
+    "name": "Roger Penrose",
+    "birth_date": "1931-08-08",
+    "birth_year": 1931,
+    "category": "mathematician",
+    "line": {
+     "en": "Mathematician and physicist; shared the 2020 Nobel Prize in Physics for work on black holes.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Roger_Penrose",
+     "https://www.britannica.com/biography/Roger-Penrose"
+    ],
+    "matched_reader_years": [
+     1991
+    ],
+    "living": true
    }
   ],
   "08-09": [
@@ -7783,25 +8782,6 @@
   ],
   "08-20": [
    {
-    "name": "Eero Saarinen",
-    "birth_date": "1910-08-20",
-    "birth_year": 1910,
-    "category": "architect",
-    "line": {
-     "en": "Architect and designer; designed the Gateway Arch and the TWA terminal at Kennedy Airport.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Eero_Saarinen",
-     "https://www.britannica.com/biography/eero-saarinen"
-    ],
-    "matched_reader_years": [
-     1970
-    ],
-    "living": false
-   },
-   {
     "name": "Salvatore Quasimodo",
     "birth_date": "1901-08-20",
     "birth_year": 1901,
@@ -7818,6 +8798,25 @@
     "matched_reader_years": [
      1961,
      2021
+    ],
+    "living": false
+   },
+   {
+    "name": "Eero Saarinen",
+    "birth_date": "1910-08-20",
+    "birth_year": 1910,
+    "category": "architect",
+    "line": {
+     "en": "Architect and designer; designed the Gateway Arch and the TWA terminal at Kennedy Airport.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Eero_Saarinen",
+     "https://www.britannica.com/biography/eero-saarinen"
+    ],
+    "matched_reader_years": [
+     1970
     ],
     "living": false
    }
@@ -8142,6 +9141,25 @@
     ],
     "matched_reader_years": [
      1991
+    ],
+    "living": false
+   },
+   {
+    "name": "John Mauchly",
+    "birth_date": "1907-08-30",
+    "birth_year": 1907,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; co-designed ENIAC, one of the first electronic computers.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/John_Mauchly",
+     "https://www.britannica.com/biography/John-Mauchly"
+    ],
+    "matched_reader_years": [
+     1967
     ],
     "living": false
    }
@@ -8471,6 +9489,25 @@
    }
   ],
   "09-09": [
+   {
+    "name": "Sol LeWitt",
+    "birth_date": "1928-09-09",
+    "birth_year": 1928,
+    "category": "artist",
+    "line": {
+     "en": "Artist; wrote the Sentences on Conceptual Art and made wall drawings.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sol_LeWitt",
+     "https://www.britannica.com/biography/Sol-LeWitt"
+    ],
+    "matched_reader_years": [
+     1988
+    ],
+    "living": false
+   },
    {
     "name": "Otis Redding",
     "birth_date": "1941-09-09",
@@ -8832,6 +9869,25 @@
      1965,
      2025
     ]
+   },
+   {
+    "name": "Edwin McMillan",
+    "birth_date": "1907-09-18",
+    "birth_year": 1907,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; shared the 1951 Nobel Prize in Chemistry for discovering neptunium and plutonium.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Edwin_McMillan",
+     "https://www.britannica.com/biography/Edwin-McMillan"
+    ],
+    "matched_reader_years": [
+     1967
+    ],
+    "living": false
    }
   ],
   "09-19": [
@@ -8874,6 +9930,25 @@
     "matched_reader_years": [
      1994
     ]
+   },
+   {
+    "name": "George R. R. Martin",
+    "birth_date": "1948-09-20",
+    "birth_year": 1948,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote A Song of Ice and Fire.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/George_R._R._Martin",
+     "https://www.britannica.com/biography/George-R-R-Martin"
+    ],
+    "matched_reader_years": [
+     2008
+    ],
+    "living": true
    }
   ],
   "09-21": [
@@ -9261,6 +10336,25 @@
     "matched_reader_years": [
      2010
     ]
+   },
+   {
+    "name": "Christian de Duve",
+    "birth_date": "1917-10-02",
+    "birth_year": 1917,
+    "category": "biochemist",
+    "line": {
+     "en": "Biochemist; won the 1974 Nobel Prize in Medicine for work on cell structure.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Christian_de_Duve",
+     "https://www.britannica.com/biography/Christian-de-Duve"
+    ],
+    "matched_reader_years": [
+     1977
+    ],
+    "living": false
    }
   ],
   "10-03": [
@@ -9503,6 +10597,25 @@
     "matched_reader_years": [
      2000
     ]
+   },
+   {
+    "name": "Jackson Browne",
+    "birth_date": "1948-10-09",
+    "birth_year": 1948,
+    "category": "singer-songwriter",
+    "line": {
+     "en": "Singer-songwriter; wrote These Days and Running on Empty.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jackson_Browne",
+     "https://www.britannica.com/biography/Jackson-Browne"
+    ],
+    "matched_reader_years": [
+     2008
+    ],
+    "living": true
    }
   ],
   "10-10": [
@@ -9747,6 +10860,25 @@
     "matched_reader_years": [
      2008
     ]
+   },
+   {
+    "name": "Günter Grass",
+    "birth_date": "1927-10-16",
+    "birth_year": 1927,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Tin Drum.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Günter_Grass",
+     "https://www.britannica.com/biography/Gunter-Grass"
+    ],
+    "matched_reader_years": [
+     1987
+    ],
+    "living": false
    }
   ],
   "10-17": [
@@ -10092,6 +11224,25 @@
     "matched_reader_years": [
      1974
     ]
+   },
+   {
+    "name": "Gladys West",
+    "birth_date": "1930-10-27",
+    "birth_year": 1930,
+    "category": "mathematician",
+    "line": {
+     "en": "Mathematician; her modelling work contributed to the GPS satellite system.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gladys_West",
+     "https://www.britannica.com/biography/Gladys-West"
+    ],
+    "matched_reader_years": [
+     1990
+    ],
+    "living": false
    }
   ],
   "10-28": [
@@ -10153,9 +11304,47 @@
     "matched_reader_years": [
      2011
     ]
+   },
+   {
+    "name": "Bob Ross",
+    "birth_date": "1942-10-29",
+    "birth_year": 1942,
+    "category": "painter",
+    "line": {
+     "en": "Painter and television host; taught landscape painting on The Joy of Painting.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bob_Ross",
+     "https://www.britannica.com/biography/Bob-Ross"
+    ],
+    "matched_reader_years": [
+     2002
+    ],
+    "living": false
    }
   ],
   "10-30": [
+   {
+    "name": "Clifford Brown",
+    "birth_date": "1930-10-30",
+    "birth_year": 1930,
+    "category": "trumpeter",
+    "line": {
+     "en": "Trumpeter; recorded with Max Roach.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Clifford_Brown",
+     "https://www.britannica.com/biography/Clifford-Brown"
+    ],
+    "matched_reader_years": [
+     1990
+    ],
+    "living": false
+   },
    {
     "name": "Diego Maradona",
     "birth_date": "1960-10-30",
@@ -10618,6 +11807,25 @@
     "matched_reader_years": [
      1982
     ]
+   },
+   {
+    "name": "Carlos Fuentes",
+    "birth_date": "1928-11-11",
+    "birth_year": 1928,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Death of Artemio Cruz.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Carlos_Fuentes",
+     "https://www.britannica.com/biography/Carlos-Fuentes"
+    ],
+    "matched_reader_years": [
+     1988
+    ],
+    "living": false
    }
   ],
   "11-12": [
@@ -10678,25 +11886,6 @@
     ],
     "matched_reader_years": [
      1970
-    ]
-   },
-   {
-    "name": "Whoopi Goldberg",
-    "birth_date": "1955-11-13",
-    "birth_year": 1955,
-    "category": "actor",
-    "living": true,
-    "line": {
-     "en": "Actress and comedian; won an Academy Award for Ghost.",
-     "ar": null,
-     "arz": null
-    },
-    "sources": [
-     "https://en.wikipedia.org/wiki/Whoopi_Goldberg",
-     "https://www.britannica.com/biography/whoopi-goldberg"
-    ],
-    "matched_reader_years": [
-     2015
     ]
    }
   ],
@@ -10880,6 +12069,25 @@
     "matched_reader_years": [
      1999
     ]
+   },
+   {
+    "name": "Ana Mendieta",
+    "birth_date": "1948-11-18",
+    "birth_year": 1948,
+    "category": "artist",
+    "line": {
+     "en": "Artist; made the Silueta earth and body works.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ana_Mendieta",
+     "https://www.britannica.com/biography/Ana-Mendieta"
+    ],
+    "matched_reader_years": [
+     2008
+    ],
+    "living": false
    }
   ],
   "11-19": [
@@ -10985,6 +12193,25 @@
    }
   ],
   "11-22": [
+   {
+    "name": "Benjamin Britten",
+    "birth_date": "1913-11-22",
+    "birth_year": 1913,
+    "category": "composer",
+    "line": {
+     "en": "Composer; wrote the opera Peter Grimes.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Benjamin_Britten",
+     "https://www.britannica.com/biography/Benjamin-Britten"
+    ],
+    "matched_reader_years": [
+     1973
+    ],
+    "living": false
+   },
    {
     "name": "Billie Jean King",
     "birth_date": "1943-11-22",
@@ -11225,6 +12452,25 @@
     "matched_reader_years": [
      2003
     ]
+   },
+   {
+    "name": "Russell Alan Hulse",
+    "birth_date": "1950-11-28",
+    "birth_year": 1950,
+    "category": "physicist",
+    "line": {
+     "en": "Physicist; shared the 1993 Nobel Prize in Physics for discovering the first binary pulsar.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Russell_Alan_Hulse",
+     "https://www.britannica.com/biography/Russell-Alan-Hulse"
+    ],
+    "matched_reader_years": [
+     2010
+    ],
+    "living": true
    }
   ],
   "11-29": [
@@ -11308,6 +12554,25 @@
    }
   ],
   "12-01": [
+   {
+    "name": "Minoru Yamasaki",
+    "birth_date": "1912-12-01",
+    "birth_year": 1912,
+    "category": "architect",
+    "line": {
+     "en": "Architect; designed the World Trade Center towers.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Minoru_Yamasaki",
+     "https://www.britannica.com/biography/Minoru-Yamasaki"
+    ],
+    "matched_reader_years": [
+     1972
+    ],
+    "living": false
+   },
    {
     "name": "Bette Midler",
     "birth_date": "1945-12-01",
@@ -11734,6 +12999,25 @@
   ],
   "12-13": [
    {
+    "name": "Trygve Haavelmo",
+    "birth_date": "1911-12-13",
+    "birth_year": 1911,
+    "category": "economist",
+    "line": {
+     "en": "Economist; won the 1989 Nobel Prize in Economics for work on probability in econometrics.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Trygve_Haavelmo",
+     "https://www.britannica.com/biography/Trygve-Haavelmo"
+    ],
+    "matched_reader_years": [
+     1971
+    ],
+    "living": false
+   },
+   {
     "name": "Dick Van Dyke",
     "birth_date": "1925-12-13",
     "birth_year": 1925,
@@ -11754,6 +13038,25 @@
    }
   ],
   "12-14": [
+   {
+    "name": "Shirley Jackson",
+    "birth_date": "1916-12-14",
+    "birth_year": 1916,
+    "category": "novelist",
+    "line": {
+     "en": "Novelist; wrote The Lottery and The Haunting of Hill House.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Shirley_Jackson",
+     "https://www.britannica.com/biography/Shirley-Jackson"
+    ],
+    "matched_reader_years": [
+     1976
+    ],
+    "living": false
+   },
    {
     "name": "Patty Duke",
     "birth_date": "1946-12-14",
@@ -11793,6 +13096,25 @@
     "matched_reader_years": [
      2012
     ]
+   },
+   {
+    "name": "Maurice Wilkins",
+    "birth_date": "1916-12-15",
+    "birth_year": 1916,
+    "category": "biophysicist",
+    "line": {
+     "en": "Physicist and biologist; shared the 1962 Nobel Prize in Medicine for work on the structure of DNA.",
+     "ar": null,
+     "arz": null
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+     "https://www.britannica.com/biography/Maurice-Wilkins"
+    ],
+    "matched_reader_years": [
+     1976
+    ],
+    "living": false
    }
   ],
   "12-16": [
