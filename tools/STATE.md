@@ -1373,3 +1373,15 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   not mention: d1 life.pressure.f 'اعمل' -> 'اعملي', d2 life/love.f 'ابعت' -> 'ابعتي'. All four
   are the same class of fix, but his instruction was to stop on a second changed string, so it
   waits for his word. Served arz_m01 is still 1a540273.
+
+## v473 - arz_m01 deployed with all four cells (2026-12-27 16:00)
+- Main confirmed all four cells are expected: the two he named (d20 and d32 boosts[2]) were the ones
+  that had been word-for-word identical to his column, so those were the ones he wanted read back;
+  d1 life.pressure.f and d2 life.love.f are the other two and are meant to ship with the rest.
+- arz_m01 2ca4b153, served and byte-identical; complete.json untouched; const V v472 -> v473;
+  commit a3a0593. Gate pass on 81 content files, 31 dates.
+- Read back out of the served file: d1 'اعملي يوم واحد كامل', d2 'ابعتي رسالة قبل ما تطلعي',
+  d20 'خصصي نصيب للطوارئ', d32 'وصّلي طبق لجارك'.
+- Note for the lane: a file arriving with more changed cells than Main names is worth a stop even
+  when the answer turns out to be go - he said as much. Keep diffing every attachment against the
+  served file before copying; it is the only thing that catches an unasked change.
