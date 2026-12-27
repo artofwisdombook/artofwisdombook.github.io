@@ -11,9 +11,14 @@ Nothing ships unless it prints "build ok".
 
 ## What the site is right now
 
-    version           aow-app-v417
+    version           aow-app-v423
     content manifest  sha256 a7f8af8c83f300f23ddaa3e62c5c346ed64d0b312c3b15dcc67a1efaecdbd1c5
                       (app/content/complete.json; the served copy has the same hash)
+    gate baseline     taken at v422, 2026-12-27 05:16, from the tree after four
+                      recoveries/rewrites and two de-stamps: 756 sections measured,
+                      349 at nine or above, 120 at twenty or above, 33 at the full 36.
+                      English per-file maximum ranges 19-36; arz median top 26 with five
+                      files at 36; ar median top 18 with six at 36.
 
 Every file in `app/content` is byte-identical to what
 https://artofwisdombook.github.io/app/content/ serves. If a clone's
@@ -45,7 +50,14 @@ https://artofwisdombook.github.io/app/content/ serves. If a clone's
 
 `skel_baseline.json` is a ratchet, not a snapshot: it is only rewritten when
 someone runs `--save-base`, so a repair cannot quietly become the new reference.
-When the reference is deliberately re-derived, say so in the commit.
+When the reference is deliberately re-derived, say so in the commit. `--save-base`
+saves even when the build has problems, prints them, and says so - a reference you
+cannot record at the moment it matters is not a reference.
+
+Two numbers are separate from the baseline and are not raised by it:
+`qa_skel.MAX_SHARED` (8 decans sharing a 4-word run, enforced on new years) and
+`build.py`'s `FRAME_TARGET` (9 decans on any one 3-word frame, the work target,
+printed per file on every build).
 
 ## Known gaps
 
