@@ -16,7 +16,7 @@
    "traits": [
     {
      "m": "You start before the plan is agreed and you do not stop to agree it.",
-     "f": "The work starts before anybody agrees the plan and it does not stop for the agreement."
+     "f": "You start before the plan is agreed and you do not stop for the agreement."
     },
     {
      "m": "A finished thing is your whole argument.",
@@ -32,7 +32,7 @@
     },
     {
      "m": "Somebody planned around a wall you had not told them about.",
-     "f": "A person planned their week around a wall they did not know was coming."
+     "f": "You let a person plan their week around a wall they did not know was coming."
     },
     {
      "m": "You take the silence of the build as respect and not as absence.",
@@ -44,15 +44,15 @@
     },
     {
      "m": "The person who waited longest hears about it last.",
-     "f": "The one who waited longest is the last to hear."
+     "f": "The one who waited longest hears it from you last."
     },
     {
      "m": "You have built something nobody asked for and called it a gift.",
-     "f": "A thing nobody asked for got built by you and named a gift."
+     "f": "You have built a thing nobody asked for and named it a gift."
     },
     {
      "m": "The foundation goes in before the family knows the house is coming.",
-     "f": "The foundation is down before anybody in the house hears about a house."
+     "f": "You put the foundation down before anybody in the house hears a house is coming."
     },
     {
      "m": "The edge shows up at the end of a build and not at the start.",
@@ -62,19 +62,19 @@
    "chals": [
     {
      "m": "Somebody asked what you were doing and you said wait.",
-     "f": "A question about what you were doing got one word back."
+     "f": "Somebody asked what you were doing and you gave one word."
     },
     {
      "m": "You finished a thing and found out it was not the one they needed.",
-     "f": "The thing got finished and it was not the thing they needed."
+     "f": "You finished a thing and it turned out not to be the one they needed."
     },
     {
      "m": "You let somebody plan a month around a wall that was not there yet.",
-     "f": "A month of somebody's plans went around a wall that was not there yet."
+     "f": "You let somebody plan a whole month around a wall that was not there yet."
     },
     {
      "m": "You explained the whole build in ten minutes after two years of silence.",
-     "f": "Two years of quiet ended in a ten-minute explanation."
+     "f": "You explained the whole build in ten minutes, after two years of your own silence."
     },
     {
      "m": "You heard your name in a decision you were not in the room for.",
@@ -86,7 +86,7 @@
     },
     {
      "m": "You were thanked for the result and nobody asked about the cost.",
-     "f": "The result got thanked and the cost was never asked about."
+     "f": "You got the thanks for the result and nobody asked about the cost."
     }
    ],
    "boosts": [
@@ -106,15 +106,15 @@
    "life": {
     "work": {
      "m": "At work you deliver a finished thing and the team had planned around something else. Say the shape early.",
-     "f": "At work a finished thing lands and the team had planned around something else. Say the shape of it early."
+     "f": "At work you deliver a finished thing and the team had planned around something else. Say the shape of it early."
     },
     "love": {
      "m": "At home the wall goes up before anybody is told. Say it while it is still a plan.",
-     "f": "At home the wall goes up before a word is said. Say it while it is still only a plan."
+     "f": "At home you put the wall up before a word is said. Say it while it is still only a plan."
     },
     "pressure": {
      "m": "Under pressure you go quiet and build and the room fills with guesses. Say one sentence a day.",
-     "f": "Under pressure the quiet comes and the room fills with guesses. Say one sentence out loud a day."
+     "f": "Under pressure you go quiet and build, and the room fills with guesses. Say one sentence out loud a day."
     }
    },
    "themes": [
@@ -226,11 +226,11 @@
     },
     {
      "m": "You say no to a good thing because a better one is coming.",
-     "f": "A good thing gets a no from you because a better one might come."
+     "f": "You say no to a good thing because a better one might come."
     },
     {
      "m": "Somebody needed your decision in March and got it in June.",
-     "f": "A decision somebody needed in March reached them in June."
+     "f": "Somebody needed your decision in March and you gave it in June."
     },
     {
      "m": "The person selling has been waiting on your answer for weeks.",
@@ -242,7 +242,7 @@
     },
     {
      "m": "You have lost a good thing to a slightly worse one that was ready.",
-     "f": "A good thing has gone to a worse one that was ready sooner."
+     "f": "You have lost a good thing to a worse one that was ready sooner."
     },
     {
      "m": "Your calm in a negotiation reads as cold to the person across the table.",
@@ -250,7 +250,7 @@
     },
     {
      "m": "The foundation came at a good price and the family paid in waiting.",
-     "f": "The foundation came cheap and the waiting was paid by everybody in the house."
+     "f": "You got the foundation at a good price and everybody in the house paid in waiting."
     },
     {
      "m": "Your edge is patience and it looks like nothing is happening.",
@@ -264,7 +264,7 @@
     },
     {
      "m": "You turned down something good and it did not come back.",
-     "f": "Something good got turned down by you and it did not come back."
+     "f": "You turned something good down and it never came back."
     },
     {
      "m": "You watched a seller wait on you and said nothing for a week.",
@@ -280,7 +280,7 @@
     },
     {
      "m": "You explained the logic of the wait after the chance had gone.",
-     "f": "The logic of the wait got explained after the chance was gone."
+     "f": "You explained the logic of the wait once the chance had gone."
     },
     {
      "m": "You took the patience as a virtue and did not count what it cost the others.",
@@ -304,15 +304,15 @@
    "life": {
     "work": {
      "m": "At work you wait for the better offer and the meetings go past. Put a day on the decision.",
-     "f": "At work the better offer gets waited for and the meetings go past. Give the decision a day."
+     "f": "At work you wait for the better offer and the meetings go past. Give the decision a day."
     },
     "love": {
      "m": "At home your waiting looks like distance. Tell the person waiting what they are waiting for.",
-     "f": "At home the waiting reads as distance. Tell the person waiting what it is they are waiting for."
+     "f": "At home your waiting reads as distance. Tell the person waiting what it is they are waiting for."
     },
     "pressure": {
      "m": "Under pressure the wait gets longer and everybody around you starts asking. Say the decision today.",
-     "f": "Under pressure the wait stretches and the people around you start asking. Name the decision today."
+     "f": "Under pressure you stretch the wait and the people around you start asking. Name the decision today."
     }
    },
    "themes": [
@@ -428,7 +428,7 @@
     },
     {
      "m": "The person who made the mistake knows you wrote it down.",
-     "f": "Whoever made the mistake knows the entry exists."
+     "f": "Whoever made the mistake knows you wrote it down."
     },
     {
      "m": "You would rather be exact than be liked in the meeting.",
@@ -436,19 +436,19 @@
     },
     {
      "m": "You keep the receipt for a kindness as carefully as for a debt.",
-     "f": "A kindness gets filed by you as carefully as a debt."
+     "f": "You file a kindness as carefully as a debt."
     },
     {
      "m": "The record outlives the argument and the person in it.",
-     "f": "The argument ends and the record keeps the person in it."
+     "f": "You keep a record that outlives the argument and the person in it."
     },
     {
      "m": "You have shown somebody a date they hoped nobody kept.",
-     "f": "A date somebody hoped was forgotten came out of your file."
+     "f": "You showed somebody a date they hoped nobody had kept."
     },
     {
      "m": "The foundation keeps the weight of every stone and says nothing about it.",
-     "f": "The foundation holds every stone's weight and never mentions the total."
+     "f": "You carry the weight of every stone in it and say nothing about the total."
     },
     {
      "m": "Your edge is accuracy and accuracy has no friends in a bad month.",
@@ -458,7 +458,7 @@
    "chals": [
     {
      "m": "You corrected somebody in front of the room and it cost them.",
-     "f": "A correction in front of the room was right and somebody else paid."
+     "f": "You corrected somebody in front of the room, and the cost to them was public."
     },
     {
      "m": "You kept a note of a thing that was settled.",
@@ -470,11 +470,11 @@
     },
     {
      "m": "You wrote down a promise somebody made in a good mood.",
-     "f": "A promise made on a good day got written down by you."
+     "f": "You wrote down a promise somebody made on a good day."
     },
     {
      "m": "You were thanked for the record and not seated at the table.",
-     "f": "The record got thanked and the table did not seat you."
+     "f": "You got thanks for the record and no seat at the table."
     },
     {
      "m": "You watched somebody discover an old entry about themselves.",
@@ -482,7 +482,7 @@
     },
     {
      "m": "You counted a kindness in the same column as a debt.",
-     "f": "A kindness got counted in the debt column by you."
+     "f": "You counted a kindness in the column marked debt."
     }
    ],
    "boosts": [
@@ -506,7 +506,7 @@
     },
     "love": {
      "m": "At home the date comes back in an argument. Ask before you bring the file.",
-     "f": "At home the date returns in an argument. Ask before the file comes out."
+     "f": "At home the date comes back in an argument. Ask before you bring the file out."
     },
     "pressure": {
      "m": "Under pressure you go to the record. Say the thing plainly without the date.",
@@ -610,19 +610,19 @@
    "traits": [
     {
      "m": "You see where a thing will break before it is built.",
-     "f": "Where a thing will break shows itself to you before it is built."
+     "f": "You can see where a thing will break before anybody builds it."
     },
     {
      "m": "The people in the situation cannot see the shape you are describing.",
-     "f": "The shape is clear to you and invisible to the people standing in it."
+     "f": "You see the shape and the people standing in it cannot."
     },
     {
      "m": "You decide for a group before the group has heard the question.",
-     "f": "A decision lands on the group before the question has reached them."
+     "f": "You decide for a group before the question reaches them."
     },
     {
      "m": "You get impatient with a detail that matters to somebody else.",
-     "f": "The detail that matters to somebody else bores you."
+     "f": "You lose patience with a detail that matters to somebody else."
     },
     {
      "m": "You have explained the wide view and watched it land as a threat.",
@@ -646,17 +646,17 @@
     },
     {
      "m": "The foundation is laid for a shape only you can see.",
-     "f": "The foundation follows a shape only you can see."
+     "f": "You lay the foundation to a shape only you can see."
     },
     {
      "m": "Your edge is the whole picture and the picture has no people in it.",
-     "f": "Your sharpness is the whole picture and the picture leaves the people out."
+     "f": "What you see is the whole picture and the picture leaves the people out."
     }
    ],
    "chals": [
     {
      "m": "You made a call for a group that had not been asked.",
-     "f": "A call got made by you for a group nobody had asked."
+     "f": "You made a call for a group that nobody had asked."
     },
     {
      "m": "You lost patience with a detail somebody needed.",
@@ -664,7 +664,7 @@
     },
     {
      "m": "You described the ending and the room heard a threat.",
-     "f": "The ending got described and the room heard a threat."
+     "f": "You described the ending, and the room heard a threat in it."
     },
     {
      "m": "You were right a year later and alone that week.",
@@ -672,7 +672,7 @@
     },
     {
      "m": "You moved somebody's life and told them afterwards.",
-     "f": "Somebody's life went in a direction and heard about it afterwards."
+     "f": "You moved somebody's life and only told them afterwards."
     },
     {
      "m": "You answered a Monday question with a five-year answer.",
@@ -680,7 +680,7 @@
     },
     {
      "m": "You drew a map and nobody could read it.",
-     "f": "A map got drawn by you and nobody could read it."
+     "f": "You drew a map that nobody could read."
     }
    ],
    "boosts": [
@@ -690,7 +690,7 @@
     },
     {
      "m": "Ask somebody what detail they need before you give the shape.",
-     "f": "Ask what detail somebody needs before the shape goes out."
+     "f": "Ask somebody which detail they need before the shape goes out."
     },
     {
      "m": "Tell one person the ending and then stop talking.",
@@ -824,7 +824,7 @@
     },
     {
      "m": "You read a room and it makes you quiet rather than loud.",
-     "f": "A room gets read by you and the reading makes you quiet."
+     "f": "You read a room and it quiets you rather than lifts you."
     },
     {
      "m": "You would rather be late and certain than early and loud.",
@@ -844,21 +844,21 @@
     },
     {
      "m": "The foundation reads the ground before the house is drawn.",
-     "f": "The foundation reads the ground before anybody draws the house."
+     "f": "You read the ground before anybody draws the house."
     },
     {
      "m": "Your edge is early information and it is useless if you keep it.",
-     "f": "Your sharpness is early information and holding it makes it useless."
+     "f": "Early information is what you get and holding it makes it useless."
     }
    ],
    "chals": [
     {
      "m": "You knew a thing for a month and said nothing.",
-     "f": "A thing you had known for a month never got said."
+     "f": "You knew a thing for a month and you said nothing."
     },
     {
      "m": "Somebody asked why you never mentioned it.",
-     "f": "Somebody asked why it was never mentioned."
+     "f": "Somebody asked you why you never mentioned it."
     },
     {
      "m": "You were right in a meeting and stayed quiet.",
@@ -866,19 +866,19 @@
     },
     {
      "m": "You held a warning until the moment had gone.",
-     "f": "A warning got held by you until the moment had gone."
+     "f": "You held a warning until the moment for it had gone."
     },
     {
      "m": "You read a room and left it without a word.",
-     "f": "A room got read and left without a word."
+     "f": "You read a room and left it saying nothing."
     },
     {
      "m": "You let a person find out you knew.",
-     "f": "A person was left to discover that you knew."
+     "f": "You let a person find out you had known."
     },
     {
      "m": "You treated early knowledge as a private thing.",
-     "f": "Early knowledge got treated as a private thing."
+     "f": "You treated early knowledge as something private."
     }
    ],
    "boosts": [
@@ -888,7 +888,7 @@
     },
     {
      "m": "Ask one person what they would do with what you know.",
-     "f": "Ask one person what they would do with what you are holding."
+     "f": "Ask somebody what they would do with what you are holding."
     },
     {
      "m": "Give a warning without a plan and let them keep it.",
@@ -898,15 +898,15 @@
    "life": {
     "work": {
      "m": "At work you know before the meeting and say it after. Say it while everybody is still there.",
-     "f": "At work the knowing comes before the meeting and the saying comes after. Say it while everybody is still sitting there."
+     "f": "At work you know before the meeting and you say it after. Say it while everybody is still sitting there."
     },
     "love": {
      "m": "At home you hear the change and keep it. Say what you picked up on.",
-     "f": "At home the change gets heard and kept. Say what you picked up on there."
+     "f": "At home you hear the change and hold it in. Say what you picked up on."
     },
     "pressure": {
      "m": "Under pressure you go quiet with what you know. Say one sentence of the whole thing.",
-     "f": "Under pressure the quiet comes over what you know. Say one sentence out of the whole thing."
+     "f": "Under pressure you go quiet with what you know. Say one sentence out of the whole thing."
     }
    },
    "themes": [
@@ -1010,7 +1010,7 @@
     },
     {
      "m": "You take a side only after you have built both of them.",
-     "f": "Both sides get built before you pick one."
+     "f": "You take a side only after you have built both sides."
     },
     {
      "m": "You would rather be correct about the balance than win the room.",
@@ -1034,7 +1034,7 @@
     },
     {
      "m": "You hear the argument and the balance and not the hurt.",
-     "f": "The hurt arrives after the balance has already been weighed."
+     "f": "The argument and the balance reach you and the hurt does not."
     },
     {
      "m": "In a room of two you are the third one taking notes.",
@@ -1042,11 +1042,11 @@
     },
     {
      "m": "The foundation does not take sides and everybody builds on it anyway.",
-     "f": "The foundation holds both sides up and picks neither."
+     "f": "You hold the foundation under both sides and pick neither."
     },
     {
      "m": "Your edge is seeing both and both is a place to stand in the middle.",
-     "f": "Your sharpness is seeing both and the middle is where it leaves you."
+     "f": "Seeing both is what you do and the middle is where it leaves you."
     }
    ],
    "chals": [
@@ -1060,15 +1060,15 @@
     },
     {
      "m": "You explained both sides to a person who was crying.",
-     "f": "Both sides got explained to somebody who was crying."
+     "f": "You laid both sides out for somebody who was crying."
     },
     {
      "m": "You called the balance neutral and it was fear.",
-     "f": "The balance got called neutral by you and it was fear."
+     "f": "You called the balance neutral when it was fear."
     },
     {
      "m": "You never said which one you thought was right.",
-     "f": "Which one was right never got said by you."
+     "f": "You never said which of them you thought was right."
     },
     {
      "m": "You were asked to choose and gave a timeline instead.",
@@ -1076,7 +1076,7 @@
     },
     {
      "m": "You kept the peace and lost the person.",
-     "f": "The peace got kept and the person was lost."
+     "f": "You kept the peace, and you lost the person."
     }
    ],
    "boosts": [
@@ -1090,13 +1090,13 @@
     },
     {
      "m": "Ask one person whether they want fairness or company.",
-     "f": "Ask one person whether they want fairness or somebody beside them."
+     "f": "Find out from one person whether they want fairness or somebody beside them."
     }
    ],
    "life": {
     "work": {
      "m": "At work you can defend the other team's plan better than they can. Say which plan you back.",
-     "f": "At work the other team's plan gets defended by you better than they manage. Say which plan has your back."
+     "f": "At work you defend the other team's plan better than they can. Say which plan you back."
     },
     "love": {
      "m": "At home a fight needs you on a side and you give a summary. Pick a side.",
@@ -1104,7 +1104,7 @@
     },
     "pressure": {
      "m": "Under pressure you go to the balance and the room hears no answer. Answer one time.",
-     "f": "Under pressure the balance is where you go and the room hears no answer. Answer one time only."
+     "f": "Under pressure you go to the balance and the room hears no answer. Answer one time only."
     }
    },
    "themes": [
@@ -1220,7 +1220,7 @@
     },
     {
      "m": "Somebody was heard by you and got nothing else.",
-     "f": "A person got heard and left with nothing more than that."
+     "f": "You heard somebody out and gave them nothing else."
     },
     {
      "m": "The people at home get what is left of your attention.",
@@ -1240,11 +1240,11 @@
     },
     {
      "m": "The foundation takes the weight of the room and never says it is tired.",
-     "f": "The foundation carries the room's weight and never mentions being tired."
+     "f": "You carry the room's weight and never say you are tired."
     },
     {
      "m": "Your edge is hearing everything and it never tells you what to do.",
-     "f": "Your sharpness is hearing everything and it says nothing about what to do with it."
+     "f": "Hearing everything is what you do and it says nothing about what to do with it."
     }
    ],
    "chals": [
@@ -1254,7 +1254,7 @@
     },
     {
      "m": "You heard a person out and never asked what they wanted.",
-     "f": "A person got heard to the end and the question was never asked."
+     "f": "You heard a person out and never asked what they wanted for themselves."
     },
     {
      "m": "You came home with nothing left to say.",
@@ -1270,7 +1270,7 @@
     },
     {
      "m": "You were thanked for listening and it was all you did.",
-     "f": "The thanks came for listening and listening was all of it."
+     "f": "You took the thanks for listening and listening was all you did."
     },
     {
      "m": "You knew the answer and let them get there the hard way.",
@@ -1280,7 +1280,7 @@
    "boosts": [
     {
      "m": "Ask what they want from you before you give them anything.",
-     "f": "Ask what they want before anything is given."
+     "f": "Ask what they want from you before you hand them anything."
     },
     {
      "m": "Put one thing of your own into a conversation this week.",
@@ -1410,7 +1410,7 @@
     },
     {
      "m": "The bed is made before the explanation has finished.",
-     "f": "By the time the explanation ends the bed is ready."
+     "f": "You make the bed before the explanation has finished."
     },
     {
      "m": "A person coming back matters more to you than a person being impressed.",
@@ -1422,7 +1422,7 @@
     },
     {
      "m": "Your family has hosted strangers and heard about it afterwards.",
-     "f": "The household has hosted strangers and heard about it after they arrived."
+     "f": "You have hosted strangers in the house and they heard about it afterwards."
     },
     {
      "m": "Somebody has asked you to say no and you said yes again.",
@@ -1438,21 +1438,21 @@
     },
     {
      "m": "The foundation holds the house and has no door of its own.",
-     "f": "The foundation carries the house and never gets a door."
+     "f": "You carry the house on a foundation that has no door of its own."
     },
     {
      "m": "Your edge is availability and it costs the people you live with.",
-     "f": "Your sharpness is being available and the people you live with pay for it."
+     "f": "Being available is what you give and the people you live with pay for it."
     }
    ],
    "chals": [
     {
      "m": "Somebody arrived at midnight and you made the bed.",
-     "f": "One person arrived at midnight and the bed got made."
+     "f": "Somebody arrived at midnight and you made up the bed."
     },
     {
      "m": "Your household found out about a guest at dinner.",
-     "f": "The household learned about a guest at dinner."
+     "f": "Your household found out there was a guest at dinner."
     },
     {
      "m": "You said yes to a request you had already refused once.",
@@ -1460,15 +1460,15 @@
     },
     {
      "m": "You turned somebody away and never told anyone.",
-     "f": "Somebody got turned away at your door and nobody heard about it."
+     "f": "You turned somebody away and told nobody."
     },
     {
      "m": "You were tired and called it hospitality.",
-     "f": "The tiredness got called hospitality by you."
+     "f": "You were tired and you called it hospitality."
     },
     {
      "m": "You gave a room to somebody who never asked whether it was free.",
-     "f": "A room went to somebody who never asked if it was free."
+     "f": "You gave up a room to somebody who never asked if it was free."
     },
     {
      "m": "The lock went on for one week and you took it off.",
@@ -1500,7 +1500,7 @@
     },
     "pressure": {
      "m": "Under pressure you say yes faster. Refuse one thing this week.",
-     "f": "Under pressure the yes comes faster. Refuse one thing and hold it."
+     "f": "Under pressure you say yes faster. Refuse one thing and hold it."
     }
    },
    "themes": [
@@ -1612,7 +1612,7 @@
     },
     {
      "m": "You act on what you noticed and you do not announce it.",
-     "f": "What you noticed moves you and the notice never gets announced."
+     "f": "What you noticed moves you and you never announce it."
     },
     {
      "m": "People find out later that you had already moved.",
@@ -1628,19 +1628,19 @@
     },
     {
      "m": "You have acted on a reading and the person never knew why.",
-     "f": "Somebody has been moved by a reading of yours and never told why."
+     "f": "You have acted on a reading and left the person without the reason."
     },
     {
      "m": "A room can feel watched without knowing by whom.",
-     "f": "A room can feel watched and never find out who was doing it."
+     "f": "A room can feel watched by you and never find out."
     },
     {
      "m": "The foundation reads the ground and the house is built on the reading.",
-     "f": "The foundation reads the ground and the house stands on that reading."
+     "f": "You read the ground and the house stands on that reading."
     },
     {
      "m": "Your edge is the undercurrent and it does its work out of sight.",
-     "f": "Your sharpness is the undercurrent and it works where nobody can see it."
+     "f": "The undercurrent is what you read and it works where nobody can see it."
     }
    ],
    "chals": [
@@ -1666,7 +1666,7 @@
     },
     {
      "m": "You kept a reading for a year and it was still right.",
-     "f": "A reading got kept for a year and was still right."
+     "f": "You kept a reading for a year and it turned out still right."
     },
     {
      "m": "You moved quietly and left somebody guessing why.",
@@ -1690,7 +1690,7 @@
    "life": {
     "work": {
      "m": "At work you read the room and move before the meeting. Say what you read.",
-     "f": "At work the room gets read and the move comes before the meeting. Say what the reading was."
+     "f": "At work you read the room and move before the meeting starts. Say what you read."
     },
     "love": {
      "m": "At home you know what is wrong and you act around it. Name it plainly once.",
@@ -1698,7 +1698,7 @@
     },
     "pressure": {
      "m": "Under pressure you go quiet and act. Say one sentence of what you noticed.",
-     "f": "Under pressure the quiet comes and the acting comes with it. Say one sentence about what you noticed."
+     "f": "Under pressure you go quiet and act. Say one sentence about what you noticed."
     }
    },
    "themes": [
@@ -1814,7 +1814,7 @@
     },
     {
      "m": "You have finished a thing before the meeting that approved it.",
-     "f": "A thing got finished before the meeting that approved it."
+     "f": "You finished a thing before the meeting that approved it."
     },
     {
      "m": "The people behind you are not slow and you treat them as slow.",
@@ -1826,7 +1826,7 @@
     },
     {
      "m": "You have started something that nobody else wanted to carry.",
-     "f": "A thing got started by you and nobody else wanted to carry it."
+     "f": "You started something that nobody else wanted to carry."
     },
     {
      "m": "The second step is where you should slow down and never do.",
@@ -1834,11 +1834,11 @@
     },
     {
      "m": "The foundation is poured before the drawing is agreed.",
-     "f": "The foundation goes down before the drawing is agreed."
+     "f": "You pour the foundation before the drawing is agreed."
     },
     {
      "m": "Your edge is the first move and the room is still at the door.",
-     "f": "Your sharpness is the first move and the room is still at the door."
+     "f": "The first move is yours and the room is still at the door."
     }
    ],
    "chals": [
@@ -1848,23 +1848,23 @@
     },
     {
      "m": "Somebody had to catch up on a decision they never made.",
-     "f": "A decision nobody made was left for somebody to catch up on."
+     "f": "Somebody had to catch up on a decision nobody had made."
     },
     {
      "m": "You finished a thing the meeting had not approved yet.",
-     "f": "A thing got finished before the meeting approved it."
+     "f": "You finished a thing the meeting had not yet approved."
     },
     {
      "m": "You called the people behind you slow.",
-     "f": "The people behind you got called slow by you."
+     "f": "You called the people behind you slow to their face."
     },
     {
      "m": "You started a thing nobody else would carry.",
-     "f": "A thing nobody else would carry got started by you."
+     "f": "You started a thing that nobody else would carry."
     },
     {
      "m": "You were three steps in and the direction was wrong.",
-     "f": "Three steps in, the direction was wrong."
+     "f": "You were three steps in before the direction turned out wrong."
     },
     {
      "m": "You were alone at the end of something you started alone.",
@@ -1896,7 +1896,7 @@
     },
     "pressure": {
      "m": "Under pressure you go faster and the room gets left behind. Slow one step.",
-     "f": "Under pressure the speed goes up and the room is left behind. Slow one step down and wait."
+     "f": "Under pressure you go faster and the room is left behind. Slow one step and wait."
     }
    },
    "themes": [
@@ -2028,11 +2028,11 @@
     },
     {
      "m": "The quiet work feels to you like nothing is happening.",
-     "f": "Nothing seems to be happening when the work is quiet."
+     "f": "You feel like nothing is happening when the work is quiet."
     },
     {
      "m": "The foundation is under the house and nobody claps for it.",
-     "f": "The foundation holds the house and gets no applause."
+     "f": "You hold the foundation under the house and nobody claps for it."
     },
     {
      "m": "Your edge shows up in front of people and goes home with them.",
@@ -2042,23 +2042,23 @@
    "chals": [
     {
      "m": "You ran a week for an audience that had gone home.",
-     "f": "A week got run for an audience that had gone home."
+     "f": "You ran a whole week for an audience that had gone home."
     },
     {
      "m": "Somebody became a spectator in their own project.",
-     "f": "Somebody was turned into a spectator of their own project."
+     "f": "You turned somebody into a spectator of their own project."
     },
     {
      "m": "You did a thing badly because nobody was watching.",
-     "f": "A thing got done badly because nobody was watching."
+     "f": "You did a thing badly because nobody was watching you."
     },
     {
      "m": "You counted the room before you counted the work.",
-     "f": "The room got counted before the work was."
+     "f": "You counted the room first and the work second."
     },
     {
      "m": "You asked who was coming before you asked what it was for.",
-     "f": "Who was coming got asked before what it was for."
+     "f": "You asked who was coming before you asked why."
     },
     {
      "m": "You were beaten and it was the best week you had.",
@@ -2066,7 +2066,7 @@
     },
     {
      "m": "You did the quiet thing and felt nothing.",
-     "f": "The quiet thing got done and nothing was felt."
+     "f": "You did the quiet thing and you felt nothing."
     }
    ],
    "boosts": [
@@ -2094,7 +2094,7 @@
     },
     "pressure": {
      "m": "Under pressure you look for a crowd. Do one thing where nobody can see it.",
-     "f": "Under pressure the crowd gets looked for. Do one thing where nobody can see it at all."
+     "f": "Under pressure you look for a crowd. Do one thing where nobody can see it at all."
     }
    },
    "themes": [
@@ -2202,11 +2202,11 @@
     },
     {
      "m": "You leave before the ending and not after it.",
-     "f": "The leaving happens before the ending for you."
+     "f": "You leave before the ending, not after it."
     },
     {
      "m": "You have never regretted a departure.",
-     "f": "No departure has been regretted by you yet."
+     "f": "You have never once regretted a departure."
     },
     {
      "m": "The people who stay are the ones who keep the thing running.",
@@ -2226,21 +2226,21 @@
     },
     {
      "m": "You have called restlessness a need for air.",
-     "f": "The restlessness has been called a need for air by you."
+     "f": "You have called the restlessness a need for air."
     },
     {
      "m": "The foundation stays where it is and lets the house move above it.",
-     "f": "The foundation stays put while everything above it moves."
+     "f": "You keep the foundation where it is and let the house move above it."
     },
     {
      "m": "Your edge is the horizon and it takes you out of rooms that were fine.",
-     "f": "Your sharpness is the horizon and it walks you out of rooms that were fine."
+     "f": "The horizon is what pulls you and it walks you out of rooms that were fine."
     }
    ],
    "chals": [
     {
      "m": "You left a good job in a good month.",
-     "f": "A good job got left in a good month."
+     "f": "You walked out of a good job in a good month."
     },
     {
      "m": "Somebody had to finish what you started and they were not asked.",
@@ -2264,7 +2264,7 @@
     },
     {
      "m": "You left and the people who stayed had to explain it.",
-     "f": "The people who stayed were left to explain the leaving."
+     "f": "You left, and the people who stayed were left to explain it."
     }
    ],
    "boosts": [
@@ -2396,7 +2396,7 @@
     },
     {
      "m": "The small amount repeated is your whole method.",
-     "f": "The small amount repeated is the whole method."
+     "f": "You repeat the small amount, and that is the whole method."
     },
     {
      "m": "You have kept a habit for six years without announcing it.",
@@ -2416,11 +2416,11 @@
     },
     {
      "m": "You check the number more often than you check the people.",
-     "f": "The number gets checked more often than the people do."
+     "f": "You check the number more often than you check on the people."
     },
     {
      "m": "Somebody asked for something now and got a plan instead.",
-     "f": "A request for something now came back as a plan."
+     "f": "Somebody asked for something now and you gave them a plan."
     },
     {
      "m": "You would rather be slow and certain than fast and lucky.",
@@ -2428,7 +2428,7 @@
     },
     {
      "m": "The foundation goes down one stone at a time and nobody watches.",
-     "f": "The foundation goes in stone by stone with nobody watching."
+     "f": "You put the foundation down one stone at a time where nobody watches."
     },
     {
      "m": "Your edge is patience and patience is paid for by somebody else's present.",
@@ -2446,19 +2446,19 @@
     },
     {
      "m": "You kept a habit six years past the point it worked.",
-     "f": "A habit ran six years past the point where it worked."
+     "f": "You kept a habit for six years past the point where it worked."
     },
     {
      "m": "You checked the number and not the room.",
-     "f": "The number got checked and the room did not."
+     "f": "You checked the number and you did not check the room."
     },
     {
      "m": "You gave a plan to a person who asked for a thing.",
-     "f": "A person asked for a thing and got a plan."
+     "f": "You handed a plan to somebody who had asked for a thing."
     },
     {
      "m": "You called the household patience a shared decision.",
-     "f": "The household's patience got called a shared decision by you."
+     "f": "You called the patience in the house a shared decision."
     },
     {
      "m": "You got there and the people who waited had changed.",
@@ -2482,7 +2482,7 @@
    "life": {
     "work": {
      "m": "At work you save the budget and the team waits a quarter. Say what the wait buys.",
-     "f": "At work the budget gets saved and the team waits a quarter. Say what the wait buys them."
+     "f": "At work you save the budget and the team waits a quarter. Say what the wait buys them."
     },
     "love": {
      "m": "At home the present is thin and the future is fat. Spend on this month.",
@@ -2490,7 +2490,7 @@
     },
     "pressure": {
      "m": "Under pressure you tighten and the room feels it. Loosen one thing.",
-     "f": "Under pressure the grip tightens and the room feels it. Loosen one thing you are holding."
+     "f": "Under pressure you tighten your grip and the room feels it. Loosen one thing you are holding."
     }
    },
    "themes": [
@@ -2618,7 +2618,7 @@
     },
     {
      "m": "You have redone work that was already paid for.",
-     "f": "Paid work has been redone by you at your own cost."
+     "f": "You have redone work that had already been paid for."
     },
     {
      "m": "A compliment about the thing lands on the flaw instead.",
@@ -2626,7 +2626,7 @@
     },
     {
      "m": "The foundation is never seen and never quite finished.",
-     "f": "The foundation is finished by nobody and seen by nobody."
+     "f": "You never call the foundation finished and nobody ever sees it."
     },
     {
      "m": "Your edge is the eye for the flaw and it spoils the good enough.",
@@ -2636,19 +2636,19 @@
    "chals": [
     {
      "m": "You kept a finished thing back for another year.",
-     "f": "A finished thing got kept back another year."
+     "f": "You held a finished thing back for a second year."
     },
     {
      "m": "Somebody stopped asking when it would be done.",
-     "f": "The question of when it would be done stopped being asked."
+     "f": "Somebody stopped asking you when it would be done."
     },
     {
      "m": "You redid work nobody had complained about.",
-     "f": "Work nobody complained about got redone."
+     "f": "You redid work that nobody had complained about."
     },
     {
      "m": "You gave a nearly good thing away and it was loved.",
-     "f": "A nearly good thing got given away and it was loved."
+     "f": "You gave a nearly good thing away and somebody loved it."
     },
     {
      "m": "You called it standards and the room called it delay.",
@@ -2674,7 +2674,7 @@
     },
     {
      "m": "Ask somebody whether the flaw they see is the one you see.",
-     "f": "Ask one person if the flaw they see is the one you see."
+     "f": "Ask somebody if the flaw they see is the one you see."
     }
    ],
    "life": {
@@ -2688,7 +2688,7 @@
     },
     "pressure": {
      "m": "Under pressure you redo instead of ship. Ship one thing as it is.",
-     "f": "Under pressure the redo comes instead of the send. Send one thing out as it is."
+     "f": "Under pressure you redo instead of send. Send one thing out as it is."
     }
    },
    "themes": [
@@ -2796,7 +2796,7 @@
     },
     {
      "m": "You have changed a lock and not told the person who had the key.",
-     "f": "A lock has been changed by you and the key holder was not told."
+     "f": "You have changed a lock and not told whoever had the key."
     },
     {
      "m": "People mistake the boundary for coldness and you let them.",
@@ -2812,7 +2812,7 @@
     },
     {
      "m": "The people inside know the rules and the people outside guess them.",
-     "f": "The rules are known inside and guessed outside."
+     "f": "You let the people inside know the rules and the people outside guess."
     },
     {
      "m": "You have said yes once and regretted it for a year.",
@@ -2820,11 +2820,11 @@
     },
     {
      "m": "A boundary you never say out loud is not a boundary.",
-     "f": "An unspoken boundary is one nobody can keep."
+     "f": "You keep a boundary unspoken and nobody can keep it."
     },
     {
      "m": "The foundation has edges and nobody builds past them.",
-     "f": "The foundation has edges and the building stops there."
+     "f": "You give the foundation edges and the building stops there."
     },
     {
      "m": "Your edge is the line and the line does not move for a good reason.",
@@ -2834,11 +2834,11 @@
    "chals": [
     {
      "m": "You changed a lock and did not say so.",
-     "f": "A lock got changed and nobody was told."
+     "f": "You changed a lock and said nothing about it."
     },
     {
      "m": "Somebody found the door shut and did not know why.",
-     "f": "The door was found shut by somebody who did not know why."
+     "f": "Somebody found the door shut and had no idea why."
     },
     {
      "m": "You said no early and lost the invitation.",
@@ -2846,19 +2846,19 @@
     },
     {
      "m": "You kept a person outside for a reason you never gave.",
-     "f": "A person stayed outside for a reason never given."
+     "f": "You kept a person outside and never gave a reason."
     },
     {
      "m": "You called a boundary cold and it was fear.",
-     "f": "A boundary got called cold and it was fear."
+     "f": "You called your boundary cold, and it was fear."
     },
     {
      "m": "You said yes once and paid for it a year.",
-     "f": "One yes got paid for over a year."
+     "f": "You said yes once and paid for it for a year."
     },
     {
      "m": "You had a line and never said it out loud.",
-     "f": "A line existed and never got said out loud."
+     "f": "You had a line and you never said it out loud."
     }
    ],
    "boosts": [
@@ -2886,7 +2886,7 @@
     },
     "pressure": {
      "m": "Under pressure you lock the door instead of saying the rule. Say the rule once out loud.",
-     "f": "Under pressure the door gets locked instead of the rule being said. Say the rule aloud once."
+     "f": "Under pressure you lock the door instead of saying the rule. Say the rule aloud once."
     }
    },
    "themes": [
@@ -3002,11 +3002,11 @@
     },
     {
      "m": "The people thinking slowly get skipped and they know it.",
-     "f": "The slow thinkers get skipped by you and they notice."
+     "f": "You skip the slow thinkers and they notice."
     },
     {
      "m": "You have finished a meeting in the first ten minutes.",
-     "f": "A meeting has been finished by you in the first ten minutes."
+     "f": "You have finished a meeting in its first ten minutes."
     },
     {
      "m": "You have been told you are fast as if it were a warning.",
@@ -3022,7 +3022,7 @@
     },
     {
      "m": "The foundation is solved before the house is drawn.",
-     "f": "The foundation gets worked out before anybody draws the house."
+     "f": "You work the foundation out before anybody draws the house."
     },
     {
      "m": "Your edge is speed and speed leaves the slow ones behind.",
@@ -3036,7 +3036,7 @@
     },
     {
      "m": "You left a meeting once the hard part was solved.",
-     "f": "A meeting got left once the hard part was solved."
+     "f": "You left a meeting as soon as the hard part was solved."
     },
     {
      "m": "Somebody said you were fast and it did not sound like praise.",
@@ -3044,19 +3044,19 @@
     },
     {
      "m": "You skipped a person who was still thinking.",
-     "f": "A person who was still thinking got skipped."
+     "f": "You skipped a person who was still thinking it through."
     },
     {
      "m": "You started a new thing the week the old one started working.",
-     "f": "A new thing got started the week the old one started working."
+     "f": "You started a new thing in the week the old one started working."
     },
     {
      "m": "You finished the smallest open thing and felt nothing.",
-     "f": "The smallest open thing got finished and nothing was felt."
+     "f": "You finished the smallest open thing and you felt nothing."
     },
     {
      "m": "You solved a thing in your head and never wrote it down.",
-     "f": "A thing got solved in your head and never written down."
+     "f": "You solved a thing in your head and put none of it on paper."
     }
    ],
    "boosts": [
@@ -3084,7 +3084,7 @@
     },
     "pressure": {
      "m": "Under pressure you go faster and the room goes quiet. Slow one answer down.",
-     "f": "Under pressure the speed goes up and the room goes quiet. Slow one answer down to half speed."
+     "f": "Under pressure you go faster and the room goes quiet. Slow one answer down to half speed."
     }
    },
    "themes": [
@@ -3220,7 +3220,7 @@
     },
     {
      "m": "The foundation is warm under the house and nobody counts it.",
-     "f": "The foundation is warm and nobody puts it in the count."
+     "f": "You keep the foundation warm and nobody counts it."
     },
     {
      "m": "Your edge is charm and it gets you liked instead of counted.",
@@ -3238,7 +3238,7 @@
     },
     {
      "m": "You charmed a person you would not hire.",
-     "f": "A person you would not hire got charmed by you."
+     "f": "You charmed a person you would never hire."
     },
     {
      "m": "You were liked and not counted and you knew it.",
@@ -3246,15 +3246,15 @@
     },
     {
      "m": "You said the true unpopular thing and the room cooled.",
-     "f": "The true unpopular thing got said and the room cooled."
+     "f": "You said the true unpopular thing and the room went cold."
     },
     {
      "m": "You gave an evening and never gave a place.",
-     "f": "An evening got given and a place never did."
+     "f": "You gave an evening and you never gave a place."
     },
     {
      "m": "The one you never charmed did the work.",
-     "f": "The work got done by the one you never charmed."
+     "f": "The one you never charmed was the one who did the work."
     }
    ],
    "boosts": [
@@ -3394,11 +3394,11 @@
     },
     {
      "m": "You have softened one side's words and not told them.",
-     "f": "One side's words have been softened by you without a note."
+     "f": "You have softened one side's words and said nothing to them."
     },
     {
      "m": "The two of them have never had a conversation without you in it.",
-     "f": "A conversation between them has never happened without you."
+     "f": "You have never let the two of them have a conversation without you in it."
     },
     {
      "m": "You like being the only place the truth is kept.",
@@ -3406,11 +3406,11 @@
     },
     {
      "m": "You have translated a thing wrongly and let it stand.",
-     "f": "A wrong version has gone out from you and stayed."
+     "f": "You have translated a thing wrongly and let it stay that way."
     },
     {
      "m": "The two sides each think the other agreed.",
-     "f": "Each side believes the other one agreed."
+     "f": "You leave each side believing the other agreed."
     },
     {
      "m": "You would rather be needed than be replaced by a direct line.",
@@ -3418,7 +3418,7 @@
     },
     {
      "m": "The foundation holds two walls that do not touch.",
-     "f": "The foundation carries two walls that never touch."
+     "f": "You hold a foundation under two walls that never touch."
     },
     {
      "m": "Your edge is the middle and the middle is a place you can stay forever.",
@@ -3428,7 +3428,7 @@
    "chals": [
     {
      "m": "You softened a sentence and the other side never knew.",
-     "f": "A sentence got softened and the other side never knew."
+     "f": "You softened a sentence and the other side never knew it."
     },
     {
      "m": "Two people still cannot talk without you in the room.",
@@ -3436,7 +3436,7 @@
     },
     {
      "m": "You kept a wrong translation because it kept the peace.",
-     "f": "A wrong translation got kept because it kept the peace."
+     "f": "You kept a wrong translation going because it kept the peace."
     },
     {
      "m": "You were trusted by both and told neither the whole thing.",
@@ -3448,11 +3448,11 @@
     },
     {
      "m": "You left the room and the two of them went quiet.",
-     "f": "The room got left and the two of them went quiet."
+     "f": "You left the room and the two of them fell quiet."
     },
     {
      "m": "You translated what was said and not what was meant.",
-     "f": "What was said got translated and not what was meant."
+     "f": "You translated what was said and left what was meant alone."
     }
    ],
    "boosts": [
@@ -3472,15 +3472,15 @@
    "life": {
     "work": {
      "m": "At work you translate between two teams and both trust you. Say the thing you softened.",
-     "f": "At work the translating happens between two teams and both trust you. Say the sentence you softened."
+     "f": "At work you translate between two teams and both trust you. Say the sentence you softened."
     },
     "love": {
      "m": "At home you translate between people who love each other. Let them speak once.",
-     "f": "At home the translating happens between people who love each other. Let them talk without you once."
+     "f": "At home you translate between people who love each other. Let them talk without you once."
     },
     "pressure": {
      "m": "Under pressure you step into the middle. Step out once.",
-     "f": "Under pressure the middle is where you step. Step out of it once."
+     "f": "Under pressure you step into the middle. Step out of it once."
     }
    },
    "themes": [
@@ -3580,7 +3580,7 @@
    "traits": [
     {
      "m": "You step in before the request has been made.",
-     "f": "The step comes before anybody has asked."
+     "f": "You step in before anybody has asked."
     },
     {
      "m": "The person behind you is safe and now owes something.",
@@ -3600,7 +3600,7 @@
     },
     {
      "m": "You have been resented for a thing you did to help.",
-     "f": "A kindness of yours has turned into resentment."
+     "f": "People have resented you for something you did to help them."
     },
     {
      "m": "The people you protect stop telling you hard things.",
@@ -3616,7 +3616,7 @@
     },
     {
      "m": "The foundation holds the wall and the wall never thanks it.",
-     "f": "The foundation holds the wall and the wall does not thank it."
+     "f": "You hold the wall up and the wall never thanks you."
     },
     {
      "m": "Your edge is the first step and it writes a bill nobody signed.",
@@ -3638,7 +3638,7 @@
     },
     {
      "m": "You stepped in before anybody had asked.",
-     "f": "The step came before the asking."
+     "f": "You stepped in before a single person had asked."
     },
     {
      "m": "The person you protected stopped telling you things.",
@@ -3646,7 +3646,7 @@
     },
     {
      "m": "You called in a debt you had never named.",
-     "f": "A debt you never named got called in."
+     "f": "You called in a debt you had never named to anybody."
     },
     {
      "m": "You were thanked and it sounded like a payment.",
@@ -3670,15 +3670,15 @@
    "life": {
     "work": {
      "m": "At work you cover for somebody and the debt lands quietly. Ask before you cover.",
-     "f": "At work the cover happens and the debt lands quietly. Ask about it first."
+     "f": "At work you cover for somebody and the debt lands quietly. Ask about it first."
     },
     "love": {
      "m": "At home the help arrives before the asking. Ask once.",
-     "f": "At home help turns up before the asking. Ask about it once."
+     "f": "At home you help before anybody asks. Ask about it once."
     },
     "pressure": {
      "m": "Under pressure you step in and the bill goes out. Let one person stand.",
-     "f": "Under pressure the step in happens and the bill goes out. Let one person stay standing."
+     "f": "Under pressure you step in and the bill goes out. Let one person stay standing."
     }
    },
    "themes": [
@@ -3786,15 +3786,15 @@
     },
     {
      "m": "The seat at your table stays set for somebody who moved out.",
-     "f": "Somebody who moved out still has a seat set at your table."
+     "f": "You keep a seat set for somebody who moved out."
     },
     {
      "m": "You keep the door unlocked and mention it to nobody.",
-     "f": "The door stays unlocked and you say nothing about it."
+     "f": "You keep the door unlocked and you mention it to nobody."
     },
     {
      "m": "You paid the last instalment on a thing that had already ended.",
-     "f": "A thing that had ended got its last instalment from you."
+     "f": "You paid the last instalment on something that had already ended."
     },
     {
      "m": "You kept a promise to somebody who had released you from it.",
@@ -3802,7 +3802,7 @@
     },
     {
      "m": "Being let go of does not register with you.",
-     "f": "A letting go does not register with you at all."
+     "f": "You do not register being let go of at all."
     },
     {
      "m": "You would rather carry a thing than say it is finished.",
@@ -3818,13 +3818,13 @@
     },
     {
      "m": "Your loyalty has no exit and the ones who tried it know.",
-     "f": "There is no exit in your loyalty and the ones who tried know it."
+     "f": "You keep a loyalty with no exit in it and the ones who tried know."
     }
    ],
    "chals": [
     {
      "m": "You kept a friendship going alone for years.",
-     "f": "For years a friendship went on with only you in it."
+     "f": "You kept a friendship going by yourself for years."
     },
     {
      "m": "Somebody told you they were done and you kept the place for them.",
@@ -3832,11 +3832,11 @@
     },
     {
      "m": "You called a person who had stopped calling you.",
-     "f": "A person who had stopped calling got a call from you."
+     "f": "You called a person who had stopped calling you long ago."
     },
     {
      "m": "You paid for something that had finished a long time before.",
-     "f": "Something that had finished long before still got paid for by you."
+     "f": "You kept paying for something that had finished long before."
     },
     {
      "m": "You held a promise that the other one had let go.",
@@ -3844,7 +3844,7 @@
     },
     {
      "m": "You kept a seat empty in case they came back.",
-     "f": "In case they came back a seat stayed empty."
+     "f": "You kept a seat empty in case they came back one day."
     },
     {
      "m": "You found out they had not been coming for months.",
@@ -3868,7 +3868,7 @@
    "life": {
     "work": {
      "m": "At work you keep a project alive that everybody else has left. Let one end.",
-     "f": "At work a project everybody else left stays alive with you. Let one of them finish."
+     "f": "At work you keep a project alive that everybody else has left. Let one of them finish."
     },
     "love": {
      "m": "At home the seat stays set. Ask whether anybody is coming.",
@@ -3876,7 +3876,7 @@
     },
     "pressure": {
      "m": "Under pressure you hold a thing together alone. Say it is finished.",
-     "f": "Under pressure the holding together is yours alone. Say out loud that it is finished."
+     "f": "Under pressure you hold a thing together alone. Say out loud that it is finished."
     }
    },
    "themes": [
@@ -3988,11 +3988,11 @@
     },
     {
      "m": "You have blamed the traffic for a mood you picked up indoors.",
-     "f": "The traffic has taken the blame for a mood you picked up in a room."
+     "f": "You have blamed the traffic for a mood that came from indoors."
     },
     {
      "m": "Nobody has ever asked how the evening landed on you.",
-     "f": "How an evening landed on you has never been asked."
+     "f": "Nobody has ever asked you how an evening landed on you."
     },
     {
      "m": "What you never say out loud goes to the person with the least to do with it.",
@@ -4008,7 +4008,7 @@
     },
     {
      "m": "Somebody offered to hold something for you and you made a joke.",
-     "f": "An offer to hold something for you got a joke back."
+     "f": "You have made a joke of somebody offering to hold something for you."
     },
     {
      "m": "The one who tried to be your harbor has been outside since.",
@@ -4030,7 +4030,7 @@
     },
     {
      "m": "You got angry at the person who had done the least.",
-     "f": "The person who had done the least got your anger."
+     "f": "You got angry at the person who had done the least of it."
     },
     {
      "m": "Somebody asked how you were and you gave them the room's answer.",
@@ -4038,11 +4038,11 @@
     },
     {
      "m": "You turned down help with a joke.",
-     "f": "Help got turned down with a joke from you."
+     "f": "You turned help down with a joke."
     },
     {
      "m": "You found out later what you had been carrying all evening.",
-     "f": "What you carried all evening showed up later."
+     "f": "You only found out later what you had been carrying all evening."
     },
     {
      "m": "You were the last to know you had been doing it again.",
@@ -4066,7 +4066,7 @@
    "life": {
     "work": {
      "m": "At work you take the temperature of the meeting. Say your own number first.",
-     "f": "At work the meeting's temperature reaches you first. Give your own number first."
+     "f": "At work you take the temperature of the meeting first. Give your own number first."
     },
     "love": {
      "m": "At home the first of you is what they are waiting for. Give it early.",
@@ -4074,7 +4074,7 @@
     },
     "pressure": {
      "m": "Under pressure you calm the room and the anger goes to the safest person. Take it somewhere else.",
-     "f": "Under pressure the calming is yours and the anger lands on the safest person. Carry it out of the room."
+     "f": "Under pressure you calm the room and the anger lands on the safest person. Carry it out of the room."
     }
    },
    "themes": [
@@ -4206,7 +4206,7 @@
     },
     {
      "m": "You have never mentioned the crash after the room empties.",
-     "f": "The crash after the room empties has never been mentioned."
+     "f": "You have never mentioned the crash that comes when the room empties."
     },
     {
      "m": "The person who loves you quietly has been asked to take second place.",
@@ -4220,11 +4220,11 @@
    "chals": [
     {
      "m": "You gave a stranger your best hour and your own people got the rest.",
-     "f": "A stranger got your best hour and your own people got what was left."
+     "f": "You gave a stranger your best hour and your own people got whatever was left."
     },
     {
      "m": "You were told you were too much and you went quieter for a day.",
-     "f": "Being called too much made you quieter for a day."
+     "f": "You were called too much and you went quieter for a day."
     },
     {
      "m": "You counted what came back from somebody who had nothing to give.",
@@ -4232,19 +4232,19 @@
     },
     {
      "m": "You performed being fine in front of the people who would have helped.",
-     "f": "In front of the people who would have helped you performed being fine."
+     "f": "You performed being fine in front of the people who would have helped you."
     },
     {
      "m": "You handled the empty room alone and told nobody.",
-     "f": "The empty room was handled alone and nobody was told."
+     "f": "You handled the empty room alone and told nobody about it."
     },
     {
      "m": "You made somebody ask twice for an evening of yours.",
-     "f": "Somebody had to ask twice for an evening of yours."
+     "f": "You made somebody ask you twice for an evening."
     },
     {
      "m": "You believed a compliment from a room more than one from a person.",
-     "f": "A compliment from a room landed harder than one from a person."
+     "f": "You believed a compliment from a room sooner than one from a person."
     }
    ],
    "boosts": [
@@ -4264,7 +4264,7 @@
    "life": {
     "work": {
      "m": "At work you are at your best in the room. Ask what the quiet ones saw.",
-     "f": "At work the room gets your best. Ask the quiet ones what they saw."
+     "f": "At work you are at your best in the room. Ask the quiet ones what they saw."
     },
     "love": {
      "m": "At home the leftover version arrives. Give one evening before the lights.",
@@ -4272,7 +4272,7 @@
     },
     "pressure": {
      "m": "Under pressure you perform calm and go home empty. Show one person the empty part.",
-     "f": "Under pressure the calm gets performed and home gets the empty. Show one person what is left."
+     "f": "Under pressure you perform calm and go home empty. Show one person what is left."
     }
    },
    "themes": [
@@ -4388,7 +4388,7 @@
     },
     {
      "m": "Nobody has been told the arithmetic you do not do.",
-     "f": "The sum you never add up has never been mentioned."
+     "f": "Nobody has been told the arithmetic you never do."
     },
     {
      "m": "The friend who was your equal is now somebody you are helping.",
@@ -4396,11 +4396,11 @@
     },
     {
      "m": "You have made a person bigger and smaller in the same move.",
-     "f": "A person got bigger and smaller from you in one move."
+     "f": "You have made a person bigger and smaller with one move."
     },
     {
      "m": "You keep the credit loose until somebody forgets to hand it back.",
-     "f": "The credit stays loose until somebody forgets to give it back."
+     "f": "You keep the credit loose until somebody forgets to hand it back to you."
     },
     {
      "m": "You have counted a gift after the person stopped saying thank you.",
@@ -4422,7 +4422,7 @@
     },
     {
      "m": "You gave money you did not have and worked the difference.",
-     "f": "Money you did not have went out and you worked the difference."
+     "f": "You gave money you did not have and worked off the difference."
     },
     {
      "m": "You made a friend into a project without asking.",
@@ -4430,7 +4430,7 @@
     },
     {
      "m": "You kept the credit for a thing somebody else did.",
-     "f": "A thing somebody else did kept your name on it."
+     "f": "You kept the credit on a thing somebody else had done."
     },
     {
      "m": "You stopped being invited and started being the one who pays.",
@@ -4442,7 +4442,7 @@
     },
     {
      "m": "You never let anybody host you properly.",
-     "f": "Nobody has been allowed to host you properly."
+     "f": "You have never once let anybody host you properly."
     }
    ],
    "boosts": [
@@ -4462,15 +4462,15 @@
    "life": {
     "work": {
      "m": "At work you back people and the backing makes them yours. Back one without a name on it.",
-     "f": "At work the backing you give makes people yours. Back one with no name attached."
+     "f": "At work you back people and the backing makes them yours. Back one with no name on it."
     },
     "love": {
      "m": "At home you provide and the providing does the talking. Ask what they want instead.",
-     "f": "At home the providing talks for you. Ask what they wanted instead."
+     "f": "At home you provide and the providing does the talking. Ask what they wanted instead."
     },
     "pressure": {
      "m": "Under pressure you promise more and the room gets warmer. Say nothing you cannot deliver.",
-     "f": "Under pressure the promises get bigger and the room gets warmer. Promise only what you can carry."
+     "f": "Under pressure you promise more and the room gets warmer. Promise only what you can carry."
     }
    },
    "themes": [
@@ -4586,15 +4586,15 @@
     },
     {
      "m": "You have taken a fight that was somebody else's to have.",
-     "f": "A fight that belonged to somebody else got taken up by you."
+     "f": "You have taken up a fight that belonged to somebody else."
     },
     {
      "m": "You have spoken for a person who was standing right there.",
-     "f": "Somebody standing right there got spoken for by you."
+     "f": "You have spoken for a person standing right there."
     },
     {
      "m": "Enemies you did not need were made in a good cause.",
-     "f": "A good cause made enemies you did not need."
+     "f": "You have made enemies you did not need, all in a good cause."
     },
     {
      "m": "The fight gets won and nobody checks how you are.",
@@ -4602,7 +4602,7 @@
     },
     {
      "m": "You have defended somebody who had already left the argument.",
-     "f": "Somebody who had left the argument got defended by you anyway."
+     "f": "You have defended somebody who had already walked out of the argument."
     },
     {
      "m": "You call it principle when it has become exhaustion.",
@@ -4616,15 +4616,15 @@
    "chals": [
     {
      "m": "You defended somebody loudly and the details came out wrong.",
-     "f": "A loud defence went out and the details came out wrong."
+     "f": "You defended somebody loudly and the details came out wrong afterwards."
     },
     {
      "m": "You made an enemy in a fight that was not yours.",
-     "f": "A fight that was not yours made you an enemy."
+     "f": "You made an enemy in a fight that was never yours."
     },
     {
      "m": "You told a person's story to a room without asking.",
-     "f": "Somebody's story reached a room without their asking."
+     "f": "You told a person's story to a room without asking them."
     },
     {
      "m": "You stood up for somebody who had already walked away.",
@@ -4646,7 +4646,7 @@
    "boosts": [
     {
      "m": "Ask one person whether they want you in front of them.",
-     "f": "Ask one person if they want you in front."
+     "f": "Ask somebody if they want you in front."
     },
     {
      "m": "Tell one person what a fight has cost you.",
@@ -4660,15 +4660,15 @@
    "life": {
     "work": {
      "m": "At work you take the front in a room that will not remember it. Pick one.",
-     "f": "At work the front gets taken in a room that will forget. Pick one of them."
+     "f": "At work you take the front in a room that will forget. Pick one of them."
     },
     "love": {
      "m": "At home you defend the people who live there. Ask what they wanted defended.",
-     "f": "At home the people who live there get defended. Ask them what they wanted defended."
+     "f": "At home you defend the people who live there. Ask what they wanted you to defend."
     },
     "pressure": {
      "m": "Under pressure you stand up and the cost stays quiet. Say the cost out loud.",
-     "f": "Under pressure standing up is the move and the cost stays quiet. Say out loud what it has cost you."
+     "f": "Under pressure you stand up and the cost stays quiet. Say out loud what it has cost you."
     }
    },
    "themes": [
@@ -4776,7 +4776,7 @@
     },
     {
      "m": "Nobody has been told how much of it you redid.",
-     "f": "How much you redid has never been told to anybody."
+     "f": "Nobody has ever been told how much of it you redid."
     },
     {
      "m": "You would rather be tired than be the one who complained.",
@@ -4788,7 +4788,7 @@
     },
     {
      "m": "You have measured somebody at home with a work standard.",
-     "f": "A work standard has been doing the measuring at home."
+     "f": "You have measured somebody at home by a work standard."
     },
     {
      "m": "The correction is free and you pay for it in sleep.",
@@ -4796,7 +4796,7 @@
     },
     {
      "m": "You have finished a thing twice and shown it once.",
-     "f": "A thing got finished twice and shown once."
+     "f": "You have finished a thing twice and shown it only once."
     },
     {
      "m": "You are the only one who knows how close it came to wrong.",
@@ -4814,7 +4814,7 @@
    "chals": [
     {
      "m": "You redid somebody's work at night and said nothing.",
-     "f": "At night somebody's work got redone and nothing was said."
+     "f": "You redid somebody's work at night and said nothing about it."
     },
     {
      "m": "You let a person believe they can do a thing they cannot.",
@@ -4822,23 +4822,23 @@
     },
     {
      "m": "You found the error and fixed it instead of naming it.",
-     "f": "The error got found and fixed and never named."
+     "f": "You found the error, fixed it, and never named it."
     },
     {
      "m": "You stayed up rather than have the conversation.",
-     "f": "A conversation was avoided and a night was spent instead."
+     "f": "You stayed up all night rather than have the conversation."
     },
     {
      "m": "You took the blame for a delay you had prevented.",
-     "f": "A delay you had prevented still landed on you."
+     "f": "You took the blame for a delay you had already prevented."
     },
     {
      "m": "You were blamed for the mood in a room you had improved.",
-     "f": "The mood got blamed on you in a room you had improved."
+     "f": "You were blamed for the mood in a room you had made better."
     },
     {
      "m": "You counted the thanks and the count was short.",
-     "f": "The thanks came in short of the count."
+     "f": "You counted the thanks and came up short."
     }
    ],
    "boosts": [
@@ -4858,15 +4858,15 @@
    "life": {
     "work": {
      "m": "At work you redo instead of saying. Say it once this week and leave it.",
-     "f": "At work the redoing happens instead of the saying. Say one out loud this week."
+     "f": "At work you redo instead of saying. Say one out loud this week."
     },
     "love": {
      "m": "At home a work standard is doing the measuring. Leave one thing unmeasured.",
-     "f": "At home the measuring comes from work. Let one thing go unmeasured."
+     "f": "At home a work standard does the measuring. Let one thing go unmeasured."
     },
     "pressure": {
      "m": "Under pressure the work comes home. Leave one thing unfinished.",
-     "f": "Under pressure the work follows you home. Let one thing stay unfinished."
+     "f": "Under pressure you take the work home. Let one thing stay unfinished."
     }
    },
    "themes": [
@@ -4982,15 +4982,15 @@
     },
     {
      "m": "You keep the list of what somebody got wrong and never show it.",
-     "f": "The list of what somebody got wrong is kept and never shown."
+     "f": "You keep the list of what somebody got wrong and you never show it."
     },
     {
      "m": "You have been asked to wait before saying it.",
-     "f": "Being asked to wait before you say it has happened more than once."
+     "f": "People have asked you to wait before you say it, more than once."
     },
     {
      "m": "The one who fails the rule never learns the rule.",
-     "f": "Whoever fails the rule never gets told the rule."
+     "f": "You keep the rule from the one who fails it."
     },
     {
      "m": "You call it holding a standard and the room calls it something else.",
@@ -4998,7 +4998,7 @@
     },
     {
      "m": "The group has learned to bring you the finished thing only.",
-     "f": "Only finished things get brought to you now."
+     "f": "You have taught the group to bring you the finished thing only."
     },
     {
      "m": "You are right about the flaw and wrong about the timing.",
@@ -5012,23 +5012,23 @@
    "chals": [
     {
      "m": "You marked a thing down and never told the person.",
-     "f": "A thing got marked down and the person was never told."
+     "f": "You marked a thing down and never told the person it was marked."
     },
     {
      "m": "You judged somebody by a rule you had not said.",
-     "f": "A rule you had not said did the judging."
+     "f": "You judged somebody by a rule you had never said out loud."
     },
     {
      "m": "You killed a plan in four minutes and the plan was somebody's.",
-     "f": "A plan died in four minutes and it was somebody's."
+     "f": "You killed a plan in four minutes, and it was somebody's plan."
     },
     {
      "m": "You found the flaw and skipped the part that was working.",
-     "f": "The flaw got found and the working part got skipped."
+     "f": "You found the flaw and skipped over the part that was working."
     },
     {
      "m": "You waited when you were asked and the waiting was loud.",
-     "f": "The waiting you were asked for was loud."
+     "f": "You waited when you were asked and the waiting made noise."
     },
     {
      "m": "You were right and the room got quieter.",
@@ -5036,7 +5036,7 @@
     },
     {
      "m": "You never told anybody what the standard was.",
-     "f": "What the standard was never got said to anybody."
+     "f": "You never told anybody what the standard actually was."
     }
    ],
    "boosts": [
@@ -5168,7 +5168,7 @@
     },
     {
      "m": "You keep your own working order quietly and nobody sees the work.",
-     "f": "Your working order is kept quietly and the work is never seen."
+     "f": "You keep your own working order quietly and nobody ever sees the work."
     },
     {
      "m": "You spend more on a repair than the thing is worth and call it principle.",
@@ -5176,7 +5176,7 @@
     },
     {
      "m": "You have put years into a thing that any reasonable person would retire.",
-     "f": "Years have gone into a thing a reasonable person would have retired."
+     "f": "You have put years into something any reasonable person would have retired."
     },
     {
      "m": "You can tell what is worth saving and you say it late.",
@@ -5188,7 +5188,7 @@
     },
     {
      "m": "You have kept a friendship alive that the other one had ended.",
-     "f": "A friendship the other one ended has been kept alive by you."
+     "f": "You have kept a friendship alive that the other one had already ended."
     },
     {
      "m": "Somebody will inherit this and the inheritance is work.",
@@ -5196,7 +5196,7 @@
     },
     {
      "m": "You have repaired a thing until the repair became the thing.",
-     "f": "The repair grew until it became the thing itself."
+     "f": "You have repaired a thing until the repair became the thing itself."
     },
     {
      "m": "You would rather be tired than let something go.",
@@ -5210,7 +5210,7 @@
    "chals": [
     {
      "m": "You spent a month on something a shop would have thrown out.",
-     "f": "A month went into something a shop would have thrown out."
+     "f": "You spent a whole month on something a shop would have thrown out."
     },
     {
      "m": "You kept a friendship going that the other had ended.",
@@ -5218,15 +5218,15 @@
     },
     {
      "m": "You called a repair a principle and it was half a refusal.",
-     "f": "A repair got called a principle and half of it was refusal."
+     "f": "You called a repair a principle when half of it was refusal."
     },
     {
      "m": "You took on somebody's broken thing without being asked.",
-     "f": "Somebody's broken thing came to you unasked."
+     "f": "You took on somebody's broken thing without anybody asking you."
     },
     {
      "m": "You told nobody how much the fixing had cost you.",
-     "f": "How much the fixing cost never got said to anybody."
+     "f": "You told nobody how much the fixing had cost you in the end."
     },
     {
      "m": "You got angry when the thing you saved was not looked after.",
@@ -5234,7 +5234,7 @@
     },
     {
      "m": "You never asked whether anybody wanted it kept.",
-     "f": "Whether anybody wanted it kept was never asked."
+     "f": "You never asked whether anybody wanted it kept at all."
     }
    ],
    "boosts": [
@@ -5254,7 +5254,7 @@
    "life": {
     "work": {
      "m": "At work you fix what the team abandoned. Ask whether it should be fixed.",
-     "f": "At work the abandoned thing gets fixed by you. Ask whether it deserves fixing."
+     "f": "At work you fix what the team abandoned. Ask whether it deserves fixing."
     },
     "love": {
      "m": "At home the keeping is invisible. Say out loud what the upkeep costs.",
@@ -5262,7 +5262,7 @@
     },
     "pressure": {
      "m": "Under pressure you repair instead of deciding. Decide one thing.",
-     "f": "Under pressure the repairing happens instead of the deciding. Decide on one."
+     "f": "Under pressure you repair instead of deciding. Decide on one."
     }
    },
    "themes": [
@@ -5382,7 +5382,7 @@
     },
     {
      "m": "You have said whatever you want and meant it as a test.",
-     "f": "Whatever you want has come out of you as a test."
+     "f": "You have said whatever you want and you meant it as a test."
     },
     {
      "m": "Somebody guessed and got it wrong and you let them.",
@@ -5408,7 +5408,7 @@
    "chals": [
     {
      "m": "You gave up something you wanted to keep a room calm.",
-     "f": "Something you wanted went to keep a room calm."
+     "f": "You gave up something you wanted so a room would stay calm."
     },
     {
      "m": "You said you did not mind when you did.",
@@ -5416,19 +5416,19 @@
     },
     {
      "m": "You let somebody guess and then blamed the guess.",
-     "f": "Somebody guessed and you blamed the guess."
+     "f": "You let somebody guess and then blamed them for the guess."
     },
     {
      "m": "You stayed angry for a week and told nobody why.",
-     "f": "A week of anger went by and nobody was told why."
+     "f": "You stayed angry for a week and told nobody the reason."
     },
     {
      "m": "You kept a decision open until it was made for you.",
-     "f": "A decision stayed open until somebody made it for you."
+     "f": "You kept a decision open until it was made for you in the end."
     },
     {
      "m": "You adjusted yourself before anybody asked you to.",
-     "f": "Before anybody asked you had adjusted yourself."
+     "f": "You adjusted yourself before anybody had asked you to."
     },
     {
      "m": "You found out nobody knew what you wanted.",
@@ -5452,7 +5452,7 @@
    "life": {
     "work": {
      "m": "At work you balance the table. State one preference out loud.",
-     "f": "At work the table gets balanced by you. State one preference aloud."
+     "f": "At work you balance the table. State one preference aloud."
     },
     "love": {
      "m": "At home you answer whatever you want. Answer honestly once.",
@@ -5460,7 +5460,7 @@
     },
     "pressure": {
      "m": "Under pressure you absorb and the resentment builds. Say one true thing.",
-     "f": "Under pressure the absorbing happens and the resentment builds. Say one true thing out loud."
+     "f": "Under pressure you absorb and the resentment builds. Say one true thing out loud."
     }
    },
    "themes": [
@@ -5560,7 +5560,7 @@
    "traits": [
     {
      "m": "You stop the noise and the fight underneath it keeps going.",
-     "f": "The noise gets stopped by you and the fight underneath keeps going."
+     "f": "You stop the noise and the fight underneath carries on."
     },
     {
      "m": "Your word ends a room and everybody accepts it.",
@@ -5576,15 +5576,15 @@
     },
     {
      "m": "You have been fair and wrong in the same minute.",
-     "f": "Fair and wrong in the same minute has happened to you."
+     "f": "You have been fair and wrong inside the same minute."
     },
     {
      "m": "You protect the weaker one and take the argument off both of them.",
-     "f": "The weaker one gets protected and the argument gets taken off both."
+     "f": "You protect the weaker one and take the argument off the pair of them."
     },
     {
      "m": "The quiet afterwards gets mistaken for settled.",
-     "f": "What comes after is quiet and quiet gets mistaken for settled."
+     "f": "You leave a quiet that gets mistaken for settled."
     },
     {
      "m": "You keep the distance of the bench and call it even-handed.",
@@ -5592,11 +5592,11 @@
     },
     {
      "m": "Nobody brings you the evening because the evening has no verdict in it.",
-     "f": "The evening never comes to you because there is no verdict in it."
+     "f": "You never get brought the evening because there is no verdict in it."
     },
     {
      "m": "You have ended an argument that needed one more hour.",
-     "f": "An argument that needed one more hour got ended by you."
+     "f": "You have ended an argument that needed one more hour of it."
     },
     {
      "m": "You walk the edge of the room where the ruling gets made.",
@@ -5606,23 +5606,23 @@
    "chals": [
     {
      "m": "You ended a fight and the grievance stayed in the person.",
-     "f": "A fight ended and the grievance stayed where it was."
+     "f": "You ended a fight and the grievance stayed inside the person."
     },
     {
      "m": "You ruled on ten seconds and called it the whole thing.",
-     "f": "Ten seconds got ruled on and it got called the whole thing."
+     "f": "You ruled on ten seconds and called that the whole thing."
     },
     {
      "m": "You closed a room that had one more hour in it.",
-     "f": "A room with one more hour in it got closed."
+     "f": "You closed a room that still had an hour in it."
     },
     {
      "m": "You gave a verdict to somebody who wanted to be heard.",
-     "f": "Somebody wanted to be heard and got a verdict."
+     "f": "You gave a verdict to somebody who wanted to be heard out."
     },
     {
      "m": "You took the argument off two people who needed to have it.",
-     "f": "Two people needed to have it and the argument got taken off them."
+     "f": "You took the argument off two people who needed to have it themselves."
     },
     {
      "m": "You were even-handed and it left somebody alone.",
@@ -5650,7 +5650,7 @@
    "life": {
     "work": {
      "m": "At work you close the meeting. Leave one thing unresolved on purpose.",
-     "f": "At work the meeting gets closed by you. Leave one thing hanging on purpose."
+     "f": "At work you close the meeting. Leave one thing hanging on purpose."
     },
     "love": {
      "m": "At home the verdict ends the talking. Ask what was not said.",
@@ -5758,7 +5758,7 @@
    "traits": [
     {
      "m": "You repeat a person's sentence in a version the other one can take.",
-     "f": "A sentence gets repeated by you in a version the other can take."
+     "f": "You repeat a person's sentence in a version the other one can hear."
     },
     {
      "m": "The room's temperature is yours to read and you read it first.",
@@ -5766,7 +5766,7 @@
     },
     {
      "m": "You have improved somebody's words without asking them.",
-     "f": "Somebody's words got improved by you without asking."
+     "f": "You have improved somebody's words without asking them first."
     },
     {
      "m": "The agreement holds while you are in the room.",
@@ -5774,15 +5774,15 @@
     },
     {
      "m": "You leave a meeting having said nothing of your own.",
-     "f": "A meeting ends and nothing of yours was said."
+     "f": "You leave a meeting having said nothing that was yours."
     },
     {
      "m": "People think you agree because the sentence came out calm.",
-     "f": "Calm is how it came out and people take it for agreement."
+     "f": "You say it calmly and people take the calm for agreement."
     },
     {
      "m": "You have made somebody more reasonable than they were.",
-     "f": "Somebody came out more reasonable than they were."
+     "f": "You have made somebody sound more reasonable than they were."
     },
     {
      "m": "The fight you smoothed over arrives later with interest.",
@@ -5804,23 +5804,23 @@
    "chals": [
     {
      "m": "You said somebody's sentence better than they did.",
-     "f": "Somebody's sentence came out better from you."
+     "f": "You said somebody's sentence better than they had said it."
     },
     {
      "m": "You made a person sound reasonable and they were not.",
-     "f": "A person sounded reasonable and they were not."
+     "f": "You made a person sound reasonable when they were not."
     },
     {
      "m": "You smoothed a fight and it came back with interest.",
-     "f": "A fight got smoothed and came back with interest."
+     "f": "You smoothed a fight and it returned with interest."
     },
     {
      "m": "You left a meeting with nothing of your own in it.",
-     "f": "A meeting ended and nothing of yours was in it."
+     "f": "You left a meeting with nothing of your own in the room."
     },
     {
      "m": "You were taken for agreeable when you were not.",
-     "f": "Agreeable was the reading and it was wrong."
+     "f": "You were taken for agreeable and you were nothing of the kind."
     },
     {
      "m": "You held an agreement together by standing in the middle of it.",
@@ -5848,7 +5848,7 @@
    "life": {
     "work": {
      "m": "At work you translate between two teams. Let one sentence stay ugly.",
-     "f": "At work the translating between two teams is yours. Leave one sentence ugly."
+     "f": "At work you translate between two teams. Leave one sentence ugly."
     },
     "love": {
      "m": "At home you say it better for them. Say it as they said it.",
@@ -5856,7 +5856,7 @@
     },
     "pressure": {
      "m": "Under pressure you smooth the room and lose your own line. Keep one line.",
-     "f": "Under pressure the smoothing takes the room and your own line goes. Hold one line."
+     "f": "Under pressure you smooth the room and your own line goes. Hold one line."
     }
    },
    "themes": [
@@ -5980,7 +5980,7 @@
     },
     {
      "m": "You have delivered a verdict to somebody who could not use it that day.",
-     "f": "A verdict has gone to somebody who could not use it that day."
+     "f": "You have handed a verdict to somebody who could not use it that day."
     },
     {
      "m": "A sentence of yours can land as a kindness or as a blade.",
@@ -5988,7 +5988,7 @@
     },
     {
      "m": "You have wanted somebody to feel it and called it honesty.",
-     "f": "Wanting somebody to feel it has been called honesty by you."
+     "f": "You have wanted somebody to feel it and you called it honesty."
     },
     {
      "m": "You would rather be alone on the line than quiet about it.",
@@ -6002,11 +6002,11 @@
    "chals": [
     {
      "m": "You said the true thing in a room that was not ready.",
-     "f": "The true thing came out in a room that was not ready."
+     "f": "You said the true thing in a room that was not ready for it."
     },
     {
      "m": "You gave somebody a verdict instead of the part they could use.",
-     "f": "Somebody got a verdict instead of the part they could use."
+     "f": "You gave somebody a verdict instead of the part they could use that day."
     },
     {
      "m": "You found out a friend had stopped telling you things.",
@@ -6014,11 +6014,11 @@
     },
     {
      "m": "You wanted somebody to feel it and you called it honesty.",
-     "f": "Wanting somebody to feel it got called honesty."
+     "f": "You wanted somebody to feel it, and you called that honesty."
     },
     {
      "m": "You held a line and lost the room holding it.",
-     "f": "A line got held and the room went with it."
+     "f": "You held a line and lost the room while holding it."
     },
     {
      "m": "You assumed a person could take it and they could not.",
@@ -6026,7 +6026,7 @@
     },
     {
      "m": "You were thanked for the truth and never for the timing.",
-     "f": "The truth got thanks and the timing got none."
+     "f": "You were thanked for the truth and never once for the timing."
     }
    ],
    "boosts": [
@@ -6046,7 +6046,7 @@
    "life": {
     "work": {
      "m": "At work the verdict comes first. Lead with what can be done.",
-     "f": "At work the verdict comes out first. Lead with the part that can be done."
+     "f": "At work you say the verdict first. Lead with the part that can be done."
     },
     "love": {
      "m": "At home the timing is the whole thing. Say it later once.",
@@ -6054,7 +6054,7 @@
     },
     "pressure": {
      "m": "Under pressure you say it and the room pays. Let an hour go by.",
-     "f": "Under pressure it comes out and the room pays. Let an hour pass."
+     "f": "Under pressure you say it and the room pays. Let an hour pass."
     }
    },
    "themes": [
@@ -6186,7 +6186,7 @@
     },
     {
      "m": "You have used somebody's worst thing as an example later.",
-     "f": "Somebody's worst thing has been used by you as an example."
+     "f": "You have used somebody's worst thing as an example afterwards."
     },
     {
      "m": "You are known by very few and you arranged it that way.",
@@ -6200,7 +6200,7 @@
    "chals": [
     {
      "m": "You asked the second question and got the thing you did not need.",
-     "f": "The second question went out and the thing came with it."
+     "f": "You asked the second question and got the thing you did not need at all."
     },
     {
      "m": "Somebody told you something and then stopped calling.",
@@ -6208,7 +6208,7 @@
     },
     {
      "m": "You drew out a truth from a person who was not ready.",
-     "f": "A truth came out of somebody who was not ready."
+     "f": "You drew a truth out of a person who was not ready."
     },
     {
      "m": "You kept their secret and spent your own on the first person who asked.",
@@ -6216,11 +6216,11 @@
     },
     {
      "m": "You used somebody's worst thing later as an example.",
-     "f": "Somebody's worst thing became your example later."
+     "f": "You used somebody's worst thing as an example later on."
     },
     {
      "m": "You were gentle and relentless in the same hour.",
-     "f": "Gentle and relentless came out in the same hour."
+     "f": "You were gentle and relentless inside the same hour."
     },
     {
      "m": "You found out you were known by very few and you had chosen that.",
@@ -6244,15 +6244,15 @@
    "life": {
     "work": {
      "m": "At work you hear what is really wrong. Keep one of those to yourself.",
-     "f": "At work the real problem reaches you. Keep one of those for yourself."
+     "f": "At work you hear what is really wrong. Keep one of those for yourself."
     },
     "love": {
      "m": "At home you are the one who listens. Give one true thing of yours back.",
-     "f": "At home the listening is yours. Say one thing that is actually yours."
+     "f": "At home you are the one who listens. Say one thing that is actually yours."
     },
     "pressure": {
      "m": "Under pressure you go quiet and take the material. Carry one less of them.",
-     "f": "Under pressure the quiet takes the material. Leave one of them with its owner."
+     "f": "Under pressure you go quiet and take the material. Leave one of them with its owner."
     }
    },
    "themes": [
@@ -6368,23 +6368,23 @@
     },
     {
      "m": "You have never explained a decision at the door.",
-     "f": "No decision at the door has ever been explained."
+     "f": "You have never explained a single decision at the door."
     },
     {
      "m": "Somebody inside has made himself smaller to keep the place.",
-     "f": "Somebody inside got smaller to keep the place."
+     "f": "Somebody inside got smaller to keep their place."
     },
     {
      "m": "The door only opens inward and it has become a wall.",
-     "f": "A door that only opens inward has turned into a wall."
+     "f": "You have a door that only opens inward and it has become a wall."
     },
     {
      "m": "You have kept somebody out over one sentence fifteen years ago.",
-     "f": "One sentence from fifteen years ago kept somebody out."
+     "f": "You have kept somebody out over a single sentence from fifteen years ago."
     },
     {
      "m": "You keep the door and you are never quite inside either.",
-     "f": "Keeping the door means never being quite inside either."
+     "f": "You keep the door and you are never quite inside it either."
     },
     {
      "m": "You have let in somebody who needed you and not somebody who could help.",
@@ -6398,11 +6398,11 @@
    "chals": [
     {
      "m": "You kept somebody out and never told them why.",
-     "f": "Somebody got kept out and the reason never came."
+     "f": "You kept somebody out and never told them the reason."
     },
     {
      "m": "You decided about a person in ten seconds and did not revise it.",
-     "f": "Ten seconds decided a person and the decision stayed."
+     "f": "You decided about a person in ten seconds and never revised it."
     },
     {
      "m": "You let in the ones who needed you and not the ones who could help.",
@@ -6410,7 +6410,7 @@
     },
     {
      "m": "You watched how somebody treated a waiter and closed the door.",
-     "f": "A waiter got watched and a door closed."
+     "f": "You watched how somebody treated a waiter and shut the door."
     },
     {
      "m": "You found out somebody inside had been shrinking for years.",
@@ -6422,7 +6422,7 @@
     },
     {
      "m": "You were never quite inside either and you chose the door.",
-     "f": "The door got chosen and inside never quite happened."
+     "f": "You chose the door, and inside never quite happened for you."
     }
    ],
    "boosts": [
@@ -6550,7 +6550,7 @@
    "traits": [
     {
      "m": "You are answering the question from next year.",
-     "f": "The answer comes back from next year."
+     "f": "You answer the question from next year."
     },
     {
      "m": "The middle of a plan is where your interest goes out.",
@@ -6582,7 +6582,7 @@
     },
     {
      "m": "You have been in the room for the whole conversation and heard none of it.",
-     "f": "The whole conversation happened in front of you and none of it landed."
+     "f": "You have been in the room for the whole conversation and heard none of it at all."
     },
     {
      "m": "The horizon is real and the person in front of you is real too.",
@@ -6596,31 +6596,31 @@
    "chals": [
     {
      "m": "Somebody told you something important and you were not there.",
-     "f": "Something important got told to you and you were not there."
+     "f": "You were told something important and you were not there."
     },
     {
      "m": "You answered a question that had been about something else.",
-     "f": "An answer came out about something else."
+     "f": "You answered a question that had been about something else entirely."
     },
     {
      "m": "You asked somebody to repeat themselves for the third time.",
-     "f": "Somebody repeated themselves for the third time."
+     "f": "You asked somebody to repeat themselves a third time."
     },
     {
      "m": "You promised a version of yourself five years out.",
-     "f": "A version of you five years out got promised."
+     "f": "You promised a version of yourself that lands five years out."
     },
     {
      "m": "You found out a plan had been agreed without you in the room.",
-     "f": "A plan got agreed and you had not been in the room."
+     "f": "You found out a plan had been agreed without you in the room at all."
     },
     {
      "m": "You lost the middle of a thing and called it impatience.",
-     "f": "The middle of a thing got lost and impatience got the blame."
+     "f": "You lost the middle of a thing and blamed it on impatience."
     },
     {
      "m": "You were told something twice and still asked again.",
-     "f": "A thing was told twice and you asked again."
+     "f": "You were told something twice and asked about it again."
     }
    ],
    "boosts": [
@@ -6630,7 +6630,7 @@
     },
     {
      "m": "Ask one person what they said the first time.",
-     "f": "Ask one person to say what they said at the start."
+     "f": "Have one person say again what they said at the start."
     },
     {
      "m": "Do one hour of the middle of something.",
@@ -6648,7 +6648,7 @@
     },
     "pressure": {
      "m": "Under pressure you leave the room before the sentence ends. Stay for it.",
-     "f": "Under pressure the room gets left before the sentence ends. Stay to the end."
+     "f": "Under pressure you leave the room before the sentence ends. Stay to the end."
     }
    },
    "themes": [
@@ -6748,7 +6748,7 @@
    "traits": [
     {
      "m": "You clear the air and apologize later.",
-     "f": "The air gets cleared and the apology comes later."
+     "f": "You clear the air and apologize afterwards."
     },
     {
      "m": "Anger comes to you fast and goes just as fast.",
@@ -6764,11 +6764,11 @@
     },
     {
      "m": "You do not stay to see what the sentence does.",
-     "f": "What the sentence does is something you do not stay to see."
+     "f": "You do not stay around to see what the sentence does."
     },
     {
      "m": "Somebody is still carrying a sentence from years ago.",
-     "f": "A sentence from years ago is still being carried by somebody."
+     "f": "Somebody is still carrying a sentence of yours from years ago."
     },
     {
      "m": "The introduction says difficult before you have opened your mouth.",
@@ -6776,7 +6776,7 @@
     },
     {
      "m": "You have apologized for a true thing to keep a room.",
-     "f": "A true thing got apologized for to keep a room."
+     "f": "You have apologized for a true thing just to keep a room."
     },
     {
      "m": "The room gets quiet and you take the quiet as agreement.",
@@ -6788,13 +6788,13 @@
     },
     {
      "m": "You walk the edge of the sentence and you say the last word.",
-     "f": "The edge of the sentence is where you walk and the last word gets said."
+     "f": "You walk the edge of the sentence and the last word comes from you."
     }
    ],
    "chals": [
     {
      "m": "You said it and left before the room answered.",
-     "f": "It got said and you were gone before the room answered."
+     "f": "You said it and left before the room could answer."
     },
     {
      "m": "Somebody repeated a sentence of yours back to you years later.",
@@ -6802,7 +6802,7 @@
     },
     {
      "m": "You apologized for something true to keep the peace.",
-     "f": "A true thing got an apology to keep the peace."
+     "f": "You apologized for something true in order to keep the peace."
     },
     {
      "m": "You found out your reputation arrived before you.",
@@ -6814,11 +6814,11 @@
     },
     {
      "m": "You cleared the air and left the mess in the room.",
-     "f": "The air got cleared and the mess stayed in the room."
+     "f": "You cleared the air and left the mess sitting in the room."
     },
     {
      "m": "You were introduced as difficult at a table of strangers.",
-     "f": "At a table of strangers the introduction was difficult."
+     "f": "You were introduced as difficult at a table full of strangers."
     }
    ],
    "boosts": [
@@ -6838,15 +6838,15 @@
    "life": {
     "work": {
      "m": "At work you say it and go. Stay to hear the answer.",
-     "f": "At work the saying happens and then the going. Stay until the answer comes."
+     "f": "At work you say it and go. Stay until the answer comes."
     },
     "love": {
      "m": "At home the sentence lands and you are already elsewhere. Sit down where you are.",
-     "f": "At home a sentence lands and you are elsewhere. Sit yourself down."
+     "f": "At home the sentence lands and you are already elsewhere. Sit yourself down."
     },
     "pressure": {
      "m": "Under pressure the sentence comes out first. Take one back.",
-     "f": "Under pressure the sentence comes first. Take one of them back."
+     "f": "Under pressure you say the sentence first. Take one of them back."
     }
    },
    "themes": [
@@ -6946,7 +6946,7 @@
    "traits": [
     {
      "m": "The lesson is on paper while the feeling is still running.",
-     "f": "Before the feeling is over the lesson is already collected."
+     "f": "You have the lesson on paper while the feeling is still running."
     },
     {
      "m": "You cannot have an experience without handing it to somebody.",
@@ -6962,7 +6962,7 @@
     },
     {
      "m": "You have turned your own worst year into a good story.",
-     "f": "Your worst year has become a good story in your hands."
+     "f": "You have turned your own worst year into a good story already."
     },
     {
      "m": "The story stands you one step off from the thing itself.",
@@ -6978,7 +6978,7 @@
     },
     {
      "m": "You have told a story about somebody else's private year.",
-     "f": "Somebody's private year has gone into a story of yours."
+     "f": "You have told a story about somebody else's private year of it."
     },
     {
      "m": "You would rather understand a thing than be in it.",
@@ -6992,15 +6992,15 @@
    "chals": [
     {
      "m": "You turned a bad year into a story before it was over.",
-     "f": "A bad year became a story before it had ended."
+     "f": "You turned a bad year into a story before it had even ended."
     },
     {
      "m": "You told somebody's private thing as an example.",
-     "f": "Somebody's private thing went out as an example."
+     "f": "You told somebody's private thing as an example to others."
     },
     {
      "m": "You gave advice you were not following.",
-     "f": "Advice came from you that you were not following."
+     "f": "You gave advice that you yourself were not following."
     },
     {
      "m": "A student outgrew you and you minded more than you said.",
@@ -7008,15 +7008,15 @@
     },
     {
      "m": "You lost the feeling of a day by explaining it that evening.",
-     "f": "A day lost its feeling because you explained it that evening."
+     "f": "You lost the feeling of a day by explaining it away that evening."
     },
     {
      "m": "You found out a lesson had cost somebody something.",
-     "f": "A lesson had cost somebody something and you found out."
+     "f": "You found out later that a lesson had cost somebody something."
     },
     {
      "m": "You needed somebody to tell and you picked the wrong one.",
-     "f": "Somebody to tell was needed and the wrong one got picked."
+     "f": "You needed somebody to tell and picked the wrong person."
     }
    ],
    "boosts": [
@@ -7036,7 +7036,7 @@
    "life": {
     "work": {
      "m": "At work everything becomes a framework. Leave one thing unframed.",
-     "f": "At work a framework is what everything becomes. Leave one thing out of the framework."
+     "f": "At work everything becomes a framework. Leave one thing out of the framework."
     },
     "love": {
      "m": "At home somebody is not a case study. Ask a question with no lesson.",
@@ -7044,7 +7044,7 @@
     },
     "pressure": {
      "m": "Under pressure you explain instead of feeling. Feel it for a minute.",
-     "f": "Under pressure the explaining replaces the feeling. Sit in it for a minute."
+     "f": "Under pressure you explain instead of feeling. Sit in it for a minute."
     }
    },
    "themes": [
