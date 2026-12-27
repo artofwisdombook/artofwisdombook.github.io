@@ -1146,3 +1146,22 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   clean; the two-half test does not, and 2005 d7 is a real example of the fault.
 - Output files: /downloads/aow_pair_measures.md, /downloads/aow_pair_twohalf.md,
   /downloads/aow_pair_similarity.md.
+
+## v440-v443 (2026-12-27 06:02-06:09)
+- v440 en_m18 b8c6f913 (0d4299cb) 2002: instructions in every life slot; builder 3's
+  baseline patch applied in the SAME commit (en_m18 love.f 2->6, love.m 3->6,
+  pressure.f 8->6, work.f 16->9, work.m 19->7).
+- v441 en_m24 37f106e5 (32a61693) 2008 and v442 en_m20 e932d505 (e9058b58) 2004:
+  finished years that never reached the queue.
+- v443 en_m07 ecbbb0bf (36e109eb) 1991: 2 strings, d14 life.work m/f. Builder 3's
+  missing-stop check (skip list for decan names) went in with it: 2 on the served tree,
+  0 here across 63 files and 31 dates.
+
+## Measurement discipline (learned the hard way, 06:10)
+- I reported 2001/2003/2005 pair numbers from a tree fetched BEFORE those deploys landed.
+  Every measurement from now on fetches each file cache-busted and prints the sha256 of
+  the exact bytes measured, so a disagreement is a sha disagreement.
+- Full English sweep at v442: both-high 219 in total (1992 47, 1995 32, 2010 32, 2007 22,
+  2009 19, 1999 18, 2006 14, 1998 12, 1993 12, 1996 5, 2000 5, 1994 1); zero in 1991,
+  1997, 2001, 2002, 2003, 2004, 2005, 2008, 2011. No-instruction lines: 52, all in
+  1992 (2), 1993 (48) and 1994 (2).
