@@ -1349,3 +1349,14 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   After Loss'; 1985-12-31 -> decan 0 'The One Who Plants What Will Not Pay'.
 - END STATE: every birth year 1985-2011 (cycles 1-27) is served in all three languages. The next
   build wraps the sixty-year cycle (1984 and below) and is a different shape - Main briefs it.
+
+## v471 - en_m03 grammar fix (2026-12-27 15:51)
+- Main's single-file fix: two missing "that" in en_m03, decan 5 chal 5 and decan 15 chal 4, both
+  columns. Diffed against the live file before copying: exactly four strings changed, nothing else.
+- sha of the attachment: 58fe83ba92908a01409e9e10ad417760ca91b3caa0eb85d525367a5c6631368c.
+  Main's message quoted ...10ad410760... - one hex character apart. Reported back as a likely typo
+  in his message, not a file difference: size 180641 matches his, and the diff is exactly the two
+  corrections he described.
+- Only en_m03 and sw.js in commit 29d6921; complete.json unchanged. const V v470 -> v471.
+- Gate pass on 81 content files, 31 dates. Served en_m03 sha matches the attachment and both
+  corrected strings read out of the served bytes; sw.js read back as v471.
