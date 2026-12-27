@@ -1556,3 +1556,15 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Tree restored to live state by writing the HEAD blobs out by hand (cat-file, because checkout
   no-ops here): m57 files removed, complete.json / common.py / sw.js back, build.py GATE pass on
   90 files. Live is still aow-app-v486. Waiting on a corrected en_m57.
+
+## v487 - 1981 (cycle 57) live after the gate refusal (2026-12-27 23:50)
+- Main's corrected English: b753eff5, 188679 bytes. Flattened both files to leaves and compared
+  before copying: exactly 216 leaves differ, every one under detail/boosts, and every new value is
+  the old value plus a full stop. 0 boosts left without terminal punctuation in the served file.
+- arz_m57 17dd0008 and ar_m57 3d8c8836 unchanged from the first send.
+- complete.json lists 57 under en/ar/arz (0-27 plus 57, 58, 59 = 31 cycles); CYCLES =
+  range(0,28) + (57,58,59). const V v486 -> v487. commit 90a071c carries all six files.
+- Gate: pass on 93 content files, 31 dates. Served shas verified after the push; complete.json
+  serves 57, 58 and 59 in all three languages; sw.js v487.
+- Live: a 1981 reading fetched en_m57, ar_m57 and arz_m57 in turn and reached the last card in each
+  language.
