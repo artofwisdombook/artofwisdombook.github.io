@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "Asking For The Number",
+   "f": "Asking For The Number"
+  },
+  "bridge": {
+   "m": "Somebody gives the number while standing. They say about. You ask for the exact one. The paper is in your hand.",
+   "f": "Somebody gives the number while standing. They say about. You ask for the exact one. The paper is in your hand."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in an office with a paper in his hand.",
+    "f": "A woman standing in an office with a paper in her hand."
+   },
+   "traits": [
+    {
+     "m": "You ask for the number before the opinion.",
+     "f": "You ask for the number before the opinion."
+    },
+    {
+     "m": "The word about does not convince you.",
+     "f": "The word about does not convince you."
+    },
+    {
+     "m": "You write the number down before you forget it.",
+     "f": "You write the number down before you forget it."
+    },
+    {
+     "m": "When somebody says a lot, you ask how much.",
+     "f": "When somebody says a lot, you ask how much."
+    },
+    {
+     "m": "A small difference counts as a difference to you.",
+     "f": "A small difference counts as a difference to you."
+    },
+    {
+     "m": "You hear the whole talk and take the number out of it.",
+     "f": "You hear the whole talk and take the number out of it."
+    },
+    {
+     "m": "You ask the second question and people are surprised.",
+     "f": "You ask the second question and people are surprised."
+    },
+    {
+     "m": "The paper matters more to you than the impression.",
+     "f": "The paper matters more to you than the impression."
+    },
+    {
+     "m": "You can read a receipt correctly.",
+     "f": "You can read a receipt correctly."
+    },
+    {
+     "m": "Somebody gives you a number and you check it in your head.",
+     "f": "Somebody gives you a number and you check it in your head."
+    },
+    {
+     "m": "Precision is not a burden to you.",
+     "f": "Precision is not a burden to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "They will say you dig into everything.",
+     "f": "They will say you dig into everything."
+    },
+    {
+     "m": "You will ask one question too many and annoy somebody.",
+     "f": "You will ask one question too many and annoy somebody."
+    },
+    {
+     "m": "You will feel you are the only one asking.",
+     "f": "You will feel you are the only one asking."
+    },
+    {
+     "m": "People will say you trust nobody.",
+     "f": "People will say you trust nobody."
+    },
+    {
+     "m": "You will lose somebody over a number on a paper.",
+     "f": "You will lose somebody over a number on a paper."
+    },
+    {
+     "m": "They will say you are cold.",
+     "f": "They will say you are cold."
+    },
+    {
+     "m": "You will need a number and not find it.",
+     "f": "You will need a number and not find it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask for the number a second time.",
+     "f": "Today ask for the number a second time."
+    },
+    {
+     "m": "Tonight write down the numbers you heard.",
+     "f": "Tonight write down the numbers you heard."
+    },
+    {
+     "m": "Before you pay read the receipt once more.",
+     "f": "Before you pay read the receipt once more."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody says the project will take two weeks. The number is written nowhere. Ask for the exact date.",
+     "f": "Somebody says the project will take two weeks. The number is written nowhere. Write the exact date down and keep it."
+    },
+    "love": {
+     "m": "The money talk at home runs on about. Somebody says it is enough and not how much. Ask for the number quietly.",
+     "f": "The money talk at home runs on about. Somebody says it is enough and not how much. Get the number on paper."
+    },
+    "pressure": {
+     "m": "On the review day the numbers are read out loud. One reads and one stays quiet. Write down what you heard.",
+     "f": "On the review day the numbers are read out loud. One reads and one stays quiet. Keep what you heard on the paper."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The number",
+      "f": "The number"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The second question",
+      "f": "The second question"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You want the number, not the impression, and you will ask twice.",
+    "f": "You want the number, not the impression, and you will ask twice."
+   },
+   "step": {
+    "m": "Ask about one exact number today.",
+    "f": "Ask about one exact number today."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "Measuring Before Yes",
+   "f": "Measuring Before Yes"
+  },
+  "bridge": {
+   "m": "Before you say yes you open the paper. You measure the room. Then you answer.",
+   "f": "Before you say yes you open the paper. You measure the room. Then you answer."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding a tape measure in an empty room.",
+    "f": "A woman putting a tape measure against a wall."
+   },
+   "traits": [
+    {
+     "m": "You measure the thing before you agree to it.",
+     "f": "You measure the thing before you agree to it."
+    },
+    {
+     "m": "The word yes comes after the number for you.",
+     "f": "The word yes comes after the number for you."
+    },
+    {
+     "m": "If the measure is wrong you leave the thing.",
+     "f": "If the measure is wrong you leave the thing."
+    },
+    {
+     "m": "You see the place with your own eyes before booking.",
+     "f": "You see the place with your own eyes before booking."
+    },
+    {
+     "m": "The measure on paper is not always the measure in the room.",
+     "f": "The measure on paper is not always the measure in the room."
+    },
+    {
+     "m": "Length and width both matter to you.",
+     "f": "Length and width both matter to you."
+    },
+    {
+     "m": "You open the cupboard and measure before buying.",
+     "f": "You open the cupboard and measure before buying."
+    },
+    {
+     "m": "Being in a hurry is not a reason for you.",
+     "f": "Being in a hurry is not a reason for you."
+    },
+    {
+     "m": "You agree to something small to test it first.",
+     "f": "You agree to something small to test it first."
+    },
+    {
+     "m": "You carry the tape measure with you.",
+     "f": "You carry the tape measure with you."
+    },
+    {
+     "m": "What is not measured is not certain to you.",
+     "f": "What is not measured is not certain to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will agree too late and people will go.",
+     "f": "You will agree too late and people will go."
+    },
+    {
+     "m": "You will measure something that needs no measuring.",
+     "f": "You will measure something that needs no measuring."
+    },
+    {
+     "m": "Measuring will start to feel like wasted time.",
+     "f": "Measuring will start to feel like wasted time."
+    },
+    {
+     "m": "Somebody will tell you that you think too much.",
+     "f": "Somebody will tell you that you think too much."
+    },
+    {
+     "m": "You will let a chance pass for the sake of a tape measure.",
+     "f": "You will let a chance pass for the sake of a tape measure."
+    },
+    {
+     "m": "You will regret not measuring something.",
+     "f": "You will regret not measuring something."
+    },
+    {
+     "m": "Nobody will think you take a person on trust.",
+     "f": "Nobody will think you take a person on trust."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today measure one thing before saying yes.",
+     "f": "Today measure one thing before saying yes."
+    },
+    {
+     "m": "On the way out take the tape measure with you.",
+     "f": "On the way out take the tape measure with you."
+    },
+    {
+     "m": "Before answering sit with the paper for a minute.",
+     "f": "Before answering sit with the paper for a minute."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody offers you work to a fixed measure. The details in the message are not clear. Get the full measure before you agree.",
+     "f": "Somebody offers you work to a fixed measure. The details in the message are not clear. Measure the place yourself before answering."
+    },
+    "love": {
+     "m": "A new room has been talked about for a week. The measure has not been taken. Measure the room yourself.",
+     "f": "A new room has been talked about for a week. The measure has not been taken. Write the measure on the paper."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number the paper opens and the talk stops. The numbers are not all written. Measure what is in front of you first.",
+     "f": "When somebody asks for the number the paper opens and the talk stops. The numbers are not all written. Have the number in hand before you answer."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The measure",
+      "f": "The measure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Hurry",
+      "f": "Hurry"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You measure before you agree, and the number comes before yes.",
+    "f": "You measure before you agree, and the number comes before yes."
+   },
+   "step": {
+    "m": "Measure one thing before you agree today.",
+    "f": "Measure one thing before you agree today."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "The Question Asked Twice",
+   "f": "The Question Asked Twice"
+  },
+  "bridge": {
+   "m": "You got an answer once. You are not convinced. So you ask again in the same quiet voice.",
+   "f": "You got an answer once. You are not convinced. So you ask again in the same quiet voice."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting at a table with a phone beside him.",
+    "f": "A woman standing in a kitchen with a phone to her ear."
+   },
+   "traits": [
+    {
+     "m": "You ask the question twice and hear the second answer better.",
+     "f": "You ask the question twice and hear the second answer better."
+    },
+    {
+     "m": "The first answer is not an answer to you.",
+     "f": "The first answer is not an answer to you."
+    },
+    {
+     "m": "You ask again in different words to see the difference.",
+     "f": "You ask again in different words to see the difference."
+    },
+    {
+     "m": "When somebody avoids the point you ask again quietly.",
+     "f": "When somebody avoids the point you ask again quietly."
+    },
+    {
+     "m": "Repeating is not stubbornness to you, it is checking.",
+     "f": "Repeating is not stubbornness to you, it is checking."
+    },
+    {
+     "m": "You keep the first answer and set it beside the second.",
+     "f": "You keep the first answer and set it beside the second."
+    },
+    {
+     "m": "You are not ashamed to ask when you did not understand.",
+     "f": "You are not ashamed to ask when you did not understand."
+    },
+    {
+     "m": "People say their words more clearly the second time.",
+     "f": "People say their words more clearly the second time."
+    },
+    {
+     "m": "You reach the same number from two different questions.",
+     "f": "You reach the same number from two different questions."
+    },
+    {
+     "m": "The second question is the one that opens the story.",
+     "f": "The second question is the one that opens the story."
+    },
+    {
+     "m": "You listen just as carefully the second time.",
+     "f": "You listen just as carefully the second time."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Tiring people with repetition will bother you.",
+     "f": "Tiring people with repetition will bother you."
+    },
+    {
+     "m": "Somebody will say they answered this already.",
+     "f": "Somebody will say they answered this already."
+    },
+    {
+     "m": "You will ask again and find the answer has changed.",
+     "f": "You will ask again and find the answer has changed."
+    },
+    {
+     "m": "You will keep asking and one thing stays unsaid.",
+     "f": "You will keep asking and one thing stays unsaid."
+    },
+    {
+     "m": "The word will be that you do not listen.",
+     "f": "The word will be that you do not listen."
+    },
+    {
+     "m": "You will tire of how often you repeat yourself.",
+     "f": "You will tire of how often you repeat yourself."
+    },
+    {
+     "m": "The question will become heavy to somebody.",
+     "f": "The question will become heavy to somebody."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask the same question in different words.",
+     "f": "Today ask the same question in different words."
+    },
+    {
+     "m": "After the answer write the two answers side by side.",
+     "f": "After the answer write the two answers side by side."
+    },
+    {
+     "m": "Before asking again hear the answer to its end.",
+     "f": "Before asking again hear the answer to its end."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You asked somebody for something twice. The answer changed between the two times. Put the third question in writing.",
+     "f": "You asked somebody for something twice. The answer changed between the two times. Ask for the answer in writing."
+    },
+    "love": {
+     "m": "Somebody said something at home and there was more behind it. The answer was short. Come back to it after a while.",
+     "f": "Somebody said something at home and there was more behind it. The answer was short. Wait a little and then ask."
+    },
+    "pressure": {
+     "m": "At the end of the month the numbers are gathered and everybody gives one. Nothing is signed. Demand the numbers on paper.",
+     "f": "At the end of the month the numbers are gathered and everybody gives one. Nothing is signed. Write down the numbers that were said."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The question",
+      "f": "The question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you reached",
+      "f": "What you reached"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Repetition",
+      "f": "Repetition"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask twice, and the second question is the one that finds the truth.",
+    "f": "You ask twice, and the second question is the one that finds the truth."
+   },
+   "step": {
+    "m": "Ask one question twice today.",
+    "f": "Ask one question twice today."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "Eyes For The Small Error",
+   "f": "Eyes For The Small Error"
+  },
+  "bridge": {
+   "m": "The paper is on the table. Your eye caught a number. The number is not what they said.",
+   "f": "The paper is on the table. Your eye caught a number. The number is not what they said."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table with a paper open in front of him.",
+    "f": "A woman at a table with a pen in her hand."
+   },
+   "traits": [
+    {
+     "m": "An error other people walk past is visible to you.",
+     "f": "An error other people walk past is visible to you."
+    },
+    {
+     "m": "A wrong number catches your eye.",
+     "f": "A wrong number catches your eye."
+    },
+    {
+     "m": "You read the paper twice.",
+     "f": "You read the paper twice."
+    },
+    {
+     "m": "You catch the difference in the pound.",
+     "f": "You catch the difference in the pound."
+    },
+    {
+     "m": "A small error is not small to you.",
+     "f": "A small error is not small to you."
+    },
+    {
+     "m": "You stop at the line that has doubt in it.",
+     "f": "You stop at the line that has doubt in it."
+    },
+    {
+     "m": "The error is in front of you before anybody speaks.",
+     "f": "The error is in front of you before anybody speaks."
+    },
+    {
+     "m": "The detail people pass over stops you.",
+     "f": "The detail people pass over stops you."
+    },
+    {
+     "m": "You open the paper again after closing it.",
+     "f": "You open the paper again after closing it."
+    },
+    {
+     "m": "You ask where the line is written.",
+     "f": "You ask where the line is written."
+    },
+    {
+     "m": "Your eye is faster than your tongue.",
+     "f": "Your eye is faster than your tongue."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will see an error and somebody will mind that you saw it.",
+     "f": "You will see an error and somebody will mind that you saw it."
+    },
+    {
+     "m": "You will talk about an error that does not matter and lose time.",
+     "f": "You will talk about an error that does not matter and lose time."
+    },
+    {
+     "m": "Somebody will accuse you of hunting for the error.",
+     "f": "Somebody will accuse you of hunting for the error."
+    },
+    {
+     "m": "You will leave a big error because you are busy with a small one.",
+     "f": "You will leave a big error because you are busy with a small one."
+    },
+    {
+     "m": "You will fix something and somebody will say it did not matter.",
+     "f": "You will fix something and somebody will say it did not matter."
+    },
+    {
+     "m": "It will feel like you are the only one who sees.",
+     "f": "It will feel like you are the only one who sees."
+    },
+    {
+     "m": "Doubt about the paper will stay after it is closed.",
+     "f": "Doubt about the paper will stay after it is closed."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Before you sign read the paper again.",
+     "f": "Before you sign read the paper again."
+    },
+    {
+     "m": "Today find one wrong number in any paper.",
+     "f": "Today find one wrong number in any paper."
+    },
+    {
+     "m": "In the room say the error quietly.",
+     "f": "In the room say the error quietly."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A paper came back from outside with a different number. Somebody took it and passed it on. Go through the paper again yourself.",
+     "f": "A paper came back from outside with a different number. Somebody took it and passed it on. Look at the lines again."
+    },
+    "love": {
+     "m": "The bill at home does not match. The difference is a few pounds. Somebody says they paid. Show the difference without a fight.",
+     "f": "The bill at home does not match. The difference is a few pounds. Somebody says they paid. Lay the difference out without a fight."
+    },
+    "pressure": {
+     "m": "On the review day the papers are turned one after another. Your eye catches a line. Say something about that line before the file closes.",
+     "f": "On the review day the papers are turned one after another. Your eye catches a line. Mark that line before the file closes."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The small error",
+      "f": "The small error"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The eye",
+      "f": "The eye"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your eye catches the small error before anybody feels it.",
+    "f": "Your eye catches the small error before anybody feels it."
+   },
+   "step": {
+    "m": "Read one paper twice today.",
+    "f": "Read one paper twice today."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "Catching The Gap",
+   "f": "Catching The Gap"
+  },
+  "bridge": {
+   "m": "The two numbers are in front of you. One on the receipt and one in your head. The gap is small. You see it.",
+   "f": "The two numbers are in front of you. One on the receipt and one in your head. The gap is small. You see it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with two receipts side by side on the table.",
+    "f": "A woman holding two receipts and comparing them."
+   },
+   "traits": [
+    {
+     "m": "You compare the number with the number before deciding.",
+     "f": "You compare the number with the number before deciding."
+    },
+    {
+     "m": "The small gap shows up for you.",
+     "f": "The small gap shows up for you."
+    },
+    {
+     "m": "You know the difference between price and cost.",
+     "f": "You know the difference between price and cost."
+    },
+    {
+     "m": "You take one number from another and get it right.",
+     "f": "You take one number from another and get it right."
+    },
+    {
+     "m": "You remember old prices.",
+     "f": "You remember old prices."
+    },
+    {
+     "m": "When something gets dearer you notice before anybody says.",
+     "f": "When something gets dearer you notice before anybody says."
+    },
+    {
+     "m": "You compare one offer with another on paper.",
+     "f": "You compare one offer with another on paper."
+    },
+    {
+     "m": "The gap nobody sees still matters to you.",
+     "f": "The gap nobody sees still matters to you."
+    },
+    {
+     "m": "You ask how much more it costs.",
+     "f": "You ask how much more it costs."
+    },
+    {
+     "m": "You keep what was said apart from what was written.",
+     "f": "You keep what was said apart from what was written."
+    },
+    {
+     "m": "Comparing is a habit for you, not a job.",
+     "f": "Comparing is a habit for you, not a job."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A gap will show and nobody will see it with you.",
+     "f": "A gap will show and nobody will see it with you."
+    },
+    {
+     "m": "You will work out a gap that is not there and worry.",
+     "f": "You will work out a gap that is not there and worry."
+    },
+    {
+     "m": "Talking about a small gap will tire people.",
+     "f": "Talking about a small gap will tire people."
+    },
+    {
+     "m": "The gap will turn out big. You will not have counted it.",
+     "f": "The gap will turn out big. You will not have counted it."
+    },
+    {
+     "m": "You will compare yourself with somebody and come out behind.",
+     "f": "You will compare yourself with somebody and come out behind."
+    },
+    {
+     "m": "The word will be that you count everything.",
+     "f": "The word will be that you count everything."
+    },
+    {
+     "m": "You will drop something good over a small gap.",
+     "f": "You will drop something good over a small gap."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today compare two prices before buying.",
+     "f": "Today compare two prices before buying."
+    },
+    {
+     "m": "On a small paper write the gap down.",
+     "f": "On a small paper write the gap down."
+    },
+    {
+     "m": "At the drawer look at the old receipt and the new one.",
+     "f": "At the drawer look at the old receipt and the new one."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Two offers are on the table and the gap is not clear. Somebody says the second is better. Lay the two numbers side by side.",
+     "f": "Two offers are on the table and the gap is not clear. Somebody says the second is better. Compare the two numbers on paper."
+    },
+    "love": {
+     "m": "Somebody says the spending is as it was. The numbers say it went up. Set the difference out on paper.",
+     "f": "Somebody says the spending is as it was. The numbers say it went up. Put the difference on paper."
+    },
+    "pressure": {
+     "m": "On the budget day somebody says the gap is small. The paper says something else. Write the two numbers down.",
+     "f": "On the budget day somebody says the gap is small. The paper says something else. Check the numbers in the paper."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The gap",
+      "f": "The gap"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Comparing",
+      "f": "Comparing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see the gap, and the gap is the story for you.",
+    "f": "You see the gap, and the gap is the story for you."
+   },
+   "step": {
+    "m": "Compare two numbers today.",
+    "f": "Compare two numbers today."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "Counting It Again",
+   "f": "Counting It Again"
+  },
+  "bridge": {
+   "m": "You counted once and got twenty. The number does not sit right. So you count again under your breath.",
+   "f": "You counted once and got twenty. The number does not sit right. So you count again under your breath."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a bed with money in his hand.",
+    "f": "A woman at a cupboard counting things."
+   },
+   "traits": [
+    {
+     "m": "You count the thing again before you hand it over.",
+     "f": "You count the thing again before you hand it over."
+    },
+    {
+     "m": "The second count is confirmation, not doubt, to you.",
+     "f": "The second count is confirmation, not doubt, to you."
+    },
+    {
+     "m": "You count money twice in front of somebody.",
+     "f": "You count money twice in front of somebody."
+    },
+    {
+     "m": "The number that comes out twice is the one you trust.",
+     "f": "The number that comes out twice is the one you trust."
+    },
+    {
+     "m": "You count days on your fingers.",
+     "f": "You count days on your fingers."
+    },
+    {
+     "m": "You count what is left before saying it is done.",
+     "f": "You count what is left before saying it is done."
+    },
+    {
+     "m": "You doubt the first count without embarrassment.",
+     "f": "You doubt the first count without embarrassment."
+    },
+    {
+     "m": "Counting out loud settles you.",
+     "f": "Counting out loud settles you."
+    },
+    {
+     "m": "You count things nobody else sees.",
+     "f": "You count things nobody else sees."
+    },
+    {
+     "m": "You can finish a count in half a minute.",
+     "f": "You can finish a count in half a minute."
+    },
+    {
+     "m": "The last number matters to you.",
+     "f": "The last number matters to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will count again and people will wait.",
+     "f": "You will count again and people will wait."
+    },
+    {
+     "m": "The first count will come out wrong.",
+     "f": "The first count will come out wrong."
+    },
+    {
+     "m": "They will say you are not sure of yourself.",
+     "f": "They will say you are not sure of yourself."
+    },
+    {
+     "m": "You will count something and find it short.",
+     "f": "You will count something and find it short."
+    },
+    {
+     "m": "You will lose time counting something simple.",
+     "f": "You will lose time counting something simple."
+    },
+    {
+     "m": "You will feel you have to count everything again.",
+     "f": "You will feel you have to count everything again."
+    },
+    {
+     "m": "You will lose a number while counting.",
+     "f": "You will lose a number while counting."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today count the thing again before handing it over.",
+     "f": "Today count the thing again before handing it over."
+    },
+    {
+     "m": "This evening count the days left to something you wait for.",
+     "f": "This evening count the days left to something you wait for."
+    },
+    {
+     "m": "With somebody count together and check the number.",
+     "f": "With somebody count together and check the number."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A box has things in it that must be handed over. Somebody counted once and said done. Count the box again.",
+     "f": "A box has things in it that must be handed over. Somebody counted once and said done. Check the box yourself."
+    },
+    "love": {
+     "m": "The money left at home this month is not clear. Somebody says it is enough. Count the spending on paper.",
+     "f": "The money left at home this month is not clear. Somebody says it is enough. Write the spending down in a paper."
+    },
+    "pressure": {
+     "m": "When time is short the numbers are said once. One writes and one listens. Go through the count from the start.",
+     "f": "When time is short the numbers are said once. One writes and one listens. Count the numbers one after another."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The count",
+      "f": "The count"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Confirmation",
+      "f": "Confirmation"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You count again, and the second number is the one you hand over.",
+    "f": "You count again, and the second number is the one you hand over."
+   },
+   "step": {
+    "m": "Count something twice today.",
+    "f": "Count something twice today."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "Reading The Paper Whole",
+   "f": "Reading The Paper Whole"
+  },
+  "bridge": {
+   "m": "The paper is four pages. Somebody read the first and left the rest. You sit and read to the end.",
+   "f": "The paper is four pages. Somebody read the first and left the rest. You sit and read to the end."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a chair with the paper on his knee.",
+    "f": "A woman on the floor with the paper open in front of her."
+   },
+   "traits": [
+    {
+     "m": "You read the paper to its end before answering.",
+     "f": "You read the paper to its end before answering."
+    },
+    {
+     "m": "The last page gets read like the first.",
+     "f": "The last page gets read like the first."
+    },
+    {
+     "m": "You read the small clauses nobody stops at.",
+     "f": "You read the small clauses nobody stops at."
+    },
+    {
+     "m": "The words in the margin catch your eye.",
+     "f": "The words in the margin catch your eye."
+    },
+    {
+     "m": "You ask about the clause you did not understand.",
+     "f": "You ask about the clause you did not understand."
+    },
+    {
+     "m": "A long paper does not frighten you.",
+     "f": "A long paper does not frighten you."
+    },
+    {
+     "m": "You read it again after you have signed.",
+     "f": "You read it again after you have signed."
+    },
+    {
+     "m": "You can take the point out of half a page.",
+     "f": "You can take the point out of half a page."
+    },
+    {
+     "m": "Your reading is not fast, but it arrives.",
+     "f": "Your reading is not fast, but it arrives."
+    },
+    {
+     "m": "You keep the paper on the table until you finish.",
+     "f": "You keep the paper on the table until you finish."
+    },
+    {
+     "m": "No clause gets past you.",
+     "f": "No clause gets past you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will read something somebody wrote in a hurry.",
+     "f": "You will read something somebody wrote in a hurry."
+    },
+    {
+     "m": "You will find a clause that is not in your favour.",
+     "f": "You will find a clause that is not in your favour."
+    },
+    {
+     "m": "You will sit over the paper while the time goes.",
+     "f": "You will sit over the paper while the time goes."
+    },
+    {
+     "m": "It will be said that you take long over everything.",
+     "f": "It will be said that you take long over everything."
+    },
+    {
+     "m": "You will read something and understand it a day later.",
+     "f": "You will read something and understand it a day later."
+    },
+    {
+     "m": "You will leave the paper and find somebody signed without you.",
+     "f": "You will leave the paper and find somebody signed without you."
+    },
+    {
+     "m": "The writer will seem to have left something out.",
+     "f": "The writer will seem to have left something out."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today read the last page first.",
+     "f": "Today read the last page first."
+    },
+    {
+     "m": "At the desk mark one clause you did not follow.",
+     "f": "At the desk mark one clause you did not follow."
+    },
+    {
+     "m": "For ten minutes sit with the paper and no phone.",
+     "f": "For ten minutes sit with the paper and no phone."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A new contract came in the mail. Somebody read the first page and said fine. Read the last page before you answer.",
+     "f": "A new contract came in the mail. Somebody read the first page and said fine. Look at the last page before you answer."
+    },
+    "love": {
+     "m": "A paper came from the school. Somebody read the heading only. Read the paper to its end.",
+     "f": "A paper came from the school. Somebody read the heading only. Work through the paper to its end."
+    },
+    "pressure": {
+     "m": "On the review day the whole file is on the table. One reads and one hurries. Read the last sheet first.",
+     "f": "On the review day the whole file is on the table. One reads and one hurries. Take the last sheet first."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The paper",
+      "f": "The paper"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The clauses",
+      "f": "The clauses"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read the whole paper. The end of it is what counts.",
+    "f": "You read the whole paper. The end of it is what counts."
+   },
+   "step": {
+    "m": "Read one paper to its end today.",
+    "f": "Read one paper to its end today."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "Measuring The Clock",
+   "f": "Measuring The Clock"
+  },
+  "bridge": {
+   "m": "The clock is beside you. The trip is half an hour. You count the time without forgetting anything.",
+   "f": "The clock is beside you. The trip is half an hour. You count the time without forgetting anything."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the pavement looking at his watch.",
+    "f": "A woman holding her phone and looking at the time."
+   },
+   "traits": [
+    {
+     "m": "You know how long a thing takes.",
+     "f": "You know how long a thing takes."
+    },
+    {
+     "m": "You set the time and you reach it.",
+     "f": "You set the time and you reach it."
+    },
+    {
+     "m": "Being late is not normal to you.",
+     "f": "Being late is not normal to you."
+    },
+    {
+     "m": "You measure the trip before leaving.",
+     "f": "You measure the trip before leaving."
+    },
+    {
+     "m": "You remember the time it took last time.",
+     "f": "You remember the time it took last time."
+    },
+    {
+     "m": "You can give the honest time without dressing it up.",
+     "f": "You can give the honest time without dressing it up."
+    },
+    {
+     "m": "A minute has a value for you.",
+     "f": "A minute has a value for you."
+    },
+    {
+     "m": "You arrive five minutes early.",
+     "f": "You arrive five minutes early."
+    },
+    {
+     "m": "You measure the time other people throw away.",
+     "f": "You measure the time other people throw away."
+    },
+    {
+     "m": "The clock is a tool to you, not decoration.",
+     "f": "The clock is a tool to you, not decoration."
+    },
+    {
+     "m": "You know when the time is finished.",
+     "f": "You know when the time is finished."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will measure the time and find it short.",
+     "f": "You will measure the time and find it short."
+    },
+    {
+     "m": "You will wait for somebody who came late.",
+     "f": "You will wait for somebody who came late."
+    },
+    {
+     "m": "You will get the trip wrong once.",
+     "f": "You will get the trip wrong once."
+    },
+    {
+     "m": "You will hear that you count every minute.",
+     "f": "You will hear that you count every minute."
+    },
+    {
+     "m": "You will tire of people who spend your time.",
+     "f": "You will tire of people who spend your time."
+    },
+    {
+     "m": "You will arrive early and sit waiting.",
+     "f": "You will arrive early and sit waiting."
+    },
+    {
+     "m": "Time will go missing and you will not see where.",
+     "f": "Time will go missing and you will not see where."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today time one trip with the clock.",
+     "f": "Today time one trip with the clock."
+    },
+    {
+     "m": "This evening put your appointments on paper.",
+     "f": "This evening put your appointments on paper."
+    },
+    {
+     "m": "Once this week leave ten minutes early.",
+     "f": "Once this week leave ten minutes early."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The handover is the morning after next. Somebody says it is easy. Write the hours on the paper.",
+     "f": "The handover is the morning after next. Somebody says it is easy. Measure the job in hours first."
+    },
+    "love": {
+     "m": "Somebody at home is waiting for somebody to come back. The time has gone by half an hour. Call and ask where they are.",
+     "f": "Somebody at home is waiting for somebody to come back. The time has gone by half an hour. Pick up the phone and check on them."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number the time becomes the number. The trip is long and the clock runs. Fix the time now.",
+     "f": "When somebody asks for the number the time becomes the number. The trip is long and the clock runs. Work the time out now."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The clock",
+      "f": "The clock"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Lateness",
+      "f": "Lateness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The time is a number to you. You measure it before you go.",
+    "f": "The time is a number to you. You measure it before you go."
+   },
+   "step": {
+    "m": "Time one trip with the clock today.",
+    "f": "Time one trip with the clock today."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "Knowing When To Stop",
+   "f": "Knowing When To Stop"
+  },
+  "bridge": {
+   "m": "You measured and measured. In the end something cannot be measured. You leave the tape on the table.",
+   "f": "You measured and measured. In the end something cannot be measured. You leave the tape on the table."
+  },
+  "detail": {
+   "image": {
+    "m": "A man putting the tape measure down and looking at the sky.",
+    "f": "A woman on a chair with the tape measure beside her."
+   },
+   "traits": [
+    {
+     "m": "You know the thing that needs no number.",
+     "f": "You know the thing that needs no number."
+    },
+    {
+     "m": "You drop the measuring when it stops helping.",
+     "f": "You drop the measuring when it stops helping."
+    },
+    {
+     "m": "Instinct walks beside the paper for you.",
+     "f": "Instinct walks beside the paper for you."
+    },
+    {
+     "m": "You keep what is measured apart from what is felt.",
+     "f": "You keep what is measured apart from what is felt."
+    },
+    {
+     "m": "When the number stops mattering you drop it.",
+     "f": "When the number stops mattering you drop it."
+    },
+    {
+     "m": "You can stop asking at the right moment.",
+     "f": "You can stop asking at the right moment."
+    },
+    {
+     "m": "Sitting with people needs no paper.",
+     "f": "Sitting with people needs no paper."
+    },
+    {
+     "m": "You leave a thing as it is.",
+     "f": "You leave a thing as it is."
+    },
+    {
+     "m": "Not everything needs a tape measure.",
+     "f": "Not everything needs a tape measure."
+    },
+    {
+     "m": "You know the line between care and fretting.",
+     "f": "You know the line between care and fretting."
+    },
+    {
+     "m": "A number that changes nothing gets left.",
+     "f": "A number that changes nothing gets left."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will drop a measurement that was needed.",
+     "f": "You will drop a measurement that was needed."
+    },
+    {
+     "m": "Measuring after it is finished will happen once.",
+     "f": "Measuring after it is finished will happen once."
+    },
+    {
+     "m": "People will say you contradict yourself.",
+     "f": "People will say you contradict yourself."
+    },
+    {
+     "m": "You will feel you cannot decide.",
+     "f": "You will feel you cannot decide."
+    },
+    {
+     "m": "You will leave a number and a wrong one comes out.",
+     "f": "You will leave a number and a wrong one comes out."
+    },
+    {
+     "m": "You will find somebody measuring what you think needs none.",
+     "f": "You will find somebody measuring what you think needs none."
+    },
+    {
+     "m": "People who count everything will wear you down.",
+     "f": "People who count everything will wear you down."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today leave one measurement without a number.",
+     "f": "Today leave one measurement without a number."
+    },
+    {
+     "m": "This evening sit with somebody and no counting.",
+     "f": "This evening sit with somebody and no counting."
+    },
+    {
+     "m": "In a conversation give your view without a figure.",
+     "f": "In a conversation give your view without a figure."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The file is finishing and the checking is not. Somebody changes a number every day. Leave the details that change nothing.",
+     "f": "The file is finishing and the checking is not. Somebody changes a number every day. Close the file on the details that change nothing."
+    },
+    "love": {
+     "m": "At home love gets measured in presents. The sum does not add up. Sit with them and no counting.",
+     "f": "At home love gets measured in presents. The sum does not add up. Drop the sum and sit with them."
+    },
+    "pressure": {
+     "m": "At the end of the month the account closes and the number changes nothing. Somebody is adjusting what will not matter. Leave the paper to one side.",
+     "f": "At the end of the month the account closes and the number changes nothing. Somebody is adjusting what will not matter. Step out of the account for a while."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Instinct",
+      "f": "Instinct"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Fretting",
+      "f": "Fretting"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Stopping the measuring at the right moment is half of it.",
+    "f": "Stopping the measuring at the right moment is half of it."
+   },
+   "step": {
+    "m": "Leave one measurement without a number today.",
+    "f": "Leave one measurement without a number today."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "Precision That Upsets People",
+   "f": "Precision That Upsets People"
+  },
+  "bridge": {
+   "m": "The food was a little short. You told the host. The number was right and the face changed.",
+   "f": "The food was a little short. You told the host. The number was right and the face changed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the table with his plate in front of him.",
+    "f": "A woman in the kitchen with a plate in her hand."
+   },
+   "traits": [
+    {
+     "m": "You say the number even when it is unwelcome.",
+     "f": "You say the number even when it is unwelcome."
+    },
+    {
+     "m": "You correct the bill in front of people.",
+     "f": "You correct the bill in front of people."
+    },
+    {
+     "m": "Being right matters more to you than the face.",
+     "f": "Being right matters more to you than the face."
+    },
+    {
+     "m": "You notice the rise in the bill and say so.",
+     "f": "You notice the rise in the bill and say so."
+    },
+    {
+     "m": "The true word comes out of you before you think.",
+     "f": "The true word comes out of you before you think."
+    },
+    {
+     "m": "You tell the host the food is salty.",
+     "f": "You tell the host the food is salty."
+    },
+    {
+     "m": "Precision is not rudeness to you, though people take it so.",
+     "f": "Precision is not rudeness to you, though people take it so."
+    },
+    {
+     "m": "You ask about the difference in front of the seller.",
+     "f": "You ask about the difference in front of the seller."
+    },
+    {
+     "m": "You would rather be right and sit alone.",
+     "f": "You would rather be right and sit alone."
+    },
+    {
+     "m": "You remind people of a number they forgot.",
+     "f": "You remind people of a number they forgot."
+    },
+    {
+     "m": "The truth needs no polishing from you.",
+     "f": "The truth needs no polishing from you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will upset somebody with a right word.",
+     "f": "You will upset somebody with a right word."
+    },
+    {
+     "m": "Somebody will tell you that you cannot handle people.",
+     "f": "Somebody will tell you that you cannot handle people."
+    },
+    {
+     "m": "You will say a number at the wrong time.",
+     "f": "You will say a number at the wrong time."
+    },
+    {
+     "m": "You will lose friends over a number.",
+     "f": "You will lose friends over a number."
+    },
+    {
+     "m": "You will embarrass people and feel it.",
+     "f": "You will embarrass people and feel it."
+    },
+    {
+     "m": "People will tell you that you pick at everything.",
+     "f": "People will tell you that you pick at everything."
+    },
+    {
+     "m": "You will go quiet afterwards and regret going quiet.",
+     "f": "You will go quiet afterwards and regret going quiet."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today say one right number without softening it.",
+     "f": "Today say one right number without softening it."
+    },
+    {
+     "m": "At the table correct a bill with a small gap quietly.",
+     "f": "At the table correct a bill with a small gap quietly."
+    },
+    {
+     "m": "Before an opinion ask the price first.",
+     "f": "Before an opinion ask the price first."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The report has a number that is not right. Somebody left it so nobody would mind. Correct the number in the report.",
+     "f": "The report has a number that is not right. Somebody left it so nobody would mind. Show the right number in the report."
+    },
+    "love": {
+     "m": "At home somebody says they paid the whole bill. The bill says half. Set the number out at the table.",
+     "f": "At home somebody says they paid the whole bill. The bill says half. Lay the bill on the table."
+    },
+    "pressure": {
+     "m": "When the paper comes back the number shows in front of everybody. Somebody will mind. Say the number quietly.",
+     "f": "When the paper comes back the number shows in front of everybody. Somebody will mind. Explain the number quietly."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The right word",
+      "f": "The right word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "People minding",
+      "f": "People minding"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You say the right number to a face, and people mind and forget.",
+    "f": "You say the right number to a face, and people mind and forget."
+   },
+   "step": {
+    "m": "Say one right number quietly today.",
+    "f": "Say one right number quietly today."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "Saying It To A Friend",
+   "f": "Saying It To A Friend"
+  },
+  "bridge": {
+   "m": "Your friend says they paid. You know the number. You say it to their face.",
+   "f": "Your friend says they paid. You know the number. You say it to their face."
+  },
+  "detail": {
+   "image": {
+    "m": "Two men at a cafe table with a paper between them.",
+    "f": "Two women at a table with a paper between them."
+   },
+   "traits": [
+    {
+     "m": "You give the number to your friend's face.",
+     "f": "You give the number to your friend's face."
+    },
+    {
+     "m": "Friendship is no reason to sit on a number.",
+     "f": "Friendship is no reason to sit on a number."
+    },
+    {
+     "m": "The true thing is out of you before anybody asks.",
+     "f": "The true thing is out of you before anybody asks."
+    },
+    {
+     "m": "The heavy word comes out of you first.",
+     "f": "The heavy word comes out of you first."
+    },
+    {
+     "m": "You remember what your friend said and go back to it.",
+     "f": "You remember what your friend said and go back to it."
+    },
+    {
+     "m": "The face changes and you finish your sentence.",
+     "f": "The face changes and you finish your sentence."
+    },
+    {
+     "m": "You ask a friend about a number from a year ago.",
+     "f": "You ask a friend about a number from a year ago."
+    },
+    {
+     "m": "Being polite does not change the number for you.",
+     "f": "Being polite does not change the number for you."
+    },
+    {
+     "m": "The seller hears from you that the price is wrong.",
+     "f": "The seller hears from you that the price is wrong."
+    },
+    {
+     "m": "Straight talk settles you.",
+     "f": "Straight talk settles you."
+    },
+    {
+     "m": "Keeping your friend matters more than the face.",
+     "f": "Keeping your friend matters more than the face."
+    }
+   ],
+   "chals": [
+    {
+     "m": "They will mind and walk off.",
+     "f": "They will mind and walk off."
+    },
+    {
+     "m": "Somebody will accuse you of shaming people.",
+     "f": "Somebody will accuse you of shaming people."
+    },
+    {
+     "m": "The number will come out in company and the room goes quiet.",
+     "f": "The number will come out in company and the room goes quiet."
+    },
+    {
+     "m": "A friend will feel lost to you over a number.",
+     "f": "A friend will feel lost to you over a number."
+    },
+    {
+     "m": "You will come back to the number and find somebody not listening.",
+     "f": "You will come back to the number and find somebody not listening."
+    },
+    {
+     "m": "You will regret not keeping quiet.",
+     "f": "You will regret not keeping quiet."
+    },
+    {
+     "m": "The truth will be yours and people will mind.",
+     "f": "The truth will be yours and people will mind."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today give one right number to a friend.",
+     "f": "Today give one right number to a friend."
+    },
+    {
+     "m": "This week ask a friend about something from long ago.",
+     "f": "This week ask a friend about something from long ago."
+    },
+    {
+     "m": "In the room say the true thing without cutting.",
+     "f": "In the room say the true thing without cutting."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody said the job was done in two days. The file says four. Give the number in the meeting.",
+     "f": "Somebody said the job was done in two days. The file says four. Read the number out in the meeting."
+    },
+    "love": {
+     "m": "Your friend says they lent you money. You remember a different number. Recall the right number and say it.",
+     "f": "Your friend says they lent you money. You remember a different number. Take the right number and say it."
+    },
+    "pressure": {
+     "m": "On budget day the numbers are said in front of everybody. Somebody gives a number that is not right. Put the right number in the room.",
+     "f": "On budget day the numbers are said in front of everybody. Somebody gives a number that is not right. Talk the number through in the room."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Friendship",
+      "f": "Friendship"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The face",
+      "f": "The face"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You give the number to a friend. Friendship does not cover it.",
+    "f": "You give the number to a friend. Friendship does not cover it."
+   },
+   "step": {
+    "m": "Give one right number to a friend today.",
+    "f": "Give one right number to a friend today."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The Number Kept",
+   "f": "The Number Kept"
+  },
+  "bridge": {
+   "m": "The evening was a year ago. You remember the number. You do not remember who was sitting there.",
+   "f": "The evening was a year ago. You remember the number. You do not remember who was sitting there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man alone writing a number in a notebook.",
+    "f": "A woman on the bed with the notebook in her hand."
+   },
+   "traits": [
+    {
+     "m": "You keep numbers from years back.",
+     "f": "You keep numbers from years back."
+    },
+    {
+     "m": "The moment goes and the number stays.",
+     "f": "The moment goes and the number stays."
+    },
+    {
+     "m": "You remember the price you paid long ago.",
+     "f": "You remember the price you paid long ago."
+    },
+    {
+     "m": "Names go and numbers do not.",
+     "f": "Names go and numbers do not."
+    },
+    {
+     "m": "You remember the date before the day itself.",
+     "f": "You remember the date before the day itself."
+    },
+    {
+     "m": "Your notebook holds numbers with no names.",
+     "f": "Your notebook holds numbers with no names."
+    },
+    {
+     "m": "What somebody said sticks by its number.",
+     "f": "What somebody said sticks by its number."
+    },
+    {
+     "m": "An old number comes back to you at midnight.",
+     "f": "An old number comes back to you at midnight."
+    },
+    {
+     "m": "You lose the face and keep the sum.",
+     "f": "You lose the face and keep the sum."
+    },
+    {
+     "m": "Your memory holds what can be measured.",
+     "f": "Your memory holds what can be measured."
+    },
+    {
+     "m": "A number was said and you do not recall when.",
+     "f": "A number was said and you do not recall when."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will recall a number at a time you do not need it.",
+     "f": "You will recall a number at a time you do not need it."
+    },
+    {
+     "m": "You will mention a number and somebody will not recall the evening.",
+     "f": "You will mention a number and somebody will not recall the evening."
+    },
+    {
+     "m": "You will forget a name while holding the number.",
+     "f": "You will forget a name while holding the number."
+    },
+    {
+     "m": "You will remember it wrong and count it right.",
+     "f": "You will remember it wrong and count it right."
+    },
+    {
+     "m": "Somebody will say you keep numbers and nothing else.",
+     "f": "Somebody will say you keep numbers and nothing else."
+    },
+    {
+     "m": "You will recall a number and find the one who said it has forgotten.",
+     "f": "You will recall a number and find the one who said it has forgotten."
+    },
+    {
+     "m": "Memory will keep what does not matter.",
+     "f": "Memory will keep what does not matter."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today write a number and a name together.",
+     "f": "Today write a number and a name together."
+    },
+    {
+     "m": "This evening recall an evening from a year ago.",
+     "f": "This evening recall an evening from a year ago."
+    },
+    {
+     "m": "In a conversation ask somebody about an old number.",
+     "f": "In a conversation ask somebody about an old number."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A number from an old job came back into the talk. Somebody does not recall it. Take the number from the notebook.",
+     "f": "A number from an old job came back into the talk. Somebody does not recall it. Write the number out of the notebook."
+    },
+    "love": {
+     "m": "Somebody at home recalls a number a person gave long ago. The evening itself is gone. Bring the evening back first.",
+     "f": "Somebody at home recalls a number a person gave long ago. The evening itself is gone. Ask about the evening first."
+    },
+    "pressure": {
+     "m": "When time is short the numbers come back fast. Somebody asks about a number from a year ago. Recall what happened, not only the number.",
+     "f": "When time is short the numbers come back fast. Somebody asks about a number from a year ago. Tell what happened, not only the number."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Memory",
+      "f": "Memory"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Forgetting",
+      "f": "Forgetting"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the number and lose the moment. A number alone is not a story.",
+    "f": "You keep the number and lose the moment. A number alone is not a story."
+   },
+   "step": {
+    "m": "Recall an evening with the number in it today.",
+    "f": "Recall an evening with the number in it today."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "Weighing Love In Figures",
+   "f": "Weighing Love In Figures"
+  },
+  "bridge": {
+   "m": "A present came for a birthday. You worked out what it cost. Love does not run on that number.",
+   "f": "A present came for a birthday. You worked out what it cost. Love does not run on that number."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening a gift box on the table.",
+    "f": "A woman holding a gift card and reading it."
+   },
+   "traits": [
+    {
+     "m": "You measure love by what gets spent.",
+     "f": "You measure love by what gets spent."
+    },
+    {
+     "m": "An expensive present means something to you.",
+     "f": "An expensive present means something to you."
+    },
+    {
+     "m": "You recall what was spent for every occasion.",
+     "f": "You recall what was spent for every occasion."
+    },
+    {
+     "m": "The sum comes into a talk about love.",
+     "f": "The sum comes into a talk about love."
+    },
+    {
+     "m": "You ask yourself how much you are loved.",
+     "f": "You ask yourself how much you are loved."
+    },
+    {
+     "m": "Figures are a way of understanding for you.",
+     "f": "Figures are a way of understanding for you."
+    },
+    {
+     "m": "When a present is cheap you think about it.",
+     "f": "When a present is cheap you think about it."
+    },
+    {
+     "m": "You balance what you give against what you take.",
+     "f": "You balance what you give against what you take."
+    },
+    {
+     "m": "A number tells you something about the heart.",
+     "f": "A number tells you something about the heart."
+    },
+    {
+     "m": "You recall the money spent more than the words.",
+     "f": "You recall the money spent more than the words."
+    },
+    {
+     "m": "Love is not open to a bill for you.",
+     "f": "Love is not open to a bill for you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Love will start to feel like a bill.",
+     "f": "Love will start to feel like a bill."
+    },
+    {
+     "m": "You will weigh somebody's love and get it wrong.",
+     "f": "You will weigh somebody's love and get it wrong."
+    },
+    {
+     "m": "Somebody will mind that you counted.",
+     "f": "Somebody will mind that you counted."
+    },
+    {
+     "m": "You will leave a present and think about its price.",
+     "f": "You will leave a present and think about its price."
+    },
+    {
+     "m": "The word will go round that you love with money.",
+     "f": "The word will go round that you love with money."
+    },
+    {
+     "m": "You will weigh one present against another and mind.",
+     "f": "You will weigh one present against another and mind."
+    },
+    {
+     "m": "The one you love will not count as you do.",
+     "f": "The one you love will not count as you do."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today take a present without its price.",
+     "f": "Today take a present without its price."
+    },
+    {
+     "m": "At a dinner say what somebody does matters more than what they spend.",
+     "f": "At a dinner say what somebody does matters more than what they spend."
+    },
+    {
+     "m": "This week recall something done for you, not bought.",
+     "f": "This week recall something done for you, not bought."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at work measures the job in hours. The number does not say everything. Put what was done well beside it.",
+     "f": "Somebody at work measures the job in hours. The number does not say everything. Note what was done well beside it."
+    },
+    "love": {
+     "m": "The money talk came into love at home. Somebody counts the presents. Leave the bill outside the evening.",
+     "f": "The money talk came into love at home. Somebody counts the presents. Keep the bill out of the evening."
+    },
+    "pressure": {
+     "m": "On the review day the number shows and the talk goes quiet. Somebody counts what was spent. Think of what was done, not what was spent.",
+     "f": "On the review day the number shows and the talk goes quiet. Somebody counts what was spent. Weigh what was done, not what was spent."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The present",
+      "f": "The present"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The bill",
+      "f": "The bill"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You weigh love in figures. The heart does not run on paper.",
+    "f": "You weigh love in figures. The heart does not run on paper."
+   },
+   "step": {
+    "m": "Take one present today without its price.",
+    "f": "Take one present today without its price."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "Cutting In With The Right Number",
+   "f": "Cutting In With The Right Number"
+  },
+  "bridge": {
+   "m": "Somebody is telling a story. There is a wrong number in the middle of it. You cut in.",
+   "f": "Somebody is telling a story. There is a wrong number in the middle of it. You cut in."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his hand up in the middle of a room.",
+    "f": "A woman with her hand on the table looking at the speaker."
+   },
+   "traits": [
+    {
+     "m": "You put the number right in the middle of the story.",
+     "f": "You put the number right in the middle of the story."
+    },
+    {
+     "m": "You do not wait for somebody to finish.",
+     "f": "You do not wait for somebody to finish."
+    },
+    {
+     "m": "A wrong number in the talk catches your ear.",
+     "f": "A wrong number in the talk catches your ear."
+    },
+    {
+     "m": "The right number is out of you at once.",
+     "f": "The right number is out of you at once."
+    },
+    {
+     "m": "Correcting is faster than being polite for you.",
+     "f": "Correcting is faster than being polite for you."
+    },
+    {
+     "m": "You cut the story short for a number.",
+     "f": "You cut the story short for a number."
+    },
+    {
+     "m": "People get used to you putting them right.",
+     "f": "People get used to you putting them right."
+    },
+    {
+     "m": "You hold the right number and say it mid-sentence.",
+     "f": "You hold the right number and say it mid-sentence."
+    },
+    {
+     "m": "Long talk leaves you uneasy.",
+     "f": "Long talk leaves you uneasy."
+    },
+    {
+     "m": "You ask where it came from in the middle of the evening.",
+     "f": "You ask where it came from in the middle of the evening."
+    },
+    {
+     "m": "Being right matters more than staying quiet.",
+     "f": "Being right matters more than staying quiet."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will cut somebody off mid-story.",
+     "f": "You will cut somebody off mid-story."
+    },
+    {
+     "m": "People in the room will mind.",
+     "f": "People in the room will mind."
+    },
+    {
+     "m": "The room will say you do not hear a story out.",
+     "f": "The room will say you do not hear a story out."
+    },
+    {
+     "m": "You will correct a number and it will be the right one.",
+     "f": "You will correct a number and it will be the right one."
+    },
+    {
+     "m": "The evening will feel spoiled because of you.",
+     "f": "The evening will feel spoiled because of you."
+    },
+    {
+     "m": "You will go quiet afterwards with an error in front of you.",
+     "f": "You will go quiet afterwards with an error in front of you."
+    },
+    {
+     "m": "You will keep correcting and people will leave you talking.",
+     "f": "You will keep correcting and people will leave you talking."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today hear somebody out before you correct.",
+     "f": "Today hear somebody out before you correct."
+    },
+    {
+     "m": "In a talk write the right number and hold it to the end.",
+     "f": "In a talk write the right number and hold it to the end."
+    },
+    {
+     "m": "Once put one correction quietly.",
+     "f": "Once put one correction quietly."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody is presenting work and giving wrong numbers. The room has people in it. Set the number right at a good moment.",
+     "f": "Somebody is presenting work and giving wrong numbers. The room has people in it. Show the right number at a good moment."
+    },
+    "love": {
+     "m": "Somebody at home is telling their day. One detail in it is wrong. Break the talk with a question.",
+     "f": "Somebody at home is telling their day. One detail in it is wrong. Ask in the middle of the talk, quietly."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number the talk gets long. One tells it and a wrong number travels. Set the number right before the story goes on.",
+     "f": "When somebody asks for the number the talk gets long. One tells it and a wrong number travels. Lay the number right before the story goes on."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The correction",
+      "f": "The correction"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Being polite",
+      "f": "Being polite"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You put the talk right in the middle. Being right beats the evening.",
+    "f": "You put the talk right in the middle. Being right beats the evening."
+   },
+   "step": {
+    "m": "Put one number right today, quietly.",
+    "f": "Put one number right today, quietly."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "The Question After The Answer",
+   "f": "The Question After The Answer"
+  },
+  "bridge": {
+   "m": "The answer came. You have another question. You ask it.",
+   "f": "The answer came. You have another question. You ask it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a table with a pen in his hand.",
+    "f": "A woman at the door with a paper in her hand."
+   },
+   "traits": [
+    {
+     "m": "A question nobody asked is the one you ask.",
+     "f": "A question nobody asked is the one you ask."
+    },
+    {
+     "m": "The second question matters more to you than the first.",
+     "f": "The second question matters more to you than the first."
+    },
+    {
+     "m": "You ask about the cause, not the result.",
+     "f": "You ask about the cause, not the result."
+    },
+    {
+     "m": "One answer opens a question for you.",
+     "f": "One answer opens a question for you."
+    },
+    {
+     "m": "You ask about what is not written on the paper.",
+     "f": "You ask about what is not written on the paper."
+    },
+    {
+     "m": "You can pick the right question at the right moment.",
+     "f": "You can pick the right question at the right moment."
+    },
+    {
+     "m": "You ask somebody what nobody has asked them.",
+     "f": "You ask somebody what nobody has asked them."
+    },
+    {
+     "m": "What nobody said is what interests you.",
+     "f": "What nobody said is what interests you."
+    },
+    {
+     "m": "You ask twice without seeming to doubt.",
+     "f": "You ask twice without seeming to doubt."
+    },
+    {
+     "m": "You reach the cause with one more question.",
+     "f": "You reach the cause with one more question."
+    },
+    {
+     "m": "A question is a key to you, not nosiness.",
+     "f": "A question is a key to you, not nosiness."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will ask a question that annoys somebody.",
+     "f": "You will ask a question that annoys somebody."
+    },
+    {
+     "m": "You will ask at a time nobody wanted.",
+     "f": "You will ask at a time nobody wanted."
+    },
+    {
+     "m": "Digging into people's lives is how it will feel.",
+     "f": "Digging into people's lives is how it will feel."
+    },
+    {
+     "m": "You will ask and get an answer you do not want.",
+     "f": "You will ask and get an answer you do not want."
+    },
+    {
+     "m": "You will be told you do not believe the answer.",
+     "f": "You will be told you do not believe the answer."
+    },
+    {
+     "m": "You will ask a question that closes the talk.",
+     "f": "You will ask a question that closes the talk."
+    },
+    {
+     "m": "The asking will go on after the room has gone quiet.",
+     "f": "The asking will go on after the room has gone quiet."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask one question more than usual.",
+     "f": "Today ask one question more than usual."
+    },
+    {
+     "m": "Once ask about the cause and not the result.",
+     "f": "Once ask about the cause and not the result."
+    },
+    {
+     "m": "Before the second question hear the answer out.",
+     "f": "Before the second question hear the answer out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The number was given in the meeting. Somebody asked about the result only. Question the cause after the meeting.",
+     "f": "The number was given in the meeting. Somebody asked about the result only. Find the cause after the meeting."
+    },
+    "love": {
+     "m": "At home somebody said they were tired. The answer stopped there. Ask what happened today.",
+     "f": "At home somebody said they were tired. The answer stopped there. Learn what happened today."
+    },
+    "pressure": {
+     "m": "At the end of the month the numbers are read and everybody agrees. Somebody asks about the details. Raise the question nobody asked.",
+     "f": "At the end of the month the numbers are read and everybody agrees. Somebody asks about the details. Put the question nobody asked."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The second question",
+      "f": "The second question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Nosiness",
+      "f": "Nosiness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask the question that comes after, and it is the one that opens the door.",
+    "f": "You ask the question that comes after, and it is the one that opens the door."
+   },
+   "step": {
+    "m": "Ask one question more today.",
+    "f": "Ask one question more today."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "No Use For About",
+   "f": "No Use For About"
+  },
+  "bridge": {
+   "m": "Somebody says about a thousand. You are not comfortable. The number is not about.",
+   "f": "Somebody says about a thousand. You are not comfortable. The number is not about."
+  },
+  "detail": {
+   "image": {
+    "m": "A man waiting at the counter with a paper.",
+    "f": "A woman on a chair in a waiting room."
+   },
+   "traits": [
+    {
+     "m": "The word about sets your teeth on edge.",
+     "f": "The word about sets your teeth on edge."
+    },
+    {
+     "m": "You would rather have a clear wrong number than a rounded one.",
+     "f": "You would rather have a clear wrong number than a rounded one."
+    },
+    {
+     "m": "When somebody rounds you ask what is behind it.",
+     "f": "When somebody rounds you ask what is behind it."
+    },
+    {
+     "m": "Rounding is a loss to you.",
+     "f": "Rounding is a loss to you."
+    },
+    {
+     "m": "You write the number out in full.",
+     "f": "You write the number out in full."
+    },
+    {
+     "m": "You stop at the decimal point.",
+     "f": "You stop at the decimal point."
+    },
+    {
+     "m": "You fear somebody taking a number off you by rounding.",
+     "f": "You fear somebody taking a number off you by rounding."
+    },
+    {
+     "m": "You would pay more rather than round it.",
+     "f": "You would pay more rather than round it."
+    },
+    {
+     "m": "A number that is not exact keeps you awake.",
+     "f": "A number that is not exact keeps you awake."
+    },
+    {
+     "m": "The small fraction in a bill gets asked about.",
+     "f": "The small fraction in a bill gets asked about."
+    },
+    {
+     "m": "Exactness is safety to you.",
+     "f": "Exactness is safety to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose time over a small fraction.",
+     "f": "You will lose time over a small fraction."
+    },
+    {
+     "m": "Somebody will find you hard to please.",
+     "f": "Somebody will find you hard to please."
+    },
+    {
+     "m": "You will lose something over an inexact number.",
+     "f": "You will lose something over an inexact number."
+    },
+    {
+     "m": "You will feel nobody measures as you do.",
+     "f": "You will feel nobody measures as you do."
+    },
+    {
+     "m": "You will worry about a number all night.",
+     "f": "You will worry about a number all night."
+    },
+    {
+     "m": "The fraction will come up and be called nothing.",
+     "f": "The fraction will come up and be called nothing."
+    },
+    {
+     "m": "You will tire of how closely you check.",
+     "f": "You will tire of how closely you check."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today write one number out in full.",
+     "f": "Today write one number out in full."
+    },
+    {
+     "m": "In a conversation ask what is behind the about.",
+     "f": "In a conversation ask what is behind the about."
+    },
+    {
+     "m": "Once leave one small fraction and stay easy.",
+     "f": "Once leave one small fraction and stay easy."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The estimate says about half the amount. The paper has fractions in it. Demand the full number before handing over.",
+     "f": "The estimate says about half the amount. The paper has fractions in it. Get the full number before handing over."
+    },
+    "love": {
+     "m": "At home the spending gets called about a thousand. The bill has fractions. Open the paper and read the full number.",
+     "f": "At home the spending gets called about a thousand. The bill has fractions. Read the full number off the paper."
+    },
+    "pressure": {
+     "m": "When the paper comes back the numbers are read in round figures. Somebody says about. Demand the exact number on the paper.",
+     "f": "When the paper comes back the numbers are read in round figures. Somebody says about. Take the exact number off the paper."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The exact number",
+      "f": "The exact number"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Rounding",
+      "f": "Rounding"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You have no use for about. A number is exact or it is nothing.",
+    "f": "You have no use for about. A number is exact or it is nothing."
+   },
+   "step": {
+    "m": "Write one number out in full today.",
+    "f": "Write one number out in full today."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "The Impression Is Not Proof",
+   "f": "The Impression Is Not Proof"
+  },
+  "bridge": {
+   "m": "The evening was pleasant. People laughed. Something in you says it was not all of it.",
+   "f": "The evening was pleasant. People laughed. Something in you says it was not all of it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man watching from the back of the room.",
+    "f": "A woman at the door seeing the room from a distance."
+   },
+   "traits": [
+    {
+     "m": "A pleasant face does not convince you.",
+     "f": "A pleasant face does not convince you."
+    },
+    {
+     "m": "You doubt talk that is all fine.",
+     "f": "You doubt talk that is all fine."
+    },
+    {
+     "m": "The impression covers something for you.",
+     "f": "The impression covers something for you."
+    },
+    {
+     "m": "You read the face before the words.",
+     "f": "You read the face before the words."
+    },
+    {
+     "m": "You ask what happened after the evening.",
+     "f": "You ask what happened after the evening."
+    },
+    {
+     "m": "What was not said shows itself to you.",
+     "f": "What was not said shows itself to you."
+    },
+    {
+     "m": "You doubt a number that arrives with a laugh.",
+     "f": "You doubt a number that arrives with a laugh."
+    },
+    {
+     "m": "The heavy truth beats the pleasant face for you.",
+     "f": "The heavy truth beats the pleasant face for you."
+    },
+    {
+     "m": "You notice what people put away.",
+     "f": "You notice what people put away."
+    },
+    {
+     "m": "Clarity is where your comfort comes from.",
+     "f": "Clarity is where your comfort comes from."
+    },
+    {
+     "m": "You doubt yourself when everybody agrees.",
+     "f": "You doubt yourself when everybody agrees."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will doubt people who love you.",
+     "f": "You will doubt people who love you."
+    },
+    {
+     "m": "The word will be that nothing satisfies you.",
+     "f": "The word will be that nothing satisfies you."
+    },
+    {
+     "m": "You will sit thinking about an evening that ended.",
+     "f": "You will sit thinking about an evening that ended."
+    },
+    {
+     "m": "You will doubt somebody who is honest.",
+     "f": "You will doubt somebody who is honest."
+    },
+    {
+     "m": "It will feel like hunting what is not there.",
+     "f": "It will feel like hunting what is not there."
+    },
+    {
+     "m": "You will ask about something and the answer will sting.",
+     "f": "You will ask about something and the answer will sting."
+    },
+    {
+     "m": "You will stay uneasy after the room is easy.",
+     "f": "You will stay uneasy after the room is easy."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask what happened after the evening.",
+     "f": "Today ask what happened after the evening."
+    },
+    {
+     "m": "In a notebook put your first impression beside the facts.",
+     "f": "In a notebook put your first impression beside the facts."
+    },
+    {
+     "m": "Once say what you felt instead of going quiet.",
+     "f": "Once say what you felt instead of going quiet."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting was calm and everybody agreed. The numbers are not in the minutes. Go through the numbers after the meeting.",
+     "f": "The meeting was calm and everybody agreed. The numbers are not in the minutes. Look at the numbers after the meeting."
+    },
+    "love": {
+     "m": "The evening at home was pleasant. Somebody went quiet in the middle of it. Find out about the quiet afterwards.",
+     "f": "The evening at home was pleasant. Somebody went quiet in the middle of it. Learn about the quiet afterwards."
+    },
+    "pressure": {
+     "m": "On budget day everybody agrees quickly. The number has not been read. Raise the number nobody read.",
+     "f": "On budget day everybody agrees quickly. The number has not been read. Read the number nobody read."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The impression",
+      "f": "The impression"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Doubt",
+      "f": "Doubt"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "The impression is no proof to you, and a number is what settles you.",
+    "f": "The impression is no proof to you, and a number is what settles you."
+   },
+   "step": {
+    "m": "Ask what happened after the evening today.",
+    "f": "Ask what happened after the evening today."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "One Thing Left Unmeasured",
+   "f": "One Thing Left Unmeasured"
+  },
+  "bridge": {
+   "m": "Everything is on the paper. Except one thing. You leave it that way.",
+   "f": "Everything is on the paper. Except one thing. You leave it that way."
+  },
+  "detail": {
+   "image": {
+    "m": "A man closing the notebook with the paper on the table.",
+    "f": "A woman putting the paper in a drawer and closing it."
+   },
+   "traits": [
+    {
+     "m": "One thing gets left without a number.",
+     "f": "One thing gets left without a number."
+    },
+    {
+     "m": "What cannot be measured stays as it is.",
+     "f": "What cannot be measured stays as it is."
+    },
+    {
+     "m": "You know the thing measuring would spoil.",
+     "f": "You know the thing measuring would spoil."
+    },
+    {
+     "m": "Comfort needs no paper for you.",
+     "f": "Comfort needs no paper for you."
+    },
+    {
+     "m": "You let people do it their way.",
+     "f": "You let people do it their way."
+    },
+    {
+     "m": "A good evening gets left without analysis.",
+     "f": "A good evening gets left without analysis."
+    },
+    {
+     "m": "Instinct goes its own way with you.",
+     "f": "Instinct goes its own way with you."
+    },
+    {
+     "m": "You can finish the paper and leave the rest.",
+     "f": "You can finish the paper and leave the rest."
+    },
+    {
+     "m": "What does not matter gets closed and left.",
+     "f": "What does not matter gets closed and left."
+    },
+    {
+     "m": "You trust the feel of a thing without writing it.",
+     "f": "You trust the feel of a thing without writing it."
+    },
+    {
+     "m": "Life is not a table to you.",
+     "f": "Life is not a table to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will leave something that needed following.",
+     "f": "You will leave something that needed following."
+    },
+    {
+     "m": "It will be said that you keep nothing in order.",
+     "f": "It will be said that you keep nothing in order."
+    },
+    {
+     "m": "You will forget something left without measuring.",
+     "f": "You will forget something left without measuring."
+    },
+    {
+     "m": "You will find somebody counting what you left.",
+     "f": "You will find somebody counting what you left."
+    },
+    {
+     "m": "You will feel you left something short.",
+     "f": "You will feel you left something short."
+    },
+    {
+     "m": "You will leave a thing and find it changed.",
+     "f": "You will leave a thing and find it changed."
+    },
+    {
+     "m": "A number will be asked of you and not be there.",
+     "f": "A number will be asked of you and not be there."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today leave one thing without measuring.",
+     "f": "Today leave one thing without measuring."
+    },
+    {
+     "m": "Once close the paper and go out.",
+     "f": "Once close the paper and go out."
+    },
+    {
+     "m": "In a decision choose without a paper.",
+     "f": "In a decision choose without a paper."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "One small thing at work was left without following. Nobody complained about it. Leave it as it is.",
+     "f": "One small thing at work was left without following. Nobody complained about it. Keep it as it is."
+    },
+    "love": {
+     "m": "Something at home needs no table. Somebody counts the days. Let it run.",
+     "f": "Something at home needs no table. Somebody counts the days. Allow it to run."
+    },
+    "pressure": {
+     "m": "When time is short the account asks about everything. One thing will not be counted. Leave it outside the paper.",
+     "f": "When time is short the account asks about everything. One thing will not be counted. Keep it off the paper."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Room",
+      "f": "Room"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "What goes uncounted",
+      "f": "What goes uncounted"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave one thing unmeasured, and that is what leaves you room.",
+    "f": "You leave one thing unmeasured, and that is what leaves you room."
+   },
+   "step": {
+    "m": "Leave one thing without measuring today.",
+    "f": "Leave one thing without measuring today."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "Work That Never Fails",
+   "f": "Work That Never Fails"
+  },
+  "bridge": {
+   "m": "The work you handed over came back with no notes. You are a little surprised. The work was right.",
+   "f": "The work you handed over came back with no notes. You are a little surprised. The work was right."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing by his desk with the papers in order.",
+    "f": "A woman going over a last paper before handing it in."
+   },
+   "traits": [
+    {
+     "m": "Your work comes out right the first time.",
+     "f": "Your work comes out right the first time."
+    },
+    {
+     "m": "Checking is part of the work for you, not extra.",
+     "f": "Checking is part of the work for you, not extra."
+    },
+    {
+     "m": "You hand a thing over finished.",
+     "f": "You hand a thing over finished."
+    },
+    {
+     "m": "Nobody sends work back to you to be fixed.",
+     "f": "Nobody sends work back to you to be fixed."
+    },
+    {
+     "m": "The papers are in order and the files are named.",
+     "f": "The papers are in order and the files are named."
+    },
+    {
+     "m": "You read your own work with somebody else's eye.",
+     "f": "You read your own work with somebody else's eye."
+    },
+    {
+     "m": "The error gets caught before anybody sees it.",
+     "f": "The error gets caught before anybody sees it."
+    },
+    {
+     "m": "You hand over on time without hurrying.",
+     "f": "You hand over on time without hurrying."
+    },
+    {
+     "m": "Work that passes through you keeps running.",
+     "f": "Work that passes through you keeps running."
+    },
+    {
+     "m": "You write the steps down so the work repeats.",
+     "f": "You write the steps down so the work repeats."
+    },
+    {
+     "m": "Your name rests on the work, not on talk.",
+     "f": "Your name rests on the work, not on talk."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will expect work from you with no error in it.",
+     "f": "People will expect work from you with no error in it."
+    },
+    {
+     "m": "The work will take more out of you than out of the people around you.",
+     "f": "The work will take more out of you than out of the people around you."
+    },
+    {
+     "m": "You will hand something over and somebody will change it quietly.",
+     "f": "You will hand something over and somebody will change it quietly."
+    },
+    {
+     "m": "Nobody will see the work you do.",
+     "f": "Nobody will see the work you do."
+    },
+    {
+     "m": "More work will land on you because your work is right.",
+     "f": "More work will land on you because your work is right."
+    },
+    {
+     "m": "Checking something finished will wear you down.",
+     "f": "Checking something finished will wear you down."
+    },
+    {
+     "m": "Fear of handing over anything doubtful will come.",
+     "f": "Fear of handing over anything doubtful will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today check finished work once more.",
+     "f": "Today check finished work once more."
+    },
+    {
+     "m": "On a paper write the steps you took.",
+     "f": "On a paper write the steps you took."
+    },
+    {
+     "m": "Once this week hand something over early.",
+     "f": "Once this week hand something over early."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The handover is tomorrow and the file is a line short. The papers are in order. Go over the last line before handing it in.",
+     "f": "The handover is tomorrow and the file is a line short. The papers are in order. Read the last line before handing it in."
+    },
+    "love": {
+     "m": "A door at home has been broken for a month. Somebody says it will get fixed. Fix the door today.",
+     "f": "A door at home has been broken for a month. Somebody says it will get fixed. Get somebody to fix it today."
+    },
+    "pressure": {
+     "m": "On the review day the work is opened file after file. There are no notes. Write one note that helps.",
+     "f": "On the review day the work is opened file after file. There are no notes. Add one note that helps."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The work",
+      "f": "The work"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Expectation",
+      "f": "Expectation"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your work comes out right. The error is caught before it is seen.",
+    "f": "Your work comes out right. The error is caught before it is seen."
+   },
+   "step": {
+    "m": "Check finished work once more today.",
+    "f": "Check finished work once more today."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "Judging By The Number",
+   "f": "Judging By The Number"
+  },
+  "bridge": {
+   "m": "At the end of the month you count what you did. The number came out low. You sit and count again.",
+   "f": "At the end of the month you count what you did. The number came out low. You sit and count again."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the bed with the notebook in his hand.",
+    "f": "A woman at the table with a paper open."
+   },
+   "traits": [
+    {
+     "m": "You measure yourself by what you finished.",
+     "f": "You measure yourself by what you finished."
+    },
+    {
+     "m": "A low number bothers you.",
+     "f": "A low number bothers you."
+    },
+    {
+     "m": "You count your work at the end of the day.",
+     "f": "You count your work at the end of the day."
+    },
+    {
+     "m": "You compare yourself with last year.",
+     "f": "You compare yourself with last year."
+    },
+    {
+     "m": "Achievement gets measured for you.",
+     "f": "Achievement gets measured for you."
+    },
+    {
+     "m": "What you did not do stays with you longer.",
+     "f": "What you did not do stays with you longer."
+    },
+    {
+     "m": "You write what you finished in a notebook.",
+     "f": "You write what you finished in a notebook."
+    },
+    {
+     "m": "A day with no number in it annoys you.",
+     "f": "A day with no number in it annoys you."
+    },
+    {
+     "m": "You ask yourself what you did today.",
+     "f": "You ask yourself what you did today."
+    },
+    {
+     "m": "The count comforts and hurts at once.",
+     "f": "The count comforts and hurts at once."
+    },
+    {
+     "m": "You push yourself harder than you need to.",
+     "f": "You push yourself harder than you need to."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel you did not do enough.",
+     "f": "You will feel you did not do enough."
+    },
+    {
+     "m": "You will measure yourself against somebody and come out lower.",
+     "f": "You will measure yourself against somebody and come out lower."
+    },
+    {
+     "m": "Counting will go on until you are tired.",
+     "f": "Counting will go on until you are tired."
+    },
+    {
+     "m": "Good days will get lost because they are not in the book.",
+     "f": "Good days will get lost because they are not in the book."
+    },
+    {
+     "m": "You will hear that you are hard on yourself.",
+     "f": "You will hear that you are hard on yourself."
+    },
+    {
+     "m": "The number will not say everything and you will know it.",
+     "f": "The number will not say everything and you will know it."
+    },
+    {
+     "m": "Dropping the counting for a week will come to you.",
+     "f": "Dropping the counting for a week will come to you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today write something you did that is not in the book.",
+     "f": "Today write something you did that is not in the book."
+    },
+    {
+     "m": "This evening count the good days as you count work.",
+     "f": "This evening count the good days as you count work."
+    },
+    {
+     "m": "Once leave the counting for a day.",
+     "f": "Once leave the counting for a day."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A lot got finished at work. No number is in the report. Somebody says the work does not show. Put what you finished into the report.",
+     "f": "A lot got finished at work. No number is in the report. Somebody says the work does not show. Set what you finished into the report."
+    },
+    "love": {
+     "m": "Somebody at home counts what they do there. The number is not written. Say what you do without counting it.",
+     "f": "Somebody at home counts what they do there. The number is not written. Tell what you do without counting it."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number you look at the book. The numbers are few and the time is long. Count what you finished, not what passed.",
+     "f": "When somebody asks for the number you look at the book. The numbers are few and the time is long. Write what you finished, not what passed."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The count",
+      "f": "The count"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Blaming yourself",
+      "f": "Blaming yourself"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You judge yourself by the number, and the number leaves things out.",
+    "f": "You judge yourself by the number, and the number leaves things out."
+   },
+   "step": {
+    "m": "Count what you finished today without judging it.",
+    "f": "Count what you finished today without judging it."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "Keeping The Ledger",
+   "f": "Keeping The Ledger"
+  },
+  "bridge": {
+   "m": "Beside you the notebook lies open. Every line carries a date. You return to it each week.",
+   "f": "Beside you the notebook lies open. Every line carries a date. You return to it each week."
+  },
+  "detail": {
+   "image": {
+    "m": "A man writing in a notebook at his desk.",
+    "f": "A woman putting the notebook in a drawer and locking it."
+   },
+   "traits": [
+    {
+     "m": "Everything goes into the notebook.",
+     "f": "Everything goes into the notebook."
+    },
+    {
+     "m": "The notebook is a second memory for you.",
+     "f": "The notebook is a second memory for you."
+    },
+    {
+     "m": "You open the book before deciding.",
+     "f": "You open the book before deciding."
+    },
+    {
+     "m": "The date sits beside every number.",
+     "f": "The date sits beside every number."
+    },
+    {
+     "m": "You can go back to a paper from years ago.",
+     "f": "You can go back to a paper from years ago."
+    },
+    {
+     "m": "An old account stays kept with you.",
+     "f": "An old account stays kept with you."
+    },
+    {
+     "m": "Down go the ins and outs of the money.",
+     "f": "Down go the ins and outs of the money."
+    },
+    {
+     "m": "The book tells the truth before your head does.",
+     "f": "The book tells the truth before your head does."
+    },
+    {
+     "m": "You close the book at the month end and open it again.",
+     "f": "You close the book at the month end and open it again."
+    },
+    {
+     "m": "Nobody can change a number in the book.",
+     "f": "Nobody can change a number in the book."
+    },
+    {
+     "m": "Paper is more honest than talk to you.",
+     "f": "Paper is more honest than talk to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will open the book and find a number that hurts.",
+     "f": "You will open the book and find a number that hurts."
+    },
+    {
+     "m": "People will tell you that you keep everything.",
+     "f": "People will tell you that you keep everything."
+    },
+    {
+     "m": "You will need a notebook and not find one.",
+     "f": "You will need a notebook and not find one."
+    },
+    {
+     "m": "You will find somebody changing a number on the paper.",
+     "f": "You will find somebody changing a number on the paper."
+    },
+    {
+     "m": "You will keep opening the book on something finished.",
+     "f": "You will keep opening the book on something finished."
+    },
+    {
+     "m": "The book will start to feel like a weight.",
+     "f": "The book will start to feel like a weight."
+    },
+    {
+     "m": "You will forget to write a day and find a gap.",
+     "f": "You will forget to write a day and find a gap."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today write what went out in the notebook.",
+     "f": "Today write what went out in the notebook."
+    },
+    {
+     "m": "This evening open the book on a month gone by.",
+     "f": "This evening open the book on a month gone by."
+    },
+    {
+     "m": "On the page mark what is finished.",
+     "f": "On the page mark what is finished."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "There is a book for requests at work. Somebody asks without writing it down. Enter the request in the book.",
+     "f": "There is a book for requests at work. Somebody asks without writing it down. File the request in the book."
+    },
+    "love": {
+     "m": "The spending at home is written in an old notebook. Somebody spends without writing. Open the book and write what went out.",
+     "f": "The spending at home is written in an old notebook. Somebody spends without writing. Write what went out in the book."
+    },
+    "pressure": {
+     "m": "When the month closes the book opens and the papers get compared. A number is missing. Go through the book line by line.",
+     "f": "When the month closes the book opens and the papers get compared. A number is missing. Compare the book with the papers."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The ledger",
+      "f": "The ledger"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Memory",
+      "f": "Memory"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the ledger, and paper is more honest to you than talk.",
+    "f": "You keep the ledger, and paper is more honest to you than talk."
+   },
+   "step": {
+    "m": "Write one thing in the notebook today.",
+    "f": "Write one thing in the notebook today."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "Measuring Other People",
+   "f": "Measuring Other People"
+  },
+  "bridge": {
+   "m": "Somebody did a thing their own way. You see the way is not right. You judge it at once.",
+   "f": "Somebody did a thing their own way. You see the way is not right. You judge it at once."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing behind somebody and watching the work.",
+    "f": "A woman on a chair watching somebody work."
+   },
+   "traits": [
+    {
+     "m": "You measure people by your own measure.",
+     "f": "You measure people by your own measure."
+    },
+    {
+     "m": "A way that is not yours irritates you.",
+     "f": "A way that is not yours irritates you."
+    },
+    {
+     "m": "You see the error in somebody's work fast.",
+     "f": "You see the error in somebody's work fast."
+    },
+    {
+     "m": "You expect people to do what you do.",
+     "f": "You expect people to do what you do."
+    },
+    {
+     "m": "Patience with another way is short in you.",
+     "f": "Patience with another way is short in you."
+    },
+    {
+     "m": "You tell people how the right way goes.",
+     "f": "You tell people how the right way goes."
+    },
+    {
+     "m": "One standard covers everybody for you.",
+     "f": "One standard covers everybody for you."
+    },
+    {
+     "m": "You mind when somebody comes near your work.",
+     "f": "You mind when somebody comes near your work."
+    },
+    {
+     "m": "What is not exact will not arrive, you think.",
+     "f": "What is not exact will not arrive, you think."
+    },
+    {
+     "m": "You teach people by example before words.",
+     "f": "You teach people by example before words."
+    },
+    {
+     "m": "The gap between you and them is clear to you.",
+     "f": "The gap between you and them is clear to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will annoy somebody with a remark.",
+     "f": "You will annoy somebody with a remark."
+    },
+    {
+     "m": "People will say you think you are better.",
+     "f": "People will say you think you are better."
+    },
+    {
+     "m": "You will lose somebody who works their own way.",
+     "f": "You will lose somebody who works their own way."
+    },
+    {
+     "m": "You will fix somebody's work without being asked.",
+     "f": "You will fix somebody's work without being asked."
+    },
+    {
+     "m": "Being alone in your way will get to you.",
+     "f": "Being alone in your way will get to you."
+    },
+    {
+     "m": "You will learn from somebody you did not expect.",
+     "f": "You will learn from somebody you did not expect."
+    },
+    {
+     "m": "You will measure somebody and turn out to be wrong.",
+     "f": "You will measure somebody and turn out to be wrong."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today let somebody do it their way.",
+     "f": "Today let somebody do it their way."
+    },
+    {
+     "m": "Before judging ask somebody how they work.",
+     "f": "Before judging ask somebody how they work."
+    },
+    {
+     "m": "In a room give one remark only.",
+     "f": "In a room give one remark only."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at work does the file another way. The work is moving. Let their way arrive.",
+     "f": "Somebody at work does the file another way. The work is moving. Allow their way to arrive."
+    },
+    "love": {
+     "m": "The kitchen at home gets arranged their own way. You are not easy about it. Leave the kitchen as it is for a week.",
+     "f": "The kitchen at home gets arranged their own way. You are not easy about it. Keep the kitchen as it is for a week."
+    },
+    "pressure": {
+     "m": "When the paper comes back the numbers come from other people. Their way is not yours. Look at the numbers, not the way.",
+     "f": "When the paper comes back the numbers come from other people. Their way is not yours. Study the numbers, not the way."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The measure",
+      "f": "The measure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Judging",
+      "f": "Judging"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You measure people against yourself, and your measure is not theirs.",
+    "f": "You measure people against yourself, and your measure is not theirs."
+   },
+   "step": {
+    "m": "Let somebody do it their way today.",
+    "f": "Let somebody do it their way today."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "Arriving On The Minute",
+   "f": "Arriving On The Minute"
+  },
+  "bridge": {
+   "m": "The time is nine. You are at the door at five past eight. Somebody is still drinking tea.",
+   "f": "The time is nine. You are at the door at five past eight. Somebody is still drinking tea."
+  },
+  "detail": {
+   "image": {
+    "m": "A man checking his watch on the pavement.",
+    "f": "A woman in the car looking at the door."
+   },
+   "traits": [
+    {
+     "m": "You arrive two minutes before the time.",
+     "f": "You arrive two minutes before the time."
+    },
+    {
+     "m": "Lateness is not in your book.",
+     "f": "Lateness is not in your book."
+    },
+    {
+     "m": "You leave the house early.",
+     "f": "You leave the house early."
+    },
+    {
+     "m": "You measure the road before you move.",
+     "f": "You measure the road before you move."
+    },
+    {
+     "m": "An appointment is a promise to you, not a number.",
+     "f": "An appointment is a promise to you, not a number."
+    },
+    {
+     "m": "You would rather wait than be late.",
+     "f": "You would rather wait than be late."
+    },
+    {
+     "m": "You can pick the faster road.",
+     "f": "You can pick the faster road."
+    },
+    {
+     "m": "When you are late you say it first.",
+     "f": "When you are late you say it first."
+    },
+    {
+     "m": "People lean on your time.",
+     "f": "People lean on your time."
+    },
+    {
+     "m": "You arrive while the time is still far off.",
+     "f": "You arrive while the time is still far off."
+    },
+    {
+     "m": "The time left over gets used.",
+     "f": "The time left over gets used."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will wait for somebody who does not respect the time.",
+     "f": "You will wait for somebody who does not respect the time."
+    },
+    {
+     "m": "Somebody being late will get to you.",
+     "f": "Somebody being late will get to you."
+    },
+    {
+     "m": "You will leave early and sit alone.",
+     "f": "You will leave early and sit alone."
+    },
+    {
+     "m": "The road will be closed and you will be late.",
+     "f": "The road will be closed and you will be late."
+    },
+    {
+     "m": "People will call you inflexible.",
+     "f": "People will call you inflexible."
+    },
+    {
+     "m": "People who do not keep time will tire you.",
+     "f": "People who do not keep time will tire you."
+    },
+    {
+     "m": "You will arrive early with nobody there.",
+     "f": "You will arrive early with nobody there."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today leave ten minutes before the time.",
+     "f": "Today leave ten minutes before the time."
+    },
+    {
+     "m": "Before moving measure the road.",
+     "f": "Before moving measure the road."
+    },
+    {
+     "m": "Before the time sit without fretting.",
+     "f": "Before the time sit without fretting."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting at work is at nine. Somebody says the road is busy. Leave the house early.",
+     "f": "The meeting at work is at nine. Somebody says the road is busy. Move early so you arrive."
+    },
+    "love": {
+     "m": "At home somebody is waiting for a time. You are still getting ready. Get yourself ready early.",
+     "f": "At home somebody is waiting for a time. You are still getting ready. Prepare yourself early."
+    },
+    "pressure": {
+     "m": "On budget day the meeting is at nine. The papers are still printing. Leave early with the papers in your hand.",
+     "f": "On budget day the meeting is at nine. The papers are still printing. Take the papers and leave early."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The time",
+      "f": "The time"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Lateness",
+      "f": "Lateness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You arrive on the minute, and time is a promise to you.",
+    "f": "You arrive on the minute, and time is a promise to you."
+   },
+   "step": {
+    "m": "Leave ten minutes early today.",
+    "f": "Leave ten minutes early today."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "Asking The Price Twice",
+   "f": "Asking The Price Twice"
+  },
+  "bridge": {
+   "m": "The price was said once. You ask again. The number does not change because you asked.",
+   "f": "The price was said once. You ask again. The number does not change because you asked."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the till with the receipt in his hand.",
+    "f": "A woman at a market stall asking the seller."
+   },
+   "traits": [
+    {
+     "m": "The price gets asked twice by you.",
+     "f": "The price gets asked twice by you."
+    },
+    {
+     "m": "The first price is not final to you.",
+     "f": "The first price is not final to you."
+    },
+    {
+     "m": "You ask what is inside the price.",
+     "f": "You ask what is inside the price."
+    },
+    {
+     "m": "You compare this price with one you saw before.",
+     "f": "You compare this price with one you saw before."
+    },
+    {
+     "m": "A discount does not fool you.",
+     "f": "A discount does not fool you."
+    },
+    {
+     "m": "The rise on a bill gets spotted by you.",
+     "f": "The rise on a bill gets spotted by you."
+    },
+    {
+     "m": "You know the real price behind a big number.",
+     "f": "You know the real price behind a big number."
+    },
+    {
+     "m": "When the price differs you stop.",
+     "f": "When the price differs you stop."
+    },
+    {
+     "m": "The second question brings the same number or clears it.",
+     "f": "The second question brings the same number or clears it."
+    },
+    {
+     "m": "You buy knowing the number.",
+     "f": "You buy knowing the number."
+    },
+    {
+     "m": "Bargaining is checking to you, not a fault.",
+     "f": "Bargaining is checking to you, not a fault."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The seller will tire of your questions.",
+     "f": "The seller will tire of your questions."
+    },
+    {
+     "m": "You will find a different price everywhere.",
+     "f": "You will find a different price everywhere."
+    },
+    {
+     "m": "You will buy something and find it cheaper later.",
+     "f": "You will buy something and find it cheaper later."
+    },
+    {
+     "m": "Somebody will say you bargain too much.",
+     "f": "Somebody will say you bargain too much."
+    },
+    {
+     "m": "Asking twice will bring the same answer.",
+     "f": "Asking twice will bring the same answer."
+    },
+    {
+     "m": "Fear of buying will come from asking so much.",
+     "f": "Fear of buying will come from asking so much."
+    },
+    {
+     "m": "You will lose time over a small gap.",
+     "f": "You will lose time over a small gap."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask the price of something twice.",
+     "f": "Today ask the price of something twice."
+    },
+    {
+     "m": "At the shop read the receipt before leaving.",
+     "f": "At the shop read the receipt before leaving."
+    },
+    {
+     "m": "This week compare today's price with last month's.",
+     "f": "This week compare today's price with last month's."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A supplier at work sends an offer at a new price. The old price is in the file. Question the gap in the price.",
+     "f": "A supplier at work sends an offer at a new price. The old price is in the file. Compare the new price with the old."
+    },
+    "love": {
+     "m": "At home something came in and the price is not what they said. The receipt is in the bag. Ask for the receipt and look.",
+     "f": "At home something came in and the price is not what they said. The receipt is in the bag. Look at the receipt first."
+    },
+    "pressure": {
+     "m": "When time is short the price gets said fast. Somebody gives a different number. Question the price again before paying.",
+     "f": "When time is short the price gets said fast. Somebody gives a different number. Check the price again before paying."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The price",
+      "f": "The price"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Bargaining",
+      "f": "Bargaining"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask the price twice. The real price shows the second time.",
+    "f": "You ask the price twice. The real price shows the second time."
+   },
+   "step": {
+    "m": "Ask the price of something twice today.",
+    "f": "Ask the price of something twice today."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "Catching The Error",
+   "f": "Catching The Error"
+  },
+  "bridge": {
+   "m": "The paper is in front of you on the desk. One line is not like the one above it. You stand on it.",
+   "f": "The paper is in front of you on the desk. One line is not like the one above it. You stand on it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a pen marking a line on the paper.",
+    "f": "A woman with the paper on her knee reading slowly."
+   },
+   "traits": [
+    {
+     "m": "You catch the error on the first read.",
+     "f": "You catch the error on the first read."
+    },
+    {
+     "m": "A line that does not line up catches your eye.",
+     "f": "A line that does not line up catches your eye."
+    },
+    {
+     "m": "You read a paper with the eye of the one who wrote it.",
+     "f": "You read a paper with the eye of the one who wrote it."
+    },
+    {
+     "m": "You see a number written twice.",
+     "f": "You see a number written twice."
+    },
+    {
+     "m": "An error on paper is not a detail to you.",
+     "f": "An error on paper is not a detail to you."
+    },
+    {
+     "m": "You set the paper beside the one before it.",
+     "f": "You set the paper beside the one before it."
+    },
+    {
+     "m": "You ask about a number that repeats.",
+     "f": "You ask about a number that repeats."
+    },
+    {
+     "m": "You cross the error out before signing.",
+     "f": "You cross the error out before signing."
+    },
+    {
+     "m": "Printed paper passes you twice.",
+     "f": "Printed paper passes you twice."
+    },
+    {
+     "m": "You find the gap in numbers that look alike.",
+     "f": "You find the gap in numbers that look alike."
+    },
+    {
+     "m": "An error does not get past you, however small.",
+     "f": "An error does not get past you, however small."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An error in somebody's paper will show itself to you.",
+     "f": "An error in somebody's paper will show itself to you."
+    },
+    {
+     "m": "You will fix somebody's paper when they did not ask.",
+     "f": "You will fix somebody's paper when they did not ask."
+    },
+    {
+     "m": "Talking about an error will get you told it does not matter.",
+     "f": "Talking about an error will get you told it does not matter."
+    },
+    {
+     "m": "A big error will go by while you are busy with a small one.",
+     "f": "A big error will go by while you are busy with a small one."
+    },
+    {
+     "m": "Being told you check too closely will sting.",
+     "f": "Being told you check too closely will sting."
+    },
+    {
+     "m": "Signing a paper with doubt in it will frighten you.",
+     "f": "Signing a paper with doubt in it will frighten you."
+    },
+    {
+     "m": "The reading will feel like yours alone.",
+     "f": "The reading will feel like yours alone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today read a paper twice.",
+     "f": "Today read a paper twice."
+    },
+    {
+     "m": "On the page mark one line you doubt.",
+     "f": "On the page mark one line you doubt."
+    },
+    {
+     "m": "At the desk put two papers side by side.",
+     "f": "At the desk put two papers side by side."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The attendance sheet at work has a line twice. Somebody looked and passed it. Mark the repeated line.",
+     "f": "The attendance sheet at work has a line twice. Somebody looked and passed it. Show the repeated line to whoever wrote it."
+    },
+    "love": {
+     "m": "A school paper at home has a name spelled wrong. Somebody read it and signed. Put the name right before it goes back.",
+     "f": "A school paper at home has a name spelled wrong. Somebody read it and signed. Correct the name before it goes back."
+    },
+    "pressure": {
+     "m": "On the review day the papers go round the table. Somebody reads fast. Take the line with two numbers in it.",
+     "f": "On the review day the papers go round the table. Somebody reads fast. Stop at the line with two numbers."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The paper",
+      "f": "The paper"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The error",
+      "f": "The error"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You catch the error in the paper. A wrong line does not pass you.",
+    "f": "You catch the error in the paper. A wrong line does not pass you."
+   },
+   "step": {
+    "m": "Read one paper twice through today.",
+    "f": "Read one paper twice through today."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "Weighing Words First",
+   "f": "Weighing Words First"
+  },
+  "bridge": {
+   "m": "The word is on your tongue. You turn it over before it goes out. A word carries weight.",
+   "f": "The word is on your tongue. You turn it over before it goes out. A word carries weight."
+  },
+  "detail": {
+   "image": {
+    "m": "A man saying nothing in the middle of a room where people talk.",
+    "f": "A woman sitting and listening without speaking."
+   },
+   "traits": [
+    {
+     "m": "You think before you answer.",
+     "f": "You think before you answer."
+    },
+    {
+     "m": "A word carries weight for you.",
+     "f": "A word carries weight for you."
+    },
+    {
+     "m": "You would rather be quiet than take something back.",
+     "f": "You would rather be quiet than take something back."
+    },
+    {
+     "m": "You pick the word that lands the first time.",
+     "f": "You pick the word that lands the first time."
+    },
+    {
+     "m": "Extra talk leaves a mark.",
+     "f": "Extra talk leaves a mark."
+    },
+    {
+     "m": "You hear the talk out before answering.",
+     "f": "You hear the talk out before answering."
+    },
+    {
+     "m": "When somebody provokes you, you count to ten.",
+     "f": "When somebody provokes you, you count to ten."
+    },
+    {
+     "m": "Heavy words get said to one person, not a room.",
+     "f": "Heavy words get said to one person, not a room."
+    },
+    {
+     "m": "You weigh the answer by who is in the room.",
+     "f": "You weigh the answer by who is in the room."
+    },
+    {
+     "m": "What you say stays with people.",
+     "f": "What you say stays with people."
+    },
+    {
+     "m": "Silence is a lot of talking in you.",
+     "f": "Silence is a lot of talking in you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Quiet will come over you when a word was needed.",
+     "f": "Quiet will come over you when a word was needed."
+    },
+    {
+     "m": "People will tell you that you weigh your words too long.",
+     "f": "People will tell you that you weigh your words too long."
+    },
+    {
+     "m": "The word will be weighed and the moment gone.",
+     "f": "The word will be weighed and the moment gone."
+    },
+    {
+     "m": "A wrong word will come out after all that thinking.",
+     "f": "A wrong word will come out after all that thinking."
+    },
+    {
+     "m": "It will seem you are hiding what is in you.",
+     "f": "It will seem you are hiding what is in you."
+    },
+    {
+     "m": "Heavy talk will reach you and nothing will come back.",
+     "f": "Heavy talk will reach you and nothing will come back."
+    },
+    {
+     "m": "A word will be weighed while people wait for it.",
+     "f": "A word will be weighed while people wait for it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today say one word only.",
+     "f": "Today say one word only."
+    },
+    {
+     "m": "In a talk hear somebody out before answering.",
+     "f": "In a talk hear somebody out before answering."
+    },
+    {
+     "m": "Before speaking write the answer down first.",
+     "f": "Before speaking write the answer down first."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at work provokes you in front of the team. The talk is being counted. Take a breath and answer after a while.",
+     "f": "Somebody at work provokes you in front of the team. The talk is being counted. Stay quiet until you settle, then answer."
+    },
+    "love": {
+     "m": "The talk at home is heavy and the air is not clear. Somebody at the table wants an answer. Be quiet until you find the word.",
+     "f": "The talk at home is heavy and the air is not clear. Somebody at the table wants an answer. Find your word before you answer."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number the words get counted. The wrong word stays. Give the number with nothing added.",
+     "f": "When somebody asks for the number the words get counted. The wrong word stays. Say the number with nothing added."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The word",
+      "f": "The word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Silence",
+      "f": "Silence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You weigh the word before it lands. A wrong word outlasts you.",
+    "f": "You weigh the word before it lands. A wrong word outlasts you."
+   },
+   "step": {
+    "m": "Weigh one word before saying it today.",
+    "f": "Weigh one word before saying it today."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "Tired Of Counting",
+   "f": "Tired Of Counting"
+  },
+  "bridge": {
+   "m": "You have been counting since the morning. The number does not end. You put the paper to one side.",
+   "f": "You have been counting since the morning. The number does not end. You put the paper to one side."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his hand over his eye and the paper in front of him.",
+    "f": "A woman at the table putting the pen down."
+   },
+   "traits": [
+    {
+     "m": "Long counting wears you out.",
+     "f": "Long counting wears you out."
+    },
+    {
+     "m": "A paper that does not end tires you.",
+     "f": "A paper that does not end tires you."
+    },
+    {
+     "m": "The numbers start to move away from you.",
+     "f": "The numbers start to move away from you."
+    },
+    {
+     "m": "You close the book in the middle of a count.",
+     "f": "You close the book in the middle of a count."
+    },
+    {
+     "m": "The tiredness comes from the counting, not the work.",
+     "f": "The tiredness comes from the counting, not the work."
+    },
+    {
+     "m": "You count wrong once you are tired.",
+     "f": "You count wrong once you are tired."
+    },
+    {
+     "m": "You leave the paper and go for a walk.",
+     "f": "You leave the paper and go for a walk."
+    },
+    {
+     "m": "The counting takes more from you than the work.",
+     "f": "The counting takes more from you than the work."
+    },
+    {
+     "m": "You think about dropping the whole account.",
+     "f": "You think about dropping the whole account."
+    },
+    {
+     "m": "Numbers crowd your head.",
+     "f": "Numbers crowd your head."
+    },
+    {
+     "m": "You fall asleep still counting.",
+     "f": "You fall asleep still counting."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An error in the count will come from being tired.",
+     "f": "An error in the count will come from being tired."
+    },
+    {
+     "m": "You will leave the account half done.",
+     "f": "You will leave the account half done."
+    },
+    {
+     "m": "You will be told you leave things half done.",
+     "f": "You will be told you leave things half done."
+    },
+    {
+     "m": "Nobody will understand this tiredness.",
+     "f": "Nobody will understand this tiredness."
+    },
+    {
+     "m": "Another number will be counted and another error made.",
+     "f": "Another number will be counted and another error made."
+    },
+    {
+     "m": "The paper will tire you and you will close it.",
+     "f": "The paper will tire you and you will close it."
+    },
+    {
+     "m": "You will think the tiredness is yours, not the number's.",
+     "f": "You will think the tiredness is yours, not the number's."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today take a break from the counting.",
+     "f": "Today take a break from the counting."
+    },
+    {
+     "m": "For half an hour leave the paper and come back.",
+     "f": "For half an hour leave the paper and come back."
+    },
+    {
+     "m": "Once count for ten minutes and then stop.",
+     "f": "Once count for ten minutes and then stop."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The paper at work is long and the counting does not end. Somebody tells you to carry on. Close the file and rest ten minutes.",
+     "f": "The paper at work is long and the counting does not end. Somebody tells you to carry on. Take ten minutes and come back."
+    },
+    "love": {
+     "m": "The account at home follows you to bed. Somebody says leave it. Leave the account to tomorrow.",
+     "f": "The account at home follows you to bed. Somebody says leave it. Set the account off to tomorrow."
+    },
+    "pressure": {
+     "m": "At the end of the month the numbers crowd and the counting runs long. Somebody wants the total. Take a break before you go on.",
+     "f": "At the end of the month the numbers crowd and the counting runs long. Somebody wants the total. Stop for a while and come back."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Tiredness",
+      "f": "Tiredness"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The paper",
+      "f": "The paper"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You tire of counting, and the tiredness is not the work.",
+    "f": "You tire of counting, and the tiredness is not the work."
+   },
+   "step": {
+    "m": "Leave the counting for half an hour today.",
+    "f": "Leave the counting for half an hour today."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "Building On A Number",
+   "f": "Building On A Number"
+  },
+  "bridge": {
+   "m": "The number on the paper had been checked. The wall went up on it. It came out straight.",
+   "f": "The number on the paper had been checked. The wall went up on it. It came out straight."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a room with the paper in his hand.",
+    "f": "A woman putting the paper on the wall and measuring."
+   },
+   "traits": [
+    {
+     "m": "The number under your work was checked first.",
+     "f": "The number under your work was checked first."
+    },
+    {
+     "m": "The base is measured for you.",
+     "f": "The base is measured for you."
+    },
+    {
+     "m": "You check the number before spending on it.",
+     "f": "You check the number before spending on it."
+    },
+    {
+     "m": "An error at the start costs a lot.",
+     "f": "An error at the start costs a lot."
+    },
+    {
+     "m": "You write the measurements on the wall.",
+     "f": "You write the measurements on the wall."
+    },
+    {
+     "m": "You ask for the number twice before building.",
+     "f": "You ask for the number twice before building."
+    },
+    {
+     "m": "A thing built on a right number lasts.",
+     "f": "A thing built on a right number lasts."
+    },
+    {
+     "m": "Going slow suits you better than building on doubt.",
+     "f": "Going slow suits you better than building on doubt."
+    },
+    {
+     "m": "The paper is a base to you, not a paper.",
+     "f": "The paper is a base to you, not a paper."
+    },
+    {
+     "m": "You take out what is not exact.",
+     "f": "You take out what is not exact."
+    },
+    {
+     "m": "The right measure saves time later.",
+     "f": "The right measure saves time later."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A wrong number will turn up and you will build on it.",
+     "f": "A wrong number will turn up and you will build on it."
+    },
+    {
+     "m": "Work will be put off over an inexact number.",
+     "f": "Work will be put off over an inexact number."
+    },
+    {
+     "m": "Somebody will call you slow.",
+     "f": "Somebody will call you slow."
+    },
+    {
+     "m": "You will lose time doing the work twice.",
+     "f": "You will lose time doing the work twice."
+    },
+    {
+     "m": "The number will change after you have built.",
+     "f": "The number will change after you have built."
+    },
+    {
+     "m": "Somebody will be in a hurry and you will feel it.",
+     "f": "Somebody will be in a hurry and you will feel it."
+    },
+    {
+     "m": "The same thing will get done twice.",
+     "f": "The same thing will get done twice."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today check one number before building on it.",
+     "f": "Today check one number before building on it."
+    },
+    {
+     "m": "On the wall write the measure.",
+     "f": "On the wall write the measure."
+    },
+    {
+     "m": "Before spending ask for the number twice.",
+     "f": "Before spending ask for the number twice."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The project at work is built on a number from an old report. The number is not checked. Go through the number before you go on.",
+     "f": "The project at work is built on a number from an old report. The number is not checked. Check the number before you go on."
+    },
+    "love": {
+     "m": "A decision at home rests on an old number. The number has changed. Find the new number first.",
+     "f": "A decision at home rests on an old number. The number has changed. Learn the new number first."
+    },
+    "pressure": {
+     "m": "When the paper comes back the numbers get checked. Somebody is hurrying the building. Have the number confirmed before you move.",
+     "f": "When the paper comes back the numbers get checked. Somebody is hurrying the building. Get the number confirmed before you move."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The base",
+      "f": "The base"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Hurry",
+      "f": "Hurry"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build on a number that was checked. Building on doubt costs twice.",
+    "f": "You build on a number that was checked. Building on doubt costs twice."
+   },
+   "step": {
+    "m": "Check one number before building on it today.",
+    "f": "Check one number before building on it today."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "Trusting What Was Measured",
+   "f": "Trusting What Was Measured"
+  },
+  "bridge": {
+   "m": "The tape was opened on the wall. The number was written. You are easy with that number.",
+   "f": "The tape was opened on the wall. The number was written. You are easy with that number."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with the tape measure on the wall and a pen in his hand.",
+    "f": "A woman holding the paper and pointing at the wall."
+   },
+   "traits": [
+    {
+     "m": "A number that was measured settles you.",
+     "f": "A number that was measured settles you."
+    },
+    {
+     "m": "You trust the paper more than the feeling.",
+     "f": "You trust the paper more than the feeling."
+    },
+    {
+     "m": "What was measured once need not be measured again.",
+     "f": "What was measured once need not be measured again."
+    },
+    {
+     "m": "Your own eyes are the base you trust.",
+     "f": "Your own eyes are the base you trust."
+    },
+    {
+     "m": "A measurement leaves a mark with you.",
+     "f": "A measurement leaves a mark with you."
+    },
+    {
+     "m": "You put a date on the number.",
+     "f": "You put a date on the number."
+    },
+    {
+     "m": "You ask about the measuring done before you.",
+     "f": "You ask about the measuring done before you."
+    },
+    {
+     "m": "A written number settles an argument.",
+     "f": "A written number settles an argument."
+    },
+    {
+     "m": "You would rather measure than guess.",
+     "f": "You would rather measure than guess."
+    },
+    {
+     "m": "Trust rests on paper for you.",
+     "f": "Trust rests on paper for you."
+    },
+    {
+     "m": "What was measured stays right after years.",
+     "f": "What was measured stays right after years."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will trust a measurement taken wrong.",
+     "f": "You will trust a measurement taken wrong."
+    },
+    {
+     "m": "People will think you ignore your instinct.",
+     "f": "People will think you ignore your instinct."
+    },
+    {
+     "m": "The measurement will change after a year.",
+     "f": "The measurement will change after a year."
+    },
+    {
+     "m": "Leaning on a number will let you down.",
+     "f": "Leaning on a number will let you down."
+    },
+    {
+     "m": "The paper will not feel like enough.",
+     "f": "The paper will not feel like enough."
+    },
+    {
+     "m": "Something will be measured that was measured ten times before.",
+     "f": "Something will be measured that was measured ten times before."
+    },
+    {
+     "m": "Fear of deciding without a number will come.",
+     "f": "Fear of deciding without a number will come."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today measure something yourself.",
+     "f": "Today measure something yourself."
+    },
+    {
+     "m": "On the paper write the number with the date.",
+     "f": "On the paper write the number with the date."
+    },
+    {
+     "m": "Once ask about a measuring done earlier.",
+     "f": "Once ask about a measuring done earlier."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work at work rests on a measuring done at the start. Somebody says it changed. Measure the base yourself again.",
+     "f": "The work at work rests on a measuring done at the start. Somebody says it changed. Take the measure yourself again."
+    },
+    "love": {
+     "m": "The room at home was measured long ago. The furniture does not go in. Measure the room again yourself.",
+     "f": "The room at home was measured long ago. The furniture does not go in. Take the measure from wall to wall."
+    },
+    "pressure": {
+     "m": "On budget day the numbers all come from old measurings. Somebody calls that plenty. Go over the measuring before deciding.",
+     "f": "On budget day the numbers all come from old measurings. Somebody calls that plenty. Check the measuring before deciding."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The measuring",
+      "f": "The measuring"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Instinct",
+      "f": "Instinct"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You trust what was measured, and paper beats instinct for you.",
+    "f": "You trust what was measured, and paper beats instinct for you."
+   },
+   "step": {
+    "m": "Measure something yourself and write it today.",
+    "f": "Measure something yourself and write it today."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "Letting The Number Decide",
+   "f": "Letting The Number Decide"
+  },
+  "bridge": {
+   "m": "People are at the table. The number is in front of them. You say nothing at all.",
+   "f": "People are at the table. The number is in front of them. You say nothing at all."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at the paper without speaking.",
+    "f": "A woman at the end of the table with the paper in front of her."
+   },
+   "traits": [
+    {
+     "m": "You let the number make the decision.",
+     "f": "You let the number make the decision."
+    },
+    {
+     "m": "The talk gets quieter once numbers show.",
+     "f": "The talk gets quieter once numbers show."
+    },
+    {
+     "m": "You take yourself out and let the paper speak.",
+     "f": "You take yourself out and let the paper speak."
+    },
+    {
+     "m": "A number settles the argument for you.",
+     "f": "A number settles the argument for you."
+    },
+    {
+     "m": "You go quiet when the numbers talk.",
+     "f": "You go quiet when the numbers talk."
+    },
+    {
+     "m": "The paper goes in the middle and you sit down.",
+     "f": "The paper goes in the middle and you sit down."
+    },
+    {
+     "m": "What is written beats an opinion for you.",
+     "f": "What is written beats an opinion for you."
+    },
+    {
+     "m": "You favour a decision that is on paper.",
+     "f": "You favour a decision that is on paper."
+    },
+    {
+     "m": "People get to read the number themselves.",
+     "f": "People get to read the number themselves."
+    },
+    {
+     "m": "The settling comes from the paper for you.",
+     "f": "The settling comes from the paper for you."
+    },
+    {
+     "m": "You close an argument with a number.",
+     "f": "You close an argument with a number."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something that is not a number will get decided by one.",
+     "f": "Something that is not a number will get decided by one."
+    },
+    {
+     "m": "People will call you a man running from it.",
+     "f": "People will call you a man running from it."
+    },
+    {
+     "m": "You will feel people waiting for a word from you.",
+     "f": "You will feel people waiting for a word from you."
+    },
+    {
+     "m": "You will end up deciding alone.",
+     "f": "You will end up deciding alone."
+    },
+    {
+     "m": "A decision left to the paper will be regretted.",
+     "f": "A decision left to the paper will be regretted."
+    },
+    {
+     "m": "A number will not carry everything.",
+     "f": "A number will not carry everything."
+    },
+    {
+     "m": "People who want your view and not the number will tire you.",
+     "f": "People who want your view and not the number will tire you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today let a number decide for you.",
+     "f": "Today let a number decide for you."
+    },
+    {
+     "m": "In a meeting put the paper in the middle.",
+     "f": "In a meeting put the paper in the middle."
+    },
+    {
+     "m": "Once give the decision without hedging.",
+     "f": "Once give the decision without hedging."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The decision at work needs a number. Everybody is giving a view. Put the number on the table.",
+     "f": "The decision at work needs a number. Everybody is giving a view. Show the number on the table."
+    },
+    "love": {
+     "m": "The argument at home is over something with a known price. The price is in front of everybody. Let the price settle it.",
+     "f": "The argument at home is over something with a known price. The price is in front of everybody. Allow the price to settle it."
+    },
+    "pressure": {
+     "m": "When time is short the decision has to be made. The number is on the paper. Read the number and let it decide.",
+     "f": "When time is short the decision has to be made. The number is on the paper. Look at the number and let it decide."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The decision",
+      "f": "The decision"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Running away",
+      "f": "Running away"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You let the number decide. The paper takes the argument off you.",
+    "f": "You let the number decide. The paper takes the argument off you."
+   },
+   "step": {
+    "m": "Let a number decide for you today.",
+    "f": "Let a number decide for you today."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "Learning Not Everything Measures",
+   "f": "Learning Not Everything Measures"
+  },
+  "bridge": {
+   "m": "There is a thing at home that does not get measured. You try to measure it. Then you leave it.",
+   "f": "There is a thing at home that does not get measured. You try to measure it. Then you leave it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on the stairs looking at the street.",
+    "f": "A woman on the balcony watching people."
+   },
+   "traits": [
+    {
+     "m": "You are learning that some things are not measured.",
+     "f": "You are learning that some things are not measured."
+    },
+    {
+     "m": "Contentment is not a number to you.",
+     "f": "Contentment is not a number to you."
+    },
+    {
+     "m": "You measure less than you used to.",
+     "f": "You measure less than you used to."
+    },
+    {
+     "m": "Love needs no paper from you.",
+     "f": "Love needs no paper from you."
+    },
+    {
+     "m": "You can leave a thing without counting it.",
+     "f": "You can leave a thing without counting it."
+    },
+    {
+     "m": "What cannot be measured stays important to you.",
+     "f": "What cannot be measured stays important to you."
+    },
+    {
+     "m": "You see that a good hour does not get counted.",
+     "f": "You see that a good hour does not get counted."
+    },
+    {
+     "m": "Instinct has a place in your decisions now.",
+     "f": "Instinct has a place in your decisions now."
+    },
+    {
+     "m": "You accept that not every question has a number.",
+     "f": "You accept that not every question has a number."
+    },
+    {
+     "m": "Ease came when you stopped counting.",
+     "f": "Ease came when you stopped counting."
+    },
+    {
+     "m": "Life is wider than the notebook for you.",
+     "f": "Life is wider than the notebook for you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Leaving important things behind is how it will feel.",
+     "f": "Leaving important things behind is how it will feel."
+    },
+    {
+     "m": "The word will be that you have gone slack.",
+     "f": "The word will be that you have gone slack."
+    },
+    {
+     "m": "A thing will need a number and you will not have it.",
+     "f": "A thing will need a number and you will not have it."
+    },
+    {
+     "m": "You will go back to measuring again.",
+     "f": "You will go back to measuring again."
+    },
+    {
+     "m": "Fear of leaving something that mattered will come.",
+     "f": "Fear of leaving something that mattered will come."
+    },
+    {
+     "m": "The people around you will still be counting.",
+     "f": "The people around you will still be counting."
+    },
+    {
+     "m": "You will tire of yourself when you go back to the account.",
+     "f": "You will tire of yourself when you go back to the account."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today leave one thing uncounted.",
+     "f": "Today leave one thing uncounted."
+    },
+    {
+     "m": "This evening sit with somebody and no clock.",
+     "f": "This evening sit with somebody and no clock."
+    },
+    {
+     "m": "Once call something lovely for no reason.",
+     "f": "Once call something lovely for no reason."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The work at work finished and no number describes it. Somebody says write something. Write what got done in your own words.",
+     "f": "The work at work finished and no number describes it. Somebody says write something. Tell what got done in the meeting."
+    },
+    "love": {
+     "m": "Something lovely happened at home and it will not be counted. Somebody says log it. Tell the story instead of the number.",
+     "f": "Something lovely happened at home and it will not be counted. Somebody says log it. Keep the story instead of the number."
+    },
+    "pressure": {
+     "m": "On the review day somebody asks for a number for everything. One thing will not be added up. Say that one thing cannot be measured.",
+     "f": "On the review day somebody asks for a number for everything. One thing will not be added up. Name the thing that cannot be measured."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "What is not measured",
+      "f": "What is not measured"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Fear",
+      "f": "Fear"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You learn that not everything is measured. What is not stays important.",
+    "f": "You learn that not everything is measured. What is not stays important."
+   },
+   "step": {
+    "m": "Leave one thing uncounted today.",
+    "f": "Leave one thing uncounted today."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "Measuring With The Hand",
+   "f": "Measuring With The Hand"
+  },
+  "bridge": {
+   "m": "There is no tape measure in your hand. You put your hand on the wall. The mark is enough.",
+   "f": "There is no tape measure in your hand. You put your hand on the wall. The mark is enough."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his hand on the wall marking with a pen.",
+    "f": "A woman with her hand on the table judging the measure."
+   },
+   "traits": [
+    {
+     "m": "The hand does the measuring for you, not the tape.",
+     "f": "The hand does the measuring for you, not the tape."
+    },
+    {
+     "m": "The eye is a scale for you.",
+     "f": "The eye is a scale for you."
+    },
+    {
+     "m": "You know the measure without a tool.",
+     "f": "You know the measure without a tool."
+    },
+    {
+     "m": "The hand learned from years of work.",
+     "f": "The hand learned from years of work."
+    },
+    {
+     "m": "You lift a thing and know its weight.",
+     "f": "You lift a thing and know its weight."
+    },
+    {
+     "m": "A mark with a pen is enough for you.",
+     "f": "A mark with a pen is enough for you."
+    },
+    {
+     "m": "You measure with string when the tape is gone.",
+     "f": "You measure with string when the tape is gone."
+    },
+    {
+     "m": "The measure lives in your fingers.",
+     "f": "The measure lives in your fingers."
+    },
+    {
+     "m": "You know a thing will fit without measuring it.",
+     "f": "You know a thing will fit without measuring it."
+    },
+    {
+     "m": "The hand is faster than the paper.",
+     "f": "The hand is faster than the paper."
+    },
+    {
+     "m": "Handwork taught you the measure.",
+     "f": "Handwork taught you the measure."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An error in the hand's measure will come.",
+     "f": "An error in the hand's measure will come."
+    },
+    {
+     "m": "Somebody will call it guessing.",
+     "f": "Somebody will call it guessing."
+    },
+    {
+     "m": "A tape measure will be needed and not found.",
+     "f": "A tape measure will be needed and not found."
+    },
+    {
+     "m": "String will be used and come out wrong.",
+     "f": "String will be used and come out wrong."
+    },
+    {
+     "m": "Leaning on your hand will frighten you.",
+     "f": "Leaning on your hand will frighten you."
+    },
+    {
+     "m": "The measure will come out different each time.",
+     "f": "The measure will come out different each time."
+    },
+    {
+     "m": "Your hand will feel like it is not enough.",
+     "f": "Your hand will feel like it is not enough."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today measure something with the hand.",
+     "f": "Today measure something with the hand."
+    },
+    {
+     "m": "On the wall mark with the pen before moving.",
+     "f": "On the wall mark with the pen before moving."
+    },
+    {
+     "m": "In the hand weigh a thing without a scale.",
+     "f": "In the hand weigh a thing without a scale."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "There is no tape measure in the workshop. The shelf needs a measure. Measure with the hand and mark with the pen.",
+     "f": "There is no tape measure in the workshop. The shelf needs a measure. Mark the wall with the pen."
+    },
+    "love": {
+     "m": "The room at home needs a shelf. There is no tape measure. Rest your hand on the wall and mark it.",
+     "f": "The room at home needs a shelf. There is no tape measure. Measure with the hand and write it down."
+    },
+    "pressure": {
+     "m": "When somebody asks for the number there is no paper in your hand. The measure is in the hand. Measure with the hand and give the number.",
+     "f": "When somebody asks for the number there is no paper in your hand. The measure is in the hand. Work it out with the hand and give the number."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The hand",
+      "f": "The hand"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Guessing",
+      "f": "Guessing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You measure with the hand, and the measure lives in your fingers.",
+    "f": "You measure with the hand, and the measure lives in your fingers."
+   },
+   "step": {
+    "m": "Measure something with the hand today.",
+    "f": "Measure something with the hand today."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "Knowing What A Thing Is Worth",
+   "f": "Knowing What A Thing Is Worth"
+  },
+  "bridge": {
+   "m": "The thing in your hand is not expensive. You know what it is worth. Worth is not in the price.",
+   "f": "The thing in your hand is not expensive. You know what it is worth. Worth is not in the price."
+  },
+  "detail": {
+   "image": {
+    "m": "A man turning something old over in his hand.",
+    "f": "A woman at a shelf wiping something old."
+   },
+   "traits": [
+    {
+     "m": "You know what a thing is worth without a price.",
+     "f": "You know what a thing is worth without a price."
+    },
+    {
+     "m": "An old thing carries weight for you.",
+     "f": "An old thing carries weight for you."
+    },
+    {
+     "m": "You tell dear from precious.",
+     "f": "You tell dear from precious."
+    },
+    {
+     "m": "You see the work inside a thing.",
+     "f": "You see the work inside a thing."
+    },
+    {
+     "m": "Worth is not on the bill for you.",
+     "f": "Worth is not on the bill for you."
+    },
+    {
+     "m": "You ask where a thing came from.",
+     "f": "You ask where a thing came from."
+    },
+    {
+     "m": "What was made by hand counts for you.",
+     "f": "What was made by hand counts for you."
+    },
+    {
+     "m": "Cheap is not always little to you.",
+     "f": "Cheap is not always little to you."
+    },
+    {
+     "m": "You value what is with you.",
+     "f": "You value what is with you."
+    },
+    {
+     "m": "You know when a thing is worth paying for.",
+     "f": "You know when a thing is worth paying for."
+    },
+    {
+     "m": "Worth is not a number on a shelf to you.",
+     "f": "Worth is not a number on a shelf to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will pay dear for something and find it cheap.",
+     "f": "You will pay dear for something and find it cheap."
+    },
+    {
+     "m": "It will be said that you price worth in money.",
+     "f": "It will be said that you price worth in money."
+    },
+    {
+     "m": "Something worth having will be dropped over its price.",
+     "f": "Something worth having will be dropped over its price."
+    },
+    {
+     "m": "Paying for what is not certain will frighten you.",
+     "f": "Paying for what is not certain will frighten you."
+    },
+    {
+     "m": "Something dear will turn out not to be worth it.",
+     "f": "Something dear will turn out not to be worth it."
+    },
+    {
+     "m": "The worth of your work will feel uncounted.",
+     "f": "The worth of your work will feel uncounted."
+    },
+    {
+     "m": "You will measure a thing by its price and be wrong.",
+     "f": "You will measure a thing by its price and be wrong."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today look at something old and say what it is worth.",
+     "f": "Today look at something old and say what it is worth."
+    },
+    {
+     "m": "In a conversation ask about the hands that made a thing.",
+     "f": "In a conversation ask about the hands that made a thing."
+    },
+    {
+     "m": "Once value something small that was made for you.",
+     "f": "Once value something small that was made for you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at work says the job is cheap. You know what is in it. Set the worth in the offer.",
+     "f": "Somebody at work says the job is cheap. You know what is in it. Show the worth in the offer."
+    },
+    "love": {
+     "m": "Something old at home is meant for the bin. The thing has a story. Tell the story before it goes.",
+     "f": "Something old at home is meant for the bin. The thing has a story. Keep the story before it goes."
+    },
+    "pressure": {
+     "m": "At the end of the month the numbers get counted and the price shows. Worth is not the figure. Name the worth beside the number.",
+     "f": "At the end of the month the numbers get counted and the price shows. Worth is not the figure. Set the worth beside the number."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Worth",
+      "f": "Worth"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The price",
+      "f": "The price"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know what a thing is worth. Worth is not the price.",
+    "f": "You know what a thing is worth. Worth is not the price."
+   },
+   "step": {
+    "m": "Say what something of yours is worth today.",
+    "f": "Say what something of yours is worth today."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "Handing The Number On",
+   "f": "Handing The Number On"
+  },
+  "bridge": {
+   "m": "The work is finished and the number is in your hand. You hand it to somebody else. The number leaves your hand.",
+   "f": "The work is finished and the number is in your hand. You hand it to somebody else. The number leaves your hand."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding a paper out to somebody in front of him.",
+    "f": "A woman putting the paper on the desk and lifting her hand."
+   },
+   "traits": [
+    {
+     "m": "You hand the number over whole, not short.",
+     "f": "You hand the number over whole, not short."
+    },
+    {
+     "m": "Whoever takes from you finds the paper clear.",
+     "f": "Whoever takes from you finds the paper clear."
+    },
+    {
+     "m": "You explain the number before handing it over.",
+     "f": "You explain the number before handing it over."
+    },
+    {
+     "m": "You let the work run without your hand.",
+     "f": "You let the work run without your hand."
+    },
+    {
+     "m": "Trust goes with the number when you hand it on.",
+     "f": "Trust goes with the number when you hand it on."
+    },
+    {
+     "m": "You write a note for whoever comes after.",
+     "f": "You write a note for whoever comes after."
+    },
+    {
+     "m": "You close your account before you leave.",
+     "f": "You close your account before you leave."
+    },
+    {
+     "m": "Nobody has to ask you anything once it is handed over.",
+     "f": "Nobody has to ask you anything once it is handed over."
+    },
+    {
+     "m": "You hand over on time, not at the last moment.",
+     "f": "You hand over on time, not at the last moment."
+    },
+    {
+     "m": "The number is a trust to you.",
+     "f": "The number is a trust to you."
+    },
+    {
+     "m": "The number goes to somebody you trust.",
+     "f": "The number goes to somebody you trust."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A wrong number will be handed on and somebody will build on it.",
+     "f": "A wrong number will be handed on and somebody will build on it."
+    },
+    {
+     "m": "You will hear that you left the work half done.",
+     "f": "You will hear that you left the work half done."
+    },
+    {
+     "m": "Somebody will not be able to carry it on, you will feel.",
+     "f": "Somebody will not be able to carry it on, you will feel."
+    },
+    {
+     "m": "You will go back to the number after handing it over.",
+     "f": "You will go back to the number after handing it over."
+    },
+    {
+     "m": "Fear of handing over something unfinished will come.",
+     "f": "Fear of handing over something unfinished will come."
+    },
+    {
+     "m": "Whoever comes after will change the number.",
+     "f": "Whoever comes after will change the number."
+    },
+    {
+     "m": "You will think it would have been better to finish it yourself.",
+     "f": "You will think it would have been better to finish it yourself."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today hand something over and explain the number.",
+     "f": "Today hand something over and explain the number."
+    },
+    {
+     "m": "On the paper write a note for whoever comes next.",
+     "f": "On the paper write a note for whoever comes next."
+    },
+    {
+     "m": "Before leaving close your account.",
+     "f": "Before leaving close your account."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A file at work is in your hand. Has to go to somebody else. The number is not clear. Write the number at the top of the paper.",
+     "f": "A file at work is in your hand. Has to go to somebody else. The number is not clear. Mark the number at the top of the paper."
+    },
+    "love": {
+     "m": "The household account at home has been in your hand for years. Somebody else has to take it. Explain the numbers before handing over.",
+     "f": "The household account at home has been in your hand for years. Somebody else has to take it. Talk the numbers through before handing over."
+    },
+    "pressure": {
+     "m": "When the paper comes back somebody else will read it. The number has to be clear. Hand the number over written.",
+     "f": "When the paper comes back somebody else will read it. The number has to be clear. Write the number before handing over."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "Handing over",
+      "f": "Handing over"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Trust",
+      "f": "Trust"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hand the number on, and it leaves your hand clean.",
+    "f": "You hand the number on, and it leaves your hand clean."
+   },
+   "step": {
+    "m": "Hand one written number to somebody today.",
+    "f": "Hand one written number to somebody today."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "The One Measured Against",
+   "f": "The One Measured Against"
+  },
+  "bridge": {
+   "m": "People look at your work and measure by it. You feel the weight of that.",
+   "f": "People look at your work and measure by it. You feel the weight of that."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing while people around him work.",
+    "f": "A woman at the table with everybody looking at her."
+   },
+   "traits": [
+    {
+     "m": "People measure their work by yours.",
+     "f": "People measure their work by yours."
+    },
+    {
+     "m": "The standard people use is you.",
+     "f": "The standard people use is you."
+    },
+    {
+     "m": "You carry the weight of somebody following you.",
+     "f": "You carry the weight of somebody following you."
+    },
+    {
+     "m": "Your work becomes an example without a word.",
+     "f": "Your work becomes an example without a word."
+    },
+    {
+     "m": "You are afraid to slip because somebody learns from you.",
+     "f": "You are afraid to slip because somebody learns from you."
+    },
+    {
+     "m": "You would rather ask what people make of your work.",
+     "f": "You would rather ask what people make of your work."
+    },
+    {
+     "m": "Your number becomes a reference.",
+     "f": "Your number becomes a reference."
+    },
+    {
+     "m": "You work knowing somebody is watching.",
+     "f": "You work knowing somebody is watching."
+    },
+    {
+     "m": "The measure you are on becomes the measure.",
+     "f": "The measure you are on becomes the measure."
+    },
+    {
+     "m": "You carry more than your own work.",
+     "f": "You carry more than your own work."
+    },
+    {
+     "m": "People learn without being taught.",
+     "f": "People learn without being taught."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will slip and somebody will copy it.",
+     "f": "You will slip and somebody will copy it."
+    },
+    {
+     "m": "People will say you are not up to the measure.",
+     "f": "People will say you are not up to the measure."
+    },
+    {
+     "m": "The weight on you will wear you down.",
+     "f": "The weight on you will wear you down."
+    },
+    {
+     "m": "You will feel you cannot be an example.",
+     "f": "You will feel you cannot be an example."
+    },
+    {
+     "m": "Somebody taking your work as the standard will frighten you.",
+     "f": "Somebody taking your work as the standard will frighten you."
+    },
+    {
+     "m": "You will need to measure yourself by somebody else's measure.",
+     "f": "You will need to measure yourself by somebody else's measure."
+    },
+    {
+     "m": "People's eyes on you will tire you.",
+     "f": "People's eyes on you will tire you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today look at the work of somebody who learns from you.",
+     "f": "Today look at the work of somebody who learns from you."
+    },
+    {
+     "m": "At the table ask somebody what they took from you.",
+     "f": "At the table ask somebody what they took from you."
+    },
+    {
+     "m": "Once teach somebody one thing.",
+     "f": "Once teach somebody one thing."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "People at work look at your file as the example. The error in your file gets copied. Go over your file before somebody takes it.",
+     "f": "People at work look at your file as the example. The error in your file gets copied. Look at your file before somebody takes it."
+    },
+    "love": {
+     "m": "Somebody at home learns from you how to handle people. The talk gets copied. Show what you do at home.",
+     "f": "Somebody at home learns from you how to handle people. The talk gets copied. Describe what you do at home."
+    },
+    "pressure": {
+     "m": "On budget day the numbers get read. Somebody takes your work as the standard. The error gets copied. Look for the error in the number you hold.",
+     "f": "On budget day the numbers get read. Somebody takes your work as the standard. The error gets copied. Hunt the error in the number you hold."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The standard",
+      "f": "The standard"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The weight",
+      "f": "The weight"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "People measure against you, and the weight of that is carried standing.",
+    "f": "People measure against you, and the weight of that is carried standing."
+   },
+   "step": {
+    "m": "Go over your work knowing somebody watches today.",
+    "f": "Go over your work knowing somebody watches today."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "Finding The Right Measure",
+   "f": "Finding The Right Measure"
+  },
+  "bridge": {
+   "m": "You have tried many measures. In the end one of them fit. That measure is the right one.",
+   "f": "You have tried many measures. In the end one of them fit. That measure is the right one."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in a workshop with a ruler in his hand.",
+    "f": "A woman putting the paper aside and laughing."
+   },
+   "traits": [
+    {
+     "m": "You keep trying until the measure comes.",
+     "f": "You keep trying until the measure comes."
+    },
+    {
+     "m": "The right measure shows itself when you see it.",
+     "f": "The right measure shows itself when you see it."
+    },
+    {
+     "m": "You ask what measure people use.",
+     "f": "You ask what measure people use."
+    },
+    {
+     "m": "You measure again once it is set.",
+     "f": "You measure again once it is set."
+    },
+    {
+     "m": "Patience gets you to the measure.",
+     "f": "Patience gets you to the measure."
+    },
+    {
+     "m": "You take out what is not right and start again.",
+     "f": "You take out what is not right and start again."
+    },
+    {
+     "m": "You know the near one from the right one.",
+     "f": "You know the near one from the right one."
+    },
+    {
+     "m": "The right measure is a relief the first time.",
+     "f": "The right measure is a relief the first time."
+    },
+    {
+     "m": "You leave a thing on its own measure.",
+     "f": "You leave a thing on its own measure."
+    },
+    {
+     "m": "Trying is not wasted time to you.",
+     "f": "Trying is not wasted time to you."
+    },
+    {
+     "m": "You reach the measure without hurrying.",
+     "f": "You reach the measure without hurrying."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Many measures will be tried and you will tire.",
+     "f": "Many measures will be tried and you will tire."
+    },
+    {
+     "m": "The measure will come after you have paid.",
+     "f": "The measure will come after you have paid."
+    },
+    {
+     "m": "Somebody will say you try too much.",
+     "f": "Somebody will say you try too much."
+    },
+    {
+     "m": "A thing will be measured and come out wrong.",
+     "f": "A thing will be measured and come out wrong."
+    },
+    {
+     "m": "You will tire before the measure arrives.",
+     "f": "You will tire before the measure arrives."
+    },
+    {
+     "m": "The right measure will feel like it does not exist.",
+     "f": "The right measure will feel like it does not exist."
+    },
+    {
+     "m": "Somebody else's measure will be used and come out wrong.",
+     "f": "Somebody else's measure will be used and come out wrong."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today try another measure.",
+     "f": "Today try another measure."
+    },
+    {
+     "m": "On the paper measure the thing that is not right again.",
+     "f": "On the paper measure the thing that is not right again."
+    },
+    {
+     "m": "In a conversation ask what measure somebody uses.",
+     "f": "In a conversation ask what measure somebody uses."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The measure of the work is not right from the start. Somebody says there is no time. Measure again and set the measure.",
+     "f": "The measure of the work is not right from the start. Somebody says there is no time. Try another measure until it sets."
+    },
+    "love": {
+     "m": "The thing at home is not on its measure. Somebody says it will do. Try another measure before leaving it.",
+     "f": "The thing at home is not on its measure. Somebody says it will do. Measure the thing again before leaving it."
+    },
+    "pressure": {
+     "m": "When time is short the measure is still not right. Somebody says finish it. Try one more measure.",
+     "f": "When time is short the measure is still not right. Somebody says finish it. Measure one more size quickly."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The right measure",
+      "f": "The right measure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Trying",
+      "f": "Trying"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You find the right measure, and patience is what gets you there.",
+    "f": "You find the right measure, and patience is what gets you there."
+   },
+   "step": {
+    "m": "Try another measure until it fits today.",
+    "f": "Try another measure until it fits today."
+   }
+  }
+ }
+}
