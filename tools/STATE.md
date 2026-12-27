@@ -1406,3 +1406,23 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   of 'second', steps = core use cost traits chals merge boosts life step poll offer ask share
   partner daily bridge). So no reader sees 'The Scout' for 1984, and no reader has ever seen
   'The Grower' for 1985 either. Reachability of cycle 0 is proved by m00 loading, not by that title.
+
+## v475 - the year archetype card is live (2026-12-27 16:17)
+- Main's call: show the year archetype. Placed 'second' at index 1 of state.steps, right after the
+  first card, so the year arrives before the traits. commit 8233513, const V v474 -> v475,
+  gate pass on 84 content files, TARGET unchanged at 224.
+- Two fixes inside the branch, both required for it to work at all: the old code passed ANI.title,
+  ANI.essence, ANI.tension and each ANI.traits entry straight into esc(), and all four are {m,f}
+  objects in every language, so the card would have printed [object Object] four times. They now go
+  through pick(). And the branch is guarded: if ANI or any of its four fields is missing the card is
+  skipped (state.step += 1) rather than rendered empty.
+- No year is missing its archetype: all 60 entries in en, ar and arz have title, essence, traits
+  and tension, all with both m and f. So the skip path has no trigger in the current data.
+- Gendered titles: en has none (all 60 identical m/f). ar and arz have four each, at cycle 21, 22,
+  24, 26 = birth years 2005, 2006, 2008, 2010.
+- Live checks on the served page (cloud browser, config-c):
+  en 1984 male -> 'The Scout'; en 1986 female -> 'The Headlong'; en 2005 female -> 'The Early Riser'.
+  arz 1984 male -> 'الكشّاف'; arz 1986 female -> 'المندفع' (feminine traits); arz 2005 male ->
+  'اللي بيصحى بدري'; arz 2005 female -> 'اللي بتصحى بدري'.
+  Full flow after the card still works: use, cost, step, poll, offer, card, partner all render.
+  Screenshot: /downloads/cloud-browser-20261227-142238.png
