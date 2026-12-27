@@ -129,6 +129,7 @@ html[lang^="ar"] .strong{font-size:19.5px;line-height:1.95}
 html[lang^="ar"] .sdmeta{letter-spacing:.01em;font-size:13.5px}
 .sdline{font-size:16px;line-height:1.55;color:#dfe3f2;margin:0}
 html[lang^="ar"] .sdline{font-size:17px;line-height:1.9}
+html[lang^="ar"] .sdname,html[lang^="ar"] .sdmeta,html[lang^="ar"] .sdline{text-align:right}
 
 /* poll + offer */
 .opts{display:grid;gap:9px;margin-top:4px}
@@ -1167,8 +1168,12 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
      exactly as it was. Nothing here can hold up a card. The only thing printed about a
      person is the factual line from the file, as written. */
   var SAME_DAY = { data: null, tried: false };
+  /* apart carries the count inside the phrase, because Arabic puts the number inside it:
+     "1938 · بفارق 60 عامًا" rather than "1938 · 60 عامًا". {n} is replaced with the gap. */
   var SAME_DAY_UI = {
-    en: { title: 'Born on the same day as', apart: 'years apart' }
+    en: { title: 'Born on the same day as', apart: '{n} years apart' },
+    ar: { title: 'وُلدوا في نفس اليوم', apart: 'بفارق {n} عامًا' },
+    arz: { title: 'اتولدو في نفس اليوم', apart: 'بفارق {n} سنة' }
   };
 
   function sameDayStrings() { return SAME_DAY_UI[state.lang] || SAME_DAY_UI.en; }
@@ -1231,7 +1236,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
          the reader is in Arabic, and a Latin name or line inside a right-to-left
          paragraph otherwise has its full stops and dates rearranged. */
       html += '<div class="sdrow"><p class="sdname" dir="auto">' + esc(e.name) + '</p>' +
-        '<p class="sdmeta" dir="auto">' + esc(String(e.birth_year) + (r.apart ? ' · ' + r.apart + ' ' + s.apart : '')) + '</p>' +
+        '<p class="sdmeta" dir="auto">' + esc(String(e.birth_year) + (r.apart ? ' · ' + s.apart.replace('{n}', String(r.apart)) : '')) + '</p>' +
         '<p class="sdline" dir="auto">' + esc(line) + '</p></div>';
     });
     if (!shown) { hideSameDay(); return; }
