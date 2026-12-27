@@ -1111,3 +1111,17 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - The v420 commit and report call en_m17 "1997"; en_m17 is 2001. The file and the sha
   are right, the year label in that message is wrong. Do not rewrite history for it;
   name the file and its hash with any year from here.
+
+## Pair-similarity measurement of the live book (2026-12-27 05:50, read-only)
+- Output: /downloads/aow_pair_similarity.md (not in the repo). Method: last sentence of
+  each column is the instruction; difflib character ratio; count pairs above 0.60 per
+  year and slot (36 per slot), and per year for traits (396) and chals (252).
+- 0.60 marks very little: instructions run a median of 6 words, median pair ratio 0.857,
+  86% of 6,804 life pairs are above 0.60. 0.85 splits them at 52%. Both counts are in
+  the table so the number is not read as a fault count.
+- 1997 (the year just repaired) is the only clean life row: work 0/36, love 1/36 in
+  English. 2001 and 2003 read as builder 3 described (33-36 of 36 in most slots).
+- 1.00 pairs are often identical INSTRUCTIONS by design ('Say what you read' in both
+  columns); the fault is when the observation is also his with a word moved. Next version
+  should score the observation halves separately and use 0.85.
+- Main held 2001 and 2003 out of the deploy queue pending builder 3's corrected files.
