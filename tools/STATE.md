@@ -1517,3 +1517,14 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   arz_m59 decan 21 bridge, both columns, reads "الساعة بقت eleven. الضيف لسه قاعد. الكلام بقى بطيء.
   ومحدش بيقوم." - the English word eleven is left in the Egyptian line. It is the only Latin text
   in the file. Every other arz year in the book has zero Latin. The gate has no rule for it.
+
+## v483 - arz_m59 corrected (2026-12-27 22:42)
+- Main's corrected Egyptian file: f79aef47, 208790 bytes. Diffed against the live one before copying:
+  exactly two strings, both decan 21 bridge, 'الساعة بقت eleven' -> 'الساعة بقت حداشر'. Zero Latin
+  letters anywhere in the file now (the live one had 2).
+- commit 5a071cb carries app/content/arz_m59.json and app/sw.js (v482 -> v483). Gate pass on 87.
+- Served: arz_m59 200, 208790 bytes, sha f79aef47, decan 21 bridge reads 'الساعة بقت حداشر';
+  complete.json still lists 59 in all three; sw.js v483. Live: a 1983 Egyptian reading fetches
+  arz_m59 and reaches the last card.
+- Main's note: the builder has added a Latin-letter-run check over the ar/arz columns to its gate,
+  with a planted failure to prove it fires. That is the third check tonight a gate was missing.
