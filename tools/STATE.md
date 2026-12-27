@@ -1083,3 +1083,21 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Tree state at v428: 280 sections over nine - en 136, arz 74, ar 70; worst 36x
   'the pressure rises' in en_m15 life.pressure.f; worst body run 36x 'to you you'
   in en_m14 life.love.m (that one looks like a defect worth reading).
+
+## v429-v431 - 2010 and 2011 clean (2026-12-27 05:35-05:38)
+- v429 en_m26 b1527458 (211eb8d6): the nine traits[10] re-anglings and four qualifier lines.
+- v430 en_m26 96b5a27c (d0b9ae72): 2010 clean - nothing above nine in any section, either
+  column. 34 fields; the tails, the doubled 'the room' in d15, and her own stamp.
+- v431 en_m27 43c2a925 (de757a50): 2011 clean. 25 fields.
+- TARGET after: 275 sections over nine (en 131, arz 74, ar 70); worst 36x 'the pressure
+  rises' in en_m15 life.pressure.f, then en_m14 life.pressure both columns.
+- Gate now prints the worst three sections with file and slot (7a9bbad).
+
+## Repo-vs-served verified again at v431 (2026-12-27 05:41)
+- origin/main head 4ff3879 == local HEAD; 63/63 content files byte-identical to the served
+  copies (cache-busted). Builder 3's claim that 1997 differs by 223 lines is false here:
+  en_m17 is 2b0ea182 both sides, and neither side contains the sentences it quoted.
+- work/ is tracked in the repo: 491 per-decan draft JSONs for m08, m09, m10, m18, m19.
+  No m17 or m21 scripts. Nothing in it is loaded by the build or the app.
+- Second false drift report from builder 3 tonight. Ask it for `git rev-parse HEAD`,
+  `git remote -v` and one content-file sha256 with any future claim about the tree.
