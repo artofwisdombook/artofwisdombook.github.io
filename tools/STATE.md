@@ -1165,3 +1165,27 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   2009 19, 1999 18, 2006 14, 1998 12, 1993 12, 1996 5, 2000 5, 1994 1); zero in 1991,
   1997, 2001, 2002, 2003, 2004, 2005, 2008, 2011. No-instruction lines: 52, all in
   1992 (2), 1993 (48) and 1994 (2).
+
+## v440-v463 - every English year repaired (2026-12-27 06:02-06:34)
+- v440 2002 (0d4299cb) + baseline patch; v441 2008 (32a61693); v442 2004 (e9058b58);
+  v443 1991 d14 work fix (36e109eb) + missing-stop check; v444 1993 (dbd3b91c);
+  v445 1992 (39a13f19); v446 1995 (13f6b35f); v447 2010 (fafd9666); v448 2007 (56485e0c);
+  v449 1999 (5b4f9bd3); v450 1995 rev (5f23a242); v451 1992 rev (c9f0aff1);
+  v452 2006 (721e18e4); v453 2007 rev (1c73ca62); v454 1999 rev (dd580b9a);
+  v455 1995 rev2 (bc772b60); v456 1996 (ba21fb9d); v457 1998 (9d00ff2f);
+  v458 2000 (1c9430c6); v459 1994 hollow file (bcbb4d8f); v460 1994 full pass (dbef3851);
+  v461 1998 line (7678edf7); v462 2000 line (d374cc4f); v463 2009 final (c314f1f2).
+- Imperative check (builder 3) applied AFTER the four pending deploys, as tested.
+- FINAL SERVED STATE at v463: all 21 English years 0 both-high, 0 missing instructions.
+  Arabic/Egyptian columns untouched by this pass.
+
+## For the 1990 question (answered 06:36)
+- No generator exists; tools/ is validators only. Nothing for cycle 6: complete.json starts
+  at 7, no m06 file.
+- Material: app/content/{en,arz,ar}_decans.json (36 archetypes each with name/title/essence/
+  trait pool), library_decans_en.json (4 trait sets, 2 challenge sets), dates.json (31),
+  rel.json, complete.json. work/ shows the drafting pattern: one JSON per decan per language.
+- Last new years: 2000 = decan-by-decan (English v117-v120 on 23 Dec; Egyptian v257+ one or
+  two decans per commit; MSA then English), 99 commits mention 2000. 1996 = one landing
+  (v300, all 36 decans, three languages) and it carried the stamp faults. 1991 = two passes
+  (v408, then v410 from builder 3's read set).
