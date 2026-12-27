@@ -1125,3 +1125,24 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   columns); the fault is when the observation is also his with a word moved. Next version
   should score the observation halves separately and use 0.85.
 - Main held 2001 and 2003 out of the deploy queue pending builder 3's corrected files.
+
+## v433-v439 (2026-12-27 05:52-06:00)
+- v433 en_m17 28c75f36 (433131e9) 2001: pressure pairs + 12 outside, 169 fields.
+- v434 en_m19 feeb4185 (e72880b4) 2003: pressure pairs, 149 fields.
+- v435 en_m21 1c9b6f55 (693bd959) 2005: pressure pairs, 142 fields.
+- v436 en_m13 ca0f6bbd (ced71daf) 1997: pressure corrected - 36 fields.
+- v437 dates.json: 3-3-2004 en chals[6].f doubled period removed. Builder 3's
+  punctuation check is in build.py check_block (doubled period, space before punctuation,
+  double space, edge whitespace). My qa_text.py kept as standalone only.
+- v438 en_m27 9cbf9a4b (34e423e0) 2011: instructions written into every life slot.
+- v439 en_m07 6668cece (0fb71234) 1991: same, all 108 slots had been empty.
+
+## Measures on the served tree at v439
+- Punctuation: 0 defect lines in all 63 content files; dates.json clean after v437.
+- No-instruction English life lines: 190 total - 1992 2, 1993 48, 1994 2, 2002 138.
+  1991 and 2011 are now 0 (were 108 and 99).
+- Two-half pair measure (obs and instr both >0.85): 1997 0/0/0; 1991 0/0/0; 2011 0/0/0;
+  2001 13/4/9; 2003 10/8/13; 2005 6/6/8. The instruction-only test called 2001/2003/2005
+  clean; the two-half test does not, and 2005 d7 is a real example of the fault.
+- Output files: /downloads/aow_pair_measures.md, /downloads/aow_pair_twohalf.md,
+  /downloads/aow_pair_similarity.md.
