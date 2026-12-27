@@ -1276,3 +1276,22 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   commit, read `git show --stat --oneline HEAD` and check the file list is what you meant to
   commit. Do not trust `git status` alone, and never trust "nothing to commit" for a file you
   just edited. Same-size edits are the dangerous ones.
+
+## v468 - 1987 (cycle 3) live (2026-12-27 14:42)
+- arz_m03 5c044251, ar_m03 68d9dbce, en_m03 55433fc6 - the exact bytes Main verified at 14:41
+  (sha256 recomputed before copying, all three matched).
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / essence present for both columns in
+  all 36; zero Latin characters in any arz or ar value.
+- complete.json lists cycle 3 under en/ar/arz (3-27, 25 cycles); CYCLES range(3,28).
+- const V v467 -> v468. Gate: pass on 75 content files, 31 dates. TARGET 224 sections over nine
+  (ar 70, arz 74, en 80). m03 frames inside target (worst 7x 'في وقت الضغط' ar life.pressure,
+  7x 'من غير ما' arz traits).
+- The same-length trap was pre-empted this time: git rm --cached on complete.json, common.py and
+  sw.js before git add, then git diff --cached --stat read before the commit, then
+  git show --stat --oneline HEAD confirmed all six files in f557038.
+- Served cache-busted and byte-identical; sw.js already served v468 at 14:43 (last-modified
+  12:42:47 GMT), so the bump needed no extra wait.
+- Reachability from the app's own mapping, read out of the served files:
+  1987-03-08 -> decan 7 'The Walk to the Edge' / 'الذي يكلم من لا يكلمه أحد' /
+  'اللي بيكلم اللي محدش بيكلمه'; 1987-07-15 -> decan 20 'The Night That Costs';
+  1987-10-20 -> decan 29 'The First Thing You Set Down'; 1987-01-05 -> decan 1 'The Face Builder'.
