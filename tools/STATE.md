@@ -1467,3 +1467,17 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Live checks: English 5 Jan 1992 still 'Umberto Eco | 1932 · 60 years apart' then 'Yves Tanguy
   1900'; Egyptian 5 Jan 1992 reaches the last card and the section stays hidden, which is correct
   until the ar/arz line columns exist.
+
+## v478 then v479 - same-day data swaps (2026-12-27 20:41 and 20:43)
+- v478 (959f964): ef899c16, 674 entries, 60 single-name dates, 71 second names added, Rowling and
+  Goldberg gone. Deployed, then superseded three minutes later by Main's own newer file.
+- v479 (138c721): a92df17b, 322360 bytes, 366 dates, 676 entries, 58 single-name dates. Diffed
+  against v478 before copying: 14 names out (the eight political profiles plus Atwood, Soyinka,
+  Allende, Jackson Browne, Dwayne Johnson, Beyonce, Springsteen, Carole King, Neil Young,
+  De Niro, Stephen King, Van Morrison, Bette Midler, David Mamet) and 16 in, 4 September refilled
+  with Kenzo Tange. No empty date, no malformed entry, ar/arz still null, as Main said.
+- Served after the last push: data/same-day-people.json 200, 322360 bytes, sha a92df17b; sw.js v479.
+  Live: English 5 Jan 1992 still shows Eco '60 years apart' then Tanguy; Egyptian reaches the last
+  card with the section hidden.
+- Main says one more English swap is coming, then the ar/arz columns. Same shape: replace the file,
+  bump const V, push, verify the served sha.
