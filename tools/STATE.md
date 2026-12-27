@@ -1236,3 +1236,30 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   CYCLES, copy, build, const V bump, commit, pull --rebase, push by SSH URL, wait ~95s,
   verify served shas, then compute a birth date's decan from index.html's mapping and read
   the served decan.
+
+## v467 - 1988 (cycle 4) live (2026-12-27 14:22)
+- arz_m04 3bdf4d95, ar_m04 55f84fc5, en_m04 23e5aec9 - the exact bytes Main verified at 14:20
+  (three attachments, sha256 recomputed locally before copying, all three matched).
+- 36 decans each, 11 traits / 7 chals / 3 boosts / step / life work-love-pressure / essence /
+  image present for both columns in all 36, in all three languages. Zero Latin characters in
+  any arz or ar value.
+- complete.json lists cycle 4 under en/ar/arz (4-27, 24 cycles); CYCLES range(4,28).
+- const V v466 -> v467. Gate: pass on 72 content files, 31 dates. TARGET 224 sections over
+  nine (ar 70, arz 74, en 80), same as at v466. m04 frames well inside target
+  (worst: 9x 'will say you' / 'Under pressure the' / 'At home the' in en, 7x 'يبقى في رأسك' ar,
+  6x 'من غير ما' arz).
+- Reachability from the app's own mapping, read out of the served files:
+  1988-02-14 -> decan 5 'What Nobody Sees' / 'الذي ينفق على ما لا يراه أحد' /
+  'اللي بيصرف على اللي محدش شايفه'; 1988-07-15 -> decan 20 'The Leaning Wall';
+  1988-11-03 -> decan 31 'Teaching the Trade'; 1988-12-25 -> decan 0.
+- Served, cache-busted, byte-identical to the attachments. complete.json serves 4-27 x3.
+
+## REPO FIX 2026-12-27 14:21 - broken origin/HEAD ref + shallow clone
+- `git pull --rebase` failed: "fatal: bad object refs/remotes/origin/HEAD" then
+  "https://... did not send all necessary objects". Cause: the recovery clone was depth 1,
+  so .git/shallow cut history at 2dc4585, and refs/remotes/origin/HEAD pointed at an object
+  the shallow clone never had. The push itself worked (fd1d739..df89d28).
+- Fix: `git update-ref -d refs/remotes/origin/HEAD` then `git fetch --unshallow origin`.
+  Repo is now full history (788 commits), .git/shallow gone, fsck clean apart from dangling
+  objects, and main...origin/main tracks correctly. No force push, nothing rewritten.
+- So the pull-before-push step was silently unavailable from 13:46 to 14:21. It works now.
