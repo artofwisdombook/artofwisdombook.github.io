@@ -18,6 +18,24 @@ import qa_join
 import qa_skel
 
 OUT = os.path.join(common.ROOT, "out", "content")
+# the work target: no single 3-word frame should open more than nine decans
+# of a section in a finished year. Reported, not enforced - a year in the queue
+# is above it and still ships.
+FRAME_TARGET = 9
+
+
+def write_base(files, base):
+    """Record every file's 3-word maxima per section per column as the new reference."""
+    for (lang, cycle), data in sorted(files.items()):
+        if len(data) < 2:
+            continue
+        entry = {}
+        for g in qa_skel.COLUMNS:
+            for k, v in qa_skel.measure(data, 3, g).items():
+                entry["%s.%s" % (k, g)] = v["count"]
+        base["%s_m%02d" % (lang, cycle)] = entry
+    qa_skel.save_base(base)
+    return len(base)
 
 
 def stop(reason):
@@ -160,9 +178,29 @@ def main():
                     if kind != "suspect":
                         problems.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
 
+    print("section shape (top 3 shared 3-word runs per section, both columns):")
+    for (lang, cycle), data in sorted(files.items()):
+        if len(data) < 2:
+            continue
+        tpm = qa_skel.top(data, 3, 3, "m")
+        tpf = qa_skel.top(data, 3, 3, "f")
+        for section in qa_skel.ORDER:
+            cm = "  ".join("%dx %r" % (c, r) for c, r in tpm[section] if c)
+            cf = "  ".join("%dx %r" % (c, r) for c, r in tpf[section] if c)
+            print("  %-7s %-14s m: %s | f: %s" % ("%s_m%02d" % (lang, cycle), section, cm, cf))
+        cand = [(tpm[sec][0][0], sec, tpm[sec][0][1], "m") for sec in qa_skel.ORDER if tpm[sec]]
+        cand += [(tpf[sec][0][0], sec, tpf[sec][0][1], "f") for sec in qa_skel.ORDER if tpf[sec]]
+        best = max(cand)
+        print("  %-7s top frame %dx %r in %s.%s - target %d: %s"
+              % ("%s_m%02d" % (lang, cycle), best[0], best[2], best[1], best[3], FRAME_TARGET,
+                 "ok" if best[0] <= FRAME_TARGET else "OVER"))
+
     if problems:
         for p in problems[:60]:
             print("  " + p)
+        if args.save_base:
+            saved = write_base(files, base)
+            print("baseline saved: %d files - the reference now includes these problems" % saved)
         stop("%d content problems" % len(problems))
 
     os.makedirs(OUT, exist_ok=True)
@@ -183,27 +221,8 @@ def main():
         with open(sw, "w", encoding="utf-8") as fh:
             fh.write(new)
 
-    print("section shape (top 3 shared 3-word runs per section, male column):")
-    for (lang, cycle), data in sorted(files.items()):
-        if len(data) < 2:
-            continue
-        tpm = qa_skel.top(data, 3, 3, "m")
-        tpf = qa_skel.top(data, 3, 3, "f")
-        for section in qa_skel.ORDER:
-            cm = "  ".join("%dx %r" % (c, r) for c, r in tpm[section] if c)
-            cf = "  ".join("%dx %r" % (c, r) for c, r in tpf[section] if c)
-            print("  %-7s %-14s m: %s | f: %s" % ("%s_m%02d" % (lang, cycle), section, cm, cf))
     if args.save_base:
-        for (lang, cycle), data in sorted(files.items()):
-            if len(data) < 2:
-                continue
-            entry = {}
-            for g in qa_skel.COLUMNS:
-                for k, v in qa_skel.measure(data, 3, g).items():
-                    entry["%s.%s" % (k, g)] = v["count"]
-            base["%s_m%02d" % (lang, cycle)] = entry
-        qa_skel.save_base(base)
-        print("baseline saved: %d files" % len(base))
+        print("baseline saved: %d files" % write_base(files, base))
     else:
         print("baseline unchanged (pass --save-base to re-derive it)")
     print("build ok: %d content files, %d dates%s" % (
