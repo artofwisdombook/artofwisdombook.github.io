@@ -215,9 +215,11 @@ def main():
         by_lang[f.split("_")[0]] = by_lang.get(f.split("_")[0], 0) + 1
     print("")
     if over:
-        print("TARGET: %d sections over nine (worst %dx %r in %s %s.%s)%s"
-              % (len(over), over[0][0], over[0][4], over[0][1], over[0][2], over[0][3],
-                 "".join(", %s %d" % (k, v) for k, v in sorted(by_lang.items()))))
+        print("TARGET: %d sections over nine%s"
+              % (len(over), "".join(", %s %d" % (k, v) for k, v in sorted(by_lang.items()))))
+        for count, f, section, g, run in over[:3]:
+            print("        worst %d: %dx %r in %s %s.%s" % (over.index((count, f, section, g, run)) + 1,
+                                                           count, run, f, section, g))
         print("        by slot: " + ", ".join("%s %d" % (k, v) for k, v in
                                               sorted(slots.items(), key=lambda t: -t[1])))
         mid = []
