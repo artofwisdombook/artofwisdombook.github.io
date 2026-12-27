@@ -50,6 +50,29 @@ def stop(reason):
 # no pair ratio and no regression check can see.
 _PUNCT_BAD = ("..", " .")
 
+# A stop can go missing without leaving a mark: a word, a space, then a word
+# that can only be the start of a sentence. A run count cannot see it and a
+# doubled-period check cannot see it, so it is checked directly. The starter
+# list keeps it tight, and the proper nouns keep a name from tripping it.
+_SENT_STARTERS = set("""
+After Then When While Before Once Until Since Now Later Still Even But And So If Because Though Although
+You Your He She They It We I The A An This That These Those There Here No Not Some Most Many Few All Every Each
+At In On For From With Without To Of By As What Who Why How Where Which Whose People Nobody Someone Anyone Everyone
+Do Does Did Is Are Was Were Have Has Had Can Could Would Will Should Must May Might Let Keep Say Ask Take Give Hold
+Put Set Make Look Listen Notice Watch Remember Write Call Tell Show Bring Leave Stay Sit Stand Walk Talk Speak Read
+Think Feel Know See Hear Find Try Go Come Back Out Up Down Over Under Again Also Only Just Very Too More Less
+One Two Three Four Five Six Seven Eight Nine Ten First Second Last Next Another Other Same Both Either Neither
+Yes Oh Well Good Bad Better Best Hard Soft Slow Fast Long Short Old New Small Big Right Wrong True False
+Nothing Everything Something Anything""".split())
+
+_PROPER_NOUNS = set("""
+God Jesus Mary Joseph Moses Abraham Noah David Solomon Jonah Job Adam Eve Quran Bible Gospel Ramadan Eid
+Egypt Egyptian Egyptians Cairo Nile Alexandria Giza Luxor Aswan Sudan Arab Arabic English America Europe Israel
+Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August
+September October November December""".split())
+
+_MISSING_STOP = re.compile(r"([A-Za-z0-9']+)\s+([A-Z][a-z']+)")
+
 
 def check_punctuation(node, where):
     problems = []
@@ -62,6 +85,17 @@ def check_punctuation(node, where):
                     return
             if "  " in obj or obj != obj.strip():
                 problems.append("%s %s: stray whitespace %r" % (where, path, obj[:90]))
+            if path.endswith((".name.m", ".name.f")):
+                return  # a decan title is not a sentence
+            for m in _MISSING_STOP.finditer(obj):
+                a, b = m.group(1), m.group(2)
+                if a[-1] in ".,;:!?\"')-" or (len(a) == 1 and a.isupper()):
+                    continue
+                if b in _PROPER_NOUNS or b not in _SENT_STARTERS:
+                    continue
+                problems.append("%s %s: missing stop before %r in %r"
+                                % (where, path, b, obj[max(0, m.start() - 30):m.end() + 30]))
+                return
         elif isinstance(obj, dict):
             for k, v in obj.items():
                 walk(v, "%s.%s" % (path, k))
