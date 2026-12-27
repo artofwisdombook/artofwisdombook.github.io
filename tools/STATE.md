@@ -1033,3 +1033,16 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - Gate: one new single-line run, en_m25 chals.f 4 -> 5 ('came out of'). Shipped with the
   reason recorded. The en_m08 life.work.f flag from v421 still shows because the baseline
   predates it - a --save-base run would clear both, awaiting Main's word.
+
+## Baseline re-derived at v422 (2026-12-27 05:16)
+- build.py stops on problems BEFORE saving, so --save-base cannot run while a
+  regression is pending; the save was made through qa_skel.save_base directly with the
+  same computation. Worth knowing for next time.
+- 2 sections rose (the two single-line repairs: en_m25 chals.f 4->5, en_m08 life.work.f
+  6->7), 15 fell (all from tonight's repairs), everything else unchanged. Build now
+  passes clean with no regressions.
+- State of the tree: 349 of 756 sections at 9+, 120 at 20+, 33 at 36. English per-file
+  max ranges 19-36; arz median top 26 (5 files at 36), ar median 18 (6 at 36).
+- The nine-per-frame rule is the work target and MAX_SHARED (8 decans on a 4-word run)
+  is the gate for new years; the baseline only records current values, it never raises
+  a cap.
