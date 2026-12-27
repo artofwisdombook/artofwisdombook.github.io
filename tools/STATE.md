@@ -1019,3 +1019,10 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
 - tools/qa_inventory.py added (reusable): per year per column no-address, label-mid,
   top three 3-word frames, plus every frame carried by 6+ decans and where.
   Usage: python3 tools/qa_inventory.py --served --version vNNN --out FILE
+
+## v421 - 1992 recovery of her English column (2026-12-27 05:09)
+- en_m08 adebc03b (e2f818f6): 737 fields, 736 hers, 1 his. no-address 42.1% -> 12.6%,
+  passive 28.1% -> 6.5%, 'you' lines that still took the action away 164 -> 61.
+- Gate: one style run rose, en_m08 life.work.f 6 -> 7 ('and the work'), one decan more
+  than the v420 baseline. Shipped with the reason in the commit; it is inside the frame
+  counts Main verified (top three 8, 8, 7).
