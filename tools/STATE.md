@@ -1065,3 +1065,21 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   pass as approval.
 - Current tree: 286 sections over nine - en 142, arz 74, ar 70; by slot traits 73,
   chals 55, life.pressure 52, life.love 41, life.work 36, boosts 29.
+
+## v426-v428 - life rotations and essences (2026-12-27 05:27-05:32)
+- v426 en_m25 043a01ad (d3b10432): 129 fields, life-slot rotation both columns.
+  The two-part pressure device 'You carry X and call it Y' was restructured: 'and call it'
+  18 -> 7.
+- v427 en_m27 45f9dd8d (b0d0d3f9): 52 fields, all essence.
+- v428 en_m26 ed58f5e1 (2b8fd924): 90 fields - 70 essences plus 20 of HIS trait lines
+  that Main did not mention (re-anglings of 'You would rather'); flagged to him, one of
+  them ('Late is a thing you take over almost') does not parse.
+
+## Gate: GATE and TARGET verdicts split (2f747d3, 9a9411b)
+- Every build prints TARGET (sections over nine, by slot, worst opening and worst run in
+  the body of a sentence) and GATE (regressions and hard problems only).
+- qa_skel.top_mid(): counts runs starting past the first two words, so a device in the
+  body of a sentence is visible.
+- Tree state at v428: 280 sections over nine - en 136, arz 74, ar 70; worst 36x
+  'the pressure rises' in en_m15 life.pressure.f; worst body run 36x 'to you you'
+  in en_m14 life.love.m (that one looks like a defect worth reading).
