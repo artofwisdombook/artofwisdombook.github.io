@@ -220,6 +220,18 @@ def main():
                  "".join(", %s %d" % (k, v) for k, v in sorted(by_lang.items()))))
         print("        by slot: " + ", ".join("%s %d" % (k, v) for k, v in
                                               sorted(slots.items(), key=lambda t: -t[1])))
+        mid = []
+        for (lang, cycle), data in sorted(files.items()):
+            if len(data) < 2:
+                continue
+            for g in qa_skel.COLUMNS:
+                for section, best in qa_skel.top_mid(data, 3, 1, g).items():
+                    if best:
+                        mid.append((best[0][0], "%s_m%02d" % (lang, cycle), section, g, best[0][1]))
+        mid.sort(reverse=True)
+        if mid:
+            print("        body of the sentence (runs past the first two words): worst is %dx %r in %s %s.%s"
+                  % (mid[0][0], mid[0][4], mid[0][1], mid[0][2], mid[0][3]))
         print("        this is the work target, not a failure: most of the book is still over it")
     else:
         print("TARGET: every section is at nine or under - the rotation is finished")

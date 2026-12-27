@@ -70,6 +70,26 @@ def top(part, n=3, k=3, g="m"):
     return out
 
 
+def top_mid(part, n=3, k=1, g="m"):
+    """Most-shared runs that do NOT open the line - the stamp that hid in the body.
+
+    A prefix check calls a year clean while every line ends the same way; this counts
+    every run except the one starting at the first word.
+    """
+    out = {}
+    for name, get in SECTIONS.items():
+        owners = collections.defaultdict(set)
+        for key, dec in part.items():
+            for line in get(dec, g):
+                runs = skel(line, n)
+                # ignore runs that start on the first or second word: those are the opening
+                for run in set(runs[2:]):
+                    owners[run].add(key)
+        best = sorted(((len(v), r) for r, v in owners.items()), reverse=True)[:k]
+        out[name] = best
+    return out
+
+
 def load_base():
     try:
         with open(BASE_PATH, encoding="utf-8") as fh:
