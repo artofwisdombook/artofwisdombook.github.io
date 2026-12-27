@@ -1591,3 +1591,26 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Gate: pass on 99 content files, 31 dates. Served shas verified; complete.json serves 55-59 in all
   three; sw.js v489. Live: a 1979 reading fetched en_m55, ar_m55 and arz_m55 and reached the last
   card in each language.
+
+## v490 - 1978 (cycle 54) live (2026-12-28 01:27)
+- arz_m54 fa2bd836, ar_m54 f3abae49, en_m54 4da5d58c - the exact bytes Main stated at 01:23,
+  verified before copying and again from the served URLs after the push.
+- Full check set clean in all three: 36 decans, 11 traits / 7 chals / 3 boosts + step + essence,
+  theme index coverage 0-10 and chalTheme 0-6, 0 strings without a terminal stop (traits, chals,
+  boosts, essence, step, life, bridge, image), 0 Latin in arz/ar, 0 Arabic in en, 0 she/her in his
+  English column, 0 identical life cells, 0 lower-case starts, 0 clause repeats, 0 duplicate
+  strings or names within a file, no adjacent pressure opener at two- or three-word heads.
+- complete.json lists 54 under en/ar/arz (0-27 plus 54-59 = 34 cycles); CYCLES =
+  range(0,28) + (54,55,56,57,58,59). const V v489 -> v490. commit 9f9e3bb carries all six files.
+- complete.json was rewritten with indent=2 first, which bloated the diff to 213 lines; redone with
+  indent=1 to match the file, so the diff is exactly three added lines (one 54 per language).
+- sw.js was skipped by the index on the first commit (same-length edit, v489 -> v490). Fixed with
+  git rm --cached then git add, as the checklist says.
+- Gate: pass on 102 content files, 31 dates. TARGET: 224 sections over nine.
+- Served: arz_m54/ar_m54/en_m54 shas match the attachments byte for byte; complete.json serves 34
+  cycles in all three; sw.js v490.
+- Live, driven in the cloud browser: 1978 reading entered with day 15 and reached the last card in
+  English (fetched content/en_m54.json), MSA (content/ar_m54.json) and Egyptian
+  (content/arz_m54.json). Egyptian last card screenshotted, layout and RTL clean.
+- Main's arithmetic correction accepted: 33 years were live before this deploy, 33 remained;
+  now 34 live, 32 left (1961-1978 minus 1978 is 17, plus 2012-2026 is 15).
