@@ -583,7 +583,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     state.altAccepted = false;
     state.t = TEMPER_OF[state.p];
     state.ph = phaseIndex(y, m, d);
-    state.steps = ['core', 'use', 'cost', 'traits', 'chals', 'merge', 'boosts', 'life', 'step', 'poll', 'offer',
+    state.steps = ['core', 'second', 'use', 'cost', 'traits', 'chals', 'merge', 'boosts', 'life', 'step', 'poll', 'offer',
                    'ask', 'share', 'partner', 'daily', 'bridge'];
     state.step = 0;
     state.poll = null;
@@ -814,12 +814,15 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       } else { html = card(u.inLife, '', '<p class="note">' + esc(u.notInLang) + '</p>'); }
 
     } else if (kind === 'second') {
-      html = !ANI
+      /* the year archetype: skip the card when this year has no usable entry */
+      var aniOk = !!(ANI && ANI.title && ANI.essence && ANI.traits && ANI.traits.length && ANI.tension);
+      if (!aniOk && state.step < state.steps.length - 1) { state.step += 1; render(); return; }
+      html = !aniOk
         ? card(u.eyebrowSecond, '', '<p class="note">' + esc(u.notInLang) + '</p>')
-        : card(u.eyebrowSecond, ANI.title,
-            '<p class="essence">' + esc(ANI.essence) + '</p>' +
-            '<ul class="traits">' + ANI.traits.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
-            '<p class="note">' + esc(ANI.tension) + '</p>');
+        : card(u.eyebrowSecond, pick(ANI.title),
+            '<p class="essence">' + esc(pick(ANI.essence)) + '</p>' +
+            '<ul class="traits">' + ANI.traits.map(function (x) { return '<li>' + esc(pick(x)) + '</li>'; }).join('') + '</ul>' +
+            '<p class="note">' + esc(pick(ANI.tension)) + '</p>');
 
     } else if (kind === 'step') {
       html = card(u.eyebrowStep, '', '<div class="body"><p class="strong">' + esc(MRG && MRG.detail && MRG.detail.step ? pick(MRG.detail.step) : (DEC ? DEC.step : P.step)) + '</p></div>');
