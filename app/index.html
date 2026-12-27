@@ -463,6 +463,10 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         if (state.C) render(); else renderPending();
       });
     }
+    /* Whatever branch ran, the row is rebuilt from the language now in force. render()
+       and renderPending() both call paintSlot; this covers the case where no reading is
+       on screen and the slot still holds markup from the previous language. */
+    paintSlot();
   }
 
   /* ---------- date maths ---------- */
@@ -693,6 +697,9 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     });
     el('card').className = 'card show';
     fitCard();
+    /* The footer row is rebuilt here too: a language switch that lands on this card
+       used to leave the speak buttons in the language the page was in before. */
+    paintSlot();
   }
 
 
