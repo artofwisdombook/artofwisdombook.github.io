@@ -110,11 +110,11 @@
     },
     "love": {
      "m": "At home the wall comes in with you. Say what you are building.",
-     "f": "At home the wall walks in behind you. Say what it is you are building."
+     "f": "At home the wall comes in with you. Ask them what they would build."
     },
     "pressure": {
      "m": "Under pressure you go quiet and work. Say one sentence out loud.",
-     "f": "Under pressure you go quiet and keep working. Say one true sentence."
+     "f": "Under pressure you go quiet and work. Hand one person half of the work and keep the rest."
     }
    },
    "themes": [
@@ -307,12 +307,12 @@
      "f": "In the office you wait for the better offer. Answer one of them this week."
     },
     "love": {
-     "m": "In the house you hold what has ended. Say what you would rather have.",
-     "f": "In the house you hold what has ended. Name what you would rather have."
+     "m": "In the house you hold what has ended. Name what you would rather have.",
+     "f": "In the house you hold what has ended. Tell them what you would have chosen instead."
     },
     "pressure": {
-     "m": "Pressed, you wait and the moment goes. Take the price once.",
-     "f": "Pressed, you wait and the moment goes. Pay the price once."
+     "m": "Pressed, you wait and the moment goes. Accept the price and stop re-deciding.",
+     "f": "Pressed, you wait and the moment goes. Name the offer you are waiting for, out loud."
     }
    },
    "themes": [
@@ -510,7 +510,7 @@
     },
     "pressure": {
      "m": "With the pressure on, you produce the dates. Give one date back.",
-     "f": "With the pressure on, you produce the dates. Hand one date back."
+     "f": "With the pressure on, you produce the dates. Name the date they still need."
     }
    },
    "themes": [
@@ -699,16 +699,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk the wide view gets you the room and keeps you outside it.",
-     "f": "At the desk the wide view opens the room and leaves you outside it."
+     "m": "At the desk the wide view gets you the room and keeps you outside it. Pick one part of the view and own it.",
+     "f": "At the desk the wide view gets you the room and keeps you outside it. Say where you are standing in it."
     },
     "love": {
-     "m": "Inside the flat, a worry gets a plan before it gets a hand.",
-     "f": "Inside the flat, a worry gets a plan from you before it gets a hand."
+     "m": "Inside the flat, a worry gets a plan before it gets a hand. Hold the worry before you plan it.",
+     "f": "Inside the flat, a worry gets a plan before it gets a hand. Find out what they want first: the plan or the hand."
     },
     "pressure": {
-     "m": "Squeezed, you go calm and people read it as cold.",
-     "f": "Squeezed, you go calm and the room reads it as cold."
+     "m": "Squeezed, you go calm and people read it as cold. Say what the calm is for.",
+     "f": "Squeezed, you go calm and people read it as cold. Tell them what the calm costs you."
     }
    },
    "themes": [
@@ -897,16 +897,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, what you hear is the thing you are paid for.",
-     "f": "At the office, the thing you hear is what you get paid for."
+     "m": "At the office, what you hear is the thing you are paid for. Name one thing you heard that was not for sale.",
+     "f": "At the office, what you hear is the thing you are paid for. Name what it cost the person who told you."
     },
     "love": {
-     "m": "At the kitchen table, the map is the last thing anybody wants.",
-     "f": "At the kitchen table, nobody wants the map you carry."
+     "m": "At the kitchen table, the map is the last thing anybody wants. Put the map away at the table.",
+     "f": "At the kitchen table, the map is the last thing anybody wants. Ask what they wanted instead of the map."
     },
     "pressure": {
-     "m": "Under pressure you go quiet and keep the shape of it.",
-     "f": "Under pressure you go quiet and it keeps its shape."
+     "m": "Under pressure you go quiet and keep the shape of it. Say the shape out loud once.",
+     "f": "Under pressure you go quiet and keep the shape of it. Ask who else is holding the shape."
     }
    },
    "themes": [
@@ -1095,16 +1095,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work the fair reading is worth money and costs you allies.",
-     "f": "At work the fair reading earns money and loses allies."
+     "m": "At work the fair reading is worth money and costs you allies. Give the fair reading and name who it costs.",
+     "f": "At work the fair reading is worth money and costs you allies. Tell them which side the reading favours."
     },
     "love": {
-     "m": "At home nobody wants a judge at the table.",
-     "f": "At home nobody wants a judge sitting at the table."
+     "m": "At home nobody wants a judge at the table. Name the ruling and put it down.",
+     "f": "At home nobody wants a judge at the table. Tell them what you actually think of them."
     },
     "pressure": {
-     "m": "Pressed, you go even and people hear it as absent.",
-     "f": "Pressed, you go even and it sounds like absence."
+     "m": "Pressed, you go even and people hear it as absent. Say which side you are on, once.",
+     "f": "Pressed, you go even and people hear it as absent. Name the thing they needed to hear."
     }
    },
    "themes": [
@@ -1293,16 +1293,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office the understanding is the product and it is not on the invoice.",
-     "f": "In the office the understanding is the product and it never reaches the invoice."
+     "m": "In the office the understanding is the product and it is not on the invoice. Name one line of the invoice that is understanding.",
+     "f": "In the office the understanding is the product and it is not on the invoice. Check what they think they are paying for."
     },
     "love": {
-     "m": "In the house you know the underneath and they wanted to be asked.",
-     "f": "In the house you know what is underneath and they wanted to be asked."
+     "m": "In the house you know the underneath and they wanted to be asked. Ask before you name the underneath.",
+     "f": "In the house you know the underneath and they wanted to be asked. Name what you have been carrying for them."
     },
     "pressure": {
-     "m": "With the pressure on, you go quiet and take the whole story in.",
-     "f": "With the pressure on, you go quiet and the whole story comes in."
+     "m": "With the pressure on, you go quiet and take the whole story in. Name the part of the story that is yours.",
+     "f": "With the pressure on, you go quiet and take the whole story in. Name what the story left out."
     }
    },
    "themes": [
@@ -1491,16 +1491,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job the open door is a service nobody pays for.",
-     "f": "On the job nobody pays for the open door."
+     "m": "On the job the open door is a service nobody pays for. Name who the door is open for.",
+     "f": "On the job the open door is a service nobody pays for. Name the hour it costs you."
     },
     "love": {
-     "m": "Over dinner, the spare room is always made and nobody asks who it is for.",
-     "f": "Over dinner, the spare room stays made and nobody asks who it is for."
+     "m": "Over dinner, the spare room is always made and nobody asks who it is for. Name who the spare room is for.",
+     "f": "Over dinner, the spare room is always made and nobody asks who it is for. Tell them what the spare room costs you."
     },
     "pressure": {
-     "m": "Squeezed, you take in one more thing and go quiet.",
-     "f": "Squeezed, you take in one more thing and then go quiet."
+     "m": "Squeezed, you take in one more thing and go quiet. Put one thing down before you take another.",
+     "f": "Squeezed, you take in one more thing and go quiet. Pick the one you are putting down."
     }
    },
    "themes": [
@@ -1689,16 +1689,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk what you notice under the meeting is worth money and costs trust.",
-     "f": "At the desk what you notice under the meeting earns money and spends trust."
+     "m": "At the desk what you notice under the meeting is worth money and costs trust. Name the one thing you noticed under the meeting.",
+     "f": "At the desk what you notice under the meeting is worth money and costs trust. Clear it with them before you use it."
     },
     "love": {
-     "m": "Inside the flat, the unspoken thing sits at the table with you both.",
-     "f": "Inside the flat, the unspoken thing takes a chair at the table."
+     "m": "Inside the flat, the unspoken thing sits at the table with you both. Put the unspoken thing on the table once.",
+     "f": "Inside the flat, the unspoken thing sits at the table with you both. Say what you think they are not saying."
     },
     "pressure": {
-     "m": "Under pressure you go quiet and read the room instead of speaking.",
-     "f": "Under pressure you go quiet and read the room instead of talking."
+     "m": "Under pressure you go quiet and read the room instead of speaking. Tell the room what you read, once.",
+     "f": "Under pressure you go quiet and read the room instead of speaking. Name the person you were reading."
     }
    },
    "themes": [
@@ -1887,16 +1887,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, the start is rewarded and the finish is somebody else's credit.",
-     "f": "At the office, the start gets rewarded and somebody else gets the finish."
+     "m": "At the office, the start is rewarded and the finish is somebody else's credit. Name the finish and who will get it.",
+     "f": "At the office, the start is rewarded and the finish is somebody else's credit. Ask for the credit before the work starts."
     },
     "love": {
-     "m": "At the kitchen table, a plan arrives before the question is finished.",
-     "f": "At the kitchen table, a plan arrives before the question has finished."
+     "m": "At the kitchen table, a plan arrives before the question is finished. Wait for the question to finish.",
+     "f": "At the kitchen table, a plan arrives before the question is finished. Ask the question again, slower."
     },
     "pressure": {
-     "m": "Pressed, you move first and think on the way.",
-     "f": "Pressed, you move first and do the thinking on the way."
+     "m": "Pressed, you move first and think on the way. Give the plan before you move.",
+     "f": "Pressed, you move first and think on the way. Ask what they would do first."
     }
    },
    "themes": [
@@ -2085,16 +2085,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work the scoreboard is the whole job and the work underneath it is invisible.",
-     "f": "At work the scoreboard is the whole job and the work underneath stays invisible."
+     "m": "At work the scoreboard is the whole job and the work underneath it is invisible. Point at the work the scoreboard does not show.",
+     "f": "At work the scoreboard is the whole job and the work underneath it is invisible. Tell them what the score left out."
     },
     "love": {
-     "m": "At home somebody turns the evening into a game and you always play.",
-     "f": "At home the evening turns into a game and you always play."
+     "m": "At home somebody turns the evening into a game and you always play. Sit one game out.",
+     "f": "At home somebody turns the evening into a game and you always play. Say which game you would choose."
     },
     "pressure": {
-     "m": "With the pressure on, you go faster and the faster is the point.",
-     "f": "With the pressure on, you speed up and the speed is the point."
+     "m": "With the pressure on, you go faster and the faster is the point. Name what the speed is for.",
+     "f": "With the pressure on, you go faster and the faster is the point. Show them what the speed costs."
     }
    },
    "themes": [
@@ -2283,16 +2283,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office the next thing is always brighter than the thing in your hand.",
-     "f": "In the office the next thing always looks brighter than the one in your hand."
+     "m": "In the office the next thing is always brighter than the thing in your hand. Finish the thing in your hand first.",
+     "f": "In the office the next thing is always brighter than the thing in your hand. Name what the next thing would cost."
     },
     "love": {
-     "m": "In the house the door is never quite shut and somebody feels it.",
-     "f": "In the house the door is never quite shut and somebody can feel it."
+     "m": "In the house the door is never quite shut and somebody feels it. Shut the door or say why it is open.",
+     "f": "In the house the door is never quite shut and somebody feels it. Find out why they do it that way."
     },
     "pressure": {
-     "m": "Squeezed, you look for the exit and call it a plan.",
-     "f": "Squeezed, you look for the exit and call the exit a plan."
+     "m": "Squeezed, you look for the exit and call it a plan. Call the exit what it is.",
+     "f": "Squeezed, you look for the exit and call it a plan. Tell them what you would be leaving."
     }
    },
    "themes": [
@@ -2481,16 +2481,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job the compounding is invisible and the year-end is not.",
-     "f": "On the job the compounding stays invisible and the year end does not."
+     "m": "On the job the compounding is invisible and the year-end is not. Put the total where they can see it.",
+     "f": "On the job the compounding is invisible and the year-end is not. Work out what they think the year added up to."
     },
     "love": {
-     "m": "Over dinner, the routine is the affection and nobody says so.",
-     "f": "Over dinner, the routine is the affection and nobody says it."
+     "m": "Over dinner, the routine is the affection and nobody says so. Name what the routine is for.",
+     "f": "Over dinner, the routine is the affection and nobody says so. Pick one thing the routine does for you."
     },
     "pressure": {
-     "m": "Under pressure you go back to the week and do it again.",
-     "f": "Under pressure you go back to the start of the week and do it again."
+     "m": "Under pressure you go back to the week and do it again. Pick one thing from last week and repeat it.",
+     "f": "Under pressure you go back to the week and do it again. Hand one thing back to last week and stop."
     }
    },
    "themes": [
@@ -2679,16 +2679,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk the last five percent is invisible and it is the whole job.",
-     "f": "At the desk the last five percent stays invisible and it is the whole job."
+     "m": "At the desk the last five percent is invisible and it is the whole job. Put a number on the five percent and who pays.",
+     "f": "At the desk the last five percent is invisible and it is the whole job. Tell them what the last five percent takes."
     },
     "love": {
-     "m": "Inside the flat, somebody's way of doing it is not wrong and you fix it anyway.",
-     "f": "Inside the flat, somebody's way is not wrong and you fix it anyway."
+     "m": "Inside the flat, somebody's way of doing it is not wrong and you fix it anyway. Leave the next one as they did it.",
+     "f": "Inside the flat, somebody's way of doing it is not wrong and you fix it anyway. Ask them why they do it that way."
     },
     "pressure": {
-     "m": "Pressed, you go slower and get it right.",
-     "f": "Pressed, you slow down and get it right."
+     "m": "Pressed, you go slower and get it right. Give them the date it will be right.",
+     "f": "Pressed, you go slower and get it right. Ask them how long they can wait."
     }
    },
    "themes": [
@@ -2877,16 +2877,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, the boundary is the job and the warmth is the extra.",
-     "f": "At the office, the boundary is the job and the warmth is extra."
+     "m": "At the office, the boundary is the job and the warmth is the extra. Draw the boundary where it is, once.",
+     "f": "At the office, the boundary is the job and the warmth is the extra. Name what the warmth would cost."
     },
     "love": {
-     "m": "At the kitchen table, the keys are on your side of the table.",
-     "f": "At the kitchen table, the keys sit on your side of the table."
+     "m": "At the kitchen table, the keys are on your side of the table. Put one key in the middle.",
+     "f": "At the kitchen table, the keys are on your side of the table. Name the door you would open."
     },
     "pressure": {
-     "m": "With the pressure on, you go to the terms and read them out.",
-     "f": "With the pressure on, you go to the terms and read them aloud."
+     "m": "With the pressure on, you go to the terms and read them out. Read the one term that matters.",
+     "f": "With the pressure on, you go to the terms and read them out. Pick the term you would renegotiate."
     }
    },
    "themes": [
@@ -3075,16 +3075,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work the fast answer gets the room and the slow one gets the contract.",
-     "f": "At work the room goes to the fast answer and the contract to the slow one."
+     "m": "At work the fast answer gets the room and the slow one gets the contract. Hold the fast answer for one day.",
+     "f": "At work the fast answer gets the room and the slow one gets the contract. Ask which one they wanted."
     },
     "love": {
-     "m": "At home the interesting ten minutes are not the conversation.",
-     "f": "At home ten interesting minutes are not the conversation."
+     "m": "At home the interesting ten minutes are not the conversation. Give the boring ten minutes instead.",
+     "f": "At home the interesting ten minutes are not the conversation. Ask for the ten minutes you want."
     },
     "pressure": {
-     "m": "Squeezed, you go faster and the answer comes out first.",
-     "f": "Squeezed, you speed up and the answer arrives first."
+     "m": "Squeezed, you go faster and the answer comes out first. Hold the answer until the question ends.",
+     "f": "Squeezed, you go faster and the answer comes out first. Say why it came late."
     }
    },
    "themes": [
@@ -3273,16 +3273,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office the charm opens doors and the trust is what closes the deal.",
-     "f": "In the office the charm gets the door open and trust closes the deal."
+     "m": "In the office the charm opens doors and the trust is what closes the deal. Name the thing you did not charm.",
+     "f": "In the office the charm opens doors and the trust is what closes the deal. Tell them what the charm covered."
     },
     "love": {
-     "m": "In the house somebody wants the uncharming version and gets the other one.",
-     "f": "In the house the uncharming version is what is wanted and the other one turns up."
+     "m": "In the house somebody wants the uncharming version and gets the other one. Say the uncharming thing once.",
+     "f": "In the house somebody wants the uncharming version and gets the other one. Tell them what you were afraid would land."
     },
     "pressure": {
-     "m": "Under pressure you make it easy and say the true thing late.",
-     "f": "Under pressure you make it easy and the true thing comes out late."
+     "m": "Under pressure you make it easy and say the true thing late. Say the true thing before it gets easy.",
+     "f": "Under pressure you make it easy and say the true thing late. Tell them why it came late."
     }
    },
    "themes": [
@@ -3471,16 +3471,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job you are paid for the version and not for the original.",
-     "f": "On the job the version gets paid for and the original does not."
+     "m": "On the job you are paid for the version and not for the original. Give the original once, in the meeting.",
+     "f": "On the job you are paid for the version and not for the original. Name what the version left out."
     },
     "love": {
-     "m": "Over dinner, somebody wants the untranslated you and gets the one who fits.",
-     "f": "Over dinner, the untranslated you is wanted and the one who fits turns up."
+     "m": "Over dinner, somebody wants the untranslated you and gets the one who fits. Give it untranslated once.",
+     "f": "Over dinner, somebody wants the untranslated you and gets the one who fits. Tell them what the fitting costs you."
     },
     "pressure": {
-     "m": "Pressed, you translate faster and lose your own sentence.",
-     "f": "Pressed, you translate faster and your own sentence goes missing."
+     "m": "Pressed, you translate faster and lose your own sentence. Keep one sentence untranslated.",
+     "f": "Pressed, you translate faster and lose your own sentence. Give them your own sentence at the end."
     }
    },
    "themes": [
@@ -3669,16 +3669,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk the body in front gets noticed after the fact.",
-     "f": "At the desk whoever stood in front gets noticed afterwards."
+     "m": "At the desk the body in front gets noticed after the fact. Name what you took, before it lands.",
+     "f": "At the desk the body in front gets noticed after the fact. Say who got the credit."
     },
     "love": {
-     "m": "Inside the flat, you are still on watch at the table.",
-     "f": "Inside the flat, you are still on watch while you sit at the table."
+     "m": "Inside the flat, you are still on watch at the table. Put the watch down at the table.",
+     "f": "Inside the flat, you are still on watch at the table. Name what you were watching for."
     },
     "pressure": {
-     "m": "With the pressure on, you get in front and stop talking.",
-     "f": "With the pressure on, you get in front and the talking stops."
+     "m": "With the pressure on, you get in front and stop talking. Name what you are standing in front of.",
+     "f": "With the pressure on, you get in front and stop talking. Point at who could stand there instead."
     }
    },
    "themes": [
@@ -3867,16 +3867,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, the history is the asset and nobody pays for it.",
-     "f": "At the office, history is the asset and no invoice covers it."
+     "m": "At the office, the history is the asset and nobody pays for it. Put a price on the history, once.",
+     "f": "At the office, the history is the asset and nobody pays for it. Check what the history is worth to them."
     },
     "love": {
-     "m": "At the kitchen table, you remember the year they would rather forget.",
-     "f": "At the kitchen table, the year they would rather forget is the one you remember."
+     "m": "At the kitchen table, you remember the year they would rather forget. Ask before you bring the year up.",
+     "f": "At the kitchen table, you remember the year they would rather forget. Tell them what you remember, once."
     },
     "pressure": {
-     "m": "Squeezed, you go to the drawer and check it is still there.",
-     "f": "Squeezed, you go to the drawer and check that it is still there."
+     "m": "Squeezed, you go to the drawer and check it is still there. Open the drawer and name what is in it.",
+     "f": "Squeezed, you go to the drawer and check it is still there. Tell them what the drawer is for."
     }
    },
    "themes": [
@@ -4065,16 +4065,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work the calm is the service and the cost is not on the invoice.",
-     "f": "At work the calm is the service and the cost never reaches the invoice."
+     "m": "At work the calm is the service and the cost is not on the invoice. Tell them the cost of the calm.",
+     "f": "At work the calm is the service and the cost is not on the invoice. Tell them what the calm takes from you."
     },
     "love": {
-     "m": "At home the room's weather is read and yours is not.",
-     "f": "At home the room's weather gets read and yours does not."
+     "m": "At home the room's weather is read and yours is not. Tell them your own weather, out loud.",
+     "f": "At home the room's weather is read and yours is not. Ask them what they read in you."
     },
     "pressure": {
-     "m": "Under pressure you go calm and the calm is not yours.",
-     "f": "Under pressure the calm comes on and it is not your own."
+     "m": "Under pressure you go calm and the calm is not yours. Name whose calm you are using.",
+     "f": "Under pressure you go calm and the calm is not yours. Tell them what you would feel if you dropped it."
     }
    },
    "themes": [
@@ -4263,16 +4263,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office the room is the fuel and the desk is the tax.",
-     "f": "In the office the room fuels it and the desk takes the tax."
+     "m": "In the office the room is the fuel and the desk is the tax. Take one hour off the desk and put it in the room.",
+     "f": "In the office the room is the fuel and the desk is the tax. See what the room gives them."
     },
     "love": {
-     "m": "In the house somebody gets the tired one and calls it the real one.",
-     "f": "In the house the tired one turns up and gets called the real one."
+     "m": "In the house somebody gets the tired one and calls it the real one. Name what the tired one needs.",
+     "f": "In the house somebody gets the tired one and calls it the real one. Say what the tired one is covering."
     },
     "pressure": {
-     "m": "Pressed, you go bright and nobody sees the cost.",
-     "f": "Pressed, you go bright and the cost stays unseen."
+     "m": "Pressed, you go bright and nobody sees the cost. Tell them the cost while you are still bright.",
+     "f": "Pressed, you go bright and nobody sees the cost. Write down what the brightness is covering."
     }
    },
    "themes": [
@@ -4461,16 +4461,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job the backing is the job and the credit is the receipt.",
-     "f": "On the job backing is the work and credit is the receipt."
+     "m": "On the job the backing is the job and the credit is the receipt. Take the credit out loud.",
+     "f": "On the job the backing is the job and the credit is the receipt. Tell them what the backing costs."
     },
     "love": {
-     "m": "Over dinner, the table is always bigger than the people at it.",
-     "f": "Over dinner, the table is bigger than the people around it."
+     "m": "Over dinner, the table is always bigger than the people at it. Set one place fewer this week.",
+     "f": "Over dinner, the table is always bigger than the people at it. Name who you would keep at the table."
     },
     "pressure": {
-     "m": "With the pressure on, you promise the room something.",
-     "f": "With the pressure on, you promise the room something big."
+     "m": "With the pressure on, you promise the room something. Make the one promise you can keep.",
+     "f": "With the pressure on, you promise the room something. Name who you stopped asking."
     }
    },
    "themes": [
@@ -4659,16 +4659,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk the front is taken for free and the credit goes elsewhere.",
-     "f": "At the desk you take the front for free and the credit goes elsewhere."
+     "m": "At the desk the front is taken for free and the credit goes elsewhere. Put a number on what the front cost you.",
+     "f": "At the desk the front is taken for free and the credit goes elsewhere. Name who got the credit."
     },
     "love": {
-     "m": "Inside the flat, the fight is about the house and never about you.",
-     "f": "Inside the flat, the fight is about the house and not about what you need."
+     "m": "Inside the flat, the fight is about the house and never about you. Say what it is about for you.",
+     "f": "Inside the flat, the fight is about the house and never about you. Tell them what you have not said."
     },
     "pressure": {
-     "m": "Squeezed, you go to the front and stop asking.",
-     "f": "Squeezed, you go to the front and the asking stops."
+     "m": "Squeezed, you go to the front and stop asking. Ask one question from the front.",
+     "f": "Squeezed, you go to the front and stop asking. Tell them who you stopped asking."
     }
    },
    "themes": [
@@ -4857,16 +4857,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, the eye is the value and the thanks go to the one who presented it.",
-     "f": "At the office, the eye is the value and the thanks go to whoever presented it."
+     "m": "At the office, the eye is the value and the thanks go to the one who presented it. Say the correction to the person who presented it.",
+     "f": "At the office, the eye is the value and the thanks go to the one who presented it. Ask for the thanks in the room."
     },
     "love": {
-     "m": "At the kitchen table, the error is small and it still gets circled.",
-     "f": "At the kitchen table, the error is small and the circle still gets drawn."
+     "m": "At the kitchen table, the error is small and it still gets circled. Leave the small error alone.",
+     "f": "At the kitchen table, the error is small and it still gets circled. Say what the circling is for."
     },
     "pressure": {
-     "m": "Under pressure you go to the detail and stay there.",
-     "f": "Under pressure you go to the detail and stay in it."
+     "m": "Under pressure you go to the detail and stay there. Point at the one detail that changes the whole.",
+     "f": "Under pressure you go to the detail and stay there. Hand the other details to someone else."
     }
    },
    "themes": [
@@ -5055,16 +5055,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work the check is the job and the story is the noise.",
-     "f": "At work the checking is the job and the story is noise."
+     "m": "At work the check is the job and the story is the noise. Give the check and skip the story.",
+     "f": "At work the check is the job and the story is the noise. Check what the story was for."
     },
     "love": {
-     "m": "At home somebody wants the enthusiasm and gets the audit.",
-     "f": "At home the enthusiasm is wanted and the audit arrives."
+     "m": "At home somebody wants the enthusiasm and gets the audit. Give the enthusiasm and hold the audit.",
+     "f": "At home somebody wants the enthusiasm and gets the audit. Check whether they want it repaired."
     },
     "pressure": {
-     "m": "Pressed, you go to the numbers and stay there.",
-     "f": "Pressed, you go to the numbers and stay in them."
+     "m": "Pressed, you go to the numbers and stay there. Give the number and stop at it.",
+     "f": "Pressed, you go to the numbers and stay there. Tell them what the number leaves out."
     }
    },
    "themes": [
@@ -5253,16 +5253,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office you take on the projects nobody else would touch.",
-     "f": "In the office you take on the projects that nobody else would touch."
+     "m": "In the office you take on the projects nobody else would touch. Pick the one project you will not take.",
+     "f": "In the office you take on the projects nobody else would touch. Work out what it is worth to the one who dropped it."
     },
     "love": {
-     "m": "In the house you are repairing something that was never yours.",
-     "f": "In the house the thing you are repairing was never yours."
+     "m": "In the house you are repairing something that was never yours. Put down the thing that is not yours.",
+     "f": "In the house you are repairing something that was never yours. Ask them whether they want it repaired."
     },
     "pressure": {
-     "m": "With the pressure on, you keep one thing running that should be allowed to stop.",
-     "f": "With the pressure on, you keep one thing running that should have been allowed to stop."
+     "m": "With the pressure on, you keep one thing running that should be allowed to stop. Choose which thing you will let stop.",
+     "f": "With the pressure on, you keep one thing running that should be allowed to stop. Tell them who could restart it."
     }
    },
    "themes": [
@@ -5451,16 +5451,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job you take the job nobody asked for and let the good one go.",
-     "f": "On the job the job nobody asked for comes to you and the good one goes."
+     "m": "On the job you take the job nobody asked for and let the good one go. Refuse the job nobody asked for.",
+     "f": "On the job you take the job nobody asked for and let the good one go. Name the good one you let go."
     },
     "love": {
-     "m": "Over dinner, you are the one adjusting and the adjustment is invisible.",
-     "f": "Over dinner, the adjusting is yours and it stays invisible."
+     "m": "Over dinner, you are the one adjusting and the adjustment is invisible. Say the adjustment out loud.",
+     "f": "Over dinner, you are the one adjusting and the adjustment is invisible. Name the one thing you will not adjust."
     },
     "pressure": {
-     "m": "Squeezed, you make yourself the flexible one.",
-     "f": "Squeezed, you become the flexible one and nobody asks."
+     "m": "Squeezed, you make yourself the flexible one. Draw the line where you will not bend.",
+     "f": "Squeezed, you make yourself the flexible one. Choose what you will keep fixed."
     }
    },
    "themes": [
@@ -5649,16 +5649,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk you are the one who says out loud which of the two is wrong.",
-     "f": "At the desk saying out loud which of the two is wrong falls to you."
+     "m": "At the desk you are the one who says out loud which of the two is wrong. Say which one is wrong, once.",
+     "f": "At the desk you are the one who says out loud which of the two is wrong. Check which one they would keep."
     },
     "love": {
-     "m": "Inside the flat, you referee between people who did not ask you to.",
-     "f": "Inside the flat, the refereeing happens between people who never asked."
+     "m": "Inside the flat, you referee between people who did not ask you to. Ask first whether they want a referee.",
+     "f": "Inside the flat, you referee between people who did not ask you to. Say which side you are on."
     },
     "pressure": {
-     "m": "Under pressure you go straight to the rule and stay there.",
-     "f": "Under pressure the rule is where you go and where you stay."
+     "m": "Under pressure you go straight to the rule and stay there. Name the rule and who it protects.",
+     "f": "Under pressure you go straight to the rule and stay there. Name the person the rule is not protecting."
     }
    },
    "themes": [
@@ -5847,16 +5847,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, you are the one who says the thing so the room stays calm.",
-     "f": "At the office, you are the one who says the thing in a way that keeps the room calm."
+     "m": "At the office, you are the one who says the thing so the room stays calm. Say the thing and let the room be calm on its own.",
+     "f": "At the office, you are the one who says the thing so the room stays calm. Name what the calm cost you."
     },
     "love": {
-     "m": "At the kitchen table, you wrap what you mean and wait to be asked.",
-     "f": "At the kitchen table, what you mean stays wrapped until somebody asks."
+     "m": "At the kitchen table, you wrap what you mean and wait to be asked. Put it unwrapped, once.",
+     "f": "At the kitchen table, you wrap what you mean and wait to be asked. Ask them what they heard."
     },
     "pressure": {
-     "m": "Pressed, you go diplomatic and the point slips.",
-     "f": "Under pressure the diplomacy takes over and the point slips."
+     "m": "Pressed, you go diplomatic and the point slips. Put the point in one plain sentence.",
+     "f": "Pressed, you go diplomatic and the point slips. Put a price on the diplomacy."
     }
    },
    "themes": [
@@ -6045,16 +6045,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work you say the thing in the first minute and the meeting ends.",
-     "f": "At work you say the thing in the first minute and the meeting ends there."
+     "m": "At work you say the thing in the first minute and the meeting ends. Say the thing in the first minute.",
+     "f": "At work you say the thing in the first minute and the meeting ends. Ask for the minute before it."
     },
     "love": {
-     "m": "At home you say the true thing early and pay for the evening.",
-     "f": "At home the true thing comes early and the evening is what pays."
+     "m": "At home you say the true thing early and pay for the evening. Say it early and stay for the evening.",
+     "f": "At home you say the true thing early and pay for the evening. Tell them what the evening cost."
     },
     "pressure": {
-     "m": "With the pressure on, you get blunter and shorter.",
-     "f": "With the pressure on, you go blunter and shorter."
+     "m": "With the pressure on, you get blunter and shorter. Say the short version with one kind word.",
+     "f": "With the pressure on, you get blunter and shorter. Tell them what the bluntness was for."
     }
    },
    "themes": [
@@ -6243,16 +6243,16 @@
    ],
    "life": {
     "work": {
-     "m": "In the office you hear the real reason and it never leaves you.",
-     "f": "In the office you hear the real reason and it never leaves you afterwards."
+     "m": "In the office you hear the real reason and it never leaves you. Name one real reason out loud, once.",
+     "f": "In the office you hear the real reason and it never leaves you. Say what the silence was for."
     },
     "love": {
-     "m": "In the house you are told everything and you say almost nothing.",
-     "f": "In the house you are told everything and you say almost nothing back."
+     "m": "In the house you are told everything and you say almost nothing. Give one thing of your own.",
+     "f": "In the house you are told everything and you say almost nothing. Find out what they lost sleep over."
     },
     "pressure": {
-     "m": "Squeezed, you go quiet and the other person fills it.",
-     "f": "Squeezed, you go quiet and somebody else fills the space."
+     "m": "Squeezed, you go quiet and the other person fills it. Say the thing you were going to leave.",
+     "f": "Squeezed, you go quiet and the other person fills it. Say what they filled the quiet with."
     }
    },
    "themes": [
@@ -6441,16 +6441,16 @@
    ],
    "life": {
     "work": {
-     "m": "On the job you decide who is in the room and nobody asks why.",
-     "f": "On the job who is in the room is your call and nobody asks why."
+     "m": "On the job you decide who is in the room and nobody asks why. Tell them why, once.",
+     "f": "On the job you decide who is in the room and nobody asks why. Ask who is outside the room."
     },
     "love": {
-     "m": "Over dinner, the line is still up and somebody is standing on the wrong side of it.",
-     "f": "Over dinner, the line is still up and somebody stands on the wrong side."
+     "m": "Over dinner, the line is still up and somebody is standing on the wrong side of it. Say who is on the wrong side.",
+     "f": "Over dinner, the line is still up and somebody is standing on the wrong side of it. Name who you put there."
     },
     "pressure": {
-     "m": "Under pressure you close the door and answer for it later.",
-     "f": "Under pressure you close the door and answer for it afterwards."
+     "m": "Under pressure you close the door and answer for it later. Name who is still inside.",
+     "f": "Under pressure you close the door and answer for it later. Say who you shut out."
     }
    },
    "themes": [
@@ -6639,16 +6639,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the desk you are planning the next thing while this one is still on.",
-     "f": "At the desk you are already planning the next thing while this one is still on."
+     "m": "At the desk you are planning the next thing while this one is still on. Finish this one before you plan the next.",
+     "f": "At the desk you are planning the next thing while this one is still on. Tell them what the next one costs this one."
     },
     "love": {
-     "m": "Inside the flat, you have already moved the two of you somewhere else.",
-     "f": "Inside the flat, the two of you have already been moved somewhere else in your head."
+     "m": "Inside the flat, you have already moved the two of you somewhere else. Tell them where you have moved them.",
+     "f": "Inside the flat, you have already moved the two of you somewhere else. Ask them where they would go."
     },
     "pressure": {
-     "m": "Pressed, you go to the far date and stay there.",
-     "f": "Under pressure the far date is where you go and where you stay."
+     "m": "Pressed, you go to the far date and stay there. Show what happens before the far date.",
+     "f": "Pressed, you go to the far date and stay there. Say what this week needs from the far date."
     }
    },
    "themes": [
@@ -6837,16 +6837,16 @@
    ],
    "life": {
     "work": {
-     "m": "At the office, you say it in the meeting and the meeting ends.",
-     "f": "At the office, you say it in the meeting and the meeting ends right there."
+     "m": "At the office, you say it in the meeting and the meeting ends. Say it and stay for the silence.",
+     "f": "At the office, you say it in the meeting and the meeting ends. Name what the silence was for."
     },
     "love": {
-     "m": "At the kitchen table, you clear the air at midnight and sleep well.",
-     "f": "At the kitchen table, you clear the air at midnight and then sleep well."
+     "m": "At the kitchen table, you clear the air at midnight and sleep well. Clear it before ten.",
+     "f": "At the kitchen table, you clear the air at midnight and sleep well. Ask what they lost sleep over."
     },
     "pressure": {
-     "m": "With the pressure on, you get louder and then quieter than everybody.",
-     "f": "With the pressure on, you get louder and then quieter than the room."
+     "m": "With the pressure on, you get louder and then quieter than everybody. Say the quiet sentence first.",
+     "f": "With the pressure on, you get louder and then quieter than everybody. Tell them what the loud part was for."
     }
    },
    "themes": [
@@ -7035,16 +7035,16 @@
    ],
    "life": {
     "work": {
-     "m": "At work you are the one who explains it and the explaining is the work.",
-     "f": "At work the explaining falls to you and it is the work."
+     "m": "At work you are the one who explains it and the explaining is the work. Explain it once and stop.",
+     "f": "At work you are the one who explains it and the explaining is the work. Ask what they understood."
     },
     "love": {
-     "m": "At home you teach the person you live with and they wanted the evening.",
-     "f": "At home the person you live with gets taught and the evening was what they wanted."
+     "m": "At home you teach the person you live with and they wanted the evening. Give the evening and keep the lesson.",
+     "f": "At home you teach the person you live with and they wanted the evening. Work out what they wanted from the evening."
     },
     "pressure": {
-     "m": "Squeezed, you explain and the explaining holds you up.",
-     "f": "Squeezed, you explain and the explaining is what holds you up."
+     "m": "Squeezed, you explain and the explaining holds you up. Say it once and stop explaining.",
+     "f": "Squeezed, you explain and the explaining holds you up. Ask what they understood from it."
     }
    },
    "themes": [
