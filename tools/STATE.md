@@ -1101,3 +1101,13 @@ Main: 1994 = the decision not to move and what it buys and costs. Not patience (
   No m17 or m21 scripts. Nothing in it is loaded by the build or the app.
 - Second false drift report from builder 3 tonight. Ask it for `git rev-parse HEAD`,
   `git remote -v` and one content-file sha256 with any future claim about the tree.
+
+## CYCLE MAP - read this before naming a year
+cycle = year - 1984. m07 = 1991, m09 = 1993, m11 = 1995, m13 = 1997, m16 = 2000,
+m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
+- Error made 2026-12-27 05:41: I checked en_m17 (2001) when asked about 1997. 1997 is
+  m13. Its sha is 2bd6460f… on both main and the site; "caught owing" 2, "thought slow"
+  2, and 36 male content lines open 'You would rather'.
+- The v420 commit and report call en_m17 "1997"; en_m17 is 2001. The file and the sha
+  are right, the year label in that message is wrong. Do not rewrite history for it;
+  name the file and its hash with any year from here.
