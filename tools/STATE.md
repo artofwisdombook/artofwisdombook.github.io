@@ -1189,3 +1189,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   two decans per commit; MSA then English), 99 commits mention 2000. 1996 = one landing
   (v300, all 36 decans, three languages) and it carried the stamp faults. 1991 = two passes
   (v408, then v410 from builder 3's read set).
+
+## v464 - 1990 (cycle 6) live, first new year in the book (2026-12-27 13:17)
+- arz_m06 b5bf4c22, ar_m06 a1fe3247, en_m06 b004c1ca - the exact bytes Main verified.
+- complete.json lists cycle 6 under en, ar, arz; tools/common.py CYCLES range(6,28).
+- sw.js v463 -> v464: const V is the cache name and activate() deletes every cache that
+  is not V, so the bump is what makes a returning visitor drop the cached complete.json
+  (which had no 1990) and fetch m06. A new cycle is a version bump, not a hand-edit.
+- Gate: pass on 66 content files, 31 dates. m06 worst frames: 9x 'road will be' (en
+  chals.m), 8x 'من غير ما' (arz traits), 7x 'يقول أحد إنك' (ar traits) - all within target.
+- Reachability checked without a browser: decan index computed from the app's own mapping
+  (windowIndex/windowDays/dayOffset/decanIndex), then the served m06 fetched per language.
+  1990-03-15 -> decan 8, 1990-08-02 -> decan 21: 36 decans, 11 traits, 7 chals, 3 boosts,
+  life work/love/pressure, essence and step present in all three languages.
