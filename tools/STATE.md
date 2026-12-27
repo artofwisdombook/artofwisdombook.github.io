@@ -1360,3 +1360,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Only en_m03 and sw.js in commit 29d6921; complete.json unchanged. const V v470 -> v471.
 - Gate pass on 81 content files, 31 dates. Served en_m03 sha matches the attachment and both
   corrected strings read out of the served bytes; sw.js read back as v471.
+
+## v472 - seven one-cell gender fixes live, arz_m01 HELD (2026-12-27 15:58)
+- Main sent eight files, one cell each. Diffed every attachment against the served file
+  (cache-busted) before copying. Seven are exactly one cell, all in the female column:
+  arz_m03 d0 life.pressure, arz_m06 d11 life.work, arz_m11 d20 life.love, arz_m15 d21 life.work,
+  arz_m19 d32 life.pressure, arz_m24 d32 boosts[2], ar_m24 d19 life.pressure. All feminine
+  imperative forms where his had been used. Served shas match the attachments; complete.json
+  untouched; const V v471 -> v472; commit 08c9141.
+- arz_m01 HELD, not deployed: it carries FOUR changed cells, not one. Two are the ones Main named
+  (d20 boosts[2] -> 'خصصي نصيب للطوارئ', d32 boosts[2] -> 'وصّلي طبق لجارك'), and two more he did
+  not mention: d1 life.pressure.f 'اعمل' -> 'اعملي', d2 life/love.f 'ابعت' -> 'ابعتي'. All four
+  are the same class of fix, but his instruction was to stop on a second changed string, so it
+  waits for his word. Served arz_m01 is still 1a540273.
