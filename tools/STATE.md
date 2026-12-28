@@ -1792,3 +1792,23 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Catches, ONE THING THIS WEEK ("Today ask one question about the cause."), the match question and
   the next-stretch card. Lesson: wait for the article text before clicking Next, or the pass proves
   nothing about the cards.
+
+## v500 - the read row always renders (2026-12-28 08:34)
+- John reported the read controls gone entirely, in both languages, after clearing saved data.
+  Reproduced in the cloud browser: with `'speechSynthesis' in window` false, speakControls() returned
+  an empty string, so #speakSlot rendered empty - no buttons, no note. Deleted the API in a live page
+  and forced a re-render: slot html length 0, screenshot shows the footer with nothing under the
+  privacy lines. Clearing storage does not help, which matches his report.
+- Not a regression from v492/v498/v499: app/index.html had not changed since v477, and the served
+  index.html is byte-identical to the repo. The guard `if (!('speechSynthesis' in window)) return '';`
+  came in with the read-aloud feature itself (279b5e6, 23 Dec) and was touched by that one commit
+  only, so every version since the feature shipped carried it. It bites only on browsers that do not
+  expose the speech API (some Android WebViews and in-app browsers).
+- Fix: the row is always built. Without the API the two buttons render disabled with the existing
+  speakNone note under them, so the controls are visible and the reason is stated. Nothing else in
+  the shell changed. const V v499 -> v500, commit 87cdac2. Served index.html sha
+  0f2829b4bcc85755cd71ca0322d07feae2326611135bc9bc951b52b357c7cbf2 matches the repo; sw.js v500.
+- Verified on the served page at phone width with an Android UA: English row "Read this page / Read
+  every page"; switching to Egyptian gives "اقرا الصفحة دي / اقرا كل صفحة" plus the no-voice note;
+  switching to MSA gives "اقرأ هذه الصفحة / اقرأ كل صفحة"; and with the API deleted the row still
+  renders with both buttons disabled and "لا يوجد على هذا الجهاز صوت لهذه اللغة..." under them.
