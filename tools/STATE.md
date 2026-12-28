@@ -1755,3 +1755,24 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   He Speaks" through THE SECOND PATTERN (The Deep Well), WHAT YOU'RE GOOD AT (The listening), WHERE IT
   CATCHES (What is misread), ONE THING THIS WEEK ("Today listen until they finish."), the match
   question and the next-stretch card.
+
+## v498 - 1990 English rewritten in the second person (2026-12-28 05:10)
+- en_m06 c9dcd7f4 (206,471 bytes), replacing served b004c1ca. Arabic and Egyptian untouched.
+- Diffed against the served file before copying: 3168 leaves both sides, no key added or removed,
+  1301 leaves changed, 0 name and 0 image lines touched, structure 36 decans at 11/7/3. Matches the
+  register rewrite Main described.
+- Screens clean: no Arabic characters, no lower-case openings, no clause repeats, no she/her in his
+  column, terminal stops everywhere except the 72 decan names, 0 identical life cells and only 1
+  identical name (names are gendered per column in this file by design).
+- One REPEATHEAD hit read and dismissed: d6 life.love "The evening ends when you say it ends.
+  Somebody is still mid-sentence when it does. Let the evening end when they stop talking." The echo
+  is deliberate and reads.
+- Second person: 1 of 396 male trait lines and 6 of 396 female trait lines with no you-word, against
+  Main's 10 of 396 for hers; different counting, same direction.
+- const V v497 -> v498. commit c8fd7d2 (en_m06.json + sw.js). Gate pass 117 files, 31 dates.
+- Served: en_m06 returns c9dcd7f4, sw.js v498, d0 trait 1 m "An old plan is what you walk on." /
+  f "You walk on a plan that is older than you."
+- Live, English: 1990 entered with day 15 fetched content/en_m06.json and ran from "The Early Arrival"
+  through THE SECOND PATTERN (The Straight Track), WHAT YOU'RE GOOD AT (The Hour Before), WHERE IT
+  CATCHES (Waiting), ONE THING THIS WEEK ("Come at the hour today and let the room fill up."), the
+  match question and the next-stretch card. Register work on 1989 and 1990 is closed.
