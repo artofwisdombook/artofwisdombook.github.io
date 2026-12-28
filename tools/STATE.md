@@ -1776,3 +1776,19 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   through THE SECOND PATTERN (The Straight Track), WHAT YOU'RE GOOD AT (The Hour Before), WHERE IT
   CATCHES (Waiting), ONE THING THIS WEEK ("Come at the hour today and let the room fill up."), the
   match question and the next-stretch card. Register work on 1989 and 1990 is closed.
+
+## v499 - 1972 (cycle 48) live (2026-12-28 05:46)
+- arz_m48 6307f4ef, ar_m48 dda633e7, en_m48 5a8b4869 - the exact bytes Main stated at 05:45.
+- Screens clean in all three, including the two newest: no lower-case openings, no repeated-opening
+  strings, no she/her in his column, no identical life cells, no run-on intro clauses. 79 run-on
+  pattern hits in the English all read as imperative boosts of the "When X do Y" house style, which
+  deliberately carries no comma; the pressure cells that matched already had theirs.
+- complete.json 48 in all three (40 cycles); CYCLES = range(0,28) + (48..59). const V v498 -> v499.
+  commit bf61422, six files.
+- Gate pass 120 content files, 31 dates. Served shas match; complete.json 40 cycles; sw.js v499.
+- Live, English: the first drive clicked through cards 1-4 while the content was still fetching, so I
+  re-ran it with a wait on the article text. 1972 renders "Reads What A Person Wants" / "You read
+  what a person wants before they say it." and runs The Second Pattern, What You're Good At, Where It
+  Catches, ONE THING THIS WEEK ("Today ask one question about the cause."), the match question and
+  the next-stretch card. Lesson: wait for the article text before clicking Next, or the pass proves
+  nothing about the cards.
