@@ -1857,3 +1857,10 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 ## v505 - 25 April 1964 card polished (male rewritten by Main, female wording-only pass)
 - app/content/dates.json entry 25-4-1964: Main rewrote the male column in both languages (name now carries an image: اللي بيبني طوبة طوبة / Builds One Brick at a Time). Female column smoothed to the same register, acts unchanged.
 - Only that entry changed; the other 30 dates are byte-identical. GATE pass, 123 content files, 31 dates; qa_dates 0 problems.
+
+## v510 - 1970 (cycle 46) complete in all three languages
+- arz_m46 (71e6eaa1), ar_m46 (edf8f1c8, eleven feminine-verb cells fixed), en_m46 (a4de02be). complete.json 42 cycles per language; common.py CYCLES now 0-27 + 46-59. GATE pass, 126 content files, 31 dates.
+## v509 - feminine marker where the reader is the subject, six Arabic years
+- ar_m02, ar_m03, ar_m47, ar_m48, ar_m50, ar_m57: 11 cells, all named by Main, diffed leaf by leaf. Served shas matched the attachments.
+## v508 - share card order: the person's name first and largest, the reading name under it
+## v507 - share card rebuilt (name at top, brand small at the foot, calm trait column) and a bridge card for exact dates
