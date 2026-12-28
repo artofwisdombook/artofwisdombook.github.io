@@ -1508,20 +1508,31 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     ctx.strokeRect(44, 44, W - 88, H - 88);
     ctx.textAlign = 'center';
     ctx.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
-    /* the reading's name is the first thing the eye lands on, so it sits at the top, large */
-    var nameSizes = [96, 88, 80, 72, 64, 56];
-    var nameSize = 56;
-    for (var ns = 0; ns < nameSizes.length; ns++) {
-      ctx.font = '700 ' + nameSizes[ns] + 'px Georgia, serif';
-      if (wrapLines(ctx, nm, W - 170).length <= 3) { nameSize = nameSizes[ns]; break; }
+    /* the person's own name first and largest: whoever shares this is saying "this is mine" */
+    var pn = String(state.name || '');
+    var pSizes = [104, 96, 88, 80, 72, 64];
+    var pSize = 64;
+    for (var pi = 0; pi < pSizes.length; pi++) {
+      ctx.font = '700 ' + pSizes[pi] + 'px Georgia, serif';
+      if (wrapLines(ctx, pn, W - 200).length <= 2) { pSize = pSizes[pi]; break; }
     }
     ctx.fillStyle = '#f5f5f0';
+    ctx.font = '700 ' + pSize + 'px Georgia, serif';
+    var y = wrapText(ctx, pn, W / 2, 232, W - 200, Math.round(pSize * 1.16));
+    /* then the reading's name, the adjective that describes them, smaller */
+    var nameSizes = [64, 58, 52, 46, 40];
+    var nameSize = 40;
+    for (var ns = 0; ns < nameSizes.length; ns++) {
+      ctx.font = '700 ' + nameSizes[ns] + 'px Georgia, serif';
+      if (wrapLines(ctx, nm, W - 180).length <= 2) { nameSize = nameSizes[ns]; break; }
+    }
+    ctx.fillStyle = '#e8be64';
     ctx.font = '700 ' + nameSize + 'px Georgia, serif';
-    var y = wrapText(ctx, nm, W / 2, 268, W - 170, Math.round(nameSize * 1.18));
+    y = wrapText(ctx, nm, W / 2, y + 84, W - 180, Math.round(nameSize * 1.2));
     ctx.fillStyle = '#b9c1dc';
-    ctx.font = '400 34px Georgia, serif';
-    y = wrapText(ctx, es, W / 2, y + 78, W - 200, 48);
-    var by = y + 58;
+    ctx.font = '400 33px Georgia, serif';
+    y = wrapText(ctx, es, W / 2, y + 66, W - 200, 46);
+    var by = y + 54;
     ctx.fillStyle = '#e8be64';
     var lines = [];
     six.forEach(function (t2) { lines.push(t2); });
@@ -1559,8 +1570,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       });
     }
     ctx.textAlign = 'center';
-    /* the reader's own name, then the book brand, small and quiet at the foot */
-    fitLine(ctx, state.name, W / 2, H - 186, W - 240, 34, '600', '#c9a95c', 42);
+    /* the book brand stays small and quiet at the foot */
     ctx.fillStyle = '#a98f4e';
     ctx.font = '600 24px Georgia, serif';
     ctx.fillText(TXT(t().ui.brand), W / 2, H - 126);
@@ -1738,7 +1748,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js?v=507').catch(function () {});
+      navigator.serviceWorker.register('sw.js?v=508').catch(function () {});
     });
   }
 })();
