@@ -24,7 +24,7 @@
     },
     {
      "m": "You open the door before the plan is ready.",
-     "f": "You open the door before the plan exists."
+     "f": "The door comes open before there is a plan."
     },
     {
      "m": "Being wrong first beats waiting for you.",
@@ -234,7 +234,7 @@
     },
     {
      "m": "You ask what happens if and then go and see.",
-     "f": "You ask what happens if, then go and see."
+     "f": "You put the question to the test and go and look."
     },
     {
      "m": "Other people's warnings are notes to you.",
@@ -280,7 +280,7 @@
     },
     {
      "m": "You will have to start again from nothing.",
-     "f": "You will start again from nothing."
+     "f": "You will be back at nothing and start over."
     },
     {
      "m": "You will lose interest once it works.",
@@ -428,7 +428,7 @@
     },
     {
      "m": "You walk the same line twice so it holds.",
-     "f": "You walk the same line twice so that it holds."
+     "f": "Twice over the same line, until it holds."
     },
     {
      "m": "You call it a path once somebody follows.",
@@ -444,7 +444,7 @@
     },
     {
      "m": "You keep walking when the line disappears.",
-     "f": "You keep walking when the line is gone."
+     "f": "You keep walking after the line has vanished."
     },
     {
      "m": "You leave marks that others can read.",
@@ -458,7 +458,7 @@
    "chals": [
     {
      "m": "The ground will be harder than it looked.",
-     "f": "The ground will turn out harder than it looked."
+     "f": "The ground will be harder than it looked from a distance."
     },
     {
      "m": "You will walk a line nobody follows.",
@@ -646,7 +646,7 @@
     },
     {
      "m": "You take the risk and leave the credit.",
-     "f": "You take the risk and hand over the credit."
+     "f": "You take the risk and leave the credit to somebody else."
     },
     {
      "m": "You take losing in the open over winning in silence.",
@@ -660,7 +660,7 @@
     },
     {
      "m": "Somebody will use it against you later.",
-     "f": "Somebody will bring it up against you later."
+     "f": "It will come back at you from somebody later."
     },
     {
      "m": "The people who stayed quiet will be safe.",
@@ -668,11 +668,11 @@
     },
     {
      "m": "The question why you did not ask will come.",
-     "f": "The question of why you did not ask will come."
+     "f": "People will ask why you never put the question."
     },
     {
      "m": "The blame will come before the result.",
-     "f": "The blame will arrive before the result does."
+     "f": "Blame will land before the result is in."
     },
     {
      "m": "Defending a choice you made alone will come.",
@@ -858,7 +858,7 @@
     },
     {
      "m": "You will leave before the work is finished.",
-     "f": "You go before the work is finished."
+     "f": "You leave while the work is still unfinished."
     },
     {
      "m": "Somebody will call it restlessness.",
@@ -866,11 +866,11 @@
     },
     {
      "m": "You will start more than you finish.",
-     "f": "You will start more things than you finish."
+     "f": "You will begin more things than you see through."
     },
     {
      "m": "The unknown will cost you what you had.",
-     "f": "The unknown will cost you what you already had."
+     "f": "The unknown will take what you already had."
     },
     {
      "m": "People who like the map will not understand you.",
@@ -878,7 +878,7 @@
     },
     {
      "m": "You will find out the door was locked for a reason.",
-     "f": "You will find the door was locked for a reason."
+     "f": "The locked door will turn out to have a reason."
     }
    ],
    "boosts": [
@@ -1018,7 +1018,7 @@
     },
     {
      "m": "You do the thing while others are still agreeing.",
-     "f": "You do the thing while the others are still agreeing."
+     "f": "You are doing it while the others are still agreeing."
     },
     {
      "m": "You forget that not everybody moves at your pace.",
@@ -1026,11 +1026,11 @@
     },
     {
      "m": "You finish the work and keep the people behind you.",
-     "f": "You finish the work and the people stay behind you."
+     "f": "You finish the work with the people still at your back."
     },
     {
      "m": "You notice the empty room late.",
-     "f": "You notice the empty room too late."
+     "f": "The empty room only registers with you later."
     },
     {
      "m": "You leave instructions behind you like a trail.",
@@ -1046,7 +1046,7 @@
     },
     {
      "m": "You slow down only when somebody asks.",
-     "f": "You slow down only when somebody asks you to."
+     "f": "You only slow down when somebody asks it of you."
     }
    ],
    "chals": [
@@ -1056,7 +1056,7 @@
     },
     {
      "m": "The news will stop reaching you.",
-     "f": "The news will stop getting to you."
+     "f": "The news will stop arriving at your door."
     },
     {
      "m": "You will finish work nobody asked for.",
@@ -1082,7 +1082,7 @@
    "boosts": [
     {
      "m": "This morning wait for one person to catch up.",
-     "f": "Wait this morning for one person to catch up."
+     "f": "Give one person time to catch up this morning."
     },
     {
      "m": "Before you finish the sentence let somebody else end it.",
@@ -1254,7 +1254,7 @@
     },
     {
      "m": "Nobody will remember who started it.",
-     "f": "Nobody will remember that you started it."
+     "f": "The beginning of it will be forgotten by everybody."
     },
     {
      "m": "The old work will get the credit for the time.",
@@ -1468,7 +1468,7 @@
     },
     {
      "m": "Somebody will sign after you and take it apart.",
-     "f": "Somebody will sign after you and take it to pieces."
+     "f": "Somebody will put their name to it after you and then dismantle it."
     },
     {
      "m": "You will carry it alone when it goes wrong.",
@@ -1600,7 +1600,7 @@
    "traits": [
     {
      "m": "You say the mistake before anybody finds it.",
-     "f": "You say the mistake before anybody else finds it."
+     "f": "You name the mistake before it is found."
     },
     {
      "m": "You correct it in the same room.",
@@ -1612,7 +1612,7 @@
     },
     {
      "m": "You name what you got wrong and what it cost.",
-     "f": "You name what you got wrong and what it cost you."
+     "f": "You name what went wrong and what the bill was."
     },
     {
      "m": "You take the correction in front of the people.",
@@ -1632,7 +1632,7 @@
     },
     {
      "m": "You ask what else the mistake touched.",
-     "f": "You ask what else the mistake has touched."
+     "f": "You ask what the mistake reached beyond itself."
     },
     {
      "m": "A correction beats being covered for you.",
@@ -1658,7 +1658,7 @@
     },
     {
      "m": "Whoever missed it too will stay quiet.",
-     "f": "Whoever missed it alongside you will stay quiet."
+     "f": "Whoever missed it with you will keep quiet."
     },
     {
      "m": "Your name will be the one in the note.",
@@ -1670,7 +1670,7 @@
     },
     {
      "m": "The correction will cost more than the mistake.",
-     "f": "The correction will cost you more than the mistake did."
+     "f": "Putting it right will cost more than the mistake did."
     }
    ],
    "boosts": [
@@ -1814,7 +1814,7 @@
     },
     {
      "m": "You do not call it a lack of effort.",
-     "f": "You never call it a lack of effort."
+     "f": "You never write it off as a lack of effort."
     },
     {
      "m": "You give the work in smaller pieces.",
@@ -1830,7 +1830,7 @@
     },
     {
      "m": "You check who is quiet and behind.",
-     "f": "You check who is quiet and who is behind."
+     "f": "You check who has gone quiet and who is lagging."
     },
     {
      "m": "You arrive late with everybody rather than alone.",
@@ -1844,7 +1844,7 @@
    "chals": [
     {
      "m": "They will stop again next month.",
-     "f": "They will fall behind again next month."
+     "f": "Next month they will fall behind again."
     },
     {
      "m": "The work will be late and it will be your name on it.",
@@ -1868,13 +1868,13 @@
     },
     {
      "m": "You will go back for somebody who does not want it.",
-     "f": "You will go back for somebody who does not want you to."
+     "f": "You will go back for somebody who never asked."
     }
    ],
    "boosts": [
     {
      "m": "This morning look for the person who stopped.",
-     "f": "Look this morning for the person who stopped."
+     "f": "At the start of the morning, find the person who stopped."
     },
     {
      "m": "Before you push on ask who is behind.",
@@ -1996,7 +1996,7 @@
    "traits": [
     {
      "m": "You take the credit and pass it on.",
-     "f": "You take the credit and hand it straight on."
+     "f": "You take the credit and give it away at once."
     },
     {
      "m": "You say the names of the people who helped.",
@@ -2016,7 +2016,7 @@
     },
     {
      "m": "You say what you did and what they did.",
-     "f": "You say plainly what you did and what they did."
+     "f": "You say your part and their part plainly."
     },
     {
      "m": "You take the credit for the risk you carried.",
@@ -2032,17 +2032,17 @@
     },
     {
      "m": "You keep the record straight both ways.",
-     "f": "You keep the record straight in both directions."
+     "f": "The record stays straight whichever way it goes."
     },
     {
      "m": "One round of clapping is enough for you.",
-     "f": "A single round of clapping is enough for you."
+     "f": "One round of clapping satisfies you."
     }
    ],
    "chals": [
     {
      "m": "Somebody will take more than their share.",
-     "f": "Somebody will take more than their share of it."
+     "f": "Somebody will help themselves to more than their share."
     },
     {
      "m": "The names you said will be forgotten by Friday.",
@@ -2058,7 +2058,7 @@
     },
     {
      "m": "The person you named will be promoted past you.",
-     "f": "The person you named will go past you."
+     "f": "The person you named will climb higher than you."
     },
     {
      "m": "You will look like you are managing the room.",
@@ -2066,7 +2066,7 @@
     },
     {
      "m": "You will want the credit back later.",
-     "f": "Later you will want the credit back."
+     "f": "Later there will be a pull in you to take the credit back."
     }
    ],
    "boosts": [
@@ -2198,11 +2198,11 @@
     },
     {
      "m": "You do not put the cost in the report.",
-     "f": "You never put the cost in the report."
+     "f": "The cost does not go in the report."
     },
     {
      "m": "You carry the evenings nobody counted.",
-     "f": "You carry the evenings that nobody counted."
+     "f": "You carry the evenings no one kept a count of."
     },
     {
      "m": "You name the price once and then drop it.",
@@ -2214,7 +2214,7 @@
     },
     {
      "m": "You know what the thing took from you.",
-     "f": "You know exactly what the thing took from you."
+     "f": "You know the exact price the thing charged you."
     },
     {
      "m": "Paying beats asking for help, for you.",
@@ -2222,15 +2222,15 @@
     },
     {
      "m": "You do not trade the price for sympathy.",
-     "f": "You never trade the price for sympathy."
+     "f": "Sympathy is not something you will trade the price for."
     },
     {
      "m": "You count the cost honestly to yourself.",
-     "f": "You count the cost to yourself honestly."
+     "f": "You count the cost honestly when you are alone with it."
     },
     {
      "m": "You tell one person what it took.",
-     "f": "You tell one person what it cost you."
+     "f": "You tell one person what the price was."
     },
     {
      "m": "You pay it and keep the work.",
@@ -2240,7 +2240,7 @@
    "chals": [
     {
      "m": "Nobody will ever know what it cost.",
-     "f": "Nobody will ever know what it cost you."
+     "f": "The cost will never be known to anybody."
     },
     {
      "m": "Doing it again at the same price will be the ask.",
@@ -2256,7 +2256,7 @@
     },
     {
      "m": "The price will come out at a bad moment.",
-     "f": "The price will surface at a bad moment."
+     "f": "The price will make itself known at a bad moment."
     },
     {
      "m": "You will call it normal after two years.",
@@ -2446,7 +2446,7 @@
     },
     {
      "m": "The careful ones will arrive and take the credit.",
-     "f": "The careful ones will arrive late and take the credit."
+     "f": "The careful ones will come in late and collect the credit."
     },
     {
      "m": "The ask to wait will come and you will not.",
@@ -2468,7 +2468,7 @@
    "boosts": [
     {
      "m": "This morning move while the room is still thinking.",
-     "f": "Move this morning while the room is still thinking."
+     "f": "While the room is still thinking, move."
     },
     {
      "m": "Before the group decides take the first step yourself.",
@@ -2610,7 +2610,7 @@
     },
     {
      "m": "You start the sentence the room is avoiding.",
-     "f": "You start the sentence the room has been avoiding."
+     "f": "You start the sentence that the room keeps stepping around."
     },
     {
      "m": "Nobody has to ask you twice in a quiet room.",
@@ -2656,11 +2656,11 @@
     },
     {
      "m": "You will fill a silence that needed to stay.",
-     "f": "You will fill a silence that needed to stay empty."
+     "f": "You will fill a silence that should have been left alone."
     },
     {
      "m": "Your first sentence will set the wrong subject.",
-     "f": "Your first sentence will set the wrong subject going."
+     "f": "The wrong subject will come out of your first sentence."
     }
    ],
    "boosts": [
@@ -2788,7 +2788,7 @@
    "traits": [
     {
      "m": "The trail is worn now and you made the first crossing.",
-     "f": "The trail is worn now, and your feet made the first crossing."
+     "f": "The trail is worn now because your feet made the first crossing."
     },
     {
      "m": "Other people walk your line every morning.",
@@ -2808,7 +2808,7 @@
     },
     {
      "m": "What you cleared is now the ordinary way.",
-     "f": "What you cleared is the ordinary way now."
+     "f": "The way everybody takes now is the one you cleared."
     },
     {
      "m": "Somebody walks your line and does not know it.",
@@ -2816,7 +2816,7 @@
     },
     {
      "m": "The path holds because you walked it twice.",
-     "f": "It holds because you walked it twice."
+     "f": "Two walks of yours are the reason the path holds."
     },
     {
      "m": "You keep an eye on the trail from a distance.",
@@ -2854,7 +2854,7 @@
     },
     {
      "m": "You will want the credit and it will not come.",
-     "f": "You will want the credit and none will come."
+     "f": "The credit will not come and you will want it."
     },
     {
      "m": "A shortcut will appear and undo the work.",
@@ -3022,17 +3022,17 @@
     },
     {
      "m": "You make the trail easier at the place they stopped.",
-     "f": "You make the trail easier at the spot where they stopped."
+     "f": "You make the trail easier exactly where they stopped."
     },
     {
      "m": "You tell the ones ahead who is behind.",
-     "f": "You tell the ones ahead who is behind them."
+     "f": "You tell those ahead who is trailing."
     }
    ],
    "chals": [
     {
      "m": "They will stop again at the next hill.",
-     "f": "They will stop once more at the next hill."
+     "f": "The next hill will stop them once more."
     },
     {
      "m": "Somebody will tell you the road is not a charity.",
@@ -3044,11 +3044,11 @@
     },
     {
      "m": "Some of them will not want to come back.",
-     "f": "Some of them will not want to come back with you."
+     "f": "Some of them will not want to return alongside you."
     },
     {
      "m": "The work will be late and the reason will be a person.",
-     "f": "The work will be late and the reason will be a person you know."
+     "f": "The work will be late and a person you know will be the reason."
     },
     {
      "m": "You will carry them and they will not thank you.",
@@ -3062,7 +3062,7 @@
    "boosts": [
     {
      "m": "This morning count who is still walking.",
-     "f": "Count this morning who is still walking."
+     "f": "Count who is still walking as this morning starts."
     },
     {
      "m": "At the first hill go back down for one person.",
@@ -3208,7 +3208,7 @@
     },
     {
      "m": "You keep one unfinished thing to stay awake.",
-     "f": "You keep one unfinished thing open to stay awake."
+     "f": "One unfinished thing stays open to keep you awake."
     },
     {
      "m": "Familiar work makes you careless.",
@@ -3242,11 +3242,11 @@
     },
     {
      "m": "You will break a thing that was working.",
-     "f": "You will break something that was working."
+     "f": "You will break a thing that was working before you touched it."
     },
     {
      "m": "Somebody will have to keep the boring work going.",
-     "f": "Somebody else will have to keep the boring work going."
+     "f": "The boring work will fall to somebody to keep going."
     },
     {
      "m": "You will look ungrateful for a good job.",
@@ -3448,7 +3448,7 @@
     },
     {
      "m": "You will want to keep one page.",
-     "f": "You will want to keep one page back."
+     "f": "There will be one page you want to hold on to."
     },
     {
      "m": "The map will be out of date in six months.",
@@ -3588,11 +3588,11 @@
     },
     {
      "m": "You fix a room while the others sleep.",
-     "f": "You fix a room while the others are asleep."
+     "f": "You fix a room in the hours when the others are sleeping."
     },
     {
      "m": "You start the thing the family has discussed for years.",
-     "f": "You start the thing the family has talked about for years."
+     "f": "You start the thing the family has never settled."
     },
     {
      "m": "The plan at home is yours to begin.",
@@ -3600,7 +3600,7 @@
     },
     {
      "m": "You do not wait for the house to agree.",
-     "f": "You do not wait for the house to agree with you."
+     "f": "You do not wait for the house to fall in line."
     },
     {
      "m": "Your first energy goes to the people closest.",
@@ -3620,13 +3620,13 @@
     },
     {
      "m": "You would rather do it than ask who will.",
-     "f": "You would rather do it yourself than ask who will."
+     "f": "Doing it beats asking who might."
     }
    ],
    "chals": [
     {
      "m": "The house will be the place you test things.",
-     "f": "The house will be where you test things."
+     "f": "The house is where your experiments begin."
     },
     {
      "m": "They will want it put back the way it was.",
@@ -3634,11 +3634,11 @@
     },
     {
      "m": "You will start something nobody asked for.",
-     "f": "You will start something nobody asked you for."
+     "f": "You will start a thing nobody requested."
     },
     {
      "m": "The family will be tired of your new ideas.",
-     "f": "The family will tire of your new ideas."
+     "f": "Your new ideas will wear the family out."
     },
     {
      "m": "Your own house will become a workplace.",
@@ -3646,7 +3646,7 @@
     },
     {
      "m": "Somebody will say the old way was fine.",
-     "f": "Somebody will tell you the old way was fine."
+     "f": "Somebody will say the old way worked well enough."
     },
     {
      "m": "You will run out of rooms to fix.",
@@ -3802,7 +3802,7 @@
     },
     {
      "m": "The others wait and you have stopped noticing.",
-     "f": "The others wait and you have stopped seeing it."
+     "f": "The others wait and you no longer see it."
     },
     {
      "m": "The order comes out of you without a raised voice.",
@@ -3818,7 +3818,7 @@
     },
     {
      "m": "You hand out the parts and the house starts.",
-     "f": "You hand out the parts and the house starts moving."
+     "f": "The parts go out from you and the house begins."
     }
    ],
    "chals": [
@@ -3996,7 +3996,7 @@
     },
     {
      "m": "You count what the house would lose.",
-     "f": "You count what the house stands to lose."
+     "f": "You count the house's loss before you move."
     },
     {
      "m": "You tell them the worst version honestly.",
@@ -4016,7 +4016,7 @@
     },
     {
      "m": "You keep enough back for the house.",
-     "f": "You keep enough in reserve for the house."
+     "f": "Enough stays back for the house in your hands."
     }
    ],
    "chals": [
@@ -4026,7 +4026,7 @@
     },
     {
      "m": "They will ask you to stop and you will not.",
-     "f": "They will ask you to stop and you will not stop."
+     "f": "They will ask you to stop and you will still be there."
     },
     {
      "m": "The blame for a failed bet will be yours.",
@@ -4042,7 +4042,7 @@
     },
     {
      "m": "Somebody at home will stop asking about work.",
-     "f": "Somebody at home will stop asking you about work."
+     "f": "At home somebody will give up asking about the work."
     },
     {
      "m": "You will take the next risk without telling them.",
@@ -4186,11 +4186,11 @@
     },
     {
      "m": "You do not call it their slowness.",
-     "f": "You never call it their slowness."
+     "f": "You do not put it down to their slowness."
     },
     {
      "m": "You find out what they needed while you were ahead.",
-     "f": "You find out what they needed while you were ahead of them."
+     "f": "While you are still ahead you learn what they needed."
     },
     {
      "m": "Late beats right and alone for you.",
@@ -4202,11 +4202,11 @@
     },
     {
      "m": "The promise after the sorry is the one you keep.",
-     "f": "The promise you make after the sorry is the one you keep."
+     "f": "The promise that follows the sorry is the one that holds."
     },
     {
      "m": "You let them set the next pace.",
-     "f": "You let them set the pace next time."
+     "f": "Next time the pace is theirs to set."
     },
     {
      "m": "You notice the silence before they complain.",
@@ -4232,7 +4232,7 @@
     },
     {
      "m": "Somebody will want the apology in public.",
-     "f": "Somebody will want the apology made in public."
+     "f": "Somebody will want you to apologise in front of everybody."
     },
     {
      "m": "Sorry will not change the speed.",
@@ -4240,7 +4240,7 @@
     },
     {
      "m": "They will stop expecting you to notice.",
-     "f": "They will stop expecting you to notice anything."
+     "f": "They will stop looking to you for noticing."
     },
     {
      "m": "You will apologise for the wrong thing.",
@@ -4372,7 +4372,7 @@
    "traits": [
     {
      "m": "Not everybody follows and you ask why.",
-     "f": "Not everybody follows you, and you ask them why."
+     "f": "Not everybody follows and you want to know why."
     },
     {
      "m": "You treat a different road as a decision, not an insult.",
@@ -4380,7 +4380,7 @@
     },
     {
      "m": "You hear the reason before you defend the path.",
-     "f": "You hear the reason out before you defend your path."
+     "f": "You let the reason be said before you defend the path."
     },
     {
      "m": "You accept that some people were right to stay.",
@@ -4412,7 +4412,7 @@
     },
     {
      "m": "You keep no list of who followed.",
-     "f": "You keep no list of who followed you."
+     "f": "There is no list in your head of who came along."
     }
    ],
    "chals": [
@@ -4422,11 +4422,11 @@
     },
     {
      "m": "You will take it personally for a week.",
-     "f": "You will take it personally for about a week."
+     "f": "You will take it personally for the better part of a week."
     },
     {
      "m": "The ones who left will say the road was never good.",
-     "f": "The ones who left will say the road was never any good."
+     "f": "The ones who left will say the road was bad from the start."
     },
     {
      "m": "Somebody will ask you to choose sides.",
@@ -4438,11 +4438,11 @@
     },
     {
      "m": "You will want them back and they will not come.",
-     "f": "You will want them back and they will not come round."
+     "f": "You will want them back and they will keep their distance."
     },
     {
      "m": "You will hear the reason and still not agree.",
-     "f": "You will hear the reason and still not agree with it."
+     "f": "You will hear the reason and disagree anyway."
     }
    ],
    "boosts": [
@@ -4624,7 +4624,7 @@
     },
     {
      "m": "Nobody else will keep it going.",
-     "f": "Nobody else will keep the thing going."
+     "f": "It will not carry on without you."
     },
     {
      "m": "Somebody will call it fussing.",
@@ -4800,7 +4800,7 @@
     },
     {
      "m": "You tell people you are tired and continue.",
-     "f": "You tell people you are tired and carry on."
+     "f": "You say you are tired and keep at it."
     },
     {
      "m": "Your rest is part of the plan, not the end of it.",
@@ -4808,7 +4808,7 @@
     },
     {
      "m": "You make a first move even in a worn week.",
-     "f": "You make a first move in a worn-out week."
+     "f": "Even in a worn-out week you make the first move."
     }
    ],
    "chals": [
@@ -4822,15 +4822,15 @@
     },
     {
      "m": "Somebody will tell you to stop and you will not.",
-     "f": "Somebody will tell you to stop and you will not stop."
+     "f": "Somebody will tell you to stop and you will keep at it."
     },
     {
      "m": "You will call exhaustion normal.",
-     "f": "You will start calling exhaustion normal."
+     "f": "Exhaustion will begin to look normal to you."
     },
     {
      "m": "The rest will come too late to help.",
-     "f": "The rest will arrive too late to help you."
+     "f": "By the time rest comes it will help nothing."
     },
     {
      "m": "Somebody will get your short answer and not deserve it.",
@@ -4838,7 +4838,7 @@
     },
     {
      "m": "Your body will keep the score.",
-     "f": "Your body will be keeping the score."
+     "f": "Your body keeps its own score."
     }
    ],
    "boosts": [
@@ -4966,7 +4966,7 @@
    "traits": [
     {
      "m": "You take the lead when nobody asks.",
-     "f": "You pick up the lead when nobody asks."
+     "f": "Nobody asks and you take up the lead."
     },
     {
      "m": "You lead a stopped room without waiting for a vote.",
@@ -4974,11 +4974,11 @@
     },
     {
      "m": "You organise the work while people argue.",
-     "f": "You organise the work while the others argue."
+     "f": "You organise the work while the arguing goes on."
     },
     {
      "m": "You would rather be resented than stalled.",
-     "f": "You would rather be resented than left standing."
+     "f": "Resentment is better than standing still for you."
     },
     {
      "m": "You hand the lead back when somebody better comes.",
@@ -4986,7 +4986,7 @@
     },
     {
      "m": "You say what the room is doing next.",
-     "f": "You say what the room does next."
+     "f": "You say what comes next for the room."
     },
     {
      "m": "You let the title arrive after the work.",
@@ -4998,7 +4998,7 @@
     },
     {
      "m": "You do not wait to be appointed.",
-     "f": "You do not wait around to be appointed."
+     "f": "You do not sit and wait for the appointment."
     },
     {
      "m": "You ask if anybody else wants it first.",
@@ -5012,11 +5012,11 @@
    "chals": [
     {
      "m": "The room will say you took it.",
-     "f": "The room will say you took it for yourself."
+     "f": "The room will say you grabbed it for yourself."
     },
     {
      "m": "The responsibility will land on you alone.",
-     "f": "The responsibility will land on you by yourself."
+     "f": "The responsibility will land on you and nobody else."
     },
     {
      "m": "Leading a thing nobody asked for will wear you out.",
@@ -5024,7 +5024,7 @@
     },
     {
      "m": "They will follow and then blame the direction.",
-     "f": "They will follow you and then blame the direction."
+     "f": "They will follow you and then blame where you led."
     },
     {
      "m": "The ask to step back will come at a bad moment.",
@@ -5032,11 +5032,11 @@
     },
     {
      "m": "The room will forget it needed you.",
-     "f": "The room will forget that it needed you."
+     "f": "The room will lose the memory that it needed you."
     },
     {
      "m": "You will keep the lead because nobody takes it.",
-     "f": "You will keep the lead because nobody else takes it."
+     "f": "The lead will stay with you because nobody takes it."
     }
    ],
    "boosts": [
@@ -5164,7 +5164,7 @@
    "traits": [
     {
      "m": "You see when your road serves something wrong.",
-     "f": "You see when your road is serving something wrong."
+     "f": "You see when your road is in the service of something wrong."
     },
     {
      "m": "The name comes off the moment you know.",
@@ -5176,7 +5176,7 @@
     },
     {
      "m": "You leave the work even when it pays.",
-     "f": "You leave the work even while it pays you."
+     "f": "You leave the work even when the pay is good."
     },
     {
      "m": "You tell the people who walk it why.",
@@ -5196,11 +5196,11 @@
     },
     {
      "m": "You ask who the work hurts.",
-     "f": "You ask who the work is hurting."
+     "f": "You ask who is being hurt by the work."
     },
     {
      "m": "You stop before the thing gets bigger.",
-     "f": "You stop before the thing grows."
+     "f": "You stop before the thing has time to grow."
     },
     {
      "m": "You write down the reason for leaving.",
@@ -5240,7 +5240,7 @@
    "boosts": [
     {
      "m": "This morning ask who the work hurts.",
-     "f": "Ask this morning who the work hurts."
+     "f": "Ask who the work hurts before the morning is out."
     },
     {
      "m": "Before you continue say what the road serves now.",
@@ -5366,7 +5366,7 @@
     },
     {
      "m": "You say the cost once and then drop it.",
-     "f": "You say the cost once and then let it drop."
+     "f": "You say the cost once and let it go."
     },
     {
      "m": "The years you spent ahead were not counted by anybody.",
@@ -5378,7 +5378,7 @@
     },
     {
      "m": "You know what the road took from you.",
-     "f": "You know what the road took out of you."
+     "f": "You know what the road drained out of you."
     },
     {
      "m": "Paying beats being owed for you.",
@@ -5402,7 +5402,7 @@
     },
     {
      "m": "You count the cost honestly.",
-     "f": "You add the cost up honestly."
+     "f": "You add the cost up without flinching."
     }
    ],
    "chals": [
@@ -5416,11 +5416,11 @@
     },
     {
      "m": "Tiredness will come in a year nobody sees.",
-     "f": "The tiredness will arrive in a year nobody sees."
+     "f": "The tiredness will come in a year nobody is watching."
     },
     {
      "m": "You will feel you paid more than the others.",
-     "f": "You will be sure you paid more than the others."
+     "f": "You will be certain you paid more than the rest."
     },
     {
      "m": "The people after you will find the road easy.",
@@ -5568,7 +5568,7 @@
     },
     {
      "m": "You read the road by yourself.",
-     "f": "You read the road alone."
+     "f": "You read the road with nobody beside you."
     },
     {
      "m": "You have stopped expecting company up here.",
@@ -5592,7 +5592,7 @@
     },
     {
      "m": "A lonely place is still the right place for you.",
-     "f": "Even a lonely place is the right place for you."
+     "f": "A lonely place still counts as the right place."
     },
     {
      "m": "A place beside you stays open in case.",
@@ -5600,17 +5600,17 @@
     },
     {
      "m": "You leave a gap beside you in case.",
-     "f": "You leave a gap beside you, just in case."
+     "f": "You leave a gap beside you against the chance."
     }
    ],
    "chals": [
     {
      "m": "Loneliness will arrive on a good day.",
-     "f": "The loneliness will land on a good day."
+     "f": "A good day will be when the loneliness lands."
     },
     {
      "m": "The word will come back that you keep people at a distance.",
-     "f": "Word will come back that you keep people at a distance."
+     "f": "People will say you keep them at a distance."
     },
     {
      "m": "You will get used to the quiet.",
@@ -5626,7 +5626,7 @@
     },
     {
      "m": "You will reach the end and have nobody to tell.",
-     "f": "You will reach the end with nobody to tell."
+     "f": "You will reach the end with nobody to hear about it."
     },
     {
      "m": "You will call the loneliness a preference.",
@@ -5766,7 +5766,7 @@
     },
     {
      "m": "You ask where they are going before you move.",
-     "f": "You ask where they are going before you step aside."
+     "f": "Before you step aside you ask where they are headed."
     },
     {
      "m": "You hold the gate open while they pass.",
@@ -5786,11 +5786,11 @@
     },
     {
      "m": "You leave your place without a speech.",
-     "f": "You leave your place without making a speech."
+     "f": "You leave your place and make no speech."
     },
     {
      "m": "You come back when the road needs you.",
-     "f": "You come back when the road needs you again."
+     "f": "The road calls and you come back."
     },
     {
      "m": "The pace of the person passing is the one you keep.",
@@ -5798,13 +5798,13 @@
     },
     {
      "m": "You watch them go and mean it.",
-     "f": "You watch them go and you mean it."
+     "f": "You watch them go and you mean them to go."
     }
    ],
    "chals": [
     {
      "m": "They will take the place and not return it.",
-     "f": "They will take the place and not give it back."
+     "f": "They will take the place and never hand it back."
     },
     {
      "m": "Somebody will say you lost your nerve.",
@@ -5812,11 +5812,11 @@
     },
     {
      "m": "A month will pass and you will still be behind.",
-     "f": "A month will pass and you will still be behind them."
+     "f": "A month on, they will still be ahead of you."
     },
     {
      "m": "The ones behind will not know you moved.",
-     "f": "The ones behind will not know you stepped aside."
+     "f": "The ones behind will not notice that you stepped away."
     },
     {
      "m": "You will want the front back.",
@@ -5968,7 +5968,7 @@
     },
     {
      "m": "You point at the place the first step goes.",
-     "f": "You point at the spot where the first step goes."
+     "f": "You point at where the first step belongs."
     },
     {
      "m": "Teaching, to you, is not a lecture.",
@@ -5984,7 +5984,7 @@
     },
     {
      "m": "The road becomes theirs and you step off it.",
-     "f": "The road becomes theirs and you step off."
+     "f": "The road becomes theirs and you walk away from it."
     },
     {
      "m": "Their finishing is the thing that pleases you.",
@@ -5996,17 +5996,17 @@
     },
     {
      "m": "You say what they will not manage yet.",
-     "f": "You tell them what they will not manage yet."
+     "f": "You tell them what is still beyond them."
     }
    ],
    "chals": [
     {
      "m": "The teaching will take longer than you counted.",
-     "f": "The teaching will take longer than you counted on."
+     "f": "The teaching will run longer than you budgeted for."
     },
     {
      "m": "The mistake that cost you a year will happen again.",
-     "f": "The mistake that cost you a year will be made again."
+     "f": "Somebody will make the mistake that cost you a year."
     },
     {
      "m": "They will learn it wrong if you let go early.",
@@ -6026,7 +6026,7 @@
     },
     {
      "m": "Somebody will not want to learn from you.",
-     "f": "Somebody will refuse to learn from you."
+     "f": "Somebody will not take the lesson from you."
     }
    ],
    "boosts": [
@@ -6158,7 +6158,7 @@
     },
     {
      "m": "The steps go on paper before they leave your head.",
-     "f": "The steps reach paper before they leave your head."
+     "f": "The steps go onto paper while they are still in your head."
     },
     {
      "m": "The next person adds to what you wrote.",
@@ -6174,7 +6174,7 @@
     },
     {
      "m": "You find out what still needs saying before you go.",
-     "f": "You decide what still needs saying before you go."
+     "f": "Before you go you work out what is still unsaid."
     },
     {
      "m": "Handing over is an ordinary step to you.",
@@ -6190,7 +6190,7 @@
     },
     {
      "m": "Your name comes off the work.",
-     "f": "Your name comes off the work quietly."
+     "f": "Your name comes off the work without a fuss."
     },
     {
      "m": "You stand back after the handover.",
@@ -6208,7 +6208,7 @@
     },
     {
      "m": "The next one will do it differently.",
-     "f": "The next one will do it another way."
+     "f": "Whoever comes next will do it their own way."
     },
     {
      "m": "The work will feel finished before you are ready.",
@@ -6216,7 +6216,7 @@
     },
     {
      "m": "The same question will come twice.",
-     "f": "The same question will come to you twice."
+     "f": "The same question will be put to you twice."
     },
     {
      "m": "You will learn that handing over is the last step.",
@@ -6384,11 +6384,11 @@
     },
     {
      "m": "The ones who came after get your thanks.",
-     "f": "The ones who came after you get your thanks."
+     "f": "Your thanks go to the ones who came after."
     },
     {
      "m": "Your name fades and the road stays.",
-     "f": "Your name fades and the road keeps going."
+     "f": "Your name fades while the road carries on."
     },
     {
      "m": "You measure the road by who uses it.",
@@ -6398,7 +6398,7 @@
    "chals": [
     {
      "m": "The road will be called something you did not build.",
-     "f": "It will be called something you did not build."
+     "f": "It will carry a name you never built."
     },
     {
      "m": "Your name will be forgotten.",
@@ -6406,11 +6406,11 @@
     },
     {
      "m": "They will change the part you cared about.",
-     "f": "They will change the part you cared most about."
+     "f": "They will change the part that mattered to you."
     },
     {
      "m": "You will ask whether you should have stayed.",
-     "f": "You will ask yourself whether you should have stayed."
+     "f": "You will wonder whether staying was the right call."
     },
     {
      "m": "Somebody will tell you the road is theirs now.",
@@ -6428,7 +6428,7 @@
    "boosts": [
     {
      "m": "This morning look at what got better after you.",
-     "f": "Look this morning at what got better after you."
+     "f": "Look at what got better after you, this morning."
     },
     {
      "m": "Before you ask for credit watch who uses the road.",
@@ -6590,7 +6590,7 @@
     },
     {
      "m": "You close the road and walk away.",
-     "f": "You close the road and walk off it."
+     "f": "You close the road and leave it behind."
     }
    ],
    "chals": [
@@ -6600,7 +6600,7 @@
     },
     {
      "m": "Somebody will say you stopped early.",
-     "f": "Somebody will say you stopped too early."
+     "f": "Somebody will say you quit before the end."
     },
     {
      "m": "The work will carry on after the end.",
@@ -6620,7 +6620,7 @@
     },
     {
      "m": "You will stand at the wall alone.",
-     "f": "You will stand at the wall by yourself."
+     "f": "You will stand at the wall with nobody beside you."
     }
    ],
    "boosts": [
@@ -6752,7 +6752,7 @@
     },
     {
      "m": "You try twice and then stop.",
-     "f": "You try it twice and then you stop."
+     "f": "You give it two tries and then stop."
     },
     {
      "m": "You name the limit, never hide it.",
@@ -6764,11 +6764,11 @@
     },
     {
      "m": "You ask who knows the wall better than you.",
-     "f": "You ask who knows the wall better than you do."
+     "f": "You ask who has a better reading of the wall."
     },
     {
      "m": "You hand the road to somebody who can climb.",
-     "f": "You hand the road to somebody who can climb it."
+     "f": "You hand the road to somebody with the strength for the climb."
     },
     {
      "m": "The stop stays plain when you make it.",
@@ -6794,7 +6794,7 @@
    "chals": [
     {
      "m": "You will be told you did not try enough.",
-     "f": "You will be told you did not try hard enough."
+     "f": "People will say you did not try hard enough."
     },
     {
      "m": "The ones behind will feel let down by you.",
@@ -6814,7 +6814,7 @@
     },
     {
      "m": "A wall will hold you there a long time.",
-     "f": "A wall will hold you there for a long time."
+     "f": "A wall will keep you there for years."
     },
     {
      "m": "You will say no for the first time.",
@@ -6958,7 +6958,7 @@
     },
     {
      "m": "You stand at the start and watch.",
-     "f": "You stand at the start and watch them go."
+     "f": "You stand at the start and watch them set off."
     },
     {
      "m": "You ask how they are doing, not what they are doing.",
@@ -6996,7 +6996,7 @@
     },
     {
      "m": "Somebody will say you stopped before the end.",
-     "f": "Somebody will say you stopped short of the end."
+     "f": "Somebody will say you gave up short of the end."
     },
     {
      "m": "They will finish it differently from your plan.",
@@ -7016,7 +7016,7 @@
     },
     {
      "m": "You will ask whether you should have followed.",
-     "f": "You will ask yourself whether you should have followed."
+     "f": "You will wonder whether following was the right call."
     }
    ],
    "boosts": [
