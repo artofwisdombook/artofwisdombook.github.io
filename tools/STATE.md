@@ -1626,6 +1626,11 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - sw.js handled with git rm --cached up front this time, so the same-length edit was not skipped.
 - Gate: pass on 105 content files, 31 dates. Served shas match the attachments; complete.json
   serves 35 cycles in all three; sw.js v491.
+- Browser pass after the fact, at Main's request, English only (the Arabic files are shaped like
+  1978's, which were driven): 1977 entered with day 15, fetched content/en_m53.json, and ran from
+  "Catches The Small Inconsistency" through THE SECOND PATTERN (The Close Reader), WHAT YOU'RE
+  GOOD AT (The detail), WHERE IT CATCHES (The story), ONE THING THIS WEEK ("Today write down the
+  detail that does not fit."), the match question and the next-stretch card. Step card screenshotted.
 
 ## v492 - 1989 English rewritten in the second person (2026-12-28 02:20)
 - en_m05 94307bf9 (196,350 bytes), replacing served 8edf2044. Arabic and Egyptian untouched.
