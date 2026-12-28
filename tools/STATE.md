@@ -1614,3 +1614,34 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   (content/arz_m54.json). Egyptian last card screenshotted, layout and RTL clean.
 - Main's arithmetic correction accepted: 33 years were live before this deploy, 33 remained;
   now 34 live, 32 left (1961-1978 minus 1978 is 17, plus 2012-2026 is 15).
+
+## v491 - 1977 (cycle 53) live (2026-12-28 02:17)
+- arz_m53 0f90d01a, ar_m53 93c376b1, en_m53 41252bef - the exact bytes Main stated at 02:16.
+- Full check set clean in all three (36 decans, 11/7/3 + step + essence, theme and chalTheme index
+  coverage, terminal stops, Latin in arz/ar, Arabic in en, she/her in his column, identical life
+  cells, lower-case starts, clause repeats, duplicate strings and names, adjacent pressure openers
+  at two- and three-word heads).
+- complete.json lists 53 under en/ar/arz (0-27 plus 53-59 = 35 cycles); CYCLES =
+  range(0,28) + (53,54,55,56,57,58,59). const V v490 -> v491. commit 73bffb7, six files.
+- sw.js handled with git rm --cached up front this time, so the same-length edit was not skipped.
+- Gate: pass on 105 content files, 31 dates. Served shas match the attachments; complete.json
+  serves 35 cycles in all three; sw.js v491.
+
+## v492 - 1989 English rewritten in the second person (2026-12-28 02:20)
+- en_m05 94307bf9 (196,350 bytes), replacing served 8edf2044. Arabic and Egyptian untouched.
+- Diffed against the served file before copying: 3168 leaves both sides, no keys added or removed,
+  1410 leaves changed, every changed leaf inside the body (0 name and 0 image lines touched),
+  structure 36 decans at 11 traits / 7 chals / 3 boosts. That matches the rewrite Main described.
+- Measured on the new file: 0 identical cells between his and her columns across name, bridge,
+  image, traits, chals, boosts, life, essence and step; 0 Arabic characters; 0 lower-case starts;
+  0 clause repeats; 0 she/her in his column; no duplicate strings or names; terminal stops present
+  on every field except the 72 decan names, which do not take one by design.
+- Second person: 3 of 396 male trait lines and 6 of 396 female trait lines carry no you-word. They
+  are third-person sentences inside an otherwise second-person reading ("The account looks even
+  and it is not even.", "Half the page goes to somebody else."), not a return to the impersonal
+  register. Main's own count was 3; the figure I measure across both columns is 9.
+- const V v491 -> v492. commit 50714e8 (en_m05.json + sw.js). Gate: pass on 105 files, 31 dates.
+- Served: en_m05 returns 94307bf9, sw.js v492. Live: a 1989 English reading entered with day 15
+  ran from the decan card ("Remembering the Crossing") through THE SECOND PATTERN, WHAT YOU'RE
+  GOOD AT, WHERE IT CATCHES, ONE THING THIS WEEK, the match question and the next-stretch card,
+  fetching content/en_m05.json. Screenshots of the decan card and the step card checked.
