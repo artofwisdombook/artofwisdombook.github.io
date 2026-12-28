@@ -31,20 +31,20 @@
      "f": "You ask yourself whether you should have spoken first."
     },
     {
-     "m": "You can accept someone feeling passed over.",
-     "f": "You can let someone feel passed over and not argue with it."
+     "m": "You count the cost when someone feels passed over.",
+     "f": "You let someone feel passed over without arguing."
     },
     {
      "m": "You would rather the decision went through.",
      "f": "You want it decided more than you want it discussed."
     },
     {
-     "m": "You can explain it calmly.",
-     "f": "You can explain it later without heat."
+     "m": "The reason comes out calm when you give it.",
+     "f": "You put words to it later, once the heat is gone."
     },
     {
-     "m": "You can carry the blame.",
-     "f": "You can take the blame without leaving."
+     "m": "The blame lands on you and stays there.",
+     "f": "You hold the blame and do not walk."
     },
     {
      "m": "You can be wrong about the order.",
@@ -66,7 +66,7 @@
     },
     {
      "m": "You will find your father quiet.",
-     "f": "You will find your father with nothing to say."
+     "f": "Your father will have nothing to say."
     },
     {
      "m": "You will carry the look of the one who should have known.",
@@ -77,7 +77,7 @@
      "f": "Word will reach you that you went first, and it will sting."
     },
     {
-     "m": "You will find people saying the decision was wrong.",
+     "m": "People will say the decision was wrong.",
      "f": "It will get back to you that people call the decision wrong."
     },
     {
@@ -100,7 +100,7 @@
     },
     {
      "m": "Hear the blame without a defence.",
-     "f": "Take the blame without a defence."
+     "f": "Let the blame land and say nothing."
     }
    ],
    "life": {
@@ -229,16 +229,16 @@
      "f": "You would rather hear it straight than hear it long."
     },
     {
-     "m": "You can be thought unsteady.",
-     "f": "You can be called unsteady."
+     "m": "You are taken for unsteady before you speak.",
+     "f": "You get called unsteady and you leave it there."
     },
     {
-     "m": "You know how to start again from nothing.",
+     "m": "Starting again from nothing is a skill you have.",
      "f": "You know how to begin again with nothing in your hands."
     },
     {
-     "m": "You can sit through the months with no result.",
-     "f": "You can sit through months that give you nothing."
+     "m": "Empty months do not shake you.",
+     "f": "A month with nothing in it does not turn you."
     },
     {
      "m": "You can let someone be upset at the decision.",
@@ -246,7 +246,7 @@
     },
     {
      "m": "You know fear from a hunch.",
-     "f": "You can tell fear from a hunch."
+     "f": "A hunch and a fear feel different to you."
     },
     {
      "m": "You are learning to explain it later.",
@@ -284,7 +284,7 @@
     },
     {
      "m": "Explaining it to anyone will come hard.",
-     "f": "Explaining it to anyone will be hard."
+     "f": "Nobody will make the explaining easy."
     }
    ],
    "boosts": [
@@ -294,11 +294,11 @@
     },
     {
      "m": "Say that you cannot explain it.",
-     "f": "Tell them you cannot explain it."
+     "f": "Admit the explaining is beyond you."
     },
     {
      "m": "Take the look from someone who does not follow.",
-     "f": "Take the look of someone who does not follow you."
+     "f": "Let the puzzled look land and keep going."
     }
    ],
    "life": {
@@ -424,7 +424,7 @@
     },
     {
      "m": "You can take your partner's look.",
-     "f": "You can hold your partner's look."
+     "f": "The look on your partner's face stays with you."
     },
     {
      "m": "You would rather a clean end.",
@@ -439,12 +439,12 @@
      "f": "You know how to count what it will cost."
     },
     {
-     "m": "You can sit under the anger.",
-     "f": "You can sit in his anger."
+     "m": "You sit under the anger until it passes.",
+     "f": "His anger comes at you and you hold still."
     },
     {
-     "m": "You can accept someone feeling cheated.",
-     "f": "You can let someone feel cheated and not correct it."
+     "m": "A person who feels cheated is a price you accept.",
+     "f": "You leave someone their disappointment and say nothing."
     },
     {
      "m": "You are learning to speak before the papers.",
@@ -478,7 +478,7 @@
     },
     {
      "m": "The order is what you will regret.",
-     "f": "You will regret the order, not the ending."
+     "f": "The order hurts later, not the ending."
     },
     {
      "m": "Taking a decision alone again will come hard.",
@@ -496,13 +496,13 @@
     },
     {
      "m": "Take the anger of the one who got hurt.",
-     "f": "Take the anger of the one you hurt."
+     "f": "Let the person you hurt be angry at you."
     }
    ],
    "life": {
     "work": {
-     "m": "On the job you closed a partnership on your own, and afterwards the work got quieter and the talk got louder. Name who else was in the partnership.",
-     "f": "On the job you closed a partnership on your own, and afterwards the work got quieter and the talk got louder. Check what the closing took from them."
+     "m": "On the job you closed a partnership alone, and afterwards the work got quieter and the talk got louder. Name who else was in the partnership.",
+     "f": "On the job you closed a partnership alone, and afterwards the work went quiet and the talk got louder. Check what the closing took from them."
     },
     "love": {
      "m": "You ended a partnership on your own, and they heard it from outside the house. Tell them in the house first.",
@@ -625,24 +625,24 @@
      "f": "You would rather be the one who goes."
     },
     {
-     "m": "You can carry the cost of absence.",
-     "f": "You can carry what your absence costs them."
+     "m": "Absence has a cost and you carry it.",
+     "f": "What your absence costs them is yours to carry."
     },
     {
      "m": "You know how to explain it later.",
      "f": "You know how to give the reason later."
     },
     {
-     "m": "You can accept trust getting worn.",
-     "f": "You can let trust wear thin."
+     "m": "You watch the trust wear thin.",
+     "f": "The trust wears and you do not mend it."
     },
     {
      "m": "You can take the blame without answering it.",
      "f": "You can hold the blame and give no answer."
     },
     {
-     "m": "You can live with never being forgiven.",
-     "f": "You can live with not being forgiven."
+     "m": "Being unforgiven is something you survive.",
+     "f": "Forgiveness may never come and you stay."
     },
     {
      "m": "You are learning to give the real number.",
@@ -650,7 +650,7 @@
     },
     {
      "m": "You remember the one who waits pays more than the one who goes.",
-     "f": "You remember that the one who waits pays more than the one who leaves."
+     "f": "The one left waiting pays, and you keep that in mind."
     }
    ],
    "chals": [
@@ -672,7 +672,7 @@
     },
     {
      "m": "The trust will wear thin.",
-     "f": "The trust will wear."
+     "f": "What trust there is wears away."
     },
     {
      "m": "The number you gave will be the regret.",
@@ -690,11 +690,11 @@
     },
     {
      "m": "Call every week.",
-     "f": "Make the call every week."
+     "f": "One call a week, without fail."
     },
     {
      "m": "Take the anger of the one who waited.",
-     "f": "Hear out the anger of the one who waited."
+     "f": "Let the one who waited say it all."
     }
    ],
    "life": {
@@ -816,15 +816,15 @@
     },
     {
      "m": "You can take the hurt of the ones you raised.",
-     "f": "You can take the hurt of the people you raised."
+     "f": "The people you raised can hurt you."
     },
     {
      "m": "You would rather it carried on without you.",
      "f": "You would rather it go on without you than stop with you."
     },
     {
-     "m": "You can carry being called a traitor.",
-     "f": "You can live with the word traitor."
+     "m": "You carry the word traitor without arguing.",
+     "f": "You are called traitor and you keep walking."
     },
     {
      "m": "You know how to hand over the key.",
@@ -832,15 +832,15 @@
     },
     {
      "m": "You can sit under the accusation.",
-     "f": "You can take the accusation."
+     "f": "An accusation comes and you do not flinch."
     },
     {
-     "m": "You can be doubted.",
-     "f": "You can be doubted to your face."
+     "m": "You hear the doubt about your reasons and let it stand.",
+     "f": "Your reasons get doubted to your face."
     },
     {
-     "m": "You can stay away and be at peace.",
-     "f": "You can stay away and be at peace with it."
+     "m": "Distance from the thing leaves you calm.",
+     "f": "You live at a distance and sleep well."
     },
     {
      "m": "You are learning to leave earlier.",
@@ -866,11 +866,11 @@
     },
     {
      "m": "Having your reasons doubted will sting.",
-     "f": "You will have your reasons doubted, and it will sting."
+     "f": "Your reasons will be doubted to your face."
     },
     {
      "m": "The group will change after you.",
-     "f": "The group will change behind you."
+     "f": "The group carries on in a different shape."
     },
     {
      "m": "A day will come with regret in it.",
@@ -878,21 +878,21 @@
     },
     {
      "m": "Building anything again will come hard.",
-     "f": "Building again will be hard."
+     "f": "Starting over will not come easily."
     }
    ],
    "boosts": [
     {
      "m": "Hand the key to someone else.",
-     "f": "Give the key to somebody else."
+     "f": "Put the key in another hand."
     },
     {
      "m": "Say that the time has come to go.",
-     "f": "Say out loud that the time has come to go."
+     "f": "Name the day you are leaving."
     },
     {
      "m": "Let it carry on without you.",
-     "f": "Let it go on without you."
+     "f": "Leave it running after you."
     }
    ],
    "life": {
@@ -1014,15 +1014,15 @@
     },
     {
      "m": "People can resent you for years.",
-     "f": "You can carry people's resentment for years."
+     "f": "Resentment from people lasts years and you carry it."
     },
     {
      "m": "You would rather still be there when it ends.",
-     "f": "You would rather still be there when it is over."
+     "f": "You want to be in the room at the finish."
     },
     {
      "m": "You know what is fair from what is unfair.",
-     "f": "You can tell fair from unfair."
+     "f": "You know fair from unfair at a glance."
     },
     {
      "m": "You can carry the guilt.",
@@ -1033,12 +1033,12 @@
      "f": "You can sit through the same blame twice."
     },
     {
-     "m": "You can accept an apology not being enough.",
-     "f": "You can accept that an apology is not enough."
+     "m": "An apology may not be enough and you take it.",
+     "f": "Words of sorry fall short and you nod."
     },
     {
-     "m": "You can be close while far away.",
-     "f": "You can stay close from a distance."
+     "m": "You keep the tie even at a distance.",
+     "f": "The tie holds across the distance for you."
     },
     {
      "m": "You are learning to listen longer.",
@@ -1056,7 +1056,7 @@
     },
     {
      "m": "Your brother will say it again.",
-     "f": "Your brother will say it to you again."
+     "f": "The same words will come from your brother again."
     },
     {
      "m": "You will carry a guilt that does not lift.",
@@ -1086,11 +1086,11 @@
     },
     {
      "m": "Do not defend.",
-     "f": "Do not defend yourself."
+     "f": "Say nothing back."
     },
     {
      "m": "Sit with him after it.",
-     "f": "Sit with him after it is said."
+     "f": "Stay with him once the words are out."
     }
    ],
    "life": {
@@ -1215,16 +1215,16 @@
      "f": "You know what cannot be changed does not need explaining."
     },
     {
-     "m": "You can take your mother's upset.",
+     "m": "Your mother's upset is yours to sit through.",
      "f": "You can carry your mother's upset."
     },
     {
      "m": "You would rather the new flat.",
-     "f": "You would rather be in the new flat."
+     "f": "The new flat is where you want to be."
     },
     {
      "m": "You can take the look of the one not asked.",
-     "f": "You can hold the look of the one you did not ask."
+     "f": "The look of the one you skipped stays with you."
     },
     {
      "m": "You know how to start in a new place.",
@@ -1240,7 +1240,7 @@
     },
     {
      "m": "You are learning to ask before the next time.",
-     "f": "You are learning to ask before the next move."
+     "f": "Asking first is a habit you are building."
     },
     {
      "m": "You remember a move is not a journey, though it looks like one.",
@@ -1266,7 +1266,7 @@
     },
     {
      "m": "The old flat will close behind you.",
-     "f": "The old flat will close after you go."
+     "f": "The door of the old flat shuts once you leave."
     },
     {
      "m": "The order will be the thing you wish had been different.",
@@ -1284,7 +1284,7 @@
     },
     {
      "m": "Give the reason once.",
-     "f": "Give your reason once."
+     "f": "One reason is enough to give."
     },
     {
      "m": "Take the upset of the one not asked.",
@@ -1402,15 +1402,15 @@
    "traits": [
     {
      "m": "You can say no before anyone asks.",
-     "f": "You can refuse before anyone asks you."
+     "f": "The no comes out before anyone asks."
     },
     {
      "m": "You let what you learned work without you.",
-     "f": "You leave what you learned to work without you."
+     "f": "What you taught keeps running on its own."
     },
     {
      "m": "You take a hurt with no fight in it.",
-     "f": "You can take a hurt that comes with no fight."
+     "f": "A hurt arrives with no fight in it, and you take it."
     },
     {
      "m": "You know the difference between what you love and what is owed.",
@@ -1438,11 +1438,11 @@
     },
     {
      "m": "You learn that a refusal is not a hatred.",
-     "f": "You learn that a refusal is not hate."
+     "f": "A no is not the same as dislike, and you learn it."
     },
     {
      "m": "You think the one you left keeps carrying it.",
-     "f": "You think the one you left still carries it."
+     "f": "The one you left still carries it, in your view."
     }
    ],
    "chals": [
@@ -1460,10 +1460,10 @@
     },
     {
      "m": "You will see the shop doing well without you.",
-     "f": "You will watch the shop do well without you."
+     "f": "The shop will do well and you will hear about it."
     },
     {
-     "m": "You will hear talk about your ingratitude.",
+     "m": "Talk of ingratitude will reach you.",
      "f": "People will talk about how ungrateful you are, and you will hear it."
     },
     {
@@ -1482,7 +1482,7 @@
     },
     {
      "m": "Ask after him later.",
-     "f": "Ask about him later on."
+     "f": "Later, ask how he is doing."
     },
     {
      "m": "Let it open without you.",
@@ -1604,7 +1604,7 @@
     },
     {
      "m": "You take it when nobody asks.",
-     "f": "You take the silence when nobody asks."
+     "f": "You ask nothing and the quiet is what you get."
     },
     {
      "m": "You see the gathering working without you.",
@@ -1650,14 +1650,14 @@
     },
     {
      "m": "You will think somebody should have asked.",
-     "f": "You will think someone should have asked."
+     "f": "The thought that somebody should have asked will come."
     },
     {
      "m": "You will find the gathering running with other people.",
      "f": "The gathering will be going on with other people."
     },
     {
-     "m": "You will mind being read as upset.",
+     "m": "Being read as upset will get under your skin.",
      "f": "You will mind them reading you as upset."
     },
     {
@@ -1665,12 +1665,12 @@
      "f": "The question will feel late when it arrives."
     },
     {
-     "m": "You will keep working on the answer.",
-     "f": "You will keep turning the answer over."
+     "m": "The answer takes you days.",
+     "f": "Your own answer keeps coming back at night."
     },
     {
      "m": "You lose a place for nothing, and it looks like waste.",
-     "f": "You will look at the place you lost and call it waste."
+     "f": "The place you lost will look like waste."
     }
    ],
    "boosts": [
@@ -1680,11 +1680,11 @@
     },
     {
      "m": "Ask after them later.",
-     "f": "Ask after them later on."
+     "f": "Later, ask how they are."
     },
     {
      "m": "Accept that the question came late.",
-     "f": "Accept that the question arrived late."
+     "f": "The question came late, and you accept it."
     }
    ],
    "life": {
@@ -1851,34 +1851,34 @@
      "f": "You will find the street ahead of your family on the news."
     },
     {
-     "m": "You will be ashamed to ask your father's opinion.",
-     "f": "You will be too ashamed to ask your father what he thinks."
+     "m": "Asking your father's opinion will shame you.",
+     "f": "Your father's view will be too hard to ask for."
     },
     {
      "m": "You will see the car on the street every day.",
-     "f": "You will pass the car on the street every day."
+     "f": "The car will be on your street every day."
     },
     {
-     "m": "You will feel what you took from the house.",
+     "m": "What you took from the house will sit on you.",
      "f": "Taking from the house is what will sit on you."
     },
     {
-     "m": "You will hear talk about your hurry.",
+     "m": "Talk about your hurry will reach you.",
      "f": "People will talk about how you hurried, and it will reach you."
     },
     {
      "m": "The money will look like it went fast.",
-     "f": "The money will feel like it went fast."
+     "f": "The money goes fast and you feel it."
     }
    ],
    "boosts": [
     {
      "m": "Do the sum before you sell.",
-     "f": "Work out the sum before you sell."
+     "f": "Count the cost before the sale."
     },
     {
      "m": "Tell your father before the neighbours.",
-     "f": "Tell your father before the street knows."
+     "f": "Your father hears it before the neighbours do."
     },
     {
      "m": "Do not defend the sale.",
@@ -1999,8 +1999,8 @@
      "f": "You can make a decision from another country."
     },
     {
-     "m": "You can tell being there from sending money.",
-     "f": "You can separate being there from sending money."
+     "m": "You know being there is not sending money.",
+     "f": "You keep being there and sending money apart."
     },
     {
      "m": "You carry a right decision that is heavy.",
@@ -2012,15 +2012,15 @@
     },
     {
      "m": "You accept someone needing you while you stay put.",
-     "f": "You can let someone need you and not go."
+     "f": "You let someone need you and still not go."
     },
     {
      "m": "You ask every day and hear the same words.",
-     "f": "You ask every day and get the same words back."
+     "f": "Every day you ask, and the answer does not change."
     },
     {
      "m": "You take the look from the ones who went back.",
-     "f": "You take the look of the ones who went back."
+     "f": "The ones who went back look at you."
     },
     {
      "m": "You sit with the sense of not having done enough.",
@@ -2028,7 +2028,7 @@
     },
     {
      "m": "You stay honest on the phone.",
-     "f": "You keep it honest on the phone."
+     "f": "Nothing is dressed up when you call."
     },
     {
      "m": "A right decision turns out to hurt.",
@@ -2049,7 +2049,7 @@
      "f": "Your uncle's voice down a phone, with you nowhere near: that is what will come."
     },
     {
-     "m": "You will carry the guilt of the right call.",
+     "m": "The guilt of a right call stays on you.",
      "f": "You will carry the guilt of a call that was right."
     },
     {
@@ -2057,16 +2057,16 @@
      "f": "You will see the others go back and you stay."
     },
     {
-     "m": "You will fear you went hard.",
-     "f": "You will fear that you turned hard."
+     "m": "A fear that you went hard will follow you.",
+     "f": "The fear of turning hard will come with you."
     },
     {
      "m": "Money will prove to be no substitute.",
      "f": "Money will feel like no substitute at all."
     },
     {
-     "m": "You will replay the last call.",
-     "f": "You will replay the last call in your head."
+     "m": "The last call comes back at night.",
+     "f": "One call keeps playing in your head."
     }
    ],
    "boosts": [
@@ -2080,7 +2080,7 @@
     },
     {
      "m": "Do not lie on the phone.",
-     "f": "Do not lie to them on the phone."
+     "f": "Keep the truth in your voice on the call."
     }
    ],
    "life": {
@@ -2194,7 +2194,7 @@
    "traits": [
     {
      "m": "You see who needs to leave before they do.",
-     "f": "You see who needs to leave before they see it."
+     "f": "You spot the one who should go before they know."
     },
     {
      "m": "You say the word that opens the road.",
@@ -2214,7 +2214,7 @@
     },
     {
      "m": "You accept him doing well far off.",
-     "f": "You can accept him doing well far away."
+     "f": "His good life at a distance sits fine with you."
     },
     {
      "m": "You sit with his questions about home.",
@@ -2230,7 +2230,7 @@
     },
     {
      "m": "You keep reading about him from a distance.",
-     "f": "You keep reading about him from far off."
+     "f": "You follow his news from where you are."
     },
     {
      "m": "You think the one who went carries you along.",
@@ -2243,7 +2243,7 @@
      "f": "Owing that trip will sit on you."
     },
     {
-     "m": "You will find his place became your job.",
+     "m": "His place becomes your job.",
      "f": "You will find his place has become your job."
     },
     {
@@ -2251,20 +2251,20 @@
      "f": "Word will reach you that you pushed him away."
     },
     {
-     "m": "You will watch him rise while you stay put.",
+     "m": "He rises while you stay where you are.",
      "f": "You will watch him rise from where you still sit."
     },
     {
-     "m": "You will fear he does not come back.",
-     "f": "You will fear that he stays away."
+     "m": "The fear that he stays away will grow.",
+     "f": "Not knowing if he returns will wear you."
     },
     {
      "m": "The word will weigh more afterwards.",
-     "f": "The word will feel heavy afterwards."
+     "f": "Afterwards that word gets heavier."
     },
     {
-     "m": "You will ask yourself if silence was owed.",
-     "f": "You will ask yourself whether you should have kept quiet."
+     "m": "A question about silence will come back.",
+     "f": "The question of keeping quiet returns."
     }
    ],
    "boosts": [
@@ -2392,7 +2392,7 @@
    "traits": [
     {
      "m": "You tell the truth at the last minute.",
-     "f": "You leave the truth until the last minute."
+     "f": "You hold the truth back until the end."
     },
     {
      "m": "You take help without a conversation.",
@@ -2412,7 +2412,7 @@
     },
     {
      "m": "You let someone help while ashamed.",
-     "f": "You can let someone help while you are ashamed."
+     "f": "Help comes to you and shame comes with it."
     },
     {
      "m": "You sit through a goodbye with no words.",
@@ -2424,15 +2424,15 @@
     },
     {
      "m": "You stay a friend after leaving.",
-     "f": "You stay a friend after you leave."
+     "f": "You stay a friend to the one you left."
     },
     {
      "m": "You learn that quiet is not consent.",
-     "f": "You learn that quiet is not agreement."
+     "f": "Quiet is not agreement, and you learn it."
     },
     {
      "m": "You think the one who helped stayed in the bag.",
-     "f": "You think the one who helped is still in the bag."
+     "f": "The one who helped is still in the bag, to you."
     }
    ],
    "chals": [
@@ -2445,7 +2445,7 @@
      "f": "The silence will demand more of you than talking."
     },
     {
-     "m": "You will be ashamed to leave him after the help.",
+     "m": "The help he gave will make the leaving harder.",
      "f": "Leaving him after the help will shame you."
     },
     {
@@ -2453,12 +2453,12 @@
      "f": "Taking something from him is what will stay."
     },
     {
-     "m": "You will remember the bag closing.",
+     "m": "The bag closing will come back to you.",
      "f": "You will see the bag close in your mind."
     },
     {
      "m": "You will hear one word from him months later.",
-     "f": "You will get one word from him months later."
+     "f": "One word from him will arrive months later."
     },
     {
      "m": "The goodbye will feel like a handoff.",
@@ -2472,11 +2472,11 @@
     },
     {
      "m": "Thank him for the quiet.",
-     "f": "Thank him for staying quiet."
+     "f": "His silence deserves your thanks."
     },
     {
      "m": "Do not fill the quiet with words.",
-     "f": "Do not fill the quiet with your own words."
+     "f": "Let the silence stay unfilled."
     }
    ],
    "life": {
@@ -2610,11 +2610,11 @@
     },
     {
      "m": "You take the look from the ones who came.",
-     "f": "You take the look of the ones who came."
+     "f": "The ones who came look at you."
     },
     {
      "m": "You sit with your mother's question on the phone.",
-     "f": "You sit with your mother's question down the phone."
+     "f": "Your mother's question comes down the phone and stays."
     },
     {
      "m": "You accept that the day did not need you.",
@@ -2622,7 +2622,7 @@
     },
     {
      "m": "You stay present in words.",
-     "f": "You keep yourself present in words."
+     "f": "Words are how you stay in the room."
     },
     {
      "m": "A choice shows in the pictures, as it turns out.",
@@ -2647,7 +2647,7 @@
      "f": "People will talk about how you order your life, and you will hear it."
     },
     {
-     "m": "You will mind being blessed from a distance.",
+     "m": "A blessing sent from far off will sting.",
      "f": "The blessing that comes from far off sits badly with you."
     },
     {
@@ -2655,7 +2655,7 @@
      "f": "The call was not yours alone to make, and that is what will sit on you."
     },
     {
-     "m": "You will regret one particular photo.",
+     "m": "One photo will be the one you regret.",
      "f": "There is one photo you will wish you had not seen."
     },
     {
@@ -2796,7 +2796,7 @@
     },
     {
      "m": "You carry being a stranger in your own house.",
-     "f": "You carry feeling like a stranger in your own house."
+     "f": "In your own house you feel like a visitor."
     },
     {
      "m": "You tell the sound from the meaning.",
@@ -2828,7 +2828,7 @@
     },
     {
      "m": "You think what you learned stayed with you.",
-     "f": "You think what you learned stayed in you."
+     "f": "What you learned stays inside you, you think."
     }
    ],
    "chals": [
@@ -2837,7 +2837,7 @@
      "f": "You will feel yourself becoming a stranger."
     },
     {
-     "m": "You will find your family's words heavy.",
+     "m": "Your family's words will come out heavy.",
      "f": "Your family's words will come, and they will sit heavy."
     },
     {
@@ -2853,8 +2853,8 @@
      "f": "Talk of how you have changed will get back to you."
     },
     {
-     "m": "You will write an old word to get back.",
-     "f": "You will put an old word on paper to find your way back."
+     "m": "An old word goes on paper to find the way back.",
+     "f": "Paper holds one old word that leads you home."
     },
     {
      "m": "The road will turn up inside your tongue.",
@@ -2864,7 +2864,7 @@
    "boosts": [
     {
      "m": "Learn without dropping the first.",
-     "f": "Learn it without dropping the first one."
+     "f": "Add the new thing and keep the old."
     },
     {
      "m": "Write one old word a day.",
@@ -3026,7 +3026,7 @@
     },
     {
      "m": "You think what you sent stayed with them.",
-     "f": "You think the money you sent stayed with them."
+     "f": "What you sent is still with them, in your mind."
     }
    ],
    "chals": [
@@ -3039,7 +3039,7 @@
      "f": "The call will open with the account."
     },
     {
-     "m": "You will carry the guilt of being far.",
+     "m": "The guilt of being far will stay with you.",
      "f": "Being far will leave a guilt you carry."
     },
     {
@@ -3052,17 +3052,17 @@
     },
     {
      "m": "The quiet will do for an answer.",
-     "f": "The quiet will feel like an answer."
+     "f": "Silence will have to pass for an answer."
     },
     {
-     "m": "You will add up a year of sending.",
+     "m": "The year of sending gets counted twice.",
      "f": "You will count up a whole year of sending."
     }
    ],
    "boosts": [
     {
      "m": "Send knowing what it is for.",
-     "f": "Send, and know what it is for."
+     "f": "Know what the money is for before it goes."
     },
     {
      "m": "Ask about the people before the account.",
@@ -3196,7 +3196,7 @@
     },
     {
      "m": "You tell a home from a spot.",
-     "f": "You know a home from a spot."
+     "f": "A home and a spot are different things to you."
     },
     {
      "m": "You can sit anywhere.",
@@ -3204,7 +3204,7 @@
     },
     {
      "m": "You sit through their questions about the absence.",
-     "f": "You sit through the questions about your absence."
+     "f": "You take the questions about why you were gone."
     },
     {
      "m": "You take being told what you missed.",
@@ -3245,11 +3245,11 @@
      "f": "From here the year goes fast, and that is the surprise."
     },
     {
-     "m": "You will be ashamed to say you mind.",
-     "f": "Saying you mind will shame you."
+     "m": "Saying you mind will shame you.",
+     "f": "It will be hard to say that you mind."
     },
     {
-     "m": "You will take a harmless question badly.",
+     "m": "A harmless question will land badly on you.",
      "f": "A harmless question will land on you and sting."
     },
     {
@@ -3264,7 +3264,7 @@
     },
     {
      "m": "Ask about the small things.",
-     "f": "Ask about the small things nobody mentions."
+     "f": "Ask about what nobody thinks to ask."
     },
     {
      "m": "Do not claim your place.",
@@ -3382,11 +3382,11 @@
    "traits": [
     {
      "m": "You hear a wrong story about yourself and stay quiet.",
-     "f": "You hear a wrong story about yourself and say nothing."
+     "f": "A wrong story about you goes uncorrected."
     },
     {
      "m": "You know a correction does not travel.",
-     "f": "You know a correction does not reach them."
+     "f": "A correction never catches up, and you know it."
     },
     {
      "m": "You accept that people need a story.",
@@ -3398,7 +3398,7 @@
     },
     {
      "m": "You carry your name being said wrong.",
-     "f": "You carry hearing your name said wrong."
+     "f": "Your name said wrongly stays with you."
     },
     {
      "m": "You sit through being pitied.",
@@ -3431,19 +3431,19 @@
      "f": "A story that is not true will reach you, about you."
     },
     {
-     "m": "You will see people defend you badly.",
+     "m": "People will defend you badly and it shows.",
      "f": "You will watch people defend you badly."
     },
     {
-     "m": "You will feel your name changed.",
+     "m": "Your name comes back changed from their mouths.",
      "f": "Your name will feel changed by it."
     },
     {
-     "m": "You will be ashamed to correct it.",
+     "m": "Correcting it will feel like too much.",
      "f": "Correcting it will shame you."
     },
     {
-     "m": "You will mind somebody's pity.",
+     "m": "Somebody's pity will sit badly with you.",
      "f": "Somebody's pity will land on you and you will mind it."
     },
     {
@@ -3451,7 +3451,7 @@
      "f": "You will find the story got to your family first."
     },
     {
-     "m": "You will go quiet again next time.",
+     "m": "Next time you stay quiet again.",
      "f": "The next time it happens you will say nothing again."
     }
    ],
@@ -3592,7 +3592,7 @@
     },
     {
      "m": "You can tell the difference between defending someone and exposing them.",
-     "f": "You know the difference between defending someone and exposing them."
+     "f": "Defending and exposing look different to you."
     },
     {
      "m": "You can explain without cutting.",
@@ -3600,7 +3600,7 @@
     },
     {
      "m": "You sit through the quiet after the explaining.",
-     "f": "You sit through the quiet that comes after the explaining."
+     "f": "The quiet after the explaining is yours to bear."
     },
     {
      "m": "You take being told you broke a confidence.",
@@ -3620,43 +3620,43 @@
     },
     {
      "m": "You think the one who stayed quiet was wiser.",
-     "f": "You think the one who said nothing was wiser."
+     "f": "The one who kept silent looks wiser to you."
     }
    ],
    "chals": [
     {
      "m": "You will lose people for telling the truth.",
-     "f": "You will lose people over telling the truth."
+     "f": "Telling the truth will cost you people."
     },
     {
-     "m": "You will find the room quiet and cold.",
-     "f": "You will walk into a room that is quiet and cold."
+     "m": "The room goes quiet and cold.",
+     "f": "A quiet, cold room will be waiting for you."
     },
     {
-     "m": "You will hear that you exposed someone.",
+     "m": "Word of what you exposed will travel.",
      "f": "It will be said that you exposed someone."
     },
     {
-     "m": "You will feel you should have stayed quiet.",
+     "m": "Staying quiet will look wiser afterwards.",
      "f": "You will wish you had stayed quiet."
     },
     {
-     "m": "You will see the colleague at a distance.",
-     "f": "You will see the colleague from across the room."
+     "m": "The colleague keeps to the other side of the room.",
+     "f": "Across the room the colleague looks away."
     },
     {
      "m": "You will regret the first sentence.",
      "f": "The first sentence is the one you will wish you had not said."
     },
     {
-     "m": "You will ask if the explaining was for you.",
-     "f": "You will ask yourself who the explaining was for."
+     "m": "A question about who it was for will come back.",
+     "f": "The question of who it was for will return."
     }
    ],
    "boosts": [
     {
      "m": "Say the truth once.",
-     "f": "Say the true thing, once."
+     "f": "One telling of it is enough."
     },
     {
      "m": "Do not expose anyone further.",
@@ -3664,7 +3664,7 @@
     },
     {
      "m": "Accept that the room will cool.",
-     "f": "Accept that the room will go cold."
+     "f": "Let the room turn cold without fighting it."
     }
    ],
    "life": {
@@ -3790,11 +3790,11 @@
     },
     {
      "m": "You tell pity from demand.",
-     "f": "You know pity from a demand."
+     "f": "A demand and pity are not the same to you."
     },
     {
      "m": "You can lie on the phone in a steady voice.",
-     "f": "You can lie down a phone in a steady voice."
+     "f": "Your voice stays level while you lie on the phone."
     },
     {
      "m": "You sit through a night that is not yours.",
@@ -3818,7 +3818,7 @@
     },
     {
      "m": "You think the silence kept you outside.",
-     "f": "You think your silence kept you outside."
+     "f": "Your silence kept you outside, you think."
     }
    ],
    "chals": [
@@ -3828,22 +3828,22 @@
     },
     {
      "m": "You will lie in a steady voice.",
-     "f": "You will lie with a steady voice."
+     "f": "The lie comes out in a steady voice."
     },
     {
-     "m": "You will hear your family minded learning late.",
+     "m": "Your family will mind that they learned late.",
      "f": "Your family minded being told late, and it will get back to you."
     },
     {
-     "m": "You will fear someone noticing.",
+     "m": "A fear of being noticed will follow you.",
      "f": "Someone noticing is what you will fear."
     },
     {
-     "m": "You will feel the quiet took something.",
+     "m": "The quiet will have taken something from you.",
      "f": "The quiet will feel like it took something from you."
     },
     {
-     "m": "You will remember one particular night.",
+     "m": "One night will stay with you.",
      "f": "One night will stay with you more than the others."
     },
     {
@@ -3976,7 +3976,7 @@
    "traits": [
     {
      "m": "You pay when you cannot afford it.",
-     "f": "You pay when you cannot afford to."
+     "f": "You pay even when the money is not there."
     },
     {
      "m": "You accept that a debt has a clock.",
@@ -3988,7 +3988,7 @@
     },
     {
      "m": "You tell a right from a demand.",
-     "f": "You know a right from a demand."
+     "f": "A demand is not a right, and you see it."
     },
     {
      "m": "You can ask for time.",
@@ -4025,15 +4025,15 @@
      "f": "Paying twice is what will sit on you."
     },
     {
-     "m": "You will find your pocket empty after.",
-     "f": "Your pocket will be empty afterwards."
+     "m": "Your pocket will be empty after it.",
+     "f": "After it, your pocket has nothing in it."
     },
     {
      "m": "You will be ashamed to ask for time.",
      "f": "Asking for time will shame you."
     },
     {
-     "m": "You will mind the timing of it.",
+     "m": "The timing of it will sit badly with you.",
      "f": "You will mind when it was asked."
     },
     {
@@ -4041,11 +4041,11 @@
      "f": "The lender will feel like he never understood."
     },
     {
-     "m": "You will carry the guilt of going.",
-     "f": "You will carry the guilt of having gone."
+     "m": "The guilt of going stays with you.",
+     "f": "The guilt of having gone will stay with you."
     },
     {
-     "m": "You will keep counting what is left.",
+     "m": "You count what is left every week.",
      "f": "You will count what is left over and over."
     }
    ],
@@ -4056,7 +4056,7 @@
     },
     {
      "m": "Ask for time if you need it.",
-     "f": "Ask for time when you need it."
+     "f": "Say you need longer, and ask for it."
     },
     {
      "m": "Do not mind the timing.",
@@ -4174,7 +4174,7 @@
    "traits": [
     {
      "m": "You can refuse an open door.",
-     "f": "You can turn down an open door."
+     "f": "You can leave an open door and walk past."
     },
     {
      "m": "You accept the road becoming one road.",
@@ -4186,7 +4186,7 @@
     },
     {
      "m": "You tell a chance from a return.",
-     "f": "You know a chance from a return."
+     "f": "A chance looks different to you than a return."
     },
     {
      "m": "You can say no without a fight.",
@@ -4214,7 +4214,7 @@
     },
     {
      "m": "You think refusing left you outside.",
-     "f": "You think the no left you outside."
+     "f": "Refusing is what put you outside, you think."
     }
    ],
    "chals": [
@@ -4223,15 +4223,15 @@
      "f": "You will feel the door close behind you."
     },
     {
-     "m": "You will see someone else take the offer.",
-     "f": "You will watch someone else take the offer."
+     "m": "Somebody else will take the offer.",
+     "f": "Somebody else takes the offer in your place."
     },
     {
      "m": "Talk of you getting proud will reach you.",
      "f": "People will say you have got proud."
     },
     {
-     "m": "You will feel going back got hard.",
+     "m": "Going back gets harder every year.",
      "f": "The way back getting harder is how it will land."
     },
     {
@@ -4239,12 +4239,12 @@
      "f": "You will be afraid of regret in a few years."
     },
     {
-     "m": "You will mind seeing who took it.",
+     "m": "Seeing who took it will bother you.",
      "f": "Seeing who took it sits badly with you."
     },
     {
      "m": "The question of agreeing will come back.",
-     "f": "You will come back to the question of agreeing."
+     "f": "The question of agreeing keeps returning."
     }
    ],
    "boosts": [
@@ -4254,7 +4254,7 @@
     },
     {
      "m": "Do not explain it away.",
-     "f": "Do not talk it away afterwards."
+     "f": "Let it stand without a reason."
     },
     {
      "m": "Accept that the road is one road.",
@@ -4372,11 +4372,11 @@
    "traits": [
     {
      "m": "You are glad from a distance.",
-     "f": "You are glad from far off."
+     "f": "You are glad for them from far off."
     },
     {
      "m": "You accept a joy arriving short.",
-     "f": "You accept a joy that arrives short."
+     "f": "A short joy is still joy you take."
     },
     {
      "m": "Being absent is a weight you keep.",
@@ -4384,7 +4384,7 @@
     },
     {
      "m": "You tell gladness from presence.",
-     "f": "You know gladness from presence."
+     "f": "Gladness in someone is not the same as presence."
     },
     {
      "m": "You can bless it in a clear voice.",
@@ -4421,7 +4421,7 @@
      "f": "Not being there is how it will feel."
     },
     {
-     "m": "You will find a screen is no substitute.",
+     "m": "A screen will not stand in for the room.",
      "f": "A screen will not be a substitute."
     },
     {
@@ -4429,12 +4429,12 @@
      "f": "Stories about a day you missed will come to you."
     },
     {
-     "m": "You will mind the boy looking at someone else.",
+     "m": "The boy looks at somebody else and it stings.",
      "f": "When the boy looks at someone else, it will bother you."
     },
     {
      "m": "Saying what you feel will feel too much.",
-     "f": "Saying what you feel will be too much."
+     "f": "What you feel will be too much to say."
     },
     {
      "m": "The first video will come back to you.",
@@ -4578,15 +4578,15 @@
     },
     {
      "m": "You carry having hidden it.",
-     "f": "You carry having kept it hidden."
+     "f": "The hiding of it stays on you."
     },
     {
      "m": "You tell hope from hanging on.",
-     "f": "You know hope from hanging on."
+     "f": "Hanging on and hope feel different to you."
     },
     {
      "m": "You can finish without announcing it.",
-     "f": "You can finish a thing without announcing it."
+     "f": "You can finish and say nothing about it."
     },
     {
      "m": "You sit through the question if anyone saw.",
@@ -4598,11 +4598,11 @@
     },
     {
      "m": "You accept the drawer is empty now.",
-     "f": "You accept the drawer stays empty."
+     "f": "The empty drawer is a fact you take."
     },
     {
      "m": "You keep remembering the shape of it.",
-     "f": "You keep seeing the shape of it."
+     "f": "The shape of it comes back to you."
     },
     {
      "m": "Going back is a decision, not a paper.",
@@ -4610,7 +4610,7 @@
     },
     {
      "m": "You think throwing it away kept you quiet.",
-     "f": "You think throwing it away is what kept you quiet."
+     "f": "Throwing it away bought you quiet, you think."
     }
    ],
    "chals": [
@@ -4619,15 +4619,15 @@
      "f": "The hope goes out with the ticket, and you will notice it."
     },
     {
-     "m": "You will think of the ticket later.",
-     "f": "The ticket will come back to you later."
+     "m": "The ticket will come to mind later.",
+     "f": "Later, the ticket will surface again."
     },
     {
-     "m": "You will hear that you got cold.",
+     "m": "Word will get round that you went cold.",
      "f": "Somebody will tell you that you went cold."
     },
     {
-     "m": "You will mind the empty drawer.",
+     "m": "The empty drawer will bother you.",
      "f": "An empty drawer will get to you."
     },
     {
@@ -4635,7 +4635,7 @@
      "f": "Asking yourself why is what you will fear."
     },
     {
-     "m": "You will feel the decision was made alone.",
+     "m": "The decision was made alone, and it shows.",
      "f": "Making the decision alone is what will sit on you."
     },
     {
@@ -4650,7 +4650,7 @@
     },
     {
      "m": "Do not hide the reason.",
-     "f": "Do not hide the reason from them."
+     "f": "Give them the reason straight."
     },
     {
      "m": "Accept the empty drawer.",
@@ -4784,7 +4784,7 @@
     },
     {
      "m": "You can give directions with no map.",
-     "f": "You can give directions without a map."
+     "f": "A map is not needed when you explain the way."
     },
     {
      "m": "You sit through the newcomers' questions.",
@@ -4804,7 +4804,7 @@
     },
     {
      "m": "You learn that belonging gets built.",
-     "f": "You learn that belonging is built slowly."
+     "f": "Belonging takes time, and you learn it."
     },
     {
      "m": "You think the one giving directions is still a stranger.",
@@ -4821,7 +4821,7 @@
      "f": "Your own voice will come out with a new accent."
     },
     {
-     "m": "You will hear someone from home ask you to come back.",
+     "m": "Somebody from home will ask you to come back.",
      "f": "Someone from home will ask you back, and the ask will reach you."
     },
     {
@@ -4833,11 +4833,11 @@
      "f": "The first place will feel a long way off."
     },
     {
-     "m": "You will mind being taken for a stranger.",
-     "f": "Being taken for a stranger will bother you."
+     "m": "Being taken for a stranger will sting.",
+     "f": "To be read as a stranger will hurt."
     },
     {
-     "m": "You will ask whether this became home.",
+     "m": "The question of home will come back.",
      "f": "You will ask yourself whether this has become home."
     }
    ],
@@ -4966,7 +4966,7 @@
    "traits": [
     {
      "m": "You make small decisions that mean a lot.",
-     "f": "You make small decisions that carry a lot."
+     "f": "Small decisions carry a lot for you."
     },
     {
      "m": "You made a promise with that bed, and it sits on you.",
@@ -4978,11 +4978,11 @@
     },
     {
      "m": "You tell moving from settling.",
-     "f": "You know moving from settling."
+     "f": "Moving is not settling, and you know it."
     },
     {
      "m": "You can be glad about something small.",
-     "f": "You can be glad over something small."
+     "f": "Something small can make you glad."
     },
     {
      "m": "You sit through questions about intent.",
@@ -4994,7 +4994,7 @@
     },
     {
      "m": "You accept the room is yours now.",
-     "f": "You accept the room as yours."
+     "f": "The room belongs to you now, and you take it."
     },
     {
      "m": "You keep remembering the first night there.",
@@ -5016,14 +5016,14 @@
     },
     {
      "m": "You will find yourself explaining why.",
-     "f": "You will catch yourself explaining why."
+     "f": "You catch yourself giving reasons."
     },
     {
-     "m": "You will hear that you are from here now.",
+     "m": "People will say you belong here now.",
      "f": "Word will reach you that you belong here now."
     },
     {
-     "m": "You will mind it being called a passing thing.",
+     "m": "It being called a passing thing will sting.",
      "f": "It being called a passing thing sits badly with you."
     },
     {
@@ -5032,11 +5032,11 @@
     },
     {
      "m": "The old bed will come back to you.",
-     "f": "You will think about the old bed."
+     "f": "The old bed returns to you at odd hours."
     },
     {
-     "m": "You will ask whether it was a decision.",
-     "f": "You will wonder whether it counted as deciding."
+     "m": "The question of whether it counted will come back.",
+     "f": "The question of counting will stay open."
     }
    ],
    "boosts": [
@@ -5176,11 +5176,11 @@
     },
     {
      "m": "You tell pity from a judgement.",
-     "f": "You know pity from a judgement."
+     "f": "Pity and judgement are different to you."
     },
     {
      "m": "You can open your house without fear.",
-     "f": "You can open your house with no fear."
+     "f": "Your door can stand open and you are calm."
     },
     {
      "m": "You sit through a long silence.",
@@ -5217,11 +5217,11 @@
      "f": "The story he told once he got back will reach you."
     },
     {
-     "m": "You will be ashamed to explain.",
+     "m": "Explaining will feel like an apology.",
      "f": "Explaining will shame you."
     },
     {
-     "m": "You will mind the quiet.",
+     "m": "The quiet after he goes will bother you.",
      "f": "The quiet will get to you."
     },
     {
@@ -5230,7 +5230,7 @@
     },
     {
      "m": "You will remember the two cups.",
-     "f": "You will think about the two cups."
+     "f": "The two cups will stay in your mind."
     },
     {
      "m": "Hiding something is what you will wonder about.",
@@ -5244,7 +5244,7 @@
     },
     {
      "m": "Do not explain.",
-     "f": "Do not explain anything."
+     "f": "Keep the explaining out of it."
     },
     {
      "m": "Ask after him once he has gone.",
@@ -5374,11 +5374,11 @@
     },
     {
      "m": "You tell missing home from going home.",
-     "f": "You know missing home from going home."
+     "f": "Missing home is not going home, and you know it."
     },
     {
      "m": "You can close an app with no drama.",
-     "f": "You can close an app without any drama."
+     "f": "You shut the app and nothing is made of it."
     },
     {
      "m": "You sit through your own question later.",
@@ -5402,7 +5402,7 @@
     },
     {
      "m": "You think being able kept you a traveller.",
-     "f": "You think being able still leaves you a traveller."
+     "f": "Being able is what makes you a traveller, you think."
     }
    ],
    "chals": [
@@ -5411,7 +5411,7 @@
      "f": "A chance going past you is how it will land."
     },
     {
-     "m": "You will find yourself opening it again.",
+     "m": "Your hand goes back to the ticket again.",
      "f": "You will catch yourself opening it again."
     },
     {
@@ -5419,8 +5419,8 @@
      "f": "Somebody will tell you that you are becoming a stranger."
     },
     {
-     "m": "You will mind being asked why.",
-     "f": "You will mind when they ask why."
+     "m": "Being asked why will sit badly.",
+     "f": "Their asking why will get under your skin."
     },
     {
      "m": "You will feel the ability was heavy.",
@@ -5431,8 +5431,8 @@
      "f": "You will remember the ticket number."
     },
     {
-     "m": "You will ask if you should have gone.",
-     "f": "You will ask yourself whether you should have gone."
+     "m": "The question of going will come back.",
+     "f": "Whether you should have gone keeps returning."
     }
    ],
    "boosts": [
@@ -5442,7 +5442,7 @@
     },
     {
      "m": "Do not announce the decision.",
-     "f": "Do not announce the decision to anyone."
+     "f": "Keep the decision to yourself."
     },
     {
      "m": "Accept that being able is not an order.",
@@ -5572,11 +5572,11 @@
     },
     {
      "m": "You tell asking from arriving.",
-     "f": "You know asking from arriving."
+     "f": "You keep asking and arriving apart."
     },
     {
      "m": "You can stay patient while explaining.",
-     "f": "You can stay patient through the explaining."
+     "f": "You stay patient while you walk them through it."
     },
     {
      "m": "You sit through a call in the middle of the night.",
@@ -5592,7 +5592,7 @@
     },
     {
      "m": "You keep explaining the same thing again.",
-     "f": "You keep explaining the same thing over."
+     "f": "You explain the same thing more than once."
     },
     {
      "m": "You learn that closeness gets made daily.",
@@ -5613,19 +5613,19 @@
      "f": "You will find the call has taken the room's place."
     },
     {
-     "m": "You will mind a call at the wrong hour.",
+     "m": "A call at the wrong hour will bother you.",
      "f": "A call at a bad hour will get to you."
     },
     {
-     "m": "You will feel a screen is not enough.",
+     "m": "A screen is not enough, and you feel it.",
      "f": "The screen giving you too little is what will sit on you."
     },
     {
-     "m": "You will be ashamed to cut a call short.",
-     "f": "Cutting a call short will shame you."
+     "m": "Cutting a call short will shame you.",
+     "f": "A call cut short will leave you ashamed."
     },
     {
-     "m": "You will keep explaining the same thing.",
+     "m": "The same thing gets explained every week.",
      "f": "You will explain the same thing again and again."
     },
     {
@@ -5636,7 +5636,7 @@
    "boosts": [
     {
      "m": "Teach it without hurrying.",
-     "f": "Teach it without rushing her."
+     "f": "Go slow when you show her how."
     },
     {
      "m": "Take the call at any hour.",
@@ -5644,7 +5644,7 @@
     },
     {
      "m": "Say you are glad of the voice.",
-     "f": "Say you are glad to hear the voice."
+     "f": "Tell her the voice does you good."
     }
    ],
    "life": {
@@ -5758,7 +5758,7 @@
    "traits": [
     {
      "m": "You give to whoever needs to leave.",
-     "f": "You give to whoever needs to go."
+     "f": "Whoever needs to leave gets your help."
     },
     {
      "m": "You accept the road repeating itself.",
@@ -5770,11 +5770,11 @@
     },
     {
      "m": "You tell helping from pushing.",
-     "f": "You know helping from pushing."
+     "f": "You feel the line between helping and pushing."
     },
     {
      "m": "You can say what you know without scaring him.",
-     "f": "You can say what you know without frightening him."
+     "f": "You can hand him the truth and keep him calm."
     },
     {
      "m": "You sit through his gladness as he goes.",
@@ -5808,7 +5808,7 @@
     },
     {
      "m": "You will find yourself where the one who left stood.",
-     "f": "You will end up in the spot the one who left left."
+     "f": "You will end up in the spot the one who left stood in."
     },
     {
      "m": "Talk of pushing him to it will reach you.",
@@ -5819,16 +5819,16 @@
      "f": "His gladness on the way out will bother you."
     },
     {
-     "m": "You will feel the words will not help.",
+     "m": "The words will not help, and you feel it.",
      "f": "Words not helping is how it will land."
     },
     {
-     "m": "You will remember his first month.",
+     "m": "His first month will come back to you.",
      "f": "You will think about his first month."
     },
     {
-     "m": "You will ask if you should have stopped him.",
-     "f": "You will ask yourself whether you should have stopped him."
+     "m": "The question of stopping him will return.",
+     "f": "Whether you should have stopped him keeps returning."
     }
    ],
    "boosts": [
@@ -5838,7 +5838,7 @@
     },
     {
      "m": "Say what you know once.",
-     "f": "Say what you know one time."
+     "f": "One clear telling is enough for him."
     },
     {
      "m": "Do not try to stop him.",
@@ -5960,7 +5960,7 @@
     },
     {
      "m": "You accept that the place you left remembers you well.",
-     "f": "You accept that the place you left remembers you kindly."
+     "f": "The place you left still speaks well of you."
     },
     {
      "m": "You carry the belief that you were worth less than you got.",
@@ -5996,7 +5996,7 @@
     },
     {
      "m": "You think leaving kept you in their minds.",
-     "f": "You think leaving is what kept you in their minds."
+     "f": "Leaving is what kept you in their minds, you think."
     }
    ],
    "chals": [
@@ -6005,7 +6005,7 @@
      "f": "Deserving more than they gave is what will stay."
     },
     {
-     "m": "You will read it again months later.",
+     "m": "Months later the letter gets read again.",
      "f": "You will read it again after months."
     },
     {
@@ -6017,7 +6017,7 @@
      "f": "The praise coming late will bother you."
     },
     {
-     "m": "You will feel words give nothing back.",
+     "m": "The words give nothing back to you.",
      "f": "The words will give you nothing back, and you will feel it."
     },
     {
@@ -6026,7 +6026,7 @@
     },
     {
      "m": "Staying will be the thing you turn over.",
-     "f": "You will turn over the question of staying."
+     "f": "The question of staying turns over in your head."
     }
    ],
    "boosts": [
@@ -6154,7 +6154,7 @@
    "traits": [
     {
      "m": "You tell the truth to people who want a story.",
-     "f": "You tell the truth to people who came for a story."
+     "f": "The people who came for a story get the truth."
     },
     {
      "m": "You accept the enthusiasm breaking.",
@@ -6166,11 +6166,11 @@
     },
     {
      "m": "You tell encouraging from promising.",
-     "f": "You know encouraging from promising."
+     "f": "Encouraging is not promising, and you keep them apart."
     },
     {
      "m": "You can explain the price without frightening them.",
-     "f": "You can explain the price without frightening anyone."
+     "f": "You can name the price without scaring them off."
     },
     {
      "m": "You sit through the quiet after it.",
@@ -6194,7 +6194,7 @@
     },
     {
      "m": "You think saying it left you responsible.",
-     "f": "You think saying it made you responsible."
+     "f": "Saying it made you responsible, you think."
     }
    ],
    "chals": [
@@ -6204,14 +6204,14 @@
     },
     {
      "m": "You will see the faces change.",
-     "f": "You will watch the faces change."
+     "f": "The faces will change as you talk."
     },
     {
      "m": "Talk of letting them down will reach you.",
      "f": "Word will reach you that you let them down."
     },
     {
-     "m": "You will mind if nobody goes because of it.",
+     "m": "Nobody going because of it will bother you.",
      "f": "Your words keeping them home sits badly with you."
     },
     {
@@ -6223,8 +6223,8 @@
      "f": "You will wonder whether you should have softened it."
     },
     {
-     "m": "You will remember one face in the room.",
-     "f": "You will keep one face in the room in mind."
+     "m": "One face in the room will stay with you.",
+     "f": "One face in that room stays with you."
     }
    ],
    "boosts": [
@@ -6238,7 +6238,7 @@
     },
     {
      "m": "Let them choose.",
-     "f": "Let them choose for themselves."
+     "f": "Leave the choice in their hands."
     }
    ],
    "life": {
@@ -6356,7 +6356,7 @@
     },
     {
      "m": "You accept news arriving late.",
-     "f": "You accept that news arrives late."
+     "f": "Late news is something you take."
     },
     {
      "m": "Not being there stays on you.",
@@ -6364,11 +6364,11 @@
     },
     {
      "m": "You tell presence from loyalty.",
-     "f": "You know presence from loyalty."
+     "f": "You learn that loyalty and presence do not always come together."
     },
     {
      "m": "You can call his family from far off.",
-     "f": "You can call his family from far away."
+     "f": "His family is a call away from where you are."
     },
     {
      "m": "You sit with what distance takes.",
@@ -6401,28 +6401,28 @@
      "f": "You will feel your absence like a weight."
     },
     {
-     "m": "You will hear the funeral finished.",
+     "m": "Word of the funeral will arrive after it.",
      "f": "Somebody will tell you the funeral is over."
     },
     {
-     "m": "You will mind not having seen him.",
-     "f": "Not having seen him will bother you."
+     "m": "Not having seen him will sit on you.",
+     "f": "The fact that you never saw him will weigh."
     },
     {
-     "m": "You will feel distance took something.",
+     "m": "The miles took something, and you feel it.",
      "f": "The miles taking something is how it will land."
     },
     {
-     "m": "You will be afraid to call.",
-     "f": "You will be afraid to make the call."
+     "m": "The phone will feel too heavy to lift.",
+     "f": "Making the call will take more than you have."
     },
     {
      "m": "You will remember the last call.",
-     "f": "You will think about the last call."
+     "f": "The last call will stay with you."
     },
     {
-     "m": "You will ask if you should have gone back sooner.",
-     "f": "You will ask yourself whether you should have gone back sooner."
+     "m": "The question of going back sooner will come.",
+     "f": "Whether you should have gone back sooner stays."
     }
    ],
    "boosts": [
@@ -6432,11 +6432,11 @@
     },
     {
      "m": "Do not apologise for the absence.",
-     "f": "Do not apologise for being away."
+     "f": "Do not say sorry for the time you were gone."
     },
     {
      "m": "Remember his voice as it was.",
-     "f": "Remember his voice the way it was."
+     "f": "Keep the sound of his voice in your head."
     }
    ],
    "life": {
@@ -6550,7 +6550,7 @@
    "traits": [
     {
      "m": "You can explain when the question is right.",
-     "f": "You can explain once the question is right."
+     "f": "You can wait for the right question to explain."
     },
     {
      "m": "You accept that understanding is not change.",
@@ -6562,7 +6562,7 @@
     },
     {
      "m": "You tell understanding from agreement.",
-     "f": "You know understanding from agreement."
+     "f": "Understanding and agreement are different to you."
     },
     {
      "m": "You can tell it and blame nobody.",
@@ -6582,7 +6582,7 @@
     },
     {
      "m": "You thank him for the question.",
-     "f": "You thank him for asking it."
+     "f": "You are grateful that he asked."
     },
     {
      "m": "You learn that explaining is for you.",
@@ -6590,7 +6590,7 @@
     },
     {
      "m": "You think being understood left something with you.",
-     "f": "You think being understood left something in you."
+     "f": "Being understood left something behind in you."
     }
    ],
    "chals": [
@@ -6599,7 +6599,7 @@
      "f": "How late it came is what will stay with you."
     },
     {
-     "m": "You will mind that nothing changed.",
+     "m": "Nothing changing will sit badly with you.",
      "f": "You will mind when nothing changes."
     },
     {
@@ -6608,25 +6608,25 @@
     },
     {
      "m": "Asking if he understood will feel too much.",
-     "f": "Asking whether he understood will be too much."
+     "f": "The question of whether he understood will not come out."
     },
     {
-     "m": "You will feel you need to explain again.",
-     "f": "You will want to explain it again."
+     "m": "The need to explain again will come back.",
+     "f": "The wish to explain it again will come."
     },
     {
      "m": "The cold cup will come back to you.",
      "f": "You will think about the cold cup."
     },
     {
-     "m": "You will ask whether it was for you.",
-     "f": "You will wonder whether you explained for yourself."
+     "m": "The question of who it was for will stay.",
+     "f": "Whether you explained for yourself stays open."
     }
    ],
    "boosts": [
     {
      "m": "Explain when the question is right.",
-     "f": "Explain once the question is right."
+     "f": "Wait for the right question, then explain."
     },
     {
      "m": "Do not blame.",
@@ -6634,7 +6634,7 @@
     },
     {
      "m": "Thank him for asking.",
-     "f": "Thank him for the question."
+     "f": "Let him know the question mattered."
     }
    ],
    "life": {
@@ -6760,11 +6760,11 @@
     },
     {
      "m": "You tell roots from a road.",
-     "f": "You know roots from a road."
+     "f": "A road is not roots, and you know the gap."
     },
     {
      "m": "You can be glad with no approval.",
-     "f": "You can be glad without anyone's approval."
+     "f": "Gladness does not need anyone to approve."
     },
     {
      "m": "Their questions keep coming back.",
@@ -6784,7 +6784,7 @@
     },
     {
      "m": "You learn that roots get built again.",
-     "f": "You learn that roots can be built again."
+     "f": "Roots grow back, and you learn it."
     },
     {
      "m": "You think choosing it left you responsible.",
@@ -6801,23 +6801,23 @@
      "f": "The old questions from home will reach you."
     },
     {
-     "m": "You will feel your son is far from your origin.",
+     "m": "Your son will feel far from where you began.",
      "f": "How far your son is from where you began is what will stay."
     },
     {
      "m": "Explaining why will feel too much.",
-     "f": "Explaining why will be too much."
+     "f": "The why will be too much to explain."
     },
     {
      "m": "Talk of cutting something off will reach you.",
      "f": "Talk of having cut something off will come to you."
     },
     {
-     "m": "You will remember the first name in the family.",
+     "m": "The first name in the family will come back.",
      "f": "You will think about the first name in the family."
     },
     {
-     "m": "You will ask if you should have consulted.",
+     "m": "The question of consulting will come back.",
      "f": "You will ask yourself whether you should have consulted."
     }
    ],
@@ -6832,7 +6832,7 @@
     },
     {
      "m": "Do not apologise for the name.",
-     "f": "Do not apologise for the name you chose."
+     "f": "The name stays, and you do not say sorry."
     }
    ],
    "life": {
@@ -6946,7 +6946,7 @@
    "traits": [
     {
      "m": "You can sit in a place that became ordinary.",
-     "f": "You can sit in a place that has become ordinary."
+     "f": "An ordinary place is one you can settle in."
     },
     {
      "m": "You accept the question never coming.",
@@ -6958,7 +6958,7 @@
     },
     {
      "m": "You tell making peace from saying nothing.",
-     "f": "You know making peace from saying nothing."
+     "f": "Peace-making is not silence, and you see the gap."
     },
     {
      "m": "You can tell it and defend nothing.",
@@ -6966,7 +6966,7 @@
     },
     {
      "m": "You sit with ordinary.",
-     "f": "You sit with things being ordinary."
+     "f": "You can live with a thing being plain."
     },
     {
      "m": "You take nobody asking at all.",
@@ -6974,7 +6974,7 @@
     },
     {
      "m": "You accept the story is finished.",
-     "f": "You accept that the story is over."
+     "f": "The story is over, so you stop holding it."
     },
     {
      "m": "You keep asking about the people.",
@@ -6986,7 +6986,7 @@
     },
     {
      "m": "You think leaving needed no explanation.",
-     "f": "You think going needed no explanation."
+     "f": "Going needed no explanation, you think."
     }
    ],
    "chals": [
@@ -6995,28 +6995,28 @@
      "f": "Nobody asking will surprise you."
     },
     {
-     "m": "You will feel what you did got small.",
+     "m": "What you did will look small from here.",
      "f": "What you did getting small is how it will land."
     },
     {
      "m": "Telling it will feel like too much.",
-     "f": "Telling it will be too much."
+     "f": "The telling will cost more than you have."
     },
     {
-     "m": "You will mind the ordinary.",
+     "m": "The ordinary will sit badly with you.",
      "f": "How ordinary it is will bother you."
     },
     {
-     "m": "You will feel something went unsaid.",
+     "m": "Something unsaid will hang in the room.",
      "f": "You will feel the thing that stayed unsaid."
     },
     {
      "m": "You will remember the day you went.",
-     "f": "You will remember the day you left."
+     "f": "The day you left will stay with you."
     },
     {
-     "m": "You will ask if they should have minded.",
-     "f": "You will ask yourself whether they should have minded."
+     "m": "The question of whether they minded will stay.",
+     "f": "Whether they minded at all stays with you."
     }
    ],
    "boosts": [
@@ -7030,7 +7030,7 @@
     },
     {
      "m": "Ask about the people.",
-     "f": "Ask after the people."
+     "f": "Ask after the people by name."
     }
    ],
    "life": {
