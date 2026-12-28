@@ -597,7 +597,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     state.t = TEMPER_OF[state.p];
     state.ph = phaseIndex(y, m, d);
     state.steps = ['core', 'second', 'use', 'cost', 'traits', 'chals', 'merge', 'boosts', 'life', 'step', 'poll', 'offer',
-                   'ask', 'share', 'partner', 'daily', 'bridge'];
+                   'ask', 'share', 'partner', 'daily', 'dbridge', 'bridge'];
     state.step = 0;
     state.poll = null;
     el('sIntro').hidden = true;
@@ -662,6 +662,27 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var r = e[code];
     return (r && r.detail) ? r : null;
   }
+  function bridgeWords(s) {
+    return String(s || '').toLowerCase().replace(/[.,:;!?()\u00ab\u00bb\u2026\u060c\u061b\u061f"'\u2018\u2019\u201c\u201d-]/g, ' ').split(/\s+/).filter(Boolean);
+  }
+  /* two bridge lines that say the same thing should not both be printed */
+  function sameBridge(a, b) {
+    var A = bridgeWords(a), B = bridgeWords(b);
+    if (!A.length || !B.length) return false;
+    if (A.slice(0, 7).join(' ') === B.slice(0, 7).join(' ')) return true;
+    var setB = {}, shared = 0;
+    B.forEach(function (w) { setB[w] = 1; });
+    A.forEach(function (w) { if (setB[w]) shared += 1; });
+    return shared / Math.min(A.length, B.length) >= 0.6;
+  }
+  function dateBridgeText() {
+    var r = dateOverride(state.dkey, state.lang, state.gender);
+    var b = r && r.bridge;
+    if (!b) return '';
+    if (typeof b === 'object') b = (state.gender === 'female') ? (b.f || b.m) : (b.m || b.f);
+    return b ? String(b) : '';
+  }
+
   function hasDateOverride() {
     return !!dateOverride(state.dkey, state.lang, state.gender);
   }
@@ -796,6 +817,9 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         '<p class="note">' + esc(d.gender[state.gender]) + '</p>');
 
     } else if (kind === 'merge') {
+      /* an exact-date reading carries its own bridge; if the two say the same thing, show the date one only */
+      var dovM = dateBridgeText();
+      if (dovM && MRG && MRG.bridge && sameBridge(dovM, MRG.bridge) && state.step < state.steps.length - 1) { state.step += 1; render(); return; }
       html = (!MRG || !MRG.bridge)
         ? card(u.eyebrowMerge, '', '<p class="note">' + esc(u.notInLang) + '</p>')
         : card(u.eyebrowMerge, '', '<div class="body"><p class="strong">' + esc(MRG.bridge) + '</p></div>');
@@ -1050,6 +1074,11 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         '<div class="body"><p>' + esc(PH.body) + '</p></div>' +
         '<p class="note">' + esc(d.phaseTemper[state.t]) + '</p>' +
         '<div class="method"><h3>' + esc(u.comingMethodLabel) + '</h3><p>' + esc(PH.method) + '</p></div>');
+
+    } else if (kind === 'dbridge') {
+      var dbTxt = dateBridgeText();
+      if (!dbTxt) { if (state.step < state.steps.length - 1) { state.step += 1; render(); return; } }
+      html = card('', '', '<div class="body"><p class="strong">' + esc(dbTxt) + '</p></div>');
 
     } else if (kind === 'bridge') {
       html = card(u.bridgeEyebrow, u.bridgeTitle,
@@ -1409,6 +1438,17 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
   }
 
   /* ---------- share card ---------- */
+  function wrapLines(ctx, text, maxW) {
+    var words = String(text).split(' '), line = '', out = [];
+    for (var i = 0; i < words.length; i++) {
+      var test = line ? line + ' ' + words[i] : words[i];
+      if (ctx.measureText(TXT(test)).width > maxW && line) { out.push(line); line = words[i]; }
+      else { line = test; }
+    }
+    if (line) out.push(line);
+    return out;
+  }
+
   function wrapText(ctx, text, x, y, maxW, lh) {
     var words = String(text).split(' ');
     var line = '';
@@ -1452,7 +1492,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var es = (D2 && D2.essence) ? gp(D2.essence) : TXT(P.essence);
     var six = [];
     if (D2 && D2.traits) {
-      D2.traits.slice(0, 8).forEach(function (it) {
+      D2.traits.slice(0, 5).forEach(function (it) {
         var v = gp(it);
         var line = Array.isArray(v) ? v[0] : v;
         if (line) six.push(String(line).split('. ')[0].replace(/\.$/, '') + '.');
@@ -1468,33 +1508,65 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     ctx.strokeRect(44, 44, W - 88, H - 88);
     ctx.textAlign = 'center';
     ctx.direction = t().dir === 'rtl' ? 'rtl' : 'ltr';
-    ctx.fillStyle = '#e8be64';
-    ctx.font = '600 34px Georgia, serif';
-    ctx.fillText(TXT(t().ui.brand), W / 2, 140);
+    /* the reading's name is the first thing the eye lands on, so it sits at the top, large */
+    var nameSizes = [96, 88, 80, 72, 64, 56];
+    var nameSize = 56;
+    for (var ns = 0; ns < nameSizes.length; ns++) {
+      ctx.font = '700 ' + nameSizes[ns] + 'px Georgia, serif';
+      if (wrapLines(ctx, nm, W - 170).length <= 3) { nameSize = nameSizes[ns]; break; }
+    }
     ctx.fillStyle = '#f5f5f0';
-    ctx.font = '700 72px Georgia, serif';
-    var y = wrapText(ctx, nm, W / 2, 280, W - 180, 88);
+    ctx.font = '700 ' + nameSize + 'px Georgia, serif';
+    var y = wrapText(ctx, nm, W / 2, 268, W - 170, Math.round(nameSize * 1.18));
     ctx.fillStyle = '#b9c1dc';
     ctx.font = '400 34px Georgia, serif';
-    y = wrapText(ctx, es, W / 2, y + 70, W - 200, 48);
-    var by = y + 60;
+    y = wrapText(ctx, es, W / 2, y + 78, W - 200, 48);
+    var by = y + 58;
     ctx.fillStyle = '#e8be64';
-    ctx.font = '600 36px Georgia, serif';
-    var avail = H - 330 - by;
     var lines = [];
     six.forEach(function (t2) { lines.push(t2); });
-    var perLine = Math.max(1, Math.min(8, lines.length));
-    var step = Math.min(95, Math.max(50, Math.floor((H - 260 - by) / Math.max(1, lines.length))));
-    ctx.font = '400 33px Georgia, serif';
-    lines.forEach(function (t2) {
-      if (by > H - 250) return;
-      var y2 = fitLine(ctx, t2, W / 2, by, W - 210, 33, '600', '#e8be64', 44);
-      by = Math.max(by + step, y2 + step);
-    });
-    fitLine(ctx, state.name, W / 2, H - 175, W - 220, 40, '600', '#e8be64', 46);
-    ctx.fillStyle = '#8892b8';
-    ctx.font = '400 26px Georgia, serif';
-    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 100);
+    /* a calm left-aligned column: one size, even rhythm, no shrinking */
+    var rtl = t().dir === 'rtl';
+    var tx = rtl ? (W - 132) : 132;
+    ctx.textAlign = rtl ? 'right' : 'left';
+    ctx.fillStyle = '#e8be64';
+    var bandTop = by, bandBottom = H - 300;
+    var sizes = [31, 29, 27, 25, 23];
+    var plan = null;
+    for (var si = 0; si < sizes.length; si++) {
+      var fs2 = sizes[si], lh = Math.round(fs2 * 1.36), gap = Math.round(fs2 * 0.8);
+      ctx.font = '400 ' + fs2 + 'px Georgia, serif';
+      var acc = 0, items = [];
+      for (var li = 0; li < lines.length; li++) {
+        var wl = wrapLines(ctx, lines[li], W - 264);
+        if (wl.length > 2) { items = null; break; }
+        var hh = wl.length * lh + gap;
+        if (bandTop + acc + hh > bandBottom) break;
+        items.push({ ls: wl, lh: lh });
+        acc += hh;
+      }
+      if (items && items.length >= 3) {
+        plan = { fs: fs2, items: items, gap: gap };
+        if (items.length === lines.length) break;
+      }
+    }
+    if (plan) {
+      ctx.font = '400 ' + plan.fs + 'px Georgia, serif';
+      var ty = bandTop + plan.fs;
+      plan.items.forEach(function (it) {
+        it.ls.forEach(function (wl) { ctx.fillText(TXT(wl), tx, ty); ty += it.lh; });
+        ty += plan.gap;
+      });
+    }
+    ctx.textAlign = 'center';
+    /* the reader's own name, then the book brand, small and quiet at the foot */
+    fitLine(ctx, state.name, W / 2, H - 186, W - 240, 34, '600', '#c9a95c', 42);
+    ctx.fillStyle = '#a98f4e';
+    ctx.font = '600 24px Georgia, serif';
+    ctx.fillText(TXT(t().ui.brand), W / 2, H - 126);
+    ctx.fillStyle = '#6d789c';
+    ctx.font = '400 17px Georgia, serif';
+    ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 88);
   }
 
   function shareCard() {
@@ -1666,7 +1738,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js?v=506').catch(function () {});
+      navigator.serviceWorker.register('sw.js?v=507').catch(function () {});
     });
   }
 })();
