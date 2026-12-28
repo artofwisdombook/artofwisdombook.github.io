@@ -1843,3 +1843,13 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   valid one.
 - So the no-store change in v501 does not cost offline use: the shell and any year already read still
   come up with the network off.
+
+## v503 - the passive-by-you pass ships
+- Commit b9f0258 (122 lines across 21 en years, gate BY_YOU rule added) plus 3d74bcd (version bump). Range 71d3fc6..3d74bcd.
+- GATE pass, 120 content files, 31 dates. BY_YOU fires on the unfixed 1973 file and is silent on the shipped tree.
+- Served: all 21 changed en_mXX.json sha256 identical to the local tree; sw.js const V='aow-app-v503'; index registers sw.js?v=503.
+
+## v504 - 1971 (cycle 47) joins in all three languages
+- Commit c2b129b, range 3d74bcd..c2b129b. Files: en_m47, ar_m47, arz_m47 (7130 lines each), complete.json (+47 under en/ar/arz, 41 cycles each), tools/common.py CYCLES now 0-27 + 47-59, sw.js, index.html.
+- Served sha256 per file equals the attachments received: en 0fb2c2d1..., ar 1b70d42a..., arz cdb7f0b3... GATE pass, 123 content files, 31 dates. sw.js const V='aow-app-v504'.
+- Browser drive (headless Chrome + CDP): 1971 English renders (decan "Keeps The Receipt", intro "You keep the paper so the relationship stays clear"), read row present with "Read this page"/"Read every page", Next advances to the second pattern card; MSA renders rtl with Arabic; Egyptian renders rtl lang=arz with Egyptian text; language switch works both ways; in Arabic the read row shows the speakNone note.
