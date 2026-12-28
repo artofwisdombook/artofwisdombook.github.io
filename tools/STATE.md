@@ -1737,3 +1737,21 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   screen did.
 - Two screens added to the per-file set: a sentence field that opens on a lower-case word, and any
   string whose first dozen characters repeat later in the same string.
+
+## v497 - 1973 (cycle 49) live (2026-12-28 04:53)
+- First send refused: en_m49 decan 0 boost 3 read "after you give Check what is left after you give."
+  in both columns, a lower-case fragment pasted on the front. Main's corrected English en_m49 3dc40907
+  fixes decan 0 ("After you give check what is left.") and moves decan 1's boost to "Later that day
+  see what is missing." so the two do not collide; those four leaves are the whole diff against the
+  refused file.
+- arz_m49 97d4f207, ar_m49 94f218b4 unchanged from the first send.
+- Screens clean in all three, including the two new ones (no sentence field opening on a lower-case
+  word, no string whose first dozen characters repeat inside it).
+- complete.json 49 in all three (39 cycles); CYCLES = range(0,28) + (49..59). const V v496 -> v497.
+  commit 18f30f1, six files.
+- Gate pass 117 content files, 31 dates. Served shas match; complete.json 39 cycles; sw.js v497;
+  served d0 boost 3 reads "After you give check what is left." and d1 "Later that day see what is missing."
+- Live, English: 1973 entered with day 15 fetched content/en_m49.json and ran from "Listens More Than
+  He Speaks" through THE SECOND PATTERN (The Deep Well), WHAT YOU'RE GOOD AT (The listening), WHERE IT
+  CATCHES (What is misread), ONE THING THIS WEEK ("Today listen until they finish."), the match
+  question and the next-stretch card.
