@@ -1724,3 +1724,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Walking" through THE SECOND PATTERN (The Trailblazer), WHAT YOU'RE GOOD AT (The ground), WHERE IT
   CATCHES (The distance), ONE THING THIS WEEK ("Today walk one step into ground with no path."), the
   match question and the next-stretch card.
+
+## 1973 (cycle 49) refused at the gate (2026-12-28 04:51)
+- Main's set: arz_m49 97d4f207, ar_m49 94f218b4, en_m49 7e61ed27. Shas matched. Nothing copied,
+  nothing committed, live still v496.
+- en_m49 decan 0, boost 3, both columns: "after you give Check what is left after you give." A
+  fragment pasted on the front, lower-case, repeating the tail. The line should be "Check what is
+  left after you give."; ar "بعد العطاء اسأل نفسك ما بقي." and arz "بعد ما تدّي اسأل نفسك إيه اللي فضل."
+  are correct and stand.
+- Everything else passed, including a by-eye read of all 36 English pressure cells and the bridges.
+  This one sat in a boost, so pressure-cell reading would not have found it; a lower-case-opening
+  screen did.
+- Two screens added to the per-file set: a sentence field that opens on a lower-case word, and any
+  string whose first dozen characters repeat later in the same string.
