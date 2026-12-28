@@ -1825,3 +1825,21 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   row does not exist by design, since paintSlot only shows the slot when #sRead is on screen.
 - Served: sw.js sha 7c2ebc839bae72f445815cc5b7c651ba2b5de33cb50d4537727fd0110d7f4df5 matches the repo,
   const V='aow-app-v501', the no-store line present; index.html serves sw.js?v=501.
+
+## v502 - offline navigation fallback fixed (2026-12-28 08:47)
+- The offline fallback in sw.js used a relative './index.html' inside caches.match, which resolves
+  against the worker's script URL and misses; when the network was gone and the URL was not itself
+  cached, the reader landed on the browser's error page. Now the shell URL is resolved once from
+  self.registration.scope (plus the scope root as a second try) and any navigation under the scope
+  gets the cached shell offline.
+- const V v501 -> v502, index.html registers sw.js?v=502, commit 8109863.
+- Tested with headless Chrome 159 driven over CDP, fresh profile: load the app online (SW controls,
+  scriptURL sw.js?v=502), start a 1980 reading, then Network.emulateNetworkConditions offline and
+  navigate to two URLs that were never visited (?home=1, ?home=2). Both render the intro screen from
+  the cache, and entering 1980 again offline renders the full reading with the read row.
+- Limit of the harness: with the host blackholed at DNS level, headless Chrome never ran the worker
+  at all in a cold session - even a previously cached URL came back as the browser error page - so
+  that harness cannot be used to judge the app. The CDP offline run with a controlling worker is the
+  valid one.
+- So the no-store change in v501 does not cost offline use: the shell and any year already read still
+  come up with the network off.
