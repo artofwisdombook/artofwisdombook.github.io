@@ -1683,3 +1683,29 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   only decan where the bridge carries both genders.
 - Held the whole set rather than ship ar/arz alone, per the 1981 precedent: a year goes in with all
   three languages and complete.json gains the cycle in all three at once.
+
+## v494 - 1975 (cycle 51) live with the first English corrections (2026-12-28 04:05)
+- arz_m51 8aa4795c, ar_m51 6d86f131 (unchanged from the refused send), en_m51 33e604ed with both
+  decan-20 defects fixed (bridge now "Everybody comes with a request and nobody asks how they are."
+  in both columns, pressure now "When everybody assumes you are settled, the asks multiply.").
+- Also en_m52 7c46f4da and en_m53 b58487ed, one comma each in the decan-5 pressure cell.
+- complete.json 51 in all three (37 cycles); CYCLES = range(0,28) + (51..59). commit a599c33, v494.
+- Gate pass 111 files, 31 dates. Served shas matched; complete.json 37 cycles; sw.js v494.
+
+## v495 - English pressure-cell punctuation sweep (2026-12-28 04:08)
+- Four files over their live versions in one push: en_m51 4a8d0430 (4 decans, 8 leaves), en_m52
+  14cfec6c (d24), en_m54 6548775a (d17, d33, d34), en_m57 d85015de (7 comma decans plus the two
+  opener rewrites d4 "At the budget table" and d21 "Once the paper comes back").
+- Every changed leaf is a pressure cell in both columns; nothing else differs, no keys added or
+  removed. 17 cells / 34 leaves in total against what was live.
+- The final en_m57 differs from Main's interim d0fe21ac by exactly decans 4 and 21, as he said.
+- Screens clean on all four: 36 decans, 11/7/3 + step + essence, index coverage, terminal stops,
+  no Arabic, no lower-case starts, no clause repeats, no she/her in his column, no identical life
+  cells, no adjacent pressure opener at two- or three-word heads (m57 d3 "On the review day" now
+  sits next to d4 "At the budget table", d20 "When the month closes" next to d21 "Once the paper
+  comes back").
+- commit a7d614d, v495. Gate pass 111 files, 31 dates. Served shas match all four; sw.js v495.
+- Live, English: 1975 entered with day 15 fetched content/en_m51.json and ran from "Steers Before
+  Anyone Feels It" through THE SECOND PATTERN (The Soft Step), WHAT YOU'RE GOOD AT (The small
+  change), WHERE IT CATCHES (The steering), ONE THING THIS WEEK ("Today change one small thing
+  before it becomes a problem."), the match question and the next-stretch card.
