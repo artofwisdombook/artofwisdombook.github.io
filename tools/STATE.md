@@ -1709,3 +1709,18 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   Anyone Feels It" through THE SECOND PATTERN (The Soft Step), WHAT YOU'RE GOOD AT (The small
   change), WHERE IT CATCHES (The steering), ONE THING THIS WEEK ("Today change one small thing
   before it becomes a problem."), the match question and the next-stretch card.
+
+## v496 - 1974 (cycle 50) live (2026-12-28 04:23)
+- arz_m50 842d26a7, ar_m50 df68b87a, en_m50 a1f80ef0 - the exact bytes Main stated at 04:22.
+- Screens clean in all three (36 decans, 11/7/3 + step + essence, index coverage, terminal stops, no
+  Latin in arz/ar, no Arabic in en, no she/her in his column, no identical life cells, no lower-case
+  starts, no clause repeats, no duplicate strings or names, no adjacent pressure opener at two- or
+  three-word heads). Also read all 36 English pressure cells and the bridges by eye, since that is
+  where tonight's defects landed, and scanned for the intro-clause run-on shape: nothing.
+- complete.json 50 in all three (38 cycles); CYCLES = range(0,28) + (50..59). const V v495 -> v496.
+  commit 1d69304, six files.
+- Gate pass 114 content files, 31 dates. Served shas match; complete.json 38 cycles; sw.js v496.
+- Live, English: 1974 entered with day 15 fetched content/en_m50.json and ran from "Makes The Path By
+  Walking" through THE SECOND PATTERN (The Trailblazer), WHAT YOU'RE GOOD AT (The ground), WHERE IT
+  CATCHES (The distance), ONE THING THIS WEEK ("Today walk one step into ground with no path."), the
+  match question and the next-stretch card.
