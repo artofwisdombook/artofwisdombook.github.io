@@ -1650,3 +1650,20 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   ran from the decan card ("Remembering the Crossing") through THE SECOND PATTERN, WHAT YOU'RE
   GOOD AT, WHERE IT CATCHES, ONE THING THIS WEEK, the match question and the next-stretch card,
   fetching content/en_m05.json. Screenshots of the decan card and the step card checked.
+
+## v493 - 1976 (cycle 52) live (2026-12-28 03:25)
+- arz_m52 97ee8a3b, ar_m52 9455632e, en_m52 4ad6f295 - the exact bytes Main stated at 03:24,
+  matched before copying and again from the served URLs.
+- Full check set clean in all three: 36 decans, 11/7/3 + step + essence, theme and chalTheme index
+  coverage, terminal stops, no Latin in arz/ar, no Arabic in en, no she/her in his column, no
+  identical life cells, no lower-case starts, no clause repeats, no duplicate strings or names, no
+  adjacent pressure opener at two- or three-word heads.
+- complete.json lists 52 under en/ar/arz (0-27 plus 52-59 = 36 cycles); CYCLES =
+  range(0,28) + (52..59). const V v492 -> v493. commit b1b162e, six files. sw.js removed from the
+  index and re-added up front, so the same-length bump was not skipped.
+- Gate: pass on 108 content files, 31 dates. Served: three shas match, complete.json serves 36
+  cycles in all three, sw.js v493.
+- Live, English: 1976 entered with day 15 fetched content/en_m52.json and ran from "Takes The Room
+  With A Story" through THE SECOND PATTERN (The Magnet), WHAT YOU'RE GOOD AT (The story), WHERE IT
+  CATCHES (The telling), ONE THING THIS WEEK ("Today tell one story and stop at the right line."),
+  the match question and the next-stretch card. Step card screenshotted.
