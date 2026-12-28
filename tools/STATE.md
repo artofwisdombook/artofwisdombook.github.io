@@ -1812,3 +1812,16 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   every page"; switching to Egyptian gives "اقرا الصفحة دي / اقرا كل صفحة" plus the no-voice note;
   switching to MSA gives "اقرأ هذه الصفحة / اقرأ كل صفحة"; and with the API deleted the row still
   renders with both buttons disabled and "لا يوجد على هذا الجهاز صوت لهذه اللغة..." under them.
+
+## v501 - navigation cache bypass (2026-12-28 08:41)
+- Pushed before Main's stand-down arrived, so it is live and needs recording. Beyond the v500 read-row
+  fix (87cdac2) there is one change, commit 91eb335:
+  - sw.js: navigation requests fetch with {cache:'no-store'}, so an online load cannot be answered
+    from the browser's HTTP copy of the shell. Everything else is still network-first.
+  - index.html: registers sw.js?v=501 so the worker script is not read from its own 600s cache.
+- Why: GitHub Pages serves /app/ and index.html with cache-control max-age=600 (verified on the live
+  headers), which leaves up to ten minutes in which a phone can open on a shell older than the
+  latest deploy. Not the cause of John's report - his screenshot was the intro form, where the read
+  row does not exist by design, since paintSlot only shows the slot when #sRead is on screen.
+- Served: sw.js sha 7c2ebc839bae72f445815cc5b7c651ba2b5de33cb50d4537727fd0110d7f4df5 matches the repo,
+  const V='aow-app-v501', the no-store line present; index.html serves sw.js?v=501.
