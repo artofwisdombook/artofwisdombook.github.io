@@ -106,11 +106,11 @@
    "life": {
     "work": {
      "m": "At work people count your hour before they count your words. Whoever said they would be there on time became the reference for the room. Put the hour in the first line of the message.",
-     "f": "At work people count your hour before they count your words. Whoever said they would be there on time became the reference for the room. Mark the hour in the first line of the message."
+     "f": "At work people count your hour before they count your words. Whoever said they would be there on time became the reference for the room. Let the hour stand at the top of what you send."
     },
     "love": {
      "m": "At home a family measures a small promise by arrival, not by intention. Whoever said after the afternoon and came at night broke something invisible. Say the hour out loud at home.",
-     "f": "At home a family measures a small promise by arrival, not by intention. Whoever said after the afternoon and came at night broke something invisible. Name the hour out loud at home."
+     "f": "At home a family measures a small promise by arrival, not by intention. Whoever said after the afternoon and came at night broke something invisible. Give the hour a voice at home."
     },
     "pressure": {
      "m": "When an hour slips, something stays unsaid at home. The one who waited knows they waited and the one who was late thinks it was small. Days pass and the words never come out. Show the hour to whoever waits before they ask.",
@@ -304,7 +304,7 @@
    "life": {
     "work": {
      "m": "At work a right slips away because somebody forgot when it was said. Whoever wrote the date holds the argument when the room splits. Put the date on every agreement in its own file.",
-     "f": "At work a right slips away because somebody forgot when it was said. Whoever wrote the date holds the argument when the room splits. Mark the date on every agreement in its own file."
+     "f": "At work a right slips away because somebody forgot when it was said. Whoever wrote the date holds the argument when the room splits. Keep every agreement in its own file with its date."
     },
     "love": {
      "m": "At home the same fight returns because nobody remembers where it started. A date calms an angry person by showing them the thing is old. Name one date in the argument at home.",
@@ -700,7 +700,7 @@
    "life": {
     "work": {
      "m": "At work a wait stops the whole job, not one person. Whoever waits knows the minutes land on the project. Count the waiting time in the work plan.",
-     "f": "At work a wait stops the whole job, not one person. Whoever waits knows the minutes land on the project. Mark the waiting time in the work plan."
+     "f": "At work a wait stops the whole job, not one person. Whoever waits knows the minutes land on the project. Waiting time belongs in the work plan with a number."
     },
     "love": {
      "m": "At home whoever waits at the door counts the minutes and says nothing. Whoever is late thinks it is ordinary. Ask the person waiting about the time, not the reason.",
@@ -906,7 +906,7 @@
     },
     "pressure": {
      "m": "When the hour given is not the real one, everybody pays. The one who promised starts dodging and the one who waited starts asking. The hours pass and the hour never comes. Name the real hour the first time.",
-     "f": "When the hour given is not the real one, everybody pays. The one who promised starts dodging and the one who waited starts asking. The hours pass and the hour never comes. Mark the real hour the first time."
+     "f": "When the hour given is not the real one, everybody pays. The one who promised starts dodging and the one who waited starts asking. The hours pass and the hour never comes. Say the real hour out on the first pass, not the third."
     }
    },
    "themes": [
@@ -1294,11 +1294,11 @@
    "life": {
     "work": {
      "m": "On a team where nobody names the lateness, lateness becomes the habit. One sentence at the right hour is enough. Log the lateness on its day, not at month end.",
-     "f": "On a team where nobody names the lateness, lateness becomes the habit. One sentence at the right hour is enough. Report the lateness on its day, not at month end."
+     "f": "On a team where nobody names the lateness, lateness becomes the habit. One sentence at the right hour is enough. Note the lateness on the day it happens."
     },
     "love": {
      "m": "At the table the lateness nobody mentions turns into a silent quarrel. Whoever said it at the hour rested the house. Say the lateness to the person you love on the same day.",
-     "f": "At the table the lateness nobody mentions turns into a silent quarrel. Whoever said it at the hour rested the house. Name the lateness to the person you love on the same day."
+     "f": "At the table the lateness nobody mentions turns into a silent quarrel. Whoever said it at the hour rested the house. Tell the person you love about the lateness before the day ends."
     },
     "pressure": {
      "m": "On a day when lateness repeats and nobody speaks, the hour stays broken. The waiting one counts and the late one never notices. Weeks pass and the upset sits there. Go through the week's appointments and find the repeat.",
@@ -1492,11 +1492,11 @@
    "life": {
     "work": {
      "m": "In an office, whoever gives all the hours gives half of themselves. The hour you protect lifts what comes after it. Set an hour a week that requests do not touch.",
-     "f": "In an office, whoever gives all the hours gives half of themselves. The hour you protect lifts what comes after it. Mark an hour a week that requests do not touch."
+     "f": "In an office, whoever gives all the hours gives half of themselves. The hour you protect lifts what comes after it. Keep one hour a week closed to requests."
     },
     "love": {
      "m": "Inside a house, whoever has no hour for themselves grows heavy on the people they love. The hour you take makes what you give clean. Order your own hour at home like an hour with somebody.",
-     "f": "Inside a house, whoever has no hour for themselves grows heavy on the people they love. The hour you take makes what you give clean. Set your own hour at home like an hour with somebody."
+     "f": "Inside a house, whoever has no hour for themselves grows heavy on the people they love. The hour you take makes what you give clean. Give your own hour at home the same weight as an hour with somebody."
     },
     "pressure": {
      "m": "If your hour with yourself somebody takes it every time, you stay last in your own day. The people around you take and you stay quiet. The week ends and you took nothing. Name the hour you will not give up in the week.",
@@ -2234,7 +2234,7 @@
     },
     {
      "m": "Starting on the hour puts you ahead of the requests.",
-     "f": "Starting on the hour puts you ahead of the day's requests."
+     "f": "Starting on the hour keeps the requests behind you."
     }
    ],
    "chals": [
@@ -2270,11 +2270,11 @@
    "boosts": [
     {
      "m": "Before you sleep ready one thing for the morning.",
-     "f": "Before you sleep, set out one thing for the morning."
+     "f": "Leave one thing ready tonight for the morning."
     },
     {
      "m": "When you wake late leave the phone closed a while.",
-     "f": "When you wake late, leave the phone closed for a while."
+     "f": "A late morning is better with the phone still shut."
     },
     {
      "m": "When the week ends check the mornings that started on time.",
@@ -2442,7 +2442,7 @@
     },
     {
      "m": "Whoever asked and got no answer will be upset.",
-     "f": "Whoever asked and got no answer will remember it."
+     "f": "The one who asked and heard nothing will remember."
     },
     {
      "m": "You will feel split in two.",
@@ -2602,7 +2602,7 @@
     },
     {
      "m": "You know how many times you waited this month.",
-     "f": "You could say how many times you waited this month."
+     "f": "You can name how often you waited this month."
     },
     {
      "m": "While waiting you find something to do with the hour.",
@@ -2660,13 +2660,13 @@
     },
     {
      "m": "A friend will remind you that this is friendship.",
-     "f": "A friend will remind you that this is what friendship is."
+     "f": "A friend will tell you this is what friendship looks like."
     }
    ],
    "boosts": [
     {
      "m": "When your friend is late tell them you are waiting.",
-     "f": "When your friend is late, tell them you are there."
+     "f": "Say you are still there when your friend runs late."
     },
     {
      "m": "Before you sit down with anybody announce your hour.",
@@ -2812,7 +2812,7 @@
     },
     {
      "m": "Whoever travels with you knows when you move.",
-     "f": "Whoever travels with you knows the hour you move."
+     "f": "Whoever travels with you knows the hour of your leaving."
     },
     {
      "m": "When somebody in the group drags, you know how to start.",
@@ -2882,7 +2882,7 @@
     },
     "love": {
      "m": "In a home, the family trip runs late for the same reason every time. Whoever announced the hour at night had everybody in the car in the morning. Set the hour of moving for the house before bed.",
-     "f": "In a home, the family trip runs late for the same reason every time. Whoever announced the hour at night had everybody in the car in the morning. Mark the hour of moving for the house before bed."
+     "f": "In a home, the family trip runs late for the same reason every time. Whoever announced the hour at night had everybody in the car in the morning. Tell the house the hour of moving before bed."
     },
     "pressure": {
      "m": "On the morning of a trip, a late start tires the whole journey. Whoever waits in the car says nothing and whoever was late never notices. The delay at the start comes out of the end. Go over the hour of moving before you leave.",
@@ -2998,7 +2998,7 @@
     },
     {
      "m": "As the hour comes near, you write what is left.",
-     "f": "As the hour comes, you write what is left."
+     "f": "With the hour close, you write down what is left."
     },
     {
      "m": "You start tomorrow without yesterday's work.",
@@ -3036,11 +3036,11 @@
     },
     {
      "m": "The person who wanted more will not like it.",
-     "f": "The person who wanted one more thing will not like it."
+     "f": "The person who wanted one more thing will take it badly."
     },
     {
      "m": "You will think about the work after you close it.",
-     "f": "You will think about the work after you shut it."
+     "f": "Closing it will not stop the work in your head."
     },
     {
      "m": "You will come over as somebody who does not care.",
@@ -3048,7 +3048,7 @@
     },
     {
      "m": "Work left open will eat the evening you planned.",
-     "f": "Work left open will eat the evening you had planned."
+     "f": "The evening goes to work that was left open."
     },
     {
      "m": "A message will be left unanswered.",
@@ -3062,11 +3062,11 @@
    "boosts": [
     {
      "m": "After the working hour shut the phone down.",
-     "f": "After the working hour, shut the phone down."
+     "f": "The phone goes off once the working hour ends."
     },
     {
      "m": "When somebody writes after hours answer in the morning.",
-     "f": "When somebody writes after hours, answer in the morning."
+     "f": "An after-hours message can wait for daylight."
     },
     {
      "m": "When the day is done look at what is left and write it for tomorrow.",
@@ -3242,7 +3242,7 @@
     },
     {
      "m": "At some point you will look like somebody digging in old ground.",
-     "f": "At some point you will look like somebody digging over old ground."
+     "f": "A while from now you will look like a digger of old ground."
     },
     {
      "m": "A month that passed uncounted will show up in a bill.",
@@ -3274,7 +3274,7 @@
    "life": {
     "work": {
      "m": "On a job, hours lost in meetings do not show in the result. Whoever counted them changed the week after. Count the week's hours that went on work that was not yours.",
-     "f": "On a job, hours lost in meetings do not show in the result. Whoever counted them changed the week after. Write the week's hours that went on work that was not yours."
+     "f": "On a job, hours lost in meetings do not show in the result. Whoever counted them changed the week after. Add up the week's hours that went on somebody else's work."
     },
     "love": {
      "m": "In a house where hours went in a quarrel, they do not come back. Whoever counted them learned where to put the next ones. Name an hour lost at home and what it taught you.",
@@ -3394,7 +3394,7 @@
     },
     {
      "m": "When a request arrives in the morning you know where it goes.",
-     "f": "When a request lands in the morning you know where it goes."
+     "f": "A morning request lands and you know where it belongs."
     },
     {
      "m": "You leave room in the day for what nobody expected.",
@@ -3432,7 +3432,7 @@
     },
     {
      "m": "A request will turn the day over.",
-     "f": "One request will turn the whole day over."
+     "f": "One request will turn the whole day on its head."
     },
     {
      "m": "You will sense the plan as a cage.",
@@ -3444,7 +3444,7 @@
     },
     {
      "m": "A day you never set will be spent by somebody else.",
-     "f": "The day you never set will be spent by somebody else."
+     "f": "If you never set the day, somebody else will spend it."
     },
     {
      "m": "You will put off what you enjoy.",
@@ -3462,17 +3462,17 @@
     },
     {
      "m": "When a request arrives out of order say not today.",
-     "f": "When a request arrives out of order, say not today."
+     "f": "An out-of-order request gets a plain not today."
     },
     {
      "m": "Before you sleep check the priorities that closed.",
-     "f": "Before you sleep, check which priorities closed."
+     "f": "At bedtime, look at which priorities closed."
     }
    ],
    "life": {
     "work": {
      "m": "A day that starts with no order lets somebody else order it. The first hour decides what lands. Write the day's priorities before the mail.",
-     "f": "A day that starts with no order lets somebody else order it. The first hour decides what lands. Order the day's priorities before the mail."
+     "f": "A day that starts with no order lets somebody else order it. The first hour decides what lands. Put the day's priorities down before the mail is opened."
     },
     "love": {
      "m": "Home mornings with no order go into small requests. Whoever wrote what matters to the house finished it. Order what the house needs finished tonight.",
@@ -3480,7 +3480,7 @@
     },
     "pressure": {
      "m": "There are mornings when the day follows whatever happens and the priorities go. Whoever asks takes the hour and whoever stays quiet waits. The day ends with nothing important closed. Lay out the day's order for the house.",
-     "f": "There are mornings when the day follows whatever happens and the priorities go. Whoever asks takes the hour and whoever stays quiet waits. The day ends with nothing important closed. Set out the day's order for the house."
+     "f": "There are mornings when the day follows whatever happens and the priorities go. Whoever asks takes the hour and whoever stays quiet waits. The day ends with nothing important closed. Set the house's day in order before it starts."
     }
    },
    "themes": [
@@ -3592,7 +3592,7 @@
     },
     {
      "m": "When the work grows you know what it took from you.",
-     "f": "When the work grows you can say what it took from you."
+     "f": "When the work grows you can put a name to what it took."
     },
     {
      "m": "You write down the hours you give to work.",
@@ -3656,11 +3656,11 @@
    "boosts": [
     {
      "m": "Before you take extra work count the hours it pulls.",
-     "f": "Before you take on extra work, count the hours it pulls."
+     "f": "Extra work has a price in hours, so price it first."
     },
     {
      "m": "When the work grows say what it will cost.",
-     "f": "When the work grows, say what it will cost."
+     "f": "Name the cost out loud as the work grows."
     },
     {
      "m": "By the month's end weigh the extra hours.",
@@ -3670,11 +3670,11 @@
    "life": {
     "work": {
      "m": "At the office, an extra hour shows in the pay a month later and in the house that same evening. Whoever counted it asked for something back. Count the extra hours of the week before you agree.",
-     "f": "At the office, an extra hour shows in the pay a month later and in the house that same evening. Whoever counted it asked for something back. List the extra hours of the week before you agree."
+     "f": "At the office, an extra hour shows in the pay a month later and in the house that same evening. Whoever counted it asked for something back. Add the week's extra hours up before you agree."
     },
     "love": {
      "m": "At the table, an hour taken by work is taken from somebody. Whoever counted it apologised before, not after. Say how much the work takes from home.",
-     "f": "At the table, an hour taken by work is taken from somebody. Whoever counted it apologised before, not after. Count how much the work takes from home."
+     "f": "At the table, an hour taken by work is taken from somebody. Whoever counted it apologised before, not after. Tell the house what the work takes from it."
     },
     "pressure": {
      "m": "Some weeks work time grows uncounted and every hour becomes work. Whoever asks for the hour gets it and whoever stays quiet pays. The month ends with the hours unknown. Go through your hours before you agree to anything new.",
@@ -3790,7 +3790,7 @@
     },
     {
      "m": "When the month crowds, you protect one day.",
-     "f": "When the month crowds, you keep one day back."
+     "f": "A crowded month still leaves one day yours."
     },
     {
      "m": "You treat rest here as an appointment, not a reward.",
@@ -3810,7 +3810,7 @@
     },
     {
      "m": "The people around you know when you rest.",
-     "f": "The people around you know when you are resting."
+     "f": "The people around you can tell when you are resting."
     },
     {
      "m": "You make rest here a real stop, not half a stop.",
@@ -3854,11 +3854,11 @@
    "boosts": [
     {
      "m": "Before the month starts put a rest day in the diary.",
-     "f": "Before the month starts, put a rest day in the diary."
+     "f": "The diary gets a rest day before the month begins."
     },
     {
      "m": "When somebody asks during your rest say you are not available.",
-     "f": "When somebody asks during your rest, say you are not available."
+     "f": "Your rest day answers for you: not available."
     },
     {
      "m": "Once the week closes check the rest you took.",
@@ -3868,11 +3868,11 @@
    "life": {
     "work": {
      "m": "In the office, whoever does not rest works more and produces less. Rest you postpone shows up as mistakes. Set a day a month when nobody works with you.",
-     "f": "In the office, whoever does not rest works more and produces less. Rest you postpone shows up as mistakes. Note a day a month when nobody works with you."
+     "f": "In the office, whoever does not rest works more and produces less. Rest you postpone shows up as mistakes. Keep one day a month clear of work with anybody."
     },
     "love": {
      "m": "Inside the house, the rest you promise yourself cannot be seen. Whoever said I will rest after this week never rested. Order rest at home with the person you love.",
-     "f": "Inside the house, the rest you promise yourself cannot be seen. Whoever said I will rest after this week never rested. Set rest at home with the person you love."
+     "f": "Inside the house, the rest you promise yourself cannot be seen. Whoever said I will rest after this week never rested. Put rest into the week at home with the person you love."
     },
     "pressure": {
      "m": "When rest keeps moving, tiredness piles up without anybody noticing. The people around you ask and you say nothing. When the rest is over you are still tired. Name one day a month for rest.",
@@ -4004,7 +4004,7 @@
     },
     {
      "m": "You keep count of the hours you take from somebody.",
-     "f": "You keep a count of the hours you take from people."
+     "f": "You count the hours you take from other people."
     },
     {
      "m": "Whoever works with you is not afraid of your call.",
@@ -4012,7 +4012,7 @@
     },
     {
      "m": "You know where other people's hour ends.",
-     "f": "You know where the other person's hour ends."
+     "f": "You can see where somebody else's hour runs out."
     },
     {
      "m": "You start respect here with the hour.",
@@ -4026,7 +4026,7 @@
     },
     {
      "m": "Whoever wanted a long hour will be put out.",
-     "f": "Whoever wanted the long hour will be put out."
+     "f": "It will put out whoever wanted the hour to run long."
     },
     {
      "m": "It will feel like taking from your own time to keep theirs.",
@@ -4034,7 +4034,7 @@
     },
     {
      "m": "You will seem to fuss over formalities.",
-     "f": "You will seem to fuss over formality."
+     "f": "Formalities will look like something you fuss over."
     },
     {
      "m": "An hour taken from somebody will be raised.",
@@ -4052,7 +4052,7 @@
    "boosts": [
     {
      "m": "Before you call anybody send a message about the hour.",
-     "f": "Before you call, send a message about the hour."
+     "f": "Send word about the hour before you ring anyone."
     },
     {
      "m": "When you set an appointment ask about their hour.",
@@ -4178,7 +4178,7 @@
     },
     {
      "m": "You end the day on something shut, not something open.",
-     "f": "You end the day on something finished, not something open."
+     "f": "You close the day on something finished rather than something open."
     },
     {
      "m": "Moving and finishing are different things to you.",
@@ -4198,15 +4198,15 @@
     },
     {
      "m": "You leave room for one thing to end completely.",
-     "f": "You leave room for one thing to be completely done."
+     "f": "You leave room for one thing to finish all the way."
     },
     {
      "m": "You let the team know what closed today.",
-     "f": "You tell the team what closed today."
+     "f": "The team hears from you what closed today."
     },
     {
      "m": "You write down a small thing that ends.",
-     "f": "You write down one small thing that ended."
+     "f": "One small thing that ended goes on paper."
     },
     {
      "m": "You mean a mark by closing here, not a sentence.",
@@ -4228,7 +4228,7 @@
     },
     {
      "m": "Days will end with nothing closed.",
-     "f": "Some days will end with nothing closed."
+     "f": "Some days will close with nothing finished."
     },
     {
      "m": "Over the years, you will be read as hunting an outcome.",
@@ -4240,7 +4240,7 @@
     },
     {
      "m": "You will leave work open for tomorrow.",
-     "f": "You will leave the work open for tomorrow."
+     "f": "Work you leave open will be waiting tomorrow."
     },
     {
      "m": "Somebody will point out that the day was hard.",
@@ -4250,11 +4250,11 @@
    "boosts": [
     {
      "m": "Before the day ends ask what actually closed.",
-     "f": "Before the day ends, ask what actually closed."
+     "f": "At the close of the day, ask what really finished."
     },
     {
      "m": "When a day goes missing write down what caused it.",
-     "f": "When a day goes missing, write down what caused it."
+     "f": "A lost day deserves one line on what took it."
     },
     {
      "m": "Once the week closes count the days that ended with something.",
@@ -4404,11 +4404,11 @@
     },
     {
      "m": "What you teach comes back to you at work.",
-     "f": "What you teach about time comes back to you at work."
+     "f": "At work the teaching about time comes back to you."
     },
     {
      "m": "The hour you teach lasts longer than the hour it takes.",
-     "f": "The hour you teach lasts longer than the hour it took."
+     "f": "Teaching lasts longer than the hour spent teaching."
     },
     {
      "m": "You explain the hour to whoever asks, without looking down.",
@@ -4418,11 +4418,11 @@
    "chals": [
     {
      "m": "Some will call it giving lessons.",
-     "f": "Somebody will call it giving lessons."
+     "f": "The word for it will be lessons."
     },
     {
      "m": "You will tire teaching somebody who does not want it.",
-     "f": "You will tire of teaching somebody who does not want it."
+     "f": "Teaching somebody who does not want it will tire you."
     },
     {
      "m": "You will find people taking the words and leaving the deed.",
@@ -4448,7 +4448,7 @@
    "boosts": [
     {
      "m": "When somebody runs late ask whether they know why.",
-     "f": "When somebody runs late, ask whether they know why."
+     "f": "Ask the latecomer whether they know the reason."
     },
     {
      "m": "Before blaming anybody for their hour show them the hour.",
@@ -4456,7 +4456,7 @@
     },
     {
      "m": "A month later look at who now keeps their hour.",
-     "f": "A month later, look at who now keeps their hour."
+     "f": "Come back in a month and see who still turns up on time."
     }
    ],
    "life": {
@@ -4570,7 +4570,7 @@
    "traits": [
     {
      "m": "You count the price before the hour goes.",
-     "f": "You count the price before the hour is spent."
+     "f": "You put a price on it before the hour is gone."
     },
     {
      "m": "You give wasted time a known price here.",
@@ -4590,7 +4590,7 @@
     },
     {
      "m": "You notice tiredness that came from an old delay.",
-     "f": "You notice the tiredness that came from an old delay."
+     "f": "Tiredness from an old delay is something you spot."
     },
     {
      "m": "You ask what could have been done in that hour.",
@@ -4624,7 +4624,7 @@
     },
     {
      "m": "A price will come that is not yours to pay.",
-     "f": "A price will come that was never yours to pay."
+     "f": "A price that was never yours will come due."
     },
     {
      "m": "You will grieve an hour that could have held something.",
@@ -4632,7 +4632,7 @@
     },
     {
      "m": "An old bill will sit on your record.",
-     "f": "The old bill will sit on your record."
+     "f": "Your record will show an old bill."
     },
     {
      "m": "An old count will need closing.",
@@ -4650,7 +4650,7 @@
     },
     {
      "m": "When you find an old bill write it down once.",
-     "f": "When you find an old bill, write it down once."
+     "f": "An old bill gets one line and no more."
     },
     {
      "m": "By the month's end weigh the price you paid.",
@@ -4780,7 +4780,7 @@
     },
     {
      "m": "You keep the count on paper, not in memory.",
-     "f": "You keep the count on paper rather than in memory."
+     "f": "The count lives on paper, not in your head."
     },
     {
      "m": "You tally the months behind you before the ones ahead.",
@@ -4796,7 +4796,7 @@
     },
     {
      "m": "You count what passed, even though it does not return.",
-     "f": "You count what passed even though it does not come back."
+     "f": "You count what has gone by, though it will not return."
     },
     {
      "m": "You look at the year from outside before you judge it.",
@@ -4814,11 +4814,11 @@
    "chals": [
     {
      "m": "Some will read it as living backwards.",
-     "f": "Somebody will read it as living backwards."
+     "f": "Living backwards is what some will read into it."
     },
     {
      "m": "You will remember lost months and grieve them.",
-     "f": "You will remember the lost months and grieve them."
+     "f": "The lost months will come back, and grief with them."
     },
     {
      "m": "The count will feel late in coming.",
@@ -4830,7 +4830,7 @@
     },
     {
      "m": "A month you never counted will come back.",
-     "f": "The month you never counted will come back."
+     "f": "A month you never counted will find its way back."
     },
     {
      "m": "You will close the year out.",
@@ -4844,21 +4844,21 @@
    "boosts": [
     {
      "m": "Before the year closes count the months behind you.",
-     "f": "Before the year closes, count the months behind you."
+     "f": "Count the months behind you as the year closes."
     },
     {
      "m": "When something took your year write it down once.",
-     "f": "When something took your year, write it down once."
+     "f": "Whatever took the year deserves a single line."
     },
     {
      "m": "Before the new plan go over the year that went.",
-     "f": "Before the new plan, go over the year that went."
+     "f": "Look back at the year before you plan the next one."
     }
    ],
    "life": {
     "work": {
      "m": "At the office the year closes with a count. What was built stays and what was said about it fades. Go over the year's months on one page.",
-     "f": "At the office the year closes with a count. What was built stays and what was said about it fades. Count the year's months on one page."
+     "f": "At the office the year closes with a count. What was built stays and what was said about it fades. Put the year's months on one page and read them."
     },
     "love": {
      "m": "In the house a house counts the year by what happened, not by photographs. What passed stays in the account. Count the year that went with the family.",
@@ -4978,7 +4978,7 @@
     },
     {
      "m": "When the work shifts, you shift with it the same day.",
-     "f": "When the work shifts you move with it that same day."
+     "f": "You move with the work the day it shifts."
     },
     {
      "m": "You take lines out before new ones go in.",
@@ -5012,7 +5012,7 @@
    "chals": [
     {
      "m": "Some will call it a broken plan.",
-     "f": "Somebody will call it a broken plan."
+     "f": "Some people will say the plan broke."
     },
     {
      "m": "Whoever got used to the schedule will take it badly.",
@@ -5042,11 +5042,11 @@
    "boosts": [
     {
      "m": "Before the day starts ask what the schedule serves.",
-     "f": "Before the day starts, ask what the schedule is for."
+     "f": "Ask who the schedule serves before the day begins."
     },
     {
      "m": "When the work shifts move the schedule the same day.",
-     "f": "When the work shifts, move the plan the same day."
+     "f": "The schedule moves the same day the work does."
     },
     {
      "m": "Once the week closes take one line out of the plan.",
@@ -5180,19 +5180,19 @@
     },
     {
      "m": "The time you give does not vanish; it changes shape.",
-     "f": "The time you give does not disappear; it changes shape."
+     "f": "Nothing you give away in time disappears; it turns into something else."
     },
     {
      "m": "You end a conversation without a wound.",
-     "f": "You can end a conversation without leaving a wound."
+     "f": "You end a conversation and nobody leaves wounded."
     },
     {
      "m": "Whoever needs it finds you standing there.",
-     "f": "Whoever needs help finds you still standing there."
+     "f": "Whoever needs help finds you where you were."
     },
     {
      "m": "You give time without sending people a bill.",
-     "f": "You give time without sending anybody a bill."
+     "f": "You give time and never send a bill for it."
     },
     {
      "m": "You give a few minutes to whoever is standing there lost.",
@@ -5200,11 +5200,11 @@
     },
     {
      "m": "You ask afterwards whether the hour was worth it.",
-     "f": "Afterwards you ask yourself whether the hour was worth it."
+     "f": "Once it is over you weigh whether the hour was worth it."
     },
     {
      "m": "The stranger you helped remembers you.",
-     "f": "The stranger you helped remembers your face."
+     "f": "The stranger you helped keeps your face in mind."
     }
    ],
    "chals": [
@@ -5222,7 +5222,7 @@
     },
     {
      "m": "The day will end with nothing done.",
-     "f": "The day will end with nothing of yours done."
+     "f": "Nothing of yours will be finished when the day ends."
     },
     {
      "m": "The hour you gave a stranger will be questioned.",
@@ -5230,7 +5230,7 @@
     },
     {
      "m": "A request will get a no from you.",
-     "f": "Somebody will ask and you will say no."
+     "f": "Somebody will ask and the answer will be no."
     },
     {
      "m": "Somebody will tell you it is not your business.",
@@ -5240,15 +5240,15 @@
    "boosts": [
     {
      "m": "When somebody asks the way take two minutes and explain.",
-     "f": "When somebody asks the way, take two minutes and explain."
+     "f": "Give two minutes to anybody who asks the way."
     },
     {
      "m": "After the week closes see what you gave away.",
-     "f": "When the week closes, see what you gave away."
+     "f": "At the week's close, look at what went out of your hands."
     },
     {
      "m": "Before you leave somebody stuck ask what they need.",
-     "f": "Before you leave somebody stuck, ask what they need."
+     "f": "Ask what they need before you walk off."
     }
    ],
    "life": {
@@ -5362,7 +5362,7 @@
    "traits": [
     {
      "m": "You put the road time inside the count from the start.",
-     "f": "You put the road into the count from the start."
+     "f": "The road time goes into the count from the beginning."
     },
     {
      "m": "Distance and time are separate measures to you.",
@@ -5378,7 +5378,7 @@
     },
     {
      "m": "You use the road for something instead of waiting through it.",
-     "f": "You use the road for something instead of waiting it out."
+     "f": "The road becomes useful time instead of a wait."
     },
     {
      "m": "Time on the road is not wasted time to you.",
@@ -5390,7 +5390,7 @@
     },
     {
      "m": "You start a long road early here.",
-     "f": "You start a long road early."
+     "f": "You begin the long road early in this one."
     },
     {
      "m": "Travelling a lot and travelling badly are different to you.",
@@ -5416,7 +5416,7 @@
     },
     {
      "m": "You will come to feel your hours going on the road.",
-     "f": "You will feel your hours going on the road."
+     "f": "Your hours will go on the road and you will notice."
     },
     {
      "m": "Somebody will be late on you while you are ready.",
@@ -5424,7 +5424,7 @@
     },
     {
      "m": "A long road will weary you.",
-     "f": "A long road will wear you out."
+     "f": "A long road will take it out of you."
     },
     {
      "m": "You will sense your hours going on the road.",
@@ -5438,15 +5438,15 @@
    "boosts": [
     {
      "m": "Before you set off count the road time.",
-     "f": "Before you set off, count the road time."
+     "f": "Count the road time before you set off."
     },
     {
      "m": "On the road itself listen to something for work.",
-     "f": "On the road, listen to something for the work."
+     "f": "Listen to something useful while the road runs."
     },
     {
      "m": "When you arrive early use the spare minutes.",
-     "f": "When you arrive early, use the spare minutes."
+     "f": "Spare minutes on arrival are yours to use."
     }
    ],
    "life": {
@@ -5460,7 +5460,7 @@
     },
     "pressure": {
      "m": "When the road stays outside the count, the hour slips with no visible cause. Whoever waits thinks the arriving one does not care. The fault sits in the count, not the road. Go over the road time for your next appointment.",
-     "f": "When the road stays outside the count, the hour slips with no visible cause. Whoever waits thinks the arriving one does not care. The fault sits in the count, not the road. Count the road time for your next appointment."
+     "f": "When the road stays outside the count, the hour slips with no visible cause. Whoever waits thinks the arriving one does not care. The fault sits in the count, not the road. Time the road for your next appointment and write it down."
     }
    },
    "themes": [
@@ -5580,7 +5580,7 @@
     },
     {
      "m": "You write what happened, not what you wished.",
-     "f": "You write what happened, not what you hoped."
+     "f": "What goes on the page is what happened, not what you hoped."
     },
     {
      "m": "You keep the audit here quick and written.",
@@ -5596,7 +5596,7 @@
     },
     {
      "m": "At some point you count the hours that went on other people's business.",
-     "f": "At some point you count the hours that went on other people's work."
+     "f": "Sooner or later you add up the hours that went on other people's business."
     },
     {
      "m": "You prevent a surprise with the audit here.",
@@ -5610,7 +5610,7 @@
     },
     {
      "m": "A week will come with nothing to write.",
-     "f": "A week will come with nothing worth writing."
+     "f": "Some week will come with nothing on it worth a line."
     },
     {
      "m": "The audit will tire you in a long week.",
@@ -5636,25 +5636,25 @@
    "boosts": [
     {
      "m": "At the week's close write the week in ten minutes.",
-     "f": "At the week's close, write the week in ten minutes."
+     "f": "Give the week ten written minutes at its close."
     },
     {
      "m": "In the audit find the hour that went missing.",
-     "f": "In the audit, find the hour that went missing."
+     "f": "The audit is where the missing hour shows up."
     },
     {
      "m": "Before the new week change one thing.",
-     "f": "Before the new week, change one thing."
+     "f": "Change one thing before the new week starts."
     }
    ],
    "life": {
     "work": {
      "m": "In an office the week's audit shows what the day hides. The hours that went in meetings show up. Order the week's audit in ten minutes.",
-     "f": "In an office the week's audit shows what the day hides. The hours that went in meetings show up. Write the week's audit in ten minutes."
+     "f": "In an office the week's audit shows what the day hides. The hours that went in meetings show up. Ten minutes at the week's audit is enough."
     },
     "love": {
      "m": "Around the table the week's audit shows the hours taken from the family. What nobody noticed shows up in the audit. Show the house where the week went.",
-     "f": "Around the table the week's audit shows the hours taken from the family. What nobody noticed shows up in the audit. Tell the house where the week went."
+     "f": "Around the table the week's audit shows the hours taken from the family. What nobody noticed shows up in the audit. Take the week back to the house and show where it went."
     },
     "pressure": {
      "m": "When a week passes unjudged, what repeats keeps repeating. The month moves and the pattern holds. The audit is what breaks the pattern. Weigh the week's hours on paper.",
@@ -5758,7 +5758,7 @@
    "traits": [
     {
      "m": "You weigh the price against the hours.",
-     "f": "You weigh the price against the hours it costs."
+     "f": "You set the price against the hours it will take."
     },
     {
      "m": "What one hour of your work is worth is known to you.",
@@ -5770,7 +5770,7 @@
     },
     {
      "m": "When something takes extra hours, you count it again.",
-     "f": "When something takes extra hours you count it again."
+     "f": "When a thing eats extra hours, you count it a second time."
     },
     {
      "m": "The time you give a thing sits inside its price.",
@@ -5778,7 +5778,7 @@
     },
     {
      "m": "You ask whether a thing saves hours or takes them.",
-     "f": "You ask whether a thing saves hours or spends them."
+     "f": "You ask whether a thing gives hours back or eats them."
     },
     {
      "m": "You buy what saves the hour even when it costs more.",
@@ -5804,7 +5804,7 @@
    "chals": [
     {
      "m": "Colleagues will call it cheapness.",
-     "f": "Colleagues will call it meanness."
+     "f": "Your colleagues will see cheapness in it."
     },
     {
      "m": "You will refuse something cheap and be called stingy.",
@@ -5838,11 +5838,11 @@
     },
     {
      "m": "By the month's end see what took your hours and your money.",
-     "f": "By the month's close, see what took your hours and your money."
+     "f": "Month end shows what took your hours and your money."
     },
     {
      "m": "When something looks cheap ask what it takes in hours.",
-     "f": "When something looks cheap, ask what it takes in hours."
+     "f": "A cheap thing still costs hours, so ask."
     }
    ],
    "life": {
@@ -5956,11 +5956,11 @@
    "traits": [
     {
      "m": "You give sleep its hours here.",
-     "f": "You give sleep its hours."
+     "f": "Sleep gets its hours in this one."
     },
     {
      "m": "The night starts at a fixed hour.",
-     "f": "Your night starts at a fixed hour."
+     "f": "Night begins at a set hour for you."
     },
     {
      "m": "You feel an hour missing from the night at work.",
@@ -5992,7 +5992,7 @@
     },
     {
      "m": "Whoever woke on their hour began the day on it.",
-     "f": "Whoever wakes on their hour begins the day on it."
+     "f": "Whoever wakes on their hour has the day in hand."
     },
     {
      "m": "Sleep makes up for what went before.",
@@ -6006,7 +6006,7 @@
     },
     {
      "m": "Whoever wanted the evening to run will mind it.",
-     "f": "Whoever wanted the evening to run will mind."
+     "f": "It will bother whoever wanted the evening to run."
     },
     {
      "m": "You will wake at an hour that suits nobody.",
@@ -6032,21 +6032,21 @@
    "boosts": [
     {
      "m": "Before you sleep count the hours you will get.",
-     "f": "Before you sleep, count the hours you will get."
+     "f": "Count the hours left before you sleep."
     },
     {
      "m": "At the week's end find the night that ran short.",
-     "f": "By the week's close, find the night that ran short."
+     "f": "Hunt out the night that ran short when the week closes."
     },
     {
      "m": "When a late night is offered count what tomorrow will look like.",
-     "f": "When a late night is offered, count what tomorrow will look like."
+     "f": "A late night comes with a tomorrow; count it."
     }
    ],
    "life": {
     "work": {
      "m": "At the office a short night shows up as mistakes. The errors grow in the last hour of the day. Count your sleep before a heavy week of work.",
-     "f": "At the office a short night shows up as mistakes. The errors grow in the last hour of the day. Protect your sleep before a heavy week of work."
+     "f": "At the office a short night shows up as mistakes. The errors grow in the last hour of the day. Guard your sleep before a heavy week."
     },
     "love": {
      "m": "In the house a late night takes from the people around you. Whoever did not sleep raises their voice faster. Go over your sleep at home before blaming anybody.",
@@ -6054,7 +6054,7 @@
     },
     "pressure": {
      "m": "When sleep comes last, the whole day blurs. Whoever slept little worked little without noticing. You pay for the late night in the morning. Put your sleep hours on paper.",
-     "f": "When sleep comes last, the whole day blurs. Whoever slept little worked little without noticing. You pay for the late night in the morning. Note your sleep hours on paper."
+     "f": "When sleep comes last, the whole day blurs. Whoever slept little worked little without noticing. You pay for the late night in the morning. Give your sleep hours a number before the week starts."
     }
    },
    "themes": [
@@ -6170,11 +6170,11 @@
     },
     {
      "m": "The people close to you have a steady hour.",
-     "f": "The people close to you get a steady hour."
+     "f": "The people close to you can count on an hour."
     },
     {
      "m": "You leave somebody out without guilt here.",
-     "f": "You can leave somebody out without guilt."
+     "f": "You can leave somebody out and feel no guilt."
     },
     {
      "m": "The hour given to a person shows in the result.",
@@ -6208,15 +6208,15 @@
     },
     {
      "m": "You will sense guilty while choosing.",
-     "f": "You will feel guilty while choosing."
+     "f": "Guilt will be there while you choose."
     },
     {
      "m": "You will find people taking hours that are not theirs.",
-     "f": "You will find people taking hours that were never theirs."
+     "f": "You will catch people taking hours that belong to nobody."
     },
     {
      "m": "An hour given to the wrong person will not return.",
-     "f": "An hour given to the wrong person will not come back."
+     "f": "An hour given to the wrong person is gone."
     },
     {
      "m": "One invitation will get a no.",
@@ -6230,21 +6230,21 @@
    "boosts": [
     {
      "m": "When the week ends see who the hours went to.",
-     "f": "When the week ends, see who the hours went to."
+     "f": "The week's end shows who got your hours."
     },
     {
      "m": "When somebody asks for your hour ask what they need.",
-     "f": "When somebody asks for your hour, ask what they need."
+     "f": "Ask what the hour is for before you give it."
     },
     {
      "m": "Before you say yes see where the hour sits.",
-     "f": "Before you say yes, see where the hour sits."
+     "f": "Where the hour sits decides your yes."
     }
    ],
    "life": {
     "work": {
      "m": "On a team the hours that go to the wrong people show at month end. Whoever chose found hours for the real work. Choose who gets your meeting.",
-     "f": "On a team the hours that go to the wrong people show at month end. Whoever chose found hours for the real work. Name who gets your meeting."
+     "f": "On a team the hours that go to the wrong people show at month end. Whoever chose found hours for the real work. Give the meeting to the people you pick."
     },
     "love": {
      "m": "Around the table the hours go to the people who live there, not to whoever asks. Whoever asks loudest takes most. Ask yourself who this hour was for.",
@@ -6352,7 +6352,7 @@
    "traits": [
     {
      "m": "You hold the hour tighter in a crisis.",
-     "f": "You hold the hour more tightly in a crisis."
+     "f": "In a crisis your grip on the hour tightens."
     },
     {
      "m": "Urgent and important do not count alike for you.",
@@ -6368,7 +6368,7 @@
     },
     {
      "m": "The calm here in a crisis is not luck.",
-     "f": "The calm you keep in a crisis is not luck."
+     "f": "Nobody should mistake your calm in a crisis for luck."
     },
     {
      "m": "You take something out before something new goes in.",
@@ -6388,11 +6388,11 @@
     },
     {
      "m": "A crisis shows what an hour is worth.",
-     "f": "A crisis shows you what an hour is worth."
+     "f": "In a crisis an hour shows what it is worth."
     },
     {
      "m": "You ask how many days a crisis will take.",
-     "f": "You ask how many days the crisis will run."
+     "f": "You want the number of days a crisis will run."
     }
    ],
    "chals": [
@@ -6410,7 +6410,7 @@
     },
     {
      "m": "You will see people running with no direction.",
-     "f": "You will watch people running with no direction."
+     "f": "People running with no direction will be a thing you see."
     },
     {
      "m": "The hour will feel unimportant in the middle of it.",
@@ -6428,21 +6428,21 @@
    "boosts": [
     {
      "m": "In the middle of a crisis write three things for today.",
-     "f": "In the middle of a crisis, write three things for today."
+     "f": "Three things for today, written in the middle of a crisis."
     },
     {
      "m": "When the day blurs go back to the first hour.",
-     "f": "When the day blurs, go back to the first hour."
+     "f": "A blurred day goes back to its first hour."
     },
     {
      "m": "At the end of a crisis see where the hours went.",
-     "f": "At the end of a crisis, see where the hours went."
+     "f": "The hours of a crisis deserve a look at the end."
     }
    ],
    "life": {
     "work": {
      "m": "In the office a crisis makes everybody run in the same hour. Whoever kept their hour held the team. Order the crisis day on the basics alone.",
-     "f": "In the office a crisis makes everybody run in the same hour. Whoever kept their hour held the team. Choose the crisis day on the basics alone."
+     "f": "In the office a crisis makes everybody run in the same hour. Whoever kept their hour held the team. Hold the crisis day to the basics and nothing else."
     },
     "love": {
      "m": "In a house a crisis arrives with no hour. Whoever kept their hours held the people around them. Tell the house how many days the crisis will take.",
@@ -6562,15 +6562,15 @@
     },
     {
      "m": "You measure a meeting by what it settled.",
-     "f": "You judge a meeting by what it settled."
+     "f": "What a meeting settled is how you weigh it."
     },
     {
      "m": "You shorten a thing without cutting anybody off.",
-     "f": "You can shorten a thing without cutting anybody off."
+     "f": "A thing can shorten without anybody losing their place."
     },
     {
      "m": "Talk that reaches nothing leaves an hour behind.",
-     "f": "Talk that reaches nothing leaves an hour behind it."
+     "f": "An hour goes missing to talk that reaches nothing."
     },
     {
      "m": "You ask what the meeting came out with before it closes.",
@@ -6582,7 +6582,7 @@
     },
     {
      "m": "Talk goes at the end of the meeting, not the start.",
-     "f": "The talk goes at the end of the meeting, not the start."
+     "f": "Talk belongs at the meeting's end, never the start."
     },
     {
      "m": "You write down once what people say twice.",
@@ -6604,7 +6604,7 @@
     },
     {
      "m": "You will sense you are rushing people.",
-     "f": "You will feel you are rushing people."
+     "f": "The feeling of rushing people will be familiar."
     },
     {
      "m": "You will meet people who love the talk more than the decision.",
@@ -6626,15 +6626,15 @@
    "boosts": [
     {
      "m": "In a meeting count the minutes of talk.",
-     "f": "In a meeting, count the minutes of talk."
+     "f": "Count the talk in a meeting, minute by minute."
     },
     {
      "m": "Before a meeting starts set the talk time.",
-     "f": "Before a meeting starts, set the talk time."
+     "f": "Set the talk time before the meeting opens."
     },
     {
      "m": "When a meeting closes write the decision only.",
-     "f": "When a meeting closes, write the decision only."
+     "f": "When a meeting closes, only the decision goes on paper."
     }
    ],
    "life": {
@@ -6752,7 +6752,7 @@
     },
     {
      "m": "The refusal here is clear the first time.",
-     "f": "Your refusal is clear the first time."
+     "f": "Your no is clear the first time it is said."
     },
     {
      "m": "What you can do and what you cannot do not read alike to you.",
@@ -6772,7 +6772,7 @@
     },
     {
      "m": "A refusal lands without breaking anybody.",
-     "f": "Your refusal lands without breaking anybody."
+     "f": "A no lands here and nobody breaks."
     },
     {
      "m": "Whoever asked knows where they stand early.",
@@ -6810,7 +6810,7 @@
     },
     {
      "m": "A promise you never made will be counted.",
-     "f": "A promise you never made will be counted against you."
+     "f": "Somebody will hold you to a promise you never made."
     },
     {
      "m": "One request will get its answer today.",
@@ -6824,15 +6824,15 @@
    "boosts": [
     {
      "m": "When somebody asks for your hour decide the same day.",
-     "f": "When somebody asks for your hour, decide the same day."
+     "f": "An answer the same day, whenever somebody asks for your hour."
     },
     {
      "m": "Before you promise see where the hour sits.",
-     "f": "Before you promise, see where the hour sits."
+     "f": "Look at where the hour sits before you promise."
     },
     {
      "m": "By the month's end count the noes that came late.",
-     "f": "By the month's close, count the noes that came late."
+     "f": "Count the noes that arrived late at month end."
     }
    ],
    "life": {
@@ -6950,7 +6950,7 @@
     },
     {
      "m": "You walk the day without running.",
-     "f": "You walk through the day without running."
+     "f": "You take the day at a walk."
     },
     {
      "m": "The hours a thing needs are known before it starts.",
@@ -6970,7 +6970,7 @@
     },
     {
      "m": "The people around you walk on their own hours now.",
-     "f": "The people around you keep their own hours now."
+     "f": "The people around you now live on their own hours."
     },
     {
      "m": "You ask whether the hour was worth it.",
@@ -6978,7 +6978,7 @@
     },
     {
      "m": "The hour you are given comes back.",
-     "f": "The hour you are given comes back to you."
+     "f": "The hour you are given returns to you later."
     },
     {
      "m": "There are hours here for people and for work.",
@@ -6986,21 +6986,21 @@
     },
     {
      "m": "The hours counted for years came back as rest.",
-     "f": "The hours counted over years came back as rest."
+     "f": "Years of counted hours came back to you as rest."
     }
    ],
    "chals": [
     {
      "m": "Some will call it a machine.",
-     "f": "Somebody will call you a machine."
+     "f": "Somebody will say you have become a machine."
     },
     {
      "m": "People will tire of the exact hour.",
-     "f": "People will grow tired of the exact hour."
+     "f": "The exact hour will wear people down."
     },
     {
      "m": "The hours will feel tighter than before.",
-     "f": "The hours will feel tighter than they did."
+     "f": "Every hour will feel tighter than it did."
     },
     {
      "m": "Days will come when you sit alone with the hour.",
@@ -7022,15 +7022,15 @@
    "boosts": [
     {
      "m": "Once the month ends see what the hour gave back.",
-     "f": "Once the month ends, see what the hour gave back."
+     "f": "What the hour gave back shows at month end."
     },
     {
      "m": "Each week leave one hour unplanned.",
-     "f": "Each week, leave one hour unplanned."
+     "f": "One hour a week stays unplanned."
     },
     {
      "m": "Before the year closes look at the years behind.",
-     "f": "Before the year closes, look at the years behind."
+     "f": "The years behind deserve a look before the year closes."
     }
    ],
    "life": {
