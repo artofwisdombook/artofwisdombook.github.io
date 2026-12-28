@@ -25,6 +25,18 @@ OUT = os.path.join(common.ROOT, "out", "content")
 FRAME_TARGET = 9
 
 
+# A passive whose agent is the reader ("gets doubted by you", "will be missed by you")
+# is the shape that makes English read as a translation. Hard failure in the English files.
+_BY_PART = (r"(?:[a-z]{3,}ed|[a-z]{3,}en|[a-z]{3,}wn|built|sent|kept|held|told|made|done|said|"
+            r"seen|shown|taken|given|written|known|left|brought|found|put|cut|set|read|heard|"
+            r"felt|meant|paid|laid|led|met|won|lost|sold|stood|understood|broken|spoken|chosen|"
+            r"frozen|driven|eaten|fallen|forgotten|gotten|hidden|risen|shaken|stolen|sworn|torn|"
+            r"worn|beaten|bitten|blown|drawn|flown|grown|thrown|gone)")
+BY_YOU = re.compile(
+    r"\b(?:is|are|was|were|be|been|being|am|get|gets|getting|got|gotten)\s+"
+    r"(?:not\s+)?(?:[\w']+ly\s+)?" + _BY_PART + r"\s+by\s+you\b", re.I)
+
+
 def write_base(files, base):
     """Record every file's 3-word maxima per section per column as the new reference."""
     for (lang, cycle), data in sorted(files.items()):
@@ -290,6 +302,10 @@ def main():
                 for msg, kind in qa_join.check(text, bool(qa_join.LABEL.search(sub)), None):
                     if kind != "suspect":
                         problems.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
+                if lang == "en":
+                    for m in BY_YOU.finditer(text):
+                        problems.append("%s_m%d %s: passive with the reader as agent %r"
+                                        % (lang, cycle, sub, m.group(0)))
 
     print("section shape (top 3 shared 3-word runs per section, both columns):")
     for (lang, cycle), data in sorted(files.items()):

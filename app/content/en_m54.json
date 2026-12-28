@@ -584,8 +584,8 @@
     }
    ],
    "essence": {
-    "m": "You stay standing in the crowd, and nobody is pushed by you.",
-    "f": "You stay standing in the crowd, and nobody is pushed by you."
+    "m": "You stay standing in the crowd, and you push nobody.",
+    "f": "You stay standing in the crowd, and you push nobody."
    },
    "step": {
     "m": "Today stand in a crowd without pushing.",
@@ -6573,8 +6573,8 @@
      "f": "The work going on without you is what you want."
     },
     {
-     "m": "Nobody's place gets taken by you.",
-     "f": "Nobody's place gets taken by you."
+     "m": "You take nobody's place.",
+     "f": "You take nobody's place."
     },
     {
      "m": "Standing at the back is work.",
@@ -6589,8 +6589,8 @@
      "f": "The team decides and you let it."
     },
     {
-     "m": "The workshop gets closed by you at the end.",
-     "f": "The workshop gets closed by you at the end."
+     "m": "You close the workshop at the end.",
+     "f": "You close the workshop at the end."
     }
    ],
    "chals": [
@@ -6747,8 +6747,8 @@
    },
    "traits": [
     {
-     "m": "The trip gets closed by you.",
-     "f": "The trip gets closed by you."
+     "m": "You close the trip.",
+     "f": "You close the trip."
     },
     {
      "m": "The light goes off last.",
