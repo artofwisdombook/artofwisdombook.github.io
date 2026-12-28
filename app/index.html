@@ -1280,13 +1280,18 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
   }
 
   function speakControls() {
-    if (!('speechSynthesis' in window)) return '';
-    var u = t().ui;
+    /* The row is always built. A browser without the speech API used to get an empty
+       slot - no buttons and no explanation - which reads as the controls having
+       disappeared. Now the buttons are drawn disabled with the reason under them. */
+    var u = t().ui, ok = ('speechSynthesis' in window);
     return '<div class="speakrow">' +
-      '<button type="button" class="speak" id="readBtn">' + esc(speaking ? u.readStop : u.readPage) + '</button>' +
+      '<button type="button" class="speak" id="readBtn"' + (ok ? '' : ' disabled') + '>' +
+        esc(speaking ? u.readStop : u.readPage) + '</button>' +
       '<button type="button" class="speak auto' + (state.auto ? ' on' : '') + '" id="autoBtn" aria-pressed="' +
-        (state.auto ? 'true' : 'false') + '"><span class="dot" aria-hidden="true"></span>' + esc(u.autoRead) + '</button>' +
-      (voiceState() === 'missing' ? '<p class="speaknote">' + esc(u.speakNoVoice) + '</p>' : '') +
+        (state.auto ? 'true' : 'false') + '"' + (ok ? '' : ' disabled') + '>' +
+        '<span class="dot" aria-hidden="true"></span>' + esc(u.autoRead) + '</button>' +
+      (!ok ? '<p class="speaknote">' + esc(u.speakNone) + '</p>'
+           : (voiceState() === 'missing' ? '<p class="speaknote">' + esc(u.speakNoVoice) + '</p>' : '')) +
       '</div>';
   }
 
