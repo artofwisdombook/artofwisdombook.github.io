@@ -1853,3 +1853,7 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Commit c2b129b, range 3d74bcd..c2b129b. Files: en_m47, ar_m47, arz_m47 (7130 lines each), complete.json (+47 under en/ar/arz, 41 cycles each), tools/common.py CYCLES now 0-27 + 47-59, sw.js, index.html.
 - Served sha256 per file equals the attachments received: en 0fb2c2d1..., ar 1b70d42a..., arz cdb7f0b3... GATE pass, 123 content files, 31 dates. sw.js const V='aow-app-v504'.
 - Browser drive (headless Chrome + CDP): 1971 English renders (decan "Keeps The Receipt", intro "You keep the paper so the relationship stays clear"), read row present with "Read this page"/"Read every page", Next advances to the second pattern card; MSA renders rtl with Arabic; Egyptian renders rtl lang=arz with Egyptian text; language switch works both ways; in Arabic the read row shows the speakNone note.
+
+## v505 - 25 April 1964 card polished (male rewritten by Main, female wording-only pass)
+- app/content/dates.json entry 25-4-1964: Main rewrote the male column in both languages (name now carries an image: اللي بيبني طوبة طوبة / Builds One Brick at a Time). Female column smoothed to the same register, acts unchanged.
+- Only that entry changed; the other 30 dates are byte-identical. GATE pass, 123 content files, 31 dates; qa_dates 0 problems.
