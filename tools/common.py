@@ -24,7 +24,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "app", "content")
 LANGS = ("arz", "ar", "en")
-CYCLES = tuple(range(0, 28)) + (46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+CYCLES = tuple(range(0, 28)) + (45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
 DECANS = [str(i) for i in range(36)]
 
 FIELDS = ("name", "bridge", "detail")
