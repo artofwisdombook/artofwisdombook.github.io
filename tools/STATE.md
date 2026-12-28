@@ -1667,3 +1667,19 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
   With A Story" through THE SECOND PATTERN (The Magnet), WHAT YOU'RE GOOD AT (The story), WHERE IT
   CATCHES (The telling), ONE THING THIS WEEK ("Today tell one story and stop at the right line."),
   the match question and the next-stretch card. Step card screenshotted.
+
+## 1975 (cycle 51) refused at the gate (2026-12-28 04:01)
+- Main's set: arz_m51 8aa4795c, ar_m51 6d86f131, en_m51 18d86240. Shas matched. Nothing copied,
+  nothing committed, live still v493.
+- en_m51 has two defects, both in decan 20 ("Taken For Granted"):
+  1. bridge is one string in both columns and carries both genders - "Everybody asks him and nobody
+     asks about him. Everybody asks her and nobody asks about her." - so his column names her. The
+     ar and arz bridges are correct and gendered per column.
+  2. life.pressure opens "When everybody assumes you the asks multiply." in both columns: the verb
+     after "you" is missing. The Arabic says "حين يحسبك الجميع مضمونًا تكثر الطلبات."
+- Every other screen passed on all three files (structure, index coverage, terminal stops, Latin in
+  arz/ar, Arabic in en, identical life cells, lower-case starts, clause repeats, duplicate strings
+  and names, adjacent pressure openers). Identical bridges between columns are normal; d20 is the
+  only decan where the bridge carries both genders.
+- Held the whole set rather than ship ar/arz alone, per the 1981 precedent: a year goes in with all
+  three languages and complete.json gains the cycle in all three at once.
