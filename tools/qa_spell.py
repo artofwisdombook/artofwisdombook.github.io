@@ -104,7 +104,7 @@ def main(argv):
                 if not fixed:
                     for k in range(len(lw) - 2, 3, -1):
                         head, rest = lw[:k], lw[k:]
-                        if head in vocab and head.endswith(rest):
+                        if len(rest) >= 3 and head in vocab and head.endswith(rest):
                             fixed = head + ' (stem repeated)'
                             break
                 if fixed:
