@@ -69,6 +69,19 @@ FRAME_TARGET = 9
 # Cap 20%. Corpus: 1971 her column 48.7 and 1995 her column 41.9, both ordered fixed on 29 Dec and
 # recorded in tools/register_baseline.json until they land; everything else is 19.4 or under.
 REGISTER_CAP = 20.0
+
+# DIST - his and her column saying the same thing with one word swapped.
+#
+# Two standards, and they are not the same thing: the GATE blocks a life cell whose two columns are
+# one word apart (distance 1) and reports distance 2; a REBUILT year is held to 0 at distance 3 or
+# less as its delivery standard. The gate protects what is already live and does not stop a deploy
+# over a two-word variance; the standard governs what is written next. A year that passes the gate
+# at 2 is shippable but not finished.
+# Scale, measured on the 44 served years: distance-1 pairs exist in 7 files (21 pairs, worst en_m22
+# and en_m59 at 5); distance-2 pairs are 37 across 15 files. Distance 1 is a synonym swap on one
+# word - "Know what you owe" against "Name what you owe" - and is a certain fault.
+DIST_BLOCK = 1
+DIST_REPORT = 2
 REGISTER_BASELINE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                       "register_baseline.json")
 _VERB_OPEN = re.compile(r"^(?:[A-Z][a-z']+\s+)?(?:take|give|ask|say|tell|put|keep|walk|ring|write|call|book|"
@@ -76,6 +89,39 @@ _VERB_OPEN = re.compile(r"^(?:[A-Z][a-z']+\s+)?(?:take|give|ask|say|tell|put|kee
                         r"send|bring|carry|open|close|shut|sign|read|listen|wait|work|go|do|use|move|hand|"
                         r"label|sort|fix|note|answer|decide|choose|find|look|turn|lock|weigh|load|mix)\b", re.I)
 _YOU_ANY = re.compile(r"\b(you|your|yours|yourself)\b", re.I)
+
+
+def _lev(a, b):
+    A = [w for w in re.findall(r"[a-z']+", (a or "").lower())]
+    B = [w for w in re.findall(r"[a-z']+", (b or "").lower())]
+    prev = list(range(len(B) + 1))
+    for i, wa in enumerate(A, 1):
+        cur = [i]
+        for j, wb in enumerate(B, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (wa != wb)))
+        prev = cur
+    return prev[-1]
+
+
+def life_pair_distance(dec, sec):
+    """Word-level edit distance between his and her life cell, or None when one is missing."""
+    det = dec.get("detail") or {}
+    v = (det.get("life") or {}).get(sec.split(".")[1])
+    a = v.get("m") if isinstance(v, dict) else None
+    b = v.get("f") if isinstance(v, dict) else None
+    if not isinstance(a, str) or not isinstance(b, str):
+        return None
+    return _lev(a, b)
+
+
+def load_dist_baseline():
+    try:
+        with open(REGISTER_BASELINE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    cards = data.get("dist") if isinstance(data, dict) else None
+    return cards if isinstance(cards, dict) else {}
 
 
 def register_share(dec, g):
@@ -475,6 +521,33 @@ def main():
                         "verb (cap %.0f%%) - the column is describing somebody instead of "
                         "speaking to the reader" % (key, share, REGISTER_CAP))
 
+    # DIST: his and her column one word apart (see the note above DIST_BLOCK).
+    dist_base = load_dist_baseline()
+    dist_one = []
+    dist_two = 0
+    for (lang, cycle), data in files.items():
+        if lang != "en" or len(data) < 2:
+            continue
+        n1 = 0
+        for decan in data:
+            for sec in ("life.work", "life.love", "life.pressure"):
+                d = life_pair_distance(data[decan], sec)
+                if d == DIST_BLOCK:
+                    n1 += 1
+                elif d == DIST_REPORT:
+                    dist_two += 1
+        if not n1:
+            continue
+        sha = file_sha(lang, cycle)
+        entry = dist_base.get(sha) or {}
+        was = entry.get("pairs") if entry.get("name") == "%s_m%02d" % (lang, cycle) else None
+        dist_one.append(("%s_m%02d" % (lang, cycle), n1, was))
+        if was is None or n1 > int(was):
+            problems.append(
+                "%s_m%02d: %d life cell(s) where his and her column are one word apart - the same "
+                "sentence with a synonym swapped (gate blocks at distance %d)"
+                % (lang, cycle, n1, DIST_BLOCK))
+
     try:
         dates = common.load_dates()
     except json.JSONDecodeError as exc:
@@ -527,6 +600,9 @@ def main():
           % (OPEN_CARD_CAP["traits"], OPEN_CARD_CAP["chals"], len(grandfathered)))
     for line in grandfathered:
         print("  grandfathered: " + line)
+    print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
+          % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
+                     for k, n, w in sorted(dist_one)) or " none", dist_two))
     print("register: trait-slot prose share, cap %.0f%%; over it: %d%s"
           % (REGISTER_CAP, len(reg_over),
              "".join(" %s %.1f%%%s" % (k, v, "" if w is None else " (recorded %.1f)" % float(w))

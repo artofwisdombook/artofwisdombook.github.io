@@ -1,5 +1,5 @@
 {
- "_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt column is measured against the 20% cap with nothing grandfathered and these entries die by themselves. Delete an entry only to remove a fault early.",
+ "_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt column is measured against the 20% cap with nothing grandfathered and these entries die by themselves. Delete an entry only to remove a fault early. The dist map holds the life cells already live where his and her column are one word apart, keyed by file sha, so the gate blocks any new one and any increase; delete an entry by fixing the pair.",
  "files": {
   "eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
    "name": "en_m47",
@@ -14,6 +14,36 @@
     "m": 3.3,
     "f": 41.9
    }
+  }
+ },
+ "dist": {
+  "368734469cbc92e9d30cd993d6be988ed1787441c357f5d1b4c205275efac8f6": {
+   "name": "en_m05",
+   "pairs": 2
+  },
+  "7820ffb31954c42a785642fce5c8d736980f8a5b1ea3f262d9344ecc0e88e8bf": {
+   "name": "en_m19",
+   "pairs": 2
+  },
+  "78fbe17f1bd92c399e2148ea6edd8b102b5e58fc91b797aeebcac03f393bc671": {
+   "name": "en_m22",
+   "pairs": 5
+  },
+  "922dda5af4ed2f2df5cd61165d59e51996b621eb6eaf6d773e423b192fecb950": {
+   "name": "en_m26",
+   "pairs": 2
+  },
+  "eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
+   "name": "en_m47",
+   "pairs": 1
+  },
+  "7c178b9a1794cd30137a81f903cf541fc65b622a92b923445e593480215bc4f7": {
+   "name": "en_m51",
+   "pairs": 4
+  },
+  "2f5d2f1bc62ef8341a9a564f7fbb595637b1ec071aa8cfde1d677c503da1b82a": {
+   "name": "en_m59",
+   "pairs": 5
   }
  }
 }
