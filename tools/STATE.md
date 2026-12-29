@@ -2455,3 +2455,21 @@ Pairs at 0.70 or over, his against her in the same slot, per year:
 So the noun swap has a mechanical form and a band: rebuilt years 0 to 14, legacy years in
 the hundreds. It does not replace the read - it would have caught the 1983 column at once,
 and it would not have caught 1977's empty column, which is a different fault.
+
+## 29 Dec 19:28 - the line list (tools/qa_lines.py, /downloads/aow-lines.tsv)
+
+2006 measured 0 on qa_lcs, 0 verbatim on qa_dup and 0 identical on sentdup while 260 of its
+lines sat verbatim in 2007. Every cell measure is satisfied when the rest of the cell is
+new, so the avoid list has to be lines, not cells.
+
+The list: every sentence of every delivered en year, normalised (lowercase, a-z0-9 and
+single spaces), one per row, with the cycles it appears in. 100,349 sentences, 91,574
+distinct lines, 92 lines in more than one year, 4.7 MB. Rebuild it with
+`python3 tools/qa_lines.py build > aow-lines.tsv` after each ship, or the newest year is not
+in it.
+
+The checker: `python3 tools/qa_lines.py check CANDIDATE.json --list aow-lines.tsv
+[--exclude m23]` prints every line of the candidate already in the book, with decan,
+section, index, gender and the cycles. Proved on two files: 1988's candidate 2,574 lines
+(consistent with its 315 identical sentences) and 2007's delivered file 1 line with m23
+excluded, the her d5 traits sentence from 2008.
