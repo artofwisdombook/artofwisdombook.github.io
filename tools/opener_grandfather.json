@@ -1,5 +1,5 @@
 {
- "_note": "Cards above the within-card opener cap (traits 3 of 11, chals 2 of 7) and columns that open every decan on one three-word frame, both in years shipped before the cap was written on 29 Dec 2026. A listed entry may stay at its recorded count and may not grow; no new entry may be added. Removing an entry means fixing the card or the column, not editing this file. Work order in tools/opener_queue.md.",
+ "_note": "Cards above the within-card opener cap (traits 3 of 11, chals 2 of 7) in years shipped before the cap was written on 29 Dec 2026. A listed card may stay at its recorded count and may not grow; no new card may be added without Main's word. Removing an entry means fixing the card, not editing this file. The floor map is empty by Main's ruling of 29 Dec 12:40: the floor no longer covers the life sections, and the 26 Arabic columns that tripped it were retired rather than paid. Work order in tools/opener_queue.md.",
  "_measured": "app/content as of commit 14804c4 (aow-app-v550), all three languages",
  "cards": {
   "ar_m21|m|chals|29": 3,
@@ -27,32 +27,5 @@
   "en_m59|f|chals|33": 3,
   "en_m59|m|chals|33": 3
  },
- "floor": {
-  "floor|ar_m11|f|life.love": 36,
-  "floor|ar_m11|m|life.love": 36,
-  "floor|ar_m12|f|life.pressure": 36,
-  "floor|ar_m13|f|life.pressure": 36,
-  "floor|ar_m13|m|life.pressure": 36,
-  "floor|ar_m14|f|life.pressure": 36,
-  "floor|ar_m14|m|life.love": 36,
-  "floor|ar_m14|m|life.pressure": 36,
-  "floor|ar_m15|f|life.love": 36,
-  "floor|ar_m15|m|life.love": 36,
-  "floor|ar_m15|m|life.pressure": 36,
-  "floor|ar_m16|f|life.pressure": 36,
-  "floor|ar_m16|m|life.pressure": 36,
-  "floor|arz_m11|f|life.love": 36,
-  "floor|arz_m11|m|life.love": 36,
-  "floor|arz_m12|f|life.pressure": 36,
-  "floor|arz_m12|m|life.pressure": 36,
-  "floor|arz_m13|f|life.pressure": 36,
-  "floor|arz_m13|m|life.pressure": 36,
-  "floor|arz_m14|f|life.pressure": 36,
-  "floor|arz_m14|m|life.love": 36,
-  "floor|arz_m14|m|life.pressure": 36,
-  "floor|arz_m15|f|life.love": 36,
-  "floor|arz_m15|f|life.pressure": 36,
-  "floor|arz_m15|m|life.love": 36,
-  "floor|arz_m15|m|life.pressure": 36
- }
+ "floor": {}
 }

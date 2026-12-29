@@ -41,15 +41,23 @@ FRAME_TARGET = 9
 # see, so the gate measures that instead:
 #   * within a card, no more than 3 of 11 trait lines and 2 of 7 challenge lines
 #     may open on the same three words (OPEN_CARD_CAP);
-#   * absolute floor, every section and both columns: a column in which every
-#     decan opens on the same three words is a template, not a year, whatever the
-#     read says. No file trips it today.
+#   * absolute floor, traits, chals and boosts, both columns: a column in which
+#     every decan opens on the same three words is a template, not a year.
+#     NOT the three life sections (Main, 29 Dec 12:40): the frame that opens a
+#     life cell - "with those close to you", "when the pressure rises" - is the
+#     section's own locative label, and the sentence after it is different in
+#     every decan. That is the same thing the English does with "In love you" in
+#     30 of 36, and the Arabic applies the frame in all 36, so a floor written as
+#     "every decan" was catching consistency rather than a template. The real
+#     test for a life section is whether what follows the frame varies, which the
+#     near-crossyear check and the within-card ceiling already measure.
 # Cards already above the cap in shipped years are listed in
 # tools/opener_grandfather.json at their recorded count: they may stay, they may
 # not grow, and no new card may join them. The copy detectors are untouched by
 # any of this and still block: pairs, act repeats, crossyear exact and near,
 # identical pairs and the column-split ratio.
 OPEN_CARD_CAP = {"traits": 3, "chals": 2}
+FLOOR_SECTIONS = ("traits", "chals", "boosts")
 GRANDFATHER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                 "opener_grandfather.json")
 
@@ -362,7 +370,7 @@ def main():
         if len(data) < 2:
             continue
         for g in qa_skel.COLUMNS:
-            for section in qa_skel.ORDER:
+            for section in FLOOR_SECTIONS:
                 owners = collections.defaultdict(set)
                 for decan in data:
                     for line in card_lines(data[decan], section, g):
@@ -434,9 +442,9 @@ def main():
           % (OPEN_CARD_CAP["traits"], OPEN_CARD_CAP["chals"], len(grandfathered)))
     for line in grandfathered:
         print("  grandfathered: " + line)
-    print("floor: a column whose every decan opens on one three-word frame is a template; "
-          "%d column(s) in shipped years held at their recorded count, listed in the same file"
-          % len(floor_held))
+    print("floor: a column whose every decan opens on one three-word frame is a template "
+          "(traits, chals, boosts only - the life sections carry a locative frame by design); "
+          "%d column(s) in shipped years held at their recorded count" % len(floor_held))
     for line in floor_held:
         print("  floor held: " + line)
 

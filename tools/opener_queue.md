@@ -1,12 +1,13 @@
-# Opener queue - the cards and columns the gate holds at their recorded count
+# Opener queue - the cards the gate holds at their recorded count
 
-Written 29 Dec 2026, when the cross-decan 3-word regression check was retired and
-replaced by the within-card ceiling (traits 3 of 11, chals 2 of 7) plus an absolute floor
-(a column where every decan opens on the same three words is a template, not a year).
+Written 29 Dec 2026, when the cross-decan 3-word regression check was retired and replaced by
+the within-card ceiling (traits 3 of 11, chals 2 of 7) plus an absolute floor. Main's ruling of
+12:40 removed the floor from the three life sections and retired the 26 Arabic columns that
+tripped it - a life cell opens on the section's own locative frame by design. What is left here
+is the genuine debt: cards already over the within-card cap in shipped years.
 
-These entries are grandfathered, not approved. `tools/opener_grandfather.json` lets each one
-stay at exactly its recorded count and refuses any growth, and refuses every new one. The way
-an entry leaves this file is the card or the column being fixed, then the entry deleted.
+`tools/opener_grandfather.json` lets each card stay at exactly its recorded count, refuses any
+growth, and refuses every new one. A card leaves this file when it is fixed.
 
 ## Cards over the within-card cap
 
@@ -57,53 +58,3 @@ an entry leaves this file is the card or the column being fixed, then the entry 
 ### en_m59
 - chals f d33: 3 of 7 lines open 'You will be'
 - chals m d33: 3 of 7 lines open 'You will be'
-
-## Columns that open every decan on one frame
-
-### ar_m11
-- life.love.f: 36 of 36 decans open 'مع من يقربون'
-- life.love.m: 36 of 36 decans open 'مع من يقربون'
-
-### ar_m12
-- life.pressure.f: 36 of 36 decans open 'حين يزيد الضغط'
-
-### ar_m13
-- life.pressure.f: 36 of 36 decans open 'حين يزيد الضغط'
-- life.pressure.m: 36 of 36 decans open 'حين يزيد الضغط'
-
-### ar_m14
-- life.pressure.f: 36 of 36 decans open 'حين يزيد الضغط'
-- life.love.m: 36 of 36 decans open 'مع القريب منك'
-- life.pressure.m: 36 of 36 decans open 'حين يزيد الضغط'
-
-### ar_m15
-- life.love.f: 36 of 36 decans open 'مع القريبين منك'
-- life.love.m: 36 of 36 decans open 'مع القريبين منك'
-- life.pressure.m: 36 of 36 decans open 'حين يزيد الضغط'
-
-### ar_m16
-- life.pressure.f: 36 of 36 decans open 'حين يزيد الضغط'
-- life.pressure.m: 36 of 36 decans open 'حين يزيد الضغط'
-
-### arz_m11
-- life.love.f: 36 of 36 decans open 'مع اللي قريبين'
-- life.love.m: 36 of 36 decans open 'مع اللي قريبين'
-
-### arz_m12
-- life.pressure.f: 36 of 36 decans open 'لما الضغط بيزيد'
-- life.pressure.m: 36 of 36 decans open 'لما الضغط بيزيد'
-
-### arz_m13
-- life.pressure.f: 36 of 36 decans open 'لما الضغط يزيد'
-- life.pressure.m: 36 of 36 decans open 'لما الضغط يزيد'
-
-### arz_m14
-- life.pressure.f: 36 of 36 decans open 'لما الضغط بيزيد'
-- life.love.m: 36 of 36 decans open 'مع اللي قريب'
-- life.pressure.m: 36 of 36 decans open 'لما الضغط بيزيد'
-
-### arz_m15
-- life.love.f: 36 of 36 decans open 'مع القريبين منك'
-- life.pressure.f: 36 of 36 decans open 'لما الضغط يزيد'
-- life.love.m: 36 of 36 decans open 'مع القريبين منك'
-- life.pressure.m: 36 of 36 decans open 'لما الضغط يزيد'
