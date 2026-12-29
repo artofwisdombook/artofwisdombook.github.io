@@ -12,6 +12,24 @@ For every slot (same decan, same section, same index) his line against hers:
   diff   the words of each line that are not in the alignment
 A pair at ratio >= --min whose diff words are all in the same part of speech is a swap.
 
+THE BAND, measured 29 Dec 2026 over the 44 served years, his against her in the same slot,
+pairs at 0.70 or over per year:
+  rebuilt years   0 to 14   (2008 0, 2009 0, 1996 2, 1998 11, 2000 14, 2007 0)
+  legacy years    30 to 834 (worst 1994 at 834, 1986 at 790, 2018 at 627)
+A rebuilt year in single figures is normal. A column in the hundreds is the old book's
+copied column and is the fault this exists to find: 1988's candidate measured 111 pairs at
+0.60, e.g. "Take one of them and ask" against "Ask one of them at the till".
+
+WHAT IT DOES NOT DO, and this matters more than the band:
+  It does not replace the read. Every fault found in this pass was found by reading twenty
+  cells side by side; the measures only stop you copying another year, and this one only
+  stops you writing your own line twice with the nouns changed.
+  It does not catch an empty column. 1977's male column passed every counter, this one
+  included, with 112 sentences opening "Somebody"/"Nobody" and no scene in it; that is a
+  different fault and tools/qa_scene.py is the report that shows it.
+  It does not see a shared clause inside two different sentences (0.55 by construction),
+  which the read found on 2008's d34 and judged to be the decan's own move.
+
 Usage: python3 tools/qa_lcs.py FILE [--min 0.6] [--scope diff|all]
 Exit 1 if any pair is at or above the line. Every pair prints with its location and both
 lines, because a ratio is not a result.
