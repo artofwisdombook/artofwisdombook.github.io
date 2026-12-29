@@ -2360,3 +2360,44 @@ push and served verification the rest), so run it with a timeout above two minut
 today a command timeout killed the shell after the deploy had already committed and
 pushed; the outcome was verified independently both times from the served files, and the
 lesson is the timeout, not the script.
+
+## 29 Dec 18:25 - the adjacent-pair table, and the empty column
+
+### qa_dup 0.70, verbatim counted apart, draft cycle n against ref cycle n+1
+
+41 adjacent pairs among the 43 served cycles. Verbatim cells per pair: median 0, max 6.
+Worst: m05 -> m06 6 verbatim (16 at 0.70). Then m22 -> m23 0 verbatim (33 at 0.70),
+m26 -> m27 0 (13), m55 -> m56 0 (8), m46 -> m47 0 (3), m56 -> m57 0 (2), and four pairs at
+1. Forty of 41 pairs at five or under. No pair anywhere near a hundred.
+
+So there is no habit layer in the book at cell level. The writer's 178 verbatim cells
+against a delivered neighbour is one hand writing the same cells twice in a week, and the
+standard for a rebuild at cell level is 0 to 6 verbatim against an adjacent year.
+
+The chain has two gaps and nobody should read 41 pairs as an error: m27 to m45 is not
+adjacent (the served years jump), and m44 was never served.
+
+### An empty column passes the gate; a copied one does not
+
+1977 (en_m53, candidate 38b5a488) passed every instrument - gate, register 0.0 and 1.8,
+sentdup 0 identical, qa_dup 1 cell at 0.80 on two different sentences, crossyear 4,
+qa_spell clean - with a male life column that had no scene in it: 112 sentences opening
+"Somebody" or "Nobody" against the rebuilt band's 8 to 41, generic rooms, and the same move
+(watch, notice, keep quiet) in all 36 decans. Hers was a salon with Renate, Sana and Fady,
+a bench, a basin, a lease and a nephew who costs her the Tuesdays. REFUSED.
+
+### The scene distribution, all 44 served years (tools/qa_scene.py, a report, never a gate)
+
+Somebody/Nobody sentences as subject, per column, served years: 0 to 113.
+  worst: en_m52 113 / 110, en_m53 112 / 48, en_m57 95 / 90, en_m04 94 / 80, en_m51 89 / 89.
+  rebuilt years: 1996 20/23, 1998 20/39, 2000 8/38, 1971 34/35, 2009 41/40, 2008 8/48.
+  lowest: en_m13, en_m15, en_m17 at 0 and 0.
+So the count separates the rebuilt years (8 to 41) from the legacy book (up to 113); it
+does not mark 1977 out from the legacy band, it puts it inside it. That is the refusal in
+one line: a rebuilt year measuring like a legacy one.
+
+Named people do not separate anything: across 44 served years the count is 0 to 2 in both
+columns, so the book writes "your wife" and "the dealer" and not names. The one exception
+is 1977's her column at 7 names and 1 place, which is the writer's cast, not the book's.
+Do not build a standard on names. The number that means something is the somebody count
+per column against the band of the years written from a sheet.
