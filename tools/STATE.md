@@ -2172,3 +2172,10 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Her challenges: open on the reader 50 of 252, contain 229 of 252 (was 251 with padding). Reads like the salon: the dryer running, the mended strap, the cream going dirty by March, the bench, the colour.
 - Leftovers, all small and in OPEN_CELLS: d5 traits[1] "What is told to you stays told to you" (preposition twice), d13 traits[0] duplicates d13 chals[0] with a preposition added, and three padding lines left alone (d6 traits[0], d8 traits[5], d13 traits[0]).
 - TOOL FIX: same_decan was comparing traits against boosts, which by design restate each other as instruction ("You work slower when the talk stops" / "This week work slower when the talk stops"). It now compares within a section only. That is why the writer reported 0 within-decan pairs and I reported 27.
+
+## 29 Dec 12:19 - qa_spell.py: the hole a green battery left
+- The 2000 writer found 54 acts carrying a fragment of the verb tail after a bulk statement-to-imperative conversion: "Signn the handover", "Waitt for the pause to end", "Correctrect it yourself", "Keepp one box". Every counter was green. Nothing in the battery looked at how a word is spelled.
+- tools/qa_spell.py closes it. Two lists per file: NEW words (in no other year - informational, every year has its own world and proper nouns) and SUSPECT words, which are a new word with a doubled consonant that becomes a real word when one is removed ("signn" -> "sign"), or a new word whose head is a real word and whose tail repeats the head's own ending ("correctrect" -> "correct").
+- Tested by injecting the writer's two typos into a copy of 1998: caught. Over the 44 live files: 0 suspects, so nothing live is misspelt. Exit 1 on any suspect.
+- Two refinements needed before it was usable, both from false positives: a doubled VOWEL is not a typo ("shoot" -> "shot"), and a two-letter tail is normal English ("flatterer" -> "flatter"). Consonants only, tail of three or more.
+- Standing practice from Main: after any bulk mechanical edit, read the diff of every changed line before measuring the file, and spell-check the changed lines on a delivered file.
