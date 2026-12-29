@@ -155,6 +155,73 @@ def same_decan(D, thresh=0.7):
                                     items[a][2], items[b][2]))
     return out
 
+def last_words(D):
+    out = {}
+    for dk in D:
+        if not str(dk).isdigit():
+            continue
+        det = D[dk].get('detail') or {}
+        for sec in ('traits', 'chals', 'boosts'):
+            for i, it in enumerate(det.get(sec) or []):
+                for col in ('m', 'f'):
+                    t = it.get(col)
+                    if isinstance(t, str):
+                        out[(dk, sec, i, col)] = words(last_sentence(t))
+        for k in ('work', 'love', 'pressure'):
+            a = (det.get('life') or {}).get(k) or {}
+            for col in ('m', 'f'):
+                t = a.get(col)
+                if isinstance(t, str):
+                    out[(dk, 'life.' + k, 0, col)] = words(last_sentence(t))
+    return out
+
+def pair_matrix(allpaths):
+    """Same decan, section and index; last sentence; content words at 0.6. Split by column.
+
+    A pair whose his-column count is many times its hers-column count is a reworded male column.
+    A pair with both counts high and close is a shared world. Median pair in the corpus is 1 and 1;
+    the 90th percentile is 5.
+    """
+    S = {os.path.basename(p)[:-5]: last_words(json.load(open(p))) for p in allpaths}
+    res = {}
+    names = sorted(S)
+    for a in names:
+        for b in names:
+            if a >= b:
+                continue
+            A, B = S[a], S[b]
+            cm = cf = 0
+            for k, x in A.items():
+                y = B.get(k)
+                if not y or not x:
+                    continue
+                if len(x & y) / max(1, min(len(x), len(y))) >= 0.6:
+                    if k[3] == 'm':
+                        cm += 1
+                    else:
+                        cf += 1
+            res[(a, b)] = (cm, cf)
+    return res
+
+def chal_open(D):
+    """Her and his challenge lines: how many open on the reader, and how many address her at all."""
+    out = {}
+    for col in ('m', 'f'):
+        op = ad = tot = 0
+        for dk in D:
+            if not str(dk).isdigit():
+                continue
+            for it in (D[dk].get('detail') or {}).get('chals') or []:
+                t = it.get(col)
+                if isinstance(t, str) and t.strip():
+                    tot += 1
+                    if re.match(r'^(you|your|yours)\b', t.strip(), re.I):
+                        op += 1
+                    if re.search(r'\b(you|your|yours|yourself)\b', t, re.I):
+                        ad += 1
+        out[col] = (op, ad, tot)
+    return out
+
 def main(argv):
     allpaths = sorted(glob.glob('app/content/en_m*.json'))
     named = [a for a in argv[1:] if not a.startswith('--')]
@@ -164,8 +231,10 @@ def main(argv):
         for dk, sec, i, col, t in cells(json.load(open(p))):
             pool.setdefault(t, set()).add(os.path.basename(p)[:-5])
     lines, freq, post = near_index(allpaths)
+    pairs = pair_matrix(allpaths)
     bad = 0
-    print('%-8s %6s %10s %11s %6s %-14s %5s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near', 'near top', 'same'))
+    print('%-8s %6s %10s %11s %6s %-14s %5s  %-14s %-13s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near',
+          'near top', 'same', 'worst pair h/f', 'chal open/all'))
     details = []
     for p in paths:
         name = os.path.basename(p)[:-5]
@@ -177,8 +246,19 @@ def main(argv):
         near = near_count(p, name, lines, freq, post)
         top = max(((sum(1 for h in near if h[6] == y), y) for y in {h[6] for h in near}), default=(0, '-'))
         same = same_decan(D)
-        print('%-8s %6d %10s %11d %6d %-14s %5d' % (name, len(flags), '%d/%d' % (act_over, act_n), shared,
-                                                   len(near), '%s x%d' % (top[1], top[0]) if top[1] != '-' else '-', len(same)))
+        co = chal_open(D)
+        worst = (0, '-', 0, 0)
+        for (a, b), (cm, cf) in pairs.items():
+            if name not in (a, b):
+                continue
+            other = b if a == name else a
+            if cm + cf > worst[0]:
+                worst = (cm + cf, other, cm, cf)
+        print('%-8s %6d %10s %11d %6d %-14s %5d  %-14s %-13s' % (
+            name, len(flags), '%d/%d' % (act_over, act_n), shared, len(near),
+            '%s x%d' % (top[1], top[0]) if top[1] != '-' else '-', len(same),
+            '%s %d/%d' % (worst[1], worst[2], worst[3]) if worst[1] != '-' else '-',
+            'chal %d/%d %d' % (co['f'][0], co['f'][2], co['f'][1])))
         for r in same[:6]:
             print('   SAME d%s %s: %s[%d] vs %s[%d] (%.2f)\n      %s\n      %s' % (
                 r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7][:100], r[8][:100]))
