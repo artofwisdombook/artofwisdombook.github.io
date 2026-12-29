@@ -34,13 +34,13 @@ def cells(path):
     return out
 
 def main(argv):
-    paths = sorted(glob.glob('app/content/en_m*.json'))
-    if any(a.startswith('--') for a in argv[1:]) is False and len(argv) > 1:
-        paths = ['app/content/%s.json' % a for a in argv[1:]]
-    data = {os.path.basename(p)[:-5]: cells(p) for p in paths}
+    allpaths = sorted(glob.glob('app/content/en_m*.json'))
+    data = {os.path.basename(p)[:-5]: cells(p) for p in allpaths}
+    named = [a for a in argv[1:] if not a.startswith('--')]
+    report = {n: data[n] for n in data if (not named or n in named)}
     baseline = '--baseline' in argv
     worst = 0
-    for name, cs in data.items():
+    for name, cs in report.items():
         pool = {}
         for other, ocs in data.items():
             if other == name:

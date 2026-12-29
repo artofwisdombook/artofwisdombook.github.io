@@ -2087,3 +2087,19 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Shape change: life cells are now FOUR sentences in both columns (108 each), so the shared part is his first three and the act is the fourth. One beat longer than 1991 and 1986.
 - His column also moved: 210 cells (chals 93, life 108, traits 9). Claims held - the re-openings are the "You will X" to "The X will come" rotation ("You will feel you owe something back" -> "The owing will sit on you for a week"; "You will be too shy to say no" -> "The no will not come out at the door"). Mean overlap 0.74, which for his column is re-voicing and is allowed.
 - Main settled two rules at 10:33: months stay ("The damp will show in November" is a season, not a false memory), years and ages go, clock times stay. 1986's d31 c4 rides along with the next pass that touches 1986.
+
+## 29 Dec 10:41 - slot check: en_m11 is 1995, not 1994
+- app/index.html: cycleIndex(y) = ((y-4)%60+60)%60, and pairFile() loads content/<lang>_m<cycle>.json. 1994 -> cycle 10 -> en_m10. 1995 -> cycle 11 -> en_m11. Confirmed by this log at v379 ("1995 (m11)") and v384 ("m10 (1994)").
+- Main has been calling en_m11 "1994". The file he sent as "1994 rebuilt" lands on 1995 births if deployed to en_m11. NOT deployed; asked him which is true. The real 1994 (en_m10) has never been rebuilt and is one of the six address-gap years.
+- Any file that arrives labelled with a year: check the label against cycleIndex before copying. A wrong slot silently serves one year's reading to another year's births.
+
+## 29 Dec 10:41 - en_m11 rebuilt file REFUSED on crossyear (28 shared cells)
+- sha 3904614f...36bbdf6, 219,580 bytes. qa_crossyear: 28 of 1,728 cells verbatim in another year, 8 of them hers, from 2006/2007/2008/2009. Over Main's 20, so the pairs were not read, per his instruction of 10:39.
+- None from 1991, against 191 in the previous attempt. Writer's own count was 24 and "all his"; both wrong.
+- Main's new rule: the crossyear check runs after every batch, not at the end of the year, and a file over 20 bounces before the pair read.
+
+## 29 Dec 10:39 - tools/qa_rank.py: rank years by word-swap likelihood without reading
+- Per live year: mean token overlap over all 864 pairs, pairs at 0.6 and 0.85, byte-identical count, and the same over the final sentence of the 108 life cells (the act) plus how many life acts sit at 0.6.
+- Result: the four copied-column years are the top four (1971, 1977, 1983, 1975 at 0.96-0.98) and 1988 fifth at 0.89, found without knowing which they were. Every year read and passed sits in the bottom eight.
+- The mean lies in the middle: 1991 at 0.21 read 10 of 20 (reworded into synonyms) and 1995 at 0.70 read 17 (column copied). act>=0.6 predicts better than the mean for the middle band.
+- Fixed qa_crossyear.py: with explicit filenames it built the pool from those files only and always reported 0. It now always pools every live year and narrows only the report.
