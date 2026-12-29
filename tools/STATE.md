@@ -2103,3 +2103,23 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Result: the four copied-column years are the top four (1971, 1977, 1983, 1975 at 0.96-0.98) and 1988 fifth at 0.89, found without knowing which they were. Every year read and passed sits in the bottom eight.
 - The mean lies in the middle: 1991 at 0.21 read 10 of 20 (reworded into synonyms) and 1995 at 0.70 read 17 (column copied). act>=0.6 predicts better than the mean for the middle band.
 - Fixed qa_crossyear.py: with explicit filenames it built the pool from those files only and always reported 0. It now always pools every live year and narrows only the report.
+
+## v543 - 1995 (cycle 11) LIVE at read 20 of 20, but it is 1991 seen from another angle
+- en_m11 sha256 d1217100...42d0684c (215,946 bytes), commit 2bb211a. Served en d1217100, ar 66d95051, arz 17f0e4a7; const V='aow-app-v543'; GATE pass 129/31; dated 0. Drive ok both columns ("The One Who Leaves the Shared Thing Early" / "The One Who Wants the Horizon", second pattern "The Shared Table").
+- Pairs: 20 of 20 differ. Exact crossyear 18, all his, all pre-dating tonight, none from 1991 (was 191, then 28).
+- Main's extra question, answered: it is 1991 from a slightly different angle, not its own year. Sampled ten decans, all ten carry the same scene as 1991 with one object swapped:
+  - d0 t1 95 "Somebody's shelf went up in their shop and the thank-you went to the shopkeeper." / 91 "The shelf went up in the neighbour's shop and the neighbour thanked the wrong person."
+  - d5 t0 95 "Two cousins ring you about one inheritance and neither asks how you are." / 91 "Both sisters ring you when it kicks off and neither asks how you are."
+  - d12 t0 95 "The Sunday call goes out every week and has done since before the flat." / 91 "The Sunday call to your grandmother has gone out every week for eleven years."
+  - d26 t0 95 "Your grandmother's table came apart and you glued and clamped it." / 91 "You glued and clamped your grandmother's table in the kitchen."
+  - d31 t0 95 "The dry cleaner's counter is where the story arrives before the ticket." / 91 "The launderette counter is where the story arrives before the bag does."
+  - d35 t0 95 "The form for your mother was filled in at your kitchen table." / 91 "You filled in the form for your mother at the kitchen table."
+- Writer's diagnosis confirmed and understated: 1995's scene sheet re-lists 1991's scenes. It deploys because it is better than what 1995 was serving (8 live lines from 2006-2008); the sheet is rewritten next, not the cells.
+- Two retired 1991 faults survive here reworded: d14 t8 "Holding on is not the same as wanting more" (the maxim) and d32 t6 "The line shows on your face before anything is said" (the truncation). Same scene, same line.
+
+## 29 Dec 11:02 - near-duplicate flag finds a corpus-wide fault, worse than tonight's files
+- qa_years.py now prints a `near` column (cells whose line is a Dice >=0.8 paraphrase of a line in another year) and the year it concentrates on.
+- First run over the 44 live years: the top pair is 1998 (m14) <-> 2000 (m16) at 402 / 367 cells, about a quarter of each year. Verified by eye - many are the same sentence with a word added ("Your silence is not agreement, it is space" / "Your silence is not agreement, and it is space"; "Teaching starts from you before anyone asks" / "Teaching starts from you before anyone asks for it").
+- Next band, all around 100-122: 2008<->2009 (122/120, some literally identical: "You keep a small distance in your closest relationships"), 1997<->2008, 1997<->2007, 2006<->2008, 1996<->2000, 2006<->2007, 1997<->2006.
+- 1991<->1995 sits at 140/138. The baseline for an unrelated pair is roughly 60-90, so the ~100 band needs a read before it is called a fault, but the top two pairs do not.
+- This is served content, not tonight's work: 1998 and 2000-born readers are being given near-identical readings today.

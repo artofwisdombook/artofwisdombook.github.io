@@ -87,6 +87,49 @@ def act_measure(D):
                 over += 1
     return over, n
 
+def near_index(allpaths):
+    """Inverted index over every line of every live year, for the soft near-duplicate flag."""
+    lines = []
+    for p in allpaths:
+        name = os.path.basename(p)[:-5]
+        for dk, sec, i, col, t in cells(json.load(open(p))):
+            lines.append((name, W(t) if False else words(t), t))
+    freq = {}
+    for _, w, _ in lines:
+        for x in w:
+            freq[x] = freq.get(x, 0) + 1
+    post = {}
+    for idx, (_, w, _) in enumerate(lines):
+        for x in w:
+            post.setdefault(x, []).append(idx)
+    return lines, freq, post
+
+def near_count(path, name, lines, freq, post):
+    """Cells whose line is a paraphrase (Dice >= 0.8) of a line in another year."""
+    out = []
+    for dk, sec, i, col, t in cells(json.load(open(path))):
+        A = words(t)
+        if not A:
+            continue
+        rare = sorted(A, key=lambda x: freq.get(x, 0))[:3]
+        cand = {}
+        for x in rare:
+            for idx in post.get(x, ()):
+                cand[idx] = cand.get(idx, 0) + 1
+        best = (0.0, None)
+        for idx, hits in cand.items():
+            if hits < min(2, len(rare)):
+                continue
+            other_name, B, other_t = lines[idx]
+            if other_name == name:
+                continue
+            s = 2 * len(A & B) / max(1, len(A) + len(B))
+            if s > best[0]:
+                best = (s, other_name)
+        if best[0] >= 0.8:
+            out.append((dk, sec, i, col, t, best[0], best[1]))
+    return out
+
 def main(argv):
     allpaths = sorted(glob.glob('app/content/en_m*.json'))
     named = [a for a in argv[1:] if not a.startswith('--')]
@@ -95,8 +138,9 @@ def main(argv):
     for p in allpaths:
         for dk, sec, i, col, t in cells(json.load(open(p))):
             pool.setdefault(t, set()).add(os.path.basename(p)[:-5])
+    lines, freq, post = near_index(allpaths)
     bad = 0
-    print('%-8s %6s %10s %11s' % ('file', 'dated', 'act>=0.6', 'crossyear'))
+    print('%-8s %6s %10s %11s %6s %s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near', 'near top'))
     details = []
     for p in paths:
         name = os.path.basename(p)[:-5]
@@ -105,7 +149,10 @@ def main(argv):
         walk(D, '', flags)
         act_over, act_n = act_measure(D)
         shared = sum(1 for dk, sec, i, col, t in cells(D) if len(pool.get(t, ())) > 1)
-        print('%-8s %6d %10s %11d' % (name, len(flags), '%d/%d' % (act_over, act_n), shared))
+        near = near_count(p, name, lines, freq, post)
+        top = max(((sum(1 for h in near if h[6] == y), y) for y in {h[6] for h in near}), default=(0, '-'))
+        print('%-8s %6d %10s %11d %6d %s' % (name, len(flags), '%d/%d' % (act_over, act_n), shared,
+                                              len(near), '%s x%d' % (top[1], top[0]) if top[1] != '-' else '-'))
         if flags:
             details.append((name, flags))
         if flags or shared > 20:
