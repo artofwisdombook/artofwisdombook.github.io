@@ -2040,3 +2040,12 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Both pairs Main flagged are one act in two spellings: d5 boosts2 "Let one argument stay unfair and stay in the room" / "Stay in one argument you have decided not to win"; d30 traits9 as above.
 - His concrete rewrites are good but three name a year: d1 t6 "a double charge on a phone bill in 2016", d24 t7 "a typo from 2009", d25 t2 "a landlord's promise ... in 2018". Asked Main whether an invented year is allowed in a generic reading.
 - Closest pairs the writer's tokenizer cannot find (token overlap 1.00): d8 t10, d8 t9, d8 t4, d8 c3, d7 t5, d7 b2, d6 t4, d6 c2, d4 c3, d35 t10.
+
+## 29 Dec 10:03 - new rule from Main: no invented years, dates or ages
+- Main, 10:02: "No invented years, dates or ages in a reading. A year is a false memory: the reader did not live it, and for a 2005 birth the same line is simply wrong. Keep the object and drop the date. Check for it in every year you read from now on and bounce a file that has one."
+- New gate for the read: tools/qa_years.py [en_mXX ...] (no args = all 44 English files). Flags a four-digit year or an age; clock times are excluded ("at nine", "at twenty to"). Exits 1 on a hit.
+- Live exposure today, 3 cells over 44 files: en_m07 (1991) d19 chals[4] HER "A letter was left with you in 1983"; en_m19 (2003) d35 chals[1] both columns "at twenty". en_m02 (1986, deployed 10:00) has none.
+- 1991 v3 would have bounced on this rule alone: three years in his traits (d1 t6 "in 2016", d24 t7 "from 2009", d25 t2 "in 2018").
+- tools/OPEN_CELLS.md created as the running list Main asked for (d31 c4 of 1986, d24 order of 1985, the two live date cells).
+- Main on d31 c4: leave it, note it, it goes in the next pass that touches 1986.
+- Main on the queue: 1987 and 1988 next after 1994, then 1983, 1977, 1975, 1971, all copied-column years. Read format stands: number, the column, the worst three, and the one or two exceptions I would defend.
