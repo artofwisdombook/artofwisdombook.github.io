@@ -2473,3 +2473,36 @@ The checker: `python3 tools/qa_lines.py check CANDIDATE.json --list aow-lines.ts
 section, index, gender and the cycles. Proved on two files: 1988's candidate 2,574 lines
 (consistent with its 315 identical sentences) and 2007's delivered file 1 line with m23
 excluded, the her d5 traits sentence from 2008.
+
+## 30 Dec 01:59 - the audit of the card face (step, essence, image)
+
+The opener lane found it had not rewritten a single one of 1995's 72 step cells, so I ran the
+same question over the seven years shipped on 29 Dec: how many of each file's step, essence
+and image cells are identical to the file that ship replaced.
+
+  year  step        essence     image
+  1996  72/72 same  72/72 same  36/72 same
+  1998  72/72       72/72       72/72
+  2000  72/72       72/72       72/72
+  2007  36/72       36/72       36/72
+  2008   0/72        0/72        0/72
+  2009   0/72        0/72        0/72
+  1971  72/72       72/72       72/72
+
+Two things follow, and the second is the one that matters.
+1. Only 2008 and 2009 rewrote the card face; 2007 rewrote half of it; 1996, 1998, 2000 and
+   1971 carried all of it through.
+2. Those carried cells are NOT copies from another year: 0 of 72 in every field of every
+   year, with one exception (a single 1998 step line). So qa_lines could not have caught
+   them either - the opener lane's 1995 find was one line that happened to be shared, not a
+   method. The fault, where it is one, is stale rather than copied, and the only measure
+   that sees it is the comparison with the file the ship replaced.
+
+Sampled four decans in each of 1996, 1998 and 2000: the carried card face is on-theme with
+the rebuilt columns (the flour store, the bolted gate, the boiler-house key), because the
+year's scene did not change in those rebuilds. 2008 rewrote them because its scene did
+change. So this is a coverage gap, not a defect in what shipped - but it was invisible, and
+that is the fifth hiding place in two days.
+
+qa_dup now walks step, essence and image (2be13f8). On 2007 against 2008 it went from 2
+cells to 9: boosts 2, essence 1, image 1, step 5.
