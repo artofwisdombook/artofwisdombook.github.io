@@ -20,6 +20,8 @@ def rate(data, col):
         det = d.get('detail') or {}
         for sec in ('traits', 'chals', 'boosts'):
             for it in (det.get(sec) or []):
+                if not isinstance(it, dict):
+                    continue
                 s = it.get(col) or ''
                 s = ' '.join(s) if isinstance(s, list) else s
                 if not s.strip():
@@ -33,8 +35,10 @@ def rate(data, col):
 paths = sys.argv[1:] or sorted(glob.glob('app/content/en_m*.json'))
 rows = []
 for p in paths:
-    cyc = os.path.basename(p)[4:7]
-    c = cyc[1:] if cyc.startswith('m') else cyc
+    m = re.search(r'_m(\d\d)\.json$', os.path.basename(p))
+    if not m:
+        continue
+    cyc = m.group(1)
     data = json.load(open(p, encoding='utf-8'))
     ym, yn, mr = rate(data, 'm')
     yf, fn, fr = rate(data, 'f')
