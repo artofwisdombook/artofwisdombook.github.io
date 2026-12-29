@@ -1,22 +1,41 @@
 #!/usr/bin/env python3
-"""Invented years, dates and ages in a reading.
+"""Per-year check that prints with everything else: dated cells, act overlap, cross-year copies.
 
-Main's rule (29 Dec 2026): no invented years, dates or ages in a reading. A year is a
-false memory - the reader did not live it, and for a later birth year the same line is
-simply wrong. Keep the object, drop the date.
+Three things Main asked to see on every year in one command.
 
-Flags a cell that names a four-digit year (19xx/20xx) or an age ("at twenty",
-"at the age of forty"). Clock times ("at nine", "at twenty to", "at three in the
-morning") are not dates and are not flagged.
+1. Dated cells. Main's rule (29 Dec): no invented years, dates or ages in a reading. A year is a
+   false memory - the reader did not live it, and for a later birth year the same line is simply
+   wrong. Keep the object, drop the date. Months and clock times stay; they are not claims about
+   the reader's own life.
+2. act>=0.6. For each of the 108 life cells, the token overlap between the final sentence of his
+   cell and the final sentence of hers - the act. This counts how many pairs say the same move in
+   different words. It is the one measure that catches a writer hiding behind synonyms: no
+   distance or whole-cell overlap can see it, because the words are different and only the act is
+   the same. 1991 v3 sat at 0.21 whole-cell overlap and read 10 of 20 for exactly this reason.
+3. Cross-year. How many of the file's cells appear verbatim in another birth year. A copied
+   column passes every pair check, because it still differs from his in this year.
 
 Usage:  python3 tools/qa_years.py [en_m02 en_m07 ...]   (no args = every en_m*.json)
-Exit 1 if any cell is flagged, so a reader can bounce on it.
+Exit 1 if any file has a dated cell or more than 20 cross-year cells.
 """
 import json, re, sys, glob, os
 
 YEAR = re.compile(r'\b(?:1[89]|20)\d\d\b')
 AGE = re.compile(r"\b(?:at|aged|age of)\s+(?:the age of\s+)?(?:eighteen|sixteen|twenty|thirty|forty|fifty|sixty|"
                  r"twenty-one|twenty-five|thirty-five|forty-five)\b(?!\s+(?:to|past|o'clock)\b)", re.I)
+STOP = set("""a an the and or but if then than that this these those to of in on at for with without from by as
+is are was were be been being do does did doing have has had you your yours yourself he him his she her hers they
+them their it its i we us our not no so up out down off over under again still just only also very too more most
+less least when while after before until because about into onto through what which who whom whose there here one
+some any all both each every many much few other another same own will would can could shall should may might must
+let lets get got""".split())
+
+def words(s):
+    return set(w for w in re.findall(r"[a-z']+", (s or '').lower()) if w not in STOP and len(w) > 2)
+
+def last_sentence(s):
+    parts = [p for p in re.split(r'(?<=[.!?])\s+', (s or '').strip()) if p]
+    return parts[-1] if parts else ''
 
 def walk(node, path, out):
     if isinstance(node, dict):
@@ -30,24 +49,74 @@ def walk(node, path, out):
         if hit or AGE.search(node):
             out.append((path, node, (hit.group(0) if hit else AGE.search(node).group(0))))
 
+def cells(D):
+    out = []
+    for dk in D:
+        if not str(dk).isdigit():
+            continue
+        det = D[dk].get('detail') or {}
+        for sec in ('traits', 'chals', 'boosts'):
+            for i, it in enumerate(det.get(sec) or []):
+                for col in ('m', 'f'):
+                    t = it.get(col)
+                    if isinstance(t, str) and len(t.strip()) > 12:
+                        out.append((dk, sec, i, col, t.strip()))
+        for k in ('work', 'love', 'pressure'):
+            a = (det.get('life') or {}).get(k) or {}
+            for col in ('m', 'f'):
+                t = a.get(col)
+                if isinstance(t, str) and len(t.strip()) > 12:
+                    out.append((dk, 'life.' + k, 0, col, t.strip()))
+    return out
+
+def act_measure(D):
+    n = 0
+    over = 0
+    for dk in D:
+        if not str(dk).isdigit():
+            continue
+        det = D[dk].get('detail') or {}
+        for k in ('work', 'love', 'pressure'):
+            a = (det.get('life') or {}).get(k) or {}
+            m, f = last_sentence(a.get('m')), last_sentence(a.get('f'))
+            A, B = words(m), words(f)
+            if not A or not B:
+                continue
+            n += 1
+            if len(A & B) / max(1, min(len(A), len(B))) >= 0.6:
+                over += 1
+    return over, n
+
 def main(argv):
-    names = argv[1:]
-    paths = (['app/content/%s.json' % n for n in names] if names
-             else sorted(glob.glob('app/content/en_m*.json')))
-    total = 0
+    allpaths = sorted(glob.glob('app/content/en_m*.json'))
+    named = [a for a in argv[1:] if not a.startswith('--')]
+    paths = [p for p in allpaths if not named or os.path.basename(p)[:-5] in named]
+    pool = {}
+    for p in allpaths:
+        for dk, sec, i, col, t in cells(json.load(open(p))):
+            pool.setdefault(t, set()).add(os.path.basename(p)[:-5])
+    bad = 0
+    print('%-8s %6s %10s %11s' % ('file', 'dated', 'act>=0.6', 'crossyear'))
+    details = []
     for p in paths:
-        if not os.path.exists(p):
-            print('MISSING %s' % p); total += 1; continue
-        out = []
-        walk(json.load(open(p)), '', out)
-        if out:
-            print('== %s  %d flagged' % (os.path.basename(p), len(out)))
-            for path, text, hit in out:
-                col = 'HER' if path.endswith('/f') else ('HIS' if path.endswith('/m') else '?')
-                print('   %-3s %-42s [%s] %s' % (col, path, hit, text[:120]))
-            total += len(out)
-    print('TOTAL flagged cells: %d over %d file(s)' % (total, len(paths)))
-    return 1 if total else 0
+        name = os.path.basename(p)[:-5]
+        D = json.load(open(p))
+        flags = []
+        walk(D, '', flags)
+        act_over, act_n = act_measure(D)
+        shared = sum(1 for dk, sec, i, col, t in cells(D) if len(pool.get(t, ())) > 1)
+        print('%-8s %6d %10s %11d' % (name, len(flags), '%d/%d' % (act_over, act_n), shared))
+        if flags:
+            details.append((name, flags))
+        if flags or shared > 20:
+            bad += 1
+    for name, flags in details:
+        print('== %s  %d dated cell(s)' % (name, len(flags)))
+        for path, text, hit in flags:
+            col = 'HER' if path.endswith('/f') else ('HIS' if path.endswith('/m') else '?')
+            print('   %-3s %-42s [%s] %s' % (col, path, hit, text[:120]))
+    print('files with a dated cell or over 20 cross-year cells: %d of %d' % (bad, len(paths)))
+    return 1 if bad else 0
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv))

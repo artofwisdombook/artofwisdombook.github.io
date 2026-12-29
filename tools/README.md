@@ -120,3 +120,11 @@ Kept because the same four will be in the years behind it. 1982 was rebuilt in f
 Two measures came out of it and both are in tools/: `qa_youopen.py` (addressed lines, all 756
 detail lines, both columns, flag any gap of 20 points) and `qa_domestic.py` (where the scenes
 happen, a location proxy only, not the standard).
+
+## act>=0.6 (29 Dec)
+
+For each of the 108 life cells, the token overlap between the last sentence of his cell and the last
+sentence of hers. That last sentence is the act. This column counts how many pairs say the same move
+in different words, which no distance measure can see, because the words are different and only the
+act is the same. 1991 v3 sat at 0.21 whole-cell overlap and still read 10 of 20 for exactly this
+reason. It prints with the dated-cell count and the cross-year count in tools/qa_years.py.
