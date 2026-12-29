@@ -1,31 +1,89 @@
 {
- "_note": "Cards above the within-card opener cap (traits 3 of 11, chals 2 of 7) in years shipped before the cap was written on 29 Dec 2026. A listed card may stay at its recorded count and may not grow; no new card may be added without Main's word. Removing an entry means fixing the card, not editing this file. The floor map is empty by Main's ruling of 29 Dec 12:40: the floor no longer covers the life sections, and the 26 Arabic columns that tripped it were retired rather than paid. Work order in tools/opener_queue.md.",
- "_measured": "app/content as of commit 14804c4 (aow-app-v550), all three languages",
+ "_note": "Cards already over the within-card opener cap (traits 3 of 11, chals 2 of 7) in years shipped before the cap was written, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt year is measured against the cap with nothing grandfathered and these entries die by themselves. The floor map is empty by Main's ruling of 29 Dec 12:40 - the floor does not cover the life sections. Work order in tools/opener_queue.md.",
  "cards": {
-  "ar_m21|m|chals|29": 3,
-  "arz_m21|m|chals|29": 3,
-  "en_m05|f|chals|26": 3,
-  "en_m08|m|chals|22": 3,
-  "en_m08|m|chals|27": 4,
-  "en_m08|m|chals|34": 3,
-  "en_m08|m|chals|35": 3,
-  "en_m08|m|traits|32": 4,
-  "en_m09|m|chals|25": 3,
-  "en_m09|m|chals|26": 3,
-  "en_m17|m|chals|34": 3,
-  "en_m21|m|chals|29": 3,
-  "en_m21|m|chals|34": 3,
-  "en_m22|m|traits|2": 4,
-  "en_m46|f|chals|22": 3,
-  "en_m46|m|chals|25": 3,
-  "en_m51|f|chals|14": 3,
-  "en_m51|f|traits|10": 4,
-  "en_m51|m|chals|14": 3,
-  "en_m51|m|traits|10": 4,
-  "en_m52|m|chals|1": 3,
-  "en_m52|m|chals|4": 3,
-  "en_m59|f|chals|33": 3,
-  "en_m59|m|chals|33": 3
- },
- "floor": {}
+  "bf10ddfdf4ffbb2dc12e8851dfa947d9b26f000526e0e15b1b598c7b915d9b00": {
+   "name": "ar_m21",
+   "cards": {
+    "m|chals|29": 3
+   }
+  },
+  "129cd7ba1a16890a712dcab50a43c0e549b6f3db8b174482134a6d627cda3d12": {
+   "name": "arz_m21",
+   "cards": {
+    "m|chals|29": 3
+   }
+  },
+  "368734469cbc92e9d30cd993d6be988ed1787441c357f5d1b4c205275efac8f6": {
+   "name": "en_m05",
+   "cards": {
+    "f|chals|26": 3
+   }
+  },
+  "5127f3932dd2ab1a65666d32e13c37822d290bea50759099a4c8b15fe31bc60d": {
+   "name": "en_m08",
+   "cards": {
+    "m|chals|22": 3,
+    "m|chals|27": 4,
+    "m|chals|34": 3,
+    "m|chals|35": 3,
+    "m|traits|32": 4
+   }
+  },
+  "9afc34c20dcee52e762f7821dfb65be5e5c954ea9fd5952d54362fd1258d45de": {
+   "name": "en_m09",
+   "cards": {
+    "m|chals|25": 3,
+    "m|chals|26": 3
+   }
+  },
+  "aacb4e307de4b77537f72422a6bbd787bc7bfef604a920e097c8383206fc284e": {
+   "name": "en_m17",
+   "cards": {
+    "m|chals|34": 3
+   }
+  },
+  "1c9b6f55c03c5099d75b03e08b703bed4d7fd14ead02efb844b6c6af7113ef15": {
+   "name": "en_m21",
+   "cards": {
+    "m|chals|29": 3,
+    "m|chals|34": 3
+   }
+  },
+  "78fbe17f1bd92c399e2148ea6edd8b102b5e58fc91b797aeebcac03f393bc671": {
+   "name": "en_m22",
+   "cards": {
+    "m|traits|2": 4
+   }
+  },
+  "1f4406159c2002d6ab060b0fc130bcbb9aad4e3ee3506e9fa88eff5d198ba4d1": {
+   "name": "en_m46",
+   "cards": {
+    "f|chals|22": 3,
+    "m|chals|25": 3
+   }
+  },
+  "7c178b9a1794cd30137a81f903cf541fc65b622a92b923445e593480215bc4f7": {
+   "name": "en_m51",
+   "cards": {
+    "f|chals|14": 3,
+    "f|traits|10": 4,
+    "m|chals|14": 3,
+    "m|traits|10": 4
+   }
+  },
+  "3c2ff6fda1c1fcfff2d381fc7ed37fbce179dcde9b479d76fce7d2343360c2ea": {
+   "name": "en_m52",
+   "cards": {
+    "m|chals|1": 3,
+    "m|chals|4": 3
+   }
+  },
+  "2f5d2f1bc62ef8341a9a564f7fbb595637b1ec071aa8cfde1d677c503da1b82a": {
+   "name": "en_m59",
+   "cards": {
+    "f|chals|33": 3,
+    "m|chals|33": 3
+   }
+  }
+ }
 }

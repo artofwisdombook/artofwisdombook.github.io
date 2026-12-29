@@ -1,8 +1,19 @@
 {
- "_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, recorded at their measured share so the gate blocks any new one or any increase. Delete an entry when its column is fixed - this file must end up empty. Cap is 20% in tools/build.py (REGISTER_CAP); the measure is trait lines only, per column, with no second person and no verb opening.",
- "_measured": "app/content as of aow-app-v557",
+ "_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt column is measured against the 20% cap with nothing grandfathered and these entries die by themselves. Delete an entry only to remove a fault early.",
  "files": {
-  "en_m11|f": 41.9,
-  "en_m47|f": 48.7
+  "eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
+   "name": "en_m47",
+   "columns": {
+    "m": 14.6,
+    "f": 48.7
+   }
+  },
+  "d121710033bb9b7bb84b91b27eab48f9f4eb69923272191d40c5835942d0684c": {
+   "name": "en_m11",
+   "columns": {
+    "m": 3.3,
+    "f": 41.9
+   }
+  }
  }
 }

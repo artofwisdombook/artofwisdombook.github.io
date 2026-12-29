@@ -8,6 +8,7 @@ or "build stopped: <reason>" and exits non-zero on a stop.
 """
 import argparse
 import collections
+import hashlib
 import json
 import os
 import re
@@ -105,6 +106,15 @@ GRANDFATHER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                 "opener_grandfather.json")
 
 
+def file_sha(lang, cycle):
+    """The sha256 of the file on disk, so an exemption dies with the file that earned it."""
+    try:
+        with open(common.content_path(lang, cycle), "rb") as fh:
+            return hashlib.sha256(fh.read()).hexdigest()
+    except OSError:
+        return ""
+
+
 def opener(line, n=3):
     """The first n words of a line, punctuation and diacritics stripped, or ''."""
     words = [w for w in qa_skel.STRIP.sub(" ", qa_skel.AR_DIAC.sub("", line)).split() if w]
@@ -141,9 +151,7 @@ def load_grandfather():
     except (OSError, json.JSONDecodeError):
         return {}, {}
     cards = data.get("cards") if isinstance(data, dict) else None
-    floor = data.get("floor") if isinstance(data, dict) else None
-    return (cards if isinstance(cards, dict) else {},
-            floor if isinstance(floor, dict) else {})
+    return (cards if isinstance(cards, dict) else {}, {})
 
 
 # A passive whose agent is the reader ("gets doubted by you", "will be missed by you")
@@ -401,7 +409,10 @@ def main():
                     if not count or count <= cap:
                         continue
                     key = "%s_m%02d|%s|%s|%s" % (lang, cycle, g, section, decan)
-                    was = grand.get(key)
+                    entry = grand.get(file_sha(lang, cycle)) or {}
+                    was = None
+                    if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                        was = (entry.get("cards") or {}).get("%s|%s|%s" % (g, section, decan))
                     if isinstance(was, int) and count <= was:
                         grandfathered.append("%s %d/%d %r" % (key, count, len(lines), run))
                         continue
@@ -425,7 +436,10 @@ def main():
                 run, decs = max(owners.items(), key=lambda kv: len(kv[1]))
                 if len(decs) == len(data):
                     key = "floor|%s_m%02d|%s|%s" % (lang, cycle, g, section)
-                    was = floor_grand.get(key)
+                    entry = floor_grand.get(file_sha(lang, cycle)) or {}
+                    was = None
+                    if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                        was = (entry.get("floor") or {}).get("%s|%s" % (g, section))
                     if isinstance(was, int) and len(decs) <= was:
                         floor_held.append("%s %d/%d %r" % (key, len(decs), len(data), run))
                         continue
@@ -448,7 +462,11 @@ def main():
             prose = sum(1 for t in lines if not _YOU_ANY.search(t) and not _VERB_OPEN.match(t.strip()))
             share = 100.0 * prose / len(lines)
             key = "%s_m%02d|%s" % (lang, cycle, g)
-            was = reg_base.get(key)
+            sha = file_sha(lang, cycle)
+            was = None
+            entry = reg_base.get(sha) or {}
+            if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                was = (entry.get("columns") or {}).get(g)
             if share > REGISTER_CAP:
                 reg_over.append((key, round(share, 1), was))
                 if was is None or share > float(was) + 0.05:
