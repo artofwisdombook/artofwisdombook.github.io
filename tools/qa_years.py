@@ -104,8 +104,23 @@ def near_index(allpaths):
             post.setdefault(x, []).append(idx)
     return lines, freq, post
 
+NEAR_MIN = 0.70
+# Why 0.70 and not 0.80 (29 Dec 2026). The 1996 rebuild came back reading his 4 / hers 3
+# against 2000 on the act measure, and it still carried fourteen of 2000's life cells with
+# the section frame swapped - "In love" to "At home", "Under pressure" to "When the day goes
+# wrong" - and one clause added. At Dice 0.8 every one of those sat under the line and the
+# near column reported nothing; at 0.70 they all appear. The clearest case is 1996 d31
+# pressure m at 0.81: "On a bad day you lock the thing in and hold the door. The wrong man
+# asks the right question out in the yard. Answer with nothing and let the quiet do the
+# work." against 2000's "When the day goes wrong you lock the thing in and hold the door.
+# The wrong man asks the right question in the yard. Say nothing and let the silence be the
+# answer." A pair sharing a domain rather than a draft does not read like that: a domain
+# pair sits near the corpus baseline of 1 to 5 shared slots, and the act measure sees it.
+# So the line sits where a frame-swapped copy is caught, and 1998 is measured at it.
+
+
 def near_count(path, name, lines, freq, post):
-    """Cells whose line is a paraphrase (Dice >= 0.8) of a line in another year."""
+    """Cells whose line is a paraphrase (Dice >= NEAR_MIN) of a line in another year."""
     out = []
     for dk, sec, i, col, t in cells(json.load(open(path))):
         A = words(t)
@@ -126,7 +141,7 @@ def near_count(path, name, lines, freq, post):
             s = 2 * len(A & B) / max(1, len(A) + len(B))
             if s > best[0]:
                 best = (s, other_name)
-        if best[0] >= 0.8:
+        if best[0] >= NEAR_MIN:
             out.append((dk, sec, i, col, t, best[0], best[1]))
     return out
 
