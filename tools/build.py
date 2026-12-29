@@ -488,6 +488,10 @@ def main():
             print("        body of the sentence (runs past the first two words): worst is %dx %r in %s %s.%s"
                   % (mid[0][0], mid[0][4], mid[0][1], mid[0][2], mid[0][3]))
         print("        this is the work target, not a failure: most of the book is still over it")
+        print("        note: a life.work / life.love / life.pressure frame repeated across all 36 decans "
+              "is the section's own locative label by design (Main, 29 Dec 12:40) - it is reported "
+              "here and is not a fault, in any language. The fault is the same body under the frame, "
+              "which the copy detectors measure. No gate check reads this line.")
     else:
         print("TARGET: every section is at nine or under - the rotation is finished")
 
