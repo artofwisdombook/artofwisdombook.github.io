@@ -2079,3 +2079,11 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - Also two internal duplicates: d4 boosts[2] f == d18 boosts[2] f, d23 chals[6] f == d34 chals[3] f.
 - New permanent check: tools/qa_crossyear.py (--baseline for one line per year). Exits 1 when a file shares more than 20 cells with other years.
 - His column register: judged a man in every decan and a narrator in none, but not finished. Every one of the 36 decans has at least one his-trait cell that is an event (35 of 36 have two or more); by a loose count 156 of his 396 trait cells are events, about four in ten. The other six in ten are still "You are X and Y about Z" claims, which is the narrator's shape.
+
+## v542 - 1987 (cycle 3) her column rebuilt, LIVE
+- en_m03 sha256 4daecd00...0d1454b2 (199,929 bytes), commit c63a3e0, range 8ccd87c..c63a3e0. const V='aow-app-v542'; GATE pass 129/31.
+- Read 20 of 20. Every sampled pair says a different thing, including the three shared-scene life cells: d8 pressure "Leave early and say thank you" / "Wish them goodnight out loud before you go"; d17 love "Leave the door open for somebody" / "Tell your mother the door is open at yours too"; d26 work "Put something of yours on the desk" / "Write your name on the mug and leave it in the cupboard".
+- First file that passes every check before the read: 0 byte-identical pairs, 36/36 names, 0 dated cells, 0 cells shared with any other year (qa_crossyear), 0 actor-at-end passives, get-passive 3 by my loose regex and all three are "get ignored / get corrected / get used to", not passives.
+- Shape change: life cells are now FOUR sentences in both columns (108 each), so the shared part is his first three and the act is the fourth. One beat longer than 1991 and 1986.
+- His column also moved: 210 cells (chals 93, life 108, traits 9). Claims held - the re-openings are the "You will X" to "The X will come" rotation ("You will feel you owe something back" -> "The owing will sit on you for a week"; "You will be too shy to say no" -> "The no will not come out at the door"). Mean overlap 0.74, which for his column is re-voicing and is allowed.
+- Main settled two rules at 10:33: months stay ("The damp will show in November" is a season, not a false memory), years and ages go, clock times stay. 1986's d31 c4 rides along with the next pass that touches 1986.
