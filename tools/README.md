@@ -98,3 +98,25 @@ inherits a fault from 1984, and 1924, the other year that maps to 0, is outside 
 Leap years do not move the decans: `windowDays` is measured on 2024 on purpose, so a
 29 February birth lands in window 2 and computes like any other day. `content/dates.json` has
 no 29-2 entry, so a 29 February birthday falls back to the year reading, which is correct.
+
+## 1982, cycle 58: the four faults and the pass that caught each
+
+Kept because the same four will be in the years behind it. 1982 was rebuilt in four passes.
+
+1. **First pass, 14 of 20 on the read, and not shippable.** Decans 0 to 7 were a word-swap
+   block: three or four genuinely different cells of twenty-four, and those almost all in the
+   life cells. "You answer at any hour" against "You take the phone at any hour." The overlap
+   mean looked good because the words did change. **Read whole decans, not samples, when a
+   file is in doubt.**
+2. **Second pass, the block rebuilt as her own scenes.** The acts differ now and every counter
+   passes. The read cannot see what came next.
+3. **Third pass, the reason.** Her column had gone concrete and domestic while his stayed
+   abstract and vocational: she was awake at three because of the washing, he because the work
+   is quieter. Same split with better manners. **The standard is purpose, not location**: a line
+   is hers when what she is doing is for something she wants, and somebody else's when it is for
+   a need somebody else has. Both happen in a kitchen. Decan 4 is the model.
+4. **Fourth pass, purpose in decans 0, 1, 3 and 7.** Twelve cells. Live as v535.
+
+Two measures came out of it and both are in tools/: `qa_youopen.py` (addressed lines, all 756
+detail lines, both columns, flag any gap of 20 points) and `qa_domestic.py` (where the scenes
+happen, a location proxy only, not the standard).
