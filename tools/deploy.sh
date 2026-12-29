@@ -14,9 +14,10 @@
 #
 # Set MESSAGE to override the commit subject.
 #
-# Steps: tree state -> candidates -> gate (tools/build.py) -> copy detectors
+# Steps: repo readability -> tree state -> candidates -> gate (tools/build.py) -> copy detectors
 # (qa_crossyear, qa_years, qa_spell) -> version bump -> commit -> pull --rebase ->
-# push by SSH URL -> served verification. A failure at any step restores app/content
+# push by SSH URL -> repo readability again -> served verification. A failure at any step
+# restores app/content
 # and app/sw.js to HEAD and stops, so a refused tree cannot be committed by hand later.
 set -euo pipefail
 
@@ -52,7 +53,38 @@ for spec in "$@"; do
   LANGS+=("$lang")
 done
 
-echo "== 0. tree state"
+repo_readable() {
+  local tag="$1"
+  local out="/tmp/deploy-objects-${tag}-${NEXT}.txt"
+  local err="/tmp/deploy-objects-${tag}-${NEXT}.err"
+  local rc=0
+  git cat-file --batch-check --batch-all-objects > "$out" 2> "$err" || rc=$?
+  if [ "$rc" -ne 0 ] || [ -s "$err" ]; then
+    echo "  object read FAILED (exit $rc)"
+    cat "$err"
+    return 1
+  fi
+  local n
+  n=$(wc -l < "$out")
+  if [ "$n" -lt 1000 ]; then
+    echo "  object read returned only $n objects"
+    return 1
+  fi
+  rc=0
+  git fsck --full > "/tmp/deploy-fsck-${tag}-${NEXT}.log" 2>&1 || rc=$?
+  if [ "$rc" -ne 0 ]; then
+    echo "  fsck --full FAILED (exit $rc)"
+    cat "/tmp/deploy-fsck-${tag}-${NEXT}.log"
+    return 1
+  fi
+  echo "  $n objects read, fsck clean"
+  return 0
+}
+
+echo "== 0. repo readability, before anything"
+repo_readable before || die "the repo cannot be read cleanly; nothing was copied or committed"
+
+echo "== 0b. tree state"
 DIRTY=$(git status --porcelain --untracked-files=no)
 if [ -n "$DIRTY" ]; then
   echo "$DIRTY"
@@ -138,7 +170,10 @@ fi
 GIT_SSH_COMMAND="ssh -i $HOME/.ssh/aow_deploy -o StrictHostKeyChecking=no -o IdentitiesOnly=yes" git push git@github.com:artofwisdombook/artofwisdombook.github.io.git main
 COMMIT=$(git rev-parse --short HEAD)
 
-echo "== 6. served verification"
+echo "== 6. repo readability, after the push"
+repo_readable after || die "the repo went unreadable after the push. The push landed; treat the tree as suspect and do not ship anything else from it until it is re-cloned"
+
+echo "== 7. served verification"
 verify_once() {
   local all=0
   local lang want got
