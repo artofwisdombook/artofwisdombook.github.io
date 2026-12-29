@@ -2049,3 +2049,15 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - tools/OPEN_CELLS.md created as the running list Main asked for (d31 c4 of 1986, d24 order of 1985, the two live date cells).
 - Main on d31 c4: leave it, note it, it goes in the next pass that touches 1986.
 - Main on the queue: 1987 and 1988 next after 1994, then 1983, 1977, 1975, 1971, all copied-column years. Read format stands: number, the column, the worst three, and the one or two exceptions I would defend.
+
+## v539 - 2003 (cycle 19) one-cell fix, LIVE
+- en_m19 sha256 7820ffb3...0e88e8bf (210,077 bytes), commit 5b606e2. Diffed against the served file first: exactly 2 cells, d35 chals[1] both columns, nothing else touched. "You lift the way you lifted at twenty" / "You lift the way you did at twenty" -> "You lift the way you did when you were stronger" / "You lift the way somebody showed you once and never again". GATE pass 129/31.
+
+## v540 - 1991 (cycle 7) her 396 traits rebuilt from the scene sheet, LIVE
+- en_m07 sha256 66d2fac9...3bedc062 (221,851 bytes), commit 867abaa, range 5b606e2..867abaa. const V='aow-app-v540'; GATE pass 129 files/31 dates.
+- Read 13 of 20 - Main's bar for this year. Her traits are the whole pass: 396 of 396 rewritten, 0 byte-identical pairs, 17 her cells unchanged vs live and all of them in the columns this pass did not touch (d0 9, d7 4, d4 2, d3 1, d6 1). get-passive 0 in both columns.
+- Worst three in the read: d1 boosts1 "Ask somebody what their waiting has cost them" / "Find out what the waiting has already taken from them"; d32 traits6 "The line between inside and outside shows on your face before you speak" / "The line shows on your face before you have said anything" (still a truncation); d30 chals0 "You gave the real number ... the shop was short that month" / "You gave the real quote and lost the job".
+- d14 traits10, the pair Main called an aphorism: hers is still a maxim ("Holding what you have is not the same as wanting more") against his event ("You have been called stubborn about a thing that turned out to be worth keeping"). Agreed with Main - it is the one cell in the sample that is not an event. His other two: the diagnosis/hem pair at d13 traits1 (his hands find the fault before the head names it, her hands unpick a hem two millimetres off) I would take, different objects. A grudge pair does not exist under that word; d18 carries the resentment cells and they differ.
+- New fault found: d33 traits[7] HER is his traits[4] verbatim. One cell, logged in OPEN_CELLS.md.
+- The 1983 year in her d19 chals[4] survives this pass. Deployed anyway at 13: the cell is already served, this pass did not touch challenges, and Main's own note put the fix on the challenge sweep. Told him the reading I applied.
+- Main's passive trap: the gate only rejects the passive when the reader is the agent. One actor-at-end cell in this file, his d0 traits[7] "You have been called cold by somebody who got exactly what they asked for." It carries meaning, so flagged not bounced. Check it by hand in every year from now on.

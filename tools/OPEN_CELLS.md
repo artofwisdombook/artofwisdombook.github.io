@@ -8,8 +8,8 @@ when it lands. Nothing here blocks a deploy on its own.
 |---|---|---|---|---|
 | 1986 (c2) | en_m02 | d31 chals[4] HIS | was "The holding keeps things whole.", now "It will be said again next Sunday." - the "it" has no referent and the essence claim is gone | reader, v538, 29 Dec 10:00. Main: leave it, it goes in the next pass that touches 1986 |
 | 1985 (c1) | en_m01 | d24 life.pressure | her two observations are in the wrong order - the only one of the 108 out of order | reader, v537, 29 Dec 09:36 |
-| 1991 (c7) | en_m07 | d19 chals[4] HER | "A letter was left with you in 1983 and nobody has come for it." - an invented year, live now. Fix inside the traits pass, or on the challenge sweep that follows it | reader, qa_years.py, 29 Dec 10:03 |
-| 2003 (c19) | en_m19 | d35 chals[1] both columns | "You lift the way you lifted at twenty." / "You lift the way you did at twenty." - an invented age, live | reader, qa_years.py, 29 Dec 10:03 |
+| 1991 (c7) | en_m07 | d19 chals[4] HER | "A letter was left with you in 1983 and nobody has come for it." - an invented year. Still there after v540, which rewrote her traits only; goes on the challenge sweep | reader, qa_years.py, 29 Dec 10:03 |
+| 1991 (c7) | en_m07 | d33 traits[7] HER | "A plan you made years ago is still running in you." is his traits[4] verbatim - a copied cell, not a pair fault (the reader sees one column) | reader, v540, 29 Dec 10:16 |
 
 ## The year/age rule
 
