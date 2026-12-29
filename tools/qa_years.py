@@ -146,6 +146,8 @@ def same_decan(D, thresh=0.7):
                         items.append((sec, i, t.strip(), words(t)))
             for a in range(len(items)):
                 for b in range(a + 1, len(items)):
+                    if items[a][0] != items[b][0]:
+                        continue  # a boost is meant to restate a trait as an instruction
                     A, B = items[a][3], items[b][3]
                     if len(A) < 3 or len(B) < 3:
                         continue
