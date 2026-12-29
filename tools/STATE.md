@@ -2401,3 +2401,18 @@ columns, so the book writes "your wife" and "the dealer" and not names. The one 
 is 1977's her column at 7 names and 1 place, which is the writer's cast, not the book's.
 Do not build a standard on names. The number that means something is the somebody count
 per column against the band of the years written from a sheet.
+
+## The three bands, side by side (29 Dec)
+
+Written for a writer reading a number, not a threshold:
+
+1. Sentences served to both columns (sentdup, diff scope). Served years: median 182, worst
+   977. Rebuilt years: 1996 6, 1998 1, 2000 40, 2009 0, 2008 0. A rebuild reads single
+   figures. A new file is held at 0 by the gate; a shipped file at its recorded count.
+2. Verbatim cells against an adjacent year (qa_dup 0.70, verbatim counted apart). Served
+   years: median 0, max 6 (m05 to m06), forty of 41 pairs at five or under. A rebuild reads
+   0 to 6. 178 is one hand writing the same cells twice, not the book.
+3. Somebody/Nobody as sentence subject, per column (qa_scene, a report). Rebuilt years:
+   8 to 41. Served years: up to 113. A rebuild that measures above 41 is a rebuilt year
+   measuring like a legacy one, which is the 1977 refusal in one line. Named people are not
+   a band: the book has 0 to 2 in both columns and writes "your wife", not Renate.
