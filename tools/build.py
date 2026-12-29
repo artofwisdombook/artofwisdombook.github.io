@@ -56,6 +56,49 @@ FRAME_TARGET = 9
 # not grow, and no new card may join them. The copy detectors are untouched by
 # any of this and still block: pairs, act repeats, crossyear exact and near,
 # identical pairs and the column-split ratio.
+# REGISTER - is a trait line said TO the reader, or said about somebody?
+#
+# Two counters disagreed on 1969 (verifier 12.9, builder 8.1) and on 1971 her traits (50.0 against
+# 15.7), and the difference is the slot set, not the lines: traits only is 7.6 on 1969 where the
+# builder read 8.1, and all detail is 21.7 because 108 of the 756 lines are boosts and most boosts
+# are imperatives - "By Sunday, take the key off the ring" carries no "you" and is still addressed.
+# So the gate counts the stricter thing: the share of TRAIT lines, per column, that carry no second
+# person and do not open on a verb. A line like "The slate at the corner shop is settled in full
+# every Friday" is a scene said about somebody; a reader hears it as the year talking past them.
+# Cap 20%. Corpus: 1971 her column 48.7 and 1995 her column 41.9, both ordered fixed on 29 Dec and
+# recorded in tools/register_baseline.json until they land; everything else is 19.4 or under.
+REGISTER_CAP = 20.0
+REGISTER_BASELINE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                      "register_baseline.json")
+_VERB_OPEN = re.compile(r"^(?:[A-Z][a-z']+\s+)?(?:take|give|ask|say|tell|put|keep|walk|ring|write|call|book|"
+                        r"pay|check|count|hold|leave|let|make|show|stand|sit|stop|start|watch|name|pick|set|"
+                        r"send|bring|carry|open|close|shut|sign|read|listen|wait|work|go|do|use|move|hand|"
+                        r"label|sort|fix|note|answer|decide|choose|find|look|turn|lock|weigh|load|mix)\b", re.I)
+_YOU_ANY = re.compile(r"\b(you|your|yours|yourself)\b", re.I)
+
+
+def register_share(dec, g):
+    """Share of a decan's trait lines with no second person and no verb opening, as a percentage."""
+    lines = []
+    det = dec.get("detail") or {}
+    for it in (det.get("traits") or []):
+        if isinstance(it, dict):
+            t = it.get(g)
+            if isinstance(t, str) and t.strip():
+                lines.append(t)
+    return lines
+
+
+def load_register_baseline():
+    try:
+        with open(REGISTER_BASELINE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    cards = data.get("files") if isinstance(data, dict) else None
+    return cards if isinstance(cards, dict) else {}
+
+
 OPEN_CARD_CAP = {"traits": 3, "chals": 2}
 FLOOR_SECTIONS = ("traits", "chals", "boosts")
 GRANDFATHER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
@@ -390,6 +433,30 @@ def main():
                         "%s_m%02d %s.%s: all %d decans open %r - a template, not a year "
                         "(absolute floor)" % (lang, cycle, section, g, len(decs), run))
 
+    # REGISTER: the trait slots only, the stricter count (see the note above OPEN_CARD_CAP).
+    reg_base = load_register_baseline()
+    reg_over = []
+    for (lang, cycle), data in files.items():
+        if lang != "en" or len(data) < 2:
+            continue
+        for g in qa_skel.COLUMNS:
+            lines = []
+            for decan in data:
+                lines.extend(register_share(data[decan], g))
+            if not lines:
+                continue
+            prose = sum(1 for t in lines if not _YOU_ANY.search(t) and not _VERB_OPEN.match(t.strip()))
+            share = 100.0 * prose / len(lines)
+            key = "%s_m%02d|%s" % (lang, cycle, g)
+            was = reg_base.get(key)
+            if share > REGISTER_CAP:
+                reg_over.append((key, round(share, 1), was))
+                if was is None or share > float(was) + 0.05:
+                    problems.append(
+                        "%s: %.1f%% of the trait lines carry no second person and do not open on a "
+                        "verb (cap %.0f%%) - the column is describing somebody instead of "
+                        "speaking to the reader" % (key, share, REGISTER_CAP))
+
     try:
         dates = common.load_dates()
     except json.JSONDecodeError as exc:
@@ -442,6 +509,10 @@ def main():
           % (OPEN_CARD_CAP["traits"], OPEN_CARD_CAP["chals"], len(grandfathered)))
     for line in grandfathered:
         print("  grandfathered: " + line)
+    print("register: trait-slot prose share, cap %.0f%%; over it: %d%s"
+          % (REGISTER_CAP, len(reg_over),
+             "".join(" %s %.1f%%%s" % (k, v, "" if w is None else " (recorded %.1f)" % float(w))
+                     for k, v, w in sorted(reg_over))))
     print("floor: a column whose every decan opens on one three-word frame is a template "
           "(traits, chals, boosts only - the life sections carry a locative frame by design); "
           "%d column(s) in shipped years held at their recorded count" % len(floor_held))
