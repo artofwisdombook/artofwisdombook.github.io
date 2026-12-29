@@ -35,6 +35,11 @@ let lets get got""".split())
 SECTIONS = {
     "traits": 11, "chals": 7, "boosts": 3,
     "life.work": 1, "life.love": 1, "life.pressure": 1,
+    # added 30 Dec 2026: the card face. Five of the seven years shipped on 29 Dec carried
+    # their old step, essence and image cells through a rebuild because no check walked
+    # them and no sheet mentioned them; 1996, 1998, 2000 and 1971 were 72 of 72 identical
+    # to the file they replaced, 2007 was 36 of 72, and only 2008 and 2009 rewrote them.
+    "step": 1, "essence": 1, "image": 1,
 }
 LIFE = ("life.work", "life.love", "life.pressure")
 
@@ -56,6 +61,9 @@ def cell(d, dec, sec, i, g):
     det = d[dec].get("detail") or {}
     if sec.startswith("life."):
         v = (det.get("life") or {}).get(sec.split(".")[1])
+        return v.get(g) if isinstance(v, dict) else v
+    if sec in ("step", "essence", "image"):
+        v = det.get(sec) or {}
         return v.get(g) if isinstance(v, dict) else v
     v = det.get(sec) or []
     if i >= len(v):
