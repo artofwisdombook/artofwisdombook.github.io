@@ -2266,3 +2266,42 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - 2009 was refused ONCE on the read, and it was the class the counters cannot see: her column making one move five times - d25 work, love and pressure all "get the surgery to move sooner", d30 work and pressure both "ring before it shuts". The writer fixed those five as different acts (write the two dates and put the page in her hand; take the blood pressure with the machine from the round; put them in the car to the walk-in; be at the desk at eight with the appointment card; move both visits into the morning) and found four more of the same shape itself (d4 love, d29 pressure, d22 pressure, d33 pressure).
 - Same verb, different act is not the fault: her d7, d27 and d34 all lead with "say" but the acts under it are refuse, answer and decide. Main's ruling 17:08. The fault is one move in several cells.
 - 1995 is REFUSED and is a rebuild, not a patch: qa_crossyear inside deploy.sh found 24 verbatim cells against other years (18 his against the 2022-2024 block, 6 hers against 2007). First time that detector has stopped a ship. Its "cross-year 0" was measured on a narrower scope than the whole book.
+
+## 29 Dec 18:10 - 2008 refused a second time, and the hole closed
+
+**2008 en_m24, corrected file 23553a9c (265,987 bytes), REFUSED.** The writer reported
+"sentdup 0 identical and 0 at 0.85" and "gate pass". Both were wrong on the file it sent.
+
+The gate itself fails it: `en_m24|m` 23.5 per cent of the trait lines carry no second
+person and do not open on a verb (cap 20 per cent). The male column describes the man
+instead of speaking to him, 93 lines, printed in the gate log.
+
+`tools/sentdup.py` (new, mine, the reader's instrument) finds 6 sentences served to both
+columns at 1.00 and 18 near at 0.85 to 0.99. The six:
+  d5  life.love   The papers are on the table.                       (his and hers)
+  d12 traits[4] == [6]  You would rather be asked than have to look.
+  d18 traits[10] == [9] You would sooner be relied on than looked after.
+  d19 traits[9] == [10] You would sooner be asked for something and have it than not.
+  d19 life.love (his) == d9 life.love (hers)  The box has been there since the spring.
+  d28 life.love (his) == d5 life.love (hers)  The papers are on the table.
+The three trait pairs were identical in the refused file b57eff0c in the same places, so
+they were never fixed; the papers and box sentences are the ones named in the first
+refusal, moved rather than rewritten.
+
+**The corpus run, which decides the gate rule.** Diff-scope identical sentences (traits,
+chals, boosts, the three life sections), all 44 served years: median 182, range 0 to 977.
+Only four years sit at 0: en_m10, en_m25 (2009), en_m53 (1977) and the merge file. The
+rebuilt years sit in single figures (1996 at 6, 1998 at 1, 2000 at 40, 2009 at 0); the
+old book served the same sentences to both columns as a matter of habit. step, essence
+and image are identical by design (1977 carries 36 step and 36 essence and nothing else),
+so they are out of scope.
+
+**Gate.** sentdup now blocks at 1.00 and reports 0.85 to 0.99, scope diff, baseline keyed
+by file sha in `tools/sentdup_baseline.json` (43 entries) exactly like dist and register:
+a shipped file is held at its recorded count, a file that is not in the baseline is held
+at 0. Items print with decan, section, index and the sentence. The register check now
+prints its 93 items too instead of only the percentage.
+
+**Instrument fault.** qa_spell's JOINED check split "programme" into program + me because
+en_words.txt has "program" and not "programme". The book is British (tyre, lorry, MOT,
+cheque) and the dictionary is a word list, not a style rule: "programme" added.

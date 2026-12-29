@@ -19,6 +19,7 @@ import common
 import qa_join
 import qa_skel
 import qa_text
+import sentdup
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -128,12 +129,25 @@ def register_share(dec, g):
     """Share of a decan's trait lines with no second person and no verb opening, as a percentage."""
     lines = []
     det = dec.get("detail") or {}
-    for it in (det.get("traits") or []):
+    for i, it in enumerate(det.get("traits") or []):
         if isinstance(it, dict):
             t = it.get(g)
             if isinstance(t, str) and t.strip():
-                lines.append(t)
+                lines.append((i, t))
     return lines
+
+
+SENTDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "sentdup_baseline.json")
+
+
+def load_sentdup_baseline():
+    try:
+        with open(SENTDUP_BASELINE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    cards = data.get("files") if isinstance(data, dict) else None
+    return cards if isinstance(cards, dict) else {}
 
 
 def load_register_baseline():
@@ -494,6 +508,7 @@ def main():
                         "(absolute floor)" % (lang, cycle, section, g, len(decs), run))
 
     # REGISTER: the trait slots only, the stricter count (see the note above OPEN_CARD_CAP).
+    register_items = {}
     reg_base = load_register_baseline()
     reg_over = []
     for (lang, cycle), data in files.items():
@@ -502,10 +517,19 @@ def main():
         for g in qa_skel.COLUMNS:
             lines = []
             for decan in data:
-                lines.extend(register_share(data[decan], g))
+                for i, t in register_share(data[decan], g):
+                    lines.append(("d%s[%d]" % (decan, i), t))
             if not lines:
                 continue
-            prose = sum(1 for t in lines if not _YOU_ANY.search(t) and not _VERB_OPEN.match(t.strip()))
+            prose_items = [t for t in lines if not _YOU_ANY.search(t[1]) and not _VERB_OPEN.match(t[1].strip())]
+            prose = len(prose_items)
+            if 100.0 * prose / len(lines) > REGISTER_CAP:
+                was_share = None
+                entry = reg_base.get(file_sha(lang, cycle)) or {}
+                if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                    was_share = (entry.get("columns") or {}).get(g)
+                if was_share is None or 100.0 * prose / len(lines) > float(was_share) + 0.05:
+                    register_items["%s_m%02d|%s" % (lang, cycle, g)] = prose_items
             share = 100.0 * prose / len(lines)
             key = "%s_m%02d|%s" % (lang, cycle, g)
             sha = file_sha(lang, cycle)
@@ -547,6 +571,48 @@ def main():
                 "%s_m%02d: %d life cell(s) where his and her column are one word apart - the same "
                 "sentence with a synonym swapped (gate blocks at distance %d)"
                 % (lang, cycle, n1, DIST_BLOCK))
+
+    # SENTDUP: one sentence served to both readers (see tools/sentdup.py).
+    #
+    # Blocking at 1.00 - the same sentence in his column and in hers - and reported
+    # at 0.85 to 0.99. Scope is the sections that must differ: traits, chals, boosts
+    # and the three life sections. step, essence and image are shared by design:
+    # 1977 carries 36 identical step sentences and 36 identical essence sentences
+    # and nothing else, which is the section working as intended.
+    #
+    # The baseline is keyed by file sha, like dist and register. Across the 44
+    # shipped years the diff-scope count runs from 0 to 977 with a median of 182:
+    # the old book served the same sentences to both columns as a matter of habit,
+    # and only the rebuilt years sit in single figures (1996 at 6, 1998 at 1,
+    # 2000 at 40, 2009 at 0). So a shipped file is held at its recorded count and a
+    # file that is not in the baseline is held at 0. Exemptions die with the file.
+    sentdup_base = load_sentdup_baseline()
+    sentdup_over = []
+    sentdup_items = []
+    sentdup_nears = []
+    for (lang, cycle), data in files.items():
+        if lang != "en" or len(data) < 2:
+            continue
+        name = "%s_m%02d" % (lang, cycle)
+        sha = file_sha(lang, cycle)
+        entry = sentdup_base.get(sha) or {}
+        was = entry.get("identical") if entry.get("name") == name else None
+        if was is not None:
+            identical, nears, _, _ = sentdup.measure(data, "diff", near=None)
+        else:
+            identical, nears, _, _ = sentdup.measure(data, "diff")
+        if not identical and not nears:
+            continue
+        over = was is None or len(identical) > int(was)
+        sentdup_over.append((name, len(identical), was, len(nears)))
+        if over and identical:
+            sentdup_items.append((name, identical))
+        if over and nears:
+            sentdup_nears.append((name, nears))
+        if over:
+            problems.append(
+                "%s: %d sentence(s) served to both columns - the same sentence in his column and "
+                "hers (blocking at 1.00; the items are printed below)" % (name, len(identical)))
 
     try:
         dates = common.load_dates()
@@ -607,6 +673,20 @@ def main():
           % (REGISTER_CAP, len(reg_over),
              "".join(" %s %.1f%%%s" % (k, v, "" if w is None else " (recorded %.1f)" % float(w))
                      for k, v, w in sorted(reg_over))))
+    print("sentdup: sentences served to both columns (blocking at 1.00, reported 0.85-0.99) %s"
+          % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
+                     for k, n, w, _ in sorted(sentdup_over)) or " none"))
+    for name, items in sentdup_items:
+        for h, g in items:
+            print("  identical: %s his d%s %s[%s] | her d%s %s[%s] | %s"
+                  % (name, h[0], h[1], h[2], g[0], g[1], g[2], h[3]))
+    for name, items in sentdup_nears:
+        for h, g, d in items:
+            print("  near %.2f: %s his d%s %s[%s] | her d%s %s[%s] | %s"
+                  % (d, name, h[0], h[1], h[2], g[0], g[1], g[2], h[3]))
+    for key, items in sorted(register_items.items()):
+        for loc, t in items:
+            print("  register: %s %s %s" % (key, loc, t))
     print("floor: a column whose every decan opens on one three-word frame is a template "
           "(traits, chals, boosts only - the life sections carry a locative frame by design); "
           "%d column(s) in shipped years held at their recorded count" % len(floor_held))
