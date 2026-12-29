@@ -603,7 +603,8 @@ def main():
             identical, nears, _, _ = sentdup.measure(data, "diff")
         if not identical and not nears:
             continue
-        over = was is None or len(identical) > int(was)
+        recorded = int(was) if was is not None else 0
+        over = len(identical) > recorded
         sentdup_over.append((name, len(identical), was, len(nears)))
         if over and identical:
             sentdup_items.append((name, identical))
