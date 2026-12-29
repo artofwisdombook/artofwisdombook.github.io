@@ -1864,3 +1864,179 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - ar_m02, ar_m03, ar_m47, ar_m48, ar_m50, ar_m57: 11 cells, all named by Main, diffed leaf by leaf. Served shas matched the attachments.
 ## v508 - share card order: the person's name first and largest, the reading name under it
 ## v507 - share card rebuilt (name at top, brand small at the foot, calm trait column) and a bridge card for exact dates
+
+## 2002 (cycle 18) English split - REFUSED, not shipped
+- File from a new opener agent: en_m18-7828e451.json, sha256 7c0d603f9c03c7c90b821d4522d1a7f91bcacf4e52895eb483863760f151b15e, 189,902 bytes. Matches the sha Main stated.
+- Its self-report said "m/f distance-1 pairs 70 to 0". True: d1 is 0. But d2 is 101 of 864, against 0-1 in every other rebuilt year (1969 1, 1970 1, 1972-1980 0).
+- Before/after subtraction: live 2002 is d1 70 / d2 108; this file is d1 0 / d2 101. The pass cleared exactly the layer it was measuring and left the d2 layer alone.
+- d2 spread: traits 54, boosts 31, chals 16; 35 of 36 decans, worst decan 6; 87 of the 101 in 5-9 word cells, so not a short-cell artifact.
+- Everything else clean: d0 0, 36 decans / 36 unique names, 108 life pairs 0 identical, card rule worst 2 and 0 at three or more in all four combinations, get-passive 0, hygiene 0.
+- Cleared as non-faults: 144 sentences shared between the two columns of a pair (shipped years run 167-252, the scene-and-act design); female column he/him/his 83 times (this year's story people are men in both columns).
+- Main's decision at 00:13: bounce, do not ship. d2 zero is part of the standard for every year handed over, not an optional sweep. Live tree stays v529.
+- Standing habit Main asked for: when a report gives a before and an after, subtract them myself.
+
+## 2002 second and third passes - the register counter's blind spot
+- 190,055 file (7e1c0493): d0 0, d1 0, d2 0 over 864 including the 108 life cells. Its register counter read 24 -> 27, three new "names nobody" lines.
+- 190,057 file (67c90f08): supersedes it. Diff file-to-file was exactly three cells, the three the counter flagged: d12 traits[0] f, d12 traits[8] f, d27 traits[4] f, all rewritten to put the reader in as actor. Distance still d0 0 / d1 0 / d2 0 over 864, 36 unique names, 0 identical life pairs, hygiene 0.
+- Two lines of the same class survived both files, both female column, both new against live: d22 traits[0] f "Gladness reaches you from where you are." (live: "You are glad from far off.") and d10 traits[4] f "Someone needs you and you stay where you are." (live: "You can let someone need you and not go.").
+- Main's read at 00:20: the counter looks for a missing subject, not a missing actor. An abstract subject with no object is caught; the same abstraction acting on the reader is not, and neither is the anonymous person. Both cells go back.
+- Instruction for the next file: check those two cells by reading them, not by running the count, because the count will say they are fine.
+
+## v530 - 2002 (cycle 18) English split, second agent, fourth file
+- en_m18 sha256 6ff074a3...ab56e1 (190,091 bytes), commit 9a5bb3e, range 65995e4..9a5bb3e. Served sha identical; sw.js const V='aow-app-v530'; index registers sw.js?v=530.
+- 864 pairs d0 0 d1 0 d2 0; 36 decans 36 unique names per column; 108 life pairs 0 identical; hygiene 0; GATE pass 129 files/31 dates; passive load 4.3% of 1008 f lines (lowest of the ten rebuilt English years, which run 4.3-11.8%).
+- The two cells Main asked me to read by eye: d22 traits[0] f "You are glad for them from far off." (live was "You are glad from far off."), d10 traits[4] f "You let someone need you and still not go." (live was "You can let someone need you and not go."). Reader is the actor in both.
+- 13 cells changed from the 190,057 file, not the 11 its report implied; the two extras (d1 traits[4] f, d4 traits[4] f) also removed an anonymous actor.
+- Drive (served app, English): male "You told him to go, he went, and you sat in his place."; female "You said go, he went, and you sat down in his place."; Next advances to The Far Current.
+
+## v531 - 1981 (cycle 57) English split
+- en_m57 sha256 5152ff79...e8b0a7 (189,001 bytes), commit 23449bd, range 9a5bb3e..23449bd. Served sha identical; sw.js const V='aow-app-v531'; index registers sw.js?v=531.
+- Two bounces before this one. First file (83396a34): d2 1 at d5 life.love, and the passive removal at d23 traits[0] m had reassigned the actor from the reader ("The price gets asked twice by you.") to an unnamed somebody. Second file fixed both: d23 traits[0] m now "You ask the price again before you pay."; d5 life.love f now "Add the month up and say the figure out loud." against his "Count the spending on paper."
+- Final: 864 pairs d0 0 d1 0 d2 0; 36/36 names per column; 108 life pairs 0 identical; hygiene 0; get-passive 0; keyset equal to live; GATE pass 129 files/31 dates; passive load 7.3% of 1008 f lines.
+- Drive (served app, English female): "The Number Kept - You keep the figure and lose the moment, and a figure alone is not a story."; second pattern The Exact Measure, "you will ask for it twice".
+- Fault class worth watching in every year from here: when a get-passive carried its actor in a "by you" phrase, deleting the passive can hand the act to somebody else. Check who acts before and after on every passive sweep.
+
+## 29 Dec - the overlap screen: distance measures spelling, not difference
+- Main spotted that the shipped 2002 pair "You told him to go, he went, and you sat in his place" / "You said go, he went, and you sat down in his place" is the same act reworded, at distance 3, so it passes d0/d1/d2.
+- New screen tools/qa_overlap.py: content words only (stop words and 1-2 letter words dropped), overlap = shared / shorter line, plus the same on the final sentence (where the act lives). Threshold 0.6.
+- Per rebuilt year (864 pairs), mean / >=0.6 / final-sentence mean / final >=0.6:
+  1969 0.52/430/0.47/359 | 1970 0.61/504/0.53/410 | 1972 0.64/541/0.56/449 | 1973 0.67/582/0.60/491 | 1974 0.76/706/0.67/599 | 1976 0.76/712/0.67/606 | 1978 0.75/668/0.69/591 | 1979 0.22/141/0.14/36 | 1980 0.36/258/0.28/158 | 1981 0.54/421/0.48/336 | 2002 0.60/500/0.51/394.
+- 2002 is mid-pack, not an outlier. 1974 and 1976 are the worst. 1979 is the outlier in the good direction - find what that agent did differently.
+- Report the distribution with every batch; it is not a deploy gate until Main sets a threshold.
+
+## 29 Dec - overlap screen across all 43 English years, and what 1979 actually did
+- Final-sentence overlap (content words, threshold 0.6) on all 43 years: 41 of 43 are at 200 pairs or more. Worst: 1984 0.91/773/760, 1982 0.91/773/761, 1977 0.90/763/757, 1971 0.89/764/754, 1975 0.87/740/724, 1983 0.89/761/756. Best: 1979 0.14/36/8, 1980 0.28/158/34, 1994 0.47/335/116, 1969 0.47/359/127, 2002 0.51/394/127.
+- 2005 is 0.74/689/490, which matches the opener agent's "about 700".
+- 1979 is NOT a method for difference. Its final sentences share no content word in 65% of pairs (1980 43%, the rest 5-19%) and its character similarity is the lowest at 0.47, but the pairs are synonym substitutions of one act: "You ask before you decide." / "You put the question before the choice."; "You wait for somebody to ask." / "You hang about until a person offers."; "The clock on your wrist is not jewellery." / "The watch on your wrist earns its place."
+- The overlap measure rewards synonym swapping. Use it to catch reshuffled years (1984, 1982, 1977), never as proof of a split. 1980 at 0.28 is the better model: d0 traits[0] "You take a thing apart to understand it." / "You undo the screws to see what moves." - different image and different act.
+- Real measure has to be a read: 20 pairs per year judged on whether the act differs.
+
+## 29 Dec - the read (act-differs) and the split/unsplit distinction
+- Read measure: 20 evenly sampled pairs per year, judged on whether the act differs. 1980 calibration (Main's reference year): 3 of 20. Differing: d0 traits[0] (take apart / undo the screws), d19 chals[6] (people stay outside the door / you shut the world out), d28 chals[5] (confidence not enough / work fast and forget a step). The other 17 are the same act reworded.
+- The six worst years by overlap are NOT paraphrase-heavy, they are unsplit. Identical m/f pairs per year: 1984 756, 1982 756, 1983 756, 1977 754, 1971 754, 1975 720, 1985-1988 648 each. Every split year shows 0-3 identical (2003 140, half-done).
+- So the backlog is 10 years not split at all, and the quality number for split years is 3 of 20 different acts (1980). Report the two separately, never added together.
+
+## 29 Dec - the act-differs read, ten split years + 1980 calibration
+- Method: 20 evenly sampled pairs per year (every 43rd of 864), judged on whether the act differs, not the words. Count out of 20.
+- 1980 3 | 1981 0 | 2002 3 | 1979 2 | 1978 0 | 1976 2 | 1974 2 | 1973 1 | 1972 1 | 1970 2 | 1969 3.
+- Structure: 14 of 33 sampled life-cell pairs differ (about 42%); 5 of 187 sampled trait/chal/boost pairs differ (about 3%). The detail is where the split is not happening; what changes there is word order and synonyms.
+- The post-card-rule years are not better: 1981 is 0 of 20, the worst of the ten, and 2002 is 3, the same as 1980. The card rule was never the missed target; the detail split is.
+- Two numbers for John, kept separate: ten years give both genders the same text (1971, 1975, 1977, 1982, 1983, 1984, 1985, 1986, 1987, 1988, confirmed from served files); in split years about 3% of detail pairs say a different thing, about 40% of life cells do.
+
+## 29 Dec - standing role: reader of record
+- Main at 00:49: every year that comes through gets twenty pairs read and a count out of twenty, alongside the other checks, and he quotes my read rather than any counter's. Keep the two numbers separate in every report: years not split at all, and the read on the years that are.
+- Live tree at handover: v531, commit 23449bd. The 30-minute wake was deleted at his request (files arrive with his message, which wakes me). Recreate with wake_schedule create --interval 30 if polling is wanted again.
+
+## 29 Dec - 1978 rebuild from the opener agent, REFUSED (not shipped)
+- File en_m54-39170ae8.json, sha256 b669f84e...1cf75b, 178,179 bytes. Previous/live 1978 is 182,079 bytes (Main's 195,627 was the wrong figure), so the drop is 3,900 bytes / 2.1%.
+- All the loss is hers: mean chars m 46.8 -> 46.6, f 50.7 -> 46.3. Exactly 108 cells lost a sentence, every one a female life cell; 55 of 108 now have no somebody/everybody beat. One is a fragment: d20 life.pressure f "When the ground moves under the plan and the day is short. Take one step and count it."
+- Who moved: 960 leaves changed. Hers 863 (all traits, 251/252 chals, all boosts, all life). His 97 (3 traits, 94 chals; no boosts, no life). So it is her column rewritten against his untouched text, which is why the distance and overlap numbers look clean.
+- Structure holds: keyset 1,728 equal, no empty cells, 36/36 names, 864 pairs d0 0 d1 0 d2 0, overlap mean 0.11 / 32 at 0.6.
+- The read: 11 of 20 different acts, best of any year (1980, 2002, 1969 were 3). Worth keeping, but not at the cost of stripping her scenes.
+- You-openings (detail): hers 35.2% -> 60.1%, his 59.8% -> 50.0%. The agent's 90.9/67.4 does not match my count but the direction is right.
+- Asked Main: may a split leave his column untouched? If yes, every year can be "split" this way in an hour and no measure sees it.
+
+## 29 Dec - the rule for the two kinds of cell (Main, 00:55)
+- Traits, challenges and boosts: her own scene, a different situation from his.
+- Life cells: the scene is shared by design (it is the decan's situation), the middle beat with the other person stays, and what differs is her act, the last sentence, a different action from his.
+- His column may stay untouched: his is the served text and a reader reads one column. What has to be true is that hers is a complete reading on its own.
+- 1978 bounce sent with tools/edits list at /downloads/1978_life_cells.md: 108 female life cells to restore scene+beat (her act kept where genuinely different), plus 12 fragments all in life.pressure (d18, d19, d20, d23, d24, d25, d27, d28, d29, d30, d33, d35), everything else unchanged.
+
+## v532 - 1978 (cycle 54) rebuilt split, second file
+- en_m54 sha256 741bfaee...018e9a2 (182,485 bytes), commit 30d2b0e, range 23449bd..30d2b0e. Served sha identical; sw.js const V='aow-app-v532'; index registers sw.js?v=532.
+- All 108 female life cells now open on his first two sentences byte for byte (0 failures). The 12 fragments (d18, d19, d20, d23, d24, d25, d27, d28, d29, d30, d33, d35 life.pressure) repaired.
+- Read: 11 of 20 different acts, best in the app (1980/2002/1969 were 3). Structure: keyset 1,728, 36/36 names, 864 pairs d0 0 d1 0 d2 0, hygiene 0, overlap mean 0.10 / 30 at 0.6, passive 6.3% of her 1,008 lines, GATE pass.
+- Her You-openings 40.6% all cells / 46.4% detail (served was 30.8/35.2). The agent's own opener counter reports 63.1 and does not match mine; mine is the first word of the cell.
+- Residual: her challenge column still has 8 of 252 opening "They will say you" (it fixed 22 of 30) and only 21 distinct first words against his 43. The challenge column needs its own frame check in the method.
+- One get-passive survives at d30 traits[9] in his column ("A review date gets set."), served text unchanged; hers is "You agree a date for the review."
+- Drive: male "You say how much is left, and people count on your word."; female "The number comes from you, and people count on your word."
+
+## v533 - 1978 challenge column residual
+- en_m54 sha256 aed9419c...347d39 (182,437 bytes), commit 7753bb9, range 30d2b0e..7753bb9. Served sha identical; const V='aow-app-v533'.
+- 38 cells changed, not the 8 its report implied: the eight "They will say you" openers plus 30 subject moves. Zero "They will say you" left in either column; her distinct first words in chals 21 -> 45 against his 43; 108 life cells still share his first two sentences; d0 0 d1 0 d2 0.
+- Flagged, not bounced: d8 chals[1] f "Twice before lunch, the same road." is verbless (his: "The same road will be driven twice before lunch."). One cell for the next pass on this year.
+- Working rule from Main at 01:07: from here I read every year that arrives, quote the two worst pairs, report the count out of twenty, and only re-verify numbers that change with the content (the 108 life cells, the fragments, the keyset).
+
+## v534 - 1978 last verbless cell
+- en_m54 sha256 c10053f5...9f1532 (182,485 bytes), commit dc198df, range 7753bb9..dc198df. Served sha identical; const V='aow-app-v534'. One cell: d8 chals[1] f "Twice before lunch you drive that road, and the second time you take the long way."
+- 1978 closed: read 11 of 20, 108 life cells whole, no verbless cells, no "They will say you" left.
+- New fault class to watch (from Main, 01:21): the mirror of 1978's monotony. 2006 currently fails at 11 distance-1 pairs and her column has almost no address at all - 8.3% You-opening against his 93.7%. Report the address rate alongside the read on every file, so a column that says nothing to her cannot pass as a split on distance alone.
+
+## 29 Dec 04:26 - the cycle seam, written into tools/README.md (commit 45cc5b0)
+- cycleIndex(y) = ((y - 4) mod 60 + 60) mod 60. Inside 1961-2026 every year has its own cycle file except cycles 37-42, which are read twice: 1961-1966 and 2021-2026. A fault in any of those six arrives twice, at the two generations most likely to test the book.
+- Cycle 0 (1984) is unique: 1983 is 59, 1985 is 1, so no neighbour inherits from 1984. The other year mapping to 0 is 1924, outside the range.
+- Leap years do not move decans: windowDays is measured on 2024 on purpose, so 29 February lands in window 2 and computes normally; dates.json has no 29-2 entry so a leap-day birthday falls back to the year reading.
+- Lane confirmed with Main at 04:26: read, verify, deploy. Never author. The lane that checks the work cannot be the lane that writes it.
+
+## 29 Dec 05:23 - 1982 (m58) REFUSED, not shipped
+- File en_m58-d8eb8f1b.json, sha c3dc08f7...208eb8, 187,024 bytes. Structure all clean: 864 pairs d0 0 d1 0 d2 0, keyset 1,728, 36/36 names, 108 life cells sharing his first two sentences, hygiene 0, get-passive 0, overlap mean 0.27 / 134 at 0.6, her You-opening 38.9% vs his 34.5%.
+- The read: 13 of 20. Main's own read said 14 and flagged decan 5. Reading eight decans whole: decans 1-7 are a block of word swaps in the detail (three or four genuinely different cells of 24 each, almost all life cells), d0 partly (about six of 24). From d8 on it holds: d19 and d30 read whole are properly split.
+- Examples: d1 "You answer at any hour." / "You take the phone at any hour."; d4 "You work better at night." / "Night is when your work goes best."; d7 "An empty street is not frightening to you." / "An empty street does not scare you."
+- Bounce list sent to Main: rework the detail scenes in decans 0-7 as her own situations, leave the life cells in those decans alone, change nothing from d8 on.
+- Lesson: the overlap mean cannot see this. A block can be written as word swaps and score a good mean while the act never moves. Read whole decans, not samples, when a file is in doubt.
+
+## 29 Dec 05:28 - 1982 revision 3 refused again; the standard is purpose, not location
+- rev3 (sha fceaba89, 187,886 bytes) reworked 175 cells across decans 0-7 plus one in d30. Decan 4 is fixed and is the model: "You pack the orders once the house is quiet." / "There is a course you are doing at eleven at night." / "You are building a thing nobody has been told about."
+- Still wrong: d6 traits[1] hers "You are up again for the child and then for the door." is the very line Main named; and the domestic skew remains at d0 (hers 9 domestic/3 work against his 3/4), d1 (6/2 v 1/1), d3 (11/1 v 3/1), d7 (8/1 v 3/1).
+- Main corrected the rule at 05:28: half her scenes outside the house is not the standard, decan 0 is about being awake at three and that is a house thing. The standard is PURPOSE - a line is hers when what she is doing is for something she wants, and somebody else's when it is for a need somebody else has. Both happen in a kitchen. Measure per decan: how many of her eleven trait lines are for her own purpose; d4 is the model at six; ask for four in d0, d1, d3, d7. Leave d5 and d6 out of the count (both columns are domestic there), and d6 traits[1] keeps the child line.
+- tools/qa_domestic.py exists as a location proxy; it is not the standard. Purpose needs a read.
+
+## v535 - 1982 (cycle 58) split, fourth pass, LIVE
+- en_m58 sha256 a0a251e7...7cf17 (188,030 bytes), commit 43b9de7, range 45cc5b0..43b9de7. Served sha identical in all three languages (en a0a251e7, ar 24083aa4, arz 255ee3ce); const V='aow-app-v535'; index sw.js?v=535. GATE pass 129 files/31 dates.
+- Decan 4 and decan 0 read by hand: d4 six of eleven trait lines for her own purpose (the model), d0 five, d1 six, d3 four, d7 hers throughout.
+- Her You-opening 46.7 against his 39.4 on all-detail - the only year where hers is materially higher.
+- 864 pairs d0 0 d1 0 d2 0; keyset 1,728; 36/36 names; 108 life cells sharing his first two sentences; hygiene 0; get-passive 0; overlap 0.21 / 85 at 0.6.
+- Drive: male "The Words On Repeat - You go over the words at night."; female "The Sentence She Keeps - You say it in the room while it can still be answered."
+- The four-pass record is in tools/README.md; tools/qa_youopen.py runs the all-detail table over every year and flags 20-point gaps.
+- Queue note from Main: 1984 is 756 of 756 identical (worst file, being rebuilt now); 1985-1988 are 648 of 756, so their life cells differ and their detail does not. The six gap years (1973, 1976, 1991, 1994, 2001, 2008) are an address pass, not a rewrite, and are held until Main places them.
+
+## v536 - 1984 (cycle 0) her column rebuilt, LIVE
+- en_m00 sha256 866ec85d...c3ff2a9 (191,995 bytes), commit 8c399f0, range dad46d2..8c399f0. Served identical in all three languages (en 866ec85d, ar 40c6af5c, arz 528244b3); const V='aow-app-v536'; GATE pass 129 files/31 dates.
+- Read 9 of 20 - second best in the app after 1982's 13, against 3 for everything else. d4 and d27 hold (d27 the best in the file: his hunch is about numbers, hers about a person). d14 is the weakest of the three Main read, about half real.
+- 864 pairs d0 0 d1 0 d2 0; keyset 1,728; 36/36 names; hygiene 0; get-passive 0; her You-opening 45.6 v his 43.1.
+- 2 of 108 life cells keep her own middle beat rather than his (d0 life.pressure "There is not time for both", d10 life.pressure "Nobody has forgotten it") - served text kept, meaning intact, flagged not bounced.
+- Names: 9 of 36 identical modulo gender, and the live 1984 already had 9 before the rebuild. 1978/1980 have 36 exact identical names, 2002 33, 1969 8 gendered pairs. 1982's fully different names are the outlier. Left as they are.
+- Drive: male "The One Who Leaves Early"; female "The One Who Leaves First"; both to The Scout.
+
+## 29 Dec 09:27 - 1985 (m01) REFUSED, read 9 of 20
+- File en_m01-738c1e14.json, sha f766a31b...4a48811, 181,734 bytes. Structure clean: 864 pairs d0 0 d1 0 d2 0, keyset 1,728, 36/36 names, hygiene 0, get-passive 0 in both columns, all 108 life cells three sentences in both columns.
+- Read 9 of 20 - under Main's bar of ten, so not deployed.
+- Real: d0 (hedge), d8 (caring nobody counts), d14 (the exam nobody knows about - the best in the file), d30 (savings in years). Traits differ in about six of ten.
+- Weak: her CHALLENGE column. 0 of 5 in the sample, 5 of 21 across sixteen more read (about a quarter). The ones that differ are the ones carrying a scene (d27 "She will change what your mother made").
+- His column verified clean: the 66 challenge re-openings kept every claim (read fourteen: "You will lose a whole shoot" -> "A whole shoot will be lost"), get-passive 0, "You will" 74 -> 8.
+- One cell out of order: d24 life.pressure has her first two sentences (the same two observations) reversed.
+- Side effect: her "You will" 74 -> 30 and several new openers went flat/passive ("Unfair will be said to your face", "Cold will be the word for going").
+- Bounce: her 252 challenge cells need the scene rule; traits and his column stand; fix d24's order.
+
+## v537 - 1985 (cycle 1) her challenge column rebuilt, LIVE
+- en_m01 sha256 5147d0a2...31e8f028 (182,300 bytes), commit 761f7d7, range 8c399f0..761f7d7. Served identical in all three languages (en 5147d0a2, ar 573e8510, arz 2ca4b153); const V='aow-app-v537'; GATE pass 129 files/31 dates.
+- Read 12 of 20. The whole challenge column read, all 252 pairs: 208 differ (83%), against about a quarter in v1. Weak decans d16 and d32 (5 and 4 of 7 unchanged), then d17, d26, d28, d34 at 4 of 7.
+- Worst three still in: d16 c4 "Your slowness will be read as doubt." / "Your pause will be taken for doubt."; d28 c4 "The second loss will hurt more." / "The second loss will hurt more than the first."; d32 c2 "Somebody else will take it as a right." / "It will be treated as owed."
+- d24 life.pressure order fix NOT applied - still the only life cell with her two observations reversed. One cell for the next pass.
+- You-opening 36.9 / 38.6 (gap 1.7). Mean across 43 years: his 55.7, hers 48.6.
+- Standing arrangement from Main (09:30): the deploy lane reads every year before deploy, twenty pairs with the worst three quoted; the writer never calls its own year done.
+
+## 29 Dec 09:51 - 1991 (m07) REFUSED
+- File en_m07-5989e934.json, sha de9c95ba...3f534f, 218,313 bytes. d2 = 57 - every one her cell, none his, so she was rewritten with his line in front of her (proximity fault again).
+- The five pairs Main named (d0 chals3, d23 traits7, d3 traits7, d11 traits10, d23 traits3) are all one act in two spellings.
+- My read 7 of 20 against its own 11.
+- Passes: the bed pair is fixed (his bed, her kettle - two different acts); his register work is real and concrete and his column is better than served ("You heard a man's whole divorce in a barber's chair", "You have put two thousand into a van that is worth eight hundred").
+- One get-passive survives in his column: d21 traits[5] "Criticism gets heard as rejection...".
+- Life cells in this year are two sentences (scene + act) in both columns - the served shape, no middle beat to share. My shared-scene check assumes three sentences and reports a false 108 failures on files shaped this way; check sentence count first.
+
+## v538 - 1986 (cycle 2) her column rebuilt, LIVE
+- en_m02 sha256 84f6eeaa...16c566fd (178,020 bytes), commit 30cfd6c, range 761f7d7..30cfd6c. Served identical in all three languages (en 84f6eeaa, ar 86e34389, arz c8669c6b); const V='aow-app-v538'; GATE pass 129 files/31 dates. Drive ok both genders (male "Ahead Of The One Beside Him", female "The One Ahead On The Way Home", second pattern renders).
+- Read 15 of 20. All 36 decans rewritten (835 of 864 cells changed; 29 unchanged, spread thin, worst d6/d20/d24/d35 at 2). No proximity cliff: d0-d4 fully rewritten.
+- Worst three still in: d26 life.work "Write the method down" / "Draw the steps for the next one"; d19 c6 "Answering quickly will take practice" / "Ringing back the same day is a habit you do not have"; d12 c2 "Somebody will tell you to stop and look" / "Somebody will say you should rest first".
+- Decan names are hers and are the concrete version of his subject, coherent with her own lines (d5 his "Speed Without Brakes", hers "The Accounts At Three" over her receipts-at-three traits; d20 his "Sleep He Borrowed", hers "The Five O'Clock And The Bus"; d30 his "Patience With Legs", hers "The Year On The Same Pavement"). Not a renamed decan.
+- His column: 83 challenge re-openings, 71 life, 25 traits, 1 boost changed. Claims held in all but ONE cell: d31 c4 was "The holding keeps things whole." now "It will be said again next Sunday." - dangling "it", the essence claim dropped. One-cell patch if a fifth pass happens.
+- Life cells: 108 of 108 three sentences in both columns; only d9 life.pressure has her first sentence differing from his.
+
+## 29 Dec 10:00 - 1991 (m07) v3 REFUSED, read 10 of 20
+- File en_m07-929b2756.json, sha d23057ab...7f1de30b1, 218,581 bytes. Structure now clean: 0 byte-identical pairs (d2 from 57 to 0), 36/36 decan names, hygiene 0, life cells 2 sentences in both columns (108 each - the served shape), his get-passive in m/f cells 84 -> 16 (the rest are bridge lines already served).
+- Read 10 of 20 - between Main's 10 and 12, my call: bounce. Her TRAITS are the column: 1 of 9 sampled trait pairs differ, against 4 of 6 challenges and 3 of 3 life cells.
+- The tokenizer cannot see it: only 9% of her trait pairs are at 0.85 token overlap, so the counters say the traits were rewritten. They were re-worded. Same act, new spelling - "The line between inside and outside shows on your face before you speak" / "The line shows on your face before you speak"; "You keep a bed made in a flat nobody is expected in" / "A bed is kept made in a flat where nobody is due".
+- Worst: d32 traits6 (his sentence with seven words removed), d7 traits4 and d14 traits8 (voice flips), d30 traits9 "The thanks for the timing has never arrived" / "Nobody has ever thanked you for the timing" (the writer flagged this one itself).
+- Both pairs Main flagged are one act in two spellings: d5 boosts2 "Let one argument stay unfair and stay in the room" / "Stay in one argument you have decided not to win"; d30 traits9 as above.
+- His concrete rewrites are good but three name a year: d1 t6 "a double charge on a phone bill in 2016", d24 t7 "a typo from 2009", d25 t2 "a landlord's promise ... in 2018". Asked Main whether an invented year is allowed in a generic reading.
+- Closest pairs the writer's tokenizer cannot find (token overlap 1.00): d8 t10, d8 t9, d8 t4, d8 c3, d7 t5, d7 b2, d6 t4, d6 c2, d4 c3, d35 t10.
