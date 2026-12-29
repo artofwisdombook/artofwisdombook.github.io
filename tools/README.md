@@ -74,3 +74,27 @@ printed per file on every build).
 - `qa_shape`'s no-address measure is English only. Arabic carries the person on the
   verb and the suffix, so a regex cannot count it honestly.
 - The 4-word skeleton cap is reported for shipped years but does not block them.
+
+## The cycle seam: cycles 37 to 42 are read by two different generations
+
+`cycleIndex(y) = ((y - 4) mod 60 + 60) mod 60` (app/index.html). Inside the served range
+1961-2026 every year has its own cycle file except the six in the middle of the wrap-around:
+
+    1961 -> 37    and 2021 -> 37      same file: app/content/*_m37.json
+    1962 -> 38        2022 -> 38
+    1963 -> 39        2023 -> 39
+    1964 -> 40        2024 -> 40
+    1965 -> 41        2025 -> 41
+    1966 -> 42        2026 -> 42
+
+A fault in any of those six arrives twice, and the second arrival is at the people most
+likely to test this book: someone born in the sixties and someone born in the twenties read
+the same page. Read those six years with that in mind, and do not treat a year as done on the
+strength of one of its two audiences.
+
+Cycle 0 is safe in this respect: 1984 is cycle 0, 1983 is 59 and 1985 is 1, so no neighbour
+inherits a fault from 1984, and 1924, the other year that maps to 0, is outside the range.
+
+Leap years do not move the decans: `windowDays` is measured on 2024 on purpose, so a
+29 February birth lands in window 2 and computes like any other day. `content/dates.json` has
+no 29-2 entry, so a 29 February birthday falls back to the year reading, which is correct.
