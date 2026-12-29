@@ -2345,3 +2345,18 @@ Four years at 0: en_m10, 2009, 1977, the merge file. Rebuilt years: 1996 at 6, 1
 2000 at 40, 2008 at 0. So a rebuilt year in single figures is normal and a legacy year in
 the hundreds is the book's habit, which is why the gate holds a shipped file at its
 recorded count and a new file at 0.
+
+## The pass, as of 29 Dec 18:20 - six years shipped in one day
+
+1996 (v554, en_m12 de320ead), 1998 (v556, en_m14 69e7f77d), 2000 (v551, en_m16 2fc2ff38),
+1971 (v558, en_m47 c5e757f1), 2009 (v559, en_m25 09ba9594), 2008 (v560, en_m24 e781766d).
+Each one rebuilt from its own scene sheet, both columns, gated on the tree that shipped,
+served hash and sw.js verified after the push. Against the sentdup band that is 6, 1, 40,
+0, 0 and 0 identical sentences where the served years run to a median of 182 and a worst
+of 977: the pass is working, and that is the sentence to read the numbers with.
+
+Operational: the deploy takes about 90 seconds end to end (gate 26s, three detectors 50s,
+push and served verification the rest), so run it with a timeout above two minutes. Twice
+today a command timeout killed the shell after the deploy had already committed and
+pushed; the outcome was verified independently both times from the served files, and the
+lesson is the timeout, not the script.
