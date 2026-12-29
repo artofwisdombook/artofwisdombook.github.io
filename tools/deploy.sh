@@ -81,6 +81,15 @@ repo_readable() {
   return 0
 }
 
+CUR=$(sed -n "s/^const V='\(.*\)';$/\1/p" app/sw.js)
+[ -n "$CUR" ] || die "cannot read the version out of app/sw.js"
+NUM=${CUR##*-v}
+case "$NUM" in
+  ''|*[!0-9]*) die "cannot read a version number out of app/sw.js (got '$CUR')" ;;
+esac
+NEXT="aow-app-v$((NUM + 1))"
+echo "  $CUR -> $NEXT"
+
 echo "== 0. repo readability, before anything"
 repo_readable before || die "the repo cannot be read cleanly; nothing was copied or committed"
 
@@ -109,14 +118,7 @@ for k in dec: d[k]["detail"]' "$src" || die "$src is not a 36-decan year file"
 done
 
 echo "== 2. gate"
-CUR=$(sed -n "s/^const V='\(.*\)';$/\1/p" app/sw.js)
-[ -n "$CUR" ] || die "cannot read the version out of app/sw.js"
-NUM=${CUR##*-v}
-case "$NUM" in
-  ''|*[!0-9]*) die "cannot read a version number out of app/sw.js (got '$CUR')" ;;
-esac
-NEXT="aow-app-v$((NUM + 1))"
-echo "  $CUR -> $NEXT"
+echo "  version $NEXT"
 GATE_LOG="/tmp/deploy-gate-${NEXT}.log"
 rc=0
 python3 tools/build.py --version "$NEXT" > "$GATE_LOG" 2>&1 || rc=$?
