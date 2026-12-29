@@ -2416,3 +2416,42 @@ Written for a writer reading a number, not a threshold:
    8 to 41. Served years: up to 113. A rebuild that measures above 41 is a rebuilt year
    measuring like a legacy one, which is the 1977 refusal in one line. Named people are not
    a band: the book has 0 to 2 in both columns and writes "your wife", not Renate.
+
+## 29 Dec 19:01 - 2007 SHIPPED at v561 (en_m23 abaec399)
+
+`/downloads/en_m23-d33a4810.json`, 245,861 bytes. Commit d639a52, served en_m23 abaec399 and
+served sw.js aow-app-v561, both verified from cache-busted fetches after the deploy's own
+verification loop was cut off by a command timeout (the push had landed; I finished the
+check by hand).
+
+Instruments on the file: gate pass; sentdup 0 identical and 0 near in the diff scope, 2 near
+in the all scope; register his 14.9, hers 15.7; dist 0 at 1 and 2; qa_dup 0 against 1996,
+1998, 2000, 2009 and 1971, and 2 cells at 0.80 against the delivered 2008; qa_crossyear 0
+shared cells; qa_years clean; qa_spell 0 after the word list was corrected; scene his 36,
+hers 19, both inside the 8 to 41 band.
+
+The read, all 36 decans: his world is long-distance haulage, hers is a school kitchen, and
+the two share a son and a house. Acts differ in every decan and the section frames are the
+decan's own. Three cross-year echoes logged for the next pass, none of them a refusal:
+  her d5 traits "You have been asked to speak first and refused and been right." is 2008's
+    sentence word for word - the one verbatim sentence of the whole file against 43 years.
+  her d27 boost "Today, say one thing you want without being asked for it." is 2008's
+    "need" - one word, 0.80.
+  her d35 boost "write down one thing the story will leave out" is 2008's "about this year
+    that will not be in the story" - 0.80.
+Against the adjacent band (0 to 6 verbatim, median 0) one verbatim sentence and two cells
+at 0.80 is inside the book's habit and inside what every shipped year carries.
+
+### qa_lcs - the noun swap, mechanically (tools/qa_lcs.py)
+
+qa_skel compares word positions and caught three of fourteen swaps. qa_lcs aligns the two
+lines by longest common subsequence, which survives a swapped noun: the frame words still
+match in order and what falls out of the alignment is exactly the words that were changed.
+Pairs at 0.70 or over, his against her in the same slot, per year:
+  0: 2008, 2009, 1977's candidate, the merge file. 2: 1996. 11: 1998. 14: 2000.
+  30 to 834: the legacy years, worst en_m59 834 and en_m51 790.
+  2007: 0 at 0.70 and 3 at 0.60, all three with different acts ("write down" against
+  "mark one thing"), which is a shared frame and not a swap.
+So the noun swap has a mechanical form and a band: rebuilt years 0 to 14, legacy years in
+the hundreds. It does not replace the read - it would have caught the 1983 column at once,
+and it would not have caught 1977's empty column, which is a different fault.
