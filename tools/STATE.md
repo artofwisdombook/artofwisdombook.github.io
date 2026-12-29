@@ -2061,3 +2061,12 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - New fault found: d33 traits[7] HER is his traits[4] verbatim. One cell, logged in OPEN_CELLS.md.
 - CORRECTION (10:21): the 1983 year did NOT survive this pass. The year check at 10:14 was run against the pre-v540 live file, before v4 was copied in, and the flag was reported against the wrong version. v4 had already replaced the cell with "A letter was left with you and nobody has come for it." qa_years.py over all 44 English files returns 0 flagged cells as of v540. Lesson: run the year check on the candidate file, not on app/content before the copy.
 - Main's passive trap: the gate only rejects the passive when the reader is the agent. One actor-at-end cell in this file, his d0 traits[7] "You have been called cold by somebody who got exactly what they asked for." It carries meaning, so flagged not bounced. Check it by hand in every year from now on.
+
+## v541 - 1991 three cells, LIVE
+- en_m07 sha256 6d1d3c27...0fdb3e065 (221,924 bytes), commit 0627841, range dcc9a7b..0627841. Diffed against v540 before copying: exactly 3 cells, all hers, all the ones OPEN_CELLS named.
+  - d14 traits[10]: "Holding what you have is not the same as wanting more." (a maxim) -> "You kept the original kitchen when the quote for a new one was on the table."
+  - d32 traits[6]: "The line shows on your face before you have said anything." (his with seven words removed) -> "You have looked at somebody standing at the door and they have not come in."
+  - d33 traits[7]: "A plan you made years ago is still running in you." (his traits[4] verbatim) -> "The care plan for your mother, drawn up years ago, is still what the family follows."
+- GATE pass 129/31; qa_years 0 flagged. const V='aow-app-v541'.
+- Note from Main on the writer: d33 had been reported as rewritten in an earlier pass and was his line verbatim. Second reporting failure of the same shape today. Standing practice: diff the delivered file against what was asked for, every time. It is the only check that catches a confident wrong report.
+- Next: 1994 comes with a his-column scene pass - his column abstract, hers concrete, so the year has two voices. Read 1994 for whether that is true, not only for whether the pairs differ.
