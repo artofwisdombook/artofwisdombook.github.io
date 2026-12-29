@@ -2070,3 +2070,12 @@ m17 = 2001, m18 = 2002, m25 = 2009, m26 = 2010, m27 = 2011.
 - GATE pass 129/31; qa_years 0 flagged. const V='aow-app-v541'.
 - Note from Main on the writer: d33 had been reported as rewritten in an earlier pass and was his line verbatim. Second reporting failure of the same shape today. Standing practice: diff the delivered file against what was asked for, every time. It is the only check that catches a confident wrong report.
 - Next: 1994 comes with a his-column scene pass - his column abstract, hers concrete, so the year has two voices. Read 1994 for whether that is true, not only for whether the pairs differ.
+
+## 29 Dec 10:28 - 1994 (m11) REFUSED, read 17 of 20 but 210 cells copied from other years
+- File en_m11-ce6400f9.json, sha eb34cf74...6a07802e5, 219,955 bytes. Structure clean: 0 byte-identical pairs, 36/36 names, life 2 sentences both columns, qa_years 0, get-passive 3, actor-at-end 2 (both hers).
+- Read 17 of 20, the best pair read of the night. Worst three are all life cells and two are the same closing: d8 life.pressure "Say one true sentence about it" / "Name one true thing about what you see"; d17 life.love "Stay in one voice with them" / "Keep one voice with them all evening"; d26 life.work "Ask whether it is worth the rescue" / "Ask whether the rescue is worth it".
+- REFUSED on a fault no pair check can see: 210 of its 1,728 cells appear verbatim in another live year. 191 of them are 1991 (en_m07), 192 are in her column, and they sit in 34 of the 36 decans. Live baseline for the other 43 years is 0 to 28, most 0 to 9.
+- Proof the copy came from a 1991 file that predates v541: 1994 carries d14 traits[8] HER "Holding what you have is not the same as wanting more" and d32 traits[6] HER "The line shows on your face before you have said anything" - the two lines I retired from 1991 at v541 an hour ago.
+- Also two internal duplicates: d4 boosts[2] f == d18 boosts[2] f, d23 chals[6] f == d34 chals[3] f.
+- New permanent check: tools/qa_crossyear.py (--baseline for one line per year). Exits 1 when a file shares more than 20 cells with other years.
+- His column register: judged a man in every decan and a narrator in none, but not finished. Every one of the 36 decans has at least one his-trait cell that is an event (35 of 36 have two or more); by a loose count 156 of his 396 trait cells are events, about four in ten. The other six in ten are still "You are X and Y about Z" claims, which is the narrator's shape.
