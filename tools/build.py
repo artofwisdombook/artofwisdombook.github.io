@@ -7,6 +7,7 @@ when --version is given, writes that version into app/sw.js. Prints "build ok"
 or "build stopped: <reason>" and exits non-zero on a stop.
 """
 import argparse
+import collections
 import json
 import os
 import re
@@ -23,6 +24,75 @@ OUT = os.path.join(common.ROOT, "out", "content")
 # of a section in a finished year. Reported, not enforced - a year in the queue
 # is above it and still ships.
 FRAME_TARGET = 9
+
+# OPENERS - the check a reader can see, and why the old one is gone.
+#
+# Retired 29 Dec 2026: the 3-word cross-decan regression check. It measured how
+# many decans of one section opened on the same three words and blocked any file
+# that raised its own count against tools/skel_baseline.json. A reader never sees
+# 36 decans of one section; they see one card. Measured over 43 years of the
+# corpus, the size of that cross-decan family does not track how the year reads:
+#   2005 opens his traits on one three-word frame in 31 of 36 decans;
+#   1998 reads 18 of 20 and carries a 24-decan family;
+#   1971 reads 20 of 20 and carries 10.
+# The largest family in the corpus belongs to one of the best reads in it. Main's
+# ruling of 29 Dec 12:08: a cross-decan opener family is the house voice. The
+# fault is the same opener repeated inside one card, which is what a reader does
+# see, so the gate measures that instead:
+#   * within a card, no more than 3 of 11 trait lines and 2 of 7 challenge lines
+#     may open on the same three words (OPEN_CARD_CAP);
+#   * absolute floor, every section and both columns: a column in which every
+#     decan opens on the same three words is a template, not a year, whatever the
+#     read says. No file trips it today.
+# Cards already above the cap in shipped years are listed in
+# tools/opener_grandfather.json at their recorded count: they may stay, they may
+# not grow, and no new card may join them. The copy detectors are untouched by
+# any of this and still block: pairs, act repeats, crossyear exact and near,
+# identical pairs and the column-split ratio.
+OPEN_CARD_CAP = {"traits": 3, "chals": 2}
+GRANDFATHER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "opener_grandfather.json")
+
+
+def opener(line, n=3):
+    """The first n words of a line, punctuation and diacritics stripped, or ''."""
+    words = [w for w in qa_skel.STRIP.sub(" ", qa_skel.AR_DIAC.sub("", line)).split() if w]
+    return " ".join(words[:n]) if len(words) >= n else ""
+
+
+def card_lines(dec, section, g):
+    """One card's lines for one column. A slot the file does not carry is skipped."""
+    try:
+        return [x for x in qa_skel.SECTIONS[section](dec, g) if x]
+    except (KeyError, TypeError):
+        return []
+
+
+def worst_opener(lines, n=3):
+    counts = collections.Counter()
+    for line in lines:
+        op = opener(line, n)
+        if op:
+            counts[op] += 1
+    if not counts:
+        return "", 0
+    run = max(counts, key=lambda k: (counts[k], k))
+    return run, counts[run]
+
+
+def load_grandfather():
+    """Two maps from tools/opener_grandfather.json: cards over the within-card cap and
+    columns that open every decan on one frame, both in years shipped before 29 Dec
+    2026. A listed entry may stay at its recorded count and may not grow."""
+    try:
+        with open(GRANDFATHER_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}, {}
+    cards = data.get("cards") if isinstance(data, dict) else None
+    floor = data.get("floor") if isinstance(data, dict) else None
+    return (cards if isinstance(cards, dict) else {},
+            floor if isinstance(floor, dict) else {})
 
 
 # A passive whose agent is the reader ("gets doubted by you", "will be missed by you")
@@ -255,24 +325,62 @@ def main():
     except (OSError, json.JSONDecodeError):
         pass
     base = qa_skel.load_base()
-    regressions = []
     for (lang, cycle), data in files.items():
         if len(data) < 2:
             continue
-        prev = base.get("%s_m%02d" % (lang, cycle), {})
         for g in qa_skel.COLUMNS:
             sk = qa_skel.measure(data, 4, g)
-            sk3 = qa_skel.measure(data, 3, g)
-            for section, info in sk3.items():
-                key = "%s.%s" % (section, g)
-                was = prev.get(key)
-                if was is not None and info["count"] > was:
-                    regressions.append("%s_m%d %s: 3-word runs %d -> %d (%r)" % (
-                        lang, cycle, key, was, info["count"], info["run"]))
             for section, info in sk.items():
                 if info["count"] > qa_skel.MAX_SHARED and (lang, cycle) not in shipped:
                     problems.append("%s_m%d %s.%s: %d decans share %r (cap %d)" % (
                         lang, cycle, section, g, info["count"], info["run"], qa_skel.MAX_SHARED))
+
+    # OPENERS: the within-card ceiling, then the absolute floor (see the top of the file).
+    grand, floor_grand = load_grandfather()
+    grandfathered = []
+    floor_held = []
+    for (lang, cycle), data in files.items():
+        if len(data) < 2:
+            continue
+        for g in qa_skel.COLUMNS:
+            for section, cap in OPEN_CARD_CAP.items():
+                for decan in data:
+                    lines = card_lines(data[decan], section, g)
+                    run, count = worst_opener(lines)
+                    if not count or count <= cap:
+                        continue
+                    key = "%s_m%02d|%s|%s|%s" % (lang, cycle, g, section, decan)
+                    was = grand.get(key)
+                    if isinstance(was, int) and count <= was:
+                        grandfathered.append("%s %d/%d %r" % (key, count, len(lines), run))
+                        continue
+                    problems.append(
+                        "%s_m%02d %s %s d%s: %d of %d lines open %r (cap %d) - the fault a "
+                        "reader sees is on the card" % (lang, cycle, section, g, decan, count,
+                                                        len(lines), run, cap))
+    for (lang, cycle), data in files.items():
+        if len(data) < 2:
+            continue
+        for g in qa_skel.COLUMNS:
+            for section in qa_skel.ORDER:
+                owners = collections.defaultdict(set)
+                for decan in data:
+                    for line in card_lines(data[decan], section, g):
+                        op = opener(line)
+                        if op:
+                            owners[op].add(decan)
+                if not owners:
+                    continue
+                run, decs = max(owners.items(), key=lambda kv: len(kv[1]))
+                if len(decs) == len(data):
+                    key = "floor|%s_m%02d|%s|%s" % (lang, cycle, g, section)
+                    was = floor_grand.get(key)
+                    if isinstance(was, int) and len(decs) <= was:
+                        floor_held.append("%s %d/%d %r" % (key, len(decs), len(data), run))
+                        continue
+                    problems.append(
+                        "%s_m%02d %s.%s: all %d decans open %r - a template, not a year "
+                        "(absolute floor)" % (lang, cycle, section, g, len(decs), run))
 
     try:
         dates = common.load_dates()
@@ -290,10 +398,6 @@ def main():
             if lang in entry:
                 problems.extend(check_block(entry[lang], "dates %s/%s" % (key, lang), lang))
 
-    if regressions:
-        for r in regressions:
-            print("  regression: " + r)
-        problems.append("%d three-word regressions" % len(regressions))
     # join / punctuation: no line may carry two words run together, start
     # lower-case, or end without punctuation
     for (lang, cycle), data in files.items():
@@ -323,6 +427,18 @@ def main():
         print("  %-7s top frame %dx %r in %s.%s - target %d: %s"
               % ("%s_m%02d" % (lang, cycle), best[0], best[2], best[1], best[3], FRAME_TARGET,
                  "ok" if best[0] <= FRAME_TARGET else "OVER"))
+
+    print("")
+    print("openers: within-card cap traits %d of 11, chals %d of 7; %d card(s) at or over "
+          "the cap in shipped years, all at their recorded count in tools/opener_grandfather.json"
+          % (OPEN_CARD_CAP["traits"], OPEN_CARD_CAP["chals"], len(grandfathered)))
+    for line in grandfathered:
+        print("  grandfathered: " + line)
+    print("floor: a column whose every decan opens on one three-word frame is a template; "
+          "%d column(s) in shipped years held at their recorded count, listed in the same file"
+          % len(floor_held))
+    for line in floor_held:
+        print("  floor held: " + line)
 
     # TARGET and GATE are two different verdicts and are printed as such:
     # GATE is regressions and hard problems only; TARGET is the nine-per-frame rule,
