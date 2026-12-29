@@ -130,6 +130,31 @@ def near_count(path, name, lines, freq, post):
             out.append((dk, sec, i, col, t, best[0], best[1]))
     return out
 
+def same_decan(D, thresh=0.7):
+    """Two cells in the same decan and the same column saying the same thing. A reader sees both."""
+    out = []
+    for dk in D:
+        if not str(dk).isdigit():
+            continue
+        det = D[dk].get('detail') or {}
+        for col in ('m', 'f'):
+            items = []
+            for sec in ('traits', 'chals', 'boosts'):
+                for i, it in enumerate(det.get(sec) or []):
+                    t = it.get(col)
+                    if isinstance(t, str):
+                        items.append((sec, i, t.strip(), words(t)))
+            for a in range(len(items)):
+                for b in range(a + 1, len(items)):
+                    A, B = items[a][3], items[b][3]
+                    if len(A) < 3 or len(B) < 3:
+                        continue
+                    sc = 2 * len(A & B) / max(1, len(A) + len(B))
+                    if sc >= thresh:
+                        out.append((dk, col, items[a][0], items[a][1], items[b][0], items[b][1], sc,
+                                    items[a][2], items[b][2]))
+    return out
+
 def main(argv):
     allpaths = sorted(glob.glob('app/content/en_m*.json'))
     named = [a for a in argv[1:] if not a.startswith('--')]
@@ -140,7 +165,7 @@ def main(argv):
             pool.setdefault(t, set()).add(os.path.basename(p)[:-5])
     lines, freq, post = near_index(allpaths)
     bad = 0
-    print('%-8s %6s %10s %11s %6s %s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near', 'near top'))
+    print('%-8s %6s %10s %11s %6s %-14s %5s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near', 'near top', 'same'))
     details = []
     for p in paths:
         name = os.path.basename(p)[:-5]
@@ -151,8 +176,12 @@ def main(argv):
         shared = sum(1 for dk, sec, i, col, t in cells(D) if len(pool.get(t, ())) > 1)
         near = near_count(p, name, lines, freq, post)
         top = max(((sum(1 for h in near if h[6] == y), y) for y in {h[6] for h in near}), default=(0, '-'))
-        print('%-8s %6d %10s %11d %6d %s' % (name, len(flags), '%d/%d' % (act_over, act_n), shared,
-                                              len(near), '%s x%d' % (top[1], top[0]) if top[1] != '-' else '-'))
+        same = same_decan(D)
+        print('%-8s %6d %10s %11d %6d %-14s %5d' % (name, len(flags), '%d/%d' % (act_over, act_n), shared,
+                                                   len(near), '%s x%d' % (top[1], top[0]) if top[1] != '-' else '-', len(same)))
+        for r in same[:6]:
+            print('   SAME d%s %s: %s[%d] vs %s[%d] (%.2f)\n      %s\n      %s' % (
+                r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7][:100], r[8][:100]))
         if flags:
             details.append((name, flags))
         if flags or shared > 20:
