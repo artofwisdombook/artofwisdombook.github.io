@@ -7,13 +7,38 @@ decan and section and index, content words of the last sentence at 0.6, split by
 - 1996 against 2000: his 0 of 864, hers 2. The pair closed when 2000 was rebuilt and is live at
   v551, so 2000 is no longer a source to avoid. 1998 is.
 
+### Where the pair sits, section by section
+
+1996 against 1998, cells whose act is at 0.6 on the same decan, section and index:
+
+| section | his | hers |
+| --- | --- | --- |
+| traits (of 396) | 73 | 0 |
+| chals (of 252) | 69 | 0 |
+| boosts (of 108) | 26 | 4 |
+| life.work (of 36) | 8 | 0 |
+| life.love (of 36) | 13 | 5 |
+| life.pressure (of 36) | 10 | 4 |
+
+1996 against 2000, same measure: his 0 in every section; hers 1 trait and 1 challenge, nothing in
+the 108 life acts in either column.
+
+So the writer's question has a clean answer, and it is not the answer either of us expected. The
+1996-2000 pair does NOT sit in the life acts: it is gone from all 108, both columns, and what is
+left is two of her lines, one trait and one challenge. The life acts are where the 1996-1998 pair
+lives: 31 of his 108 life acts and 9 of hers, on top of 142 of his trait and challenge cells. Read
+that as the work order for this year: his life acts are the half most likely to come out of 1998,
+so write them with the sheet only and check them first, and her life acts are the freest cells in
+the file - 9 of 108 is close to noise.
+
 The writer of 1996 does not need either file open. These are the moves 1996 already makes that
 another year also makes. If the rebuild makes them again in other words, two readers get one
 reading, which is the fault we are closing.
 
 ## The life acts to avoid, by decan (work / love / pressure)
 
-Only the cells that are shared are listed. A decan missing here shares no act with 1998 or 2000.
+Only the cells that are shared with 1998 are listed, since 2000 shares no life act with this year.
+A decan missing here shares no act with 1998.
 
 - d1 pressure: take a half-hour walk before deciding.
 - d4 pressure: close the room for half an hour and come back to it.
@@ -66,6 +91,18 @@ live at v551. Avoid them by shape, not by wording.
    cousin is a man, her cousin is a woman and the act is done to each of them by the reader - that
    is fine. What is not fine is the same act performed on the same role in both columns with only
    the pronoun changed.
+
+## The method, and where this brief meets it
+
+Both sheets are written before either column, and the collision check between the two sheets is
+the only moment both are open: no shared named person, no object carrying a scene in both, no
+scene of his that needs her world to work. Nothing in this brief contradicts that order - it is a
+list of moves to avoid, not a list of scenes, so it can be read before either sheet and it gives
+the writer nothing that has to be held open beside the other column.
+
+It does add one thing to the collision check: the two shapes at the end of this file are pair
+faults, not cell faults. Each column reads fine alone, so the moment to catch them is that one
+moment both sheets are open - the same role or the same object carrying the act in both.
 
 ## What is not on this list
 
