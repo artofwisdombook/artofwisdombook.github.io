@@ -2305,3 +2305,43 @@ prints its 93 items too instead of only the percentage.
 **Instrument fault.** qa_spell's JOINED check split "programme" into program + me because
 en_words.txt has "program" and not "programme". The book is British (tyre, lorry, MOT,
 cheque) and the dictionary is a word list, not a style rule: "programme" added.
+
+## 29 Dec 18:19 - 2008 SHIPPED at v560 (en_m24 e781766d)
+
+Third candidate, `/downloads/en_m24-b45112ae.json`, sha e781766d, 265,767 bytes. Commit
+385e29d, served hash and sw.js verified from cache-busted fetches.
+
+Instruments on the file: gate pass (129 content files, aow-app-v560); sentdup 0 identical
+and 16 near; register 18.7 per cent male trait prose against the 20 cap, from 23.5;
+dist 0 at 1, 2 and 3; qa_dup 0 against 1996, 1998, 2000 and 2009 in all sections;
+crossyear 0 for en_m24 across the served set; qa_years clean; qa_spell 0 suspect and
+0 joined; round trip byte-identical by the writer.
+
+The read, all 36 decans, both columns: no act served to both columns, no reader-as-agent
+passive, no invented year or date. The d9 ruling is applied: his work cell stands (taxi
+firm's account closed, keys off the hook) and his love cell moved the object and the act
+(wife wants the shelf, two tools into the cab, the rest to the scrap man). The papers and
+the box sentences each appear in one column only.
+
+Three things the read found that no instrument sees, all logged rather than refused:
+  d21 life.work  his "do the two jobs in the quiet, and be finished by twelve" against her
+    "do the figures in the quiet and be finished by twelve" - 0.87, the same closing act
+    on different objects. This is the decan's own move (the Saturday morning sold) and
+    the world sentences above it differ completely, so I read it as inside the decan.
+  d34 life.work  both columns open "Give him one sentence that ends it," and then differ.
+    Sentence-level Dice 0.55, so sentdup cannot see it: the shared thing is a clause, and
+    the decan is about the sentence that ends a thing, so the clause is the decan's move.
+  d35 life.love and life.pressure, his column, "His father's photograph" where the cell
+    is otherwise in the second person. It reads continuously from the image line on the
+    same card ("A photograph of his father in front of the first bay"), which the app
+    renders above the text, so it has its referent in front of the reader. It is clumsy
+    and it repeats the image; a next pass on this year should make both "your father's".
+
+## The sentdup band, for a writer reading a number
+
+Across the 44 served years, identical sentences in both columns (traits, chals, boosts,
+the three life sections): median 182, worst 1994 at 977, then 1986 at 936 and 2018 at 356.
+Four years at 0: en_m10, 2009, 1977, the merge file. Rebuilt years: 1996 at 6, 1998 at 1,
+2000 at 40, 2008 at 0. So a rebuilt year in single figures is normal and a legacy year in
+the hundreds is the book's habit, which is why the gate holds a shipped file at its
+recorded count and a new file at 0.
