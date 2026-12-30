@@ -2862,6 +2862,35 @@ the feminine marker, one could not see a rewrite's own predecessor, and one coul
 phrases. None of them reported an error; every one reported clean or reported a fault that was not
 there.
 
+## 30 Dec, the debt list - what the book actually runs
+
+THE FLOOR IS 21,807 IDENTICAL SENTENCES SERVED TO BOTH COLUMNS. en 5,747; ar and arz 16,060 after
+the kasra fix removed 127 that were feminine markers. That is the number the book runs and every
+future gate reads against it. A writer who does not know the floor will keep trying to reach zero
+and cost years.
+
+The full debt, measured over 44 years in three languages on the served tree (10:16 report):
+  near-copy 0.85-0.99        9,222   en 4,251, ar 2,701, arz 2,270
+  cross-year opener families   278   sections over nine; en 132, arz 75, ar 71
+  identical whole cells        357   en 158, ar 76, arz 123
+  act overlap >= 0.6           525   cells
+  cross-year exact copies       60   cells
+  same-column pairs             35   printed, none at the per-file block of 4
+  within-card opener caps       11   cards, all grandfathered at recorded counts
+  life cells two words apart    20   reported; 2 blocking, both grandfathered
+  get-passive, essence      76/79   his/her across 44 years - voice band
+  register over 20%              0
+  dated cells                    0   one age reference, reported and not blocking
+  spelling                       0
+
+1984 (en_m00): the 72 identical whole cells are 36 essence and 36 step - her essence and step ARE his
+in every decan, and nothing else in the file is wrong. The v536 rebuild (8c399f0) rebuilt her traits,
+chals, boosts and life and did not touch essence or step. It is one pass that missed two sections,
+not 72 mistakes. The repaired candidate on disk (candidate_en_m00_final-f500595d.json) clears the
+count - 0 identical essence and step - but it is a word-swap: d22 and d35 are his sentence with a
+noun changed, the same shape that made twelve cells identical in this morning's construction pass.
+Not shipped pending a decision.
+
 ## 30 Dec, 1975 his-side decan names, and the second internal-inconsistency finding
 
 1975 (en_m51) IS LIVE at v588, sha 6f1da2d7b18af166, verified against served bytes. Fourteen of his
