@@ -16,10 +16,18 @@ Three things Main asked to see on every year in one command.
    column passes every pair check, because it still differs from his in this year.
 
 Usage:  python3 tools/qa_years.py [en_m02 en_m07 ...]   (no args = every en_m*.json)
-Exit 1 if any file has a dated cell or more than 20 cross-year cells.
+Exit 1 if any file has a dated cell, more than 20 cross-year cells, or 4 or more `same` pairs
+(two cells in one column saying the same thing).
+
+SAME_BLOCK = 4 is measured from the book, not chosen: across the 43 served en years the count of
+same-column duplicate pairs per file is 0 in 18 years, 1 in 19, 2 in 5 and 3 in 4 (1981, 1988,
+2007, 2008). The worst served year is 3, the median is 1. 2006 came back at 29 - ten times the
+worst year in the book - and no gate stopped it; the writer caught it by reading. Block at 4,
+report 1 to 3.
 """
 import json, re, sys, glob, os
 
+SAME_BLOCK = 4
 YEAR = re.compile(r'\b(?:1[89]|20)\d\d\b')
 AGE = re.compile(r"\b(?:at|aged|age of)\s+(?:the age of\s+)?(?:eighteen|sixteen|twenty|thirty|forty|fifty|sixty|"
                  r"twenty-one|twenty-five|thirty-five|forty-five)\b(?!\s+(?:to|past|o'clock)\b)", re.I)
@@ -253,6 +261,7 @@ def main(argv):
     print('%-8s %6s %10s %11s %6s %-14s %5s  %-14s %-13s' % ('file', 'dated', 'act>=0.6', 'crossyear', 'near',
           'near top', 'same', 'worst pair h/f', 'chal open/all'))
     details = []
+    same_over = []
     for p in paths:
         name = os.path.basename(p)[:-5]
         D = json.load(open(p))
@@ -281,14 +290,22 @@ def main(argv):
                 r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7][:100], r[8][:100]))
         if flags:
             details.append((name, flags))
-        if flags or shared > 20:
+        if len(same) >= SAME_BLOCK:
+            same_over.append((name, same))
+        if flags or shared > 20 or len(same) >= SAME_BLOCK:
             bad += 1
     for name, flags in details:
         print('== %s  %d dated cell(s)' % (name, len(flags)))
         for path, text, hit in flags:
             col = 'HER' if path.endswith('/f') else ('HIS' if path.endswith('/m') else '?')
             print('   %-3s %-42s [%s] %s' % (col, path, hit, text[:120]))
-    print('files with a dated cell or over 20 cross-year cells: %d of %d' % (bad, len(paths)))
+    for name, same in same_over:
+        print('== %s  %d same-column pair(s) - cap %d' % (name, len(same), SAME_BLOCK))
+        for r in same:
+            print('   d%s %s: %s[%d] vs %s[%d] (%.2f)\n      %s\n      %s' % (
+                r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7][:100], r[8][:100]))
+    print('files with a dated cell, over 20 cross-year cells, or %d+ same-column pairs: %d of %d'
+          % (SAME_BLOCK, bad, len(paths)))
     return 1 if bad else 0
 
 if __name__ == '__main__':
