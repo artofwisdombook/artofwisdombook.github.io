@@ -3026,3 +3026,35 @@ Written down because it cost an hour and a finished 756-cell column.
 One file per register, named for the register. The MSA column lives in a file whose name says MSA; the Egyptian column lives in a file whose name says arz. No second pass writes into a working file that another register is using: the Egyptian pass over the 1972 MSA working file destroyed a complete MSA her column that had never been committed, and nothing was recoverable - `git fsck --lost-found` found no dangling objects and reflog showed only the known commits, because the file never entered the tree.
 
 Before starting a register, name its output file. If a register is being redone, the new file gets a new name, and the old one is kept until the new one measures clean.
+
+## 30 Dec 14:03 - v594 LIVE: 1968 in three registers (cycle 44, ar + arz)
+
+Shipped: app/content/ar_m44.json and app/content/arz_m44.json, 36 decans each, on one cycle.
+  ar   sha256 92cdc2e75d041b6575bf470da7946a0561a67508e815115219adf91b19fa1296  served, matches
+  arz  sha256 c7e75b5b5e15c921aa8a1b8c2e8cadfa7d5ffb2838c1a5ad7fedab2d960224af  served, matches
+  sw.js served const V='aow-app-v594'. 1968 is complete in en/ar/arz; coverage 46 of 66.
+
+Gate: GATE: pass - 129 content files, 31 dates, v594, nothing regressed. qa_crossyear, qa_years and
+qa_spell all pass. Candidates verified against the shas given before the build.
+
+The read of the two columns, her against his at the same slot:
+  ar   756 cells: 0 at dice 0.80, 0 byte-identical cells. 213 diff-scope identical sentences.
+  arz  756 cells: 0 at dice 0.80, 0 byte-identical cells. 212 diff-scope identical sentences.
+The sentence count is the old book's habit and is recorded in tools/sentdup_baseline.json under each
+file's own sha, at its first count (new files carry no served copy), so a later rebuild is held at
+213/212 rather than at 0.
+
+Register read: the MSA column carries no Egyptian token. Whole-file exact-token scan for اللي، ده، دي،
+مش، لسه، إيه، بتاع، عشان، كده and the rest returns only بقيت، قد، هنا, which are MSA. The d21 Egyptian
+sentence from the first attempt is gone. Substring scans are not usable here: "دي " matches اقتصادي،
+"ده " matches عنده، "اللي" matches الليلة, which is how a false count of 34+22+27 appeared before the
+scan was tokenised.
+
+Operational fault found today: tools/deploy.sh cannot finish inside one 120-second call. A single
+`git fsck --full` on this repo takes 68 seconds and the script runs it twice, and the harness kills a
+detached child when the bash call that started it returns. The run was killed at step 6; the gate,
+the commit and the push had all completed, so the shipped tree is the gated tree. fsck after the push
+and served verification were run by hand and both pass. Until this changes, a deploy must be started
+and its steps 6-7 completed in separate calls, and the tree checked with `git log` and `git ls-remote`
+before assuming either that it did not ship or that it did.
+
