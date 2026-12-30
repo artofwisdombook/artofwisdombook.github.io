@@ -162,6 +162,29 @@ def load_identical_baseline():
         return {}
 
 
+_AR_LETTER = re.compile(r"[\u0621-\u064A]")
+_STOP_END = (".", "!", "?", "\u061F", "\u06D4", "\u2026")
+
+
+def truncation(lang, text):
+    """A cell that was clipped in transit. Every other check we own reads words and so cannot see it: a
+    sentence cut in half still tokenises, still counts, and still passes every measure. This reads the
+    SHAPE of the string - a complete cell ends on sentence punctuation and begins on a capital in
+    English or on a letter in Arabic. Found by this test on 30 Dec: two of 1965's d0 bridges arrived as
+    'rom nowhere' and 'The weeks are not in'. Runs over every cell and the bridge, not only the lists."""
+    s = (text or "").strip().rstrip("\u201d\u2019\u00bb)]'\"")
+    if not s:
+        return "empty cell"
+    if not s.endswith(_STOP_END):
+        return "cell does not end on sentence punctuation %r" % s[-40:]
+    if lang == "en":
+        if not s[0].isupper():
+            return "cell begins mid-word or mid-sentence %r" % s[:40]
+    elif not _AR_LETTER.match(s[0]):
+        return "cell does not begin on an Arabic letter %r" % s[:40]
+    return None
+
+
 def load_sentdup_baseline():
     try:
         with open(SENTDUP_BASELINE_PATH, encoding="utf-8") as fh:
@@ -453,6 +476,24 @@ def main():
                     problems.append("%s_m%d: bad decan key %r" % (lang, cycle, decan))
                     continue
                 problems.extend(check_block(data[decan], "%s_m%d d%s" % (lang, cycle, decan), lang))
+
+    # TRUNCATED CELLS, by shape. Runs before the identical check because a clipped cell can also be an
+    # identical one and the reader-facing fault is the clip. No baseline: the corpus reads 0 today, so
+    # any hit is new and fails.
+    trunc = 0
+    for (lang, cycle), data in sorted(files.items()):
+        for decan in sorted([k for k in data if k.isdigit()], key=int):
+            for top in ("detail", "bridge"):
+                for path, m, f in _walk_pairs(data[decan].get(top) or {}):
+                    if path.endswith(".name"):
+                        continue
+                    for side, text in (("m", m), ("f", f)):
+                        msg = truncation(lang, text)
+                        if msg:
+                            trunc += 1
+                            problems.append("%s_m%d d%s %s.%s: %s"
+                                            % (lang, cycle, decan, path, side, msg))
+    print("truncated cells: %d" % trunc)
 
     # IDENTICAL CELLS, across EVERY section. The cell dice walks only traits, chals and boosts, so a
     # year whose her column repeats his in essence, step, life, image, name or bridge scores clean on
