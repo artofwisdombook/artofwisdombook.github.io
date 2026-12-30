@@ -3206,3 +3206,28 @@ Worst files: 2005 en 502/10, 1969 ar 492/178, 2004 en 488/8, 1969 arz 480/245, 2
 Whole years across three registers: 2003 480 cells (1 at 1.00), 2006 357 (2), 1977 468 (127), 1988 653
 (362). 12 files stand at 0 over the line, every one of them rebuilt here or shipped clean today.
 
+## 30 Dec 16:47 - 1966 in three registers, 2003 repaired, and the cut written as a rule
+
+1966 (cycle 42), three separate cycles, all served and verified by hand:
+  en  v600 82725a0  27a3bfc7746ccc274629de40e67c2dd05d474e191be7a93cc2c62223d1239c55
+  ar  v601 f282338  a37df00fab04cc50da49788063da9618c18bb9d454cc6780c19b17082b6ab8fc
+  arz v602 a72a4db  2a4e020524d95e83d9274011b2b749cd4de3083e8fa71c531d9f8c3801a5784b
+  Coverage 48 of 66.
+Three English cells were word-swaps in the file as it arrived (d13 traits[8], d23 chals[4], d34 chals[5]) and
+were rewritten before the build; the shipped English is 0 at 0.80. qa_spell then refused the file because it
+read the name Ihsan as two joined words, ihs + an - a proper name read as a typo - so 1966's five names went
+into en_words.txt. A detector that cannot see the category "name" reports a fault that is not there; the
+same shape as every other fault today, in the other direction.
+
+2003 repaired and live: v603, 3165479, en_m19 dc482077950bcfaed3426b886681450b6740fd9077ffe35254f1c92a8a8de80c.
+His column byte-identical to v587 (215 her cells changed, 0 his). 0 cells at 0.80 across six sections on the
+cut, where the arriving file carried 32.
+
+THE CUT, written as a rule because the number was read wrong twice in one day: one- and two-letter words
+are dropped; every word of three letters or more counts. day, say, two, you, are and the are the content of
+a short English sentence, and a cut at three letters deletes that content and reports a clean file. Worked
+example in the docstring: 2003 d4 traits[3], his "The day the two sides are actually equal, you say so."
+against her "You say the day the two sides are actually level." - 0.89 with the three-letter words kept,
+0.67 with them dropped, and the second number calls a visible copy clean. qa_celloverlap's docstring said
+"three letters or fewer" while its code kept them; the code was right and the sentence was wrong.
+
