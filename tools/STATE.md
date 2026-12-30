@@ -3550,3 +3550,28 @@ section they come from.
 1965 was the case: its life.love opened "In the house the" in 23 of 36 decans, which would have been 41
 rewritten cells for something no reader experiences. An exemption with no reason becomes a hole; a rule with
 a reason can be applied to the next case.
+
+## 30 Dec 21:35 - the derivation that cannot fail, and the dialect debt
+
+A cross-register check derived from the corpus it then measures can only return zero. The first
+tools/qa_dialect.py built its marker list as "the Egyptian files use it and the MSA files never do",
+then scanned the MSA files with it: 0 of 47 files, by construction, because every token the MSA files
+use was excluded from the list before the scan ran. Same shape as the six tools that kept only a-z0-9
+and reported Arabic clean, written an hour after that shape was named. A check must be able to fail:
+the list comes from the register that has the feature, the scan reads the register that should not.
+
+The working version, tools/qa_dialect.py, three classes:
+  certain  a closed function-word set taken from the Egyptian corpus (مش، ده، دي، ايه، عشان، كده،
+           لسه، خلاص، كملت...). MSA does not write these words.
+  idioms   على الفاضي، على الآخر، على طول. The single word is fine MSA; the phrase is not.
+  likely   the ب/هـ imperfect and future forms, reported for a read and never counted as debt,
+           because ب + a Form II/III masdar (بتصليح، بترتيب، بتفسير) is correct MSA and identical in
+           shape. Tokens starting بت+ت are dropped, which is where the masdars live.
+Every section is read, name and bridge included, and tokens are matched whole: "دي" matches اقتصادي
+and "ده" matches عنده in a substring scan. Six of ar_m09's seven hits were in the bridge, which no
+content check in this tree reads - the narrative is where a register break hides.
+
+Debt on the 47 MSA files at this build: 27 files carry a certain marker or idiom, 353 occurrences;
+609 likely ب/هـ forms for a read. ar_m09 (Main's find) confirms exactly: مبسوط x4, كملت x1,
+على الفاضي x2. The sweep is a queue of files, one at a time, corrected in place and riding with
+whatever else deploys - not a version window of its own (Main, 21:27).
