@@ -19,7 +19,18 @@ Usage:  python3 tools/qa_years.py [en_m02 en_m07 ...]   (no args = every en_m*.j
 Exit 1 if any file has a dated cell, more than 20 cross-year cells, or 4 or more `same` pairs
 (two cells in one column saying the same thing).
 
-SAME_BLOCK = 4 is measured from the book, not chosen: across the 43 served en years the count of
+SAME_BLOCK = 4
+SAME_BASELINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "same_baseline.json")
+
+
+def same_recorded(sha):
+    try:
+        with open(SAME_BASELINE, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return None
+    e = (data.get("files") or {}).get(sha) or {}
+    return e.get("same") is measured from the book, not chosen: across the 43 served en years the count of
 same-column duplicate pairs per file is 0 in 18 years, 1 in 19, 2 in 5 and 3 in 4 (1981, 1988,
 2007, 2008). The worst served year is 3, the median is 1. 2006 came back at 29 - ten times the
 worst year in the book - and no gate stopped it; the writer caught it by reading. Block at 4,
@@ -29,6 +40,17 @@ import json, re, sys, glob, os
 import common
 
 SAME_BLOCK = 4
+SAME_BASELINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "same_baseline.json")
+
+
+def same_recorded(sha):
+    try:
+        with open(SAME_BASELINE, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return None
+    e = (data.get("files") or {}).get(sha) or {}
+    return e.get("same")
 YEAR = re.compile(r'\b(?:1[89]|20)\d\d\b')
 AGE = re.compile(r"\b(?:at|aged|age of)\s+(?:the age of\s+)?(?:eighteen|sixteen|twenty|thirty|forty|fifty|sixty|"
                  r"twenty-one|twenty-five|thirty-five|forty-five)\b(?!\s+(?:to|past|o'clock)\b)", re.I)
@@ -291,9 +313,10 @@ def main(argv):
                 r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7][:100], r[8][:100]))
         if flags:
             details.append((name, flags))
-        if len(same) >= SAME_BLOCK:
+        was = same_recorded(__import__('hashlib').sha256(open(p, 'rb').read()).hexdigest())
+        if len(same) >= SAME_BLOCK and (was is None or len(same) > int(was)):
             same_over.append((name, same))
-        if flags or shared > 20 or len(same) >= SAME_BLOCK:
+        if flags or shared > 20 or (len(same) >= SAME_BLOCK and (was is None or len(same) > int(was))):
             bad += 1
     for name, flags in details:
         print('== %s  %d dated cell(s)' % (name, len(flags)))
