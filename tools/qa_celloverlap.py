@@ -31,8 +31,9 @@ SECTIONS = ("traits", "chals", "boosts")
 THRESHOLD = 0.80
 
 
-def words(s):
-    return Counter(w for w in common.words(s) if len(w) > 2)
+def words(s, lang="en"):
+    toks = common.words_ar(s) if lang in ("ar", "arz") else common.words(s)
+    return Counter(w for w in toks if len(w) > 2)
 
 
 def dice(a, b):
@@ -65,13 +66,13 @@ def identical(D):
     return out
 
 
-def measure(D):
+def measure(D, lang="en"):
     out = {}
     for dec in [k for k in D if str(k).isdigit()]:
         for sec in SECTIONS:
             for i, item in enumerate((D[dec].get("detail") or {}).get(sec) or []):
                 a, b = item.get("m") or "", item.get("f") or ""
-                wa, wb = words(a), words(b)
+                wa, wb = words(a, lang), words(b, lang)
                 out.setdefault(sec, []).append((dec, i, dice(wa, wb), jaccard(wa, wb), a, b))
     return out
 
@@ -85,7 +86,7 @@ def main(argv):
     for p in paths:
         name = os.path.basename(p)[:-5]
         D = json.load(open(p))
-        m = measure(D)
+        m = measure(D, name.split("_")[0])
         parts = []
         total = hits = 0
         for sec in SECTIONS:

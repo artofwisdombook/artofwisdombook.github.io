@@ -149,3 +149,34 @@ def guard_script(texts, tool):
         raise SystemExit("%s: normalisation produced nothing from %d non-empty strings - the "
                          "normaliser cannot read this script, so no number from this run is real"
                          % (tool, len(seen)))
+
+
+# --- the copy measure's Arabic tokeniser (30 Dec, Main) -----------------------------------------
+# The identity normaliser above KEEPS the feminine kasra, because for identity "تركتِ" and "تركت" are
+# different words. The copy measure needs the opposite: ستشك against ستشكين is one letter apart and is
+# the same sentence, so the marker is stripped and the pair converges. Measured on 1977 this hid 299
+# cells in ar and 91 in arz - a whole decan of his column with her marker bolted on.
+_AR_MARKS = re.compile(r'[\u064B-\u0652\u0670\u0640]')
+_AR_LETTERS = re.compile(r'[\u0621-\u064A]+')
+_AR_MAP = str.maketrans({'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه', 'ؤ': 'و', 'ئ': 'ي'})
+_AR_PREFIX = ('بت', 'هت')
+_AR_SUFFIX = ('ين', 'ون', 'ات')
+
+
+def ar_token(t):
+    t = t.translate(_AR_MAP)
+    for p in _AR_PREFIX:
+        if t.startswith(p) and len(t) > 4:
+            t = t[len(p):]
+            break
+    for s in _AR_SUFFIX:
+        if t.endswith(s) and len(t) > len(s) + 2:
+            t = t[:-len(s)]
+            break
+    return t
+
+
+def words_ar(s):
+    """Tokens of an Arabic line for the copy measure: tashkeel and tatweel out, alef/ya/ta-marbuta
+    normalised, the بت and هت prefixes and the ين/ون/ات endings off, punctuation never inside a token."""
+    return [ar_token(t) for t in _AR_LETTERS.findall(_AR_MARKS.sub('', (s or '').lower()))]

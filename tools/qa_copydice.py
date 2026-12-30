@@ -36,8 +36,11 @@ def year_of(cycle):
     return y
 
 
-def words(s):
-    return Counter(w for w in common.words(s) if len(w) > 2)
+def words(s, lang="en"):
+    """The cut: one- and two-letter words dropped, every word of three letters or more counts.
+    Arabic goes through common.words_ar, which strips the feminine marker before the dice."""
+    toks = common.words_ar(s) if lang in ("ar", "arz") else common.words(s)
+    return Counter(w for w in toks if len(w) > 2)
 
 
 def dice(a, b):
@@ -47,7 +50,7 @@ def dice(a, b):
     return 2 * sum((a & b).values()) / (na + nb)
 
 
-def scan(path):
+def scan(path, lang="en"):
     D = json.load(open(path, encoding="utf-8"))
     over = exact = cells = 0
     for k in [x for x in D if str(x).isdigit()]:
@@ -55,7 +58,7 @@ def scan(path):
         for sec in SECTIONS:
             for it in det.get(sec) or []:
                 cells += 1
-                d = dice(words(it.get("m") or ""), words(it.get("f") or ""))
+                d = dice(words(it.get("m") or "", lang), words(it.get("f") or "", lang))
                 if d >= THRESHOLD:
                     over += 1
                 if d >= 0.999:
@@ -81,7 +84,7 @@ def main(argv):
         if not m:
             continue
         lang, cycle = m.group(1), int(m.group(2))
-        cells, over, exact = scan(path)
+        cells, over, exact = scan(path, lang)
         rows.append((over, exact, year_of(cycle), lang, cells))
         tot[0] += cells
         tot[1] += over

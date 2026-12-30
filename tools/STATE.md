@@ -3231,3 +3231,25 @@ against her "You say the day the two sides are actually level." - 0.89 with the 
 0.67 with them dropped, and the second number calls a visible copy clean. qa_celloverlap's docstring said
 "three letters or fewer" while its code kept them; the code was right and the sentence was wrong.
 
+## 30 Dec 16:57 - the Arabic tokeniser for the copy measure, and what it changes
+
+common.words_ar() is now the copy measure's Arabic tokeniser: tashkeel and tatweel out, alef/ya/ta-marbuta
+normalised, the بت and هت prefixes off, the ين/ون/ات endings off, tokens built from Arabic letters only so
+punctuation never rides inside one. qa_copydice and qa_celloverlap both use it for ar and arz, and the
+English path is untouched.
+
+Why: the identity normaliser keeps the feminine kasra on purpose (تركتِ is not تركت). For the copy measure
+that marker hides a copy - ستشك against ستشكين is one letter apart and the same sentence. Keeping it
+understated the Arabic half of the corpus by however many cells differ by one letter.
+
+The corpus, measured three ways (133-136 year files, traits/chals/boosts, the cut at two letters):
+  English only, either Arabic rule:            5,677 at 0.80+,   485 at 1.00
+  Arabic with NO suffix strip:                19,924 at 0.80+, 6,082 at 1.00   (total 25,601)
+  Arabic WITH ين/ون/ات stripped:              28,884 at 0.80+, 16,495 at 1.00  (total 34,561)
+The 24,991 I reported at 16:16 was the no-strip number plus the kasra kept; it is superseded.
+
+UNRESOLVED: on 1977's Arabic the two implementations disagree with Main's 299. ar_m53 reads 234/45 with no
+suffix strip and 605/505 with the full one, and his 299 sits between them, so the suffix rule's exact form
+(stem minimum, which endings, verbs only or every token) is not yet settled. arz_m53 agrees closely either
+way - 231/90 against his 91. No corpus Arabic number is final until that is fixed.
+
