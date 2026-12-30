@@ -3644,3 +3644,31 @@ Arabic copy debt as measured on 30 Dec: titles 900 cells in 54 files; her essenc
 files at 0.80 (456 at 1.00), against 399 for the whole-cell fold, which is a floor and is retired as
 a number. Queue 2,025 cells in 71 files. The ranked file is /downloads/aow_copy_queue_30dec.md and
 the per-file dice is /downloads/aow_essence_dice_30dec.md.
+
+## 1964 held: the gate never read it, and the year changes voice at d12 (31 Dec 00:54)
+
+1964 (cycle 40) arrived packaged with three files and a manifest, hashes matching. It was NOT shipped.
+Cycle 40 was absent from `common.CYCLES`, so the gate had never read the files; the lane's "every check
+at zero" was measured on a year the gate skipped. With cycle 40 registered the build fails with 996
+problems:
+
+- **his English trait column changes voice at decan 12.** 264 of 396 lines (66.7%) carry no second
+  person and do not open on a verb: "He does not say it was his.", "He asks the price before he asks
+  the question." Decans 0-11 are clean, 12-35 are prose. Served years on the same measure: en_m41 1.0%,
+  en_m45 7.3%, en_m49 0.0%. Her column in the same file is 6.6%. This is the year's real fault and a
+  punctuation pass would leave it in place.
+- 150 Arabic cells that do not end on sentence punctuation, in ar_m40 and arz_m40, starting at d11 -
+  the same boundary as the voice switch, in all three files.
+- 144 Arabic letters inside the English file: en_m40 `detail.chalThemes[2].name` carries Arabic text in
+  both columns across the decans.
+- 39 English life closings that are not an act ("That is the cost.", "That is the point."), 4 decan
+  titles at the title dice, dist 10 life cells one word apart, register 66.7% against a 20% cap.
+
+Files held at /downloads/1964-hold/ with the manifest.
+
+## The rule, from here (Main, 31 Dec 00:53)
+
+**No year ships without its cycle registered in `common.CYCLES` and in `complete.json`, and the build
+gate's own output in hand.** A lane's report of a clean year is not evidence that the gate read it. The
+reconciliation guard now fails a 36-decan file with no `complete.json` entry unless it is named in
+`tools/hold_baseline.json`, so the skip cannot happen silently again.
