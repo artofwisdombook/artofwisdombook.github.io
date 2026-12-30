@@ -1,3 +1,14 @@
+# STATE
+
+> **30 December 2026 - the day's lesson, at the top because it outlives the day.**
+> Every check that reads text by pattern was written for English prose against a corpus in three
+> languages, and each one had to be proved on the other two before its number meant anything.
+> Six tools could not see Arabic at all, one could not see the feminine marker, one could not see a
+> rewrite's own predecessor, one could not see an Arabic age phrase, one counted sentences as cells,
+> and one pair-distance had no calibration at all. None of them ever reported an error. Every one
+> reported clean, or reported a fault that was not there. **Twelve instrument faults on 30 Dec** -
+> they are listed in full further down, each with the rule that came out of it.
+
 # AOW reading app - working state (task agent, started 2026-12-23 22:45 EET)
 
 ## Verified from the repo (clone of artofwisdombook/artofwisdombook.github.io, HEAD b9a1e71 "app v214")
