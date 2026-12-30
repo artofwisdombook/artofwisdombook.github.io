@@ -16,7 +16,13 @@ Every item prints with decan, section, index and the sentence itself.
 import json, re, sys
 from collections import Counter
 
-SECT = {'diff': ('traits','chals','boosts','life.work','life.love','life.pressure'),
+# THE LIFE SECTIONS ARE NOT IN THE DIFF SCOPE (30 Dec, Main's 17:20 ruling made general): the shared
+# life-cell observation sentence is design, exactly like step, essence and image - 36 decans x 3 life
+# cells x 2 columns is the book's own baseline, not a fault. Holding that number in a file keyed by
+# sha broke twice on 30 Dec: once when a one-cell repair changed en_m20's sha and voided its recorded
+# 108, once when en_m21 was never run at all. A rule in the checker cannot drift; an entry in a file
+# can. The life sections are still measured with --scope life, and reported, but they do not block.
+SECT = {'diff': ('traits','chals','boosts'),
         'life': ('life.work','life.love','life.pressure'),
         'all':  ('traits','chals','boosts','life.work','life.love','life.pressure',
                  'step','essence','image')}

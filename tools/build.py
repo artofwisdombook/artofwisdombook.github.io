@@ -140,6 +140,28 @@ def register_share(dec, g):
 SENTDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "sentdup_baseline.json")
 
 
+def _walk_pairs(obj, path=""):
+    """Every m/f pair anywhere under a decan's detail, with the path that names it. Written as a walk
+    rather than a list of section names because the fault lives in the sections nobody lists."""
+    if isinstance(obj, dict):
+        if isinstance(obj.get("m"), str) and isinstance(obj.get("f"), str):
+            yield path, obj["m"], obj["f"]
+        else:
+            for k, v in obj.items():
+                yield from _walk_pairs(v, "%s.%s" % (path, k) if path else k)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from _walk_pairs(v, "%s[%d]" % (path, i))
+
+
+def load_identical_baseline():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "identical_baseline.json")
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
 def load_sentdup_baseline():
     try:
         with open(SENTDUP_BASELINE_PATH, encoding="utf-8") as fh:
@@ -431,6 +453,33 @@ def main():
                     problems.append("%s_m%d: bad decan key %r" % (lang, cycle, decan))
                     continue
                 problems.extend(check_block(data[decan], "%s_m%d d%s" % (lang, cycle, decan), lang))
+
+    # IDENTICAL CELLS, across EVERY section. The cell dice walks only traits, chals and boosts, so a
+    # year whose her column repeats his in essence, step, life, image, name or bridge scores clean on
+    # the dice and still shows the reader the same sentence twice. That happened in 2005 (31 cells, 20
+    # steps and 11 essences) and again in 2004 (1 cell, d30 step), each time found only by counting
+    # identical cells at the merge. It is cheap, so it belongs here, before a lane ships, not after.
+    # A file may carry up to the number recorded for it in tools/identical_baseline.json - legacy years
+    # are not rewritten by a build - and anything above that fails the gate with the cell named.
+    ident_base = load_identical_baseline()
+    ident_total = 0
+    for (lang, cycle), data in sorted(files.items()):
+        name = "%s_m%02d" % (lang, cycle)
+        hits = []
+        for d in sorted([k for k in data if k.isdigit()], key=int):
+            for path, m, f in _walk_pairs(data[d].get("detail") or {}):
+                if common.norm(m) == common.norm(f):
+                    hits.append((d, path, m))
+        ident_total += len(hits)
+        allow = ident_base.get(name, 0)
+        if len(hits) > allow:
+            for d, path, m in hits[:6]:
+                problems.append("%s d%s detail.%s: his and her cell are identical %r"
+                                % (name, d, path, m[:70]))
+            if len(hits) > 6:
+                problems.append("%s: %d identical cells in all (baseline allows %d)"
+                                % (name, len(hits), allow))
+    print("identical cells across every section: %d in %d files" % (ident_total, len(files)))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are

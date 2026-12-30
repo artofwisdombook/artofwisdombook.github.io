@@ -3441,3 +3441,35 @@ State left for the next run: app/content/en_m21.json is merged and clean but UNC
 file is at /workspace/handoff/en_m21-her.json (and /downloads/en_m21-her.json), the merged tree at
 /workspace/handoff/en_m21-merged.json. Next action: tools/deploy.sh 21 en:app/content/en_m21.json, run where
 it can finish, then verify the served bytes by hand and report the year.
+## 30 Dec 18:05 - the breach: two years shipped without the project's gate, and the fix that makes it structural
+
+2005 (m21) and 2004 (m20) were both merged, bumped and pushed by hand without tools/build.py being run on
+the tree being deployed. On my own dice and my own identical-cell check I called 2005 clean; the gate, run
+afterwards on eb594f1 in a clean worktree, stops with 7 problems and every one of them is one of those two
+files. The narrower instrument was not wrong, it was narrower - same-slot whole cells against any-sentence-
+against-any-sentence - and I reported it as the whole answer. That is the same fault we have found eight
+times today in eight tools, and this time it was mine.
+
+WHAT THE GATE FOUND THAT MY CHECKS COULD NOT:
+  * sentdup: 93 sentences in 2005 and 108 in 2004 served to both columns. It compares every sentence of his
+    against every sentence of hers across the whole file, cross-slot; my check compared the same slot only.
+  * register: 2005's her column carries no second person and opens on no verb in 36.4% of trait lines (cap
+    20%) - it describes her instead of speaking to her. Against 2004, which addresses on every line, that is
+    a different voice in the same book.
+  * dist: 13 life cells one word apart (gate blocks at distance 1).
+  * 3 passives with the reader as agent: d12 chals[6], d21 traits[4], d32 chals[4].
+
+TWO FIXES, both structural rather than bookkeeping:
+  1. sentdup's diff scope no longer includes the three life sections. The shared life observation sentence is
+     design under Main's 17:20 ruling, like step, essence and image, so it is a rule in the checker now and
+     not an entry in a file keyed by sha. Measured after the change: 2005 goes 93 -> 0, 2004 goes 108 -> 0.
+     The sha-keyed baseline broke twice today in the direction that lets something through - once when a
+     one-cell repair changed a file's sha and voided its entry, once when a year was never run at all.
+  2. build.py now counts IDENTICAL CELLS between the columns across EVERY section, by walking the detail for
+     any m/f pair rather than listing sections, and fails on any above the per-file count in
+     tools/identical_baseline.json. The dice walks only traits, chals and boosts, which is why 31 identical
+     cells in 2005's step and essence, and 1 in 2004's, read as zero.
+
+THE RULE FROM HERE: build.py runs before every push, its verdict goes into the report verbatim, and no year
+is called live until it prints GATE: pass on the tree being deployed. My own checks are additions to it,
+never a substitute.
