@@ -3140,3 +3140,25 @@ Three of the five were in files already shipped: the baseline at zero, the essen
 shipped years (468 cells), and arz_m17. Every one of them was found by a person looking, not by a counter
 running. That is the point of the day: the counters do not find their own blind spots.
 
+## 30 Dec 16:10 - v598 LIVE: 1967 English (cycle 43)
+
+  app/content/en_m43.json b37feb919733189894574bc6b0cd0aea70f44c3b6488ee7544bd9554af718cbb
+  v598 c1945c5, gate pass, qa_crossyear / qa_years / qa_spell pass, served verified by hand, sw.js v598.
+  Coverage 47 of 66. Candidate verified against the sha Main gave before the build; 240,596 bytes, 36 decans.
+  Baseline recorded at 8 before the build - a new year file with no served copy, so its own first count.
+
+The read after the ship, and it does not match the number the writing lane reported:
+  identical cells 0/864 (agrees)
+  her chals on the 'You will' formula 0 against his 45 (agrees)
+  cells at multiset dice 0.80 or above: 17, of which 10 are strictly above 0.80. The writing lane said 0.
+
+Definition used: common.words(), words of three letters or fewer dropped, multiset dice, the same
+definition qa_celloverlap prints. Seven of the seventeen sit exactly on 0.80, which is the boundary where a
+set measure and a multiset measure disagree - the case qa_celloverlap's own docstring names. Worst:
+  d9  traits[10] 0.86  'You keep room at the end of the shelf for the next one that comes out right.'
+  d8  traits[5]  0.84  'You keep a drawer of offcuts for the women who come in to talk.'
+  d4  traits[10] 0.82  'You know when a visit has gone past the work and you say so.'
+  d32 traits[7]  0.82  'You are most yourself with a needle and least use to anybody else.'
+Not blocking, not a gate failure: the dice axis is report-only. Recorded so the two numbers can be
+reconciled before anyone calls the year clean.
+
