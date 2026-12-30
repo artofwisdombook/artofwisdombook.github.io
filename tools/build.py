@@ -980,6 +980,36 @@ def main():
     else:
         print("person: no column over the %.0f%% cap" % REGISTER_CAP)
 
+    # THE DIALECT LINE (Main, 31 Dec 01:39). Reported per build, never blocking yet: for every fusha file,
+    # the share of HER cells carrying a certain Egyptian marker or idiom. The copy dice and the noun measure
+    # are register-blind - his clause re-registered into dialect scores low and reads as clean - so a her
+    # column written in Egyptian inside an MSA file passed every check the gate had. Measured on the tree:
+    # 349 occurrences across 47 fusha files, 291 of them in her column, and ar_m05 alone carries 189 of them
+    # in 182 of its 1,260 her cells with none in his. The markers are qa_dialect's closed measured set, so a
+    # column re-registered into dialect with ordinary vocabulary can still score low; the block waits for a
+    # grammar-level signal (بـ on present verbs, ـش negation) and a per-file baseline.
+    import qa_dialect as _qd
+    dial = []
+    for (lang, cycle), data in sorted(files.items()):
+        if lang != "ar":
+            continue
+        n = cells = 0
+        for d in [k for k in data if k.isdigit()]:
+            det = (data[d] or {}).get("detail") or {}
+            for path, text in _qd.strings(det):
+                if not path.endswith("/f"):
+                    continue
+                cells += 1
+                toks = set(_qd.toks(text))
+                flat = _qd.MARKS.sub("", (text or "").lower()).translate(_qd.MAP)
+                if toks & _qd.FIXED or any(ph in flat for ph in _qd.PHRASES):
+                    n += 1
+        if n:
+            dial.append(("%s_m%02d" % (lang, cycle), n, cells, 100.0 * n / max(cells, 1)))
+    dial.sort(key=lambda x: -x[3])
+    print("dialect: %d fusha file(s) carry an Egyptian marker in her column; worst %s"
+          % (len(dial), ", ".join("%s %.1f%%" % (k, s) for k, _, _, s in dial[:4]) or "none"))
+
     # DIST: his and her column one word apart (see the note above DIST_BLOCK).
     dist_base = load_dist_baseline()
     dist_one = []
