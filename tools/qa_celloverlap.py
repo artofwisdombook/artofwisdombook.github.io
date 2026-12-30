@@ -16,7 +16,12 @@ THE DEFINITION, stated because two lanes measured this differently on 30 Dec and
     at DICE >= 0.80
   * the Jaccard index on word sets is printed beside it, because a set measure and a multiset
     measure disagree exactly where a cell repeats a word
-Report only, never blocking. Usage: python3 tools/qa_celloverlap.py [name ...]
+Two counts are reported because a finished year is reported as both: the cells at DICE >= 0.80 (the
+fault) and the cells at exactly 1.00 (the same sentence twice). They are different repairs - one is a
+copy that was dressed, the other is the sentence repeated - and a lane that reports only the first has
+not said how bad the year was.
+Report only, never blocking. Usage: python3 tools/qa_celloverlap.py [name ...] [--all]
+  --all  list every flagged cell, not the worst three per section.
 """
 import glob
 import json
@@ -79,6 +84,7 @@ def measure(D, lang="en"):
 
 def main(argv):
     named = [a for a in argv[1:] if not a.startswith("--")]
+    show_all = "--all" in argv
     paths = sorted(glob.glob(os.path.join(common.CONTENT, "*_m*.json")))
     if named:
         paths = [p for p in paths if os.path.basename(p)[:-5] in named]
@@ -88,23 +94,27 @@ def main(argv):
         D = json.load(open(p))
         m = measure(D, name.split("_")[0])
         parts = []
-        total = hits = 0
+        total = hits = hits100 = 0
         for sec in SECTIONS:
             rows = m.get(sec, [])
             h = sum(1 for r in rows if r[2] >= THRESHOLD)
+            h100 = sum(1 for r in rows if r[2] >= 0.9999)
             parts.append("%s %d/%d" % (sec, h, len(rows)))
             total += len(rows)
             hits += h
+            hits100 += h100
         grand += hits
         ident = identical(D)
         ihit = sum(1 for sec in ident for _, same in ident[sec] if same)
         itot = sum(len(ident[sec]) for sec in ident)
-        print("%-8s %s  total %d/%d (%.0f%%)   identical cells %d/%d"
+        print("%-8s %s  total %d/%d (%.0f%%)  1.00 %d   identical cells %d/%d"
               % (name, "  ".join(parts), hits, total,
-                 100.0 * hits / total if total else 0, ihit, itot))
+                 100.0 * hits / total if total else 0, hits100, ihit, itot))
         if named:
             for sec in SECTIONS:
-                for dec, i, d, j, a, b in sorted(m.get(sec, []), key=lambda r: -r[2])[:3]:
+                rows = sorted(m.get(sec, []), key=lambda r: -r[2])
+                rows = [r for r in rows if r[2] >= THRESHOLD] if show_all else rows[:3]
+                for dec, i, d, j, a, b in rows:
                     print("   %s d%s[%d] dice %.2f jac %.2f" % (sec, dec, i, d, j))
                     print("     his: %s" % a[:100])
                     print("     her: %s" % b[:100])
