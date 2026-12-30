@@ -2958,3 +2958,9 @@ the news", "Today count the time twice", "Today tell the road once" are his, wor
 the shortest lines in the file, and the shortest line is the one the ear has heard most. A writer
 drafting those two sections should count identical against his column before reading for voice,
 because the ear will not catch what the count catches.
+
+DEPLOY NOTE (30 Dec): a deploy killed mid-run can leave a loose git object unreadable - one attempt
+failed with "unable to unpack ... loose object is corrupt". `git fsck` was clean immediately after
+and the retry went through. If a deploy dies mid-run, run git fsck before the next one instead of
+reading the corruption as a broken repo. And the deploy's own step 7 often says "not yet" while
+Pages has already gone live, which is why served bytes are verified by hand every time.
