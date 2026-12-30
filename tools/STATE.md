@@ -3099,3 +3099,21 @@ Arabic (0 cells each).
 Lesson, same family as the scope note: a check that compares text to text cannot see a broken character.
 The alphabet is its own check.
 
+## 30 Dec 14:22 - the alphabet is its own check (foreign script)
+
+qa_join.py now has foreign(text, lang): a run of letters from the other script inside a cell - Arabic
+inside an English cell, Latin inside an Arabic or Egyptian one. build.py prints it every gate run.
+
+Why it exists: arz d1 read 'تdافعي' before 1972 shipped, and the gate caught it only because the Latin
+letter happened to touch an Arabic one (JOIN_SCRIPT). A Latin fragment standing alone inside Arabic was
+invisible - and one is in a shipped year. The full scan of app/content finds exactly one cell:
+
+  arz_m17 /d20/detail/traits/[9]/m: 'بتلاحظ مين محدش بيساعده وبت ruh له.'
+
+'ruh' is a transliteration of روح that never got written back into Arabic. The repair I would make is
+'وبتروحي له' - one word, no invention.
+
+Until that cell is repaired the check reports and does not block (FOREIGN_SCRIPT_BLOCKING = False in
+build.py), so no deploy is refused for a fault this check has just discovered. The moment arz_m17 is
+repaired the flag flips and it blocks like every other detector.
+
