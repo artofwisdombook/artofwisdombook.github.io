@@ -3,8 +3,15 @@
 THE DEFINITION, stated because two lanes measured this differently on 30 Dec and got answers
 2x apart in both directions:
   * words are common.words(), which strips harakat and keeps every script
-  * words of three letters or fewer are dropped, so English function words and the Arabic
-    prepositions (في، من، أن) do not count as shared content
+  * THE CUT, as a rule and not as a number: one- and two-letter words are dropped and every word of
+    three letters or more counts. The reason is that day, say, two, you, are and the ARE the content
+    of a short English sentence. Cutting three letters as well deletes that content and reports a
+    clean file: 2003's d4 traits[3] is his "The day the two sides are actually equal, you say so."
+    against her "You say the day the two sides are actually level." - with the three-letter words
+    kept it scores 0.89 and is a copy; with them dropped only sides/actually/equal and
+    sides/actually/level remain, it scores 0.67, and the measure calls a visible copy clean.
+    This docstring said "three letters or fewer" while the code kept three-letter words for a day;
+    the code was right and the sentence was wrong. The cut is two letters or fewer, and this is why.
   * overlap is the multiset dice coefficient, 2*|A n B| / (|A| + |B|), and a cell is flagged
     at DICE >= 0.80
   * the Jaccard index on word sets is printed beside it, because a set measure and a multiset
