@@ -685,6 +685,26 @@ def main():
         for h, g, d in items:
             print("  near %.2f: %s his d%s %s[%s] | her d%s %s[%s] | %s"
                   % (d, name, h[0], h[1], h[2], g[0], g[1], g[2], h[3]))
+    # BRIDGES (30 Dec): reported, never blocking. A bridge shared by both columns is the signature
+    # of the coverage-campaign years, not a cause of anything - the twenty years at 36 of 36 are
+    # exactly 1969-1988 and every modern year differs. Counted here so it stops being rediscovered.
+    bridge_same = []
+    for (lang, cycle), data in files.items():
+        if len(data) < 2:
+            continue
+        same = 0
+        total = 0
+        for decan in data:
+            br = data[decan].get("bridge") or {}
+            if not isinstance(br, dict) or "m" not in br:
+                continue
+            total += 1
+            if common.norm(br["m"]) == common.norm(br["f"]):
+                same += 1
+        if total and same:
+            bridge_same.append(("%s_m%02d" % (lang, cycle), same, total))
+    print("bridges: identical between the columns (reported, not blocking) %s"
+          % ("".join(" %s %d/%d" % (k, s, t) for k, s, t in sorted(bridge_same)) or " none"))
     for key, items in sorted(register_items.items()):
         for loc, t in items:
             print("  register: %s %s %s" % (key, loc, t))

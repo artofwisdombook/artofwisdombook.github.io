@@ -2985,3 +2985,29 @@ almost every cell.
 FOR BOTH WRITER LANES: the essence and the step are where a first draft lands on his sentence, and
 the fix is her world in the line, never his sentence with a word moved - because the count cannot
 tell the difference and the reader can.
+
+## 30 Dec, 1981 rebuilt, 1968 built, and the bridge table
+
+1981 (en_m57) IS LIVE at v590, sha db10e4d6c8fd, verified served. The worst cell-for-cell debt in
+the book: her essence and step were his with a word moved in 66 of 72 cells. Rebuilt by the 1977
+method from her own room - the ledger, the pound, the handover, the review day, the book of figures.
+Now 0 identical essence, 0 identical step, 4 of 72 in the near band (was 66), 3 get-passives.
+
+1968 (en_m44) IS LIVE at v591, sha 584542203537160e, verified served. The first year built with all
+five rules from the first decan and the first with its own bridges - 0 identical bridges, 0 identical
+essence and step, 0 in the near band, 0 act pairs, no opener runs, 0 lines taken from the served
+corpus. Its 216 sentences served to both columns are the life-cell setup sentences every year carries.
+
+THE BRIDGE TABLE, and it is a marker, not a cause. Identical bridges between the columns, served
+English: 20 years are 36 of 36 (m00-m04 and m45-m59, exactly the coverage-campaign block, 1969-1988),
+22 years are 0 of 36, two are partial. Arabic and Egyptian differ almost every bridge by gender
+agreement alone. The cross-tab against the near-copy band settles it: the twenty all-identical years
+range 0 to 66 and the twenty-two with no identical bridge range 0 to 64 - the worst modern year, 2005,
+differs every bridge and still reads 64. A shared bridge does not predict a copied column.
+A report line now prints identical bridges per file beside the copy counts (never blocking).
+
+THE SEVEN YEARS RE-READ off the served tree, because the earlier list was wrong: 1984 0 identical /
+1 near, 1969 0 / 10, 1971 0 / 29, 1975 0 / 11, 1976 0 / 41, 1977 1 / 37 (35 excluding the identical
+cell), 1983 0 / 23. Nothing reads 72 of 72. The band counts identical cells inside it, since dice is
+1.00 at the top; after today's repairs no year has more than one identical essence or step cell, so
+the two readings differ by at most two cells.
