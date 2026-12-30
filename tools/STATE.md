@@ -3419,3 +3419,25 @@ still open"). The ones to change are the STAMPS - the same image or the same clo
 decan. Three found in 2005 by reading the top dozen pairs: d9 traits[1]/chals[6] shared the street image
 twice, d33 traits[1]/chals[1] both turned on "gets planned in the first hour", d3 traits[0]/chals[6] both
 opened on "see the shape of the day". All three rewritten from a different prop.
+## 30 Dec 17:46 - 2005's her column is finished and verified; the deploy has NOT run
+
+2005 (m21) English her column: all 36 decans written from her rooms. On the merged tree, measured with the
+settled rule: 0 cells at 0.80, 0 at 1.00, 0 cells byte-identical between the columns (864/864 distinct),
+no empty sections, shapes matching the source, no Arabic in the English file. Before: 502 at 0.80 and 10 at
+1.00 on the served file. Within-decan repeats, split by side: his 76, her 53 (was 76).
+
+Two things this run learned about the deploy, both worth carrying:
+  * deploy.sh cannot be run from a bash call that returns while it is still working: the harness kills
+    detached children when the call ends (setsid nohup included). Launch it only where the process can
+    outlive the call, or run it in the foreground of a call that is long enough. A killed run leaves sw.js
+    untouched and the working tree modified, which is the safe outcome but wastes the run.
+  * The 31 identical cells found on the first merge were all in STEP and ESSENCE, not in traits/chals/
+    boosts: 20 steps and 11 essences had been written byte-equal to his. The cell dice did not catch them
+    because it measures traits/chals/boosts only. Any year's gate must count identical cells across EVERY
+    section - that is what qa_celloverlap's "identical cells" column is for, and it read 31/864 while the
+    dice read 0/756.
+
+State left for the next run: app/content/en_m21.json is merged and clean but UNCOMMITTED; the source her
+file is at /workspace/handoff/en_m21-her.json (and /downloads/en_m21-her.json), the merged tree at
+/workspace/handoff/en_m21-merged.json. Next action: tools/deploy.sh 21 en:app/content/en_m21.json, run where
+it can finish, then verify the served bytes by hand and report the year.
