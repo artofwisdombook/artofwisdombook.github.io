@@ -3628,3 +3628,19 @@ injection - recording zeros for ar_m46 stopped the build, recording 54deefd6 pas
 The rule this is the fourth instance of tonight: a check that measures the thing you already have
 cannot tell you whether you have the right thing. The sha to compare against has to come from
 outside the tree.
+
+## v621 shipped titles only - two files look fixed and are not (Main, 30 Dec 23:36)
+
+ar_m45 and ar_m59 went out at v621 with their decan titles clean (0 of 36) and their essences
+untouched: at the standard dice of 0.80, ar_m45 has 35 of 36 her-essence cells copying his and
+ar_m59 has 35 of 36. Nothing regressed and nothing broke, but the ledger now holds two files that
+read as fixed and are not, which is the shape of debt that gets lost.
+
+Ruling, from here on: **no partial fixes ship.** A file ships with both fields done or it does not
+ship. A lane that delivers one field has it held. ar_m03 (1987 MSA her column, delivered sha
+fc46e1bb) and every other year waiting on its second register does not go out as a partial either.
+
+Arabic copy debt as measured on 30 Dec: titles 900 cells in 54 files; her essence 1,125 cells in 71
+files at 0.80 (456 at 1.00), against 399 for the whole-cell fold, which is a floor and is retired as
+a number. Queue 2,025 cells in 71 files. The ranked file is /downloads/aow_copy_queue_30dec.md and
+the per-file dice is /downloads/aow_essence_dice_30dec.md.
