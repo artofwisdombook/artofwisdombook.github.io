@@ -3117,3 +3117,26 @@ Until that cell is repaired the check reports and does not block (FOREIGN_SCRIPT
 build.py), so no deploy is refused for a fault this check has just discovered. The moment arz_m17 is
 repaired the flag flips and it blocks like every other detector.
 
+## 30 Dec 14:27 - the fifth fault, and the check is now blocking (v597)
+
+arz_m17 d20 traits[9].m read 'بتلاحظ مين محدش بيساعده وبت ruh له.' - 'ruh' is روح that never got written
+back into Arabic. Repaired to 'وبتروحي له', one cell, nothing invented, and the file rebuilt on its own
+cycle: v597, commit 9f65dd2, sha256 ddcbc5bf6d254dc9cc570faad563632ecc0e62ddaa61540fd1d8762ce5dc6410,
+served and verified by hand, and the served cell read back from the live site as
+'بتلاحظ مين محدش بيساعده وبتروحي له.'
+
+Before the flip, the whole corpus went through the check with FOREIGN_SCRIPT_BLOCKING = True and the
+repair in place: 129 content files, 0 foreign-script cells, GATE pass. So the flip cannot refuse a deploy
+for a fault we have not seen, and there was no second cell to fix. build.py now blocks on it.
+
+Five faults today, one shape: a check that could not see part of its input and reported a clean number.
+  1. a baseline that held a served file at 0 because the baseline did not know it
+  2. a substring scan that found 34 Egyptian tokens in an MSA file that had none, having no word boundary
+  3. --scope all read as a statement about the book, when it only measures what the book does
+  4. the Latin d inside 'تdافعي', which only JOIN_SCRIPT saw because the two scripts were touching
+  5. a Latin fragment standing alone inside a shipped Egyptian cell, which nothing saw at all
+
+Three of the five were in files already shipped: the baseline at zero, the essence identity across the
+shipped years (468 cells), and arz_m17. Every one of them was found by a person looking, not by a counter
+running. That is the point of the day: the counters do not find their own blind spots.
+
