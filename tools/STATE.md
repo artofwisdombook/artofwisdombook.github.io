@@ -3167,9 +3167,15 @@ reconciled before anyone calls the year clean.
 THE STANDARD, from this date: common.words(), words of three letters or fewer dropped, multiset dice, a
 cell is flagged at 0.80 and above. Nothing else counts as the copy measure.
 
-RETIRED: the same dice with every word included and a strict greater-than. On en_m43 it reported 0 cells
-above 0.80 with 7 sitting exactly on 0.80; on the standard definition the same file carries 17. Neither
-lane miscounted - they measured different things - and that is exactly why there must be one definition.
+Two definitions are retired, and this is what each of them hid:
+
+RETIRED 1 - every word included (no dropping of three-letter words). It counts "you", "the", "and", so any
+two short sentences look alike: on en_m43 it reported 0 cells above 0.80 where the standard finds 17, and
+across the book it hides content overlap under grammar that both columns share by construction.
+
+RETIRED 2 - a strict greater-than at the threshold. It cannot see a cell sitting exactly on 0.80, and those
+are not rare: 7 in en_m43 alone, and the corpus has cells parked on the line in every old year. A cell on
+the line is a copy with one word moved, which is the fault, not a near miss.
 
 Why this one and not the other: keeping "you", "the" and "and" in a four-word sentence makes any two short
 sentences look alike, and the question is whether she is saying his thing, not whether she is speaking
@@ -3177,4 +3183,8 @@ English. Main set the standard on 30 Dec after computing both definitions on the
 
 Consequences recorded: en_m43 shipped with 17 cells at or above 0.80 on the standard (two of them reported
 at 1.00 on another word list) and was rebuilt the same afternoon in its own cycle.
+
+The whole book on the standard, 30 Dec 16:16: 133 year files, 100,548 cells, 24,991 at 0.80 or above,
+6,251 at exactly 1.00. The 6,251 corroborates the identical-cell count of 6,228 measured this morning by a
+different route - two measures of one fault, agreeing within 23 cells.
 
