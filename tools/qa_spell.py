@@ -19,7 +19,7 @@ Exit 1 if any SUSPECT or JOINED word is found: a word that appears in no other y
 real word, or whose stem is a real word with a fragment stuck on it. NEW is informational - every
 year has its own world and its own proper nouns.
 """
-import json, re, sys, glob, os
+import json, re, sys, glob, os, subprocess
 from collections import Counter
 
 WORD = re.compile(r"[A-Za-z][A-Za-z']*")
@@ -106,6 +106,32 @@ def joined(path, other_vocab, dict_words):
     return out
 
 
+def served_words(path):
+    """Words of the version of this file at HEAD, the one it replaces, so a rewrite is not judged
+    against every year but its own."""
+    try:
+        blob = subprocess.run(['git', 'show', 'HEAD:%s' % path], capture_output=True, timeout=30)
+        if blob.returncode != 0:
+            return set()
+        D = json.loads(blob.stdout.decode('utf-8'))
+    except Exception:
+        return set()
+    out = set()
+
+    def walk(node):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+        elif isinstance(node, str):
+            for w in WORD.findall(node):
+                out.add(w.lower())
+    walk(D)
+    return out
+
+
 def main(argv):
     paths = sorted(glob.glob('app/content/en_m*.json'))
     named = [a for a in argv[1:] if not a.startswith('--')]
@@ -131,6 +157,12 @@ def main(argv):
             for _, t in words_of(q):
                 for w in WORD.findall(t):
                     other.add(w.lower())
+        # The file cannot see its own predecessor (30 Dec): `other` skips this year, so a word the
+        # SERVED version of this year already carries counted as new, and its doubled letters were
+        # then offered as typos. 2003's "tapped" - a wall tapped to hear where it is hollow - was
+        # flagged as "taped" five times by a rule that had never read the file it was replacing.
+        for w in served_words(p):
+            other.add(w)
         new = Counter()
         doubled = []
         for path, t in words_of(p):
