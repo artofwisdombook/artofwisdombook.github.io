@@ -3077,3 +3077,25 @@ Applied: 1972 Egyptian her column carried 21 identical essence cells (decans 5, 
 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 33, 34). All 21 rewritten from her world in Egyptian. Both
 registers of 1972 now stand at 0 identical cells across every section and 0 cells at dice 0.80.
 
+## 30 Dec 14:19 - 1972 LIVE in both registers: v595 (ar) and v596 (arz)
+
+Shipped on separate cycles as asked, baselines recorded before each build.
+  ar   app/content/ar_m48.json  93bae4ae09b3369dfed15a7973444d2f7b43cf222d3cd02327cd953f46e6e38d
+       v595 a7ffd8f, gate pass, served verified by hand
+  arz  app/content/arz_m48.json b40aae9a92eab0646ef3629ddf4be2fd2d1e1679bf9b7e7875a05de3ca210ccc
+       v596 8869802, gate pass, served verified by hand
+  sw.js served const V='aow-app-v596'
+Both registers: 0 cells at dice 0.80, 0 identical cells across every section. sentdup diff-scope 128 (ar)
+and 216 (arz); the files they replaced served 514 and 516, so the baselines are recorded at the lower,
+tighter counts.
+
+The gate refused the Egyptian on its first attempt, and it was right. arz d1 traits[3] read
+'محدش بيديكي لوا تdافعي عنه.' - a Latin d inside the Arabic word, and two words run together. Nothing I
+measure could see it: dice, cell identity and the register token scan all pass a corrupted word, because
+they compare words to each other, not words to the alphabet. qa_join's script-join check caught it.
+Fixed to 'محدش بيديكي حاجة عشان تدافعي عنه.' and both files now scan clean for Latin letters inside
+Arabic (0 cells each).
+
+Lesson, same family as the scope note: a check that compares text to text cannot see a broken character.
+The alphabet is its own check.
+
