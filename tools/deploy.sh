@@ -94,7 +94,10 @@ echo "== 0. repo readability, before anything"
 repo_readable before || die "the repo cannot be read cleanly; nothing was copied or committed"
 
 echo "== 0b. tree state"
-DIRTY=$(git status --porcelain --untracked-files=no)
+# untracked files under app/content count as dirty (30 Dec): three 1965 files were pushed ungated because
+# a blanket `git add -A` swept in new content files that this check could not see. A deploy must never
+# begin on a tree that already carries content nobody staged for it.
+DIRTY=$(git status --porcelain --untracked-files=normal app/content app/sw.js)
 if [ -n "$DIRTY" ]; then
   echo "$DIRTY"
   die "tracked files are already modified; commit or restore them before a deploy"
@@ -164,6 +167,17 @@ MSG=${MESSAGE:-"$NEXT: cycle $CYCLE rebuilt and gated - ${LANGS[*]}"}
 git commit -m "$MSG"
 COMMIT=$(git rev-parse --short HEAD)
 echo "  $COMMIT $MSG"
+# the commit must carry exactly the files this deploy staged and nothing else (30 Dec)
+EXPECT="app/sw.js"
+for lang in "${LANGS[@]}"; do EXPECT="$EXPECT"$'\n'"app/content/${lang}_m${CYCLE}.json"; done
+GOT=$(git show --pretty=format: --name-only "$COMMIT" | grep -v '^$' | grep -v '^out/' | sort)
+WANT=$(printf '%s\n' "$EXPECT" | sort)
+if [ "$GOT" != "$WANT" ]; then
+  echo "  commit carries: $(echo "$GOT" | tr '\n' ' ')"
+  echo "  this deploy staged: $(echo "$WANT" | tr '\n' ' ')"
+  die "the commit carries files this deploy did not stage"
+fi
+echo "  commit contents: exactly the staged files"
 
 echo "== 5. push"
 PULL_LOG="/tmp/deploy-pull-${NEXT}.log"

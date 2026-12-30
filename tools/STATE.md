@@ -3513,3 +3513,24 @@ one the check exists to catch, and caught by the number being exactly 216.
 
 Also confirmed: arz_m01 had one identical essence (d25) which I rewrote before merging, and en_m20's 2004
 file merges with 0 identical cells, his column untouched, so both of those are ready whenever a window opens.
+## 30 Dec 18:38 - I pushed three ungated files with a blanket git add, and the guards that stop it happening again
+
+The three 1965 files reached the live site in 38d30ad because I ran `git add -A` and it swept the whole tree,
+including content files the gate had just failed on. They served 200 for about four minutes until 2d3e090
+removed them. Nothing is being served now and no reader was misled for long, but it is the third thing today
+that reached the live site before the gate saw it, and both of my two came from trusting the step before the
+last one.
+
+THE FAULT IN MY OWN WORDS, for the record, because it is not the instrument being wrong: I quoted a number I
+had not finished looking at. My identical-cell check found 27 identical cells in the 1965 English file and I
+reported that the English had only the Arabic-name problem, because I read the top of the gate output and not
+the end of it. The instrument was right; my reading of its output was truncated. That is a different fault
+from the eight tools that could not see their own input, and it needs a different habit: read the whole
+verdict, not its first twenty lines.
+
+TWO GUARDS IN tools/deploy.sh, both five lines and both worth more than another detector:
+  1. The tree-state check now sees UNTRACKED files under app/content and app/sw.js, not only modified tracked
+     ones. A deploy cannot begin on a tree that already carries content nobody staged for it.
+  2. After the commit, the script lists the files the commit actually carries and dies unless they are
+     exactly the files this deploy staged. A blanket add can no longer ride along with a deploy.
+And the habit: commit by explicit path, never `git add -A`, in a repo where a live site is the working tree.
