@@ -2556,3 +2556,57 @@ in every one I read.
 
 The copy in 1983 and 1986 is the card face and the lists: traits, chals and boosts are the
 same text in both columns. 2018 is a third of his traits and a dozen challenges.
+
+## 30 Dec 06:25 - the opener frame is per position, not per slot (and two mechanical-damage rules)
+
+Two rules from Main, written here because they are rules and not events.
+
+1. THE OPENER FRAME IS PER POSITION, NOT PER SLOT, AND ITS LOCATION IS NOT BOOK-WIDE. A card
+shows seven challenge lines at once, so what a reader sees is the frame *within a card*; but
+where the frame collects is a property of the year, not of the slot. Measured across the
+columns we have read:
+
+  1983 his chals, before the rotation  c5 "You will measure" 36/36 and c6 "You will count" 36/36
+  1983 his chals, after the rotation   c0 6, c1 6, c2 6, c3 6, c4 6, c5 6, c6 4 of 36
+  1979                                 the frame sits in c0, c2 and c3
+  1990                                 it is in all seven
+  1985                                 nothing above 6 anywhere - the good-year band
+
+So the good-year band is zero cards at 3+, and where the frame lives has to be measured per
+year rather than assumed. A card measure alone will miss a column-level frame: 1983's c3
+family sat at 35 of 36 and every card in the year passed, because each card only showed one
+line from it. Count per position as well as per card.
+
+2. A MECHANICAL REWRITE RULE PRODUCES GARBAGE NO COUNTER SEES. Three instances in one night,
+all in files that passed dist, sentdup, qa_lines, qa_column, qa_lcs and crossyear:
+
+  - a full stop left mid-sentence in twenty cards;
+  - "The (thing you carry) will be the evening alone" in nine;
+  - twenty chal lines in the blame family closing with no full stop at all, and two life
+    cells closing on a prediction instead of an act (the gate caught the last two, nothing
+    caught the twenty).
+
+The counters read tokens, distances and duplicates. None of them reads punctuation, grammar or
+whether a sentence ends on an act. The only thing that caught all three was reading the
+changed lines. When a rule rewrites a slot, diff the slot and read every changed cell before
+the counters.
+
+## 30 Dec 06:24 - shipped: 1995 (v562) and 1983 (v563)
+
+  1995 cycle 11  aow-app-v562  commit e4c8b6f  served en_m11 b41ba992
+  1983 cycle 59  aow-app-v563  commit 4eab426  served en_m59 d4c75396
+
+1995 refused three times in a day: 24 cells verbatim from other years (no scene sheet), then
+three absolute years in her life cells, then three more in the school decans - the last found
+by qa_years at deploy time after an absyear sweep had reported zero across all 44 years. An
+absolute year is off-voice whether it is the school's 1974 or the reader's own 1999: the book
+writes no four-digit year anywhere. The exemption for "institutional history" was wrong and is
+gone; the check is now as strict as the gate.
+
+1983 had no male column at all this morning - 756 identical cells and 853 identical sentences.
+It now has one written from a restored sheet, in his register, with the frame clean on both
+sides. Accounting for the file that shipped: the served year, plus 396 traits, 252 chals, 108
+boosts and 108 life cells of his column, plus 31 of her chals as opening rewrites, plus 2
+closings. Two lines went live that a second read would send back (d32 ch[2] "The word for you
+will be a man who keeps to himself", d15 ch[1] "The thing you could have ordered will be waited
+for") - queued for the next pass, not hotfixed.
