@@ -503,6 +503,9 @@ ar_title_copy = titlefold.copy
 TITLE_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "title_baseline.json")
 
 
+_ESS_KEEP_OUT = {"ذلك", "كذلك", "كذا", "ك", "اليك", "إليك", "لكن", "كل", "الك", "بك", "بذلك"}
+
+
 def load_title_baseline():
     try:
         return common.load(TITLE_BASE)
@@ -725,6 +728,45 @@ def main():
           % (ar_title_total, len(ar_title_debt)))
     for name, n in ar_title_debt:
         print("  %s: %d of 36" % (name, n))
+
+    # ESSENCE VOICE (Main, 30 Dec 23:29). Reported, never blocking. The book's essence addresses the
+    # reader as you in both columns - 2,292 of 3,312 her cells and 1,650 of 3,312 his carry a second-person
+    # token - so a year that switches its essence to third person is a variation worth seeing, not a fault
+    # the gate should fail. Counted here so the number exists before anyone rewrites a cell to match a form
+    # the book does not use. A second-person token is a ت/ي...ين verb, an attached ـك, or أنت.
+    def _ess_second(t):
+        for w in re.findall(r"[\u0621-\u064A]+", t or ""):
+            if w in ("أنت", "انتي", "انت", "انتى"):
+                return True
+            if len(w) > 3 and w.endswith("ين") and (w[0] in "تي" or w[:2] == "ست"):
+                return True
+            if len(w) > 2 and w.endswith("ك") and w not in _ESS_KEEP_OUT:
+                return True
+        return False
+
+    ess = {"m": [0, 0], "f": [0, 0]}
+    ess_zero = []
+    for (lang, cycle), data in sorted(files.items()):
+        if lang not in ("ar", "arz"):
+            continue
+        n = hits = 0
+        for d in [k for k in data if k.isdigit()]:
+            e = ((data[d] or {}).get("detail") or {}).get("essence") or {}
+            f = e.get("f") or ""
+            if not f:
+                continue
+            n += 1
+            for col in ("m", "f"):
+                if _ess_second(e.get(col)):
+                    ess[col][0] += 1
+            if not _ess_second(f):
+                hits += 1
+            ess["f"][1] += 1
+            ess["m"][1] += 1
+        if n and hits == n:
+            ess_zero.append("%s_m%02d" % (lang, cycle))
+    print("essence voice: her column second person in %d of %d cells, his in %d; files with none in hers: %s"
+          % (ess["f"][0], ess["f"][1], ess["m"][0], ", ".join(ess_zero) or "none"))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are
