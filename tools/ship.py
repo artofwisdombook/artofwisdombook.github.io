@@ -12,7 +12,7 @@ and push those bytes, then read them back out of HEAD and compare. A mismatch st
   python3 tools/ship.py --version aow-app-v623 --message "what this ship does"
   python3 tools/ship.py --version aow-app-v623 --message "..." --dry-run
 """
-import argparse, hashlib, os, subprocess, sys
+import argparse, hashlib, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHIP_PATHS = ("app/content", "app/sw.js", "app/index.html", "out/content")
@@ -50,19 +50,30 @@ def main():
 
     print("== gate ==")
     gate = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py"), "--version", a.version],
-                          cwd=ROOT)
+                          cwd=ROOT, capture_output=True, text=True)
+    sys.stdout.write(gate.stdout[-4000:])
     if gate.returncode != 0:
-        print("ship stopped: the gate did not pass; nothing was committed or pushed")
-        return 1
+        # build.py stops after a passing gate when sw.js already carries the version - a re-run of the same
+        # version, which is not a gate failure. Anything else is.
+        sw = open(os.path.join(ROOT, "app", "sw.js")).read()
+        if "no version constant to bump" in gate.stdout and a.version in sw:
+            print("note: sw.js already carries %s and the gate passed above - continuing" % a.version)
+        else:
+            print("ship stopped: the gate did not pass; nothing was committed or pushed")
+            return 1
 
     manifest = {rel: sha256(os.path.join(ROOT, rel)) for rel in out_files()}
     print("== manifest: %d file(s) ==" % len(manifest))
+    with open(os.path.join(ROOT, "tools", "ship_manifest.json"), "w") as fh:
+        json.dump({"version": a.version, "files": manifest}, fh, indent=1, sort_keys=True)
     if a.dry_run:
         print("dry run: nothing committed or pushed")
         return 0
 
     changed = [ln[3:] for ln in git("status", "--porcelain").stdout.splitlines() if ln.strip()]
     add = [p for p in changed if any(p == s or p.startswith(s + "/") for s in SHIP_PATHS)]
+    if "tools/ship_manifest.json" in changed:
+        add.append("tools/ship_manifest.json")
     if not add:
         print("ship stopped: nothing under %s changed" % (", ".join(SHIP_PATHS),))
         return 1
