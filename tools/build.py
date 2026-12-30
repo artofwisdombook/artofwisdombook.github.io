@@ -650,16 +650,37 @@ def main():
         served = (lang, cycle) in shipped_ident
         if names and served:
             name_debt.append((name, len(names)))
-        allow = ident_base.get(name, 0)
+        # THE ALLOWANCE IS PER FIELD, NOT PER FILE (Main, 30 Dec 23:31). It was one number per file, so a
+        # file could fix an identical trait and spend the room on a new identical essence - and arz_m49 did
+        # exactly that: its her essence d0 is his cell byte for byte, sitting inside a 296-cell traits
+        # allowance, and nothing said a word. A per-field ceiling cannot be traded against another field.
+        # An identical his/her cell is never legitimate, so this is the cheapest check in the gate; the
+        # ceiling exists only because the served years carry recorded debt.
+        base = ident_base.get(name)
+        if isinstance(base, dict):
+            allow_map = base
+        elif isinstance(base, int):
+            allow_map = {"__total__": base}
+        else:
+            allow_map = {}
         if not served:
-            allow = 0          # a year being written now gets her own name, not his
-        if len(hits) > allow:
-            for d, path, m in hits[:6]:
+            allow_map = {}     # a year being written now gets her own name, not his
+        per_field = {}
+        for d, path, m in hits:
+            field = path.split(".")[1].split("[")[0] if path.startswith("detail.") else path.split(".")[0]
+            per_field.setdefault(field, []).append((d, path, m))
+        over = []
+        for field, items in sorted(per_field.items()):
+            allow = allow_map.get(field, allow_map.get("__total__", 0))
+            if len(items) > allow:
+                over.append((field, items, allow))
+        for field, items, allow in over:
+            for d, path, m in items[:4]:
                 problems.append("%s d%s detail.%s: his and her cell are identical %r"
                                 % (name, d, path, m[:70]))
-            if len(hits) > 6:
-                problems.append("%s: %d identical cells in all (baseline allows %d)"
-                                % (name, len(hits), allow))
+            if len(items) > 4:
+                problems.append("%s: %d identical cells in %s (baseline allows %d)"
+                                % (name, len(items), field, allow))
     print("identical cells across every section: %d in %d files (of them %d are decan names)"
           % (ident_total, len(files), name_total))
     # THE TITLE DICE (Main, 30 Dec 20:56). Identity cannot see the fault that matters here: "الذي يمشي على
@@ -767,6 +788,27 @@ def main():
             ess_zero.append("%s_m%02d" % (lang, cycle))
     print("essence voice: her column second person in %d of %d cells, his in %d; files with none in hers: %s"
           % (ess["f"][0], ess["f"][1], ess["m"][0], ", ".join(ess_zero) or "none"))
+
+    # ESSENCE COPY (Main, 30 Dec 23:31). Reported, never blocking. The same fold and the same comparison as
+    # the decan titles, applied to the closing line of the card: her essence against his, per cell, both
+    # registers. Found by reading twelve cells rather than by counting - two of the twelve were his cell with
+    # the ending moved, in a field no check had ever compared. It is a floor, not a total: the fold demands
+    # the whole cell match, so a copy with one word changed inside it is not counted here.
+    ess_copy = []
+    for (lang, cycle), data in sorted(files.items()):
+        if lang not in ("ar", "arz"):
+            continue
+        n = 0
+        for d in [k for k in data if k.isdigit()]:
+            e = ((data[d] or {}).get("detail") or {}).get("essence") or {}
+            m, f = e.get("m") or "", e.get("f") or ""
+            if m and f and ar_title_copy(m, f):
+                n += 1
+        if n:
+            ess_copy.append(("%s_m%02d" % (lang, cycle), n))
+    print("essence copy: %d cell(s) where her essence is his with the gender moved, in %d file(s); worst %s"
+          % (sum(n for _, n in ess_copy), len(ess_copy),
+             ", ".join("%s %d" % x for x in sorted(ess_copy, key=lambda x: -x[1])[:6]) or "none"))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are

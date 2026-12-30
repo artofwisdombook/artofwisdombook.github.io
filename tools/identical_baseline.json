@@ -1,144 +1,342 @@
 {
-"ar_m00": 211,
-"ar_m01": 0,
-"ar_m02": 190,
-"ar_m03": 151,
-"ar_m04": 181,
-"ar_m05": 0,
-"ar_m06": 0,
-"ar_m07": 0,
-"ar_m08": 1,
-"ar_m09": 0,
-"ar_m10": 5,
-"ar_m11": 0,
-"ar_m12": 0,
-"ar_m13": 0,
-"ar_m14": 2,
-"ar_m15": 0,
-"ar_m16": 0,
-"ar_m17": 0,
-"ar_m18": 5,
-"ar_m19": 0,
-"ar_m20": 0,
-"ar_m21": 0,
-"ar_m22": 0,
-"ar_m23": 0,
-"ar_m24": 0,
-"ar_m25": 0,
-"ar_m26": 0,
-"ar_m27": 0,
-"ar_m41": 0,
-"ar_m42": 0,
-"ar_m44": 0,
-"ar_m45": 178,
-"ar_m46": 232,
-"ar_m47": 183,
-"ar_m48": 28,
-"ar_m49": 234,
-"ar_m50": 152,
-"ar_m51": 6,
-"ar_m52": 78,
-"ar_m53": 0,
-"ar_m54": 20,
-"ar_m55": 75,
-"ar_m56": 141,
-"ar_m57": 160,
-"ar_m58": 158,
-"ar_m59": 12,
-"ar_merge": 0,
-"arz_m00": 252,
-"arz_m01": 0,
-"arz_m02": 213,
-"arz_m03": 148,
-"arz_m04": 192,
-"arz_m05": 0,
-"arz_m06": 2,
-"arz_m07": 0,
-"arz_m08": 2,
-"arz_m09": 5,
-"arz_m10": 0,
-"arz_m11": 0,
-"arz_m12": 0,
-"arz_m13": 0,
-"arz_m14": 0,
-"arz_m15": 0,
-"arz_m16": 0,
-"arz_m17": 0,
-"arz_m18": 11,
-"arz_m19": 0,
-"arz_m20": 0,
-"arz_m21": 1,
-"arz_m22": 1,
-"arz_m23": 0,
-"arz_m24": 0,
-"arz_m25": 0,
-"arz_m26": 0,
-"arz_m27": 0,
-"arz_m41": 0,
-"arz_m42": 0,
-"arz_m44": 0,
-"arz_m45": 252,
-"arz_m46": 243,
-"arz_m47": 193,
-"arz_m48": 29,
-"arz_m49": 296,
-"arz_m50": 223,
-"arz_m51": 4,
-"arz_m52": 106,
-"arz_m53": 0,
-"arz_m54": 68,
-"arz_m55": 122,
-"arz_m56": 168,
-"arz_m57": 184,
-"arz_m58": 161,
-"arz_m59": 12,
-"arz_merge": 0,
-"en_m00": 36,
-"en_m01": 37,
-"en_m02": 36,
-"en_m03": 38,
-"en_m04": 36,
-"en_m05": 0,
-"en_m06": 3,
-"en_m07": 0,
-"en_m08": 10,
-"en_m09": 22,
-"en_m10": 0,
-"en_m11": 0,
-"en_m12": 0,
-"en_m13": 0,
-"en_m14": 0,
-"en_m15": 0,
-"en_m16": 0,
-"en_m17": 1,
-"en_m18": 50,
-"en_m19": 36,
-"en_m20": 0,
-"en_m21": 23,
-"en_m22": 2,
-"en_m23": 0,
-"en_m24": 24,
-"en_m25": 0,
-"en_m26": 0,
-"en_m27": 3,
-"en_m41": 0,
-"en_m42": 2,
-"en_m43": 0,
-"en_m44": 0,
-"en_m45": 62,
-"en_m46": 73,
-"en_m47": 72,
-"en_m48": 72,
-"en_m49": 71,
-"en_m50": 72,
-"en_m51": 36,
-"en_m52": 72,
-"en_m53": 73,
-"en_m54": 75,
-"en_m55": 72,
-"en_m56": 95,
-"en_m57": 72,
-"en_m58": 36,
-"en_m59": 36,
-"en_merge": 0
+ "ar_m00": {
+  "bridge": 1
+ },
+ "ar_m03": {
+  "bridge": 1,
+  "chals": 23,
+  "essence": 8,
+  "traits": 119
+ },
+ "ar_m04": {
+  "bridge": 2,
+  "chals": 48,
+  "essence": 3,
+  "traits": 127
+ },
+ "ar_m08": {
+  "chals": 1
+ },
+ "ar_m10": {
+  "chals": 4,
+  "traits": 1
+ },
+ "ar_m14": {
+  "traits": 2
+ },
+ "ar_m18": {
+  "essence": 1,
+  "image": 1,
+  "life": 3
+ },
+ "ar_m45": {
+  "chals": 46,
+  "traits": 132
+ },
+ "ar_m47": {
+  "boosts": 3,
+  "bridge": 9,
+  "chals": 76,
+  "traits": 94
+ },
+ "ar_m48": {
+  "bridge": 28
+ },
+ "ar_m49": {
+  "bridge": 3,
+  "chals": 63,
+  "essence": 11,
+  "traits": 157
+ },
+ "ar_m50": {
+  "bridge": 7,
+  "chals": 34,
+  "essence": 2,
+  "traits": 109
+ },
+ "ar_m51": {
+  "bridge": 4,
+  "chals": 1,
+  "traits": 1
+ },
+ "ar_m52": {
+  "bridge": 5,
+  "chals": 6,
+  "essence": 1,
+  "name": 1,
+  "traits": 65
+ },
+ "ar_m54": {
+  "essence": 2,
+  "traits": 18
+ },
+ "ar_m55": {
+  "bridge": 1,
+  "chals": 3,
+  "traits": 71
+ },
+ "ar_m56": {
+  "bridge": 16,
+  "chals": 10,
+  "traits": 115
+ },
+ "ar_m57": {
+  "bridge": 2,
+  "chals": 5,
+  "essence": 4,
+  "traits": 149
+ },
+ "ar_m58": {
+  "bridge": 4,
+  "chals": 28,
+  "essence": 2,
+  "traits": 124
+ },
+ "ar_m59": {
+  "bridge": 12
+ },
+ "arz_m00": {
+  "name": 1
+ },
+ "arz_m03": {
+  "boosts": 1,
+  "bridge": 1,
+  "chals": 25,
+  "essence": 7,
+  "name": 1,
+  "traits": 113
+ },
+ "arz_m04": {
+  "bridge": 2,
+  "chals": 50,
+  "essence": 4,
+  "traits": 136
+ },
+ "arz_m06": {
+  "chals": 1,
+  "traits": 1
+ },
+ "arz_m08": {
+  "boosts": 1,
+  "traits": 1
+ },
+ "arz_m09": {
+  "life": 2
+ },
+ "arz_m18": {
+  "boosts": 3,
+  "chals": 8
+ },
+ "arz_m21": {
+  "traits": 1
+ },
+ "arz_m22": {
+  "traits": 1
+ },
+ "arz_m45": {
+  "bridge": 5,
+  "chals": 50,
+  "essence": 2,
+  "traits": 195
+ },
+ "arz_m46": {
+  "life": 1
+ },
+ "arz_m47": {
+  "boosts": 2,
+  "bridge": 5,
+  "chals": 73,
+  "essence": 6,
+  "name": 3,
+  "step": 2,
+  "traits": 102
+ },
+ "arz_m48": {
+  "bridge": 28,
+  "name": 1
+ },
+ "arz_m49": {
+  "boosts": 2,
+  "bridge": 5,
+  "chals": 75,
+  "essence": 24,
+  "name": 3,
+  "step": 3,
+  "traits": 184
+ },
+ "arz_m50": {
+  "bridge": 6,
+  "chals": 72,
+  "traits": 145
+ },
+ "arz_m51": {
+  "bridge": 4
+ },
+ "arz_m52": {
+  "bridge": 2,
+  "chals": 12,
+  "essence": 1,
+  "name": 3,
+  "traits": 88
+ },
+ "arz_m54": {
+  "boosts": 2,
+  "chals": 17,
+  "essence": 4,
+  "traits": 45
+ },
+ "arz_m55": {
+  "bridge": 7,
+  "chals": 8,
+  "essence": 2,
+  "step": 1,
+  "traits": 104
+ },
+ "arz_m56": {
+  "boosts": 3,
+  "bridge": 14,
+  "chals": 24,
+  "essence": 1,
+  "step": 2,
+  "traits": 124
+ },
+ "arz_m57": {
+  "bridge": 1,
+  "chals": 21,
+  "essence": 6,
+  "image": 1,
+  "traits": 155
+ },
+ "arz_m58": {
+  "bridge": 2,
+  "chals": 25,
+  "essence": 3,
+  "traits": 131
+ },
+ "arz_m59": {
+  "bridge": 12
+ },
+ "en_m00": {
+  "bridge": 36
+ },
+ "en_m01": {
+  "bridge": 36,
+  "step": 1
+ },
+ "en_m02": {
+  "bridge": 36
+ },
+ "en_m03": {
+  "bridge": 36,
+  "name": 2
+ },
+ "en_m04": {
+  "bridge": 36
+ },
+ "en_m06": {
+  "bridge": 1,
+  "name": 1,
+  "traits": 1
+ },
+ "en_m08": {
+  "boosts": 1,
+  "chals": 2,
+  "essence": 1,
+  "name": 3,
+  "traits": 3
+ },
+ "en_m09": {
+  "name": 20,
+  "traits": 2
+ },
+ "en_m17": {
+  "traits": 1
+ },
+ "en_m18": {
+  "bridge": 17,
+  "name": 33
+ },
+ "en_m19": {
+  "name": 36
+ },
+ "en_m21": {
+  "life": 23
+ },
+ "en_m22": {
+  "name": 2
+ },
+ "en_m24": {
+  "essence": 6,
+  "name": 2,
+  "step": 16
+ },
+ "en_m27": {
+  "chals": 2,
+  "traits": 1
+ },
+ "en_m42": {
+  "life": 2
+ },
+ "en_m45": {
+  "bridge": 36,
+  "name": 26
+ },
+ "en_m46": {
+  "bridge": 36,
+  "essence": 1,
+  "name": 36
+ },
+ "en_m47": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m48": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m49": {
+  "bridge": 36,
+  "name": 35
+ },
+ "en_m50": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m51": {
+  "bridge": 36
+ },
+ "en_m52": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m53": {
+  "bridge": 36,
+  "name": 36,
+  "step": 1
+ },
+ "en_m54": {
+  "bridge": 36,
+  "essence": 1,
+  "name": 36,
+  "step": 2
+ },
+ "en_m55": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m56": {
+  "bridge": 36,
+  "name": 36,
+  "step": 23
+ },
+ "en_m57": {
+  "bridge": 36,
+  "name": 36
+ },
+ "en_m58": {
+  "bridge": 36
+ },
+ "en_m59": {
+  "bridge": 36
+ }
 }
