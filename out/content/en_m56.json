@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "Takes It Apart To Understand",
+   "f": "Takes It Apart To Understand"
+  },
+  "bridge": {
+   "m": "The machine is on the bench and it does not run. Nobody knows why. Your hands are already on the screws.",
+   "f": "The machine is on the bench and it does not run. Nobody knows why. Your hands are already on the screws."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the bench with a screwdriver in his hand.",
+    "f": "A woman at the bench with the parts beside her."
+   },
+   "traits": [
+    {
+     "m": "You take a thing apart to understand it.",
+     "f": "You undo the screws to see what moves."
+    },
+    {
+     "m": "The cover opens in your hands before you read anything.",
+     "f": "You have the casing off before you open a page."
+    },
+    {
+     "m": "The parts get laid out on the bench in a row.",
+     "f": "You set each piece down where you can reach it."
+    },
+    {
+     "m": "You see the pieces before you see the whole machine.",
+     "f": "The parts speak to you before the machine does."
+    },
+    {
+     "m": "Understanding comes to you through your hands.",
+     "f": "Your fingers learn a thing faster than your eyes."
+    },
+    {
+     "m": "You like to know what is inside.",
+     "f": "The inside of a thing interests you more than its face."
+    },
+    {
+     "m": "You undo what is connected before you ask.",
+     "f": "You loosen the joint before anybody explains it."
+    },
+    {
+     "m": "You are pleased when you find the cause yourself.",
+     "f": "Finding it alone gladdens you more than being told."
+    },
+    {
+     "m": "A closed thing bothers you more than an open one.",
+     "f": "A sealed box nags at you until it is open."
+    },
+    {
+     "m": "You teach yourself with a screwdriver.",
+     "f": "Nobody has to show you twice at a bench."
+    },
+    {
+     "m": "What you know did not come from books.",
+     "f": "Your learning came out of the casing, not the page."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something taken apart will not go back together.",
+     "f": "The screwdriver will slip and something will crack."
+    },
+    {
+     "m": "Somebody will say you break more than you fix.",
+     "f": "Somebody will tell you that you leave more broken than you found."
+    },
+    {
+     "m": "The room will be shut by the time you arrive.",
+     "f": "A thing that is not yours will come apart in your hands."
+    },
+    {
+     "m": "You will leave parts on the bench for a week.",
+     "f": "The bench will hold parts for a week before they go back."
+    },
+    {
+     "m": "You will need to put it back and not know how.",
+     "f": "Putting it together will defeat you once."
+    },
+    {
+     "m": "The person you wait for will not come.",
+     "f": "You will open a cover without asking first."
+    },
+    {
+     "m": "The clock will run faster than you can follow.",
+     "f": "A small screw will roll away and never turn up."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "This morning take an old thing apart.",
+     "f": "This morning undo the old radio."
+    },
+    {
+     "m": "On the bench keep the parts in a row.",
+     "f": "On the bench, set the pieces in a line."
+    },
+    {
+     "m": "Tonight write down what you saw inside.",
+     "f": "Tonight sketch the inside on paper."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine stands in the shop and nobody knows why. Somebody says replace it. Open the machine and look inside.",
+     "f": "A machine stands in the shop and nobody knows why. Somebody says replace it. Take the cover off and look."
+    },
+    "love": {
+     "m": "Something broke at home and somebody says throw it out. There are good parts inside. Look at the parts first.",
+     "f": "Something broke at home and somebody says throw it out. There are good parts inside. Hold the good pieces back from the bin."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody looks at everybody. Somebody says buy a new one. Open the cover first.",
+     "f": "When the machine stops everybody looks at everybody. Somebody says buy a new one. Get the casing off before anybody pays."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The machine",
+      "f": "The machine"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The parts",
+      "f": "The parts"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You understand a thing by taking it apart, and that is how you reach the cause.",
+    "f": "You learn a thing by opening it, and the cause shows in your hands."
+   },
+   "step": {
+    "m": "Today take an old thing apart.",
+    "f": "Today open an old thing and look inside."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "Looks For The Cause",
+   "f": "Looks For The Cause"
+  },
+  "bridge": {
+   "m": "The machine stopped again and nobody knows why. You go after the cause, not the mark it left.",
+   "f": "The machine stopped again and nobody knows why. You go after the cause, not the mark it left."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing beside the machine and thinking.",
+    "f": "A woman sitting on the floor with a wire in her hand."
+   },
+   "traits": [
+    {
+     "m": "You look for the cause until you find it.",
+     "f": "You keep after the reason until it gives."
+    },
+    {
+     "m": "A mark on the machine is not a cause.",
+     "f": "The scar on the metal explains nothing to you."
+    },
+    {
+     "m": "You separate what happened from why it happened.",
+     "f": "You keep the event apart from the reason."
+    },
+    {
+     "m": "Your first question is always why.",
+     "f": "You will tidy the surface and the cause will stay."
+    },
+    {
+     "m": "An easy answer does not convince you.",
+     "f": "A quick explanation leaves you cold."
+    },
+    {
+     "m": "You start from the last thing that changed.",
+     "f": "You go to the newest change first."
+    },
+    {
+     "m": "You leave the thing broken until you understand it.",
+     "f": "You let it stay broken while you think."
+    },
+    {
+     "m": "Your patience with a search is long.",
+     "f": "A long hunt does not tire you."
+    },
+    {
+     "m": "You ask twice when the answer comes fast.",
+     "f": "A reply that comes quickly gets a second question."
+    },
+    {
+     "m": "You know a symptom from a cause.",
+     "f": "You can hold the sign apart from the reason."
+    },
+    {
+     "m": "You write down what you have found.",
+     "f": "What you find goes into the notebook."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A cause will be hunted and not found.",
+     "f": "The reason will stay hidden for days."
+    },
+    {
+     "m": "The word will be that you slow the work with questions.",
+     "f": "People will hold that you questions hold the work up."
+    },
+    {
+     "m": "You will find the cause after the moment passed.",
+     "f": "The cause will show up after the hour has passed."
+    },
+    {
+     "m": "You will fix the mark and leave the cause.",
+     "f": "You will mend the scratch and never reach the cause."
+    },
+    {
+     "m": "A cause will be needed and you will not get one.",
+     "f": "A reason will be wanted and none will come."
+    },
+    {
+     "m": "The paying for it will come the next day.",
+     "f": "You will understand it and still not change it."
+    },
+    {
+     "m": "Something that is not yours will end up on your shoulders.",
+     "f": "The cause you suspect will be the wrong one."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today look for the cause of a thing that broke.",
+     "f": "Today hunt the reason for a thing that broke."
+    },
+    {
+     "m": "Before the fix write down what changed.",
+     "f": "Before the fix, note what changed last."
+    },
+    {
+     "m": "Once more ask before you decide.",
+     "f": "Ask one more time before you settle."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A mistake comes back every week in the same place. Somebody calls it bad luck. Look for the cause a second time.",
+     "f": "A mistake comes back every week in the same place. Somebody calls it bad luck. Go after the reason once more."
+    },
+    "love": {
+     "m": "The same talk at home ends in the same fight. Somebody calls it temperament. Understand why the talk comes back.",
+     "f": "The same talk at home ends in the same fight. Somebody calls it temperament. Work out what brings the talk round."
+    },
+    "pressure": {
+     "m": "On a bad day everybody talks. Somebody says the machine is old. Follow the wire from its start.",
+     "f": "On a bad day everybody talks. Somebody says the machine is old. Trace the wire back to where it begins."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The cause",
+      "f": "The cause"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The mark",
+      "f": "The mark"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You look for the cause and not the mark, which is why the fix holds the first time.",
+    "f": "You go after the reason, and the fix holds the first time."
+   },
+   "step": {
+    "m": "Today look for the cause of something.",
+    "f": "Today find the reason for one thing."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "Hears The Odd Noise",
+   "f": "Hears The Odd Noise"
+  },
+  "bridge": {
+   "m": "The machine has made a thin sound for a week. Your ear got there before your eye did.",
+   "f": "The machine has made a thin sound for a week. Your ear got there before your eye did."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his ear close to the machine.",
+    "f": "A woman standing in the workshop and listening."
+   },
+   "traits": [
+    {
+     "m": "You hear the sound that other people pass over.",
+     "f": "Your ear catches the note others walk past."
+    },
+    {
+     "m": "The small difference in a sound catches your ear.",
+     "f": "A change of pitch stops you mid-step."
+    },
+    {
+     "m": "You recognise a machine by the note it makes.",
+     "f": "You can name a machine with your eyes shut."
+    },
+    {
+     "m": "Too much quiet makes you look up.",
+     "f": "A silence where sound should be lifts your head."
+    },
+    {
+     "m": "You stop to listen before you touch anything.",
+     "f": "You stand still before your hand goes out."
+    },
+    {
+     "m": "An odd sound is a sign to you, not a nuisance.",
+     "f": "A strange noise is information to you."
+    },
+    {
+     "m": "The sound arrives before the sight does.",
+     "f": "The sound reaches you first."
+    },
+    {
+     "m": "Your ear is faster than your eye.",
+     "f": "You trust your hearing over your sight."
+    },
+    {
+     "m": "You know when a sound is normal.",
+     "f": "You can tell the usual hum from a complaint."
+    },
+    {
+     "m": "A sound that disappears keeps your attention.",
+     "f": "A noise that stops worries you more."
+    },
+    {
+     "m": "You hear a machine the moment it starts to stop.",
+     "f": "You catch the first falter of a motor."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will hear a sound and nobody will believe you.",
+     "f": "A noise will be reported and doubted."
+    },
+    {
+     "m": "It will be said that you are afraid for nothing.",
+     "f": "They will call your listening fear."
+    },
+    {
+     "m": "The listening will hold you up and somebody will hurry you.",
+     "f": "You will stop to listen and be hurried on."
+    },
+    {
+     "m": "You will hear something and not find it.",
+     "f": "A sound will lead you nowhere."
+    },
+    {
+     "m": "One sound will be let pass.",
+     "f": "You will let one noise go by."
+    },
+    {
+     "m": "The hearing will tire you.",
+     "f": "Your hearing will wear thin."
+    },
+    {
+     "m": "The sound will prove to come from elsewhere.",
+     "f": "The noise will come from another room."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today stand and listen to a machine.",
+     "f": "Today stand beside a machine and listen."
+    },
+    {
+     "m": "Before you touch listen to the thing first.",
+     "f": "Before your hand goes out, hear the thing."
+    },
+    {
+     "m": "Tonight write down the sound you heard.",
+     "f": "Tonight put the note down in words."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine in the shop makes a thin sound for a week. Somebody says it is normal. Stand beside it and listen.",
+     "f": "A machine in the shop makes a thin sound for a week. Somebody says it is normal. Put your ear close to the casing."
+    },
+    "love": {
+     "m": "Somebody at home has gone quiet in an odd way. There is no fight and no reason. Listen to the silence.",
+     "f": "Somebody at home has gone quiet in an odd way. There is no fight and no reason. Sit with the quiet and hear it."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says it is normal. The machine is still running. Put your ear near the machine.",
+     "f": "At the loud moment everybody says it is normal. The machine is still running. Lean in and hear the note."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The sound",
+      "f": "The sound"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The ear",
+      "f": "The ear"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hear the fault before it shows, which is what keeps a machine alive longer.",
+    "f": "You hear the fault before it shows, and the machine lasts longer for it."
+   },
+   "step": {
+    "m": "Today listen to a machine before touching it.",
+    "f": "Today listen before you touch."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "Opens The Box From Inside",
+   "f": "Opens The Box From Inside"
+  },
+  "bridge": {
+   "m": "The box is shut and there is no key on the outside. You open it from the inside.",
+   "f": "The box is shut and there is no key on the outside. You open it from the inside."
+  },
+  "detail": {
+   "image": {
+    "m": "A man opening a small box on the bench.",
+    "f": "A woman with the box in front of her and a light on it."
+   },
+   "traits": [
+    {
+     "m": "You pick a lock from the inside.",
+     "f": "You work a lock from the side nobody sees."
+    },
+    {
+     "m": "A closed thing stays in your head.",
+     "f": "A shut box sits in your mind until it opens."
+    },
+    {
+     "m": "You look for the way nobody else saw.",
+     "f": "You hunt the entrance the others missed."
+    },
+    {
+     "m": "What shows is not the whole story to you.",
+     "f": "The face of a thing tells you half of it."
+    },
+    {
+     "m": "You turn a thing over before you open it.",
+     "f": "You roll it in your hands first."
+    },
+    {
+     "m": "You find the entrance that is not obvious.",
+     "f": "The hidden way is the one you take."
+    },
+    {
+     "m": "Your patience with locks is long.",
+     "f": "A stubborn lock does not anger you."
+    },
+    {
+     "m": "You try every direction before you force it.",
+     "f": "Force is your last resort."
+    },
+    {
+     "m": "A key is not always a key to you.",
+     "f": "A pin will do for you where a key will not."
+    },
+    {
+     "m": "You think about whoever made the box.",
+     "f": "You wonder about the hands that built it."
+    },
+    {
+     "m": "The answer looks simple once it shows.",
+     "f": "Once it opens, the trick looks easy."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will open something and find it empty.",
+     "f": "The box will open on nothing."
+    },
+    {
+     "m": "You will lose a day to one lock.",
+     "f": "A single lock will eat a day."
+    },
+    {
+     "m": "Somebody will tell you that you make simple things hard.",
+     "f": "Somebody will say you make easy things hard."
+    },
+    {
+     "m": "Somebody's box will be opened before you ask.",
+     "f": "You will open a box that is not yours."
+    },
+    {
+     "m": "The lock will prove to need another person.",
+     "f": "The lock will need a second pair of hands."
+    },
+    {
+     "m": "What is inside will not be worth the trouble.",
+     "f": "What is inside will disappoint you."
+    },
+    {
+     "m": "Something will break on the way in.",
+     "f": "Something will snap as you go in."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today open something that is shut.",
+     "f": "Today undo one closed thing."
+    },
+    {
+     "m": "Before forcing try another direction.",
+     "f": "Before forcing it, try the other way."
+    },
+    {
+     "m": "From below look at the thing upside down.",
+     "f": "Turn the thing over and look again."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "An old file in the shop is locked and nobody has the key. What is inside matters. Look for the second entrance.",
+     "f": "An old file in the shop is locked and nobody has the key. What is inside matters. Find the other way in."
+    },
+    "love": {
+     "m": "The talk at home has been shut for a long time. The door that is not obvious is the key. Ask from the door nobody uses.",
+     "f": "The talk at home has been shut for a long time. The door that is not obvious is the key. Knock on the side door."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody says it is finished. You still see something inside. Open the thing from below.",
+     "f": "When a thing seizes everybody says it is finished. You still see something inside. Come at it from underneath."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The box",
+      "f": "The box"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The lock",
+      "f": "The lock"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You open a thing from the inside, and what shows is never the whole story to you.",
+    "f": "You find the way in that nobody saw, and the closed thing opens."
+   },
+   "step": {
+    "m": "Today open something shut from inside.",
+    "f": "Today open something shut from the inside."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "Reads The Manual First",
+   "f": "Reads The Manual First"
+  },
+  "bridge": {
+   "m": "The new machine arrived with no training. The paper is still in the box. You read before you touch.",
+   "f": "The new machine arrived with no training. The paper is still in the box. You read before you touch."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting with the manual open in front of him.",
+    "f": "A woman standing with the sheet in her hand."
+   },
+   "traits": [
+    {
+     "m": "You read the manual before you take anything apart.",
+     "f": "You go through the sheet before the casing comes off."
+    },
+    {
+     "m": "A drawing explains more to you than talk does.",
+     "f": "The diagram teaches you what words cannot."
+    },
+    {
+     "m": "You read the steps in the order they come.",
+     "f": "You follow the steps as they are numbered."
+    },
+    {
+     "m": "Small print in a manual catches your eye.",
+     "f": "You will keep to the steps and still fail."
+    },
+    {
+     "m": "You ask about the part that is in the drawing.",
+     "f": "You want to know what the sketch leaves out."
+    },
+    {
+     "m": "You open the manual again after you finish.",
+     "f": "You will ask about a part and get a shrug."
+    },
+    {
+     "m": "You write a note on the page itself.",
+     "f": "Your pen lands in the margin."
+    },
+    {
+     "m": "A manual is a map to you.",
+     "f": "The book is a chart of the machine."
+    },
+    {
+     "m": "You can read the number beside a part.",
+     "f": "The little figure beside the piece means something to you."
+    },
+    {
+     "m": "A missing step stops you cold.",
+     "f": "One step absent and you go no further."
+    },
+    {
+     "m": "You trust what is written over what is said.",
+     "f": "The page outweighs the talk for you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will read a manual and not find the step.",
+     "f": "The step you need will be missing."
+    },
+    {
+     "m": "People will hold that you waste time in paper.",
+     "f": "The word will be that you hide in paper."
+    },
+    {
+     "m": "The manual will come in another language.",
+     "f": "The manual will arrive in a language you do not read."
+    },
+    {
+     "m": "You will follow the steps and still get it wrong.",
+     "f": "The steps will be kept to and the thing will still fail."
+    },
+    {
+     "m": "The wrong page will be the one you follow.",
+     "f": "The page will belong to another machine."
+    },
+    {
+     "m": "Nobody will know the part you ask about.",
+     "f": "The asking about a part will get you a shrug."
+    },
+    {
+     "m": "The paper will wear you down and the machine will stand.",
+     "f": "The paper will tire you and the machine will wait."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today read the manual of something you own.",
+     "f": "Today read the sheet that came with something of yours."
+    },
+    {
+     "m": "Before the words look at the drawing.",
+     "f": "Before any word, sit with the diagram."
+    },
+    {
+     "m": "Tonight write the step where you stopped.",
+     "f": "Tonight put a mark at the step you stopped on."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A new machine arrived in the shop with nobody trained on it. Somebody says we will learn. Read the steps first.",
+     "f": "A new machine arrived in the shop with nobody trained on it. Somebody says we will learn. Take the book home and read it."
+    },
+    "love": {
+     "m": "Something new came home and somebody says we will try it. The sheet is still in the box. Read the sheet first.",
+     "f": "Something new came home and somebody says we will try it. The sheet is still in the box. Get the sheet out before you plug it in."
+    },
+    "pressure": {
+     "m": "In the middle of the job the machine stops and nobody remembers the step. The manual is beside you. Find the fault page.",
+     "f": "In the middle of the job the machine stops and nobody remembers the step. The manual is beside you. Turn to the page on faults."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The manual",
+      "f": "The manual"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The drawing",
+      "f": "The drawing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read before you touch, which is what saves you a second repair.",
+    "f": "You read before you touch, and you save yourself a second repair."
+   },
+   "step": {
+    "m": "Today read the manual of something.",
+    "f": "Today read the sheet before you start."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "Lays The Parts Side By Side",
+   "f": "Lays The Parts Side By Side"
+  },
+  "bridge": {
+   "m": "There are too many parts for the bench. Order is half the work for you.",
+   "f": "There are too many parts for the bench. Order is half the work for you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man arranging parts in rows.",
+    "f": "A woman with the parts lined up in front of her."
+   },
+   "traits": [
+    {
+     "m": "You put the parts in order before you fit them.",
+     "f": "You set the pieces in a line before you build."
+    },
+    {
+     "m": "A part with no place stops you.",
+     "f": "A piece without a home halts you."
+    },
+    {
+     "m": "You set the same parts next to each other.",
+     "f": "You group the like pieces together."
+    },
+    {
+     "m": "Order is half the work to you.",
+     "f": "Half the job is the arranging."
+    },
+    {
+     "m": "You count the parts before you start.",
+     "f": "The count comes before the first screw."
+    },
+    {
+     "m": "You know where a part belongs by the gap.",
+     "f": "The empty slot tells you what belongs there."
+    },
+    {
+     "m": "You take out what does not belong to the machine.",
+     "f": "You lift anything foreign off the bench."
+    },
+    {
+     "m": "An empty bench is a rest to you.",
+     "f": "A clear bench lets you breathe."
+    },
+    {
+     "m": "You mark a part with a pencil.",
+     "f": "A pencil line goes on the piece you doubt."
+    },
+    {
+     "m": "Spare parts left over make you uneasy.",
+     "f": "A part with no home at the end worries you."
+    },
+    {
+     "m": "Going back to the machine follows the order.",
+     "f": "The rebuild follows the line you laid."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose a part and not find it.",
+     "f": "One piece will go missing from the row."
+    },
+    {
+     "m": "You will forget the order you took it in.",
+     "f": "The order you took will slip your mind."
+    },
+    {
+     "m": "The rumour will run that you are fussy about order.",
+     "f": "People will call you fussy about the line."
+    },
+    {
+     "m": "A part will be left over and you will not know from where.",
+     "f": "A piece will be left over and you will not know where it goes."
+    },
+    {
+     "m": "A part will drop and roll away.",
+     "f": "A part will roll under the bench."
+    },
+    {
+     "m": "The order will wear you out and you will leave it.",
+     "f": "The ordering will wear you down and you will stop."
+    },
+    {
+     "m": "The part you need will not be there.",
+     "f": "The piece you need will not be on the shelf."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Before dinner put the parts of something in order.",
+     "f": "Before dinner, line up the pieces of something."
+    },
+    {
+     "m": "Before fitting count the parts out loud.",
+     "f": "Count the parts out loud before you fit them."
+    },
+    {
+     "m": "With a pencil mark the parts you are unsure of.",
+     "f": "Pencil the pieces you are unsure of."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A big job in the shop and parts all over the bench. Somebody says let us start. Put the parts in order first.",
+     "f": "A big job in the shop and parts all over the bench. Somebody says let us start. Line the pieces up before anybody lifts one."
+    },
+    "love": {
+     "m": "Too much talk at home and the subjects are mixed. Somebody says start from the top. Put the subjects in order.",
+     "f": "Too much talk at home and the subjects are mixed. Somebody says start from the top. Sort the subjects before you talk."
+    },
+    "pressure": {
+     "m": "When time is short the parts mix and nobody keeps up. The bench is full. Order what is in front of you.",
+     "f": "When time is short the parts mix and nobody keeps up. The bench is full. Take the pieces you can see and sort them."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The order",
+      "f": "The order"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The bench",
+      "f": "The bench"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You order the parts before you fit them, which is what saves you a lost piece.",
+    "f": "You line the pieces up first, and nothing goes missing under your hand."
+   },
+   "step": {
+    "m": "Today put the parts of something in order.",
+    "f": "Today line up the parts of something."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "Knows The Missing Part",
+   "f": "Knows The Missing Part"
+  },
+  "bridge": {
+   "m": "The machine came back from repair with a small gap in the middle. Nobody noticed it but you.",
+   "f": "The machine came back from repair with a small gap in the middle. Nobody noticed it but you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at the bench looking at the gap.",
+    "f": "A woman at the bench with the plan open in front of her."
+   },
+   "traits": [
+    {
+     "m": "You know a missing part from the empty space.",
+     "f": "The gap tells you what has gone."
+    },
+    {
+     "m": "An empty space talks to you.",
+     "f": "Somebody will call your care a fuss."
+    },
+    {
+     "m": "You see what is missing before you start.",
+     "f": "You spot the absence before the first bolt."
+    },
+    {
+     "m": "A part that is not there stops the work for you.",
+     "f": "One absent piece holds the whole job."
+    },
+    {
+     "m": "You see the shape that ought to be there.",
+     "f": "You will want a piece whose name escapes you."
+    },
+    {
+     "m": "You feel a missing part before you look for it.",
+     "f": "Your hand goes to the gap before your eye."
+    },
+    {
+     "m": "A count is a shape to you, not a number.",
+     "f": "The tally is a picture in your head."
+    },
+    {
+     "m": "You know a part by the empty place it left.",
+     "f": "You name the piece by the hole it left."
+    },
+    {
+     "m": "You check the order before you begin.",
+     "f": "You walk the line of parts first."
+    },
+    {
+     "m": "A gap shows to you faster than a spare does.",
+     "f": "The absence shouts and the spare whispers."
+    },
+    {
+     "m": "You write down what is missing.",
+     "f": "The missing piece goes on the list."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will look for a part and not find it.",
+     "f": "What you want will not be anywhere."
+    },
+    {
+     "m": "They will call you fussy about small things.",
+     "f": "Your carefulness will be called a fuss."
+    },
+    {
+     "m": "The gap will appear once the cover is back.",
+     "f": "The gap will show up after the cover is on."
+    },
+    {
+     "m": "You will count the parts and get it wrong.",
+     "f": "The count will come out wrong."
+    },
+    {
+     "m": "Something will be needed and you will not know its name.",
+     "f": "You will want a piece and not know its name."
+    },
+    {
+     "m": "The missing thing will prove not to be a part.",
+     "f": "What is missing will turn out not to be a part."
+    },
+    {
+     "m": "One small piece will hold the whole job.",
+     "f": "The job will stand waiting on one small piece."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today count the parts of something you took apart.",
+     "f": "Today tally the pieces of a thing you opened."
+    },
+    {
+     "m": "On the plan mark the empty space.",
+     "f": "Mark the empty place on the plan."
+    },
+    {
+     "m": "Anywhere look for the gap in what is in front of you.",
+     "f": "Find the hole in what sits before you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine came back from repair and nobody noticed a part was missing. The gap in the middle shows. Look at the gap in the plan.",
+     "f": "A machine came back from repair and nobody noticed a part was missing. The gap in the middle shows. Compare the drawing with the machine."
+    },
+    "love": {
+     "m": "Something is missing at home and nobody noticed. The talk about it does not happen. Ask about what is not there.",
+     "f": "Something is missing at home and nobody noticed. The talk about it does not happen. Put the question about the absent thing."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody looks at the big parts. Somebody says all the parts are here. Count the small parts first.",
+     "f": "When the machine stops everybody looks at the big parts. Somebody says all the parts are here. Start the tally with the smallest pieces."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The missing part",
+      "f": "The missing part"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The gap",
+      "f": "The gap"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see what is missing before anybody feels it, which is what stops the job in time.",
+    "f": "You see the absent piece first, and the job stops before it costs a day."
+   },
+   "step": {
+    "m": "Today count the parts of something.",
+    "f": "Today count the parts of something."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "Tests Before Fitting",
+   "f": "Tests Before Fitting"
+  },
+  "bridge": {
+   "m": "The new part is on the bench and nobody has fitted it yet. Your hand moves before you start.",
+   "f": "The new part is on the bench and nobody has fitted it yet. Your hand moves before you start."
+  },
+  "detail": {
+   "image": {
+    "m": "A man running a part on the bench with the sheet beside him.",
+    "f": "A woman holding the part before she fits it."
+   },
+   "traits": [
+    {
+     "m": "You test a thing before you fit it.",
+     "f": "You try the piece before it goes in."
+    },
+    {
+     "m": "A test is part of the work to you, not extra.",
+     "f": "The trial run is part of the job."
+    },
+    {
+     "m": "You run the machine while it is still on the bench.",
+     "f": "You spin it on the bench before it is bolted."
+    },
+    {
+     "m": "You leave the screw loose until you are sure.",
+     "f": "The bolt stays finger-tight until you trust it."
+    },
+    {
+     "m": "You run a small test before the big one.",
+     "f": "The short trial comes before the long one."
+    },
+    {
+     "m": "You tell a test from a mistake.",
+     "f": "You can tell a trial from a blunder."
+    },
+    {
+     "m": "Your patience with a test is long.",
+     "f": "You will put the trial off until the job is late."
+    },
+    {
+     "m": "You go back a step to be sure.",
+     "f": "You step back and run it again."
+    },
+    {
+     "m": "You test with one hand and watch.",
+     "f": "One hand turns while your eye watches."
+    },
+    {
+     "m": "A test is faster than talk to you.",
+     "f": "A short run says more than a long talk."
+    },
+    {
+     "m": "You put down what the test showed.",
+     "f": "The result goes in the book."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will test something and it will come out wrong.",
+     "f": "The test will come out wrong."
+    },
+    {
+     "m": "The word will be that you waste time on tests.",
+     "f": "Somebody will say the trials waste the day."
+    },
+    {
+     "m": "You will fit it straight away and skip the test.",
+     "f": "You will bolt it straight in and skip the trial."
+    },
+    {
+     "m": "Something will break under the test.",
+     "f": "A test will break the piece."
+    },
+    {
+     "m": "There will be no time for a second test.",
+     "f": "A second trial will be needed and there will be no time."
+    },
+    {
+     "m": "The test will pass and the fitting will be wrong.",
+     "f": "The trial will pass and the fitting will fail."
+    },
+    {
+     "m": "The test will wait until the job is late.",
+     "f": "The trial will be left until the job is late."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today test a thing before you fit it.",
+     "f": "Today try a piece before it goes in."
+    },
+    {
+     "m": "Before closing run the machine.",
+     "f": "Before the cover goes on, start it."
+    },
+    {
+     "m": "Afterwards write down what happened in the test.",
+     "f": "Afterwards, write what the trial showed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A new part in the shop needs a test before it goes into the machine. Somebody says fit it now. Test it on an old part first.",
+     "f": "A new part in the shop needs a test before it goes into the machine. Somebody says fit it now. Try it on a scrap piece first."
+    },
+    "love": {
+     "m": "A small test at home before a big decision. Somebody says let us start now. Find out about the test first.",
+     "f": "A small test at home before a big decision. Somebody says let us start now. Ask what the trial would show."
+    },
+    "pressure": {
+     "m": "On a bad day everybody says fit it now. The time does not help. Test it on the bench first.",
+     "f": "On a bad day everybody says fit it now. The time does not help. Run it once on the bench."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The test",
+      "f": "The test"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The bench",
+      "f": "The bench"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You test before you fit, which is what saves you a second job.",
+    "f": "You try it before it goes in, and the second job never comes."
+   },
+   "step": {
+    "m": "Today test a thing before fitting it.",
+    "f": "Today try a piece before you fit it."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "Closes The Machine And Leaves",
+   "f": "Closes The Machine And Leaves"
+  },
+  "bridge": {
+   "m": "The job is done and the machine is running. Your hand goes over the cover before you leave.",
+   "f": "The job is done and the machine is running. Your hand goes over the cover before you leave."
+  },
+  "detail": {
+   "image": {
+    "m": "A man wiping his hands on a cloth with the machine closed.",
+    "f": "A woman putting the parts into a box with the cover beside her."
+   },
+   "traits": [
+    {
+     "m": "You know when the work is finished.",
+     "f": "You know the end from a pause."
+    },
+    {
+     "m": "Closing is part of the work to you.",
+     "f": "The shutting down is part of the job."
+    },
+    {
+     "m": "You gather the parts before you go.",
+     "f": "You will forget a cover and it will run until morning."
+    },
+    {
+     "m": "You close the cover in order.",
+     "f": "The casing goes on screw by screw."
+    },
+    {
+     "m": "The bench is clean when you go.",
+     "f": "You leave a bare bench behind."
+    },
+    {
+     "m": "Work you have left does not come back to you.",
+     "f": "What you closed stays closed."
+    },
+    {
+     "m": "You know finished from abandoned.",
+     "f": "A finished job looks different from a dropped one to you."
+    },
+    {
+     "m": "You leave while the machine is still running.",
+     "f": "You walk out with the motor turning."
+    },
+    {
+     "m": "You write down what you did before closing.",
+     "f": "You write the note before the switch."
+    },
+    {
+     "m": "Closing is a calm to you, not an escape.",
+     "f": "Shutting down settles you."
+    },
+    {
+     "m": "You hand a thing over clean.",
+     "f": "What you pass on is tidy."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will close a machine with something missing.",
+     "f": "You will shut it with a piece missing."
+    },
+    {
+     "m": "It will be said that the work was left in the middle.",
+     "f": "The rumour will run that you left the work mid-way."
+    },
+    {
+     "m": "A cover will be forgotten and the machine will run.",
+     "f": "A cover will be forgotten and it will run until morning."
+    },
+    {
+     "m": "You will leave a job and nobody will finish it.",
+     "f": "A job will be left with nobody to finish it."
+    },
+    {
+     "m": "The parts will be gathered and one extra will be in your hand.",
+     "f": "One extra piece will be in your hand at the end."
+    },
+    {
+     "m": "An early close will bring you back to open it.",
+     "f": "You will close early and have to open it again."
+    },
+    {
+     "m": "The closing will prove harder than the starting.",
+     "f": "The closing will be harder work than the start."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today close something you have finished.",
+     "f": "Today shut down one finished thing."
+    },
+    {
+     "m": "On the bench gather the parts.",
+     "f": "Gather the pieces on the bench."
+    },
+    {
+     "m": "Before leaving leave the work in a clean state.",
+     "f": "Before you leave, leave the work clean."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine was closed before the end of the day. Somebody is still working on it. Close the cover and check the screws.",
+     "f": "The machine was closed before the end of the day. Somebody is still working on it. Put the casing back and tighten it."
+    },
+    "love": {
+     "m": "The talk at home ended and the subject was closed. Somebody keeps going back to it. Leave the subject closed.",
+     "f": "The talk at home ended and the subject was closed. Somebody keeps going back to it. Put the subject down where it belongs."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says leave it. The machine is still making a sound. Close the cover first.",
+     "f": "At the loud moment everybody says leave it. The machine is still making a sound. Fasten the casing before you walk."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The close",
+      "f": "The close"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The cover",
+      "f": "The cover"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You know how to close work on time, which is what lets the next person start clean.",
+    "f": "You know how to close a job, and the next person starts clean."
+   },
+   "step": {
+    "m": "Today close something you left open.",
+    "f": "Today close something you left open."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "Asks Why",
+   "f": "Asks Why"
+  },
+  "bridge": {
+   "m": "The thing broke again and nobody asks why. You ask before you fix it.",
+   "f": "The thing broke again and nobody asks why. You ask before you fix it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting at the bench with the question in his head.",
+    "f": "A woman standing at the machine asking the person beside her."
+   },
+   "traits": [
+    {
+     "m": "You ask why before you ask how.",
+     "f": "The why comes out of you before the how."
+    },
+    {
+     "m": "A question is not a fault in you.",
+     "f": "Asking costs you nothing."
+    },
+    {
+     "m": "You stop the work to understand the cause.",
+     "f": "You halt the job to get the reason."
+    },
+    {
+     "m": "The same question comes twice when it has to.",
+     "f": "A second asking is nothing to you."
+    },
+    {
+     "m": "A quick answer does not work on you.",
+     "f": "A fast reply leaves you unsatisfied."
+    },
+    {
+     "m": "Your question goes to the maker, not the mender.",
+     "f": "You go to the builder, not the repairer."
+    },
+    {
+     "m": "You have a question for every rule.",
+     "f": "Every rule gets a why from you."
+    },
+    {
+     "m": "The picture has to be complete before you stop asking.",
+     "f": "You keep asking until the shape is whole."
+    },
+    {
+     "m": "A question is faster than a guess to you.",
+     "f": "You would ask before you gamble."
+    },
+    {
+     "m": "You tell why apart from how.",
+     "f": "The reason and the method are separate to you."
+    },
+    {
+     "m": "You ask the person who knows.",
+     "f": "You go to whoever holds the answer."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will ask a question and nobody will answer.",
+     "f": "The question will go unanswered."
+    },
+    {
+     "m": "Somebody will tell you that you stop the work with questions.",
+     "f": "People will say your asking stalls the job."
+    },
+    {
+     "m": "You will learn the cause and not be able to change it.",
+     "f": "You will learn the reason and be unable to change it."
+    },
+    {
+     "m": "Somebody who does not know will answer you anyway.",
+     "f": "The person you ask will not know and will answer anyway."
+    },
+    {
+     "m": "The moment for asking will be wrong.",
+     "f": "The asking will come at the wrong moment."
+    },
+    {
+     "m": "The question will turn out to have no answer.",
+     "f": "The question will be one that nobody can answer."
+    },
+    {
+     "m": "Something will be heard that you would rather not.",
+     "f": "An answer will come that you do not like."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask why something happens.",
+     "f": "Today ask why a thing keeps happening."
+    },
+    {
+     "m": "Before asking write the question down.",
+     "f": "Write the question down before you ask it."
+    },
+    {
+     "m": "With the maker ask the person who does the work.",
+     "f": "Ask the one who does the work."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody in the shop asks why the thing keeps breaking. Nobody knows the answer. Ask the person who runs it daily.",
+     "f": "Somebody in the shop asks why the thing keeps breaking. Nobody knows the answer. Go to the one who uses it every day."
+    },
+    "love": {
+     "m": "A question was asked at home and nobody answered. The talk turned into a fight. Ask again, quietly.",
+     "f": "A question was asked at home and nobody answered. The talk turned into a fight. Put it again, in a low voice."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody says there is no time for questions. The thing is already stopped. Ask why it stopped.",
+     "f": "When a thing seizes everybody says there is no time for questions. The thing is already stopped. Find out what stopped it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The question",
+      "f": "The question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Why",
+      "f": "Why"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask why until you get an answer, and a question is cheaper than a guess.",
+    "f": "You keep asking why, and a question is cheaper than a guess."
+   },
+   "step": {
+    "m": "Today ask why about something repeated.",
+    "f": "Today ask why about something repeated."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "Sees The Result Before The Cause",
+   "f": "Sees The Result Before The Cause"
+  },
+  "bridge": {
+   "m": "The machine broke again and nobody knows why. You start from what broke and work backwards.",
+   "f": "The machine broke again and nobody knows why. You start from what broke and work backwards."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at a result on the bench.",
+    "f": "A woman seeing the result before she asks anything."
+   },
+   "traits": [
+    {
+     "m": "You see the result first and then look for the cause.",
+     "f": "The outcome reaches you before the reason does."
+    },
+    {
+     "m": "The effect is clearer to you than the cause.",
+     "f": "The damage reads plainer than the fault."
+    },
+    {
+     "m": "You know it broke before you know why.",
+     "f": "You can see it is broken without knowing how."
+    },
+    {
+     "m": "You work from the end back to the start.",
+     "f": "You walk backwards from the wreck."
+    },
+    {
+     "m": "A result tells you the story.",
+     "f": "The aftermath narrates itself to you."
+    },
+    {
+     "m": "The pattern shows itself in the symptoms.",
+     "f": "The signs arrange themselves for you."
+    },
+    {
+     "m": "You tell a symptom apart from a cause.",
+     "f": "You keep the sign from the source."
+    },
+    {
+     "m": "You start from what is in front of you.",
+     "f": "You begin with what the bench shows."
+    },
+    {
+     "m": "You gather the symptoms before you judge.",
+     "f": "You collect the signs before any verdict."
+    },
+    {
+     "m": "The judgement comes after that for you.",
+     "f": "Your verdict waits until the signs are in."
+    },
+    {
+     "m": "You see what others pass over in a result.",
+     "f": "Your eye finds what the others skipped."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will see the result and take it for the cause.",
+     "f": "The outcome will be taken for the cause."
+    },
+    {
+     "m": "People will hold that you judge too fast.",
+     "f": "The word will be that you judge too fast."
+    },
+    {
+     "m": "You will fix the symptom and the cause will stay.",
+     "f": "You will fix the sign and leave the source."
+    },
+    {
+     "m": "Somewhere else will turn out to be where the result began.",
+     "f": "The result will come from somewhere else."
+    },
+    {
+     "m": "A cause will be wanted and none will come.",
+     "f": "A reason will be wanted and none will be found."
+    },
+    {
+     "m": "The result will be misread in front of people.",
+     "f": "You will misread the outcome before witnesses."
+    },
+    {
+     "m": "A pattern will appear that has no base.",
+     "f": "A pattern will appear that was never there."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today look at the result before asking why.",
+     "f": "Today study the outcome before the reason."
+    },
+    {
+     "m": "On paper write the symptoms you saw.",
+     "f": "Write the signs you saw on paper."
+    },
+    {
+     "m": "From the end start at the last thing that changed.",
+     "f": "Start at the last thing that changed."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The result showed in the shop before anybody knew the cause. Everybody is fixing at random. Check the last thing that changed.",
+     "f": "The result showed in the shop before anybody knew the cause. Everybody is fixing at random. Start from the newest change."
+    },
+    "love": {
+     "m": "The result showed at home and the cause is still unknown. Somebody says it is over. Look at what changed this week.",
+     "f": "The result showed at home and the cause is still unknown. Somebody says it is over. Name what shifted in the last seven days."
+    },
+    "pressure": {
+     "m": "In the middle of the job the result shows and there is no time. Somebody says fix it fast. Look at the last step that changed.",
+     "f": "In the middle of the job the result shows and there is no time. Somebody says fix it fast. Start from the step you changed last."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The result",
+      "f": "The result"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The effect",
+      "f": "The effect"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see the result before the cause, which is what makes you find it faster.",
+    "f": "You read the outcome before the reason, and you find it faster for that."
+   },
+   "step": {
+    "m": "Today look at a result before asking why.",
+    "f": "Today look at the outcome before asking why."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "Tells The Mechanic He Is Wrong",
+   "f": "Tells The Mechanic He Is Wrong"
+  },
+  "bridge": {
+   "m": "The work in front of you is not right and you can see it. The words are in your throat before you pay.",
+   "f": "The work in front of you is not right and you can see it. The words are in your throat before you pay."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing beside a mechanic and talking.",
+    "f": "A woman in front of a mechanic's work, pointing."
+   },
+   "traits": [
+    {
+     "m": "You say when the work is not right.",
+     "f": "You speak up when the job is off."
+    },
+    {
+     "m": "Your eye catches a fault fast.",
+     "f": "A wrong joint jumps out at you."
+    },
+    {
+     "m": "The words go to the mechanic's face.",
+     "f": "You tell him with his eyes on you."
+    },
+    {
+     "m": "Your words are not a compliment.",
+     "f": "You do not dress it up."
+    },
+    {
+     "m": "You explain the fault with the part, not with talk.",
+     "f": "You hold the piece up and show it."
+    },
+    {
+     "m": "You ask before you judge the work.",
+     "f": "You ask first, then rule on it."
+    },
+    {
+     "m": "You know an opinion from a fault.",
+     "f": "You can separate a view from a defect."
+    },
+    {
+     "m": "You respect a person who works with his hands.",
+     "f": "You have time for anyone who works with tools."
+    },
+    {
+     "m": "You say the fault while still standing there.",
+     "f": "You name it before you leave the bench."
+    },
+    {
+     "m": "Your words come after you look.",
+     "f": "Your eye goes first and your mouth after."
+    },
+    {
+     "m": "You take it when somebody tells you.",
+     "f": "You can hear it when the fault is yours."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will tell somebody his work is wrong and he will mind.",
+     "f": "The mechanic will take it badly."
+    },
+    {
+     "m": "The rumour will run that you interfere in other people's work.",
+     "f": "It will be said that you meddle in other people's work."
+    },
+    {
+     "m": "The fault will be named in front of people.",
+     "f": "You will name the fault in front of the room."
+    },
+    {
+     "m": "The fault will turn out to be yours.",
+     "f": "You will be shown to be the one in the wrong."
+    },
+    {
+     "m": "One silence will let the fault grow.",
+     "f": "The sharp word will be held back once and the fault will grow."
+    },
+    {
+     "m": "Your view will be spoken and heard by nobody.",
+     "f": "Your view will be spoken and not heard."
+    },
+    {
+     "m": "Explaining the fault will be hard and you will not manage it.",
+     "f": "Explaining the fault will defeat you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today say the fault you saw.",
+     "f": "Today say what was wrong out loud."
+    },
+    {
+     "m": "With the part explain the fault in your hand.",
+     "f": "Explain the fault with the piece in your hand."
+    },
+    {
+     "m": "Before judging ask about somebody's work.",
+     "f": "Ask about somebody's work before you judge it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The mechanic in the shop said something that is not right. Somebody heard it and said nothing. Name the part in your hand and say it.",
+     "f": "The mechanic in the shop said something that is not right. Somebody heard it and said nothing. Hold the piece up and speak."
+    },
+    "love": {
+     "m": "Somebody at home says something about you that is not true. It was said in front of people. Go over exactly what happened.",
+     "f": "Somebody at home says something about you that is not true. It was said in front of people. Set out what really happened."
+    },
+    "pressure": {
+     "m": "When time is short everybody hurries and the faults multiply. Somebody says drop it. Write the fault before it closes.",
+     "f": "When time is short everybody hurries and the faults multiply. Somebody says drop it. Note the fault down before the cover goes on."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The fault",
+      "f": "The fault"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The words",
+      "f": "The words"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You say the fault in its moment, which is what brings the work back right.",
+    "f": "You name the fault while it is still warm, and the work comes back right."
+   },
+   "step": {
+    "m": "Today say the fault in work you saw.",
+    "f": "Today say the fault you noticed."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "Fixes What Is Not His",
+   "f": "Fixes What Is Not His"
+  },
+  "bridge": {
+   "m": "Somebody's machine is standing in the way. Your hand goes to it before anybody asks you.",
+   "f": "Somebody's machine is standing in the way. Your hand goes to it before anybody asks you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the floor fixing something that is not his.",
+    "f": "A woman at a machine in a place that is not her home."
+   },
+   "traits": [
+    {
+     "m": "You fix a thing before anybody asks.",
+     "f": "You mend it before the owner notices."
+    },
+    {
+     "m": "Your hand goes to any machine.",
+     "f": "A stalled motor pulls your hand out."
+    },
+    {
+     "m": "You see a thing standing and stop at it.",
+     "f": "A thing standing idle stops your walk."
+    },
+    {
+     "m": "Fixing is a habit to you, not a job.",
+     "f": "Repair is a reflex in you."
+    },
+    {
+     "m": "You ask after you have fixed it.",
+     "f": "The question comes once the work is done."
+    },
+    {
+     "m": "You leave a thing better than you found it.",
+     "f": "What you touched works better than before."
+    },
+    {
+     "m": "What is not yours stops you.",
+     "f": "Ownership does not hold your hands back."
+    },
+    {
+     "m": "You fix with your hands and no talk.",
+     "f": "You work without announcing it."
+    },
+    {
+     "m": "You take permission after you start.",
+     "f": "You get the nod afterwards."
+    },
+    {
+     "m": "You carry what needs no thanks.",
+     "f": "You take on what nobody will thank you for."
+    },
+    {
+     "m": "You put the thing back where it was.",
+     "f": "The machine goes back to its corner."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will fix something and it will be counted against you.",
+     "f": "The repair will be counted against you."
+    },
+    {
+     "m": "Somebody will say you meddle in what is not yours.",
+     "f": "Somebody will tell you that you meddle where you were not asked."
+    },
+    {
+     "m": "You will fix one thing and break another.",
+     "f": "One mend will break a second thing."
+    },
+    {
+     "m": "Work will be taken out of somebody's hands.",
+     "f": "You will lift a job out of somebody's hands."
+    },
+    {
+     "m": "A fix will go unseen by everybody.",
+     "f": "Nobody will see the fix happen."
+    },
+    {
+     "m": "A thing that was wrong from the start will be put right.",
+     "f": "You will put right a thing that was wrong from its first day."
+    },
+    {
+     "m": "Asking for anything back will be hard for you.",
+     "f": "Anything back will be hard for you to ask."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today fix something small in your way.",
+     "f": "Today mend a small thing as you pass."
+    },
+    {
+     "m": "Afterwards leave it better than you found it.",
+     "f": "Afterwards, hand it on in better shape."
+    },
+    {
+     "m": "At the end ask the owner about it.",
+     "f": "At the end, check with whoever owns it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody's machine is standing at the bench and nobody can fix it. The owner is away today. Open what is standing and see the fault.",
+     "f": "Somebody's machine is standing at the bench and nobody can fix it. The owner is away today. Take the cover off and find the fault."
+    },
+    "love": {
+     "m": "Something at home that somebody else is responsible for has broken. Somebody says not my problem. Look into what needs fixing.",
+     "f": "Something at home that somebody else is responsible for has broken. Somebody says not my problem. See what is actually broken."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody looks at the owner. Somebody says it is not mine. Examine what is in front of you and fix it.",
+     "f": "When the machine stops everybody looks at the owner. Somebody says it is not mine. Fix the thing in front of you."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The repair",
+      "f": "The repair"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The limit",
+      "f": "The limit"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You fix what is in front of you before anybody asks, and a machine does not ask who owns it.",
+    "f": "You mend what stands in front of you, and a machine does not ask who owns it."
+   },
+   "step": {
+    "m": "Today fix something small that is not yours.",
+    "f": "Today mend something small that is not yours."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "Takes Words Apart",
+   "f": "Takes Words Apart"
+  },
+  "bridge": {
+   "m": "A sentence was said in the meeting and everybody heard it differently. You take it into pieces.",
+   "f": "A sentence was said in the meeting and everybody heard it differently. You take it into pieces."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing and writing a sentence on paper.",
+    "f": "A woman looking at words written in front of her."
+   },
+   "traits": [
+    {
+     "m": "You take words apart to find what they mean.",
+     "f": "You pull a sentence to pieces to hear it."
+    },
+    {
+     "m": "One extra word catches you.",
+     "f": "A word too many snags your ear."
+    },
+    {
+     "m": "You ask for the exact words that were used.",
+     "f": "You want the sentence as it was spoken."
+    },
+    {
+     "m": "You tell what was said from what was meant.",
+     "f": "The words and the meaning are separate to you."
+    },
+    {
+     "m": "A sentence comes apart into pieces for you.",
+     "f": "A phrase breaks into parts in your head."
+    },
+    {
+     "m": "You hear the talk that happens for no reason.",
+     "f": "You catch the words people spend for nothing."
+    },
+    {
+     "m": "You stop at the word that does not fit.",
+     "f": "One wrong word halts your reading."
+    },
+    {
+     "m": "You set what people said next to each other.",
+     "f": "You put two statements side by side."
+    },
+    {
+     "m": "You read the words twice before answering.",
+     "f": "You go over the sentence again before you reply."
+    },
+    {
+     "m": "Words are not always their meaning to you.",
+     "f": "A word can carry more than it says."
+    },
+    {
+     "m": "You hear the way it was said, not only the words.",
+     "f": "The tone reaches you before the content."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody's words will come apart in your hands and he will mind.",
+     "f": "The sentence will fall apart in your hands and he will mind."
+    },
+    {
+     "m": "You will be told you analyse everything.",
+     "f": "People will hold that you analyse everything."
+    },
+    {
+     "m": "You will read the words wrong.",
+     "f": "You will take the words the wrong way."
+    },
+    {
+     "m": "The meaning will be asked for and nobody will answer.",
+     "f": "You will ask what a thing means and get silence."
+    },
+    {
+     "m": "Another meaning will show up in the words.",
+     "f": "A second meaning will show up later."
+    },
+    {
+     "m": "One word will stay in your head.",
+     "f": "One word will keep you awake."
+    },
+    {
+     "m": "Somebody will be told his words are not right.",
+     "f": "His own words will be shown not to hold."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "After breakfast take apart a sentence you heard.",
+     "f": "After breakfast, pull one sentence to pieces."
+    },
+    {
+     "m": "Exactly ask for the words that were used.",
+     "f": "Ask for the words exactly as they were used."
+    },
+    {
+     "m": "On paper write the sentence as you heard it.",
+     "f": "Write the sentence on paper as you heard it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A sentence was said in a meeting at the bench and everybody heard it differently. The meeting ended with nobody sure. Take the sentence word by word.",
+     "f": "A sentence was said in a meeting at the bench and everybody heard it differently. The meeting ended with nobody sure. Go through the sentence one word at a time."
+    },
+    "love": {
+     "m": "Words were said at home in an odd way. One person heard one thing and one heard another. Examine the sentence that was said.",
+     "f": "Words were said at home in an odd way. One person heard one thing and one heard another. Look hard at the sentence itself."
+    },
+    "pressure": {
+     "m": "On a bad day the talk grows and the facts shrink. Somebody says things with nothing behind them. Take the talk apart first.",
+     "f": "On a bad day the talk grows and the facts shrink. Somebody says things with nothing behind them. Pull the talk apart before you answer."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The words",
+      "f": "The words"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The sentence",
+      "f": "The sentence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You take words apart until you find what was meant, which is what saves you a fight.",
+    "f": "You take a sentence apart, and the meaning shows in the pieces."
+   },
+   "step": {
+    "m": "Today take apart a sentence you heard.",
+    "f": "Today take apart a sentence you heard."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "Understands The System And Leaves It",
+   "f": "Understands The System And Leaves It"
+  },
+  "bridge": {
+   "m": "An old system has run for years and nobody understands it. You understand it and then leave it alone.",
+   "f": "An old system has run for years and nobody understands it. You understand it and then leave it alone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at the edge of the workshop looking in.",
+    "f": "A woman on a chair looking at the whole workshop."
+   },
+   "traits": [
+    {
+     "m": "You understand the system and then leave it.",
+     "f": "You learn how the place runs and walk away."
+    },
+    {
+     "m": "You see the rule from outside.",
+     "f": "The rule shows itself from a distance."
+    },
+    {
+     "m": "A system does not always need your repair.",
+     "f": "Not every machine wants your hands."
+    },
+    {
+     "m": "You know a system from a fault.",
+     "f": "You can tell the design from the defect."
+    },
+    {
+     "m": "You understand why the system runs this way.",
+     "f": "You work out what the arrangement is for."
+    },
+    {
+     "m": "You leave what does not need your hands.",
+     "f": "You keep your hands off what works."
+    },
+    {
+     "m": "You see the whole picture.",
+     "f": "The whole shape sits in your view."
+    },
+    {
+     "m": "Your words are about the system, not the people.",
+     "f": "You speak about the arrangement, never the person."
+    },
+    {
+     "m": "You respect whoever built the system.",
+     "f": "You give the builder his due."
+    },
+    {
+     "m": "You know when to leave it.",
+     "f": "You know the hour to walk away."
+    },
+    {
+     "m": "You explain a system in two words.",
+     "f": "You can put the whole thing in a short sentence."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The system will be seen through and found rotten.",
+     "f": "You will see through the system and find it rotten."
+    },
+    {
+     "m": "It will be said that you do not care.",
+     "f": "The rumour will run that you care for nothing."
+    },
+    {
+     "m": "You will leave a system that needs changing.",
+     "f": "A system that needs changing will be left behind."
+    },
+    {
+     "m": "The understanding will come and you will stay quiet.",
+     "f": "You will see it clearly and say nothing."
+    },
+    {
+     "m": "The explanation will lose him.",
+     "f": "Your plain words will lose him."
+    },
+    {
+     "m": "The system will be found protecting somebody.",
+     "f": "The rules will be found shielding one person."
+    },
+    {
+     "m": "The knowing will turn out to be too little.",
+     "f": "The understanding will feel like too little."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today understand a system that annoys you.",
+     "f": "Today look at a system that irritates you."
+    },
+    {
+     "m": "In a line write the rule it runs on.",
+     "f": "Write the rule it runs on in one line."
+    },
+    {
+     "m": "Afterwards leave what does not need your hands.",
+     "f": "Afterwards, keep your hands off what works."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "An old system runs in the workshop and nobody understands it. Everybody wants to change it. Examine the whole system first.",
+     "f": "An old system runs in the workshop and nobody understands it. Everybody wants to change it. Look at the whole arrangement before touching it."
+    },
+    "love": {
+     "m": "A habit at home was built over years and nobody knows how it started. Everybody just does it. Study the habit, not the person doing it.",
+     "f": "A habit at home was built over years and nobody knows how it started. Everybody just does it. Watch the habit without blaming anybody."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says the system is broken. The system still runs. Understand the cause first.",
+     "f": "At the loud moment everybody says the system is broken. The system still runs. Get the cause clear before you judge."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The system",
+      "f": "The system"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The rule",
+      "f": "The rule"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You understand a system before you judge it, which is what lets you leave it on time.",
+    "f": "You take the system in whole, and then you can leave it alone."
+   },
+   "step": {
+    "m": "Today understand a system that runs around you.",
+    "f": "Today study a system that runs around you."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "Ashamed To Ask For The Part",
+   "f": "Ashamed To Ask For The Part"
+  },
+  "bridge": {
+   "m": "The part is missing and nobody knows its name. The question sits in your throat while you search alone.",
+   "f": "The part is missing and nobody knows its name. The question sits in your throat while you search alone."
+  },
+  "detail": {
+   "image": {
+    "m": "A man beside the parts shelf, half turned away.",
+    "f": "A woman holding a sheet, looking at the shelf from a distance."
+   },
+   "traits": [
+    {
+     "m": "You are shy to ask when you need something.",
+     "f": "Asking for a part embarrasses you."
+    },
+    {
+     "m": "A question is heavy to you.",
+     "f": "A question weighs on your tongue."
+    },
+    {
+     "m": "You would rather search alone.",
+     "f": "You would sooner hunt the shelf yourself."
+    },
+    {
+     "m": "You ask after you have tried everything.",
+     "f": "The asking comes once every shelf is turned over."
+    },
+    {
+     "m": "You are shy to ask for help with your hands full.",
+     "f": "With your arms full you will not call out."
+    },
+    {
+     "m": "The part is familiar and its name is not.",
+     "f": "You can see the piece and not name it."
+    },
+    {
+     "m": "The one who will not laugh gets the question.",
+     "f": "You go to whoever will not smirk."
+    },
+    {
+     "m": "You would rather buy it than ask.",
+     "f": "You would pay for it before asking."
+    },
+    {
+     "m": "A question is your last resort.",
+     "f": "Your question comes after everything else."
+    },
+    {
+     "m": "You learn without asking.",
+     "f": "You pick it up without a word to anybody."
+    },
+    {
+     "m": "You ask at the end and the answer is easy.",
+     "f": "The answer turns out simple once you ask."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will search a whole day for one part.",
+     "f": "A whole day will go on one part."
+    },
+    {
+     "m": "Somebody will tell you that you do not want to ask.",
+     "f": "The word will be that asking is beneath you."
+    },
+    {
+     "m": "The asking will come and go unanswered.",
+     "f": "The wrong part will be bought."
+    },
+    {
+     "m": "You will keep the question and be late.",
+     "f": "You will sit on the question and miss the hour."
+    },
+    {
+     "m": "Somebody's fault will ride on you for a week.",
+     "f": "The person you ask will not know either."
+    },
+    {
+     "m": "The explaining will run long and go unheard.",
+     "f": "A need will go unspoken."
+    },
+    {
+     "m": "An apology will be regretted once.",
+     "f": "The question will turn out easy afterwards."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask about one part.",
+     "f": "Today put a question about one part."
+    },
+    {
+     "m": "Before searching ask for help.",
+     "f": "Before the hunt, ask somebody."
+    },
+    {
+     "m": "In a notebook write the question you avoid.",
+     "f": "Write the question you avoid in a notebook."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A part is missing on the floor and nobody knows its name. Somebody has searched alone since morning. Ask the person who buys the parts.",
+     "f": "A part is missing on the floor and nobody knows its name. Somebody has searched alone since morning. Go to whoever orders the parts."
+    },
+    "love": {
+     "m": "Somebody at home needs something and does not say it. The words are not spoken. Ask about what is needed.",
+     "f": "Somebody at home needs something and does not say it. The words are not spoken. Put the question about what is wanted."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody waits for somebody to ask. One person knows nothing. Ask somebody who knows first.",
+     "f": "When a thing seizes everybody waits for somebody to ask. One person knows nothing. Go to whoever knows before you touch it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The question",
+      "f": "The question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The shyness",
+      "f": "The shyness"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You search alone until the answer is clear, and the question was cheaper than that.",
+    "f": "You search alone before you ask, and the question was cheaper all along."
+   },
+   "step": {
+    "m": "Today ask about something you need.",
+    "f": "Today ask about something you need."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "Works By Sound",
+   "f": "Works By Sound"
+  },
+  "bridge": {
+   "m": "The machine runs and the note has changed since two days. Your ear had it before your eye did.",
+   "f": "The machine runs and the note has changed since two days. Your ear had it before your eye did."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing beside the machine, his ear to the sound.",
+    "f": "A woman in the workshop standing still and listening."
+   },
+   "traits": [
+    {
+     "m": "You work by sound and not by sight.",
+     "f": "Your ear does the guiding at the bench."
+    },
+    {
+     "m": "Your ear gets there before your hand.",
+     "f": "The note reaches you first."
+    },
+    {
+     "m": "You know a machine by the note it holds.",
+     "f": "A machine tells you its name in sound."
+    },
+    {
+     "m": "An odd sound stops you.",
+     "f": "A wrong note halts your step."
+    },
+    {
+     "m": "You hear the small difference.",
+     "f": "The tiny shift in pitch is yours."
+    },
+    {
+     "m": "You work with your ear on everything.",
+     "f": "You keep listening while your hands move."
+    },
+    {
+     "m": "Sound is a map to you.",
+     "f": "The noises draw the room for you."
+    },
+    {
+     "m": "You know a sound that comes from far off.",
+     "f": "You can place a noise across the shop."
+    },
+    {
+     "m": "You stop to listen before you touch.",
+     "f": "You stand still before the first touch."
+    },
+    {
+     "m": "Quiet is a sound to you as well.",
+     "f": "Silence has its own note for you."
+    },
+    {
+     "m": "You hear the note a machine makes at the end.",
+     "f": "You catch the sound a motor makes as it dies."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A sound will come and nobody else will hear it.",
+     "f": "A note will reach you that nobody else catches."
+    },
+    {
+     "m": "The talk will be that you hear things that are not there.",
+     "f": "People will hold that you hear things that are not there."
+    },
+    {
+     "m": "You will start the machine and the sound will go.",
+     "f": "The sound will vanish the moment it runs."
+    },
+    {
+     "m": "A sound will come from somewhere else.",
+     "f": "The noise will come from the next room."
+    },
+    {
+     "m": "You will have to go quiet to hear it.",
+     "f": "The room will have to fall silent first."
+    },
+    {
+     "m": "There will be a sound and you will not find its source.",
+     "f": "A sound will start and you will not find its source."
+    },
+    {
+     "m": "Working by sound will mislead you once.",
+     "f": "Your ear will mislead you once."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today listen to a thing that runs.",
+     "f": "Today stand and hear a thing running."
+    },
+    {
+     "m": "On paper write the difference you heard.",
+     "f": "Write the difference you heard on paper."
+    },
+    {
+     "m": "For a minute leave everything and listen.",
+     "f": "For one minute, stop and hear."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine at the bench has made a different note since two days. Somebody says that is its note. Listen to the machine while standing beside it.",
+     "f": "The machine at the bench has made a different note since two days. Somebody says that is its note. Stand close and hear it run."
+    },
+    "love": {
+     "m": "The sound at home changed a week ago. The words have not changed. Hear the way the words come, not the words.",
+     "f": "The sound at home changed a week ago. The words have not changed. Listen to how it is said."
+    },
+    "pressure": {
+     "m": "In the middle of the job a new sound started and the time is going. Somebody says the sound is normal. Listen to the sound first.",
+     "f": "In the middle of the job a new sound started and the time is going. Somebody says the sound is normal. Hear the noise before you decide."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The sound",
+      "f": "The sound"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The ear",
+      "f": "The ear"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hear the fault before it shows, which is what makes a machine last longer.",
+    "f": "You catch the fault in the note before it shows, and the machine lives longer."
+   },
+   "step": {
+    "m": "Today listen to a machine at work.",
+    "f": "Today listen to a machine at work."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "Leaves The Machine To Its Owner",
+   "f": "Leaves The Machine To Its Owner"
+  },
+  "bridge": {
+   "m": "The work is done and the machine is still in your hands. You hand it over and leave the decision.",
+   "f": "The work is done and the machine is still in your hands. You hand it over and leave the decision."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing a key to somebody at the door.",
+    "f": "A woman setting the machine on the bench, the sheet beside it."
+   },
+   "traits": [
+    {
+     "m": "You know when to leave the machine to its owner.",
+     "f": "You can tell when the machine is not yours to keep."
+    },
+    {
+     "m": "Work is a trust to you, not a possession.",
+     "f": "You hold the job as a loan."
+    },
+    {
+     "m": "You hand a thing back as you took it.",
+     "f": "It goes back the way it came."
+    },
+    {
+     "m": "You say what you did and what you did not.",
+     "f": "You name the done and the undone."
+    },
+    {
+     "m": "You leave the decision to the owner.",
+     "f": "The choice stays with whoever owns it."
+    },
+    {
+     "m": "You explain the fault before you go.",
+     "f": "The fault is explained at the door."
+    },
+    {
+     "m": "The hand that puts a thing back.",
+     "f": "You are the hand that returns it."
+    },
+    {
+     "m": "You know the limits of your hand.",
+     "f": "You know how far your hands may go."
+    },
+    {
+     "m": "You go while the machine is running.",
+     "f": "You leave with the motor turning."
+    },
+    {
+     "m": "You leave a note for whoever comes next.",
+     "f": "A note waits for the next hand."
+    },
+    {
+     "m": "You respect the owner's decision.",
+     "f": "You take the owner's call as final."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will leave a machine and nobody will know its state.",
+     "f": "The machine will go back with its state unrecorded."
+    },
+    {
+     "m": "The rumour will run that you left before finishing.",
+     "f": "Somebody will tell you that you left before finishing."
+    },
+    {
+     "m": "A machine with a fault in it will be handed over.",
+     "f": "The machine will go out carrying a fault."
+    },
+    {
+     "m": "The decision will be left and the owner will get it wrong.",
+     "f": "The call will be left to the owner and he will miss it."
+    },
+    {
+     "m": "You will want it back and have no way.",
+     "f": "Taking it back will defeat you."
+    },
+    {
+     "m": "The owner will be no wiser when you leave.",
+     "f": "The owner will still not follow when you go."
+    },
+    {
+     "m": "Nobody will be listening when the fault is explained.",
+     "f": "The fault will be explained to nobody."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "By the bench hand something back to its owner.",
+     "f": "At the bench, give a thing back to its owner."
+    },
+    {
+     "m": "Before leaving write the state of the machine.",
+     "f": "Before you go, note how the machine stands."
+    },
+    {
+     "m": "At the door explain the fault to the owner.",
+     "f": "At the door, tell the owner the fault."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine down in the bay is finished and needs to go back to its owner. Somebody says leave it here. Hand the machine over with its state.",
+     "f": "A machine down in the bay is finished and needs to go back to its owner. Somebody says leave it here. Give it back and say how it stands."
+    },
+    "love": {
+     "m": "A decision at home is not yours and nobody can say it. The talk keeps waiting. Leave the decision to the owner.",
+     "f": "A decision at home is not yours and nobody can say it. The talk keeps waiting. Let the owner make the call."
+    },
+    "pressure": {
+     "m": "When time is short everybody takes a decision that is not theirs. Somebody says wrap it up. Hand the decision to its owner.",
+     "f": "When time is short everybody takes a decision that is not theirs. Somebody says wrap it up. Give the call back to whoever owns it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The trust",
+      "f": "The trust"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The handover",
+      "f": "The handover"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave the machine to its owner on time, which is what makes work a trust and not a possession.",
+    "f": "You hand the machine back with its state written, and the owner decides."
+   },
+   "step": {
+    "m": "Today hand something back to its owner.",
+    "f": "Today hand something back to its owner."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "Hands That Come Out Clean",
+   "f": "Hands That Come Out Clean"
+  },
+  "bridge": {
+   "m": "The machine is finished and there is no mark of your hand on it. Good work, to you, is the work that does not show.",
+   "f": "The machine is finished and there is no mark of your hand on it. Good work, to you, is the work that does not show."
+  },
+  "detail": {
+   "image": {
+    "m": "A man wiping his hands on a cloth with the bench clean.",
+    "f": "A woman wiping the bench before handing the work over."
+   },
+   "traits": [
+    {
+     "m": "A bench is cleaner after your hands.",
+     "f": "The bench comes out better after you."
+    },
+    {
+     "m": "Your hands come out clean after the work.",
+     "f": "You wash the oil off before you leave."
+    },
+    {
+     "m": "The oil comes off before anybody sees it.",
+     "f": "The grease is gone before the room fills."
+    },
+    {
+     "m": "Good work needs no talk to you.",
+     "f": "You let a clean job speak for itself."
+    },
+    {
+     "m": "You put the tools back where they live.",
+     "f": "Each tool goes to its hook."
+    },
+    {
+     "m": "You work without leaving a mark.",
+     "f": "You leave no trace on the metal."
+    },
+    {
+     "m": "Clean is part of the repair to you.",
+     "f": "The tidy-up belongs to the job."
+    },
+    {
+     "m": "You cover the bench before you start.",
+     "f": "The cloth goes down before the first part."
+    },
+    {
+     "m": "You wipe your hands at the end of the job.",
+     "f": "You bring the rag out at the end."
+    },
+    {
+     "m": "The work goes over fit to touch.",
+     "f": "What you pass on can be handled."
+    },
+    {
+     "m": "Dirty work leaves a mark inside the machine.",
+     "f": "Grime inside a machine becomes a fault later."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will dirty something that was clean.",
+     "f": "Somebody will call the cleaning a waste of a good hour."
+    },
+    {
+     "m": "Somebody will say you waste time cleaning.",
+     "f": "A mark will stay behind that only you can see."
+    },
+    {
+     "m": "A mark will stay and only you will see it.",
+     "f": "The rag will come out after the job is done."
+    },
+    {
+     "m": "You will work in a place that is not yours and clean it.",
+     "f": "You will be told the tidying is not the work."
+    },
+    {
+     "m": "Cleaning will be needed before you start.",
+     "f": "A place that is not yours will get your cloth."
+    },
+    {
+     "m": "The clean will turn out to be only a look.",
+     "f": "The clean will prove to be only a surface."
+    },
+    {
+     "m": "The cleaning will tire you with no thanks.",
+     "f": "You will scrub a bench that nobody thanks you for."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today clean the work bench.",
+     "f": "Today wipe down the bench."
+    },
+    {
+     "m": "Afterwards put the tools back.",
+     "f": "Afterwards, the tools go back on the wall."
+    },
+    {
+     "m": "Before handing over wipe your hands.",
+     "f": "Before the handover, wash your hands."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine at the bench was fixed and the mark is still on the bench. Somebody says it does not matter. Wipe the mark before handing over.",
+     "f": "The machine at the bench was fixed and the mark is still on the bench. Somebody says it does not matter. Run the rag over the bench first."
+    },
+    "love": {
+     "m": "A fight at home ended and the mark is still in the talk. The talk went back to normal fast. Let the place be cleaner than it was.",
+     "f": "A fight at home ended and the mark is still in the talk. The talk went back to normal fast. Leave the room tidier than you found it."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody looks at the mark. Somebody says the mark is not a problem. Wipe the mark first.",
+     "f": "When the machine stops everybody looks at the mark. Somebody says the mark is not a problem. Get the rag out before anything else."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The clean",
+      "f": "The clean"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The mark",
+      "f": "The mark"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave work cleaner than you found it, which is what lets the next person work easy.",
+    "f": "The work goes out clean, and the next hand can lay hold of it."
+   },
+   "step": {
+    "m": "Today clean your work place before leaving.",
+    "f": "Today clean your workplace before you leave."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "Works Alone In The Workshop",
+   "f": "Works Alone In The Workshop"
+  },
+  "bridge": {
+   "m": "The workshop is empty and the door is shut. The work starts when the talk stops.",
+   "f": "The workshop is empty and the door is shut. The work starts when the talk stops."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in an empty workshop with tools around him.",
+    "f": "A woman standing in an empty workshop with the door shut."
+   },
+   "traits": [
+    {
+     "m": "You work better alone.",
+     "f": "The door shut helps your hands."
+    },
+    {
+     "m": "An empty workshop rests you.",
+     "f": "A quiet bay settles your head."
+    },
+    {
+     "m": "You shut the door and begin.",
+     "f": "You close the door and pick up the tool."
+    },
+    {
+     "m": "Talk cuts your work.",
+     "f": "Conversation breaks your thread."
+    },
+    {
+     "m": "You work for hours without noticing.",
+     "f": "The hours go by without your notice."
+    },
+    {
+     "m": "The only sound is the tool to you.",
+     "f": "The spanner is the only voice in the room."
+    },
+    {
+     "m": "You set the work up before you come in.",
+     "f": "The bench is ready before you arrive."
+    },
+    {
+     "m": "You finish what is in your hand before answering.",
+     "f": "You finish the piece before you turn round."
+    },
+    {
+     "m": "Being alone is not a problem to you.",
+     "f": "Your own company does not trouble you."
+    },
+    {
+     "m": "You keep the door shut while you work.",
+     "f": "The door stays closed through the job."
+    },
+    {
+     "m": "You like work that needs no talk.",
+     "f": "A job that asks for silence suits you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Alone, you will want somebody.",
+     "f": "The door will stay shut on people who wanted in."
+    },
+    {
+     "m": "People will call you the one who hides work.",
+     "f": "People will call you a hider of work."
+    },
+    {
+     "m": "The door will be shut on somebody who minds.",
+     "f": "The hours will go by and nobody will be told."
+    },
+    {
+     "m": "Hours will pass and nobody will know.",
+     "f": "You will need a second view halfway through."
+    },
+    {
+     "m": "You will need another view in the middle of the job.",
+     "f": "The job will go slower for the quiet."
+    },
+    {
+     "m": "Working alone will turn out slower for you.",
+     "f": "A crowd will gather on the far side of the door."
+    },
+    {
+     "m": "People will stay outside the door.",
+     "f": "You will shut the world out and lose a day."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "On the floor shut the door and work an hour.",
+     "f": "On the floor, close the door for an hour."
+    },
+    {
+     "m": "Before you start set the work up.",
+     "f": "Before you begin, lay the job out."
+    },
+    {
+     "m": "Tonight write down what you finished.",
+     "f": "Tonight put down what you got through."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The workshop has people in it and nobody is working. Somebody says let us sit and talk. Shut the door and start.",
+     "f": "The workshop has people in it and nobody is working. Somebody says let us sit and talk. Close the door and pick up the job."
+    },
+    "love": {
+     "m": "There is too much talk at home and nobody is listening. The sound has been high since morning. Take an hour alone and come back.",
+     "f": "There is too much talk at home and nobody is listening. The sound has been high since morning. Go quiet for an hour, then return."
+    },
+    "pressure": {
+     "m": "On a bad day everybody asks and the workshop stands still. Somebody says talk to them. Shut the door and start a job.",
+     "f": "On a bad day everybody asks and the workshop stands still. Somebody says talk to them. Close the door on the talk and begin."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The workshop",
+      "f": "The workshop"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The door",
+      "f": "The door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You work better with the door shut, which is what gets the job finished on time.",
+    "f": "You work best with the door shut, and the job finishes on time."
+   },
+   "step": {
+    "m": "Today shut the door and work an hour.",
+    "f": "Today shut the door and work an hour."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "Repairs Instead Of Throwing Away",
+   "f": "Repairs Instead Of Throwing Away"
+  },
+  "bridge": {
+   "m": "An old machine and somebody says throw it out and buy new. You see what still runs inside it.",
+   "f": "An old machine and somebody says throw it out and buy new. You see what still runs inside it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with an old machine on the bench and the new part beside him.",
+    "f": "A woman at an old machine with the part in her hand."
+   },
+   "traits": [
+    {
+     "m": "You repair before you think of new.",
+     "f": "The mending comes before the shopping."
+    },
+    {
+     "m": "An old thing has value to you.",
+     "f": "Age adds worth in your eyes."
+    },
+    {
+     "m": "You see what can be mended in what broke.",
+     "f": "You spot the part that will survive."
+    },
+    {
+     "m": "Throwing away is your last answer.",
+     "f": "The bin is your final resort."
+    },
+    {
+     "m": "You buy a part instead of the whole thing.",
+     "f": "You pay for the piece, not the machine."
+    },
+    {
+     "m": "You know the difference in cost.",
+     "f": "You can weigh a repair against a purchase."
+    },
+    {
+     "m": "You repair for other people too.",
+     "f": "You mend other people's things as well."
+    },
+    {
+     "m": "A broken thing hurts you.",
+     "f": "A thing left broken pulls at you."
+    },
+    {
+     "m": "You prefer the old one that has been mended.",
+     "f": "The mended one suits you better than the new."
+    },
+    {
+     "m": "You ask the age before you throw.",
+     "f": "You ask how old it is before the bin."
+    },
+    {
+     "m": "You teach somebody to mend instead of throwing.",
+     "f": "You show somebody the repair before the bin."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will repair something that is not worth it.",
+     "f": "The repair will cost more than the new one."
+    },
+    {
+     "m": "It will be said that you keep broken things.",
+     "f": "The rumour will run that you keep broken things."
+    },
+    {
+     "m": "You will repair a thing and it will cost more than new.",
+     "f": "You will mend a thing that is not worth it."
+    },
+    {
+     "m": "Whatever people bin will follow you home.",
+     "f": "What people throw out will end up on your bench."
+    },
+    {
+     "m": "A thing will be repaired and turn out not to be yours.",
+     "f": "You will take on a machine that is not yours."
+    },
+    {
+     "m": "A thing thrown out will be missed later.",
+     "f": "Something you binned will be wanted back."
+    },
+    {
+     "m": "A repair will take your time with no thanks.",
+     "f": "The repair will eat an evening with no thanks."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "After the call repair something that was going out.",
+     "f": "After the call, save something from the bin."
+    },
+    {
+     "m": "Before throwing ask how old it is.",
+     "f": "Before the bin, ask its age."
+    },
+    {
+     "m": "Instead of new buy the part.",
+     "f": "Buy the piece rather than the machine."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "An old machine in the workshop and somebody says throw it out and buy new. The cost is high. Study what can be repaired first.",
+     "f": "An old machine in the workshop and somebody says throw it out and buy new. The cost is high. See what is worth mending before you spend."
+    },
+    "love": {
+     "m": "An old relationship and somebody says it is over. The talk has gone thin. Learn what changed first.",
+     "f": "An old relationship and somebody says it is over. The talk has gone thin. Find out what shifted before you decide."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says throw it out. The machine still has life in it. Examine the machine from inside.",
+     "f": "At the loud moment everybody says throw it out. The machine still has life in it. Open it up and look at the parts."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The repair",
+      "f": "The repair"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The old thing",
+      "f": "The old thing"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You repair what people throw out, which is what makes a thing outlast its owner.",
+    "f": "You mend what others throw out, and a thing outlasts its owner."
+   },
+   "step": {
+    "m": "Today repair something that was going out.",
+    "f": "Today mend something that was going out."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "Changes The Design",
+   "f": "Changes The Design"
+  },
+  "bridge": {
+   "m": "The design in front of you works but something about it sits wrong. Your hand moves it in your head.",
+   "f": "The design in front of you works but something about it sits wrong. Your hand moves it in your head."
+  },
+  "detail": {
+   "image": {
+    "m": "A man drawing a small change on paper.",
+    "f": "A woman with the sheet in front of her and a pencil in her hand."
+   },
+   "traits": [
+    {
+     "m": "You change the design before you fit it.",
+     "f": "You redraw the shape before you build."
+    },
+    {
+     "m": "A shape is not sacred to you.",
+     "f": "No outline is fixed for you."
+    },
+    {
+     "m": "You see the thing better in your head.",
+     "f": "The improved version lives in your mind."
+    },
+    {
+     "m": "You change one small thing and it tells.",
+     "f": "One small change shows in the whole."
+    },
+    {
+     "m": "You ask why it was built this way.",
+     "f": "You want to know what the shape was for."
+    },
+    {
+     "m": "You try the change on paper first.",
+     "f": "You draw the change before you cut it."
+    },
+    {
+     "m": "A change is not a break to you.",
+     "f": "Altering a thing does not spoil it."
+    },
+    {
+     "m": "You respect the maker before you alter it.",
+     "f": "You honour the builder before you alter his work."
+    },
+    {
+     "m": "You explain a change with a drawing.",
+     "f": "You sketch the change to explain it."
+    },
+    {
+     "m": "You keep the old design where it is.",
+     "f": "The old drawing stays on the wall."
+    },
+    {
+     "m": "You know a change from a wreck.",
+     "f": "You can tell an improvement from a ruin."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will change something and it will come out wrong.",
+     "f": "The change will come out wrong on the first pass."
+    },
+    {
+     "m": "People will decide you change everything.",
+     "f": "Somebody will say you cannot leave a thing alone."
+    },
+    {
+     "m": "You will change a design and no one will see why.",
+     "f": "You will alter a design and nobody will see why."
+    },
+    {
+     "m": "Something will break while the change goes in.",
+     "f": "You will break a thing that was in order."
+    },
+    {
+     "m": "A change will be made and turn out unnecessary.",
+     "f": "Your pencil will land on somebody else's drawing."
+    },
+    {
+     "m": "Somebody's design will get your hands on it.",
+     "f": "The same change will be made a second time."
+    },
+    {
+     "m": "A second pass at the change will be needed.",
+     "f": "A thing that worked will be changed anyway."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Before the bus change one small thing in a design.",
+     "f": "Before the bus, redraw one small thing."
+    },
+    {
+     "m": "Before building draw the change.",
+     "f": "Before you build, sketch the change."
+    },
+    {
+     "m": "By asking find why it was built so.",
+     "f": "Ask why it was made this way."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "An old design in the bay causes a problem every month. Somebody says leave it as it is. Examine one small thing in the design.",
+     "f": "An old design in the bay causes a problem every month. Somebody says leave it as it is. Look at one small part of the drawing."
+    },
+    "love": {
+     "m": "A way of doing things at home that everybody learned and nobody questions. Somebody says not now. Understand why the way exists.",
+     "f": "A way of doing things at home that everybody learned and nobody questions. Somebody says not now. Work out where the habit came from."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody says the design is wrong. The design is not always the cause. Try one change only.",
+     "f": "When a thing seizes everybody says the design is wrong. The design is not always the cause. Make a single change and watch it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The design",
+      "f": "The design"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The change",
+      "f": "The change"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You change the small thing that tells, which is what makes the work run better.",
+    "f": "You change the small thing that tells, and the work runs better for it."
+   },
+   "step": {
+    "m": "Today change one small thing in a design.",
+    "f": "Today change one small thing in a design."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "Works Under Pressure",
+   "f": "Works Under Pressure"
+  },
+  "bridge": {
+   "m": "A handover in two hours and three jobs standing. Your hands speed up and a mistake is not allowed.",
+   "f": "A handover in two hours and three jobs standing. Your hands speed up and a mistake is not allowed."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in the middle of too much work with the clock in front of him.",
+    "f": "A woman at the bench with the work piled high."
+   },
+   "traits": [
+    {
+     "m": "You work better when the time is short.",
+     "f": "A close deadline sharpens your hands."
+    },
+    {
+     "m": "Pressure shows you the order of things.",
+     "f": "The rush puts the work in order for you."
+    },
+    {
+     "m": "You drop what is not important.",
+     "f": "The small jobs fall away first."
+    },
+    {
+     "m": "Your hands speed up without a mistake.",
+     "f": "Your fingers go faster and stay true."
+    },
+    {
+     "m": "You cut the job into steps.",
+     "f": "You break the work into pieces."
+    },
+    {
+     "m": "You know what has to finish first.",
+     "f": "You know which job leads."
+    },
+    {
+     "m": "Your talk goes quiet under pressure.",
+     "f": "You stop talking when the clock is close."
+    },
+    {
+     "m": "You work without saying anything.",
+     "f": "You work in silence until it is done."
+    },
+    {
+     "m": "You ask for help at the right moment.",
+     "f": "You call for a hand at the right minute."
+    },
+    {
+     "m": "Pressure is not fear to you.",
+     "f": "The rush does not frighten you."
+    },
+    {
+     "m": "You finish the job in time.",
+     "f": "The job lands before the hour."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Under pressure a slip will come.",
+     "f": "A slip will come out of the hurry."
+    },
+    {
+     "m": "People will hold that you rush.",
+     "f": "The word will be that you rush the work."
+    },
+    {
+     "m": "A day will end with nothing remembered.",
+     "f": "The hours will run out before the pile does."
+    },
+    {
+     "m": "The hours will run out before you keep up.",
+     "f": "You will forget one thing while running."
+    },
+    {
+     "m": "A job will stand half done at bedtime.",
+     "f": "More will be asked of you in fewer hours."
+    },
+    {
+     "m": "The fault will fall in the last thing.",
+     "f": "You will drop something that mattered."
+    },
+    {
+     "m": "The effort will pass unseen.",
+     "f": "The pressure will feel bigger than the job."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today start with the hardest thing.",
+     "f": "Today take the hardest job first."
+    },
+    {
+     "m": "In a list write what must finish first.",
+     "f": "Write what must finish first in a list."
+    },
+    {
+     "m": "Before running take two minutes.",
+     "f": "Before the rush, sit for two minutes."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A handover in two hours on the floor and three jobs standing. Somebody says it cannot be done. Start with the hardest thing first.",
+     "f": "A handover in two hours on the floor and three jobs standing. Somebody says it cannot be done. Take the hardest job first."
+    },
+    "love": {
+     "m": "A tight week at home and nobody has time. The talk has gone short. Examine what is not urgent.",
+     "f": "A tight week at home and nobody has time. The talk has gone short. Look at what can wait."
+    },
+    "pressure": {
+     "m": "In the middle of the job the clock runs and the pressure grows. Somebody says wait a little. Cut the job into two steps.",
+     "f": "In the middle of the job the clock runs and the pressure grows. Somebody says wait a little. Split the work in two."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The pressure",
+      "f": "The pressure"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The time",
+      "f": "The time"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You work better when the time is short, which is what puts pressure on your side.",
+    "f": "You work better against the clock, and the pressure lands on your side."
+   },
+   "step": {
+    "m": "Today start with the hardest thing you have.",
+    "f": "Today start with the hardest thing you have."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "Learns From The Error",
+   "f": "Learns From The Error"
+  },
+  "bridge": {
+   "m": "The same error came back a third time. You go back to the error to understand it.",
+   "f": "The same error came back a third time. You go back to the error to understand it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in front of an old part, writing on paper.",
+    "f": "A woman with the part that failed in front of her."
+   },
+   "traits": [
+    {
+     "m": "You ask where the error was after it happens.",
+     "f": "You go looking for the slip once it is done."
+    },
+    {
+     "m": "An error is a lesson to you, not an end.",
+     "f": "A mistake is a teacher in your book."
+    },
+    {
+     "m": "You write what you understood from it.",
+     "f": "You put the lesson on the page."
+    },
+    {
+     "m": "You go back to the same thing to set it right.",
+     "f": "You return to the piece and fix it."
+    },
+    {
+     "m": "You know the error that keeps coming.",
+     "f": "You can name the mistake that returns."
+    },
+    {
+     "m": "You say exactly what happened.",
+     "f": "You give the account without softening it."
+    },
+    {
+     "m": "You let the error show before you fix it.",
+     "f": "You leave the fault visible first."
+    },
+    {
+     "m": "You tell your error from somebody else's.",
+     "f": "You can hold your share apart from theirs."
+    },
+    {
+     "m": "You learn without being shamed.",
+     "f": "No shame sticks to you from a mistake."
+    },
+    {
+     "m": "You explain the error to whoever comes next.",
+     "f": "You pass the lesson to the next hand."
+    },
+    {
+     "m": "You keep the old parts to remember.",
+     "f": "The broken piece stays on the shelf as a reminder."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will make the same error again.",
+     "f": "The same error will come back a third time."
+    },
+    {
+     "m": "The rumour will run that you redo the same work.",
+     "f": "It will be said that you redo the same work."
+    },
+    {
+     "m": "The lesson will arrive after the time for it.",
+     "f": "You will understand the lesson a week late."
+    },
+    {
+     "m": "The slip will come with people watching.",
+     "f": "The slip will come in front of people."
+    },
+    {
+     "m": "Somebody will be needed to point the error out.",
+     "f": "You will need somebody to point the error out."
+    },
+    {
+     "m": "A fix will go in without the cause being known.",
+     "f": "The error will be fixed without being understood."
+    },
+    {
+     "m": "You will spot the mistake once it has left your hands.",
+     "f": "The mistake will show up after the handover."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "In the hall go back to something you got wrong.",
+     "f": "In the hall, return to a thing you got wrong."
+    },
+    {
+     "m": "On paper write the lesson you took.",
+     "f": "Write the lesson you took on paper."
+    },
+    {
+     "m": "With somebody ask who slipped before you.",
+     "f": "Ask who made the mistake before you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "An error came back a third time at the bench and nobody knows why. Somebody says that is how it goes. Search for the error first.",
+     "f": "An error came back a third time at the bench and nobody knows why. Somebody says that is how it goes. Go after the mistake before anything else."
+    },
+    "love": {
+     "m": "A fight at home keeps opening with the same words. Somebody says that is how they are. Notice the word that opens the fight.",
+     "f": "A fight at home keeps opening with the same words. Somebody says that is how they are. Find the sentence the fight starts on."
+    },
+    "pressure": {
+     "m": "When time is short everybody says the error is done and gone. The error keeps coming. Write the error before you forget it.",
+     "f": "When time is short everybody says the error is done and gone. The error keeps coming. Put the mistake on paper now."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The error",
+      "f": "The error"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The lesson",
+      "f": "The lesson"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You go back to the error until you understand it, which is what stops it coming back.",
+    "f": "You go back to the mistake until you understand it, and it stops returning."
+   },
+   "step": {
+    "m": "Today go back to something you got wrong.",
+    "f": "Today go back to something you got wrong."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "Shows Somebody How It Is Done",
+   "f": "Shows Somebody How It Is Done"
+  },
+  "bridge": {
+   "m": "Somebody is standing beside you and wants to learn the job. Your hands work and he watches.",
+   "f": "Somebody is standing beside you and wants to learn the job. Your hands work and he watches."
+  },
+  "detail": {
+   "image": {
+    "m": "A man working with somebody beside him, watching his hands.",
+    "f": "A woman holding the tool with somebody beside her."
+   },
+   "traits": [
+    {
+     "m": "You show with your hands, not with talk.",
+     "f": "Your hands do the explaining at the bench."
+    },
+    {
+     "m": "The explanation happens on the machine for you.",
+     "f": "The machine is where you teach."
+    },
+    {
+     "m": "Somebody tries before you explain anything.",
+     "f": "You let them have a go first."
+    },
+    {
+     "m": "You stop when somebody slips and explain.",
+     "f": "A fumble is your cue to speak."
+    },
+    {
+     "m": "Your patience with a learner is long.",
+     "f": "A slow learner does not wear you out."
+    },
+    {
+     "m": "The small step comes first.",
+     "f": "The little step comes before the big one."
+    },
+    {
+     "m": "You allow the learner a mistake.",
+     "f": "You leave room for their slip."
+    },
+    {
+     "m": "You are glad when somebody works it out alone.",
+     "f": "Their own discovery gladdens you."
+    },
+    {
+     "m": "You explain a thing once.",
+     "f": "One telling is enough for you."
+    },
+    {
+     "m": "You show the fault, not the finished job.",
+     "f": "You point at the fault, never the showpiece."
+    },
+    {
+     "m": "You like the one who asks while trying.",
+     "f": "The one who asks mid-job wins your favour."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will teach somebody and he will not follow.",
+     "f": "Somebody will not follow the first showing."
+    },
+    {
+     "m": "Somebody will say you hurry the learner.",
+     "f": "You will hurry the learner without meaning to."
+    },
+    {
+     "m": "The explanation will be gone from his head by morning.",
+     "f": "A thing explained once will be forgotten."
+    },
+    {
+     "m": "You will let somebody try and he will break something.",
+     "f": "You will watch somebody break a part."
+    },
+    {
+     "m": "The same thing will be explained ten times.",
+     "f": "The same step will come up ten times."
+    },
+    {
+     "m": "The learner will end up teaching you.",
+     "f": "Your student will turn teacher on you."
+    },
+    {
+     "m": "The learner will pass you one day.",
+     "f": "A day will come when the learner passes you."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "By the window show somebody one small step.",
+     "f": "At the window, show a single step."
+    },
+    {
+     "m": "Before explaining let somebody try.",
+     "f": "Before any explanation, let them try."
+    },
+    {
+     "m": "In a list write the steps down.",
+     "f": "Write the steps down in a list."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A new person in the back room is standing beside you and wants to learn the machine. Somebody says explain it fast. Teach the first step on the machine.",
+     "f": "A new person in the back room is standing beside you and wants to learn the machine. Somebody says explain it fast. Show the first step with your hands."
+    },
+    "love": {
+     "m": "Somebody at home wants to learn a thing and the time is bad. The talk about work is too much. Show the first step only.",
+     "f": "Somebody at home wants to learn a thing and the time is bad. The talk about work is too much. Give them one step and stop."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody looks for somebody who knows. Somebody says there is no time to explain. Teach the step to whoever is beside you.",
+     "f": "When the machine stops everybody looks for somebody who knows. Somebody says there is no time to explain. Show whoever is nearest the one step."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The teaching",
+      "f": "The teaching"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The hand",
+      "f": "The hand"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You show with your hands before you speak, which is what leaves somebody able to do it alone.",
+    "f": "You show with your hands, and somebody leaves able to do it alone."
+   },
+   "step": {
+    "m": "Today show somebody one small step.",
+    "f": "Today show somebody one small step."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "Puts It Back Together",
+   "f": "Puts It Back Together"
+  },
+  "bridge": {
+   "m": "The parts are all on the bench and the machine is empty. Going back is harder than taking apart.",
+   "f": "The parts are all on the bench and the machine is empty. Going back is harder than taking apart."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in front of a stripped machine with a picture in his hand.",
+    "f": "A woman with the parts laid out in order in front of her."
+   },
+   "traits": [
+    {
+     "m": "You put it back in the order it came apart.",
+     "f": "The rebuild follows the order you took."
+    },
+    {
+     "m": "Your memory holds the parts.",
+     "f": "The pieces live in your head."
+    },
+    {
+     "m": "You fit the last one off first.",
+     "f": "You seat the last piece out first."
+    },
+    {
+     "m": "A screw left over catches your eye.",
+     "f": "A spare screw on the bench stops you."
+    },
+    {
+     "m": "You run the machine before you close it.",
+     "f": "You start it before the cover goes on."
+    },
+    {
+     "m": "You know a part by where it sat.",
+     "f": "You know each piece by its place."
+    },
+    {
+     "m": "Going back is part of the job to you.",
+     "f": "The rebuilding belongs to the work."
+    },
+    {
+     "m": "You keep the pictures in front of you.",
+     "f": "The photos stay propped against the vice."
+    },
+    {
+     "m": "You count the steps backwards.",
+     "f": "You tally the steps in reverse."
+    },
+    {
+     "m": "You feel the part that does not sit.",
+     "f": "A piece that will not seat tells you."
+    },
+    {
+     "m": "You finish the fitting and test it twice.",
+     "f": "The fitting ends with two trials."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will put it back and find a screw left over.",
+     "f": "A screw will be left on the bench at the end."
+    },
+    {
+     "m": "The word will be that you lost a part.",
+     "f": "Somebody will accuse you of losing a part."
+    },
+    {
+     "m": "One piece will go in the wrong way.",
+     "f": "One piece will end up in backwards."
+    },
+    {
+     "m": "You will close the machine with a screw outside.",
+     "f": "The cover will go on with a screw outside."
+    },
+    {
+     "m": "The job will start over from the beginning.",
+     "f": "You will start the whole job over."
+    },
+    {
+     "m": "A step will come back to you that was never done.",
+     "f": "A step will be remembered that was never there."
+    },
+    {
+     "m": "Getting back will need the old photograph.",
+     "f": "The old picture will be needed to get back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today take a picture before you open.",
+     "f": "Today photograph the thing before you open it."
+    },
+    {
+     "m": "On the bench order the parts as they came off.",
+     "f": "Order the parts on the bench as they came off."
+    },
+    {
+     "m": "Before closing start it before closing.",
+     "f": "Run it before the cover goes back."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine in the bay is stripped and the parts are on the bench. Somebody says it will not go back. Check the pictures before you start.",
+     "f": "The machine in the bay is stripped and the parts are on the bench. Somebody says it will not go back. Look at the photos first."
+    },
+    "love": {
+     "m": "A fight at home took a lot of words apart and going back is hard. Somebody says let it go. Go back one step at a time.",
+     "f": "A fight at home took a lot of words apart and going back is hard. Somebody says let it go. Take it a step at a time."
+    },
+    "pressure": {
+     "m": "On a bad day everybody says the machine will not come back. The parts are all there. Close the screws in order.",
+     "f": "On a bad day everybody says the machine will not come back. The parts are all there. Fit the screws one after another."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The fitting",
+      "f": "The fitting"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The part",
+      "f": "The part"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You put a thing back as it was, which is what finishes a job with no parts left over.",
+    "f": "You put a thing back as it was, and no part is left over."
+   },
+   "step": {
+    "m": "Today put back something you took apart.",
+    "f": "Today put back something you took apart."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "Hates Something Not Right",
+   "f": "Hates Something Not Right"
+  },
+  "bridge": {
+   "m": "The job is done but something has leaned half a centimetre. Your eye will not pass it.",
+   "f": "The job is done but something has leaned half a centimetre. Your eye will not pass it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing beside the work, looking at the lean.",
+    "f": "A woman holding a rule, the cover in front of her."
+   },
+   "traits": [
+    {
+     "m": "You see what is not right fast.",
+     "f": "A wrong line jumps at you at once."
+    },
+    {
+     "m": "A small lean catches your eye.",
+     "f": "A tilt of two degrees stops you."
+    },
+    {
+     "m": "You redo work that is not straight.",
+     "f": "You take apart anything crooked."
+    },
+    {
+     "m": "Order is not a luxury to you.",
+     "f": "Straight lines are basic to you."
+    },
+    {
+     "m": "You measure in millimetres.",
+     "f": "Your rule reads in millimetres."
+    },
+    {
+     "m": "A thing that leans annoys you.",
+     "f": "A leaning shelf irritates you."
+    },
+    {
+     "m": "You set a thing right before handing it over.",
+     "f": "The correction happens before the handover."
+    },
+    {
+     "m": "You know right from good enough.",
+     "f": "You can tell correct from close enough."
+    },
+    {
+     "m": "You feel a fault from far off.",
+     "f": "A defect reaches you across the room."
+    },
+    {
+     "m": "You put the work down when it is right.",
+     "f": "You set the tool down once it is true."
+    },
+    {
+     "m": "Being exact is not a sickness to you.",
+     "f": "Exactness is a habit, not an illness."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will redo work and nobody will see the difference.",
+     "f": "The work will be redone and nobody will see it."
+    },
+    {
+     "m": "It will be said that you fuss over nothing.",
+     "f": "The rumour will run that you make a fuss over nothing."
+    },
+    {
+     "m": "A small thing will take all of you.",
+     "f": "A small thing will take your whole evening."
+    },
+    {
+     "m": "You will redo work that was already right.",
+     "f": "You will take apart a piece that was already right."
+    },
+    {
+     "m": "What you notice will pass everybody else by.",
+     "f": "Nobody will see what your eye sees."
+    },
+    {
+     "m": "An hour will go on a single millimetre.",
+     "f": "A millimetre will cost you an hour."
+    },
+    {
+     "m": "Something not right will go out and you will regret it.",
+     "f": "The work will go out wrong and you will regret it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Before bed set one leaning thing straight.",
+     "f": "Before bed, straighten the one thing that leans."
+    },
+    {
+     "m": "With a rule measure before you hand over.",
+     "f": "Use a rule before the handover."
+    },
+    {
+     "m": "With other eyes let somebody check the work.",
+     "f": "Let somebody else check the work."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The job at the machine is finished and the cover leans a little. Somebody says nobody sees it. Open the cover and set it straight.",
+     "f": "The job at the machine is finished and the cover leans a little. Somebody says nobody sees it. Take the cover off and level it."
+    },
+    "love": {
+     "m": "Something at home is not right and nobody says it. Everybody steps around it. Write down what is not right.",
+     "f": "Something at home is not right and nobody says it. Everybody steps around it. Put the wrong thing on paper."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says there is no time to set it right. The lean is still there. Set the lean before handing over.",
+     "f": "At the loud moment everybody says there is no time to set it right. The lean is still there. Level it before the handover."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The setting",
+      "f": "The setting"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The lean",
+      "f": "The lean"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You set a thing right before you hand it over, which is what makes the work last years.",
+    "f": "You set a thing true before it leaves your hands, and the work lasts years."
+   },
+   "step": {
+    "m": "Today set one leaning thing straight.",
+    "f": "Today set one leaning thing straight."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "Builds Something Out Of Parts",
+   "f": "Builds Something Out Of Parts"
+  },
+  "bridge": {
+   "m": "The parts left over from an old job are in a box. You see something else in them.",
+   "f": "The parts left over from an old job are in a box. You see something else in them."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with different parts on the bench, building from them.",
+    "f": "A woman with spare parts in a row in front of her."
+   },
+   "traits": [
+    {
+     "m": "You see the other thing in the parts.",
+     "f": "Another object hides in the pile for you."
+    },
+    {
+     "m": "Leftovers are material to you, not rubbish.",
+     "f": "The offcuts are stock to you."
+    },
+    {
+     "m": "You build from what is there, not what is missing.",
+     "f": "You work with what the bench holds."
+    },
+    {
+     "m": "You try a part where it does not belong.",
+     "f": "You put a piece where it was never meant to go."
+    },
+    {
+     "m": "An old box is a treasure to you.",
+     "f": "An old crate is a find."
+    },
+    {
+     "m": "You join two things that have nothing to do with each other.",
+     "f": "You marry two parts that never met."
+    },
+    {
+     "m": "You start with no drawing.",
+     "f": "You begin without a plan."
+    },
+    {
+     "m": "The shape shows while you build.",
+     "f": "The form arrives as you work."
+    },
+    {
+     "m": "You are glad about a thing never made before.",
+     "f": "A thing nobody has built gladdens you."
+    },
+    {
+     "m": "You leave the spare parts to whoever comes next.",
+     "f": "The leftovers go to the next hand."
+    },
+    {
+     "m": "Building is play to you, not work.",
+     "f": "Making things is play in your hands."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will build a thing that nobody recognises.",
+     "f": "A thing nobody recognises will come off your bench."
+    },
+    {
+     "m": "Somebody will tell you that you hoard junk.",
+     "f": "Somebody will call your shelf a junk pile."
+    },
+    {
+     "m": "You will build a thing and it will be no use.",
+     "f": "You will build a thing with no use."
+    },
+    {
+     "m": "A part will be needed and not found.",
+     "f": "A part will be missing when you want it."
+    },
+    {
+     "m": "The job will split you between two things.",
+     "f": "You will be split between two jobs."
+    },
+    {
+     "m": "The finished thing will not be what was in your head.",
+     "f": "The thing will not look like the picture in your head."
+    },
+    {
+     "m": "Half a thing will be left standing.",
+     "f": "Half of it will stand unfinished."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "At midday build something from spare parts.",
+     "f": "At midday, make something from the spares."
+    },
+    {
+     "m": "On the bench put the parts side by side and look.",
+     "f": "Put the parts side by side on the bench and look."
+    },
+    {
+     "m": "Anywhere try a part where it does not belong.",
+     "f": "Put a piece where it was never meant to go."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A box of spare parts in the workshop has sat for years and nobody uses it. Somebody says throw it out. Look at the parts in the box.",
+     "f": "A box of spare parts in the workshop has sat for years and nobody uses it. Somebody says throw it out. Tip the box out and look."
+    },
+    "love": {
+     "m": "Two things at home broke and neither is any use alone. Somebody says throw both out. Study what holds them together.",
+     "f": "Two things at home broke and neither is any use alone. Somebody says throw both out. See what joins the two."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody says there are no parts. The parts are there, just not where they should be. Check the box first.",
+     "f": "When a thing seizes everybody says there are no parts. The parts are there, just not where they should be. Go to the box of spares first."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The building",
+      "f": "The building"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The material",
+      "f": "The material"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You build from what is around you, which is what keeps a job from stopping on one part.",
+    "f": "You build from what is around you, and the job does not stop for one part."
+   },
+   "step": {
+    "m": "Today build something from spare parts.",
+    "f": "Today build something from spare parts."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "Trusts His Own Hand",
+   "f": "Trusts His Own Hand"
+  },
+  "bridge": {
+   "m": "No drawing and nobody beside you. Your hand is the one that knows how to do it.",
+   "f": "No drawing and nobody beside you. Your hand is the one that knows how to do it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man working without looking at any paper.",
+    "f": "A woman whose hands are working and whose mind is far off."
+   },
+   "traits": [
+    {
+     "m": "Your hand knows before you think.",
+     "f": "Your fingers decide before your mind."
+    },
+    {
+     "m": "You work without looking.",
+     "f": "Your eyes are elsewhere while you work."
+    },
+    {
+     "m": "Confidence comes to you from work, not talk.",
+     "f": "Your certainty grew out of practice."
+    },
+    {
+     "m": "You let your hand pick the part.",
+     "f": "The right piece finds your fingers."
+    },
+    {
+     "m": "You know a thing is right without measuring.",
+     "f": "You feel the fit without a rule."
+    },
+    {
+     "m": "Your hand is faster than an explanation.",
+     "f": "Your hands outrun any words."
+    },
+    {
+     "m": "You work at ease.",
+     "f": "The work goes easily for you."
+    },
+    {
+     "m": "You take your own hand's mistake.",
+     "f": "You own the slip your hand makes."
+    },
+    {
+     "m": "Your experience lives in your fingers.",
+     "f": "Years of work sit in your fingertips."
+    },
+    {
+     "m": "You trust yourself and do not ask much.",
+     "f": "You lean on yourself and ask little."
+    },
+    {
+     "m": "You feel a part at the first touch.",
+     "f": "One touch tells you the piece."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will trust your hand and slip.",
+     "f": "Your hand will slip once and cost you."
+    },
+    {
+     "m": "People will hold that you take nobody's view.",
+     "f": "The word will be that you listen to nobody."
+    },
+    {
+     "m": "Working alone will leave you wanting a second look.",
+     "f": "You will work alone and want a second pair of eyes."
+    },
+    {
+     "m": "You will hand over work nobody checked.",
+     "f": "The work will go out unchecked."
+    },
+    {
+     "m": "Your hand will fail you once.",
+     "f": "Confidence will not be enough one day."
+    },
+    {
+     "m": "Confidence will turn out not to be enough.",
+     "f": "You will work fast and forget a step."
+    },
+    {
+     "m": "Speed will make you forget something.",
+     "f": "Your own hand will fail you at the worst hour."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "In the quiet work something with your hands, no paper.",
+     "f": "In the quiet, use your hands and no paper."
+    },
+    {
+     "m": "Before starting let your hand pick the part.",
+     "f": "Before you start, let your fingers choose."
+    },
+    {
+     "m": "Afterwards check your own work.",
+     "f": "Afterwards, give your own work a look."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "There is no drawing in the bay and the machine in front of you needs a part. Somebody says wait for the plan. Start with what your hand knows.",
+     "f": "There is no drawing in the bay and the machine in front of you needs a part. Somebody says wait for the plan. Begin from what your fingers remember."
+    },
+    "love": {
+     "m": "A moment at home needs an answer without much talk. Somebody says ask somebody. Take your own decision.",
+     "f": "A moment at home needs an answer without much talk. Somebody says ask somebody. Make the call yourself."
+    },
+    "pressure": {
+     "m": "In the middle of the job the time runs and nobody helps. The work is all in your hands. Listen to your hand and start.",
+     "f": "In the middle of the job the time runs and nobody helps. The work is all in your hands. Trust your hands and begin."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The hand",
+      "f": "The hand"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The trust",
+      "f": "The trust"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You trust your hand because it has worked a lot, which is what lets a job run with no drawing.",
+    "f": "You trust your hand, and the job runs without a drawing."
+   },
+   "step": {
+    "m": "Today work something with your hands, no paper.",
+    "f": "Today work something with your hands, no paper."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "Lets The Fault Show",
+   "f": "Lets The Fault Show"
+  },
+  "bridge": {
+   "m": "The fault in the machine is hidden under the cover. You let it show before you fix it.",
+   "f": "The fault in the machine is hidden under the cover. You let it show before you fix it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with the cover open, leaving the fault visible.",
+    "f": "A woman with the light on the fault in the machine."
+   },
+   "traits": [
+    {
+     "m": "You let the fault show first.",
+     "f": "You bring the fault to light first."
+    },
+    {
+     "m": "Hiding is worse than the fault to you.",
+     "f": "A covered fault troubles you more than the fault."
+    },
+    {
+     "m": "You show the fault to the owner.",
+     "f": "You put the defect in front of whoever owns it."
+    },
+    {
+     "m": "You tell a small fault from a big one.",
+     "f": "You can weigh one defect against another."
+    },
+    {
+     "m": "You write the fault down before you mend it.",
+     "f": "The fault goes on paper before the repair."
+    },
+    {
+     "m": "Light on a fault rests you.",
+     "f": "Seeing the damage clearly calms you."
+    },
+    {
+     "m": "You leave the machine open until somebody sees.",
+     "f": "The cover stays off until a witness comes."
+    },
+    {
+     "m": "Honesty at work is not talk to you.",
+     "f": "Telling the truth about a job is a habit."
+    },
+    {
+     "m": "You know the fault that hides itself.",
+     "f": "You can spot the defect that conceals itself."
+    },
+    {
+     "m": "You carry how people look at a fault.",
+     "f": "You hold the way people take bad news."
+    },
+    {
+     "m": "You like work that is out in the open.",
+     "f": "Open work suits you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will show a fault and the work will stop.",
+     "f": "The fault will be shown and the work will stop."
+    },
+    {
+     "m": "The rumour will run that you honesty frightens people.",
+     "f": "Your honesty will frighten people off."
+    },
+    {
+     "m": "A big fault will be left to show at the wrong time.",
+     "f": "A big fault will show at the wrong hour."
+    },
+    {
+     "m": "You will have to explain a fault that is not yours.",
+     "f": "A fault that is not yours will need explaining."
+    },
+    {
+     "m": "A fault will appear while your back is turned.",
+     "f": "A fault will turn up while you are away."
+    },
+    {
+     "m": "One fault will be hidden and regretted.",
+     "f": "You will bury one fault and be sorry."
+    },
+    {
+     "m": "The fault will be shown and left unmended.",
+     "f": "The fault will stay open and unmended."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today show a fault in something you own.",
+     "f": "Today let a fault in your own thing show."
+    },
+    {
+     "m": "Before mending write the fault down.",
+     "f": "Before the repair, put the fault on paper."
+    },
+    {
+     "m": "Open leave the machine open for somebody.",
+     "f": "Leave the cover off so somebody sees."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine in the corner has a hidden fault and somebody wants it closed and handed over. Somebody says nobody will notice. Open the cover and leave the fault out.",
+     "f": "A machine in the corner has a hidden fault and somebody wants it closed and handed over. Somebody says nobody will notice. Take the cover off and show the damage."
+    },
+    "love": {
+     "m": "Something at home is broken and nobody talks about it. Nobody says the word for it. Leave the broken thing in view.",
+     "f": "Something at home is broken and nobody talks about it. Nobody says the word for it. Put the broken thing where it can be seen."
+    },
+    "pressure": {
+     "m": "When time is short everybody closes and hands over. The fault is still inside the machine. Open the cover before you hand over.",
+     "f": "When time is short everybody closes and hands over. The fault is still inside the machine. Lift the cover before the handover."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The fault",
+      "f": "The fault"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The light",
+      "f": "The light"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You let the fault show in its moment, which is what makes the work mend once.",
+    "f": "You let the fault show, and the work mends once."
+   },
+   "step": {
+    "m": "Today let a fault in your work show.",
+    "f": "Today let a fault in your work show."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "Understands The Machine That Understands Him",
+   "f": "Understands The Machine That Understands Him"
+  },
+  "bridge": {
+   "m": "The machine answers your hand before you touch it. The thing has gone both ways.",
+   "f": "The machine answers your hand before you touch it. The thing has gone both ways."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in front of a running machine that moves by itself.",
+    "f": "A woman at a running machine, moving with it."
+   },
+   "traits": [
+    {
+     "m": "You understand the machine with no words.",
+     "f": "You and the machine talk without speech."
+    },
+    {
+     "m": "The machine knows your hand.",
+     "f": "It answers your fingers."
+    },
+    {
+     "m": "You know what it needs before it says.",
+     "f": "You feel its needs before any signal."
+    },
+    {
+     "m": "Working with it is a conversation to you.",
+     "f": "The job is a talk between you."
+    },
+    {
+     "m": "You feel the machine when it tires.",
+     "f": "You sense its weariness in your palm."
+    },
+    {
+     "m": "You hear the machine thinking.",
+     "f": "You catch the sound of it deciding."
+    },
+    {
+     "m": "A machine is not only a tool to you.",
+     "f": "It is more than an instrument to you."
+    },
+    {
+     "m": "You tell its sound from the sound of the work.",
+     "f": "You can split the machine's note from the job's."
+    },
+    {
+     "m": "You give the machine its time.",
+     "f": "You allow it time to warm up."
+    },
+    {
+     "m": "You read the small signal it gives.",
+     "f": "The tiny tremor means something to you."
+    },
+    {
+     "m": "The machine greets you in the morning.",
+     "f": "The first start of the day is a hello."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will understand the machine more than the people.",
+     "f": "The machine will be understood better than the people."
+    },
+    {
+     "m": "Somebody will say you talk to a machine.",
+     "f": "Somebody will tell you that you hold conversations with a motor."
+    },
+    {
+     "m": "The machine will know you and nobody else will.",
+     "f": "It will read your hand and no other."
+    },
+    {
+     "m": "You will lean on the machine at a time it is not there.",
+     "f": "You will lean on it at the hour it is gone."
+    },
+    {
+     "m": "A machine will get more worry than it deserves.",
+     "f": "A worry about a machine will take more room than a person."
+    },
+    {
+     "m": "What the machine cannot do will slip your mind.",
+     "f": "The machine's limits will slip your mind."
+    },
+    {
+     "m": "Somebody who understands you will be what you want.",
+     "f": "A person who reads you will be what you want."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today listen to a machine for a minute.",
+     "f": "Today hear a machine out for a minute."
+    },
+    {
+     "m": "After the job write the signal you felt.",
+     "f": "After the job, put the signal on paper."
+    },
+    {
+     "m": "A while let the machine run alone.",
+     "f": "Let the machine run alone a while."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The machine at the bench moves before you touch it. Somebody says it is imagination. Listen to the machine while it runs.",
+     "f": "The machine at the bench moves before you touch it. Somebody says it is imagination. Stand by it and hear it work."
+    },
+    "love": {
+     "m": "Somebody at home understands you with no words. Somebody else says that is not natural. Learn what is between you.",
+     "f": "Somebody at home understands you with no words. Somebody else says that is not natural. Study what passes without words."
+    },
+    "pressure": {
+     "m": "When the machine stops everybody says there is no signal. The machine is still saying something. Hear the signal first.",
+     "f": "When the machine stops everybody says there is no signal. The machine is still saying something. Catch the signal before you act."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The machine",
+      "f": "The machine"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The signal",
+      "f": "The signal"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You understand the machine that understands you, which is what makes the work between you a conversation.",
+    "f": "You understand the machine that understands you, and the work between you is a talk."
+   },
+   "step": {
+    "m": "Today listen to a running machine.",
+    "f": "Today listen to a running machine."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "Fixes A Relationship Like A Machine",
+   "f": "Fixes A Relationship Like A Machine"
+  },
+  "bridge": {
+   "m": "The relationship has started making an odd sound. You open it like any machine.",
+   "f": "The relationship has started making an odd sound. You open it like any machine."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting in front of somebody, taking the words apart.",
+    "f": "A woman in front of somebody with the talk open between them."
+   },
+   "traits": [
+    {
+     "m": "You take a relationship apart to understand it.",
+     "f": "You lay a bond out piece by piece."
+    },
+    {
+     "m": "You see the pattern that keeps coming.",
+     "f": "The repeating shape is plain to you."
+    },
+    {
+     "m": "You ask why before you get angry.",
+     "f": "The question comes before the anger."
+    },
+    {
+     "m": "You mend the small thing before it grows.",
+     "f": "You fix the small crack early."
+    },
+    {
+     "m": "Words are parts to you.",
+     "f": "Sentences are pieces you can handle."
+    },
+    {
+     "m": "You know the broken piece in a relationship.",
+     "f": "You can name the part that has failed."
+    },
+    {
+     "m": "You say what is not right, quietly.",
+     "f": "You name the fault in a low voice."
+    },
+    {
+     "m": "Your patience with a repair is long.",
+     "f": "You give a repair all the time it needs."
+    },
+    {
+     "m": "You understand a relationship is not a machine.",
+     "f": "You know a bond is not an engine."
+    },
+    {
+     "m": "You put the wrong part in the right place.",
+     "f": "You move the misplaced piece into its place."
+    },
+    {
+     "m": "It gets room to breathe after the repair.",
+     "f": "You give it room once it is mended."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will take a relationship apart and find it will not go back.",
+     "f": "The bond will come apart and will not go back."
+    },
+    {
+     "m": "The word will be that you treat people like machines.",
+     "f": "People will hold that you handle people like engines."
+    },
+    {
+     "m": "You will mend one thing and tire the relationship.",
+     "f": "One repair will tire the whole relationship."
+    },
+    {
+     "m": "A feeling will be explained with a strange word.",
+     "f": "You will name a feeling with an odd word."
+    },
+    {
+     "m": "The repair will not feel like enough.",
+     "f": "The repair will feel too small."
+    },
+    {
+     "m": "The trouble will turn out not to be in the part.",
+     "f": "The trouble will turn out to sit elsewhere."
+    },
+    {
+     "m": "A relationship that will not mend will be left.",
+     "f": "You will walk away from a bond that will not mend."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today ask one question about a relationship.",
+     "f": "Today put a question about the bond."
+    },
+    {
+     "m": "In a line write the part that keeps coming back.",
+     "f": "Write the part that keeps coming back in a line."
+    },
+    {
+     "m": "A day let the relationship breathe.",
+     "f": "Let the relationship breathe a day."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A team down at the end makes the same mistake every month. Somebody says that is people. Review the step that repeats.",
+     "f": "A team down at the end makes the same mistake every month. Somebody says that is people. Go over the repeating step."
+    },
+    "love": {
+     "m": "A fight at home opens with the same sentence. Somebody says there is no use. Ask why that sentence opens it.",
+     "f": "A fight at home opens with the same sentence. Somebody says there is no use. Find out what that sentence carries."
+    },
+    "pressure": {
+     "m": "On a bad day everybody says the relationship is finished. The subject is still open. Go over the broken part first.",
+     "f": "On a bad day everybody says the relationship is finished. The subject is still open. Look at the failed part before you quit."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The relationship",
+      "f": "The relationship"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The part",
+      "f": "The part"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You mend a relationship like a machine without forgetting that it is not one.",
+    "f": "You mend a bond like a machine, and you never forget it is not one."
+   },
+   "step": {
+    "m": "Today mend one small thing in a relationship.",
+    "f": "Today mend one small thing in a relationship."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "Afraid Of Turning Into A Machine",
+   "f": "Afraid Of Turning Into A Machine"
+  },
+  "bridge": {
+   "m": "The job has become parts and order. And you are afraid of finding yourself walking like the machine.",
+   "f": "The job has become parts and order. And you are afraid of finding yourself walking like the machine."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in front of a mirror in the workshop.",
+    "f": "A woman on the bench looking at her own hand."
+   },
+   "traits": [
+    {
+     "m": "You fear understanding people like a machine.",
+     "f": "You dread reading people the way you read a motor."
+    },
+    {
+     "m": "You ask yourself whether you have gone cold.",
+     "f": "You wonder if you have hardened."
+    },
+    {
+     "m": "Feelings are hard to name for you.",
+     "f": "Naming a feeling defeats you."
+    },
+    {
+     "m": "You understand pain as a fault.",
+     "f": "You read pain as a defect to be mended."
+    },
+    {
+     "m": "You fear becoming the one who mends and does not feel.",
+     "f": "You dread the hand that fixes and cannot feel."
+    },
+    {
+     "m": "You look for something that does not come apart.",
+     "f": "You want one thing that will not break."
+    },
+    {
+     "m": "You stop when you catch yourself counting everything.",
+     "f": "You catch the tally in your head and halt."
+    },
+    {
+     "m": "Warmth is something you learn.",
+     "f": "Kindness is a skill you are learning."
+    },
+    {
+     "m": "Talk that makes no sense frightens you.",
+     "f": "Words without logic unsettle you."
+    },
+    {
+     "m": "You feel far from people.",
+     "f": "A distance opens between you and the room."
+    },
+    {
+     "m": "You ask what makes you different from a machine.",
+     "f": "You wonder what marks you off from the engine."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will go cold at the wrong moment.",
+     "f": "The cold will take you at the wrong moment."
+    },
+    {
+     "m": "It will be said that you feel nothing.",
+     "f": "The rumour will run that you feel nothing."
+    },
+    {
+     "m": "A pain will be understood and left unanswered.",
+     "f": "You will see a pain clearly and say nothing to it."
+    },
+    {
+     "m": "You will be afraid to come close to somebody.",
+     "f": "You will fear coming close to somebody."
+    },
+    {
+     "m": "The counting will push the feeling out.",
+     "f": "The counting will take the place of feeling."
+    },
+    {
+     "m": "The face in the mirror will be a stranger.",
+     "f": "The mirror will show you somebody you do not know."
+    },
+    {
+     "m": "A question with no answer will be the one you ask.",
+     "f": "A question will come out of you with no answer in it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "At the gate say one thing you feel.",
+     "f": "At the gate, name one feeling."
+    },
+    {
+     "m": "For a minute sit without counting anything.",
+     "f": "Sit without counting anything for a minute."
+    },
+    {
+     "m": "In a note write something that made no sense.",
+     "f": "Write something that made no sense in a note."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at the bench tells you a problem and you count solutions. Somebody says you are cold. Listen with no answer ready.",
+     "f": "Somebody at the bench tells you a problem and you count solutions. Somebody says you are cold. Hear them out with nothing prepared."
+    },
+    "love": {
+     "m": "Somebody at home is hurt and you are looking for the cause. No words are being said. Sit beside him with no words.",
+     "f": "Somebody at home is hurt and you are looking for the cause. No words are being said. Take a seat beside them and stay."
+    },
+    "pressure": {
+     "m": "At the loud moment everybody says you are cold. The pain is still there. Admit what you feel first.",
+     "f": "At the loud moment everybody says you are cold. The pain is still there. Say what you feel before anything."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The fear",
+      "f": "The fear"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The mirror",
+      "f": "The mirror"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You understand pain as a fault, and your fear of becoming a machine is what keeps you a person.",
+    "f": "You read pain as a fault, and the fear of becoming a machine keeps you human."
+   },
+   "step": {
+    "m": "Today say one thing you feel.",
+    "f": "Today say one thing you feel."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "Learns To Turn Back Into A Person",
+   "f": "Learns To Turn Back Into A Person"
+  },
+  "bridge": {
+   "m": "The work has gone easy and the tools are right. The hard part is feeling again.",
+   "f": "The work has gone easy and the tools are right. The hard part is feeling again."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on a chair in the workshop with no tools.",
+    "f": "A woman beside somebody, talking about nothing in particular."
+   },
+   "traits": [
+    {
+     "m": "You learn to feel again.",
+     "f": "Feeling comes back to you slowly."
+    },
+    {
+     "m": "Work is not everything to you.",
+     "f": "The job is not the whole of your life."
+    },
+    {
+     "m": "You ask somebody about his day, not his job.",
+     "f": "You ask how they are, not what they finished."
+    },
+    {
+     "m": "You put the tools down and leave time for people.",
+     "f": "The tools go down when somebody needs you."
+    },
+    {
+     "m": "Plain talk has become important to you.",
+     "f": "Straight words matter to you now."
+    },
+    {
+     "m": "You accept that you are not always right.",
+     "f": "You can be wrong and say so."
+    },
+    {
+     "m": "You laugh at yourself.",
+     "f": "Laughing at your own work comes easily."
+    },
+    {
+     "m": "You know pain is not a fault.",
+     "f": "You know sorrow is not a fault in the works."
+    },
+    {
+     "m": "You give people time for no reason.",
+     "f": "You spend hours on people for nothing."
+    },
+    {
+     "m": "You ask about what is not showing.",
+     "f": "You ask about what nobody mentions."
+    },
+    {
+     "m": "You learn to say you do not know.",
+     "f": "You can say you have no answer."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something you walked away from will come back.",
+     "f": "What you walked out on will find you again."
+    },
+    {
+     "m": "Somebody will tell you the work has made you soft.",
+     "f": "People will say the work has made you soft."
+    },
+    {
+     "m": "You will feel the work has become less.",
+     "f": "The work will feel smaller than it was."
+    },
+    {
+     "m": "You will learn from somebody younger than you.",
+     "f": "Somebody younger will teach you something."
+    },
+    {
+     "m": "Plain talk will bring the wrong words out.",
+     "f": "The wrong thing will come out in plain talk."
+    },
+    {
+     "m": "Somebody will be needed to show you who you are.",
+     "f": "A person will be needed to show you your own face."
+    },
+    {
+     "m": "A person will be put before a job.",
+     "f": "A job will be dropped for a person."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "In the corner ask somebody about his day.",
+     "f": "In the corner, ask how somebody's day went."
+    },
+    {
+     "m": "An hour spend time with somebody, no work.",
+     "f": "Spend an hour with somebody, no work."
+    },
+    {
+     "m": "Tonight write what you felt and did not follow.",
+     "f": "Tonight note the feeling you walked past."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Everybody at the bench talks about the handover and nobody asks about anybody. The day is all work. Take five minutes and ask about him.",
+     "f": "Everybody at the bench talks about the handover and nobody asks about anybody. The day is all work. Stop for five minutes and ask how they are."
+    },
+    "love": {
+     "m": "Every word at home has gone to work. One person needs plain talk, not answers. Put the tools down and sit.",
+     "f": "Every word at home has gone to work. One person needs plain talk, not answers. Set the tools down and take a chair."
+    },
+    "pressure": {
+     "m": "When a thing seizes everybody waits for an answer. Somebody needs to be heard. Listen first before you answer.",
+     "f": "When a thing seizes everybody waits for an answer. Somebody needs to be heard. Hear them before you reply."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The person",
+      "f": "The person"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The feeling",
+      "f": "The feeling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You learn to feel again after understanding everything, which is what marks you off from the machine.",
+    "f": "You learn to feel again after understanding everything, and that is what keeps you a person."
+   },
+   "step": {
+    "m": "Today ask somebody about his day.",
+    "f": "Today ask somebody about his day."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "Hands The Work Over Clean",
+   "f": "Hands The Work Over Clean"
+  },
+  "bridge": {
+   "m": "The work is finished and the paper is in your hand. Handing over is the last step for you.",
+   "f": "The work is finished and the paper is in your hand. Handing over is the last step for you."
+  },
+  "detail": {
+   "image": {
+    "m": "A man handing a paper and a machine to its owner.",
+    "f": "A woman at the door with the paper in her hand."
+   },
+   "traits": [
+    {
+     "m": "You hand the work over in its real state.",
+     "f": "You hand the job back exactly as it stands."
+    },
+    {
+     "m": "The paper sits beside the machine for you.",
+     "f": "The sheet travels with the machine."
+    },
+    {
+     "m": "You say what you did and what is left.",
+     "f": "You name the finished and the open."
+    },
+    {
+     "m": "You leave a number in case somebody needs it.",
+     "f": "Your number stays on the note."
+    },
+    {
+     "m": "The bench is clean at the handover.",
+     "f": "The bench is bare when you pass it on."
+    },
+    {
+     "m": "You hand over on time.",
+     "f": "The pass happens on the hour."
+    },
+    {
+     "m": "A written note about the fault stays behind.",
+     "f": "The defect is written on the sheet."
+    },
+    {
+     "m": "You leave the old parts beside the machine.",
+     "f": "The worn pieces sit next to it."
+    },
+    {
+     "m": "Your words are short at a handover.",
+     "f": "You say little when you pass it on."
+    },
+    {
+     "m": "You make sure the owner follows.",
+     "f": "You check that the owner has understood."
+    },
+    {
+     "m": "You walk away at ease.",
+     "f": "You leave the place calm."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will hand over work with a step missing.",
+     "f": "The handover will go out with a step missing."
+    },
+    {
+     "m": "People will hold that you hurry the handover.",
+     "f": "The word will be that you hurry the pass."
+    },
+    {
+     "m": "A fault will not be mentioned.",
+     "f": "A fault will go unmentioned."
+    },
+    {
+     "m": "You will hand over to somebody who does not follow.",
+     "f": "The handover will land on somebody who cannot follow."
+    },
+    {
+     "m": "Coming back to explain again will be needed.",
+     "f": "The explanation will have to be given twice."
+    },
+    {
+     "m": "A bad hour will be when the pass happens.",
+     "f": "The pass will come at a bad time."
+    },
+    {
+     "m": "The paper will end up where nobody finds it.",
+     "f": "The paper will end up somewhere nobody looks."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "By the steps hand over a job you finished.",
+     "f": "At the steps, pass on a finished job."
+    },
+    {
+     "m": "On the sheet write what is left.",
+     "f": "Write what is left on the sheet."
+    },
+    {
+     "m": "Before the door clear the bench.",
+     "f": "Before the door, run a cloth over the bench."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A machine in the front room is finished and the handover is in an hour. The owner is in a hurry. Hand the machine over with its paper.",
+     "f": "A machine in the front room is finished and the handover is in an hour. The owner is in a hurry. Give the machine back with the sheet."
+    },
+    "love": {
+     "m": "A subject at home is finished and needs saying plainly. The talk has waited a long time. Say what you did and what is left.",
+     "f": "A subject at home is finished and needs saying plainly. The talk has waited a long time. Name what is done and what is open."
+    },
+    "pressure": {
+     "m": "In the middle of the job the time runs and the handover comes closer. Something is still missing. Hand over what is finished and say the rest.",
+     "f": "In the middle of the job the time runs and the handover comes closer. Something is still missing. Pass on the finished part and name the gap."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The handover",
+      "f": "The handover"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The paper",
+      "f": "The paper"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hand the work over in its real state, which is what lets the next person start right.",
+    "f": "You hand the work over as it stands, and the next person starts right."
+   },
+   "step": {
+    "m": "Today hand over a job you finished.",
+    "f": "Today hand over a job you finished."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "Finds The Real Cause",
+   "f": "Finds The Real Cause"
+  },
+  "bridge": {
+   "m": "The thing breaks every month and everybody mends the same place. The cause is not there.",
+   "f": "The thing breaks every month and everybody mends the same place. The cause is not there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in a wide workshop, looking for something far off.",
+    "f": "A woman on the bench drawing a chain on paper."
+   },
+   "traits": [
+    {
+     "m": "You search until you find the cause.",
+     "f": "You keep hunting until the reason shows."
+    },
+    {
+     "m": "Small causes stop you.",
+     "f": "A tiny cause halts you."
+    },
+    {
+     "m": "You tell a cause from a sign.",
+     "f": "You keep the reason from the symptom."
+    },
+    {
+     "m": "You ask again when the answer comes easy.",
+     "f": "An easy answer gets another question."
+    },
+    {
+     "m": "You reach the cause nobody saw.",
+     "f": "You find the reason the others missed."
+    },
+    {
+     "m": "Your patience with a search runs long.",
+     "f": "The hunt does not wear you down."
+    },
+    {
+     "m": "The work waits until you understand.",
+     "f": "The job stands still until the reason comes."
+    },
+    {
+     "m": "You see the cause in something far off.",
+     "f": "The reason sits far from the machine for you."
+    },
+    {
+     "m": "You write the chain from the end.",
+     "f": "You trace the chain backwards on paper."
+    },
+    {
+     "m": "You know when to stop.",
+     "f": "You can tell when the search is done."
+    },
+    {
+     "m": "The cause is not always in the machine to you.",
+     "f": "The reason can live outside the workshop."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will search for a cause and get no help.",
+     "f": "The search will go on with nobody helping."
+    },
+    {
+     "m": "The rumour will run that you dig too deep.",
+     "f": "It will be said that you dig too deep."
+    },
+    {
+     "m": "The cause will be reached after the time has gone.",
+     "f": "The cause will be reached after the hour."
+    },
+    {
+     "m": "You will take one thing for the cause and another will show.",
+     "f": "One thing will be taken for the cause."
+    },
+    {
+     "m": "Somebody will be needed to help you search.",
+     "f": "You will need a second pair of eyes."
+    },
+    {
+     "m": "The cause will be reached and it will tire you.",
+     "f": "You will find the cause and be worn out by it."
+    },
+    {
+     "m": "The search will stop in the middle.",
+     "f": "The search will stop halfway."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "At the end look for a cause away from the machine.",
+     "f": "At the end, hunt the reason off the machine."
+    },
+    {
+     "m": "In order write the chain from the end.",
+     "f": "Write the chain from the end, in order."
+    },
+    {
+     "m": "Once more ask whether the answer is too easy.",
+     "f": "Ask again if the answer came too easily."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "A thing in the yard breaks every month and every time they mend the same place. The cause is not in the place they mend. Look for the cause outside the machine.",
+     "f": "A thing in the yard breaks every month and every time they mend the same place. The cause is not in the place they mend. Search for the reason away from the machine."
+    },
+    "love": {
+     "m": "A fight at home keeps coming and the cause is not in the words. The cause sits away from the fight. Examine what happened before the fight.",
+     "f": "A fight at home keeps coming and the cause is not in the words. The cause sits away from the fight. Look at the hours before the quarrel."
+    },
+    "pressure": {
+     "m": "When time is short everybody says the cause is clear. The real cause is still hidden. Open the thing from the start.",
+     "f": "When time is short everybody says the cause is clear. The real cause is still hidden. Start from the beginning of the thing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The cause",
+      "f": "The cause"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What it cost you",
+      "f": "What it cost you"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What you got",
+      "f": "What you got"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The chain",
+      "f": "The chain"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What is counted against you",
+      "f": "What is counted against you"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What cannot be measured",
+      "f": "What cannot be measured"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You reach the cause nobody saw, which is what makes a thing mend once.",
+    "f": "You reach the reason nobody saw, and the thing mends once."
+   },
+   "step": {
+    "m": "Today look for a cause away from the machine.",
+    "f": "Today look for a cause away from the machine."
+   }
+  }
+ }
+}

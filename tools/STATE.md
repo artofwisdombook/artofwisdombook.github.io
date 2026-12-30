@@ -3362,3 +3362,37 @@ Reporting format for a finished year, from Main: the count before and after at 0
 sentence naming what her world turned out to be in that year. "502 cells rebuilt" says nothing to a reader;
 "her column now happens in her morning" says what changed.
 
+## 30 Dec 17:27 - the voice swap, named as a fault, and the prop inventory rule
+
+Main asked for the 2004 lane to be able to read this without the conversation, so here it is as a named fault
+with its specimen. It belongs in the same family as the preposition swap, and the family has three forms. All
+three pass an eye and none of them is a paraphrase.
+
+THE FAMILY - same sentence underneath, different surface:
+  1. PREPOSITION MOVED. His "You say what you heard at the hour it belongs to." against her "You say what you
+     heard in the hour it belongs to." Scores 1.00 and no eye catches it. This is why 2005 measured 502 cells
+     at 0.80 and not 20. (Recorded above, 17:24.)
+  2. ARTICLE MOVED. Same fault with the article, the number or the definiteness shifted ("a" against "the",
+     "one" against "the"). Same family, same measure catches it. No verbatim specimen is in this file yet -
+     the next lane to meet one should paste the pair here rather than describe it.
+  3. VOICE CHANGED. The clearest specimen either lane has produced, 30 December, 2005's d12:
+        his:  "You take the small hour and keep it."
+        hers: "The small hour is taken and kept."
+     Every content word is his. The subject moved from "you" to "the small hour" and the sentence reads like
+     a different sentence. Dice 0.89. Thirty of d12-d14's sixty trait/chal/boost cells were built this way on
+     the first pass, every one of them caught by the dice at 0.80-1.00, and every one rewritten from the room
+     itself (the page of small marks, the cup turned under the lamp, the keys counted into a drawer).
+
+WHY IT HAPPENS: a voice flip is the fastest way to make a cell "hers", and it feels like writing because the
+grammar changes. It is not writing. If the content words survive, the reader has been given his sentence in a
+different costume. The test is the dice, not the eye, and the repair is never a re-voicing - it is a different
+proposition taken from her room.
+
+THE PROP INVENTORY RULE (Main, 17:27, for 2005 and every year after it):
+A year must not be carried by one or two props. Thirty-six decans of a woman with a page and a cup is one prop
+used thirty-six times; a reader who has read three decans has read all of them. Her world in 2005 holds at
+least a dozen things she owns and touches - the drawer, the lamp, the stair, the tap, the bread, the tin, a
+neighbour's door, the yard, the wash line, the market, her shoes - and the page and the cup are two of the
+twelve, not the two. Reaching for a prop already used is the signal to reach for another thing in the room.
+Same for people: Tawhida, Nemat and Salwa's mother can carry a year, but if every decan needs one of them the
+year is about three women and not about her.
