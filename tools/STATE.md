@@ -2794,3 +2794,25 @@ gate caught today was written as one batch of seven in a single pass. Blocks wri
 traits and life cells came out with four different subjects across the seven without effort.
 Write the chals last, in a pass of their own, and the fault stops happening instead of being
 caught.
+
+## 30 Dec, the Arabic columns and 2003
+
+LIVE AND VERIFIED SERVED:
+  1975 ar  v583 ar_m51 d63b6501f8d1     1975 arz v586 arz_m51 3231025bc78a
+  1983 ar  v584 ar_m59 f2cf7838163b     1983 arz v585 arz_m59 e83328c4d786
+Both columns were written earlier today at 0 identical and gated here for the first time with the
+fixed kasra normaliser. A file that is not in the sha-keyed baseline is held at 0, so none needed
+an entry.
+
+2003 (en_m19) REFUSED BY qa_years ON ONE DATED CELL - the only problem in the file:
+  en_m19 /35/detail/chals[1]/f  [at twenty] The lifting will be done the way it was done at twenty.
+Everything else passed: 36 decans, 0 identical essence/step/image/bridge, sentdup 18 identical
+against the served file's 356 (baseline recorded at 356, the served count). One line to reword to
+relative time and it ships.
+
+REGISTER, SERVED AND MEASURED (Main's check):
+  en_m47 (1971) her trait prose share 0.0% - was 48.7 grandfathered
+  en_m11 (1995) her trait prose share 0.3% - was 41.9 grandfathered
+  Both baseline entries are keyed to the OLD shas (eb8ddbb4, d1217100) and do not cover the
+  served files (7b2a8ab6, b41ba992), so they lapsed the moment the rebuild landed. The cap is
+  live on both years and neither is near it.
