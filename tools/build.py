@@ -512,6 +512,14 @@ TITLE_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "title_bas
 _ESS_KEEP_OUT = {"ذلك", "كذلك", "كذا", "ك", "اليك", "إليك", "لكن", "كل", "الك", "بك", "بذلك"}
 
 
+def load_hold_baseline():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hold_baseline.json")
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
 def load_title_baseline():
     try:
         return common.load(TITLE_BASE)
@@ -606,7 +614,24 @@ def main():
     # app does not serve yet (1966 English is held back tonight because its column is a template). It is
     # reported, not failed. What must fail is the other direction: complete.json claiming a register with
     # no file behind it.
+    # A FINISHED YEAR THAT NOBODY CAN REACH IS THE FAULT THIS GUARD EXISTS FOR (Main, 31 Dec 00:50).
+    # 1965 sat invisible for weeks because its file was complete and simply absent from complete.json, and
+    # the guard reported it as a legitimate state. It is legitimate for a year that is still being written
+    # or is deliberately held; it is not legitimate for a year with all 36 decans and nothing held against
+    # it. So: 36 decans and not in complete.json FAILS unless the file is named in tools/hold_baseline.json
+    # with a recorded count - held on purpose, with a reason.
+    held_files = set(load_hold_baseline())
     unserved = sorted(on_disk - in_complete)
+    invisible = []
+    for (l, c) in unserved:
+        data = files.get((l, c)) or {}
+        decans = [k for k in data if k.isdigit()]
+        if len(decans) == 36 and ("%s_m%02d" % (l, c)) not in held_files:
+            invisible.append("%s_m%02d" % (l, c))
+    if invisible:
+        problems.append("%s: complete year(s) on disk and absent from complete.json - a reader born in that "
+                        "year is told the reading is pending; add the cycle to complete.json or hold the "
+                        "file in tools/hold_baseline.json with a reason" % ", ".join(invisible))
     if unserved:
         print("read but not served: %s" % ", ".join("%s_m%02d" % (l, c) for l, c in unserved))
     for l, c in sorted(in_complete - on_disk):
