@@ -2861,3 +2861,42 @@ other two before its number meant anything. Six tools could not see Arabic at al
 the feminine marker, one could not see a rewrite's own predecessor, and one could not see Arabic age
 phrases. None of them reported an error; every one reported clean or reported a fault that was not
 there.
+
+## 30 Dec, 1975 his-side decan names, and the second internal-inconsistency finding
+
+1975 (en_m51) IS LIVE at v588, sha 6f1da2d7b18af166, verified against served bytes. Fourteen of his
+36 decan names did not open on an article; they now take the noun forms her 1975 column uses in the
+same year, each keeping the meaning of his own line:
+  d0  The Man Who Comes Into A Tense Room Without A Sound     (her: The Woman Who Comes In With The Kettle)
+  d1  The One Who Hears The Sentence Before It Lands          (her: The One Who Hears The Breath Before The Word)
+  d2  The Hand That Steers Before Anyone Feels It             (her: The Hand That Moves The Chair)
+  d4  The Gentleness Nobody Had To Teach                      (her: The Kindness That Is Not A Policy)
+  d5  The One The Room Calls Weak                             (her: The One The Atelier Calls Soft)
+  d6  The Man Who Fixes The Work Without A Sound              (her: The Fitter Who Mends It Before The Fitting)
+  d11 The Gentleness That Becomes A Cover                     (her: The Smile That Keeps The Name Off The Paper)
+  d12 The Man Among Hard People                               (her: The Woman Among The Shouting Machines)
+  d17 The One Who Says The Hard Thing Gently                  (her: The One Who Says It At The Door)
+  d20 The Help Nobody Asks For                                (her: The Mending Nobody Asks About)
+  d22 The Line Nobody Sees                                    (her: The Drawer That Stays Locked)
+  d25 The Softness Somebody Uses                              (her: The Scissors That Come Back Blunt)
+  d29 The One Who Keeps The Quiet And The Truth               (her: The Dress That Will Not Be Ready)
+  d31 The Quiet Handed On                                     (her: The Key Left On The Table)
+
+THE COUNT BEHIND IT, and it is the second time today a fault turned out to be one year's internal
+inconsistency rather than the book's form. Verb-phrase decan names, his and hers, 44 served years:
+only twelve years use them at all, and in every one of the twelve the two columns match exactly -
+1977 28/28, 1978 26/26, 2003 25/25, 1980 25/25, 1973 24/24, 1979 24/24, 1969 23/23, 1974 23/23,
+1970 21/21, 1972 19/19, 1971 18/18, 1976 14/14. Thirty-one years are 0/0. Two years disagree:
+1975 his 10 her 0, and 1988 his 1 her 0. So the columns agree in 41 of 43 years and 1975 is the sole
+substantive exception.
+
+1975'S HIS LIFE CELLS: MEASURED AND LEFT. Proper names in his life cells across the corpus: median 0,
+with only 1983 (42), 1995 (37), 1988 (34) and 1987 (18) naming anyone at all. 1975 has 0, which is
+the median. The read agrees - 1970, 1972 and 2003 his-side life cells carry no names and no trade
+either. His column's register is the book's own; the difference the reader sees is between his column
+and hers, which is what two columns are for.
+
+1983'S TWO FLAGGED LINES: MEASURED AND LEFT. Her chal lines with no second person: 1983 45%, corpus
+median 27%, 2003 79%, 1988 73%. Endings: 96% of her chal lines in the book end on a bare "will"
+prediction rather than an act, and both flagged lines sit in seven-for-seven prediction blocks. They
+are the book's register. Recorded here so nobody measures them again.
