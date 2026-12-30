@@ -3534,3 +3534,19 @@ TWO GUARDS IN tools/deploy.sh, both five lines and both worth more than another 
   2. After the commit, the script lists the files the commit actually carries and dies unless they are
      exactly the files this deploy staged. A blanket add can no longer ride along with a deploy.
 And the habit: commit by explicit path, never `git add -A`, in a repo where a live site is the working tree.
+## 30 Dec 18:52 - the opener cap is about what a reader sees at once, and the life sections put one line on a card
+
+Main's ruling, written into build.py as a rule with its reason rather than as an exemption for a section. A
+card shows eleven traits, seven chals and three boosts together, so a repeated opening inside those is the
+same sentence several times on one screen - that is the fault the cross-decan cap exists for. The life
+sections, the essence and the step contribute ONE line each to a card, so a cross-decan repeat there is
+invisible to every reader who will ever use the app.
+
+So the cross-decan opener cap applies to sections that put more than one line on a card - traits, chals,
+boosts - and not to the one-line sections (ONE_LINE_SECTIONS in build.py: life, essence, step). Within a
+decan every section is still checked, because two lines on one card is two lines on one card whatever
+section they come from.
+
+1965 was the case: its life.love opened "In the house the" in 23 of 36 decans, which would have been 41
+rewritten cells for something no reader experiences. An exemption with no reason becomes a hole; a rule with
+a reason can be applied to the next case.

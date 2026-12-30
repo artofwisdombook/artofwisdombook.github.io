@@ -71,6 +71,9 @@ FRAME_TARGET = 9
 # recorded in tools/register_baseline.json until they land; everything else is 19.4 or under.
 REGISTER_CAP = 20.0
 
+# Sections that put one line on a card, so the cross-decan opener cap does not apply to them (30 Dec).
+ONE_LINE_SECTIONS = ("life", "essence", "step")
+
 # DIST - his and her column saying the same thing with one word swapped.
 #
 # Two standards, and they are not the same thing: the GATE blocks a life cell whose two columns are
@@ -530,6 +533,17 @@ def main():
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are
     # live content and cannot be rewritten by a build. New cycles are gated.
+    #
+    # THE RULE IS ABOUT WHAT A READER SEES AT ONCE (Main, 30 Dec 18:52). A card shows eleven traits,
+    # seven chals and three boosts together, so a repeated opening inside those is the same sentence
+    # several times on one screen - that is the fault this cap exists for. The life sections and the
+    # essence and step contribute ONE line each to a card, so a cross-decan repeat there is invisible
+    # to every reader who will ever use the app: life.work is one sentence, life.love one, life.pressure
+    # one. So the cross-decan cap applies only to sections that put more than one line on a card, and
+    # not to the one-line sections. Within a decan every section is still checked - two lines on one
+    # card is two lines on one card, whatever section they come from.
+    # This is a rule with a reason, not an exemption: 1965's life.love opened 'In the house the' in 23
+    # of 36 decans, which is a lot of rewriting for something no reader can experience.
     shipped = set()
     try:
         comp = common.load(os.path.join(common.CONTENT, "complete.json"))
@@ -545,6 +559,8 @@ def main():
         for g in qa_skel.COLUMNS:
             sk = qa_skel.measure(data, 4, g)
             for section, info in sk.items():
+                if section.split(".")[0] in ONE_LINE_SECTIONS:
+                    continue
                 if info["count"] > qa_skel.MAX_SHARED and (lang, cycle) not in shipped:
                     problems.append("%s_m%d %s.%s: %d decans share %r (cap %d)" % (
                         lang, cycle, section, g, info["count"], info["run"], qa_skel.MAX_SHARED))
