@@ -3396,3 +3396,26 @@ neighbour's door, the yard, the wash line, the market, her shoes - and the page 
 twelve, not the two. Reaching for a prop already used is the signal to reach for another thing in the room.
 Same for people: Tawhida, Nemat and Salwa's mother can carry a year, but if every decan needs one of them the
 year is about three women and not about her.
+## 30 Dec 17:41 - qa_within's number is a worklist, not a gate: the spread across five served years
+
+qa_within counts, per decan and per column, pairs among traits/chals/boosts sharing three or more content
+tokens (or a proper noun), plus an essence repeated verbatim in its bridge. Run split by side on five served
+years, it gives:
+
+  2005 (en_m21)   his  76   her  76     |  2005 rewritten her: 55
+  en_m42          his  22   her  80
+  en_m43          his 103   her 138
+  en_m19          his  92   her  68
+  en_m53          his  20   her  43
+
+A five-fold spread with no centre. The check measures how much a writer repeats a word inside eleven
+compressed cells, which varies by year and by lane; at that spread it cannot separate a fault from a voice.
+It stays a worklist. If it is ever wanted as a gate, the only defensible form is relative - her column must
+not exceed his on the same year by more than a margin - and 2005 passes that at 55 against 76.
+
+The bluntness has a shape worth knowing: most 4+ token pairs are a trait and its own failure, which is the
+book's design (d14 "The door is opened and the hour held open" against "The hour passes and the door is
+still open"). The ones to change are the STAMPS - the same image or the same closing verb twice inside one
+decan. Three found in 2005 by reading the top dozen pairs: d9 traits[1]/chals[6] shared the street image
+twice, d33 traits[1]/chals[1] both turned on "gets planned in the first hour", d3 traits[0]/chals[6] both
+opened on "see the shape of the day". All three rewritten from a different prop.
