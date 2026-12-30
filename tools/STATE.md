@@ -3345,3 +3345,20 @@ silent radio, her brother asleep in the front room - and two more life cells (d2
 one sentence instead of two only because a feminine pronoun changes the sentence ("وأنت ترينها" against
 "وأنت تراها"). So the four missing sentences are one deliberate rewrite and two pronouns.
 
+## 30 Dec 17:24 - correction to the record: the English her column carries the same fault
+
+This morning's note said the English book was clean on the copy axis and cited 13 identical cells across the
+whole language. That number was measured before the tokeniser was settled and it is an artefact of a measure
+that could not see the fault. On the settled measure 2005's English alone carries 502 cells at 0.80 and 10 at
+exactly 1.00. The English her column has the same fault as the Arabic one, at the same scale, and any plan
+built on "English is clean" was built on the old measure.
+
+The shape that hid it, named so it is not missed again: THE PREPOSITION SWAP. Two sentences that look
+different on the page and are the same sentence underneath - his "You say what you heard at the hour it
+belongs to." against her "You say what you heard in the hour it belongs to." No eye catches that, and it is
+why the number is 502 and not 20.
+
+Reporting format for a finished year, from Main: the count before and after at 0.80 and at 1.00, and one
+sentence naming what her world turned out to be in that year. "502 cells rebuilt" says nothing to a reader;
+"her column now happens in her morning" says what changed.
+
