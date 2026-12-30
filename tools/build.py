@@ -490,6 +490,43 @@ def guard_delivered():
         stop("a delivered file is not the file in the tree - copy the delivered file in, never re-derive it")
 
 
+# THE ARABIC TITLE, FOLDED (Main, 30 Dec 23:12). The dice is blind here and the arithmetic says why: on a
+# short title the gendered words ARE the title, so "الذي يتذكر التاريخ" against "التي تتذكر التاريخ" shares
+# one token of three and scores 0.33 - the measure cannot see the exact fault it was built for, in the
+# register where it is most common. So the Arabic line folds the gender markers out of both titles and asks
+# whether what is left is the same title: الذي/التي, هو/هي, this/these, the ت verb prefix, ة, and the
+# ـها/ـين/ـون/ـات endings. Equal after the fold means her title is his with the pronoun moved.
+_AR_FOLD_MARKS = re.compile(r"[\u064B-\u0652\u0670\u0640]")
+_AR_FOLD_MAP = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+_AR_FOLD_WORDS = {"التي": "الذي", "هي": "هو", "انتي": "انت", "هذه": "هذا"}
+
+
+def ar_title_fold(s):
+    out = []
+    for t in re.findall(r"[\u0621-\u064A]+", _AR_FOLD_MARKS.sub("", (s or "").lower().replace("اء", "ا")).translate(_AR_FOLD_MAP)):
+        if t in _AR_FOLD_WORDS:
+            t = _AR_FOLD_WORDS[t]
+        elif len(t) >= 3 and t[0] in ("ت", "ي"):
+            t = "ي" + t[1:]
+        if len(t) > 4:
+            for suf in ("ها", "ين", "ون", "ات"):
+                if t.endswith(suf) and len(t) - len(suf) >= 2:
+                    t = t[:-len(suf)]
+                    break
+        out.append(t)
+    return " ".join(out)
+
+
+TITLE_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "title_baseline.json")
+
+
+def load_title_baseline():
+    try:
+        return common.load(TITLE_BASE)
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version")
@@ -677,6 +714,34 @@ def main():
               % len(name_debt))
         for name, n in name_debt:
             print("  %s: %d of 36 decans" % (name, n))
+
+    # The Arabic line of the title check (see ar_title_fold). Reported at its count for years already
+    # served, blocking for a year being written now, and held per file so nothing regresses.
+    ar_base = load_title_baseline()
+    ar_title_total = 0
+    ar_title_debt = []
+    for (lang, cycle), data in sorted(files.items()):
+        if lang != "ar":
+            continue
+        name = "ar_m%02d" % cycle
+        hits = []
+        for d in sorted([k for k in data if k.isdigit()], key=int):
+            nm = data[d].get("name") or {}
+            m, f = nm.get("m") or "", nm.get("f") or ""
+            if m and f and ar_title_fold(m) == ar_title_fold(f):
+                hits.append(d)
+        ar_title_total += len(hits)
+        served = (lang, cycle) in shipped_ident
+        allow = ar_base.get(name, 0) if served else 0
+        if len(hits) > allow:
+            problems.append("%s: %d decan titles are his title with the gender markers folded out "
+                            "(baseline allows %d)" % (name, len(hits), allow))
+        elif hits:
+            ar_title_debt.append((name, len(hits)))
+    print("Arabic title, folded: %d decan(s) where her title is his with the pronoun moved, in %d file(s)"
+          % (ar_title_total, len(ar_title_debt)))
+    for name, n in ar_title_debt:
+        print("  %s: %d of 36" % (name, n))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are
