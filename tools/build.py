@@ -13,6 +13,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 
 import common
@@ -887,6 +888,20 @@ def main():
               "which the copy detectors measure. No gate check reads this line.")
     else:
         print("TARGET: every section is at nine or under - the rotation is finished")
+
+    # THE TREE THE GATE RAN AGAINST, printed in the verdict (30 Dec). Three lanes tonight reported a clean
+    # number measured on an older tree or an older rule - one of them gated all evening against eb594f1
+    # while en_m21 had already been repaired. A sha in the output makes a stale tree visible in the report
+    # instead of being discovered afterwards.
+    try:
+        head = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=common.ROOT,
+                              capture_output=True, text=True, timeout=15).stdout.strip()
+        # no `git status` here: on this repo it can take longer than the gate itself, and a timeout would
+        # make the sha unreadable exactly when it matters. The tree state is deploy.sh's job, not the gate's.
+        dirty = ""
+    except (OSError, subprocess.SubprocessError):
+        head, dirty = "unknown", ""
+    print("gate ran on HEAD %s%s" % (head, " (working tree modified)" if dirty else " (clean tree)"))
 
     if problems:
         for p in problems[:60]:
