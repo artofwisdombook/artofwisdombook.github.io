@@ -2964,3 +2964,24 @@ failed with "unable to unpack ... loose object is corrupt". `git fsck` was clean
 and the retry went through. If a deploy dies mid-run, run git fsck before the next one instead of
 reading the corruption as a broken repo. And the deploy's own step 7 often says "not yet" while
 Pages has already gone live, which is why served bytes are verified by hand every time.
+
+## 30 Dec, the word-swap band - the real debt
+
+A word-swap pass is not a lesser copy than an identical cell: it is the same fault with the count
+hidden, and it is worse, because an identical cell announces itself and a moved article does not.
+
+MEASURE: her essence and step cells at 0.80-0.99 word overlap with his, per year, out of 72.
+ENGLISH, ranked (over a quarter marked *): 1981 66*, 2005 64*, 2008 43*, 1992 41*, 1976 41*,
+2004 40*, 1977 38*, 2002 36*, 2001 35*, 1990 34*, 1978 32*, 1971 29*, 1989 28*, 1991 28*,
+2010 27*, 1980 27*, 1994 26*, 1993 24*, 1983 23*, 2011 22*, 1970 19*, then 1972 18, 1987 17,
+1996 16, 1974 16, 1997 15, 1985 14, 1986 14, 1999 14, 2003 13, 1973 11, 1975 11, 1969 10,
+1995 6, 2006 6, 2000 3, 1982 3, 1984 1, 1979 1, and ZERO in 1988, 1998, 2007, 2009.
+21 of 43 English years sit above a quarter of the 72; 4 sit at zero.
+ar: 26 of 43 above a quarter, zero in 1989 and 2000. arz: 23 of 43 above a quarter, zero in 1989 and 2000.
+
+The worst English year is 1981 at 66 of 72 - her essence and step are his with a word moved in
+almost every cell.
+
+FOR BOTH WRITER LANES: the essence and the step are where a first draft lands on his sentence, and
+the fix is her world in the line, never his sentence with a word moved - because the count cannot
+tell the difference and the reader can.
