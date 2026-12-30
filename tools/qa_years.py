@@ -77,8 +77,31 @@ def walk(node, path, out):
             walk(v, '%s[%d]' % (path, i), out)
     elif isinstance(node, str):
         hit = YEAR.search(node)
-        if hit or AGE.search(node):
-            out.append((path, node, (hit.group(0) if hit else AGE.search(node).group(0))))
+        if hit:
+            out.append((path, node, hit.group(0)))
+
+def age_refs(D):
+    """Relative age references ("at twenty", "since you were nineteen"), reported only.
+    30 Dec: a relative age is anchored to the reader's own life, not to a calendar, and the app
+    serves every birth year - a woman of forty reads "at twenty" as her own twenty. It is the
+    opposite of a dated cell, so it is counted and never blocks. The English-only AGE pattern
+    was also blind to the Arabic construction ("في العشرين"), which 2003 has served since it
+    was built; a rule that reads one script cannot police the other."""
+    out = []
+    def walk2(node, path):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                walk2(v, '%s/%s' % (path, k))
+        elif isinstance(node, list):
+            for i, v in enumerate(node):
+                walk2(v, '%s[%d]' % (path, i))
+        elif isinstance(node, str):
+            m = AGE.search(node)
+            if m:
+                out.append((path, node, m.group(0)))
+    walk2(D, '')
+    return out
+
 
 def cells(D):
     out = []
@@ -320,6 +343,14 @@ def main(argv):
             bad += 1
     for name, flags in details:
         print('== %s  %d dated cell(s)' % (name, len(flags)))
+    age_hits = [(os.path.basename(pp)[:-5], age_refs(json.load(open(pp)))) for pp in paths]
+    age_hits = [(n, a) for n, a in age_hits if a]
+    if age_hits:
+        print('age references (relative, reported and not blocking - Main, 30 Dec 09:46): %d cell(s) in %d file(s)'
+              % (sum(len(a) for _, a in age_hits), len(age_hits)))
+        for n, a in age_hits:
+            for path, node, hit in a:
+                print('   %s %s  [%s] %s' % (n, path, hit, node.strip()[:100]))
         for path, text, hit in flags:
             col = 'HER' if path.endswith('/f') else ('HIS' if path.endswith('/m') else '?')
             print('   %-3s %-42s [%s] %s' % (col, path, hit, text[:120]))
