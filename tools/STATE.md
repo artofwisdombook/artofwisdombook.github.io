@@ -2816,3 +2816,37 @@ REGISTER, SERVED AND MEASURED (Main's check):
   Both baseline entries are keyed to the OLD shas (eb8ddbb4, d1217100) and do not cover the
   served files (7b2a8ab6, b41ba992), so they lapsed the moment the rebuild landed. The cap is
   live on both years and neither is near it.
+
+## 30 Dec, 2003 live - and two more instrument faults on the way through
+
+2003 (en_m19) IS LIVE at v587, sha dfbfc7344b8a, verified against served bytes. The day's largest
+repair: mean word distance 2.1 -> 7.4, cells at three words or less 632 -> 8, her trait lines with
+no second person 71% -> 2.3%. 36 decans, 0 identical essence/step/image/bridge, sentdup 18 against
+the served file's 356 (baseline recorded at 356, the served count).
+
+It was refused twice on the way, and both refusals were instruments, not content.
+
+11. THE DATED-CELL RULE READ ONE LANGUAGE. It flagged "The lifting will be done the way it was done
+    at twenty" while 2003's own ar and arz files have served "تحمل كما كنت تحمل في العشرين" and
+    "بتشيل زي ما كنت بتشيل في العشرين" in the same decan and slot, both columns, since the year was
+    built. The English line was the translation of a line the Arabic already carried. The pattern was
+    English-only ("at|aged|age of" plus an English numeral), so it could not see the Arabic at all.
+    Narrowed (ad72fb0): four-digit years block; relative ages are counted and printed, never blocking,
+    because a relative age is anchored to the reader's own life and the app serves every birth year.
+    The measurement behind it: 8 age cells in 4 years across the served corpus - 1971 f d5 "since you
+    were nineteen", 1987 m d14 "since you were twenty-one", 1988 m d11 "when you were twenty-two", and
+    2003 d35 chals[1] in ar and arz. Three apparent hits were not ages at all: "stopping at ninety per
+    cent", "at ninety per cent", "في ثمانين في المئة".
+
+12. A REWRITE WAS MEASURED AGAINST EVERY YEAR BUT ITS OWN. qa_spell builds its "new word" set from
+    all years except the file under test, so the vocabulary of the served version it replaces counted
+    as new: 2003 read 52 new words when it has 19, and its "tapped" - a wall tapped to hear where it
+    is hollow - was offered as "taped" five times by a rule that had never read the file it was
+    replacing. Fixed (24bf262): the served version at HEAD is added to the comparison set.
+
+THE PATTERN, and it is the day's whole lesson in one line: every check that reads text by pattern was
+written for English prose against a corpus in three languages, and each one had to be proved on the
+other two before its number meant anything. Six tools could not see Arabic at all, one could not see
+the feminine marker, one could not see a rewrite's own predecessor, and one could not see Arabic age
+phrases. None of them reported an error; every one reported clean or reported a fault that was not
+there.
