@@ -3058,3 +3058,22 @@ and served verification were run by hand and both pass. Until this changes, a de
 and its steps 6-7 completed in separate calls, and the tree checked with `git log` and `git ls-remote`
 before assuming either that it did not ship or that it did.
 
+## 30 Dec 14:08 - the scope is not the standard
+
+Said in the same shape three times today, so it is written once.
+
+When a check has a scope option, the scope is not the standard. tools/sentdup.py measures essence, step and
+image only under --scope all, and someone read that setting as a statement that the book shares those
+sections between the columns by design. It does not. Essence sitting identical under his heading is the
+fault the whole day started with - the essence repair was 468 cells across 13 years. --scope all measures
+what the book does; it does not make what the book does correct.
+
+The same shape, twice more today: a file held to 0 because the baseline did not know it, when the served
+file was carrying its own copy; and a substring scan of Arabic reporting 34 Egyptian tokens in an MSA file
+that had none, because the scan had no word boundary. In each case the number was defended by its own
+setting instead of by the book. A check reports; a person decides whether the book is right.
+
+Applied: 1972 Egyptian her column carried 21 identical essence cells (decans 5, 9, 10, 11, 13, 14, 15, 17,
+20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 33, 34). All 21 rewritten from her world in Egyptian. Both
+registers of 1972 now stand at 0 identical cells across every section and 0 cells at dice 0.80.
+
