@@ -3306,3 +3306,24 @@ another cell in the same column. The open question is a design one, for Main: if
 observation sentence to stay in her cell, the shared observation is by design and the shared SCENE sentence
 is the copy - and the scene is the one that could be written from her side of the room.
 
+## 30 Dec 17:20 - 1977's shared sentences are the design, not a defect (Main's ruling)
+
+Written exactly as Main asked, so a later lane does not reopen it as a bug:
+
+  216 shared sentences are the shared scene and observation, by design; her column repeats itself zero times.
+
+And beside it the rule that makes it true: the observation sentence is the one that must stay shared; the
+closing instruction is the one that must not. The split already shows it - his "أحدهم جالس على الجانب ينظر."
+stays, while "اجلس على الجانب وانظر أولًا." and "انظري إلى الأيدي قبل الوجوه." differ. The event is shared
+because the book is one event per decan; the scene is the room both people are standing in, and writing it
+twice in two words would invent a difference that is not there. On the two-person path the shared scene is
+the feature: two people comparing readings should be able to see they were in the same meeting.
+
+Identical sentences per year, distinct sentences shared between the two columns (the rebuilt years marked):
+  1967 8 | 1968 216/212/212 | 1972 223/123/216 | 1975 0/216/216 | 1977 0/216/217 | 1981 216/370/392
+  1983 0/227/220 | 1984 215/426/465 | 1988 324/392/402 | 1990 116/10/13 | 1994 0/0/0 | 2003 6/0/0
+  2005 108/0/0 | 2006 0/0/0
+Unrebuilt for comparison: 1969 252/430/497, 1970 236/480/495, 1973 212/437/480, 1985 216/442/476.
+So 1977 is typical of a rebuilt Arabic year rather than exceptional, and the Arabic life-cell scenes are what
+carry almost all of it.
+
