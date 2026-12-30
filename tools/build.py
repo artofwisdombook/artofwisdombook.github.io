@@ -499,29 +499,51 @@ def main():
                                             % (lang, cycle, decan, path, side, msg))
     print("truncated cells: %d" % trunc)
 
-    # IDENTICAL CELLS, across EVERY section. The cell dice walks only traits, chals and boosts, so a
-    # year whose her column repeats his in essence, step, life, image, name or bridge scores clean on
-    # the dice and still shows the reader the same sentence twice. That happened in 2005 (31 cells, 20
-    # steps and 11 essences) and again in 2004 (1 cell, d30 step), each time found only by counting
-    # identical cells at the merge. It is cheap, so it belongs here, before a lane ships, not after.
-    # A file may carry up to the number recorded for it in tools/identical_baseline.json - legacy years
-    # are not rewritten by a build - and anything above that fails the gate with the cell named.
+    # IDENTICAL CELLS, across EVERY section - and the DECAN TITLE included (Main, 30 Dec 20:50).
+    # I had walked detail only, so the title - the most visible cell on the card - was never compared.
+    # The served files show the fault: ar_m06 (1990, never rebuilt) "الذي يمشي على خط واحد" / "التي تمشي على
+    # خط واحد" is his title with the pronoun changed, while ar_m20 (2004, rebuilt) reads "الذي يرى ما يمكن أن
+    # يفعله الشيء" / "التي تستعمل ما على الطاولة". A lane must give her her own name.
+    # NOT included: themes[i].name and chalThemes[i].name. Those are the card's group labels ("في تفكيرك",
+    # "بين ما تريده وما تفعله") and they are the same in both columns in EVERY served year, rebuilt ones
+    # included - ar_m20 and ar_m41 both carry them identical. They group cells; they are not her name.
+    # The cut, so the tree does not block on forty years at once: an identical name BLOCKS a year that is
+    # not yet served (it is being written now and can be written right), and is REPORTED as name debt for
+    # years already served, the way copy debt works. Counts live in tools/identical_baseline.json.
+    shipped_ident = set()
+    try:
+        _comp = common.load(os.path.join(common.CONTENT, "complete.json"))
+        for _lang, _cycles in _comp.items():
+            for _c in _cycles:
+                shipped_ident.add((_lang, int(_c)))
+    except (OSError, json.JSONDecodeError):
+        pass
     ident_base = load_identical_baseline()
-    ident_total = 0
+    ident_total = name_total = 0
+    name_debt = []
     for (lang, cycle), data in sorted(files.items()):
         name = "%s_m%02d" % (lang, cycle)
         hits = []
+        names = []
         for d in sorted([k for k in data if k.isdigit()], key=int):
-            for path, m, f in _walk_pairs(data[d].get("detail") or {}):
-                # a theme or challenge NAME is the shared frame of the decan, the same label in both
-                # columns by design - it is the 216-baseline fact of Main's 17:20 ruling, not a copy.
-                # The fault is the sentences under the name, never the name.
-                if path.endswith(".name"):
+            pairs = list(_walk_pairs({"name": data[d].get("name") or {},
+                                      "bridge": data[d].get("bridge") or {},
+                                      "detail": data[d].get("detail") or {}}))
+            for path, m, f in pairs:
+                if path.startswith(("detail.themes", "detail.chalThemes")) and path.endswith(".name"):
                     continue
                 if common.norm(m) == common.norm(f):
                     hits.append((d, path, m))
+                    if path == "name":
+                        names.append((d, path, m))
         ident_total += len(hits)
+        name_total += len(names)
+        served = (lang, cycle) in shipped_ident
+        if names and served:
+            name_debt.append((name, len(names)))
         allow = ident_base.get(name, 0)
+        if not served:
+            allow = 0          # a year being written now gets her own name, not his
         if len(hits) > allow:
             for d, path, m in hits[:6]:
                 problems.append("%s d%s detail.%s: his and her cell are identical %r"
@@ -529,7 +551,13 @@ def main():
             if len(hits) > 6:
                 problems.append("%s: %d identical cells in all (baseline allows %d)"
                                 % (name, len(hits), allow))
-    print("identical cells across every section: %d in %d files" % (ident_total, len(files)))
+    print("identical cells across every section: %d in %d files (of them %d are decan names)"
+          % (ident_total, len(files), name_total))
+    if name_debt:
+        print("name debt (served years, her title is his with the pronoun changed): %d year(s)"
+              % len(name_debt))
+        for name, n in name_debt:
+            print("  %s: %d of 36 decans" % (name, n))
 
     # section skeletons: no section may let more than 8 decans share any 4-word run.
     # Cycles already listed in complete.json are reported but not gated: they are
