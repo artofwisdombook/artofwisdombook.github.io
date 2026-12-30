@@ -634,7 +634,7 @@ def main():
     # a letter from the other script inside a cell: text-to-text measures cannot see a broken
     # character. Blocking once the corpus is clean - arz_m17 still carries one Latin fragment
     # ('وبت ruh له'), so until that cell is repaired this reports and does not block.
-    FOREIGN_SCRIPT_BLOCKING = False
+    FOREIGN_SCRIPT_BLOCKING = True
     foreign_script = []
 
     # join / punctuation: no line may carry two words run together, start

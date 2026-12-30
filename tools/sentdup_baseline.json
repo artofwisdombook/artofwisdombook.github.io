@@ -667,7 +667,11 @@
   "b40aae9a92eab0646ef3629ddf4be2fd2d1e1679bf9b7e7875a05de3ca210ccc": {
    "identical": 216,
    "name": "arz_m48"
+  },
+  "ddcbc5bf6d254dc9cc570faad563632ecc0e62ddaa61540fd1d8762ce5dc6410": {
+   "identical": 0,
+   "name": "arz_m17"
   }
  },
- "note": "diff-scope identical sentences served to both columns, keyed by file sha. Generated 29 Dec 2026 from the 44 served years: median 182, range 0-977. A file not in this map is held to 0. 1968 ar/arz (30 Dec): new files, no served copy - recorded at their own first count, 213 and 212 diff-scope identical sentences, so a future rebuild is held at that line instead of 0. 1972 ar/arz (30 Dec): rebuilds replacing served files that carried 514 and 516. Recorded at the new files own counts, 128 and 216 - lower than what was served, so the tighter line holds."
+ "note": "diff-scope identical sentences served to both columns, keyed by file sha. Generated 29 Dec 2026 from the 44 served years: median 182, range 0-977. A file not in this map is held to 0. 1968 ar/arz (30 Dec): new files, no served copy - recorded at their own first count, 213 and 212 diff-scope identical sentences, so a future rebuild is held at that line instead of 0. 1972 ar/arz (30 Dec): rebuilds replacing served files that carried 514 and 516. Recorded at the new files own counts, 128 and 216 - lower than what was served, so the tighter line holds. arz_m17 (30 Dec): one-cell repair, Latin fragment written back to Arabic; recorded at its own count 0."
 }
