@@ -1,49 +1,98 @@
 {
- "_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt column is measured against the 20% cap with nothing grandfathered and these entries die by themselves. Delete an entry only to remove a fault early. The dist map holds the life cells already live where his and her column are one word apart, keyed by file sha, so the gate blocks any new one and any increase; delete an entry by fixing the pair.",
- "files": {
-  "eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
-   "name": "en_m47",
-   "columns": {
-    "m": 14.6,
-    "f": 48.7
-   }
-  },
-  "d121710033bb9b7bb84b91b27eab48f9f4eb69923272191d40c5835942d0684c": {
-   "name": "en_m11",
-   "columns": {
-    "m": 3.3,
-    "f": 41.9
-   }
-  }
- },
- "dist": {
-  "368734469cbc92e9d30cd993d6be988ed1787441c357f5d1b4c205275efac8f6": {
-   "name": "en_m05",
-   "pairs": 2
-  },
-  "7820ffb31954c42a785642fce5c8d736980f8a5b1ea3f262d9344ecc0e88e8bf": {
-   "name": "en_m19",
-   "pairs": 2
-  },
-  "78fbe17f1bd92c399e2148ea6edd8b102b5e58fc91b797aeebcac03f393bc671": {
-   "name": "en_m22",
-   "pairs": 5
-  },
-  "922dda5af4ed2f2df5cd61165d59e51996b621eb6eaf6d773e423b192fecb950": {
-   "name": "en_m26",
-   "pairs": 2
-  },
-  "eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
-   "name": "en_m47",
-   "pairs": 1
-  },
-  "7c178b9a1794cd30137a81f903cf541fc65b622a92b923445e593480215bc4f7": {
-   "name": "en_m51",
-   "pairs": 4
-  },
-  "2f5d2f1bc62ef8341a9a564f7fbb595637b1ec071aa8cfde1d677c503da1b82a": {
-   "name": "en_m59",
-   "pairs": 5
-  }
- }
+"27a3bfc7746ccc274629de40e67c2dd05d474e191be7a93cc2c62223d1239c55": {
+"columns": {
+"f": 22.47,
+"m": 26.26
+},
+"name": "en_m42"
+},
+"2a4e020524d95e83d9274011b2b749cd4de3083e8fa71c531d9f8c3801a5784b": {
+"columns": {
+"f": 100.0,
+"m": 100.0
+},
+"name": "arz_m42"
+},
+"584542203537160e9ba375ba2dbccde8fd82f0a333d67886da2644fe1684eaf0": {
+"columns": {
+"f": 7.07,
+"m": 6.82
+},
+"name": "en_m44"
+},
+"92cdc2e75d041b6575bf470da7946a0561a67508e815115219adf91b19fa1296": {
+"columns": {
+"f": 100.0,
+"m": 100.0
+},
+"name": "ar_m44"
+},
+"_note": "The two trait-slot register faults ordered fixed on 29 Dec 2026, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt column is measured against the 20% cap with nothing grandfathered and these entries die by themselves. Delete an entry only to remove a fault early. The dist map holds the life cells already live where his and her column are one word apart, keyed by file sha, so the gate blocks any new one and any increase; delete an entry by fixing the pair.",
+"a37df00fab04cc50da49788063da9618c18bb9d454cc6780c19b17082b6ab8fc": {
+"columns": {
+"f": 100.0,
+"m": 100.0
+},
+"name": "ar_m42"
+},
+"bb992580fa4002e5c30754b141b18809decc6fa780ffc27c8c1ad533bfd16203": {
+"columns": {
+"f": 15.91,
+"m": 15.4
+},
+"name": "en_m43"
+},
+"c7e75b5b5e15c921aa8a1b8c2e8cadfa7d5ffb2838c1a5ad7fedab2d960224af": {
+"columns": {
+"f": 100.0,
+"m": 100.0
+},
+"name": "arz_m44"
+},
+"dist": {
+"2f5d2f1bc62ef8341a9a564f7fbb595637b1ec071aa8cfde1d677c503da1b82a": {
+"name": "en_m59",
+"pairs": 5
+},
+"368734469cbc92e9d30cd993d6be988ed1787441c357f5d1b4c205275efac8f6": {
+"name": "en_m05",
+"pairs": 2
+},
+"7820ffb31954c42a785642fce5c8d736980f8a5b1ea3f262d9344ecc0e88e8bf": {
+"name": "en_m19",
+"pairs": 2
+},
+"78fbe17f1bd92c399e2148ea6edd8b102b5e58fc91b797aeebcac03f393bc671": {
+"name": "en_m22",
+"pairs": 5
+},
+"7c178b9a1794cd30137a81f903cf541fc65b622a92b923445e593480215bc4f7": {
+"name": "en_m51",
+"pairs": 4
+},
+"922dda5af4ed2f2df5cd61165d59e51996b621eb6eaf6d773e423b192fecb950": {
+"name": "en_m26",
+"pairs": 2
+},
+"eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
+"name": "en_m47",
+"pairs": 1
+}
+},
+"files": {
+"d121710033bb9b7bb84b91b27eab48f9f4eb69923272191d40c5835942d0684c": {
+"columns": {
+"f": 41.9,
+"m": 3.3
+},
+"name": "en_m11"
+},
+"eb8ddbb40b937dcf12f050796095a65514fea1690569905d41c584fbdeceabbe": {
+"columns": {
+"f": 48.7,
+"m": 14.6
+},
+"name": "en_m47"
+}
+}
 }

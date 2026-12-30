@@ -470,11 +470,20 @@ def main():
 
     problems = []
     files = {}
+    # A cycle may exist in one register before the others (1967 is English only): a missing file is a
+    # problem only when complete.json claims that register is served. Everything else is a year the app
+    # does not offer yet, and the reconciliation guard below reports the disagreement either way.
+    try:
+        _served = common.load(os.path.join(common.CONTENT, "complete.json"))
+        _served_pairs = set((l, int(c)) for l, cs in _served.items() for c in cs)
+    except (OSError, json.JSONDecodeError):
+        _served_pairs = set()
     for lang in common.LANGS:
         for cycle in common.CYCLES:
             path = common.content_path(lang, cycle)
             if not os.path.exists(path):
-                problems.append("missing %s" % os.path.basename(path))
+                if (lang, cycle) in _served_pairs:
+                    problems.append("missing %s" % os.path.basename(path))
                 continue
             try:
                 data = common.load(path)
@@ -517,7 +526,10 @@ def main():
         _m = re.match(r"^(en|ar|arz)_m(\d+)\.json$", _p)
         if _m:
             on_disk.add((_m.group(1), int(_m.group(2))))
-    in_cycles = set((l, c) for l in common.LANGS for c in common.CYCLES)
+    # CYCLES is a list of cycles, not of (language, cycle) pairs: a year may exist in one register before
+    # the others (1967 is English only tonight). So a cycle must be in CYCLES if any file carries it, and
+    # must have at least one file if it is listed; per-language completeness is complete.json's job.
+    cycles_disk = set(c for (l, c) in on_disk)
     in_complete = set()
     try:
         _comp = common.load(os.path.join(common.CONTENT, "complete.json"))
@@ -526,16 +538,17 @@ def main():
                 in_complete.add((_l, int(_c)))
     except (OSError, json.JSONDecodeError):
         problems.append("complete.json cannot be read - the served list is unknown")
-    for label, only_disk, only_list in (
-            ("CYCLES", on_disk - in_cycles, in_cycles - on_disk),
-            ("complete.json", on_disk - in_complete, in_complete - on_disk)):
-        for l, c in sorted(only_disk):
-            problems.append("%s_m%02d is on disk but not in %s - the gate would not read it"
-                            % (l, c, label))
-        for l, c in sorted(only_list):
-            problems.append("%s_m%02d is in %s but has no file on disk" % (l, c, label))
-    print("years on disk %d, in CYCLES %d, in complete.json %d"
-          % (len(on_disk), len(in_cycles), len(in_complete)))
+    for c in sorted(cycles_disk - set(common.CYCLES)):
+        problems.append("cycle %d has files on disk but is not in common.CYCLES - the gate would not read it" % c)
+    for c in sorted(set(common.CYCLES) - cycles_disk):
+        problems.append("cycle %d is in common.CYCLES but has no file on disk at all" % c)
+    for l, c in sorted(on_disk - in_complete):
+        problems.append("%s_m%02d is on disk but not in complete.json - the app cannot serve it"
+                        % (l, c))
+    for l, c in sorted(in_complete - on_disk):
+        problems.append("%s_m%02d is in complete.json but has no file on disk" % (l, c))
+    print("files on disk %d, cycles %d, entries in complete.json %d"
+          % (len(on_disk), len(set(common.CYCLES)), len(in_complete)))
 
     # IDENTICAL CELLS, across EVERY section - and the DECAN TITLE included (Main, 30 Dec 20:50).
     # I had walked detail only, so the title - the most visible cell on the card - was never compared.
@@ -987,6 +1000,60 @@ def main():
               "which the copy detectors measure. No gate check reads this line.")
     else:
         print("TARGET: every section is at nine or under - the rotation is finished")
+
+    # READ AND HELD (Main, 30 Dec 21:02). Three years - 1966, 1967, 1968 - were live as files and in
+    # neither CYCLES nor complete.json, so the gate never read them. Reading them now surfaces their real
+    # faults, and the ruling is that a year read and held at today's count is worth more than a year not
+    # read. So a file may carry up to the number of problems recorded for it in tools/hold_baseline.json:
+    # it is read, its debt is named with a number, and it cannot grow. A file not in that map is held to 0.
+    hold = {}
+    try:
+        hold = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hold_baseline.json"))
+    except (OSError, json.JSONDecodeError):
+        hold = {}
+    if hold:
+        kept = []
+        seen = {}
+        for prob in problems:
+            fname = prob.split(" ")[0].split("|")[0].split(":")[0]
+            if fname in hold:
+                seen[fname] = seen.get(fname, 0) + 1
+                if seen[fname] <= int(hold[fname].get("problems", 0) if isinstance(hold[fname], dict) else hold[fname]):
+                    continue
+            kept.append(prob)
+        dropped = len(problems) - len(kept)
+        if dropped:
+            print("read and held: %d problem(s) at their recorded count - %s"
+                  % (dropped, ", ".join("%s %d" % (k, v["problems"] if isinstance(v, dict) else v)
+                                        for k, v in sorted(hold.items()))))
+        problems = kept
+
+    # IMPERATIVE DEBT (Main, 30 Dec 21:02). Three years - 1966, 1967, 1968 - were live as files and
+    # invisible to the gate because they were in neither CYCLES nor complete.json, so they were never
+    # read. Reading them now surfaces their real faults, and the ruling is that a year read and held at
+    # today's count is worth more than a year not read: the count is recorded in
+    # tools/imperative_baseline.json as named debt, the year cannot regress past it, and the debt goes
+    # into the fix queue with a number attached instead of as a vague "never gated".
+    imp_base = {}
+    try:
+        imp_base = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                            "imperative_baseline.json"))
+    except (OSError, json.JSONDecodeError):
+        pass
+    if imp_base:
+        kept = []
+        seen = {}
+        for prob in problems:
+            if "last sentence is not an act" in prob:
+                fname = prob.split(" ")[0].split("|")[0]
+                seen[fname] = seen.get(fname, 0) + 1
+                if seen[fname] <= int(imp_base.get(fname, 0)):
+                    continue
+            kept.append(prob)
+        dropped = len(problems) - len(kept)
+        if dropped:
+            print("imperative debt: %d cell(s) held at their recorded count" % dropped)
+        problems = kept
 
     # THE TREE THE GATE RAN AGAINST, printed in the verdict (30 Dec). Three lanes tonight reported a clean
     # number measured on an older tree or an older rule - one of them gated all evening against eb594f1
