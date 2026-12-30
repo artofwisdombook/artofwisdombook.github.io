@@ -490,49 +490,14 @@ def guard_delivered():
         stop("a delivered file is not the file in the tree - copy the delivered file in, never re-derive it")
 
 
-# THE ARABIC TITLE, FOLDED (Main, 30 Dec 23:12; the fold replaced 30 Dec 23:23 with the MSA lane's, as
-# written, after it was measured against mine over the whole corpus). The dice is blind here and the
-# arithmetic says why: on a short title the gendered words ARE the title, so "الذي يتذكر التاريخ" against
-# "التي تتذكر التاريخ" shares one token of three and scores 0.33 - the measure cannot see the exact fault
-# it was built for, in the register where it is most common. So the Arabic line folds the gender markers
-# out of both titles and asks whether what is left is the same set of words: الذي/التي, هو/هي, this/these,
-# the سـ and ت/ي verb prefixes, ة, and the ـها/ـين/ـون/ـات endings. Equal after the fold means her title is
-# his with the pronoun moved.
-#
-# THE FOLD IS THE LANE'S, NOT MINE, AND THE DIFFERENCE IS THE POINT (Main, 30 Dec 23:23). Mine stripped
-# ـها only on words longer than four letters, so عنها never met عنه and the whole pronoun-moved title class
-# read clean: 499 cells under mine, 966 under this one, 467 pairs apart, every one of them a real title
-# copy. The comparison is a multiset of the folded words of more than one letter, not the folded string.
-_AR_FOLD_MARKS = re.compile(r"[\u064B-\u0652]")
+# THE ARABIC TITLE, FOLDED. The fold and the comparison live in tools/titlefold.py, one instrument
+# shared with the lanes: build.py imports it and does not keep a copy. See that file for the fault, the
+# ruling and the measurement that chose this fold over mine (499 cells against 966).
+import titlefold
 
-
-def ar_title_fold(t):
-    t = _AR_FOLD_MARKS.sub("", t or "")
-    t = t.replace("التي", "الذي").replace("هي", "هو").replace("هذه", "هذا")
-    # the ـين test runs before any prefix strip, or تذهبين loses its ت and the test can never fire
-    if len(t) > 3 and t.endswith("ين") and (t[:1] in ("ت", "ي") or t[:2] == "ست"):
-        t = t[:-2]
-    if t[:2] in ("ست", "سي"):
-        t = t[1:]
-    if len(t) > 2 and t[:1] in ("ت", "ي"):
-        t = t[1:]
-    t = t.replace("ة", "").replace("اء", "ا")
-    if t.endswith("ها") and len(t) > 3:
-        t = t[:-2] + "ه"
-    for suf in ("ون", "ات"):
-        if t.endswith(suf) and len(t) > 3:
-            t = t[:-2]
-    return t
-
-
-def ar_title_words(s):
-    return collections.Counter(w for w in (ar_title_fold(x) for x in re.findall(r"[\u0621-\u064A]+", s or ""))
-                               if len(w) > 1)
-
-
-def ar_title_copy(a, b):
-    A, B = ar_title_words(a), ar_title_words(b)
-    return bool(A) and A == B
+ar_title_fold = titlefold.fold
+ar_title_words = titlefold.words
+ar_title_copy = titlefold.copy
 
 
 TITLE_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "title_baseline.json")
