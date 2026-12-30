@@ -160,7 +160,9 @@ _AR_MARKS = re.compile(r'[\u064B-\u0652\u0670\u0640]')
 _AR_LETTERS = re.compile(r'[\u0621-\u064A]+')
 _AR_MAP = str.maketrans({'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه', 'ؤ': 'و', 'ئ': 'ي'})
 _AR_PREFIX = ('بت', 'هت')
-_AR_SUFFIX = ('ين', 'ون', 'ات')
+_AR_SUFFIX = ('ين', 'ون')   # ين and ون only. No ات strip: measured on 1977 both ways it buys no cells and
+                            # only merges حاجات into حاج. One pass, never a loop, and only on a token of
+                            # four letters or more, because ستسكتين to ستسك merges words that differ.
 
 
 def ar_token(t):
@@ -169,10 +171,11 @@ def ar_token(t):
         if t.startswith(p) and len(t) > 4:
             t = t[len(p):]
             break
-    for s in _AR_SUFFIX:
-        if t.endswith(s) and len(t) > len(s) + 2:
-            t = t[:-len(s)]
-            break
+    if len(t) >= 4:
+        for s in _AR_SUFFIX:
+            if t.endswith(s) and len(t) - len(s) >= 2:
+                t = t[:-len(s)]
+                break
     return t
 
 

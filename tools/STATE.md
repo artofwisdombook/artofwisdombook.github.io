@@ -3253,3 +3253,22 @@ suffix strip and 605/505 with the full one, and his 299 sits between them, so th
 (stem minimum, which endings, verbs only or every token) is not yet settled. arz_m53 agrees closely either
 way - 231/90 against his 91. No corpus Arabic number is final until that is fixed.
 
+## 30 Dec 16:58 - the Arabic copy rule as settled, and the corpus on it
+
+The rule, implemented in common.ar_token and used by qa_copydice and qa_celloverlap for ar and arz:
+tashkeel and tatweel out; alef, ya and ta-marbuta normalised; بت and هت prefixes off; one pass - never a
+loop - removing a final ين or ون, only on a token of four letters or more and only if two letters remain;
+no ات strip at all; drop tokens of two letters or fewer; multiset dice at 0.80.
+
+Corpus on that rule, 136 year files, traits/chals/boosts:
+  English   5,677 at 0.80+     485 at 1.00
+  Arabic   28,891 at 0.80+  16,495 at 1.00
+  total    34,568 at 0.80+  16,980 at 1.00
+The earlier numbers are superseded and each was measuring something different: 24,991 was the kasra-kept,
+no-suffix path; 34,561 was the same rule with the ات strip in.
+
+STILL OPEN, recorded and not re-litigated: on 1977's two files my implementation reads ar 605 flagged /
+505 exact and arz 240 / 90, against Main's 300 / 146 and 92 / 1. Per section mine is ar traits 356/328,
+chals 190/176, boosts 59/1. Three implementations, three numbers; Main takes the middle if they do not
+converge.
+
