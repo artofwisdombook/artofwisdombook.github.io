@@ -2534,3 +2534,25 @@ any of it and why the years read as worked-on. The copy lives in the card face a
 workspace, where her d0 traits[0] is his sentence. Served, hers is "You put a hedge in along
 your own boundary." The tree is clean and all 147 content files match the served files byte
 for byte, checked 30 Dec 02:21.
+
+## 30 Dec 06:09 - the two numbers together (tools/qa_column.py)
+
+Whole-cell identity alone cannot tell a list column printed twice from no column at all. The
+same report now prints both, per section: cells identical at the same slot, and identical
+sentences inside the cells at that slot.
+
+  1983 en_m59  cells: traits 396, chals 252, boosts 108 | sentences: those three plus life 221
+  1986 en_m51  cells: traits 396, chals 252, boosts 72  | sentences: those three plus life 216
+  2018 en_m19  cells: traits 127, chals 13               | sentences: those two plus life 216
+  1992 en_m08  cells: 3+2+1                             | sentences: plus life 53
+  2011 en_m27  cells: 1+2                               | sentences: plus life 105
+
+THE LIFE CELLS ARE NOT COPIES, in any of the three. 1983 d0 work: his ends "Send the word and
+fill the room", hers ends "Open the door and call them in"; the first three sentences are the
+same scene. That is the book's own method - one event, two registers - and the untouched
+legacy years carry exactly the same count of shared life sentences (1990, 1989, 1991 and 1992
+all sit at 216, 2015 at 324). So the shared life sentences are the scene, and the act differs
+in every one I read.
+
+The copy in 1983 and 1986 is the card face and the lists: traits, chals and boosts are the
+same text in both columns. 2018 is a third of his traits and a dozen challenges.
