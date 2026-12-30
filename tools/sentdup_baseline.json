@@ -651,7 +651,15 @@
   "ff3ae671b90078fc950ec6db87c3860dea25827cb52c45a31406ae05f4efebd2": {
    "identical": 236,
    "name": "en_m46"
+  },
+  "92cdc2e75d041b6575bf470da7946a0561a67508e815115219adf91b19fa1296": {
+   "identical": 213,
+   "name": "ar_m44"
+  },
+  "c7e75b5b5e15c921aa8a1b8c2e8cadfa7d5ffb2838c1a5ad7fedab2d960224af": {
+   "identical": 212,
+   "name": "arz_m44"
   }
  },
- "note": "diff-scope identical sentences served to both columns, keyed by file sha. Generated 29 Dec 2026 from the 44 served years: median 182, range 0-977. A file not in this map is held to 0."
+ "note": "diff-scope identical sentences served to both columns, keyed by file sha. Generated 29 Dec 2026 from the 44 served years: median 182, range 0-977. A file not in this map is held to 0. 1968 ar/arz (30 Dec): new files, no served copy - recorded at their own first count, 213 and 212 diff-scope identical sentences, so a future rebuild is held at that line instead of 0."
 }
