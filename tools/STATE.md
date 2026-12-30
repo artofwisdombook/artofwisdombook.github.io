@@ -3162,3 +3162,19 @@ set measure and a multiset measure disagree - the case qa_celloverlap's own docs
 Not blocking, not a gate failure: the dice axis is report-only. Recorded so the two numbers can be
 reconciled before anyone calls the year clean.
 
+## 30 Dec 16:13 - one definition of the copy measure, for every lane and every language
+
+THE STANDARD, from this date: common.words(), words of three letters or fewer dropped, multiset dice, a
+cell is flagged at 0.80 and above. Nothing else counts as the copy measure.
+
+RETIRED: the same dice with every word included and a strict greater-than. On en_m43 it reported 0 cells
+above 0.80 with 7 sitting exactly on 0.80; on the standard definition the same file carries 17. Neither
+lane miscounted - they measured different things - and that is exactly why there must be one definition.
+
+Why this one and not the other: keeping "you", "the" and "and" in a four-word sentence makes any two short
+sentences look alike, and the question is whether she is saying his thing, not whether she is speaking
+English. Main set the standard on 30 Dec after computing both definitions on the shipped file himself.
+
+Consequences recorded: en_m43 shipped with 17 cells at or above 0.80 on the standard (two of them reported
+at 1.00 on another word list) and was rebuilt the same afternoon in its own cycle.
+
