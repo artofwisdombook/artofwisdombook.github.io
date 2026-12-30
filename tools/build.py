@@ -967,6 +967,19 @@ def main():
                         "verb (cap %.0f%%) - the column is describing somebody instead of "
                         "speaking to the reader" % (key, share, REGISTER_CAP))
 
+    # THE PERSON MEASURE, printed on every build (Main, 31 Dec 00:54). This is the register share above,
+    # reported rather than only gated: a column that describes somebody instead of speaking to the reader
+    # is the fault that hid 1964's English male column from decan 12 to the end of the year, and it was
+    # found by reading, not by a number anyone printed. It prints every build so a year cannot come back
+    # through the gate looking clean while two thirds of it is in the third person.
+    if register_items:
+        worst = sorted(reg_over, key=lambda x: -x[1])[:4]
+        print("person: %d column(s) over the %.0f%% cap; worst %s"
+              % (len(reg_over), REGISTER_CAP,
+                 ", ".join("%s %.1f%%" % (k, v) for k, v, _ in worst)))
+    else:
+        print("person: no column over the %.0f%% cap" % REGISTER_CAP)
+
     # DIST: his and her column one word apart (see the note above DIST_BLOCK).
     dist_base = load_dist_baseline()
     dist_one = []
