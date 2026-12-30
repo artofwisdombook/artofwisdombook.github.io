@@ -15,7 +15,7 @@
    },
    "traits": [
     {
-     "m": "You are the one who gets men to a table on a night nobody planned.",
+     "m": "It is you who gets men to a table on a night nobody planned.",
      "f": "You gather people who do not know each other."
     },
     {
@@ -31,7 +31,7 @@
      "f": "You count chairs before you count guests."
     },
     {
-     "m": "You are the last to eat at a table you gathered.",
+     "m": "At a table you gathered, you eat last.",
      "f": "The invitation is easy for you to make."
     },
     {
@@ -189,11 +189,11 @@
    ],
    "essence": {
     "m": "You gather people around a table, and the evening itself is the point.",
-    "f": "You gather people around a table, and the evening itself is the point."
+    "f": "You put the plates out on the long board, and the evening is the point, not the food."
    },
    "step": {
     "m": "Today gather one table.",
-    "f": "Today gather one table."
+    "f": "Today put the plates out on the long board."
    }
   }
  },
@@ -387,11 +387,11 @@
    ],
    "essence": {
     "m": "You set the table before anyone comes, and the quiet work is yours.",
-    "f": "You set the table before anyone comes, and the quiet work is yours."
+    "f": "You are up before the house, and the quiet work at the stove is yours."
    },
    "step": {
     "m": "Today set one table early.",
-    "f": "Today set one table early."
+    "f": "Today set the board before anybody comes."
    }
   }
  },
@@ -585,11 +585,11 @@
    ],
    "essence": {
     "m": "You send the plate round and the table works, and your own plate waits.",
-    "f": "You send the plate round and the table works, and your own plate waits."
+    "f": "You send the dish round and everybody eats, and your own plate waits."
    },
    "step": {
     "m": "Today send one plate round.",
-    "f": "Today send one plate round."
+    "f": "Today send the dish round first."
    }
   }
  },
@@ -783,11 +783,11 @@
    ],
    "essence": {
     "m": "You bring the one who came alone into the room, and the room makes space.",
-    "f": "You bring the one who came alone into the room, and the room makes space."
+    "f": "You bring the widow in from the doorway, and the board makes room."
    },
    "step": {
     "m": "Today bring one person in.",
-    "f": "Today bring one person in."
+    "f": "Today bring the widow in from the door."
    }
   }
  },
@@ -981,11 +981,11 @@
    ],
    "essence": {
     "m": "You make room for one more, and the evening gets bigger rather than tighter.",
-    "f": "You make room for one more, and the evening gets bigger rather than tighter."
+    "f": "You find one more chair, and the board gets bigger rather than tighter."
    },
    "step": {
     "m": "Today make room for one more.",
-    "f": "Today make room for one more."
+    "f": "Today find one more chair."
    }
   }
  },
@@ -1179,11 +1179,11 @@
    ],
    "essence": {
     "m": "You start the laugh that opens the room, and then the real talk can come.",
-    "f": "You start the laugh that opens the room, and then the real talk can come."
+    "f": "You start the laugh at the long board, and the real talk comes after it."
    },
    "step": {
     "m": "Today start one laugh.",
-    "f": "Today start one laugh."
+    "f": "Today start the laugh at the board."
    }
   }
  },
@@ -1377,11 +1377,11 @@
    ],
    "essence": {
     "m": "You let the food carry the talk, and the table does what a meeting cannot.",
-    "f": "You let the food carry the talk, and the table does what a meeting cannot."
+    "f": "You let the food carry the talk, and the board does what a meeting cannot."
    },
    "step": {
     "m": "Today let one dish start one talk.",
-    "f": "Today let one dish start one talk."
+    "f": "Today let the food start the talk."
    }
   }
  },
@@ -1401,7 +1401,7 @@
    },
    "traits": [
     {
-     "m": "You have the story the rank asks for.",
+     "m": "The story the rank asks for is yours.",
      "f": "You have the story the table waits for."
     },
     {
@@ -1429,7 +1429,7 @@
      "f": "You know when the room wants a story and not an answer."
     },
     {
-     "m": "You have told it when you were tired of it.",
+     "m": "There are nights you tell it tired of it.",
      "f": "Old names stay in it."
     },
     {
@@ -1575,11 +1575,11 @@
    ],
    "essence": {
     "m": "You tell the story the table waits for, and the evening stays in the room.",
-    "f": "You tell the story the table waits for, and the evening stays in the room."
+    "f": "You tell the story of the school kitchen, and the evening stays in the flat."
    },
    "step": {
     "m": "Today tell one table story.",
-    "f": "Today tell one table story."
+    "f": "Today tell one story from the school kitchen."
    }
   }
  },
@@ -1773,11 +1773,11 @@
    ],
    "essence": {
     "m": "The evening stays with you, and you are the one who keeps it.",
-    "f": "The evening stays with you, and you are the one who keeps it."
+    "f": "The evening stays with you, and you are the one who counts the plates after."
    },
    "step": {
     "m": "Today keep one evening.",
-    "f": "Today keep one evening."
+    "f": "Today keep one evening for yourself."
    }
   }
  },
@@ -1971,11 +1971,11 @@
    ],
    "essence": {
     "m": "You make colleagues close with a meal, and the room does the rest.",
-    "f": "You make colleagues close with a meal, and the room does the rest."
+    "f": "You bring the family close with a meal, and the board does the rest."
    },
    "step": {
     "m": "Today eat one meal with the team.",
-    "f": "Today eat one meal with the team."
+    "f": "Today eat one meal with the family at the board."
    }
   }
  },
@@ -2169,11 +2169,11 @@
    ],
    "essence": {
     "m": "You seat the outsider where the talk is, and the room opens for them.",
-    "f": "You seat the outsider where the talk is, and the room opens for them."
+    "f": "You seat the one who came alone where the talk is, and the board opens."
    },
    "step": {
     "m": "Today seat one outsider well.",
-    "f": "Today seat one outsider well."
+    "f": "Today seat the one who came alone well."
    }
   }
  },
@@ -2367,11 +2367,11 @@
    ],
    "essence": {
     "m": "You sit next to the one who is upset, and you stay past the first answer.",
-    "f": "You sit next to the one who is upset, and you stay past the first answer."
+    "f": "You sit beside Amira when she is upset, and you stay past the first answer."
    },
    "step": {
     "m": "Today sit beside one upset person.",
-    "f": "Today sit beside one upset person."
+    "f": "Today sit beside Amira and stay."
    }
   }
  },
@@ -2565,11 +2565,11 @@
    ],
    "essence": {
     "m": "You close a deal over food, and the table settles what a meeting cannot.",
-    "f": "You close a deal over food, and the table settles what a meeting cannot."
+    "f": "You settle the family's business over food, and the board settles what talk cannot."
    },
    "step": {
     "m": "Today settle one thing at a table.",
-    "f": "Today settle one thing at a table."
+    "f": "Today settle one thing over food."
    }
   }
  },
@@ -2763,11 +2763,11 @@
    ],
    "essence": {
     "m": "You pay for the table out of your own pocket, and you keep no count.",
-    "f": "You pay for the table out of your own pocket, and you keep no count."
+    "f": "You pay for the board out of the tin, and you keep no count."
    },
    "step": {
     "m": "Today pay for one table.",
-    "f": "Today pay for one table."
+    "f": "Today pay for one Friday out of the tin."
    }
   }
  },
@@ -2961,11 +2961,11 @@
    ],
    "essence": {
     "m": "You share the credit round the table, and the work gets known before you do.",
-    "f": "You share the credit round the table, and the work gets known before you do."
+    "f": "You give the credit round the board, and the work is known before you are."
    },
    "step": {
     "m": "Today name somebody else first.",
-    "f": "Today name somebody else first."
+    "f": "Today put somebody else's name in front of yours."
    }
   }
  },
@@ -3035,7 +3035,7 @@
      "f": "The idea will sound better than it is."
     },
     {
-     "m": "The thing you could have ordered will be waited for.",
+     "m": "What you could have ordered will go to somebody who will.",
      "f": "It will get built elsewhere by somebody else."
     },
     {
@@ -3159,11 +3159,11 @@
    ],
    "essence": {
     "m": "You sell an idea over dinner, and the table gives it a hearing.",
-    "f": "You sell an idea over dinner, and the table gives it a hearing."
+    "f": "You put the idea on the table with the food, and the board gives it a hearing."
    },
    "step": {
     "m": "Today say one idea at a table.",
-    "f": "Today say one idea at a table."
+    "f": "Today say the idea about the freezer at the board."
    }
   }
  },
@@ -3187,11 +3187,11 @@
      "f": "You know where each person likes to eat."
     },
     {
-     "m": "You know who has nothing until Friday before he says it.",
+     "m": "Who has nothing until Friday is known to you before he says it.",
      "f": "You order for people who have not arrived."
     },
     {
-     "m": "You know which man will not come in while the others are there.",
+     "m": "Which man will not come in while the others are there is plain to you.",
      "f": "You remember what somebody cannot eat."
     },
     {
@@ -3357,11 +3357,11 @@
    ],
    "essence": {
     "m": "You know where each person eats, and the table feels known before it starts.",
-    "f": "You know where each person eats, and the table feels known before it starts."
+    "f": "You know who eats in the kitchen and who eats in his car, and the board feels known."
    },
    "step": {
     "m": "Today order for one other person.",
-    "f": "Today order for one other person."
+    "f": "Today cook for one person who did not ask."
    }
   }
  },
@@ -3555,11 +3555,11 @@
    ],
    "essence": {
     "m": "You open a door with an invitation, and you ask for nothing at the table.",
-    "f": "You open a door with an invitation, and you ask for nothing at the table."
+    "f": "You open the door with an invitation, and you ask for nothing at the board."
    },
    "step": {
     "m": "Today send one invitation.",
-    "f": "Today send one invitation."
+    "f": "Today invite one person who is always left out."
    }
   }
  },
@@ -3753,11 +3753,11 @@
    ],
    "essence": {
     "m": "You postpone the hard talk into the warm room, and it waits there.",
-    "f": "You postpone the hard talk into the warm room, and it waits there."
+    "f": "You push the hard talk into the warm kitchen, and it waits there."
    },
    "step": {
     "m": "Today say one postponed thing.",
-    "f": "Today say one postponed thing."
+    "f": "Today say the thing you have been pushing into the kitchen."
    }
   }
  },
@@ -3951,11 +3951,11 @@
    ],
    "essence": {
     "m": "You end up carrying the bill, and the awkward minute is yours to break.",
-    "f": "You end up carrying the bill, and the awkward minute is yours to break."
+    "f": "You end up paying the bill, and the awkward minute is yours to break."
    },
    "step": {
     "m": "Today say the bill out loud.",
-    "f": "Today say the bill out loud."
+    "f": "Today say what the Friday cost."
    }
   }
  },
@@ -4149,11 +4149,11 @@
    ],
    "essence": {
     "m": "You meet the morning after before anybody else, and you put the house back.",
-    "f": "You meet the morning after before anybody else, and you put the house back."
+    "f": "You meet the morning after at the school stove, and you put the house back."
    },
    "step": {
     "m": "Today give one morning after some room.",
-    "f": "Today give one morning after some room."
+    "f": "Today give the morning after some room."
    }
   }
  },
@@ -4347,11 +4347,11 @@
    ],
    "essence": {
     "m": "You let a guest stay past the hour, and your sleep pays for the welcome.",
-    "f": "You let a guest stay past the hour, and your sleep pays for the welcome."
+    "f": "You let the guest stay past the hour, and your sleep pays for the welcome."
    },
    "step": {
     "m": "Today end one evening on time.",
-    "f": "Today end one evening on time."
+    "f": "Today end one Friday on time."
    }
   }
  },
@@ -4545,11 +4545,11 @@
    ],
    "essence": {
     "m": "You cover a problem with a good table, and the problem waits for the coffee.",
-    "f": "You cover a problem with a good table, and the problem waits for the coffee."
+    "f": "You cover the talk about the will with a good board, and it waits for the coffee."
    },
    "step": {
     "m": "Today name one covered thing.",
-    "f": "Today name one covered thing."
+    "f": "Today name the thing the board covered."
    }
   }
  },
@@ -4743,11 +4743,11 @@
    ],
    "essence": {
     "m": "You swallow anger at the table, and it comes out later and elsewhere.",
-    "f": "You swallow anger at the table, and it comes out later and elsewhere."
+    "f": "You swallow the anger at the board, and it comes out later and elsewhere."
    },
    "step": {
     "m": "Today say one swallowed thing.",
-    "f": "Today say one swallowed thing."
+    "f": "Today say the thing you swallowed."
    }
   }
  },
@@ -4941,11 +4941,11 @@
    ],
    "essence": {
     "m": "The evenings take money, and you count it after they are over.",
-    "f": "The evenings take money, and you count it after they are over."
+    "f": "The Fridays take money, and you count it after they are over."
    },
    "step": {
     "m": "Today count one month honestly.",
-    "f": "Today count one month honestly."
+    "f": "Today count the month honestly."
    }
   }
  },
@@ -4965,7 +4965,7 @@
    },
    "traits": [
     {
-     "m": "You know exactly whose name is not on the list, because you wrote the list.",
+     "m": "Whose name is not on the list is known to you, because you wrote it.",
      "f": "You know who was left off the list."
     },
     {
@@ -4993,7 +4993,7 @@
      "f": "One more squeezed in would have suited you."
     },
     {
-     "m": "You know the night men's names and you did not put them down.",
+     "m": "The night men's names are known to you and not written down.",
      "f": "You hear about it before anybody tells you."
     },
     {
@@ -5139,11 +5139,11 @@
    ],
    "essence": {
     "m": "You know who was left off the list, and the missing name stays with you.",
-    "f": "You know who was left off the list, and the missing name stays with you."
+    "f": "You know who was not invited, and the missing name stays with you."
    },
    "step": {
     "m": "Today name the one you left out.",
-    "f": "Today name the one you left out."
+    "f": "Today name the one you did not invite."
    }
   }
  },
@@ -5337,11 +5337,11 @@
    ],
    "essence": {
     "m": "You know the truth the table is avoiding, and you wait with it.",
-    "f": "You know the truth the table is avoiding, and you wait with it."
+    "f": "You know the truth the board is avoiding, and you wait with it."
    },
    "step": {
     "m": "Today say one waiting truth.",
-    "f": "Today say one waiting truth."
+    "f": "Today say the truth you have been waiting with."
    }
   }
  },
@@ -5386,7 +5386,7 @@
     },
     {
      "m": "You pay for the saying of it in the small ways for a month.",
-     "f": "You say it once and let it sit."
+     "f": "Once said, you let it sit."
     },
     {
      "m": "You are called difficult by men who were taking something.",
@@ -5398,7 +5398,7 @@
     },
     {
      "m": "The men who were not at it know where you stand without asking.",
-     "f": "You say it to the person and not to the room."
+     "f": "It goes to the person and not to the room."
     },
     {
      "m": "You keep a name for telling the truth even when it costs you a friend.",
@@ -5535,11 +5535,11 @@
    ],
    "essence": {
     "m": "You say the hard word at a warm table, and the room is never the same after.",
-    "f": "You say the hard word at a warm table, and the room is never the same after."
+    "f": "You say the hard word at the warm board, and the flat is never the same after."
    },
    "step": {
     "m": "Today say the hard thing at a table.",
-    "f": "Today say the hard thing at a table."
+    "f": "Today say the hard thing at the board."
    }
   }
  },
@@ -5733,11 +5733,11 @@
    ],
    "essence": {
     "m": "You cut the evening down to four, and the small table is the braver one.",
-    "f": "You cut the evening down to four, and the small table is the braver one."
+    "f": "You cut the board down to four, and the small board is the braver one."
    },
    "step": {
     "m": "Today make one evening smaller.",
-    "f": "Today make one evening smaller."
+    "f": "Today make one board smaller."
    }
   }
  },
@@ -5931,11 +5931,11 @@
    ],
    "essence": {
     "m": "You take a no at your table without a wound, and the door stays open.",
-    "f": "You take a no at your table without a wound, and the door stays open."
+    "f": "You take a no at your board without a wound, and the door stays open."
    },
    "step": {
     "m": "Today take one no well.",
-    "f": "Today take one no well."
+    "f": "Today hear a no and keep the door open."
    }
   }
  },
@@ -6129,11 +6129,11 @@
    ],
    "essence": {
     "m": "You leave the plate when you have had enough, and the refusal needs no words.",
-    "f": "You leave the plate when you have had enough, and the refusal needs no words."
+    "f": "You leave the food on the plate when you have had enough, and nobody has to be told."
    },
    "step": {
     "m": "Today leave one plate half full.",
-    "f": "Today leave one plate half full."
+    "f": "Today leave the plate half full."
    }
   }
  },
@@ -6327,11 +6327,11 @@
    ],
    "essence": {
     "m": "You take a wrong invitation back early, and the apology comes before the evening.",
-    "f": "You take a wrong invitation back early, and the apology comes before the evening."
+    "f": "You take a wrong invitation back before the Friday, and the apology comes first."
    },
    "step": {
     "m": "Today take one wrong plan back.",
-    "f": "Today take one wrong plan back."
+    "f": "Today take one wrong invitation back."
    }
   }
  },
@@ -6405,7 +6405,7 @@
      "f": "You will eat standing up after all."
     },
     {
-     "m": "The word for you will be a man who keeps to himself.",
+     "m": "They will say you are a man who keeps to himself.",
      "f": "Somebody will be called to fill the chair."
     },
     {
@@ -6525,11 +6525,11 @@
    ],
    "essence": {
     "m": "You set a table for one and sit down to it, and the evening counts.",
-    "f": "You set a table for one and sit down to it, and the evening counts."
+    "f": "You set a plate for one and sit down to it, and the evening counts."
    },
    "step": {
     "m": "Today eat one meal at a table alone.",
-    "f": "Today eat one meal at a table alone."
+    "f": "Today eat one meal at the board alone."
    }
   }
  },
@@ -6723,11 +6723,11 @@
    ],
    "essence": {
     "m": "You clear the table after the guests, and the evening is finished when the room is.",
-    "f": "You clear the table after the guests, and the evening is finished when the room is."
+    "f": "You clear the board after the guests, and the evening is finished when the kitchen is."
    },
    "step": {
     "m": "Today clear one table fully.",
-    "f": "Today clear one table fully."
+    "f": "Today clear the board fully."
    }
   }
  },
@@ -6921,11 +6921,11 @@
    ],
    "essence": {
     "m": "Your evening does not step around the thing, and the table stays on it.",
-    "f": "Your evening does not step around the thing, and the table stays on it."
+    "f": "Your evening does not step around the thing, and the board stays on it."
    },
    "step": {
     "m": "Today hold one subject at a table.",
-    "f": "Today hold one subject at a table."
+    "f": "Today hold the subject at the board."
    }
   }
  },
@@ -7119,11 +7119,11 @@
    ],
    "essence": {
     "m": "Your table gets wider when the truth is on it, and the room stays full.",
-    "f": "Your table gets wider when the truth is on it, and the room stays full."
+    "f": "Your board gets wider when the truth is on it, and the chairs stay full."
    },
    "step": {
     "m": "Today make room for one hard thing.",
-    "f": "Today make room for one hard thing."
+    "f": "Today leave a chair for the thing nobody says."
    }
   }
  }
