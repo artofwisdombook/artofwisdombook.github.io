@@ -2929,3 +2929,32 @@ and hers, which is what two columns are for.
 median 27%, 2003 79%, 1988 73%. Endings: 96% of her chal lines in the book end on a bare "will"
 prediction rather than an act, and both flagged lines sit in seven-for-seven prediction blocks. They
 are the book's register. Recorded here so nobody measures them again.
+
+## 30 Dec, 1984's her essence and step - the largest single debt, closed
+
+1984 (en_m00) IS LIVE at v589, sha 3b1beaba6c8e, verified against served bytes. Her essence and her
+step were his in every decan - 36 and 36 - and both are now written from her own world.
+
+HER WORLD WAS ALREADY IN THE FILE. The v536 rebuild (8c399f0) rebuilt her traits, chals, boosts and
+life cells and missed essence and step; what it left says the world plainly: the meeting still
+arguing, the plan that changes while she says it, the manager who has not decided, the team that
+acts on her news, the price on a card, the project that is two weeks and is not. So the 72 cells are
+written out of the meeting and the number, not out of an invented workshop.
+
+RULES USED (from the 1977 pass): state the event in her room, not his; a different sentence type -
+his essences are almost all "You [verb], and [consequence]", hers open on the room, the number, the
+door or the question; break the formula where the slot is formulaic; keep her in the second person.
+  d0  his "You find the opening before anyone agrees there is one, and you are through it."
+      her "The meeting is still arguing when you go through the door it has not agreed on."
+  d9  her "One look at the room and you know which name the decision belongs to."
+  d22 his "You leave the comfortable place for a wider one, and you carry the first months of it."
+      her "The room that fits is behind you, and the wider one has no chairs in it yet."
+d22 was written twice: the first version kept his and-clause with the nouns swapped, which is the
+same shape this lane refused in the candidate an hour earlier. It is no better in our own hand.
+
+THE LESSON, and it applies to both writer lanes: ESSENCE AND STEP ARE WHERE A FIRST DRAFT LANDS ON
+HIS SENTENCE. Three of 36 steps came out identical on the first pass - "Today give the source with
+the news", "Today count the time twice", "Today tell the road once" are his, word for word. They are
+the shortest lines in the file, and the shortest line is the one the ear has heard most. A writer
+drafting those two sections should count identical against his column before reading for voice,
+because the ear will not catch what the count catches.
