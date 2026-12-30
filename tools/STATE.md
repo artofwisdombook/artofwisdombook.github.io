@@ -3188,3 +3188,21 @@ The whole book on the standard, 30 Dec 16:16: 133 year files, 100,548 cells, 24,
 6,251 at exactly 1.00. The 6,251 corroborates the identical-cell count of 6,228 measured this morning by a
 different route - two measures of one fault, agreeing within 23 cells.
 
+## 30 Dec 16:18 - the cycle-to-year mapping, and the book measured again
+
+tools/qa_copydice.py is the corpus copy measure on the standard definition, and it prints the year from the
+cycle number and nothing else. The mapping is ((y - 4) mod 60), resolved to the range the app serves:
+cycle 43-59 -> 1967-1983 (cycle + 1924), cycle 00-27 -> 1984-2011 (cycle + 1984). Proved with --prove on
+five known files before any number was sent: m19 2003, m45 1969, m59 1983, m04 1988, m21 2005.
+
+My first ranked list carried years computed as cycle + 1924 for every cycle, which is right for 1967-1983
+and sixty years wrong for everything from 1984 on. It also produced a false conclusion: I reported that
+2003 had not shipped, when 2003 is m19 and I shipped it myself at v587 this morning. Two mappings in one
+tool is worse than one wrong mapping, because the right labels make the wrong ones look checked.
+
+Corrected, on the standard: 133 year files, 100,548 cells, 24,991 at 0.80+, 6,251 at 1.00.
+Worst files: 2005 en 502/10, 1969 ar 492/178, 2004 en 488/8, 1969 arz 480/245, 2011 en 452/29,
+1970 arz 437/243, 1970 ar 424/232, 1974 arz 409/217, 1990 en 407/22, 1997 en 393/11.
+Whole years across three registers: 2003 480 cells (1 at 1.00), 2006 357 (2), 1977 468 (127), 1988 653
+(362). 12 files stand at 0 over the line, every one of them rebuilt here or shipped clean today.
+
