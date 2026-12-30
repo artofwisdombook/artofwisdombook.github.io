@@ -6,7 +6,7 @@
 > Six tools could not see Arabic at all, one could not see the feminine marker, one could not see a
 > rewrite's own predecessor, one could not see an Arabic age phrase, one counted sentences as cells,
 > and one pair-distance had no calibration at all. None of them ever reported an error. Every one
-> reported clean, or reported a fault that was not there. **Twelve instrument faults on 30 Dec** -
+> reported clean, or reported a fault that was not there. **Thirteen instrument faults on 30 Dec** -
 > they are listed in full further down, each with the rule that came out of it.
 
 # AOW reading app - working state (task agent, started 2026-12-23 22:45 EET)
@@ -2861,6 +2861,13 @@ other two before its number meant anything. Six tools could not see Arabic at al
 the feminine marker, one could not see a rewrite's own predecessor, and one could not see Arabic age
 phrases. None of them reported an error; every one reported clean or reported a fault that was not
 there.
+
+> **FAULT 13, and it is the one to remember when counting anything over sections:** the debt-list
+> script tested each section as a dict with "m" and "f" keys. Essence and step are dicts; traits,
+> chals and boosts are LISTS of dicts, and the script skipped every one of them. It reported 357
+> identical whole cells when the truth was 6,228 - ar 2,871, arz 3,344, en 13. Every count over
+> sections must handle both shapes or say which shape it handled. And when a number replaces an
+> earlier number, say what the earlier one was measuring.
 
 ## 30 Dec, the debt list - what the book actually runs
 
