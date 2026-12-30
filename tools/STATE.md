@@ -3575,3 +3575,29 @@ Debt on the 47 MSA files at this build: 27 files carry a certain marker or idiom
 609 likely ب/هـ forms for a read. ar_m09 (Main's find) confirms exactly: مبسوط x4, كملت x1,
 على الفاضي x2. The sweep is a queue of files, one at a time, corrected in place and riding with
 whatever else deploys - not a version window of its own (Main, 21:27).
+
+## 30 Dec 21:55 - within-decan repeats in the male column: the pair type, not the total
+
+Main's question (21:52): ar_m09's male column carries within-decan repeats - trait and boost pairs -
+and every within-decan pass tonight has been on her column. Is it a fault or the book's form?
+
+Spread over served years (qa_within's rule: any pair inside one decan sharing three or more content
+tokens, or sharing a proper noun), his column, per register, with her column beside it:
+  ar   46 files  his min 0, median 26, max 99, mean 29.6   | her median 25, mean 27.5
+  arz  46 files  his min 0, median 22, max 91, mean 28.9   | her median 27, mean 29.6
+  en   47 files  his min 0, median 37, max 133, mean 44.2  | her median 38, mean 39.6
+His column is not worse than hers anywhere: the two sides carry the same distribution, and ar_m09's
+26 sits at the ar median. The asymmetry was in what we had measured, not in the book.
+
+The pair type is what separates form from fault. Seven files read by section:
+  boosts~traits (109 pairs) and chals~traits (128) dominate. The boost re-says the trait as an
+  instruction and the chal re-says it as a cost - that is the card's design, three sections about one
+  trait, and it is not debt.
+  traits~traits (92) and chals~chals (25) are the fault class: the second cell told the reader
+  nothing. ar_m07 is the shape at its worst - 88 of its 99 pairs are chals~traits, every chal
+  restating its trait. en_m22 carries 64 traits~traits.
+Proposal to Main: measure the pair type, not the total; baseline on same-section pairs only.
+
+ar_m09 her column received 21:52 (sha 28640337d18bd755384fe8c0169179d9dcde838e73fc0b7aba4f0c46c62b038a):
+36 decans, 756 cells at 0 at 0.80 and 0 at 1.00, his 864 detail cells and his name and bridge
+byte-identical. Held in /downloads, not in the tree, to ship with arz_m09 so 1973 goes whole.
