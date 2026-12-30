@@ -132,6 +132,11 @@ grep -n "^GATE: pass" "$GATE_LOG"
 grep -n "^openers:\|^floor:\|^TARGET:" "$GATE_LOG"
 echo "  full gate log: $GATE_LOG"
 
+echo "== 2b. carried cells (report only, never blocks)"
+for lang in "${LANGS[@]}"; do
+  python3 tools/qa_carried.py "$CYCLE" --lang "$lang" || true
+done
+
 echo "== 3. copy detectors (blocking, exactly as they were)"
 for tool in qa_crossyear qa_years qa_spell; do
   DLOG="/tmp/deploy-${tool}-${NEXT}.log"
