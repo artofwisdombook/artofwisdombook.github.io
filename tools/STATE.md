@@ -2610,3 +2610,56 @@ boosts and 108 life cells of his column, plus 31 of her chals as opening rewrite
 closings. Two lines went live that a second read would send back (d32 ch[2] "The word for you
 will be a man who keeps to himself", d15 ch[1] "The thing you could have ordered will be waited
 for") - queued for the next pass, not hotfixed.
+
+## 30 Dec 08:06 - the copied column is an ARABIC legacy fault, with an English exception in two years
+
+Read this line before any sweep: the identical-column fault is NOT an English fault. In English
+only two served years carry it - 1975 (720 cells) and 2003 (140) - and both were built with one
+column. Every other English year is 0. In Arabic it is the old corpus, twenty years from 1969 to
+1988, 45 to 300 identical cells per year per language. English was rebuilt and the Arabic was
+not. A number from an English sweep is not a number about the book.
+
+Identical whole cells, per year and per language, measured with tools/qa_column.py (756 card-face
+cells: traits 396 + chals 252 + boosts 108; life cells 108, counted separately and 0 identical
+everywhere except where noted). Year derived from the cycle: 1984 for m00, 1984+cycle to m27,
+1924+cycle from m45.
+
+  1969 ar 179 / arz 245 / en 0      1976 ar  71 / arz 100 / en 0
+  1970 ar 235 / arz 243 / en 0      1977 ar  45 / arz  83 / en 0
+  1971 ar 174 / arz 177 / en 0      1978 ar  21 / arz  64 / en 0
+  1972 ar 298 / arz 300 / en 0      1979 ar  75 / arz 112 / en 0
+  1973 ar 232 / arz 261 / en 0      1980 ar 126 / arz 151 / en 0
+  1974 ar 156 / arz 217 / en 0      1981 ar 161 / arz 176 / en 0
+  1975 ar  81 / arz 113 / en 720    1982 ar 155 / arz 156 / en 0
+  1983 ar 215 / arz 263 / en 0      1984 ar 212 / arz 247 / en 0
+  1985 ar 233 / arz 260 / en 0      1986 ar 172 / arz 197 / en 0
+  1987 ar 142 / arz 139 / en 0      1988 ar 176 / arz 186 / en 0
+  1989 ar  52 / arz   8 / en 0      1990 ar   0 / arz   2 / en 2
+  1992 ar   6 / arz   2 / en 6      1993 ar  26 / arz   5 / en 2
+  1994 ar  13 / arz   0 / en 0      1998 ar   3 / arz   0 / en 0
+  2000 ar   1 / arz   0 / en 0      2001 ar   0 / arz   0 / en 1
+  2002 ar  18 / arz  11 / en 0      2003 ar   0 / arz   0 / en 140
+  2005 ar   0 / arz   1 / en 0      2006 ar   0 / arz   1 / en 1
+  2011 ar   0 / arz   0 / en 3
+  everything from 1995 to 2011 not listed: 0 in all three languages.
+
+Worst years: 1972 (298 ar, 300 arz), 1973 (232/261), 1970 (235/243), 1985 (233/260). Life cells
+are 0 identical in every file in the table, which is why dist and the register checks never saw
+any of it: the copy is in the card face and the lists, not in the scenes.
+
+Not briefed as a year-by-year queue: it is one job, the Arabic legacy corpus, roughly 3,000 cells
+per language, and it sits behind the English work (Main, 30 Dec 08:04).
+
+## 30 Dec 08:04 - the eighth instrument fault: a tool that could not read the language
+
+qa_column's normaliser kept only a-z0-9, so every Arabic cell normalised to the empty string and
+compared equal to every other one. The first Arabic sweep therefore reported 864 identical cells
+in every ar and arz year at 36 of 36 decans - a number that looked like the worst finding of the
+night and was a property of the tool. It was believed for about ninety seconds before the cells
+were printed and read.
+
+Fixed in 4eecbaf: the normaliser keeps every script. The lesson is the same as the other seven
+and worth stating in the same words - a check must be able to read what it measures, and any
+measure that returns the same number for every file is a measure of itself. The whole-cell
+measure is now script-safe; 1975 ar 81 and arz 113, 2003 ar 0 and arz 0, 1983 ar 215 and arz 263
+are the real numbers.
