@@ -3327,3 +3327,21 @@ Unrebuilt for comparison: 1969 252/430/497, 1970 236/480/495, 1973 212/437/480, 
 So 1977 is typical of a rebuilt Arabic year rather than exceptional, and the Arabic life-cell scenes are what
 carry almost all of it.
 
+## 30 Dec 17:21 - copy debt = shared sentences minus 216, and the queue order it gives
+
+THE METRIC, written so a later lane reads it the right way round: 216 shared sentences are the design
+baseline (36 decans x 3 life cells x 2 sentences: the shared scene and the shared observation). COPY DEBT is
+shared minus 216. Above the baseline is copy; the baseline itself is not a defect.
+
+Copy debt by year, measured on the shipped files:
+  1970 264 | 1985 226 | 1973 221 | 1969 214 | 1984 210 | 1981 154 and 176 | 1986 168 | 1987 140
+  1972 7 | 1975 0 | 1977 1 | 1983 4 and 11 | 1990 10 and 13 | 1994 0 | 2003 0 | 2005 0 | 2006 0
+Queue order for the her-column work, worst debt first and not by year number:
+  1970, 1985, 1973, 1969, 1984, 1986, 1987, 1981.
+
+1968's 212 asked about and answered: nothing is missing. In both registers d0 life.work shares nothing with
+his cell because her cell was written from her side of the door - the knock after dusk, the dark yard, the
+silent radio, her brother asleep in the front room - and two more life cells (d2 and d28, pressure) share
+one sentence instead of two only because a feminine pronoun changes the sentence ("وأنت ترينها" against
+"وأنت تراها"). So the four missing sentences are one deliberate rewrite and two pronouns.
+
