@@ -75,6 +75,14 @@ REGISTER_CAP = 20.0
 # Sections that put one line on a card, so the cross-decan opener cap does not apply to them (30 Dec).
 ONE_LINE_SECTIONS = ("life", "essence", "step")
 
+# a decan title at or above this is her title copying his (Main, 30 Dec 20:56)
+TITLE_DICE = 0.80
+
+
+def qa_cell_words(text, lang):
+    toks = common.words_ar(text) if lang in ("ar", "arz") else common.words(text)
+    return collections.Counter(t for t in toks if len(t) > 2)
+
 # DIST - his and her column saying the same thing with one word swapped.
 #
 # Two standards, and they are not the same thing: the GATE blocks a life cell whose two columns are
@@ -499,6 +507,36 @@ def main():
                                             % (lang, cycle, decan, path, side, msg))
     print("truncated cells: %d" % trunc)
 
+    # A YEAR THAT CANNOT BE SEEN IS WORSE THAN A YEAR THAT FAILS (Main, 30 Dec 20:56). Twice tonight a
+    # live year was invisible to a list rather than to a check: cycle 41 was missing from common.CYCLES,
+    # and then from app/content/complete.json, and both times the gate reported a clean tree while a
+    # served year went unread. So the gate now reconciles three things at startup - the files on disk,
+    # the CYCLES tuple, and complete.json - and fails loudly on any disagreement in either direction.
+    on_disk = set()
+    for _p in os.listdir(common.CONTENT):
+        _m = re.match(r"^(en|ar|arz)_m(\d+)\.json$", _p)
+        if _m:
+            on_disk.add((_m.group(1), int(_m.group(2))))
+    in_cycles = set((l, c) for l in common.LANGS for c in common.CYCLES)
+    in_complete = set()
+    try:
+        _comp = common.load(os.path.join(common.CONTENT, "complete.json"))
+        for _l, _cs in _comp.items():
+            for _c in _cs:
+                in_complete.add((_l, int(_c)))
+    except (OSError, json.JSONDecodeError):
+        problems.append("complete.json cannot be read - the served list is unknown")
+    for label, only_disk, only_list in (
+            ("CYCLES", on_disk - in_cycles, in_cycles - on_disk),
+            ("complete.json", on_disk - in_complete, in_complete - on_disk)):
+        for l, c in sorted(only_disk):
+            problems.append("%s_m%02d is on disk but not in %s - the gate would not read it"
+                            % (l, c, label))
+        for l, c in sorted(only_list):
+            problems.append("%s_m%02d is in %s but has no file on disk" % (l, c, label))
+    print("years on disk %d, in CYCLES %d, in complete.json %d"
+          % (len(on_disk), len(in_cycles), len(in_complete)))
+
     # IDENTICAL CELLS, across EVERY section - and the DECAN TITLE included (Main, 30 Dec 20:50).
     # I had walked detail only, so the title - the most visible cell on the card - was never compared.
     # The served files show the fault: ar_m06 (1990, never rebuilt) "الذي يمشي على خط واحد" / "التي تمشي على
@@ -553,6 +591,39 @@ def main():
                                 % (name, len(hits), allow))
     print("identical cells across every section: %d in %d files (of them %d are decan names)"
           % (ident_total, len(files), name_total))
+    # THE TITLE DICE (Main, 30 Dec 20:56). Identity cannot see the fault that matters here: "الذي يمشي على
+    # خط واحد" and "التي تمشي على خط واحد" differ by one word, so ar_m06 - his title with the pronoun
+    # changed - reads as clean on identity and as a copy on the dice. The title is the most visible cell on
+    # the card, so a title at 0.80 blocks a year that is not yet served and is reported as debt for years
+    # already served. 36 cells a year, so it rides with each her-column rebuild rather than becoming a sweep.
+    title_debt = []
+    for (lang, cycle), data in sorted(files.items()):
+        name = "%s_m%02d" % (lang, cycle)
+        copied = []
+        for d in sorted([k for k in data if k.isdigit()], key=int):
+            nm = data[d].get("name") or {}
+            m, f = nm.get("m") or "", nm.get("f") or ""
+            if not m or not f:
+                continue
+            wa = qa_cell_words(m, lang)
+            wb = qa_cell_words(f, lang)
+            na, nb = sum(wa.values()), sum(wb.values())
+            sc = 0.0 if not na or not nb else 2 * sum((wa & wb).values()) / (na + nb)
+            if sc >= TITLE_DICE:
+                copied.append((d, sc))
+        served = (lang, cycle) in shipped_ident
+        if copied and served:
+            title_debt.append((name, len(copied)))
+        elif copied:
+            for d, sc in copied[:6]:
+                problems.append("%s d%s: her title is his title with one word changed (dice %.2f)"
+                                % (name, d, sc))
+            if len(copied) > 6:
+                problems.append("%s: %d titles at %.2f or above" % (name, len(copied), TITLE_DICE))
+    print("title dice at %.2f: %d year(s) with her title copying his"
+          % (TITLE_DICE, len(title_debt)))
+    for name, n in title_debt:
+        print("  %s: %d of 36" % (name, n))
     if name_debt:
         print("name debt (served years, her title is his with the pronoun changed): %d year(s)"
               % len(name_debt))
