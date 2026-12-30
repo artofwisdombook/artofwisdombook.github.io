@@ -2713,3 +2713,60 @@ Also sent back: eight of her decan names are verb phrases with no subject ("Move
 Room Without A Sound", "Hears The Sentence Before It Lands", "Fixes The Work Without A Sound",
 "Hands The Quiet On"). The book names a decan with a noun phrase - "The Man Who Hands Over the
 Boiler House", "The One Who Keeps the Door Shut Until It Is Finished".
+
+## 30 Dec, morning - the essence repair ships, and ten instrument faults
+
+SERVED AND VERIFIED BY HAND (sha256 of the served file against the local one):
+  1985 v572 en_m01 e9c264386515   1986 v573 en_m02 d304783f4e57
+  1987 v574 en_m03 9be979872af3   1969 v575 en_m45 6e0fb9519460
+  1971 v576 en_m47 7b2a8ab6ce71   1972 v577 en_m48 c1c680c442d0
+  1973 v578 en_m49 eebc85264571   1977 v579 en_m53 46d2603bda9b
+  1970 v580 en_m46 372a0b5a6248   1974 v581 en_m50 60b6218d3525
+REFUSED: 1976 (cycle 52) - chals m d1 three of seven open "You will hold", chals m d4
+three of seven "You will be". Writer's fix, not a gate exception.
+
+## The ten instrument faults of 30 Dec, all found in one morning
+
+1. EMPTY NORMALISE. Six tools (qa_lines, sentdup, qa_carried, qa_years, qa_dup, qa_lcs)
+   kept only a-z0-9, so every Arabic cell normalised to empty and read as clean. The
+   Arabic corpus had never been measured. Fixed in place with a shared norm in
+   tools/common.py; baselines recorded before the fix.
+2. WHOLE-CELL IDENTITY CANNOT SEE INSIDE A CELL. Report cells and identical sentences
+   together (qa_column), never one alone.
+3. SHA-KEYED BASELINES INHERIT NOTHING. A superseding file carries its own served copy
+   and is held to 0, so it is refused as if it invented it. Hit three times today
+   (en_m01, then en_m46/m50/m52). Rule: record the new sha at the count its SERVED file
+   carries, and say in the commit that every number equals what is live.
+4. PAIRDIST HAS NO CALIBRATION. It ranks 2004 (2.5) and 2005 (2.8) beside 2003 (2.2) and
+   2004/2005 have zero identical cells. The rule is under 3 AND identical cells above 0.
+5. NEAR-COPY CATCHES TWO FAULTS AND ONLY ONE IS A FAULT. A left-standing second clause
+   is a copy; a re-angled line keeping his imagery is the book. Test: if the second
+   clause is identical, it is a copy.
+6. GET-PASSIVE IS A DEVICE MEASURE, NOT A FAULT MEASURE. 19/36 and 27/36 in her essence
+   column was a template; 6 against his 5 is voice. And a construction pass that turned
+   each get-passive into her as subject produced twelve cells that were his sentence
+   exactly - active voice is not the fix, her furniture in the line is.
+7. THE OPENER CAP COUNTS THREE WORDS. "You will" is two, so three chal lines sharing it
+   pass when the third word differs. Do not widen: 289 his trait cards and 259 his chal
+   cards already carry 3+ lines on a two-word opener, en_m08 opening all seven chals on
+   "You will". A two-word rule would refuse the book to catch one card. If the reader's
+   ear is ever wanted, it is same two words AND same verb shape, calibrated first.
+8. 216 WAS SENTENCES, NOT CELLS. A life cell is three sentences: two setup, one act. The
+   setup sentences are his verbatim in her column in fifteen English years (1987 and 1988
+   at 324 of 324) and that is the book's shape, not a fault. Identical WHOLE life cells:
+   0 of 108 in all 44 served files, all three languages. Identical closing act: 0 of 108
+   in every English year.
+9. THE KASRA. The normaliser strips diacritics, so a correctly feminised Arabic line
+   ("تركتِ" against "تركت") reads as identical to his. Every Arabic identity count is
+   inflated by however many of those pairs exist: the 7,964 ar and 8,223 arz baselines are
+   UPPER BOUNDS until the normaliser keeps the kasra on a final ت. OPEN - fix, then
+   re-record the Arabic baselines. The opener lane measures with its own normaliser and
+   needs the same fix.
+10. A WAIT ON A PID IS NOT A WAIT ON WORK. kill -0 answers yes to a defunct process, so a
+   chain that waited on a finished pid looped for nine minutes and shipped nothing. Wait
+   on a file, a lock, or a marker the work writes.
+
+## Queue after this run
+1976's two chal blocks (d1 "You will hold", d4 "You will be", his column); the kasra fix
+and the Arabic baseline re-record; then 1975 ar/arz and 1983 ar/arz gated (files held,
+shas not yet in sentdup_baseline); 1968 keeps its place with the opener lane.
