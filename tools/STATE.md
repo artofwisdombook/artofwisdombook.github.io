@@ -2663,3 +2663,53 @@ and worth stating in the same words - a check must be able to read what it measu
 measure that returns the same number for every file is a measure of itself. The whole-cell
 measure is now script-safe; 1975 ar 81 and arz 113, 2003 ar 0 and arz 0, 1983 ar 215 and arz 263
 are the real numbers.
+
+## 30 Dec 08:19 - shipped: 2006 (v567, then v568 with the two-cell fix)
+
+  2006 cycle 22  aow-app-v568  commit 82eb5d1  served en_m22 0137fd42
+
+2006 was a FULL REBUILD, not an opener pass: 2,087 changed cells against the served year, every
+slot, both columns. The old text was the "You fix the process and complain about the result"
+register; the new one is the roofer (scaffold, slate, ridge, merchant, builder, caretaker, the
+lad, the van, the knee) against the florist (stems, wreath, ribbon, buckets, order sheet, the
+sister, the son, the church, the Saturday girl). Same events, two trades - the book's mirror.
+
+Two lines went back and came back fixed in v568: d34 life.pressure.f ("A sentence of yours does
+damage in a bad week" - a sentence has no agency) and d0 traits[0].f ("by ten to" - arithmetic on
+a card). A third, "for want of one page", was left: it is plain-register idiom and the clause
+after it does the work.
+
+Identical decan names between the columns are NOT a fault: the legacy years run 36 of 36
+(1970-1981), 33 of 36 in 2002, 36 of 36 in 2003, and the rebuilt years sit at 0 to 3. 2006 has
+two (d5, d27), which is inside the book's habit.
+
+## 30 Dec 08:18 - 1975 her column refused: the chals hold, the life cells are another woman
+
+1975 (en_m51) is the year with no male column; her column was written fresh and read tonight.
+Refused on the life cells only.
+
+WHAT HOLDS: the chals. Zainab the mother, Hoda the sister, Amal the new girl, Madame who owns the
+atelier, the three machines at the window, the fitting, the wage. "You will say no to Amal and
+lie awake over it." "Hoda will take the credit at the fitting." "You will change a thing Madame
+had already decided." The scissors in the cloth roll run through the year and land at d25 and
+d33. The opener frames (time phrases - "One day you", "In time", "Sooner or later") are spread
+thin, 1 to 3 per position across 36 cards, and read as voice rather than device.
+
+WHAT DOES NOT HOLD: the 108 life cells. They are an office, not an atelier.
+  - 48 of 108 open "At work" or "At home".
+  - 11 of 108 mention anything of her trade (atelier, machine, fitting, hem, dress, cloth,
+    Madame, sewing, pattern). In 2006's her column, 34 of 108 carry the trade.
+  - Six closing moves across the whole slot: "put it in writing", "write it down", "name the
+    line", "say that you need help", "set an hour for the talk", "stay quiet a moment and then
+    speak".
+  Examples: "At work the decision is taken and nobody asked you. You were quiet the whole
+  meeting. Write the objection before the next meeting." / "Put what happened in writing and
+  send it up." / "Somebody leaves their work on another desk so there is no scene."
+THE RULE THIS GIVES, worth more than the refusal: a life cell carries the trade. Count the trade
+words per column against 2006's 34 of 108 as the working reference, and read the last sentence of
+all 108 for the same move twice.
+
+Also sent back: eight of her decan names are verb phrases with no subject ("Moves Through A Tense
+Room Without A Sound", "Hears The Sentence Before It Lands", "Fixes The Work Without A Sound",
+"Hands The Quiet On"). The book names a decan with a noun phrase - "The Man Who Hands Over the
+Boiler House", "The One Who Keeps the Door Shut Until It Is Finished".
