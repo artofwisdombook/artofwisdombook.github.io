@@ -468,6 +468,11 @@ def main():
         hits = []
         for d in sorted([k for k in data if k.isdigit()], key=int):
             for path, m, f in _walk_pairs(data[d].get("detail") or {}):
+                # a theme or challenge NAME is the shared frame of the decan, the same label in both
+                # columns by design - it is the 216-baseline fact of Main's 17:20 ruling, not a copy.
+                # The fault is the sentences under the name, never the name.
+                if path.endswith(".name"):
+                    continue
                 if common.norm(m) == common.norm(f):
                     hits.append((d, path, m))
         ident_total += len(hits)

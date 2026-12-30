@@ -3494,3 +3494,22 @@ open on a verb, then 50 re-rewritten because the first pass at second person re-
 register rule and the copy rule pull against each other, and the copy rule wins on content), 13 dist-1 life
 cells and 3 reader-agent passives rewritten. Gate: pass on the tree. Pushed 1f88140, v608, en_m21 serves
 ea4227d9e7c152737930ae7839ba091eca72bb7c9da3aa8d81b8a6f30e4fa36c.
+## 30 Dec 18:27 - what the gate says about 1965 (m41), and the name field is not a copy
+
+Adding cycle 41 to common.CYCLES made build.py read the three 1965 files, and it fails on 63 problems, now 54
+after one correction to my own check. Two classes, both the lane's to fix and neither of them mine to guess at:
+
+  1. en_m41 d25 carries ARABIC theme and challenge NAMES in the English file - themes[0..2].name and
+     chalThemes[0..2].name are ما سيقولونه / ما سيُحسب / ما يبقى غير مقول / الكلمة / الغرفة / ما بعدها, in both
+     columns. About thirty of the problems. An English file cannot ship with Arabic labels in it.
+  2. arz_m41 has a handful of life cells byte-identical between the columns - d4, d12, d25, d31, d33, mostly
+     life.love. Those are copies, not design.
+
+CORRECTION TO MY OWN CHECK, made first: a theme or challenge NAME is the shared frame of the decan and is the
+same label in both columns by design - it is the 216-baseline fact of the 17:20 ruling. The identical-cell
+check now skips any path ending .name. Before that it reported 216 identical cells for ar_m41 and 221 for
+arz_m41, which was the design number being read as a fault - the same mistake in the other direction as the
+one the check exists to catch, and caught by the number being exactly 216.
+
+Also confirmed: arz_m01 had one identical essence (d25) which I rewrote before merging, and en_m20's 2004
+file merges with 0 identical cells, his column untouched, so both of those are ready whenever a window opens.
