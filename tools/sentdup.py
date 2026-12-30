@@ -25,7 +25,10 @@ def sentences(s):
     return [x.strip() for x in re.split(r'(?<=[.!?])\s+', (s or '').strip()) if x.strip()]
 
 def norm(s):
-    return re.sub(r'[^a-z0-9 ]', '', s.lower()).strip()
+    # keep every script (30 Dec): the a-z-only version normalised every Arabic sentence to ''
+    # and then compared all of them equal, which read as a perfect score.
+    s = re.sub(r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]', '', s.lower())
+    return re.sub(r'\s+', ' ', re.sub(r'[^\w ]', '', s)).strip()
 
 def words(s):
     return [w for w in norm(s).split() if len(w) > 2]

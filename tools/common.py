@@ -114,3 +114,30 @@ def decan_lines(block, gender):
 
 def gender_lines(block):
     return {"m": decan_lines(block, "m"), "f": decan_lines(block, "f")}
+
+# --- text normalisation (30 Dec) -------------------------------------------------------------
+# The a-z-only normaliser that every tool used to carry turned every Arabic sentence into the
+# empty string, so Arabic compared equal to everything and every check reported a clean zero.
+# Harakat and tatweel are stripped; letters of every script and digits are kept.
+_HARAKAT = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
+_LETTERS = re.compile(r"[^\W\d_]+")
+
+
+def norm(s):
+    s = _HARAKAT.sub('', (s or '').lower())
+    s = re.sub(r'[^\w ]', '', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def words(s):
+    """Words of any script, harakat stripped. Use this instead of re.findall(r"[a-z']+", ...)."""
+    return _LETTERS.findall(_HARAKAT.sub('', (s or '').lower()))
+
+
+def guard_script(texts, tool):
+    """Refuse rather than print a plausible zero: if non-empty input normalises to nothing, stop."""
+    seen = [t for t in texts if (t or '').strip()]
+    if seen and not any(norm(t) for t in seen):
+        raise SystemExit("%s: normalisation produced nothing from %d non-empty strings - the "
+                         "normaliser cannot read this script, so no number from this run is real"
+                         % (tool, len(seen)))

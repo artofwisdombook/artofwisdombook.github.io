@@ -14,6 +14,7 @@ names the version it compared against, because "72/72 identical to v560" is a se
 reader can act on and "essence 1" is not. Always exits 0.
 """
 import json, re, subprocess, sys
+import common
 
 FIELDS = (('name', 1), ('image', 1), ('essence', 1), ('step', 1), ('bridge', 1),
           ('traits', 11), ('chals', 7), ('boosts', 3),
@@ -21,7 +22,7 @@ FIELDS = (('name', 1), ('image', 1), ('essence', 1), ('step', 1), ('bridge', 1),
 
 
 def norm(s):
-    return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', '', (s or '').lower())).strip()
+    return common.norm(s)
 
 
 def get(dec, field):

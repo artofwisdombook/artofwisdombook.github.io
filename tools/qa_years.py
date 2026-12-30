@@ -26,6 +26,7 @@ worst year in the book - and no gate stopped it; the writer caught it by reading
 report 1 to 3.
 """
 import json, re, sys, glob, os
+import common
 
 SAME_BLOCK = 4
 YEAR = re.compile(r'\b(?:1[89]|20)\d\d\b')
@@ -39,7 +40,7 @@ some any all both each every many much few other another same own will would can
 let lets get got""".split())
 
 def words(s):
-    return set(w for w in re.findall(r"[a-z']+", (s or '').lower()) if w not in STOP and len(w) > 2)
+    return set(w for w in common.words(s) if w not in STOP and len(w) > 2)
 
 def last_sentence(s):
     parts = [p for p in re.split(r'(?<=[.!?])\s+', (s or '').strip()) if p]

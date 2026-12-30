@@ -24,6 +24,7 @@ usage: python3 tools/qa_dup.py <draft.json> --ref app/content/en_m16.json [--min
 Exit 1 if any cell is at or above the line.
 """
 import argparse, json, re, sys
+import common
 
 STOP = set("""a an the and or but if then than that this these those to of in on at for with without from by as
 is are was were be been being do does did doing have has had you your yours yourself he him his she her hers they
@@ -45,7 +46,7 @@ LIFE = ("life.work", "life.love", "life.pressure")
 
 
 def words(s):
-    return set(w for w in re.findall(r"[a-z']+", (s or "").lower()) if w not in STOP and len(w) > 2)
+    return set(w for w in common.words(s) if w not in STOP and len(w) > 2)
 
 
 def dice(a, b):

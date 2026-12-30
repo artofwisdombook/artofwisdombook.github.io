@@ -35,6 +35,7 @@ Exit 1 if any pair is at or above the line. Every pair prints with its location 
 lines, because a ratio is not a result.
 """
 import json, re, sys
+import common
 
 SECT = {'diff': (('traits', 11), ('chals', 7), ('boosts', 3), ('life', None)),
         'all': (('traits', 11), ('chals', 7), ('boosts', 3), ('life', None),
@@ -43,7 +44,7 @@ STOP = set("a an the and or but if then than that this these those to of in on a
 
 
 def toks(s):
-    return [w for w in re.findall(r"[a-z']+", (s or '').lower()) if w not in STOP]
+    return [w for w in common.words(s) if w not in STOP]
 
 
 def lcs(a, b):

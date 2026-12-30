@@ -25,6 +25,7 @@ lines, and only 92 lines appear in more than one year. A line of yours that is a
 the list is a copy from the book, not a coincidence.
 """
 import glob, json, os, re, sys
+import common
 
 SECTIONS = ('traits', 'chals', 'boosts')
 LIFE = ('work', 'love', 'pressure')
@@ -36,7 +37,7 @@ def sents(s):
 
 
 def norm(s):
-    return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', '', (s or '').lower())).strip()
+    return common.norm(s)
 
 
 def cells(D):
@@ -56,10 +57,10 @@ def cells(D):
                 yield dec, sec, '-', v
 
 
-def build():
+def build(lang='en'):
     lines = {}
-    for p in sorted(glob.glob(os.path.join('app', 'content', 'en_m*.json'))):
-        m = re.match(r'en_m(\d\d)\.json$', os.path.basename(p))
+    for p in sorted(glob.glob(os.path.join('app', 'content', '%s_m*.json' % lang))):
+        m = re.match(r'%s_m(\d\d)\.json$' % lang, os.path.basename(p))
         if not m:
             continue
         D = json.load(open(p, encoding='utf-8'))
@@ -75,8 +76,9 @@ def build():
                         if len(n.split()) < 3:
                             continue
                         lines.setdefault(n, set()).add(cyc)
-    print("# aow line list, every normalised line of every delivered en year")
-    print("# normalised-line<TAB>cycles-it-appears-in. Normalisation: lowercase, a-z0-9 and single spaces only.")
+    print("# aow line list, every normalised line of every delivered %s year" % lang)
+    print("# normalised-line<TAB>cycles-it-appears-in. Normalisation: lowercase, every script kept, "
+          "harakat and tatweel stripped, single spaces.")
     for n in sorted(lines):
         print("%s\t%s" % (n, ','.join(sorted(lines[n]))))
 
@@ -113,7 +115,7 @@ def main(argv):
         print(__doc__)
         return 2
     if argv[1] == 'build':
-        build()
+        build(sys.argv[2] if len(sys.argv) > 2 else 'en')
         return 0
     path = argv[2]
     listpath = argv[argv.index('--list') + 1] if '--list' in argv else 'aow-lines.tsv'
