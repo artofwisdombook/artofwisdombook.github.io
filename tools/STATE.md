@@ -3672,3 +3672,16 @@ Files held at /downloads/1964-hold/ with the manifest.
 gate's own output in hand.** A lane's report of a clean year is not evidence that the gate read it. The
 reconciliation guard now fails a 36-decan file with no `complete.json` entry unless it is named in
 `tools/hold_baseline.json`, so the skip cannot happen silently again.
+
+## The cycle-to-year line, and a mislabel to correct (31 Dec 01:42)
+
+`app/index.html`: `cycleIndex(y) { return ((y - 4) % 60 + 60) % 60 }`. So:
+
+- **cycle 5 = 1989** (and 1929). `en_m05`, `ar_m05`, `arz_m05` are 1989's year.
+- **cycle 45 = 1969** (and 2029). `en_m45`, `ar_m45`, `arz_m45` are 1969's year.
+
+Both cycles are in `common.CYCLES` and in `complete.json` for all three registers.
+
+**Correction:** the v619 report called `en_m05` "1969". It is 1989's file. The rebuild that took it from 227 cells at 0.80 to clean was 1989's English her column, not 1969's. 1969's English is `en_m45`, and it still carries 81 cells at 0.80 and 4 at 1.00, untouched. The 1967 lane's "ar_m45 (1969), the account-keeper" is right, and the MSA lane calling `ar_m05` "1969" is wrong - it is 1989, and that is also the file whose her column came out in Egyptian.
+
+The book serves 1961-2026 over 60 cycles, so six pairs share a file: 1961/2021 (37), 1962/2022 (38), 1963/2023 (39), 1964/2024 (40), 1965/2025 (41), 1966/2026 (42). A reader born in either year of a pair gets the same reading.
