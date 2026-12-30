@@ -3272,3 +3272,20 @@ STILL OPEN, recorded and not re-litigated: on 1977's two files my implementation
 chals 190/176, boosts 59/1. Three implementations, three numbers; Main takes the middle if they do not
 converge.
 
+## 30 Dec 17:12 - 1977 live in both Arabic registers: v604 (ar) and v605 (arz)
+
+  ar  v604 4c87e0f  d9bcf8afeacc6b3d132207234e09ca82b86331cbf120db2a47da2a822b635ac8  served, verified by hand
+  arz v605 66b04e0  1ed18bc5cdae649e50c5aa4b639d056987003115ddf07d2838e8e2b7a46ac403  served, verified by hand
+  sw.js serves aow-app-v605.
+Both files measure 0 cells at 0.80 on the settled Arabic rule, by two implementations: mine
+(common.words_ar, 756 traits/chals/boosts cells) and Main's qadice_ar.py (864 cells across every detail
+section). That is the first time today two implementations agreed on a rebuilt file rather than argued.
+
+The arz sha Main sent ended ...46ac431 and the file he attached hashes to ...46ac403 - one byte apart, the
+size he quoted matches to the byte (212,469), and the file is what shipped. Recorded here so the difference
+is on the record rather than in a message.
+
+sentdup on both: 216 and 217 identical sentences. My first baseline entry said 0 - a number written before
+the measurement instead of after it - and was corrected in the next commit (805c675). A baseline is a
+record of what a file carries, not of what a rebuild was aiming for.
+
