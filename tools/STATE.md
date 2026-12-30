@@ -3473,3 +3473,24 @@ TWO FIXES, both structural rather than bookkeeping:
 THE RULE FROM HERE: build.py runs before every push, its verdict goes into the report verbatim, and no year
 is called live until it prints GATE: pass on the tree being deployed. My own checks are additions to it,
 never a substitute.
+## 30 Dec 18:16 - the Arabic life cells carry a fault no automated check can see: the feminine ending
+
+Finding from the 1985 (ar_m01) lane, and it changes what "clean" means in every Arabic year. It compared the
+closing instruction of every life cell pair by pair, by hand, and found 47 of 108 were his sentence with the
+feminine ending simply added - خذي موقفًا واحدًا واضحًا under خذ موقفًا واحدًا واضحًا. The dice cannot see them
+because the tokeniser drops the ending, so those blocks had passed every measure we own. All 47 are rewritten
+and the pairs measure 0 now.
+
+CONSEQUENCE: any Arabic year that has not had that pair-by-pair read of the life cells has not been checked,
+however clean its numbers look. The lists (traits, chals, boosts) can be clean while the life cells are his
+sentences in the feminine. It is the same shape as every other finding today - the measure could not see the
+category - and the only instrument that catches it is a person reading the pair.
+
+Her life frames repeating his ("في البيت شيء" five times, "في العمل مشروع" four) are the shared scene by
+design under the 17:20 ruling, and are reported, not faults.
+
+2005's repair is live: register brought to 0% prose trait lines (144 rewritten to carry a second person or
+open on a verb, then 50 re-rewritten because the first pass at second person re-created his sentences - the
+register rule and the copy rule pull against each other, and the copy rule wins on content), 13 dist-1 life
+cells and 3 reader-agent passives rewritten. Gate: pass on the tree. Pushed 1f88140, v608, en_m21 serves
+ea4227d9e7c152737930ae7839ba091eca72bb7c9da3aa8d81b8a6f30e4fa36c.
