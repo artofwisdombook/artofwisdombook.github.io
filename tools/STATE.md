@@ -3289,3 +3289,20 @@ sentdup on both: 216 and 217 identical sentences. My first baseline entry said 0
 the measurement instead of after it - and was corrected in the next commit (805c675). A baseline is a
 record of what a file carries, not of what a rebuild was aiming for.
 
+## 30 Dec 17:17 - where 1977's 216 and 217 identical sentences sit
+
+Split three ways, on the shipped files:
+  ar_m53  identical sentences 216 | in his column as a repeat of itself 0 | in her column as a repeat of
+          itself 0 | shared between the columns 216, and every one of them inside a life cell.
+  arz_m53 identical 217, same split, with one life cell carrying three shared lines instead of two.
+The shape: 36 decans x 3 life cells = 108 life cells, and each shares exactly two sentences with the other
+column - the scene ("في العمل اجتماع والكلام كله على شيء واحد.") and the observation ("أحدهم جالس على
+الجانب ينظر.") - while the closing instruction is written twice ("اجلس على الجانب وانظر أولًا." against
+"انظري إلى الأيدي قبل الوجوه."). The one cell with three is arz d20 love, where "حد واقف قدامه." is shared
+as well.
+
+Nothing repeats inside either column, so this is not the seven-year fault returning: no cell is a copy of
+another cell in the same column. The open question is a design one, for Main: if the book requires his
+observation sentence to stay in her cell, the shared observation is by design and the shared SCENE sentence
+is the copy - and the scene is the one that could be written from her side of the room.
+
