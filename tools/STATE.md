@@ -3018,3 +3018,11 @@ THE SEVEN YEARS RE-READ off the served tree, because the earlier list was wrong:
 cell), 1983 0 / 23. Nothing reads 72 of 72. The band counts identical cells inside it, since dice is
 1.00 at the top; after today's repairs no year has more than one identical essence or step cell, so
 the two readings differ by at most two cells.
+
+## Rule: one file per register (30 Dec, from the 1972 rewrite)
+
+Written down because it cost an hour and a finished 756-cell column.
+
+One file per register, named for the register. The MSA column lives in a file whose name says MSA; the Egyptian column lives in a file whose name says arz. No second pass writes into a working file that another register is using: the Egyptian pass over the 1972 MSA working file destroyed a complete MSA her column that had never been committed, and nothing was recoverable - `git fsck --lost-found` found no dangling objects and reflog showed only the known commits, because the file never entered the tree.
+
+Before starting a register, name its output file. If a register is being redone, the new file gets a new name, and the old one is kept until the new one measures clean.
