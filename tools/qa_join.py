@@ -65,6 +65,25 @@ def spliced(word, skip=None):
             return True
     return False
 
+AR_LETTER = re.compile(r"[%s]+" % AR)
+LAT_LETTER = re.compile(r"[A-Za-z]+")
+
+def foreign(text, lang):
+    """A letter from the other script sitting inside a cell.
+
+    Added 30 Dec after arz d1 read 'تdافعي' and arz_m17 read 'وبت ruh له': a word that has been
+    corrupted character by character passes every measure that compares text to text - dice,
+    cell identity and the register token scan all compare words to words. The alphabet is its own
+    check. JOIN_SCRIPT only sees the two scripts touching; this sees one standing alone.
+    """
+    out = []
+    pat = AR_LETTER if lang == "en" else LAT_LETTER
+    name = "Arabic" if lang == "en" else "Latin"
+    for m in pat.finditer(text):
+        out.append(("%s letter inside a %s cell %r"
+                    % (name, lang, text[max(0, m.start()-10):m.end()+10]), "script"))
+    return out
+
 LABEL = re.compile(r"(/name/[mf]$|/image/[mf]$|/themes/\[\d+\]/name/[mf]$|/chalThemes/\[\d+\]/name/[mf]$)")
 
 def cells(node, path=""):
@@ -101,12 +120,13 @@ def check(text, label=False, skip=None):
 
 def main():
     path = sys.argv[1]
+    lang = path.split("/")[-1].split("_")[0]
     data = json.load(open(path, encoding="utf-8"))
     problems = []
     warns = []
     for decan, block in data.items():
         for sub, text in cells(block, "/d%s" % decan):
-            for msg, kind in check(text, bool(LABEL.search(sub)), path):
+            for msg, kind in check(text, bool(LABEL.search(sub)), path) + foreign(text, lang):
                 if kind == "suspect":
                     warns.append("%s %s: %s" % (path.split("/")[-1], sub, msg))
                 else:

@@ -631,6 +631,12 @@ def main():
             if lang in entry:
                 problems.extend(check_block(entry[lang], "dates %s/%s" % (key, lang), lang))
 
+    # a letter from the other script inside a cell: text-to-text measures cannot see a broken
+    # character. Blocking once the corpus is clean - arz_m17 still carries one Latin fragment
+    # ('وبت ruh له'), so until that cell is repaired this reports and does not block.
+    FOREIGN_SCRIPT_BLOCKING = False
+    foreign_script = []
+
     # join / punctuation: no line may carry two words run together, start
     # lower-case, or end without punctuation
     for (lang, cycle), data in files.items():
@@ -639,10 +645,20 @@ def main():
                 for msg, kind in qa_join.check(text, bool(qa_join.LABEL.search(sub)), None):
                     if kind != "suspect":
                         problems.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
+                for msg, kind in qa_join.foreign(text, lang):
+                    if FOREIGN_SCRIPT_BLOCKING:
+                        problems.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
+                    else:
+                        foreign_script.append("%s_m%d %s: %s" % (lang, cycle, sub, msg))
                 if lang == "en":
                     for m in BY_YOU.finditer(text):
                         problems.append("%s_m%d %s: passive with the reader as agent %r"
                                         % (lang, cycle, sub, m.group(0)))
+
+    print("foreign script: letters from the other script inside a cell (%s)  %d"
+          % ("blocking" if FOREIGN_SCRIPT_BLOCKING else "reported, not blocking", len(foreign_script)))
+    for item in foreign_script[:10]:
+        print("  " + item)
 
     print("section shape (top 3 shared 3-word runs per section, both columns):")
     for (lang, cycle), data in sorted(files.items()):
