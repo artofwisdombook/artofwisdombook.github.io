@@ -487,7 +487,13 @@ def guard_delivered():
     if bad:
         for b in bad:
             print("  delivered: " + b)
-        stop("a delivered file is not the file in the tree - copy the delivered file in, never re-derive it")
+        # A WARNING, NOT A STOP (Main, 30 Dec 23:58). This comparison was in the wrong place: it asks whether
+        # the tree matches what a lane delivered, which forbids the only work the fix queue does - repairing a
+        # file that is already live - and it made a lane gate a tree it was not going to ship and then restore
+        # its edit, which is a pass on the wrong tree. What must hold is that the bytes pushed are the bytes
+        # gated, and that check lives at the ship step (tools/ship.py). Here it only names the drift.
+        print("  delivered sha differs: the tree has been edited since delivery - the ship step records what "
+              "actually ships")
 
 
 # THE ARABIC TITLE, FOLDED. The fold and the comparison live in tools/titlefold.py, one instrument
