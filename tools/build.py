@@ -460,6 +460,36 @@ def check_block(block, where, lang=None):
     return problems
 
 
+DELIVERED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "delivered_shas.json")
+
+
+def guard_delivered():
+    """A lane hands over a file and states its sha; the deploy pushes that byte-exact file or stops.
+
+    Added 30 Dec after 1970's MSA shipped from a copy that predated the lane's last send: the tree
+    file was never updated after the delivery, and nothing compared the tree to what arrived. The
+    sha recorded here is the literal one from the delivery message, never a re-derivation - a
+    re-derived sha would agree with whatever is in the tree and the guard would pass on the fault.
+    """
+    if not os.path.exists(DELIVERED):
+        return
+    want = common.load(DELIVERED)
+    bad = []
+    for name, sha in want.items():
+        path = os.path.join(common.CONTENT, name)
+        if not os.path.exists(path):
+            bad.append("%s: recorded as delivered, not in the tree" % name)
+            continue
+        with open(path, "rb") as fh:
+            have = hashlib.sha256(fh.read()).hexdigest()
+        if have != sha:
+            bad.append("%s: tree %s != delivered %s" % (name, have[:12], sha[:12]))
+    if bad:
+        for b in bad:
+            print("  delivered: " + b)
+        stop("a delivered file is not the file in the tree - copy the delivered file in, never re-derive it")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version")
@@ -467,6 +497,7 @@ def main():
                     help="rewrite tools/skel_baseline.json from the current tree; "
                          "run only when the reference is deliberately re-derived")
     args = ap.parse_args()
+    guard_delivered()
 
     problems = []
     files = {}

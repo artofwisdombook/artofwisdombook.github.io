@@ -3601,3 +3601,30 @@ Proposal to Main: measure the pair type, not the total; baseline on same-section
 ar_m09 her column received 21:52 (sha 28640337d18bd755384fe8c0169179d9dcde838e73fc0b7aba4f0c46c62b038a):
 36 decans, 756 cells at 0 at 0.80 and 0 at 1.00, his 864 detail cells and his name and bridge
 byte-identical. Held in /downloads, not in the tree, to ship with arz_m09 so 1973 goes whole.
+
+## 30 Dec 22:00 - the delivered file was not the shipped file (1970 MSA)
+
+Live ar_m46 served 4e6de720 while the lane delivered 54deefd6: 72 fields different, her name and her
+bridge in all 36 decans, and her d0 name was his title with the pronoun changed - the exact fault the
+name ruling of 20:50 was made against, live in the year shipped an hour later.
+
+Cause, from the file times and the commits: the merge into app/content/ar_m46.json was done BEFORE
+the lane's corrected file arrived at 21:16 (/downloads/ar_m46-82b0b04f.json, sha 54deefd6). When the
+delivery came, the tree already held an older merge and nothing compared the two. The gate passed
+because it measures the tree, and the tree was self-consistent - it was the wrong tree. Not a stale
+copy read at deploy time: a tree that was never updated after the delivery, shipped on the strength
+of an earlier gate run.
+
+Fix: ar_m46 replaced with the delivered bytes, sha verified equal to 54deefd6 before the build, gate
+pass, shipped at v616 (commit 4657e81). Served ar_m46 now 54deefd6, served d0 her name reads
+تعيد القرش الزائد إلى صاحبه against his الذي يقف عند الصفقة العادلة.
+
+Guard, in the gate and not in a habit: tools/delivered_shas.json records the literal sha from each
+delivery message, and build.py calls guard_delivered() before anything else. A file whose sha is not
+the delivered one stops the build with both shas printed. Never a re-derivation: a sha computed from
+the tree agrees with the tree by construction and would have passed on this fault. Proven by
+injection - recording zeros for ar_m46 stopped the build, recording 54deefd6 passed it.
+
+The rule this is the fourth instance of tonight: a check that measures the thing you already have
+cannot tell you whether you have the right thing. The sha to compare against has to come from
+outside the tree.
