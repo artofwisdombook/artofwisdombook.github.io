@@ -25,7 +25,9 @@ def sents(s):
 
 
 def norm(s):
-    return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', '', (s or '').lower())).strip()
+    # keep every script: an Arabic cell used to normalise to '' and compare equal to every other
+    # Arabic cell, which read as 864 identical cells in every ar and arz year (30 Dec).
+    return re.sub(r'\s+', ' ', re.sub(r'[^\w ]', '', (s or '').lower())).strip()
 
 
 def measure(D):
