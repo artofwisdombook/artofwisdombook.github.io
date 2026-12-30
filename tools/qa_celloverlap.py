@@ -40,6 +40,24 @@ def jaccard(a, b):
     return len(A & B) / len(A | B) if A | B else 0.0
 
 
+def identical(D):
+    """Cells byte-equal between the columns, by section. The list sections (traits, chals, boosts)
+    and the dict sections (essence, step) must BOTH be walked - a count that tests every section as
+    a dict with "m" and "f" keys silently skips traits, chals and boosts, which is how the 30 Dec
+    debt list reported 357 identical cells when the truth was 6,228."""
+    out = {}
+    for dec in [k for k in D if str(k).isdigit()]:
+        det = D[dec].get("detail") or {}
+        for sec, val in det.items():
+            if isinstance(val, dict) and "m" in val:
+                out.setdefault(sec, []).append((dec, common.norm(val.get("m", "")) == common.norm(val.get("f", ""))))
+            elif isinstance(val, list):
+                for i, item in enumerate(val):
+                    if isinstance(item, dict) and "m" in item:
+                        out.setdefault(sec, []).append((dec, common.norm(item.get("m", "")) == common.norm(item.get("f", ""))))
+    return out
+
+
 def measure(D):
     out = {}
     for dec in [k for k in D if str(k).isdigit()]:
@@ -70,8 +88,12 @@ def main(argv):
             total += len(rows)
             hits += h
         grand += hits
-        print("%-8s %s  total %d/%d (%.0f%%)" % (name, "  ".join(parts), hits, total,
-                                                 100.0 * hits / total if total else 0))
+        ident = identical(D)
+        ihit = sum(1 for sec in ident for _, same in ident[sec] if same)
+        itot = sum(len(ident[sec]) for sec in ident)
+        print("%-8s %s  total %d/%d (%.0f%%)   identical cells %d/%d"
+              % (name, "  ".join(parts), hits, total,
+                 100.0 * hits / total if total else 0, ihit, itot))
         if named:
             for sec in SECTIONS:
                 for dec, i, d, j, a, b in sorted(m.get(sec, []), key=lambda r: -r[2])[:3]:
