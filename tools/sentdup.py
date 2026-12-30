@@ -24,7 +24,12 @@ SECT = {'diff': ('traits','chals','boosts','life.work','life.love','life.pressur
 def sentences(s):
     return [x.strip() for x in re.split(r'(?<=[.!?])\s+', (s or '').strip()) if x.strip()]
 
+_FEMININE = re.compile(r'([\u0621-\u064A])[\u0651]*\u0650(?![\u0621-\u064A])')
+
+
 def norm(s):
+    # keep the feminine kasra (30 Dec): a correctly feminised line must not compare equal to his
+    s = _FEMININE.sub(r'\1F', s or '')
     # keep every script (30 Dec): the a-z-only version normalised every Arabic sentence to ''
     # and then compared all of them equal, which read as a perfect score.
     s = re.sub(r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]', '', s.lower())

@@ -123,15 +123,23 @@ _HARAKAT = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
 _LETTERS = re.compile(r"[^\W\d_]+")
 
 
+# The feminine kasra (30 Dec): "تركتِ" and "تركت" are different words. Stripping every harakat
+# made a correctly feminised line compare equal to the masculine one, so an Arabic identity
+# count read a copy where there was a correct feminine form - the mirror of the a-z-only
+# normaliser that erased the script. Keep the kasra on a word-final letter as a marker.
+_FEMININE = re.compile(r'([\u0621-\u064A])[\u0651]*\u0650(?![\u0621-\u064A])')
+
+
 def norm(s):
-    s = _HARAKAT.sub('', (s or '').lower())
+    s = _FEMININE.sub(r'\1F', (s or '').lower())
+    s = _HARAKAT.sub('', s)
     s = re.sub(r'[^\w ]', '', s)
     return re.sub(r'\s+', ' ', s).strip()
 
 
 def words(s):
     """Words of any script, harakat stripped. Use this instead of re.findall(r"[a-z']+", ...)."""
-    return _LETTERS.findall(_HARAKAT.sub('', (s or '').lower()))
+    return _LETTERS.findall(_HARAKAT.sub('', _FEMININE.sub(r'\1F', (s or '').lower())))
 
 
 def guard_script(texts, tool):

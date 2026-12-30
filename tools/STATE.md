@@ -2770,3 +2770,27 @@ three of seven "You will be". Writer's fix, not a gate exception.
 1976's two chal blocks (d1 "You will hold", d4 "You will be", his column); the kasra fix
 and the Arabic baseline re-record; then 1975 ar/arz and 1983 ar/arz gated (files held,
 shas not yet in sentdup_baseline); 1968 keeps its place with the opener lane.
+
+## 30 Dec, kasra fix and the eleventh ship
+
+1976 IS LIVE at v582 (en_m52 3a57e80cf48f, the two chal blocks fixed - d1 "You will hold" and
+d4 "You will be" split into four subjects each). That is eleven years shipped and verified
+this morning.
+
+THE KASRA IS FIXED. tools/common.py and tools/sentdup.py now keep the feminine kasra on a
+word-final letter as a marker before stripping harakat, so "تركتِ" and "تركت" are different
+words. Measured effect on the served Arabic corpus: 127 of 16,187 identical sentences were
+feminine markers (0.8%), and they were concentrated in exactly the years that looked worst:
+  ar_m09 37 -> 3     ar_m18 19 -> 4     ar_m50 372 -> 359   ar_m49 450 -> 438
+  ar_m08 12 -> 3     ar_m10 14 -> 5     ar_m57 377 -> 370   ar_m01 449 -> 444
+  ar_m51 297 -> 293  ar_m46 487 -> 484  (20 files moved, 88 re-recorded)
+New Arabic totals: 16,060 identical sentences across ar and arz, re-recorded per file sha.
+Gate passes on the whole tree with the new normaliser (129 content files, nothing regressed).
+The opener lane measures Arabic with its own normaliser and needs the same fix before its
+numbers are compared with these.
+
+PROCESS FINDING (from the writer's report, worth more than the detectors): every chal block the
+gate caught today was written as one batch of seven in a single pass. Blocks written after the
+traits and life cells came out with four different subjects across the seven without effort.
+Write the chals last, in a pass of their own, and the fault stops happening instead of being
+caught.
