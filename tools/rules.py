@@ -44,8 +44,17 @@ VOWEL_AN_OK = {"hour", "hours", "honest", "honestly", "honour", "honor", "heir",
 # High-precision feminine markers only: a masculine Egyptian verb can end in ي
 # too (بتخلي، بتشتري، بتلاقي), so the gate never guesses from a final ي alone.
 AR_FEM_HARD = re.compile(r"(^|\s)(انتي|أنتي|أنتِ)(\s|$)")
-# tokens that are feminine only: a final كي alone is not proof (يحكي، تبكي، تشتكي)
-AR_FEM_KI = re.compile(r"(^|\s)(بت\S*كي|\S{3,}كي)(\s|$)")
+# A bare final ي is not a feminine marker: سيحكي، يمشي، يعطي are defective verbs whose last letter is
+# stem. And ـين on its own is not address either: أربعين، أسبوعين، حوالين، جاهزين all end in it and none
+# of them is a woman being spoken to (year writer, 30 Dec - it had to swap حوالين for على to get past
+# the old branch, which is the trade we refused all day). The rule: a feminine plural verb carries a
+# present-tense prefix تـ / يـ, or the future ستـ, AND ends ـين. (نـ is not one: نسختين and اثنين
+# are duals, and a feminine plural verb never carries it.) That single test replaces the skip lists, and the
+# constant is named for what it does rather than for a rule it no longer applies.
+# numerals are a closed class and several end ـين on a ت: تلاتين، تمانين، تسعين
+AR_NUMERALS = {"عشرين", "ثلاثين", "تلاتين", "أربعين", "اربعين", "خمسين", "ستين", "سبعين", "تمانين",
+               "ثمانين", "تسعين", "ميتين", "مئتين", "اثنين", "الاتنين"}
+AR_FEM_IN = re.compile(r"(^|\s)((?:ست|[تي])\S{3,}ين)(\s|$)")
 AR_FEM_VERBS = {
     "بتعرفي", "بتقولي", "بتعملي", "بتحبي", "بتشيلي", "بتقدري", "بتفهمي",
     "بتشوفي", "بتسمعي", "بتكتبي", "بتسيبي", "بتاخدي", "بتروحي", "بتلاقي_",
@@ -107,10 +116,9 @@ def check_line(line, lang, gender=None):
         if gender == "m":
             if AR_FEM_HARD.search(line):
                 out.append(("error", "feminine address on a male line: %s" % AR_FEM_HARD.search(line).group(0).strip()))
-            m = AR_FEM_KI.search(line)
-            stem = m.group(0).strip().lstrip("وفب") if m else ""
-            if m and stem not in ("يحكي", "تحكي", "يبكي", "تبكي", "يشكي", "تشكي", "يشتكي", "تشتكي", "حكي", "بكي"):
-                out.append(("error", "feminine -ki ending on a male line: %s" % m.group(0).strip()))
+            m = AR_FEM_IN.search(line)
+            if m and m.group(0).strip() not in AR_NUMERALS:
+                out.append(("error", "feminine ـين verb on a male line: %s" % m.group(0).strip()))
             for t in re.split(r"\s+", line):
                 tt = t.strip("\u060c.,!؟?;:")
                 if tt in AR_FEM_VERBS:
