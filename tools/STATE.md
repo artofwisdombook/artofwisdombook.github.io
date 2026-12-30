@@ -2506,3 +2506,31 @@ that is the fifth hiding place in two days.
 
 qa_dup now walks step, essence and image (2be13f8). On 2007 against 2008 it went from 2
 cells to 9: boosts 2, essence 1, image 1, step 5.
+
+## 30 Dec 02:22 - the sweep: two numbers, two different things
+
+Do not confuse these. They are measured on the same files and they answer opposite questions.
+
+### 1. Sentences in both columns (sentdup). This is the BOOK'S HABIT, not a fault.
+Every legacy year writes one scene and gives both readers nearly the same sentences; what
+differs is the register and the closing act. Median 182, max 977 (1983), five years at 0.
+  en_m59 977 | en_m51 936 | en_m19 356 | en_m04 324 | en_m03 324 | en_m45 252 | en_m47 248
+  en_m46 236 | en_m48 223 | 216 in eleven years | en_m09 196 | en_m05 182 | ... | en_m14 1
+  0: en_m53, en_m25, en_m24, en_m23, en_m10
+A rebuilt year reads single figures against this (1996 6, 1998 1, 2000 40, 2007 0, 2008 0,
+2009 0), which is the standard for a rebuild - not zero, single figures.
+
+### 2. Whole cells identical his==hers at the same decan and slot. This is a COPIED COLUMN.
+  1983 en_m59  756 cells: traits 396/396, chals 252/252, boosts 108/108, life 0/108
+  1986 en_m51  720 cells: traits 396/396, chals 252/252, boosts 72/108, life 0/108
+  2018 en_m19  140 cells: traits 127/396, chals 13/252, boosts 0, life 0
+  1992 en_m08    6 cells (6 decans)      2011 en_m27 3      2009/2006 2 each
+  2017 en_m22 1      2016 en_m17 1       34 years at 0, including 1985
+1983 and 1986 are a list column printed twice with only the life cells written. 2018 is a
+third of his traits. In all three the LIFE cells are 0 identical, which is why dist never saw
+any of it and why the years read as worked-on. The copy lives in the card face and the lists.
+
+1985 was a false alarm and worth recording as one: the opener read /tmp/aowrepo in its own
+workspace, where her d0 traits[0] is his sentence. Served, hers is "You put a hedge in along
+your own boundary." The tree is clean and all 147 content files match the served files byte
+for byte, checked 30 Dec 02:21.
