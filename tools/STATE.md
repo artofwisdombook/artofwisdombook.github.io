@@ -3815,3 +3815,20 @@ TWO RULES NOW WRITTEN NEXT TO THE CHECK, for whoever runs --save-base next:
    in its own report, not in the baseline.
 2. Re-deriving is legitimate only when the files themselves changed. Re-deriving to clear a failure you
    did not fix is how a gate becomes decoration.
+
+## 31 December 2026, 10:24 - v629: the final 2004, shipped byte-identical
+
+v629, HEAD 64c18f2, 303 files manifest-verified, gate pass on 141 content files. Served shas read back
+and all three matched the ones Main sent: en 58bc5432, ar 3cc7fe97, arz e7dc50ae. sw.js aow-app-v629.
+
+The three files were hashed before copying, copied without a rewrite, and hashed again in the tree
+before build ran, because Main's rule for this handover was that anything which rebuilds content on the
+way in makes a served-sha mismatch unattributable. Only the three m20 files, their out/ copies, sw.js
+and the ship manifest changed. app/index.html is byte-identical to v628.
+
+This is the second pass on the year: seven faults the gates could not see, plus a card-order fix. Decan
+27's name changed with it - now "The One Who Puts It in His Hands" / التي تضعه في يده / اللي بتحطه في إيده,
+where the 02:37 sample read "The One Who Fixes the Fault Before Anyone Sees It".
+
+The Arabic sweep lane may hand over changed ar files for other years later today; same treatment,
+hashes in the message, verify the served shas after.
