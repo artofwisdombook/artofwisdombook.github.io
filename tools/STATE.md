@@ -4139,3 +4139,23 @@ The lifetrait cells above 0.40 on live content, for the reader's re-read:
 - STILL TO BUILD: the act families instrument (leading verb of each cell's final sentence, normalised,
   distribution with top five and distinct-verb count, the verb list printed, and the cells with no act
   printed). Main wants it before 46 ships.
+
+## Act families in the gate (1 Jan 01:26, d189c1c)
+
+tools/qa_actfam.py, print only: per file, the distinct leading verbs of the 108 her cells, the top five with
+counts, the share on the top two, and every cell classified as having no act with its text. The whole verb
+list and all no-act cells are behind --full, because a count whose verb list is hidden is the same fault as
+a digest nobody can reproduce.
+
+Baseline, six live cycles (distinct / top-two share / no-act), her column:
+- 1984: en 34 / 18% / 27; ar 48 / 14% / 20; arz 48 / 13% / 22
+- 1993: en 28 / 35% / 23; ar 42 / 30% / 16; arz 37 / 30% / 20
+- 1968: en 51 / 15% / 23; ar 76 / 11% / 7; arz 74 / 11% / 6
+- 1971: en 31 / 23% / 20; ar 49 / 21% / 16; arz 52 / 19% / 14
+- 1988: en 33 / 19% / 30; ar 42 / 16% / 24; arz 42 / 10% / 30
+- 1972: en 44 / 18% / 14; ar 50 / 14% / 19; arz 49 / 15% / 22
+
+1993 is the flattest of the six (35% on two verbs in English, 30% in both Arabic), ahead of 1971 at 23%.
+Nobody has read 1993 for this fault. The Arabic reads more varied than the English everywhere, which may be
+real or may be the cruder Arabic verb cut (first token after a leading particle), so treat the Arabic
+distinct counts as provisional until that cut gets the scrutiny the dice got.
