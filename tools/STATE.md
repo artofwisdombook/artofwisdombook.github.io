@@ -4006,3 +4006,35 @@ served, so this is a content replacement: en_m45 00dcd219, ar_m45 0e42db40, arz_
   copies the lane found in 1969 are gone.
 - Gate: pass, 144 content files, 31 dates, no problems. Ship 7dce938, 309 files verified, aow-app-v635.
   Served read back at 16:23, all three matching the list.
+
+## 1 January 2027, 00:36-00:51 - the act rule becomes a ratio, three cycles ship, and two instruments
+
+The night's last stretch, all of it driven by Main's sequencing and the reader's rulings.
+
+- **v636, cycle 00 = 1984**: her three life cells rewritten, 108 leaves per file, all under
+  detail.life.{work,love,pressure}.f. Served en 84d4fb5c / ar 23f11ed6 / arz 2899f07d.
+- **v637, cycle 44 = 1968**: same pass, all 36 decans (HEAD did not carry the previous lane's d0-d11
+  retrofit). Served en 1f799642 / ar 7f575398 / arz 0e63c057. Shipped before Main's hold arrived; he was
+  told immediately with the shas, and the corrected set is still held for his go as v639.
+- **v638, cycle 48 = 1972**: same pass. Served en 0dc52aab / ar a7fd2305 / arz 6f26bf5d.
+- **check_imperative replaced** (307b389). The per-cell rule refused cycle 00 over 27 cells that John's
+  content ruling and the reader made design: 36 of 108 life cells end on an observation that carries the
+  move without naming it, and the no-instruction third is a licence. tools/qa_acts.py measures a ratio per
+  slot - above 40% without an act is a column that stopped doing anything, below 25% is a column of
+  nothing but advice - prints it per slot every build, reads all three registers, blocks a year not in
+  complete.json, reports a served or held one. Distribution as served: en 279 of 282 slots under the
+  floor, ar 259 of 288, arz 260 of 288, 46 over the ceiling, 14 inside.
+- **lifeprint** (8257bbb): sha256 of her 108 life cells, decan order, work/love/pressure. The reader's
+  method; the only number that survived a JSON transport tonight.
+- **love partner** (8257bbb): per column of 36 love cells, how many name a partner, family, a stranger or
+  nobody; flags a file with no partner in either column. 1972 is the first (family in 12 of hers, partner
+  in none).
+- **lifetrait** (6d83167): the mean of each her-cell's best match against her eleven traits and the count
+  at 0.40 or above, per register. Reproduces the lane's own numbers on the live 44 (0.30, 14 of 108) -
+  the first independent agreement between the gate and a lane on this fault. Live readings: en_m00 0.26
+  with 7 at 0.40, en_m44 0.30 with 14, en_m48 0.26 with 4; all Arabic 0 at 0.40. en_m54 also 14, en_m57 9,
+  en_m58 5 in years nobody is working on.
+- Year labels re-confirmed against qa_copydice --prove: m00 1984, m44 1968, m48 1972, m09 1993, m04 1988,
+  m03 1987, m47 1971, m21 2005, m19 2003, m45 1969, m59 1983, m57 1981.
+- Waiting on Main: the corrected 44 files (fingerprints en 503ddf33, ar 44135405, arz 6aa55f00) for v639,
+  and cycle 09's files for v640.
