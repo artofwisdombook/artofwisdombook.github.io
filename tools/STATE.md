@@ -3750,3 +3750,26 @@ so that reading meets the same sentence on the core card, on the strengths card 
 card. English hits decans 3, 12, 25, 26 and 27; MSA 3, 12, 16, 20, 25, 26; Egyptian 3, 12, 16, 19, 20,
 25. The lane's dice gate compares his column against hers, so a repeat inside one column passes it.
 Any future intra-column check should compare essence against trait one.
+
+## 31 December 2026, 03:39-03:40 - v627 essences, v628 the essdup gate
+
+v627, HEAD 0d0aef5: the 2004 essences rewritten in 13 column-decans per register (14 in Arabic) so the
+line under the name opens the reading instead of restating the first trait. Served shas en e7ee7198,
+ar 59e8501e, arz efb6836b. Only essences moved: traits, chals, boosts, life, use, cost, step, names
+and bridges are identical to v626.
+
+v628, HEAD 9b70509: tools/qa_essdup.py (694cd93f) plus tools/essdup_baseline.json (889beda3) plus the
+build.py patch, build.py now 1187d09b and importing qa_essdup. The gate measures an essence against the
+first three traits of its own column, blocks a file above its recorded count, and requires 0 from any
+file not in the baseline, so a new year cannot ship with the fault. No content changed between v627 and
+v628; the served m20 bytes are the same.
+
+Verified on the served page: male and female 24 September 2004 both now carry an essence that differs
+from the first trait on the card, and English 12 March 2004 runs the full fourteen screens with use and
+cost carrying that decan's own text.
+
+WHY TWO VERSIONS: the essence files arrived at 03:39 and shipped as v627; Main's message carrying the
+gate arrived at 03:40. Rather than rewrite pushed history, the gate went out as v628 on top.
+
+RESIDUE, not blocking and not on 24 September: Egyptian decan 19 male sits at exactly 0.80 against its
+first trait, on the line rather than above it, and the gate blocks only above the line.
