@@ -37,8 +37,11 @@ sys.path.insert(0, '/workspace/repo/tools')
 import common
 
 
-def words(s):
-    return Counter(w for w in common.words_ar(s) if len(w) > 2)
+def words(s, lang='en'):
+    """common.words_ar returns [] for Latin text, so an English file measured with it reads 0
+    everywhere and looks clean. Pick the tokeniser by register, the same way qa_copydice does."""
+    toks = common.words_ar(s) if lang in ('ar', 'arz') else common.words(s)
+    return Counter(w for w in toks if len(w) > 2)
 
 
 def dice(a, b):
@@ -64,7 +67,7 @@ def main(argv):
         pairs = []
         for i, h in enumerate(her):
             for j, m in enumerate(his):
-                d = dice(words(h), words(m))
+                d = dice(words(h, lang), words(m, lang))
                 if d >= cut:
                     pairs.append((round(d, 2), i, j, h, m))
         per[k] = sorted(pairs, reverse=True)

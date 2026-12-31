@@ -1068,7 +1068,7 @@ def main():
     sentdup_items = []
     sentdup_nears = []
     for (lang, cycle), data in files.items():
-        if lang != "en" or len(data) < 2:
+        if len(data) < 2:
             continue
         name = "%s_m%02d" % (lang, cycle)
         sha = file_sha(lang, cycle)
