@@ -181,7 +181,7 @@ ol.growth li{margin:0 0 10px;font-size:16px;line-height:1.6}
 .qlist{display:grid;gap:10px;margin-top:6px}
 .qbtn{text-align:start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);color:inherit;border-radius:12px;padding:13px 15px;font:inherit;font-size:16px;line-height:1.45;cursor:pointer}
 .qbtn:hover{border-color:var(--gold);background:rgba(232,190,100,.08)}
-.cardwrap{margin:14px auto 6px;max-width:280px}
+.cardwrap{margin:14px auto 6px;max-width:min(92vw,380px)}
 .cardwrap canvas{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .pform{display:grid;grid-template-columns:64px 1fr 84px;gap:10px;margin:8px 0 14px}
 .pform .field{width:100%}
@@ -792,13 +792,40 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         return (nm ? '<h3 class="theme">' + esc(nm) + '</h3>' : '') + its.map(item).join('');
       }).join('');
     };
+    /* detail.use and detail.cost carry their own sections; render whatever shape the file hands us */
+    var blockOf = function (v) {
+      if (!v) return '';
+      var one = function (x) {
+        var t2 = pick(x);
+        if (Array.isArray(t2)) t2 = t2[0];
+        return t2 == null ? '' : String(t2);
+      };
+      if (typeof v === 'string') return '<div class="body"><p class="strong">' + esc(v) + '</p></div>';
+      if (Array.isArray(v)) {
+        if (!v.length) return '';
+        var first = v[0];
+        if (first && typeof first === 'object' && !('m' in first) && !('f' in first)) {
+          return v.map(function (gr) {
+            var nm2 = gr && gr.name ? esc(pick(gr.name)) : '';
+            var its = (gr && (gr.items || gr.lines)) || [];
+            return (nm2 ? '<h3 class="theme">' + nm2 + '</h3>' : '') +
+              its.map(function (x) { return '<p>' + esc(one(x)) + '</p>'; }).join('');
+          }).join('');
+        }
+        return '<ul class="deeplist good">' + v.map(function (x) { return '<li>' + esc(one(x)) + '</li>'; }).join('') + '</ul>';
+      }
+      var s2 = pick(v);
+      if (Array.isArray(s2)) return '<div class="body">' + s2.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') + '</div>';
+      return '<div class="body"><p class="strong">' + esc(s2) + '</p></div>';
+    };
     var html = '';
     var self = this;
 
     if (!state.C) { renderLoading(); return; }
     if (!state.altAccepted && yearPending()) { renderPending(); return; }
 
-    if ((kind === 'use' || kind === 'cost' || kind === 'merge' || kind === 'boosts' || kind === 'life' || (kind === 'ask' && !(MRG && MRG.detail && MRG.detail.qa))) && MRG && MRG.detail && MRG.detail.traits) {
+    /* use, cost, boosts and life are the year's own cells and must render; only merge and an unanswered ask stay folded */
+    if ((kind === 'merge' || (kind === 'ask' && !(MRG && MRG.detail && MRG.detail.qa))) && MRG && MRG.detail && MRG.detail.traits) {
       if (state.step < state.steps.length - 1) { state.step += 1; render(); return; }
     }
     if (kind === 'core') {
@@ -810,10 +837,13 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
         (MERGED ? '' : '<ul class="traits">' + (DEC ? DEC.traits : P.traits).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'));
 
     } else if (kind === 'use') {
-      html = card(u.eyebrowUse, '', '<div class="body"><p class="strong">' + esc(DEC ? DEC.use : P.use) + '</p></div>');
+      var DU = MRG && MRG.detail && MRG.detail.use;
+      html = card(u.eyebrowUse, '', DU ? blockOf(DU) : '<div class="body"><p class="strong">' + esc((DEC && DEC.use) || P.use || '') + '</p></div>');
 
     } else if (kind === 'cost') {
-      html = card(u.eyebrowCost, '', '<div class="body"><p class="strong">' + esc(DEC ? DEC.cost : P.cost) + '</p></div>' +
+      var DCST = MRG && MRG.detail && MRG.detail.cost;
+      html = DCST ? card(u.eyebrowCost, '', blockOf(DCST))
+        : card(u.eyebrowCost, '', '<div class="body"><p class="strong">' + esc((DEC && DEC.cost) || P.cost || '') + '</p></div>' +
         '<p class="note">' + esc(d.gender[state.gender]) + '</p>');
 
     } else if (kind === 'merge') {
@@ -1484,6 +1514,8 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var cv = el('shareCanvas');
     if (!cv || !cv.getContext) return;
     var ctx = cv.getContext('2d'), W = cv.width, H = cv.height;
+    /* the card must draw Arabic in a font that joins: Georgia has no Arabic and the fallback renders the words as noise */
+    var cardF = (t().dir === 'rtl') ? '"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif' : 'Georgia, serif';
     var P = t().primary[state.p];
     var MRG2 = (state.C && state.C.merge && state.C.merge[state.dec + '-' + state.cyc]) || null;
     var D2 = MRG2 && MRG2.detail;
@@ -1513,25 +1545,25 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var pSizes = [104, 96, 88, 80, 72, 64];
     var pSize = 64;
     for (var pi = 0; pi < pSizes.length; pi++) {
-      ctx.font = '700 ' + pSizes[pi] + 'px Georgia, serif';
+      ctx.font = '700 ' + pSizes[pi] + 'px ' + cardF;
       if (wrapLines(ctx, pn, W - 200).length <= 2) { pSize = pSizes[pi]; break; }
     }
     ctx.fillStyle = '#f5f5f0';
-    ctx.font = '700 ' + pSize + 'px Georgia, serif';
+    ctx.font = '700 ' + pSize + 'px ' + cardF;
     var y = wrapText(ctx, pn, W / 2, 232, W - 200, Math.round(pSize * 1.16));
     /* then the reading's name, the adjective that describes them, smaller */
     var nameSizes = [64, 58, 52, 46, 40];
     var nameSize = 40;
     for (var ns = 0; ns < nameSizes.length; ns++) {
-      ctx.font = '700 ' + nameSizes[ns] + 'px Georgia, serif';
+      ctx.font = '700 ' + nameSizes[ns] + 'px ' + cardF;
       if (wrapLines(ctx, nm, W - 180).length <= 2) { nameSize = nameSizes[ns]; break; }
     }
     ctx.fillStyle = '#e8be64';
-    ctx.font = '700 ' + nameSize + 'px Georgia, serif';
+    ctx.font = '700 ' + nameSize + 'px ' + cardF;
     y = wrapText(ctx, nm, W / 2, y + 84, W - 180, Math.round(nameSize * 1.2));
-    ctx.fillStyle = '#b9c1dc';
-    ctx.font = '400 33px Georgia, serif';
-    y = wrapText(ctx, es, W / 2, y + 66, W - 200, 46);
+    ctx.fillStyle = '#e4eaf9';
+    ctx.font = '400 36px ' + cardF;
+    y = wrapText(ctx, es, W / 2, y + 70, W - 200, (t().dir === 'rtl' ? 58 : 48));
     var by = y + 54;
     ctx.fillStyle = '#e8be64';
     var lines = [];
@@ -1546,7 +1578,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     var plan = null;
     for (var si = 0; si < sizes.length; si++) {
       var fs2 = sizes[si], lh = Math.round(fs2 * 1.36), gap = Math.round(fs2 * 0.8);
-      ctx.font = '400 ' + fs2 + 'px Georgia, serif';
+      ctx.font = '400 ' + fs2 + 'px ' + cardF;
       var acc = 0, items = [];
       for (var li = 0; li < lines.length; li++) {
         var wl = wrapLines(ctx, lines[li], W - 264);
@@ -1562,7 +1594,7 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
       }
     }
     if (plan) {
-      ctx.font = '400 ' + plan.fs + 'px Georgia, serif';
+      ctx.font = '400 ' + plan.fs + 'px ' + cardF;
       var ty = bandTop + plan.fs;
       plan.items.forEach(function (it) {
         it.ls.forEach(function (wl) { ctx.fillText(TXT(wl), tx, ty); ty += it.lh; });
@@ -1572,10 +1604,10 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
     ctx.textAlign = 'center';
     /* the book brand stays small and quiet at the foot */
     ctx.fillStyle = '#a98f4e';
-    ctx.font = '600 24px Georgia, serif';
+    ctx.font = '600 26px ' + cardF;
     ctx.fillText(TXT(t().ui.brand), W / 2, H - 126);
-    ctx.fillStyle = '#6d789c';
-    ctx.font = '400 17px Georgia, serif';
+    ctx.fillStyle = '#9aa6c8';
+    ctx.font = '400 21px ' + cardF;
     ctx.fillText('artofwisdombook.github.io/app', W / 2, H - 88);
   }
 

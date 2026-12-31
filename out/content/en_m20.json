@@ -5348,11 +5348,11 @@
  "27": {
   "name": {
    "m": "The One Who Knows What a Door Made by Hand Costs",
-   "f": "The One Who Hangs a Door That Closes Right"
+   "f": "The One Who Fixes the Fault Before Anyone Sees It"
   },
   "bridge": {
    "m": "A door is the one thing in a house everyone touches. Made by hand it takes a week and one hinge decides it. The risk is that you finish the room and leave the door to the last day.",
-   "f": "A door is the one thing in a house that everyone touches. Made by hand it takes a week and one hinge decides whether it closes. The risk is leaving it to the last day."
+   "f": "Your sense of what is slightly wrong is worth money to any group you join. The cost is that it is invisible until you stop. Say what you fixed, and it stops being invisible."
   },
   "detail": {
    "image": {
@@ -5362,105 +5362,105 @@
    "traits": [
     {
      "m": "You hang the door before you finish the room.",
-     "f": "You put it up before the walls are painted."
+     "f": "You spot what is slightly wrong before anyone names it, and you fix it early."
     },
     {
      "m": "You check the gap at the bottom and the top.",
-     "f": "Your eye goes to the bottom gap before the top."
+     "f": "You test what you made before you hand it over, so your word holds."
     },
     {
      "m": "You let the wood move before you fit it.",
-     "f": "You give the wood a week to move before it is fitted."
+     "f": "You decide slowly because every option has a claim, so you rarely undo."
     },
     {
      "m": "You say what the door will do in the wet months.",
-     "f": "The rain will swell it, and you leave room for that."
+     "f": "You build with what is already in the room, so you start before others."
     },
     {
      "m": "You put the hinge where the weight is.",
-     "f": "You set the top hinge where the pull is, and higher."
+     "f": "You see what each person needs, and you act on it before they ask."
     },
     {
      "m": "You open and close it twenty times before you leave.",
-     "f": "You open and shut it twenty times before the tools go away."
+     "f": "You read who is tired in a room, and you make their part easier."
     },
     {
      "m": "You take the door off when the frame is wrong.",
-     "f": "If the frame is out, you take it down again."
+     "f": "People bring you what is almost broken, because you repair without fuss."
     },
     {
      "m": "You know a door that sticks is a door that was rushed.",
-     "f": "A thing that sticks was hung in a hurry, and you say so."
+     "f": "You remember what someone needed months ago, and you still act on it."
     },
     {
      "m": "You say who will have to fix it in a year.",
-     "f": "You name who will be fixing it next winter."
+     "f": "You finish the part that makes it work, not the part that shows."
     },
     {
      "m": "You finish the edges nobody sees behind the frame.",
-     "f": "You plane the edges behind the frame as well."
+     "f": "You name what will wear out first, so work does not come back to you."
     },
     {
      "m": "You hang it so a child can open it.",
-     "f": "You hang it so a short hand can reach the handle."
+     "f": "You hand over what you have used yourself, so nobody has to test it twice."
     }
    ],
    "chals": [
     {
      "m": "You hang the door on the last day.",
-     "f": "You get it up on the thirty-first, with the paint drying."
+     "f": "You stay silent about the fault until it becomes your job, so name whose job it is."
     },
     {
      "m": "You plane the edge until it rattles.",
-     "f": "The plane comes out and the edge goes until it rattles."
+     "f": "You wait for the perfect moment, so set a date and accept a good version."
     },
     {
      "m": "You fit it in the wet month and it jams in the dry one.",
-     "f": "You fit it in the rain and by June it will not move."
+     "f": "You hold the calm until it comes out at the wrong person, so say it that day."
     },
     {
      "m": "You hide a bad hinge with a good handle.",
-     "f": "You fit a good handle and leave the hinge bad."
+     "f": "You say it is fine when it is not, so say the true thing early."
     },
     {
      "m": "You call it finished when it closes once.",
-     "f": "You accept one close as enough."
+     "f": "You do the part nobody sees and get measured on what shows, so report what you did."
     },
     {
      "m": "You leave the gap and say it is the frame.",
-     "f": "The gap stays and the frame takes the blame."
+     "f": "You correct people who did not ask, so ask first whether they want it fixed."
     },
     {
      "m": "You hang a door you would not open twice.",
-     "f": "A door goes up that you would not use yourself."
+     "f": "You take on the small daily thing alone until you resent it, so ask for one share."
     }
    ],
    "boosts": [
     {
      "m": "Open and close one door ten times and listen.",
-     "f": "This week, shut one door ten times and listen for the catch."
+     "f": "Ask for one thing you need before you ask what anyone else needs."
     },
     {
      "m": "Check one hinge this week for a loose screw.",
-     "f": "Put a screwdriver on one hinge and see what moves."
+     "f": "Say out loud one thing you fixed that nobody noticed."
     },
     {
      "m": "Fix one door that sticks in your own house.",
-     "f": "Take the sticking door in your own flat off its hinges."
+     "f": "Write down each thing you fixed this week, including the small ones."
     }
    ],
    "life": {
     "work": {
      "m": "The job is done except the part everyone uses. Do that part first.",
-     "f": "The job is done except the part everyone uses. Do that part before the paint."
+     "f": "The last part is the part everyone uses, and it gets no time in the plan. Put it in the plan first, and put your name on it."
     },
     "love": {
      "m": "A life with someone has a small daily thing left undone. Do it.",
-     "f": "A life with someone has a small daily thing left undone. Do the small daily thing before the day ends."
+     "f": "At home you carry the small daily thing and it is counted as nothing. Say it plainly once, before it turns into resentment."
     },
     "pressure": {
      "m": "Whoever is in front of you will use this daily. Say what will stick.",
-     "f": "Whoever is in front of you will use this daily. Say what will stick before they touch it."
+     "f": "You keep everyone calm and swallow your own position. Say what you need in one sentence before you fix anything."
     }
    },
    "themes": [
@@ -5535,11 +5535,19 @@
    ],
    "essence": {
     "m": "You finish the part everyone touches and you test it before you leave.",
-    "f": "You hang the door first and it closes right."
+    "f": "You notice what is slightly off and you make it right before it costs anyone."
    },
    "step": {
     "m": "Open and close one thing you made ten times this week.",
-    "f": "Test one thing you made by using it ten times."
+    "f": "Fix one small thing you walk past daily this week, and tell one person you did it."
+   },
+   "use": {
+    "m": "You know what a thing made by hand costs, and you are usually right about where it will fail. Say that at the start of the work, not at the end. Price the part everyone touches before anyone agrees to a date, and name who will maintain it. Knowledge of the cost is worth money only when it is said before the work begins.",
+    "f": "Your eye for what is slightly off is the most useful thing you own, and it is wasted on things nobody asked you to fix. Point it at work that is already yours: the last part of a job, the detail a client will touch, the thing that will break first. Then say what you found in one sentence, before you fix it. Fixing in silence is counted as nothing, and it teaches the room that the work was never yours."
+   },
+   "cost": {
+    "m": "You pay in being asked after something has already broken. You pay in finishing the part everyone touches with no time left in the job. And you pay in knowing the fault in advance and saying it too late to change the plan.",
+    "f": "You pay in invisible work: the fault you caught early is a fault nobody remembers. You pay again in the anger that arrives days later, aimed at whoever is closest instead of the person who took your place. And you pay in being unknown in the middle: everyone knows what you will fix, and almost nobody knows what you want."
    }
   }
  },
