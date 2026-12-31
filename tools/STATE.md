@@ -4125,3 +4125,17 @@ The lifetrait cells above 0.40 on live content, for the reader's re-read:
   without starting anything"), 0.52 d30 love, 0.45 d20 love, 0.43 d15 pressure, 0.43 d7 pressure,
   0.43 d6 work, 0.42 d35 work.
 - 1971 moved 0 -> 2 in its rewrite and 1984 shipped at 7 from 0: the growth case, both ways.
+
+## The lifetrait gate is in (1 Jan 01:23, fefdfe7)
+
+- tools/lifetrait_baseline.json seeded from the 143 files live tonight: per file, the life digest, the
+  count at 0.40, the max, the mean, and a history list that keeps every previous count (a rewritten cycle's
+  old count goes on the record rather than being overwritten).
+- Rule: ceiling 0.50 on a CHANGED file (digest differs from the recorded one), plus no growth in the count
+  at 0.40 against that file's last ship. Held years exempt. Every cell at 0.40+ prints beside the trait it
+  echoes, so a reader rules on the pair. No noun stoplist: the cut drops function words only.
+- Retrospective against the reader's nine: 1971 0 -> 2 (both real), 1984 0 -> 7 (all seven real), 1968
+  0 -> 0, 1993 1 unchanged, 1988 0, 1972 4. Reproduces the nine, adds no tenth.
+- STILL TO BUILD: the act families instrument (leading verb of each cell's final sentence, normalised,
+  distribution with top five and distinct-verb count, the verb list printed, and the cells with no act
+  printed). Main wants it before 46 ships.
