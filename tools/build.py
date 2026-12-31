@@ -24,6 +24,7 @@ import sentdup
 import qa_essdup
 import qa_armirror
 import qa_usecopy
+import qa_acts
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -438,8 +439,9 @@ def check_punctuation(node, where):
 
 def check_block(block, where, lang=None):
     problems = check_punctuation(block, where)
-    if lang == "en":
-        problems.extend(check_imperative(block, where))
+    # The per-cell act rule that stood here until 1 Jan 00:36 is replaced by the ratio rule below
+    # (tools/qa_acts.py): one cell ending on an observation is now design, a slot that is nothing but
+    # observations or nothing but advice is the fault.
     for field in ("name", "bridge"):
         v = block.get(field)
         if not isinstance(v, dict) or not isinstance(v.get("m"), (str, list)) or not isinstance(v.get("f"), (str, list)):
@@ -899,6 +901,57 @@ def main():
                 if info["count"] > qa_skel.MAX_SHARED and (lang, cycle) not in shipped:
                     problems.append("%s_m%d %s.%s: %d decans share %r (cap %d)" % (
                         lang, cycle, section, g, info["count"], info["run"], qa_skel.MAX_SHARED))
+
+    # ACTS (1 Jan 00:36, replacing the per-cell imperative rule). A slot is one life field in one column:
+    # 36 cells. Above 40% ending without an act is a column that has stopped doing anything; below 25% is
+    # a column of nothing but advice, the fault the reader found in 2003. Both are reported with the
+    # number, in every register. The verdict blocks a year not yet in complete.json and is reported for a
+    # year already served, like the identical-cell, title-dice, sentdup and register rules - the book as
+    # served sits at 0-3% without an act in most slots, so a blocking rule would fail every year at once.
+    acts_over, acts_under, acts_ok = [], [], []
+    print("")
+    print("acts: life cells whose last sentence is not an act, per slot (ceiling %.0f%%, floor %.0f%%)"
+          % (qa_acts.CEILING * 100, qa_acts.FLOOR * 100))
+    for (lang, cycle), data in sorted(files.items()):
+        got = qa_acts.measure(data, lang)
+        if not got:
+            continue
+        parts = []
+        worst = None
+        for g in qa_acts.COLUMNS:
+            for slot in qa_acts.SLOTS:
+                v = got.get(g, {}).get(slot)
+                if not v:
+                    continue
+                share = v["ratio"] * 100
+                mark = {"ok": "", "over": "!", "under": "?"}[qa_acts.verdict(v["ratio"])]
+                parts.append("%s.%s %.0f%%%s" % (g, slot, share, mark))
+                vd = qa_acts.verdict(v["ratio"])
+                if vd == "over":
+                    acts_over.append(("%s_m%02d %s.%s" % (lang, cycle, g, slot), share, (lang, cycle)))
+                elif vd == "under":
+                    acts_under.append(("%s_m%02d %s.%s" % (lang, cycle, g, slot), share, (lang, cycle)))
+                else:
+                    acts_ok.append(("%s_m%02d %s.%s" % (lang, cycle, g, slot), share, (lang, cycle)))
+        print("  %-7s %s" % ("%s_m%02d" % (lang, cycle), "  ".join(parts)))
+    held_years = set(load_hold_baseline())
+    for label, items in (("over the ceiling", acts_over), ("under the floor", acts_under)):
+        # A year read and held (tools/hold_baseline.json) is not blockable by a build either: its debt is
+        # already recorded and a build cannot rewrite it. Same reason served years are reported only.
+        blocking = [i for i in items
+                    if i[2] not in shipped and "%s_m%02d" % i[2] not in held_years]
+        print("acts: %s %.0f%%: %d slot(s)%s" % (
+            label, (qa_acts.CEILING if label.startswith("over") else qa_acts.FLOOR) * 100, len(items),
+            "" if not items else " - " + ", ".join("%s %.0f%%" % (n, v) for n, v, _ in
+                                                   sorted(items, key=lambda i: -i[1])[:6])))
+        for name, share, key in blocking:
+            problems.append("%s: %d%% of its cells end without an act (ceiling %.0f%%) - a column that has "
+                            "stopped doing anything" % (name, share, qa_acts.CEILING * 100)
+                            if label.startswith("over") else
+                            "%s: only %.0f%% of its cells end without an act (floor %.0f%%) - a column of "
+                            "nothing but advice" % (name, share, qa_acts.FLOOR * 100))
+    print("acts: %d slot(s) inside the band; verdict blocks a year not yet in complete.json and reports a "
+          "served one" % len(acts_ok))
 
     # OPENERS: the within-card ceiling, then the absolute floor (see the top of the file).
     grand, floor_grand = load_grandfather()
@@ -1371,32 +1424,8 @@ def main():
                                         for k, v in sorted(hold.items()))))
         problems = kept
 
-    # IMPERATIVE DEBT (Main, 30 Dec 21:02). Three years - 1966, 1967, 1968 - were live as files and
-    # invisible to the gate because they were in neither CYCLES nor complete.json, so they were never
-    # read. Reading them now surfaces their real faults, and the ruling is that a year read and held at
-    # today's count is worth more than a year not read: the count is recorded in
-    # tools/imperative_baseline.json as named debt, the year cannot regress past it, and the debt goes
-    # into the fix queue with a number attached instead of as a vague "never gated".
-    imp_base = {}
-    try:
-        imp_base = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                            "imperative_baseline.json"))
-    except (OSError, json.JSONDecodeError):
-        pass
-    if imp_base:
-        kept = []
-        seen = {}
-        for prob in problems:
-            if "last sentence is not an act" in prob:
-                fname = prob.split(" ")[0].split("|")[0]
-                seen[fname] = seen.get(fname, 0) + 1
-                if seen[fname] <= int(imp_base.get(fname, 0)):
-                    continue
-            kept.append(prob)
-        dropped = len(problems) - len(kept)
-        if dropped:
-            print("imperative debt: %d cell(s) held at their recorded count" % dropped)
-        problems = kept
+    # ACTS (1 Jan 00:36): the per-cell "last sentence is not an act" rule and its debt baseline are gone.
+    # What replaces them is measured below, per slot, with the ratio printed.
 
     # THE TREE THE GATE RAN AGAINST, printed in the verdict (30 Dec). Three lanes tonight reported a clean
     # number measured on an older tree or an older rule - one of them gated all evening against eb594f1

@@ -1,0 +1,189 @@
+# -*- coding: utf-8 -*-
+"""acts - do the life cells end on an act, and how often.
+
+THE RULE THIS REPLACES (Main, 1 Jan 00:36). Until today build.py required EVERY life cell to end on
+an act (`check_imperative`). That was right when a reading was a scene followed by an instruction. John's
+content ruling made a reading a specification, and the reader who read three cycles on 31 Dec named the
+thing that convinced her a cycle was real: 36 of the 108 life cells end on an observation that carries
+her move without naming it, and a writer who had not understood the slot would have put an instruction in
+all 108. So the no-instruction third is a licence, and a cell whose whole card is one move must perform
+the move instead of instructing. Both directions are design, and a per-cell rule cannot tell design from
+a column that has stopped doing anything.
+
+THE RULE NOW. A slot is one life field in one column of one file: 36 cells. Its ratio is the share of
+those cells whose last sentence is not an act. Two failure modes, one ceiling and one floor:
+  * above CEILING (40%): a column that has stopped doing anything - the reader is told about her life
+    and never told what to do with it;
+  * below FLOOR (25%): a column of 36 pieces of advice, which is the fault the reader found in 2003 and
+    the reason four passes did not converge.
+Both are reported with the number, in every register - the Arabic has the same two failure modes, and
+the old rule never looked at it at all.
+
+THE CUT, so a served year is not frozen: the verdict BLOCKS a year that is not yet in complete.json and
+is REPORTED for a year already served, exactly as the identical-cell, title-dice, sentdup and register
+rules are. The book as served on 1 Jan sits at 0-3% without an act in most slots, so a blocking rule
+would fail every year at once and nothing could ship. The retrofit is what moves the book into the band.
+
+HOW A CELL IS READ. The last sentence, split on . ! ?; the first word decides. English keeps the
+existing test verbatim (a leading adverbial before a comma is skipped; a sentence starting on a
+determiner, pronoun or quantifier is not an act). Arabic reads the same way with a person/particle list
+plus three shape rules - a definite noun (ال...), an Egyptian present (ب...), and a present-tense prefix
+(ت/ي/ن with four letters or more) - with the imperatives that start on those letters excepted
+(بص/بصي, تعالي). Proved by reading cells, not by agreeing with itself: see --sample.
+
+Usage: python3 tools/qa_acts.py [--sample] [--distribution] [--json]
+"""
+import argparse, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import common
+
+CEILING = 0.40   # more than this share without an act: a column that has stopped doing anything
+FLOOR = 0.25     # fewer than this share without an act: a column of nothing but advice
+SLOTS = ("work", "love", "pressure")
+COLUMNS = ("m", "f")
+
+EN_NON = set("""you the a an it they he she people some there this that those these everyone nobody no not one his her their your
+my we i anyone someone nothing everything everybody anybody somebody neither either both all most many few""".split())
+EN_LEAD = set("""each every before after when if once while until since then now later still even and but so because though although
+at in on for with without by from to of as only just first last next again also too""".split())
+
+AR_NON = set("""هو هي هم هما هن أنا انا أنت انت أنتي انتي إنت إحنا احنا نحن هذا هذه هذي ذلك تلك ده دي دا دول الذي التي الذين اللي
+في من على عن إلى الى عند مع بعد قبل بين خلال ضد نحو حتى لو لولا كي لكي عشان علشان لأن لان كل بعض أحد احد حد محدش ولا لا ما مش موش
+ليس ليست فيه فيها عندك معاك""".split())
+AR_LEAD = set("""و ف ثم بعد قبل لما عشان علشان لو إذا اذا لكن بس""".split())
+AR_IMP_EXCEPT = set("""بص بصي بصوا تعالي تعالى تعالوا""".split())
+
+
+def last_sentence(text):
+    parts = [p for p in re.split(r"(?<=[.!?\u061f])\s+", (text or "").strip()) if p.strip()]
+    return parts[-1] if parts else ""
+
+
+def has_act(text, lang):
+    """True when the cell ends on something the reader can do."""
+    s = last_sentence(text)
+    words = s.split()
+    if not words:
+        return True
+    first = words[0].lower().strip(".,")
+    if lang == "en":
+        if first in EN_LEAD and "," in s:
+            rest = s.split(",", 1)[1].strip().split()
+            if rest:
+                first = rest[0].lower().strip(".,")
+        return first not in EN_NON
+    first = words[0].strip("\u060c.,\u061f!:;\u061b")
+    if first in AR_LEAD and len(words) > 1:
+        first = words[1].strip("\u060c.,\u061f!:;\u061b")
+    if first in AR_IMP_EXCEPT:
+        return True
+    if first in AR_NON:
+        return False
+    if first.startswith("\u0627\u0644"):          # definite noun: a nominal sentence
+        return False
+    if first.startswith("\u0628") and len(first) > 2:  # Egyptian present (بيقول, بتعمل)
+        return False
+    if first[:1] in ("\u062a", "\u064a", "\u0646") and len(first) >= 4:  # present-tense prefix
+        return False
+    return True
+
+
+def measure(data, lang):
+    """{column: {slot: {"nonact": n, "cells": n, "ratio": r}}}"""
+    out = {}
+    for g in COLUMNS:
+        out[g] = {}
+        for slot in SLOTS:
+            cells = []
+            for k in data:
+                if not str(k).isdigit():
+                    continue
+                got = ((data[k] or {}).get("detail") or {}).get("life") or {}
+                text = (got.get(slot) or {}).get(g) if isinstance(got.get(slot), dict) else None
+                if isinstance(text, str) and text.strip():
+                    cells.append(text)
+            if not cells:
+                continue
+            nonact = sum(0 if has_act(t, lang) else 1 for t in cells)
+            out[g][slot] = {"nonact": nonact, "cells": len(cells), "ratio": nonact / len(cells)}
+    return out
+
+
+def verdict(ratio):
+    if ratio > CEILING:
+        return "over"     # a column that has stopped doing anything
+    if ratio < FLOOR:
+        return "under"    # a column of nothing but advice
+    return "ok"
+
+
+def slots_outside(data, lang):
+    """Every slot whose ratio is outside the band, as (column, slot, ratio, verdict)."""
+    got = measure(data, lang)
+    return [(g, slot, v["ratio"], verdict(v["ratio"]))
+            for g, slots in got.items() for slot, v in slots.items() if verdict(v["ratio"]) != "ok"]
+
+
+def sample(n=8):
+    """Read cells out loud, both verdicts, so the cut can be checked by eye."""
+    comp = common.load(os.path.join(common.CONTENT, "complete.json"))
+    shown = {"act": 0, "nonact": 0}
+    for lang in ("en", "ar", "arz"):
+        for cycle in sorted(comp.get(lang, [])):
+            data = json.load(open(common.content_path(lang, cycle), encoding="utf-8"))
+            for k in sorted([x for x in data if str(x).isdigit()], key=int):
+                life = ((data[k] or {}).get("detail") or {}).get("life") or {}
+                for slot in SLOTS:
+                    for g in COLUMNS:
+                        text = (life.get(slot) or {}).get(g) if isinstance(life.get(slot), dict) else None
+                        if not isinstance(text, str) or not text.strip():
+                            continue
+                        kind = "act" if has_act(text, lang) else "nonact"
+                        if shown[kind] < n:
+                            shown[kind] += 1
+                            print("  %-6s %s_m%02d %s.%s  %s" % (kind, lang, cycle, g, slot,
+                                                                 last_sentence(text)[:88]))
+                if all(v >= n for v in shown.values()):
+                    return
+            if all(v >= n for v in shown.values()):
+                return
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sample", action="store_true")
+    ap.add_argument("--distribution", action="store_true")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+    if a.sample:
+        sample()
+        return 0
+    comp = common.load(os.path.join(common.CONTENT, "complete.json"))
+    rows = []
+    for lang in ("en", "ar", "arz"):
+        for cycle in sorted(comp.get(lang, [])):
+            data = json.load(open(common.content_path(lang, cycle), encoding="utf-8"))
+            got = measure(data, lang)
+            for g, slots in got.items():
+                for slot, v in slots.items():
+                    rows.append({"file": "%s_m%02d" % (lang, cycle), "lang": lang, "col": g,
+                                 "slot": slot, "ratio": round(v["ratio"], 3), "nonact": v["nonact"],
+                                 "cells": v["cells"], "verdict": verdict(v["ratio"])})
+    if a.json:
+        print(json.dumps({"ceiling": CEILING, "floor": FLOOR, "slots": rows}, indent=1))
+        return 0
+    for lang in ("en", "ar", "arz"):
+        sub = [r for r in rows if r["lang"] == lang]
+        vals = sorted(r["ratio"] for r in sub)
+        print("%s: %d slots | without-act share min %.0f%% median %.0f%% max %.0f%% | over %d, under %d, ok %d"
+              % (lang, len(sub), vals[0] * 100, vals[len(vals) // 2] * 100, vals[-1] * 100,
+                 sum(r["verdict"] == "over" for r in sub), sum(r["verdict"] == "under" for r in sub),
+                 sum(r["verdict"] == "ok" for r in sub)))
+    worst = sorted(rows, key=lambda r: -r["ratio"])[:5]
+    print("highest: " + ", ".join("%s %s.%s %.0f%%" % (r["file"], r["col"], r["slot"], r["ratio"] * 100) for r in worst))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
