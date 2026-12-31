@@ -3685,3 +3685,46 @@ Both cycles are in `common.CYCLES` and in `complete.json` for all three register
 **Correction:** the v619 report called `en_m05` "1969". It is 1989's file. The rebuild that took it from 227 cells at 0.80 to clean was 1989's English her column, not 1969's. 1969's English is `en_m45`, and it still carries 81 cells at 0.80 and 4 at 1.00, untouched. The 1967 lane's "ar_m45 (1969), the account-keeper" is right, and the MSA lane calling `ar_m05` "1969" is wrong - it is 1989, and that is also the file whose her column came out in Egyptian.
 
 The book serves 1961-2026 over 60 cycles, so six pairs share a file: 1961/2021 (37), 1962/2022 (38), 1963/2023 (39), 1964/2024 (40), 1965/2025 (41), 1966/2026 (42). A reader born in either year of a pair gets the same reading.
+
+## 31 December 2026, 02:38 - v625: 2004 (m20) decan 27 in the specification shape, and the page renders the cards it was hiding
+
+Shipped v625, HEAD 5100ea6, 303 files manifest-verified, served shas read back for ar/arz/en m20
+(96c88cda / 845df971 / ad9498c8) and sw.js `const V='aow-app-v625'`.
+
+WHAT WENT IN
+- 2004 decan 27 rewritten in all three registers in the new shape: raw traits with no object and no
+  scene, each challenge carrying its remedy ("... so name whose job it is"). His column byte-identical
+  across all 36 decans in all three files: name, traits, chals, boosts, essence, step and life all
+  compare equal against v624.
+- detail.use and detail.cost added, on decan 27 only. The other 35 decans fall back to the decan file;
+  decans.json carries use and cost for all 36 decans in all three languages, so no card is ever empty.
+- Her cells changed: 23 per file, decan 27 only. Every other date in 2004 still reads in the old form.
+
+THE PAGE FIX THAT MATTERED MORE THAN THE CONTENT
+The skip list widened at 9b9affa dropped use, cost, boosts and life from every year reading whenever
+the file carried traits, which is always. So for however long that has been live, a visitor never saw
+the year's use, cost, boosts or life cells, and never the bridge. The list now holds only `merge` and
+an unanswered `ask`. use and cost prefer the year's own detail.use / detail.cost, then the decan text,
+then the default.
+
+THE SHARE CARD
+It was drawn in Georgia, which has no Arabic, so the Arabic body fell back to a face that broke the
+joining and the words came out as noise. It now uses the same stack the page uses for Arabic
+("Noto Naskh Arabic", "Segoe UI", Tahoma, Arial), the essence line is #e4eaf9 instead of #b9c1dc,
+the card footer is 21px instead of 17, and the card shows at min(92vw,380px) instead of a fixed 280px
+- at 280px a 31px trait line lands at 8px on a phone, which is most of why nothing on the card was
+readable.
+
+READING THE OLD FORM, FOR THE RECORD
+The 2004 render before this ship was 18 literal instructions for hanging a door, in all three
+registers, with no sentence saying what any of it meant about her, and the poll asked "does this match
+you" straight after. The year's own second-pattern card and next-stretch card read fine in the same
+page, so the fault was in traits and chals specifically: written as the act on the object, not as the
+trait. Her essence was his with the abstracting phrase swapped for the prop ("the part everyone
+touches" became "the door").
+
+HARNESS NOTE
+The month field is a custom control over a hidden <select>. Setting the select's value without firing
+change leaves January, and the reading then resolves to the wrong decan (24 Sep 2004 came back as
+decan 3, whose name is a different one entirely). Fire input and change, then read the value back
+before submitting.
