@@ -3857,3 +3857,31 @@ TWO THINGS FOUND ON THE WAY, both now fixed or recorded:
 Also noticed, not a fault: build.py writes out/ copies as %s_m%d.json, so out/content carries ar_m6.json
 beside ar_m06.json for every cycle under ten. The app pads its own filename and fetches app/content, so
 nothing is served wrong; the duplicates are tracked and inflate the manifest.
+
+## 31 December 2026, 11:26-11:33 - 1964 read for the first time, and the ship guard
+
+1964 in a throwaway worktree with 40 added to CYCLES and the three m40 files: GATE FAIL, 3 problems.
+  ar_m40, arz_m40, en_m40: complete year(s) on disk and absent from complete.json - a reader born in that
+    year is told the reading is pending
+  en_m40 traits.m: 13 decans share 'You would rather be' (cap 8) - d2, d18, d23, d24, d25, d26, d27, d28,
+    d29, d30, d32, d33, d34
+  arz_m40.json: 2 Arabic mirrored cells, baseline 0 - d7 chals[0] 0.89 and d7 life.work 0.88
+Reported, not blocking: arz_m40 life.love.m 14x 'اللي قريبين منك' and en_m40 life.pressure.f 35x 'Under
+pressure you' over the frame target; en_m40 chals 17x/22x 'so say it'. Worktree thrown away, nothing
+committed. 40 goes into CYCLES with the files, never before them: alone it fails the gate with "cycle 40
+is in common.CYCLES but has no file on disk at all".
+
+THE FRAME READ (served English years, three-word frames, cap 9), split into the two classes Main asked for
+and with life.pressure dropped because every year opens that cell with its own lead-in:
+  23 of 47 served years carry a CONSTRUCTION frame over 9 in traits or chals. Worst: en_m42 traits.m 36
+  'You would rather', en_m42 chals.m 36 'You will be', en_m44 chals.m 35 'You will be', en_m42 traits.f
+  35, en_m24 traits.f 33 'You would sooner'. en_m42 is the worst file in the book on this measure.
+  16 years carry a CONTENT frame over 9. Worst: en_m20 traits.f 29 'You keep the', en_m17 traits.m 28.
+  2004 is in the content class only, so the year shipped today is clean on the construction class.
+The frame count is TARGET, not GATE: build.py blocks on neither, which is why 2004 passed while opening
+her traits 29 of 36 on 'You keep the'.
+
+THE SHIP GUARD, df99776: ship.py refuses when anything outside SHIP_PATHS is left uncommitted, because
+the gate reads the working tree and the commit carries only SHIP_PATHS; build.py prints how many files
+are modified instead of asserting a clean tree. Consequence for patch handovers: apply, commit the tools
+files, then ship - the guard blocks the old apply-and-ship-in-one-step order.
