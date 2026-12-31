@@ -3832,3 +3832,28 @@ where the 02:37 sample read "The One Who Fixes the Fault Before Anyone Sees It".
 
 The Arabic sweep lane may hand over changed ar files for other years later today; same treatment,
 hashes in the message, verify the served shas after.
+
+## 31 December 2026, 11:16-11:25 - three ships in an hour: v630, v631, v632
+
+v630 (HEAD c9315c1) the Arabic inflection sweep: patch e731a10c applied on 1392ba5, 232 cells in 35
+files, all 35 served shas matched files.tsv. The exemption table Main asked for: 19 files with any
+non-zero sentdup or essdup count, HEAD count and new count identical in every one, zero increases.
+v631 (HEAD 7a0bf4e) 2004 third pass: served en 5781683e, ar a87f0e13, arz d4ef09a8.
+v632 (HEAD 95c1f65) 2000: served en 0ce5ef4d, ar 6f518d8a, arz e585f6d7. Gate passed first time.
+2000's first handover was REFUSED at 11:12: his column went from 15.4% to 29.5% of trait lines with
+no second person (cap 20%) and two by-you passives; the rewrite had swapped five fixed openings for
+impersonal descriptions. Refusing it was the right call and Main agreed.
+
+TWO THINGS FOUND ON THE WAY, both now fixed or recorded:
+1. cycle 40 in common.CYCLES makes the gate FAIL with "cycle 40 is in common.CYCLES but has no file on
+   disk at all" - there is no ar_m40/arz_m40/en_m40 in app/content. So 1964 has never been readable by
+   the book's gate because its files were never in this tree, not merely because 40 was missing from
+   the tuple. 40 goes in with the files when the lane hands them over.
+2. ship.py commits only SHIP_PATHS (app/content, out/content, sw.js, index.html), so a patch that
+   touches tools/ leaves those files uncommitted while the gate passes by reading the working tree.
+   The v630 re-keyed baselines were in that state; committed separately at df6c021. If a patch handover
+   ever touches tools/, commit it separately and say so.
+
+Also noticed, not a fault: build.py writes out/ copies as %s_m%d.json, so out/content carries ar_m6.json
+beside ar_m06.json for every cycle under ten. The app pads its own filename and fetches app/content, so
+nothing is served wrong; the duplicates are tracked and inflate the manifest.
