@@ -20,10 +20,6 @@
    "essence_dup": 9,
    "name": "arz_m15"
   },
-  "1766f2cba66c6c1ae114cec3a995be171c5234e9629beeb0f5a43b772fcfdf21": {
-   "essence_dup": 5,
-   "name": "arz_m46"
-  },
   "1a4609536d5a7710e53895c5a7ec468e40bd6090fcfeb779485ee26cef3d0561": {
    "essence_dup": 3,
    "name": "en_m55"
@@ -204,10 +200,6 @@
    "essence_dup": 21,
    "name": "ar_m42"
   },
-  "d70dea6d51e4be82482a883404392dd3c50dd8800cbeee7b5750ee649b856dce": {
-   "essence_dup": 3,
-   "name": "ar_m46"
-  },
   "79bc6c29c3832c63c18d4fb1cbf2ec4ed16cb5da6307baf49fc7d86bfc5850bc": {
    "essence_dup": 3,
    "name": "ar_m51"
@@ -291,6 +283,14 @@
   "6c0ddf6037ea6d3fd94970658c89291ba2066fe180dffa7d366b3155bc62d9e1": {
    "essence_dup": 6,
    "name": "arz_m44"
+  },
+  "182be1afdf1b83f9a774507a51fc23dc92d0c4d606ba52b19f936e09f3c41c24": {
+   "essence_dup": 3,
+   "name": "ar_m46"
+  },
+  "3382580aaac1a056bc1b53df5852d975fce7795f0405e44949e24778f1772f9d": {
+   "essence_dup": 5,
+   "name": "arz_m46"
   }
  },
  "note": "essdup baseline: files held at their recorded count of essence/trait repeats inside one column. A file not listed here must read 0. 31 Dec 2026: 37 ar content files re-keyed after the feminine-singular sweep (تتركن to تتركين, تتركنها, ستتعبن, تذهبن, and the masculine plural aimed at one woman in her column). No count moved: every re-keyed entry carries the number it carried before the edit, and the measured count before and after is identical file by file. armirror stayed at its own per-file ceiling - the 71 her cells the corrected ending exposed were rewritten rather than the ceiling raised."
