@@ -4086,3 +4086,13 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
    run on two acts (20 on putting the figure in writing, 17 on saying the number out loud). The nouns
    change, the verb does not, and no similarity measure can see it. Crude is fine; if it overcounts on
    tense or auxiliaries, say so in the output rather than tuning it quiet.
+
+## Open at 01:07 - 1968's d26 pressure and cycle 04
+
+- 1968 d26 pressure is read and clear (digest 997bd936, one cell changed from live). Hold it and push it
+  with cycle 04 in one deploy when 04 clears; if 04 is still open at 02:30, push 1968 alone then. The file
+  has not arrived yet - wait for the bytes, do not reconstruct a cell from a digest.
+- Instrument requirements from Main's read of the d26 cell: the act inventory must print the verb list it
+  used and the cells it classified as having no act, not only the counts; the lifetrait ceiling must print
+  the cells it flags, not only the number. A count whose verb list is hidden is the same fault as a digest
+  nobody can reproduce, and a false positive has to be arguable.
