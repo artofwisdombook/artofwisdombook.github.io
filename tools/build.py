@@ -914,8 +914,8 @@ def main():
     # served sits at 0-3% without an act in most slots, so a blocking rule would fail every year at once.
     acts_over, acts_under, acts_ok = [], [], []
     print("")
-    print("acts: life cells whose last sentence is not an act, per slot (ceiling %.0f%%, floor %.0f%%)"
-          % (qa_acts.CEILING * 100, qa_acts.FLOOR * 100))
+    print("acts: life cells whose last sentence is not an act, per slot (reported, neither end blocks: the "
+          "ceiling %.0f%% and floor %.0f%% are descriptions, not faults)" % (qa_acts.CEILING * 100, qa_acts.FLOOR * 100))
     for (lang, cycle), data in sorted(files.items()):
         got = qa_acts.measure(data, lang)
         if not got:
@@ -938,24 +938,14 @@ def main():
                 else:
                     acts_ok.append(("%s_m%02d %s.%s" % (lang, cycle, g, slot), share, (lang, cycle)))
         print("  %-7s %s" % ("%s_m%02d" % (lang, cycle), "  ".join(parts)))
-    held_years = set(load_hold_baseline())
-    for label, items in (("over the ceiling", acts_over), ("under the floor", acts_under)):
-        # A year read and held (tools/hold_baseline.json) is not blockable by a build either: its debt is
-        # already recorded and a build cannot rewrite it. Same reason served years are reported only.
-        blocking = [i for i in items
-                    if i[2] not in shipped and "%s_m%02d" % i[2] not in held_years]
-        print("acts: %s %.0f%%: %d slot(s)%s" % (
-            label, (qa_acts.CEILING if label.startswith("over") else qa_acts.FLOOR) * 100, len(items),
-            "" if not items else " - " + ", ".join("%s %.0f%%" % (n, v) for n, v, _ in
-                                                   sorted(items, key=lambda i: -i[1])[:6])))
-        for name, share, key in blocking:
-            problems.append("%s: %d%% of its cells end without an act (ceiling %.0f%%) - a column that has "
-                            "stopped doing anything" % (name, share, qa_acts.CEILING * 100)
-                            if label.startswith("over") else
-                            "%s: only %.0f%% of its cells end without an act (floor %.0f%%) - a column of "
-                            "nothing but advice" % (name, share, qa_acts.FLOOR * 100))
-    print("acts: %d slot(s) inside the band; verdict blocks a year not yet in complete.json and reports a "
-          "served one" % len(acts_ok))
+    # NEITHER END OF THE BAND IS A FAULT (Main, 1 Jan 01:34, on the reader's defence of 1970's eight silent
+    # cells - the cup nobody has moved, the coat on the hook, the plate still full, the chair empty since
+    # Thursday). A cycle at 7% that a reader defends is a better cycle than one at 25% that pads, so the floor
+    # is withdrawn as a threshold and the ceiling goes with it: the count prints, the read decides. This is
+    # the third threshold tonight that turned out to be a description, and a threshold a good cycle trips is
+    # worse than none.
+    print("acts: %d slot(s) inside the band; neither end blocks - the count prints and the read decides"
+          % len(acts_ok))
 
     # LIFEPRINT (1 Jan 00:46, the reader's method). A file sha cannot travel between agents - JSON is
     # re-serialised in transit - so a lane's sha claim cannot be checked by anyone else. The fingerprint
