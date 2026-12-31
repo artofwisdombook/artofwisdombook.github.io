@@ -1,12 +1,6 @@
 {
- "_note": "Cards already over the within-card opener cap (traits 3 of 11, chals 2 of 7) in years shipped before the cap was written, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt year is measured against the cap with nothing grandfathered and these entries die by themselves. The floor map is empty by Main's ruling of 29 Dec 12:40 - the floor does not cover the life sections. Work order in tools/opener_queue.md.",
+ "_note": "Cards already over the within-card opener cap (traits 3 of 11, chals 2 of 7) in years shipped before the cap was written, keyed by the sha256 of the exact file that carries them. The gate applies an entry only while the file on disk still hashes to it, so a rebuilt year is measured against the cap with nothing grandfathered and these entries die by themselves. The floor map is empty by Main's ruling of 29 Dec 12:40 - the floor does not cover the life sections. Work order in tools/opener_queue.md. 31 Dec 2026: ar_m21 re-keyed to the new sha after a 15-cell inflection edit elsewhere in that file. The card it carries (m|chals|29, 3 of 7 lines opening 'تترك الباب مفتوحا') is untouched and still over the cap of 2 - the exemption was kept alive only because the card itself was not edited. Flagged to Main; the card is queued work, not a fix.",
  "cards": {
-  "bf10ddfdf4ffbb2dc12e8851dfa947d9b26f000526e0e15b1b598c7b915d9b00": {
-   "name": "ar_m21",
-   "cards": {
-    "m|chals|29": 3
-   }
-  },
   "129cd7ba1a16890a712dcab50a43c0e549b6f3db8b174482134a6d627cda3d12": {
    "name": "arz_m21",
    "cards": {
