@@ -66,11 +66,28 @@ def main():
     print("== manifest: %d file(s) ==" % len(manifest))
     with open(os.path.join(ROOT, "tools", "ship_manifest.json"), "w") as fh:
         json.dump({"version": a.version, "files": manifest}, fh, indent=1, sort_keys=True)
+    changed = [ln[3:] for ln in git("status", "--porcelain").stdout.splitlines() if ln.strip()]
+    # A gate that reads the working tree while the commit carries only SHIP_PATHS can pass on bytes nobody
+    # ships: on 31 Dec three re-keyed tools baselines were applied, read by the gate, and left behind by the
+    # commit. Anything outside the shipped paths has to be committed by hand before a ship, or the green
+    # number belongs to a tree that does not exist in HEAD.
+    stray = [p for p in changed
+             if p != "tools/ship_manifest.json"
+             and not any(p == s or p.startswith(s + "/") for s in SHIP_PATHS)]
+    if stray:
+        print("ship stopped: %d file(s) changed outside the shipped paths and left uncommitted - the gate "
+              "read them but this commit would not carry them:" % len(stray))
+        for p in stray[:12]:
+            print("  " + p)
+        if len(stray) > 12:
+            print("  ... and %d more" % (len(stray) - 12))
+        print("commit them yourself, or revert them, then ship again")
+        return 1
+
     if a.dry_run:
         print("dry run: nothing committed or pushed")
         return 0
 
-    changed = [ln[3:] for ln in git("status", "--porcelain").stdout.splitlines() if ln.strip()]
     add = [p for p in changed if any(p == s or p.startswith(s + "/") for s in SHIP_PATHS)]
     if "tools/ship_manifest.json" in changed:
         add.append("tools/ship_manifest.json")

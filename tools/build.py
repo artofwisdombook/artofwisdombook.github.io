@@ -1382,12 +1382,19 @@ def main():
     try:
         head = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=common.ROOT,
                               capture_output=True, text=True, timeout=15).stdout.strip()
-        # no `git status` here: on this repo it can take longer than the gate itself, and a timeout would
-        # make the sha unreadable exactly when it matters. The tree state is deploy.sh's job, not the gate's.
-        dirty = ""
+        # The line used to assert a clean tree without asking: on 31 Dec it printed "(clean tree)" while
+        # three tools baselines sat modified, because ship.py commits only the shipped paths and a patch
+        # had left them behind. Say the number instead of the assertion.
+        try:
+            st = subprocess.run(["git", "status", "--porcelain"], cwd=common.ROOT,
+                                capture_output=True, text=True, timeout=20).stdout
+            n = len([ln for ln in st.splitlines() if ln.strip()])
+            dirty = (" (%d file(s) modified)" % n) if n else " (clean tree)"
+        except (OSError, subprocess.SubprocessError):
+            dirty = " (tree state unread)"
     except (OSError, subprocess.SubprocessError):
         head, dirty = "unknown", ""
-    print("gate ran on HEAD %s%s" % (head, " (working tree modified)" if dirty else " (clean tree)"))
+    print("gate ran on HEAD %s%s" % (head, dirty))
 
     if problems:
         for p in problems[:60]:
