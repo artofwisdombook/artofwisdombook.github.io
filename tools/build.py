@@ -22,6 +22,7 @@ import qa_skel
 import qa_text
 import sentdup
 import qa_essdup
+import qa_armirror
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -152,6 +153,7 @@ def register_share(dec, g):
 
 SENTDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "sentdup_baseline.json")
 ESDDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "essdup_baseline.json")
+ARMIRROR_BASELINE_PATH = os.path.join(common.ROOT, "tools", "armirror_baseline.json")
 
 
 def _walk_pairs(obj, path=""):
@@ -217,6 +219,15 @@ def load_essdup_baseline():
         return {}
     cards = data.get("files") if isinstance(data, dict) else None
     return cards if isinstance(cards, dict) else {}
+
+
+def load_armirror_baseline():
+    try:
+        with open(ARMIRROR_BASELINE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return data if isinstance(data, dict) else {}
 
 
 def load_register_baseline():
@@ -1092,6 +1103,27 @@ def main():
                 "%s: %d sentence(s) served to both columns - the same sentence in his column and "
                 "hers (blocking at 1.00; the items are printed below)" % (name, len(identical)))
 
+    # ARMIRROR: an Arabic her cell that is his cell with the ending moved. The dice reads words the
+    # same way in every language, so a cell that is his with the ending moved scores about 0.67 and
+    # passes; this strips Arabic clitics and inflection before comparing, so moving the ending stops
+    # counting as writing. The baseline is a CEILING, not a fault count: the stemmer is coarse, two
+    # words from one Arabic root collide, and a cell can be flagged when it is genuinely different.
+    # It over-counts, it never under-counts. The rule: a file's count may only go down, a rebuilt year
+    # must reach 0, and a file not in the baseline must read 0.
+    armirror_base = load_armirror_baseline()
+    armirror_counts = {}
+    for _f in qa_armirror.all_files():
+        armirror_counts[_f.name] = len(qa_armirror.count_file(_f))
+    armirror_total = sum(armirror_counts.values())
+    armirror_over = []
+    for _name, _n in sorted(armirror_counts.items()):
+        _rec = int((armirror_base.get(_name) or {}).get("cells") or 0)
+        if _n > _rec:
+            armirror_over.append((_name, _n, _rec))
+            problems.append(
+                "%s: %d Arabic mirrored cell(s), baseline %d - a her cell that is his cell with the "
+                "ending moved (blocking; the ceiling may only go down)" % (_name, _n, _rec))
+
     # ESSDUP: an essence that repeats one of the first three traits of its own column.
     # The copy dice compares his column against hers, so a repeat inside one column was
     # invisible to it. Held at the recorded count per file sha; a file not in the baseline
@@ -1188,6 +1220,12 @@ def main():
           % (REGISTER_CAP, len(reg_over),
              "".join(" %s %.1f%%%s" % (k, v, "" if w is None else " (recorded %.1f)" % float(w))
                      for k, v, w in sorted(reg_over))))
+    _arm_top = sorted(armirror_counts.items(), key=lambda x: -x[1])[:6]
+    print("armirror: her cells that are his with the ending moved (ceiling per file, blocking) "
+          "%d cell(s) across %d file(s)%s"
+          % (armirror_total, len(armirror_counts),
+             "".join(" %s %d (baseline %d)" % (k, n, int((armirror_base.get(k) or {}).get("cells") or 0))
+                     for k, n in _arm_top)))
     print("essdup: essence repeating a trait in the same column (blocking) %s"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(essdup_over) if n) or " none"))
