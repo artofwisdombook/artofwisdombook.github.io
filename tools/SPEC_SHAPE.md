@@ -225,3 +225,14 @@ WHY, in one line, because this is the part that gets misread: owning the failure
 The test is whether his eleven traits are competences the way hers are, with his failures in his
 challenges and the price in his cost cell. A man reading his own card must not be handed a list of
 accusations.
+
+## Two more rules for the pair (31 Dec, after the shipped year failed the act test)
+
+1. Check each of hers against all eleven of his, not only the same index. A pair can be clean at the
+   same number and still be one act across the column: her trait 4 against his trait 2. Cross-pair at
+   0.80 or above is the same fault.
+2. Do not let the polarity become a rule. "He acts on the thing, she acts on the person the thing
+   lands on" is a good generator and a bad law: held across 36 decans it tells every reader the same
+   sentence about men and women. Invert it where the decan allows, and alternate across the year.
+   The test is a reader's test: take any three decans and ask whether one sentence about men and
+   women would explain all three. If it would, the split has become a rule and not a reading.
