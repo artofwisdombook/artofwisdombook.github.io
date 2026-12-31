@@ -970,6 +970,75 @@ def main():
     # family in most of them - and a reader who opens her love card and meets her mother eight times
     # should hear it from the gate. Reported, never blocking: the fault is not "no partner", it is a love
     # column whose subject is somewhere else, and the number is what makes that visible.
+    # LIFETRAIT (1 Jan 00:49, gate rule 01:21). Two numbers, because the mean of maxima hides the fault: a
+    # cell that restates one of her eleven traits scores about 0.09 across the mean, so 0.16 reads clean
+    # while fourteen cells sit at 0.40 or above. Main's rule, from the reader's ruling on nine cells:
+    #   * a hard ceiling at 0.50 on a CHANGED file - a file whose life digest differs from the one recorded
+    #     at its last ship. Without the changed-file test a live year above the ceiling would block every
+    #     ship in the tree;
+    #   * no growth: the count at 0.40 may not rise above the count recorded at that file's last ship.
+    # The cells are printed beside the trait they echo, because the instrument's job is to put the pair in
+    # front of a reader, not to decide: "Let" against "You let" is the worst cell in the book and no
+    # stoplist catches it. Function words only - the cut drops words of three letters or fewer, the reader
+    # keeps the nouns, and no noun stoplist is applied (it would have suppressed real echoes).
+    lt_base = {}
+    try:
+        lt_base = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                          "lifetrait_baseline.json")).get("files") or {}
+    except (OSError, json.JSONDecodeError, AttributeError):
+        lt_base = {}
+    lt_rows = []
+    print("")
+    print("lifetrait: her life cells against the nearest of her eleven traits (mean of maxima, count >= %.2f, "
+          "ceiling %.2f on a changed file, no growth against the recorded count)"
+          % (qa_lifetrait.THRESHOLD, qa_lifetrait.CEILING))
+    for (lang, cycle), data in sorted(files.items()):
+        name = "%s_m%02d" % (lang, cycle)
+        got = qa_lifetrait.measure(data, lang)
+        if not got:
+            continue
+        fp = qa_lifeprint.fingerprint(data)
+        rec = lt_base.get(name) or {}
+        # A year read and held is not blockable by a build either - its debt is already recorded and a
+        # build cannot rewrite it. Same reason the act ratio skips held years.
+        held_here = name in set(load_hold_baseline())
+        changed = (rec.get("digest") != fp) and not held_here
+        top = got["worst"][0][0]
+        marks = []
+        if changed and top >= qa_lifetrait.CEILING:
+            problems.append("%s: a life cell at %.2f against her own trait (ceiling %.2f) - %s"
+                            % (name, top, qa_lifetrait.CEILING,
+                               "a file not yet recorded" if not rec else "changed since its last ship"))
+            marks.append("CEILING")
+        if rec and not held_here and got["over"] > int(rec.get("over40", 0)):
+            problems.append("%s: %d cell(s) at %.2f or above against her own traits, up from %d at its last "
+                            "ship - a rewrite added echoes" % (name, got["over"], qa_lifetrait.THRESHOLD,
+                                                               int(rec.get("over40", 0))))
+            marks.append("GROWTH")
+        print("  %-7s mean %.2f, %d of %d at %.2f or above, max %.2f%s%s"
+              % (name, got["mean"], got["over"], got["cells"], qa_lifetrait.THRESHOLD, top,
+                 "" if not rec else (" (recorded %d)" % int(rec.get("over40", 0))),
+                 ("  " + " ".join(marks)) if marks else ""))
+        lt_rows.append((name, data, lang, got))
+
+    # the cells, printed beside the trait, for every file with a cell over the line
+    print("lifetrait cells at %.2f or above, with the trait each echoes:" % qa_lifetrait.THRESHOLD)
+    for name, data, lang, got in lt_rows:
+        if not got["over"]:
+            continue
+        for dice, decan, slot, at in [w for w in got["worst"] if w[0] >= qa_lifetrait.THRESHOLD]:
+            life = (((data.get(str(decan)) or {}).get("detail") or {}).get("life") or {}).get(slot) or {}
+            traits = ((data.get(str(decan)) or {}).get("detail") or {}).get("traits") or []
+            cell = life.get("f") if isinstance(life, dict) else ""
+            trait = (traits[at].get("f") if 0 <= at < len(traits) and isinstance(traits[at], dict) else "") or ""
+            print("  %.2f %s d%d %s.f" % (dice, name, decan, slot))
+            print("       cell:  %s" % cell)
+            print("       trait: %s" % trait)
+
+    # LOVE PARTNER (1 Jan 00:46). Cycle 48 names a partner in none of its 36 love cells in any register -
+    # family in most of them - and a reader who opens her love card and meets her mother eight times
+    # should hear it from the gate. Reported, never blocking: the fault is not "no partner", it is a love
+    # column whose subject is somewhere else, and the number is what makes that visible.
     # LIFETRAIT (1 Jan 00:49). The mean of maxima hides the fault: a cell that restates one of her eleven
     # traits scores about 0.09 across the mean, so 0.16 reads clean while fourteen cells sit at 0.40 or
     # above. Both numbers print, per register, for every file. Reported, never blocking.

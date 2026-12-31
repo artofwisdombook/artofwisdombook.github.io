@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, qa_copydice
 
 THRESHOLD = 0.40
+CEILING = 0.50
 SLOTS = ("work", "love", "pressure")
 
 
