@@ -4070,3 +4070,19 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
   recorded per cycle per register at its last ship; the ceiling needs a changed-file test (digest differs
   from the recorded one) or 00's live 0.67 blocks every future ship. Seed the baseline from tonight: 00 at
   7 of 108 with a 0.67 max, 09 at 1, 68 and 72 at 0.
+
+## Queue for the next run (Main, 1 Jan 01:01), in this order
+
+1. **lifetrait blocks**: hard ceiling 0.50 plus growth against a count recorded per cycle per register at
+   its last ship, with a changed-file test (a file whose digest differs from its recorded digest) so a live
+   year above the ceiling cannot block every ship. Seed the baseline from what is live tonight: 00 at 7 of
+   108 with one cell at 0.67, 09 at 1, 68 and 72 at 0. A rewritten cycle's baseline moves to the new count
+   and the old count goes on the second-pass list rather than being overwritten, so the history shows the
+   improvement.
+2. **Act variety, print-only, never blocking**: per cycle per register, the leading verb or verb phrase of
+   each cell's final sentence, normalised, printed as a distribution sorted by frequency with the top five,
+   their cell counts, and the number of distinct verbs. Why: 1971 measures clean on every dice - 0 cells at
+   0.40, every pair under 0.42 - and the reader still found nine decans wrong, because 37 of its 108 cells
+   run on two acts (20 on putting the figure in writing, 17 on saying the number out loud). The nouns
+   change, the verb does not, and no similarity measure can see it. Crude is fine; if it overcounts on
+   tense or auxiliaries, say so in the output rather than tuning it quiet.
