@@ -3988,3 +3988,21 @@ and the number before anything else happens.
   recorded count - d23 his essence against his trait[1] at 0.86 - and the lane's d16 female hit at 0.80
   does not reproduce on the file at HEAD (her d16 essence scores 0.20 against her first three traits, and
   nothing above 0.30 against any of her eleven).
+
+## v635 - 1969 rebuilt: her column of her own (31 Dec 16:22)
+
+Three files from the lane, hashes verified before anything moved. Cycle 45 was already registered and
+served, so this is a content replacement: en_m45 00dcd219, ar_m45 0e42db40, arz_m45 0445249c.
+
+- What moved: her column rebuilt across all 36 decans in all three registers (1044, 1044, 1045 cells), his
+  column four cells (one Egyptian essence, three English life cells duplicated between d30 and d31).
+- The delivered-sha guard fired as the warning it is (Main, 30 Dec 23:58): only ar_m45.json had a recorded
+  entry, and it named the drift. All three now have entries.
+- Re-key: three stale sentdup entries dropped, nothing added. en_m45 was recorded at 252 and reads 0 now;
+  ar_m45 and arz_m45 were 0 and read 0. essdup, armirror, identical, dist and register all read clean for
+  the three files.
+- Side numbers: armirror across the book 37,621 to 37,086 (535 cells gone with the rebuild); usecopy now
+  reads 12 files carrying use or cost (m45 joined m16, m20 and m40) at 0 pairs over 0.80, so the four use
+  copies the lane found in 1969 are gone.
+- Gate: pass, 144 content files, 31 dates, no problems. Ship 7dce938, 309 files verified, aow-app-v635.
+  Served read back at 16:23, all three matching the list.
