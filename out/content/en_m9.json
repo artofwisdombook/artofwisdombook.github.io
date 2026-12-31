@@ -204,7 +204,7 @@
   },
   "bridge": {
    "m": "The room was talking about your cousin and he was not there. The talk was easy with him far away. You said what he would have said. The room went quiet and someone said he is not here. You said that is the reason to say it. The talk changed after that.",
-   "f": "The room was talking about your cousin with him far away, and the talk came easy. You said what he would have said. Someone said he is not here, and the room went quiet. You said that is the reason to say it. After that the talk changed."
+   "f": "Your cousin's name came up in a room she was not in, and the talk ran easy. You put the thing she would have said into the room. Somebody said she is not here. You said that is why it has to be said. The talk changed after that."
   },
   "detail": {
    "image": {
@@ -214,15 +214,15 @@
    "traits": [
     {
      "m": "You defend the one who cannot defend himself.",
-     "f": "You speak for the one who cannot speak for himself."
+     "f": "You lend your voice to somebody who has lost theirs."
     },
     {
      "m": "You say someone's right in front of people who do not like him.",
-     "f": "You say what someone is owed in front of people who do not like him."
+     "f": "You name the debt in the room where she is disliked."
     },
     {
      "m": "You would rather lose the evening than let a man be insulted while absent.",
-     "f": "Losing the evening beats sitting while an absent man is insulted."
+     "f": "You would rather lose the evening than let her be insulted while she is out."
     },
     {
      "m": "You remember what people say about the one who is gone.",
@@ -250,7 +250,7 @@
     },
     {
      "m": "You say the name while everyone else says him.",
-     "f": "You say his name while the others say him."
+     "f": "The room talks in pronouns, and you give the name."
     },
     {
      "m": "You would rather be tired from talking than be quiet.",
@@ -290,11 +290,11 @@
    "boosts": [
     {
      "m": "Say the absent man's name instead of him.",
-     "f": "Say his name, not the word him."
+     "f": "Say her name out loud instead of the pronoun."
     },
     {
      "m": "Ask the room what he would say if he were here.",
-     "f": "Ask the room what he would have said."
+     "f": "Put it to the room: what would she have said?"
     },
     {
      "m": "Write down one name that needs someone to stand up for it.",
@@ -387,11 +387,11 @@
    ],
    "essence": {
     "m": "You stood for him in a quiet room.",
-    "f": "You were the only one standing for him."
+    "f": "You stood for her alone."
    },
    "step": {
     "m": "Defend someone who is not there today, and say their name.",
-    "f": "Defend the one who is not there, and name him today."
+    "f": "Today, stand up for somebody who is not in the room, and say the name."
    }
   }
  },
@@ -496,7 +496,7 @@
     },
     {
      "m": "After it settles, ask one of them how they are.",
-     "f": "Once it settles, go and ask one of them how he is."
+     "f": "When the room has settled, find one of them and ask after her."
     }
    ],
    "life": {
@@ -600,7 +600,7 @@
   },
   "bridge": {
    "m": "Your friend is talking about his wife and how everything is fine. You listened, sat with it, then told him the way he talks is not the way a settled man talks. He went quiet. You said you were there with him. We sat two hours while he talked. When he left he was still not happy, but he was not alone.",
-   "f": "Your friend keeps saying everything is fine with his wife. You listened first, then came the sentence: the way he talks is not the way a settled man talks. The quiet followed. You said you were there with him. Two hours of him talking came after that. He left still not happy, and not alone either."
+   "f": "Your friend keeps saying everything is fine at home. You listened first, then came the sentence: the way she talks is not the way a settled woman talks. The quiet followed. You said you were there with her. Two hours of her talking came after that. She left still not happy, and not alone either."
   },
   "detail": {
    "image": {
@@ -646,7 +646,7 @@
     },
     {
      "m": "You would rather tell what you saw than what you heard.",
-     "f": "Giving him what you saw comes before giving him what you heard."
+     "f": "Your own eyes come before somebody else's account."
     },
     {
      "m": "You know when to be quiet, when it is not the hour.",
@@ -694,13 +694,13 @@
     },
     {
      "m": "Ask your friend whether they want a view or an ear.",
-     "f": "Ask your friend whether he wants a view or an ear."
+     "f": "Ask her first: does she want a view, or somebody to listen?"
     }
    ],
    "life": {
     "work": {
      "m": "At the desk you tell a colleague his work is not moving, and it hurts him. Then you sit with him and fix it. Say what you will fix before you sit down.",
-     "f": "At the desk you tell a colleague his work is not moving, and it hurts him. Then you sit with him and fix it. Ask him what he wants fixed first."
+     "f": "At the desk the sentence comes out: this work is not moving. It lands hard, and you sit down beside her and rebuild the thing together. Start by asking what she wants fixed first."
     },
     "love": {
      "m": "Your partner hears the truth they do not want from you, and it hurts. Afterwards you stay. Tell them why you stayed.",
@@ -787,7 +787,7 @@
    },
    "step": {
     "m": "Tell your friend the truth today, and sit after it.",
-    "f": "Tell your friend the truth today, then stay and sit with him."
+    "f": "Tell your friend the truth today, and stay sitting after it."
    }
   }
  },
@@ -1194,7 +1194,7 @@
   },
   "bridge": {
    "m": "Your colleague put his idea up in the meeting. Everyone said it was good. You said it will not work and why. The meeting went quiet. Your colleague looked at you. Afterwards you went to him and the two of you rebuilt it from the start. You did not leave until it was moving.",
-   "f": "In the meeting your colleague put his idea up in front of everyone. Everyone thought it was good. You said it will not work, and why. Nobody spoke for a moment. His eyes came to you. Afterwards you went to his desk and the two of you rebuilt it from the start. Nobody left until it was moving."
+   "f": "In the meeting your colleague put her idea up in front of everyone. Everyone thought it was good. You said it will not work, and why. Nobody spoke for a moment. Her eyes came to you. Afterwards you went to her desk and the two of you rebuilt it from the start. Nobody left until it was moving."
   },
   "detail": {
    "image": {
@@ -1212,11 +1212,11 @@
     },
     {
      "m": "You would rather tell your colleague the truth than watch him go wrong.",
-     "f": "Saying it to him beats watching him go wrong."
+     "f": "Better to say it and annoy her than to watch the mistake land."
     },
     {
      "m": "You sit after the meeting and fix it with the one you disagreed with.",
-     "f": "You sit down after the meeting and fix it with the man you disagreed with."
+     "f": "You take the disagreement to a table and leave it there fixed."
     },
     {
      "m": "You separate the idea from the person.",
@@ -1240,7 +1240,7 @@
     },
     {
      "m": "You can go back to the one you disagreed with the same day.",
-     "f": "You can go back to him the same day."
+     "f": "You can go back the same day."
     },
     {
      "m": "You are glad when a better idea comes out of the argument.",
@@ -1250,7 +1250,7 @@
    "chals": [
     {
      "m": "You will look like the one who broke the team's momentum.",
-     "f": "You will look like the man who broke the team's momentum."
+     "f": "The room will read you as the one who killed the momentum."
     },
     {
      "m": "A grudge will be waiting for you at work.",
@@ -1284,11 +1284,11 @@
     },
     {
      "m": "Sit with the one you disagreed with after the meeting.",
-     "f": "Sit with the man you disagreed with after the meeting."
+     "f": "After the meeting, sit down with the one you disagreed with."
     },
     {
      "m": "Ask your colleague what they see in the idea.",
-     "f": "Ask your colleague what he sees in the idea."
+     "f": "Ask her what she sees in it before you say what you see."
     }
    ],
    "life": {
@@ -1590,7 +1590,7 @@
   },
   "bridge": {
    "m": "Your son asked about something you did years ago. You wanted to say you were right. You told him you got it wrong. He sat quiet. You told him what you should have done. Then we talked normally. Since that day he asks you other questions.",
-   "f": "Your son asked about something you did years back. You wanted to say you had been right. You told him it was your mistake. He sat quiet. Then you told him what you should have done. Afterwards the talk went back to normal. Since that day the questions have kept coming."
+   "f": "Your niece found an old paper in the drawer and asked you about it. You wanted to say you had been right. You told her it was your mistake. She sat quiet with the paper in her hand. You explained what you should have done. Then you ate, and since that day she has asked you about every paper in the drawer."
   },
   "detail": {
    "image": {
@@ -1986,7 +1986,7 @@
   },
   "bridge": {
    "m": "In the queue a man was being treated badly. Nobody said a thing. You told the man shouting: enough. The whole queue looked at you. He stopped. And the one treated badly walked off without a thank you.",
-   "f": "In the queue a man was getting treated badly. Nobody said a thing. You told the man shouting: enough. The whole queue turned and looked at you. He stopped. The one treated badly walked off without a thank you."
+   "f": "In the queue a woman was being treated badly. Nobody said a thing. You told the one shouting: enough. The whole queue turned and looked at you. She stopped. The woman who was treated badly walked off without a thank you."
   },
   "detail": {
    "image": {
@@ -2076,7 +2076,7 @@
     },
     {
      "m": "Ask the one treated badly if they need anything.",
-     "f": "Ask the one treated badly if he needs anything."
+     "f": "Ask the one treated badly if she needs anything."
     },
     {
      "m": "Stand in the middle once.",
@@ -2404,7 +2404,7 @@
     },
     {
      "m": "You stand in the middle without taking a side.",
-     "f": "You stand in the middle and take no side."
+     "f": "You put yourself where the two sides meet, and stay neutral."
     },
     {
      "m": "You are patient with people who do not listen.",
@@ -2476,7 +2476,7 @@
     },
     {
      "m": "Ask each of them what they need.",
-     "f": "Ask each of them what he needs."
+     "f": "Put the question to each of them: what do you need?"
     }
    ],
    "life": {
@@ -2580,7 +2580,7 @@
   },
   "bridge": {
    "m": "Your father has started forgetting. The family says it is his age. You said the name. You said he forgets. Quiet took the table. Your mother looked at you. Then you all started talking about what comes next.",
-   "f": "Your father has begun to forget. The family says it is his age. You said the name. You said he forgets. Quiet landed on the table. Your mother's look came across it. Then the talk about what comes next opened."
+   "f": "Your mother has begun to forget. The family says it is her age. You said the name. You said she forgets. Quiet landed on the table. Your aunt's look came across it. Then the talk about what comes next opened."
   },
   "detail": {
    "image": {
@@ -2598,7 +2598,7 @@
     },
     {
      "m": "You pick the hour.",
-     "f": "You pick the hour."
+     "f": "The hour gets chosen before the word is."
     },
     {
      "m": "You can take the quiet after the name.",
@@ -2774,11 +2774,11 @@
  "14": {
   "name": {
    "m": "The One Who Tells the Older Man",
-   "f": "The One Who Tells the Older Man"
+   "f": "The One Who Says It to the One Who Is Older"
   },
   "bridge": {
    "m": "The manager decided something and you saw it would not work. You told him. He looked at you and said nothing. The talk after it was different. And the promotion went to someone else.",
-   "f": "The manager decided something, and it looked to you like it would fail. You told him. He looked at you and stayed silent. The talk after it was different. And the promotion went to somebody else."
+   "f": "The manager decided something, and it looked to you like it would fail. You told her. She looked at you and stayed silent. The talk after it was different. And the promotion went to somebody else."
   },
   "detail": {
    "image": {
@@ -2824,7 +2824,7 @@
     },
     {
      "m": "You learn from the man who is older.",
-     "f": "You take lessons from a man older than you."
+     "f": "You learn from the ones ahead of you, not only from your own year."
     },
     {
      "m": "You tell the person beside you what came of it.",
@@ -2961,7 +2961,7 @@
    ],
    "essence": {
     "m": "You told the manager the decision was wrong, and he heard it.",
-    "f": "You told the manager the decision was wrong, and it reached him."
+    "f": "You told the manager the decision was wrong, and it reached her."
    },
    "step": {
     "m": "Say your view once to someone older today.",
@@ -2976,7 +2976,7 @@
   },
   "bridge": {
    "m": "After the funeral they sat talking about the inheritance. The voices went up. One of them stood. You said one word. The room came back. And nobody thanked you.",
-   "f": "After the funeral the sitting turned into talk about the inheritance. Voices went up. One of them got up out of his chair. You said one word. And the room came back."
+   "f": "After the funeral the sitting turned into talk about the inheritance. Voices went up. One of them stood up. You said one word. And the room came back."
   },
   "detail": {
    "image": {
@@ -3066,7 +3066,7 @@
     },
     {
      "m": "Let each of them speak.",
-     "f": "Let each of them have his say."
+     "f": "Let whoever is talking finish."
     },
     {
      "m": "Sit with the one who was hurt after it.",
@@ -3174,12 +3174,12 @@
   },
   "bridge": {
    "m": "Your nephew is walking into a marriage and you see something. You told him. He went quiet. He got up and left. Three months later he came back to ask again.",
-   "f": "Your nephew is walking into a marriage, and you saw something. You told him. Quiet came, and then he left the room. Three months on, he came back to ask again."
+   "f": "Your niece is walking into a marriage, and you saw something. You told her. Quiet came, and then she left the room. Three months on, she came back to ask again."
   },
   "detail": {
    "image": {
     "m": "A man sitting with his nephew, saying the thing he does not want to hear.",
-    "f": "A woman sitting with her nephew, saying the thing he does not want to hear."
+    "f": "A woman sitting with her niece, saying the thing she does not want to hear."
    },
    "traits": [
     {
@@ -3274,7 +3274,7 @@
    "life": {
     "work": {
      "m": "In the office you tell a new hire their work is not moving, and afterwards you wait for the answer. Say what he should do next.",
-     "f": "In the office you tell a new hire their work is not moving, and afterwards you wait for the answer. Ask what he thinks he needs."
+     "f": "In the office you tell a new hire their work is not moving, and afterwards you wait for the answer. Ask what she thinks she needs."
     },
     "love": {
      "m": "You tell the one you live with something hard about their family, and it silences them. Then you sit beside them. Say why you sat down.",
@@ -3570,7 +3570,7 @@
   },
   "bridge": {
    "m": "At the funeral the room was silent. The man who died had nobody who liked him. You stood up. You said one true thing about him. The room looked at you. Then someone else stood and said something.",
-   "f": "At the funeral the silence sat on everyone. The man who died had nobody who liked him. You stood up. You said one true thing about him. Every eye in the room came to you. Then somebody else stood up to speak."
+   "f": "At the funeral the silence sat on everyone. The woman who died had nobody who liked her. You stood up. You said one true thing about her. Every eye in the room came to you. Then somebody else stood up to speak."
   },
   "detail": {
    "image": {
@@ -3588,11 +3588,11 @@
     },
     {
      "m": "You see the good thing nobody saw.",
-     "f": "You see the good in him that nobody else saw."
+     "f": "You see the good in her that nobody else saw."
     },
     {
      "m": "You talk about a man without polishing him.",
-     "f": "You talk about a man and polish nothing."
+     "f": "Nothing gets polished when you talk about the dead."
     },
     {
      "m": "You can take someone being upset at your words.",
@@ -3604,7 +3604,7 @@
     },
     {
      "m": "You remember the life before the death.",
-     "f": "You remember the life he lived before he died."
+     "f": "You remember the life she lived before she died."
     },
     {
      "m": "You can pick one word.",
@@ -3670,7 +3670,7 @@
    "life": {
     "work": {
      "m": "At the desk you said something true about a man who left, and afterwards everyone was talking about him. Say the true thing again to the family.",
-     "f": "At the desk you said something true about a man who left, and afterwards everyone was talking about him. Ask the family what they knew."
+     "f": "At the desk you said something true about a woman who left, and afterwards everyone was talking about her. Ask the family what they knew."
     },
     "love": {
      "m": "You say something true about a death in the family to your partner, and closeness follows. Once they were upset you opened it. Say what you opened.",
@@ -3678,7 +3678,7 @@
     },
     "pressure": {
      "m": "Under pressure, you say something true about a man who left. Afterwards the room talks about him. Say what the room is saying.",
-     "f": "Under pressure, you say something true about a man who left. Afterwards the room talks about him. Ask what they wanted said about him."
+     "f": "Under pressure, you say something true about a woman who left. Afterwards the room talks about her. Ask what they wanted said about her."
     }
    },
    "themes": [
@@ -3753,7 +3753,7 @@
    ],
    "essence": {
     "m": "A quiet funeral and a man nobody liked.",
-    "f": "A quiet funeral, and one true thing said about him."
+    "f": "A quiet funeral, and one true thing said about her."
    },
    "step": {
     "m": "Say one true thing about someone gone today.",
@@ -3768,7 +3768,7 @@
   },
   "bridge": {
    "m": "Two years of bad words sit between you and your cousin. Once you told him you were sorry. He went quiet. He said it was over. And the room went back to normal.",
-   "f": "Two years of hard words sit between you and your cousin. Once you said you were sorry. He went quiet. He said it was over. And the tea came out."
+   "f": "Two years of hard words sit between you and your cousin. Once you said you were sorry. She went quiet. She said it was over. And the tea came out."
   },
   "detail": {
    "image": {
@@ -3966,7 +3966,7 @@
   },
   "bridge": {
    "m": "Your friend died and left a debt behind him. The widow did not know. You sat down with the widow. You said it. The widow looked at you. No words came. Then thanks came for saying it.",
-   "f": "Your friend died and left a debt behind him. The widow did not know. You sat down with the widow. You said it. She looked at you and stayed quiet. Then she thanked you for saying it."
+   "f": "Your friend died and left a debt behind. The widow did not know. You sat down with her. You said it. She looked at you and stayed quiet. Then she thanked you for saying it."
   },
   "detail": {
    "image": {
@@ -4066,7 +4066,7 @@
    "life": {
     "work": {
      "m": "At work you told a colleague his project is carrying debt, and the work stopped for a while. Say the debt and the plan.",
-     "f": "At work you told a colleague his project is carrying debt, and the work stopped for a while. Ask what the project needs first."
+     "f": "At work you told a colleague her project is carrying debt, and the work stopped for a while. Ask what the project needs first."
     },
     "love": {
      "m": "You tell the person you chose a hard money fact, and it upsets them. Then you sit and count it with them. Name the number you counted.",
@@ -4362,7 +4362,7 @@
   },
   "bridge": {
    "m": "Years you had him down as a man who could not carry anything. Once you sat with him. You told him you had been wrong about him. He went quiet. Then he told you something he had never told anyone.",
-   "f": "For years you had your brother down as a man who could not carry anything. Once the two of you sat alone. You said the hard thing: that you had been wrong about him. He went quiet. Then he told you a story he had never told."
+   "f": "For years you had your sister down as someone who could not carry anything. Once the two of you sat alone. You said the hard thing: that you had been wrong about her. She went quiet. Then she told you a story she had never told."
   },
   "detail": {
    "image": {
@@ -4396,7 +4396,7 @@
     },
     {
      "m": "You start the hard talk.",
-     "f": "You start the hard talk."
+     "f": "You open the conversation nobody wants opened."
     },
     {
      "m": "You give the answer its time.",
@@ -4462,7 +4462,7 @@
    "life": {
     "work": {
      "m": "On the job you told a colleague your judgement of him had been wrong. The work got easier. Tell them what changed your mind.",
-     "f": "On the job you told a colleague your judgement of him had been wrong. The work got easier. Ask how it landed with him."
+     "f": "On the job you told a colleague your judgement of her had been wrong. The work got easier. Ask how it landed with her."
     },
     "love": {
      "m": "You told the one you live with that you had been wrong about someone in their family. It brought them close. Once they felt you were always correcting yourself. Say one thing you will not correct.",
@@ -4545,7 +4545,7 @@
    ],
    "essence": {
     "m": "You went back to your brother and said you were wrong, and he told you something.",
-    "f": "You went back to your brother and said you had it wrong, and he told you something."
+    "f": "You went back to your sister and said you had it wrong, and she told you something."
    },
    "step": {
     "m": "Go back and tell someone you were wrong about them today.",
@@ -4560,7 +4560,7 @@
   },
   "bridge": {
    "m": "The building met about the water. Everyone talked about himself. And you said the woman upstairs cannot manage. They went quiet. Then they talked about her problem first.",
-   "f": "The building met about the water. Every man there talked about himself. And you said the woman upstairs cannot manage. Silence followed. Then her problem went first."
+   "f": "The building met about the water. Everyone there talked about themselves. And you said the woman upstairs cannot manage. Silence followed. Then her problem went first."
   },
   "detail": {
    "image": {
@@ -4758,7 +4758,7 @@
   },
   "bridge": {
    "m": "A man started shouting at his brother in the street. And you stood in the middle. One word came out of you. Both of them went quiet. And one of them walked off.",
-   "f": "In the street one man started shouting at his brother. And you stood in the middle. One word came from you. Quiet landed on both of them. And one walked away."
+   "f": "In the street one of them started shouting at her sister. And you stood in the middle. One word came from you. Quiet landed on both of them. And one walked away."
   },
   "detail": {
    "image": {
@@ -4776,7 +4776,7 @@
     },
     {
      "m": "You speak quieter than either of them.",
-     "f": "You speak quieter than either man."
+     "f": "Your voice drops a level and the row loses its fuel."
     },
     {
      "m": "You let the fight end on one word.",
@@ -4808,7 +4808,7 @@
     },
     {
      "m": "You remember a fight ends when one man calms.",
-     "f": "You remember that one man calming ends a fight."
+     "f": "One calm voice is what ends it, and yours is the calm one."
     }
    ],
    "chals": [
@@ -4952,11 +4952,11 @@
  "25": {
   "name": {
    "m": "The One Who Tells the Young Man",
-   "f": "The One Who Tells the Young Man"
+   "f": "The One Who Says It to the Youngest"
   },
   "bridge": {
    "m": "Your friend's son came to ask you about a job. You told him that job would take all his time. He went quiet. He said he needs the money. You told him to watch what comes next.",
-   "f": "Your friend's son came to ask about a job. The word from you was that it would take all his time. Quiet came. The money, he said, is what he needs. Then you told him to watch what comes next."
+   "f": "Your friend's daughter came to ask about a job. The word from you was that it would take all her time. Quiet came. The money, she said, is what she needs. Then you told her to watch what comes next."
   },
   "detail": {
    "image": {
@@ -4966,7 +4966,7 @@
    "traits": [
     {
      "m": "You tell the young one the truth about the job.",
-     "f": "You tell the young man the truth about the job."
+     "f": "You tell her the hours as they are, not as she hopes."
     },
     {
      "m": "You hear the whole question before the advice.",
@@ -4978,11 +4978,11 @@
     },
     {
      "m": "You hear the man who needs the money.",
-     "f": "You listen to the man who needs the money."
+     "f": "The need for money gets heard before the advice."
     },
     {
      "m": "You can let him choose wrong.",
-     "f": "You have it in you to let him pick the wrong one."
+     "f": "You have it in you to let her pick the wrong one."
     },
     {
      "m": "You would rather say it once.",
@@ -4990,7 +4990,7 @@
     },
     {
      "m": "The door stays open for him.",
-     "f": "You leave the door open for him."
+     "f": "You leave the door open for her."
     },
     {
      "m": "You are patient with a decision you do not like.",
@@ -4998,7 +4998,7 @@
     },
     {
      "m": "You can accept the advice not being taken.",
-     "f": "You can accept it when he ignores the advice."
+     "f": "You can accept it when she ignores the advice."
     },
     {
      "m": "Saying it softer is coming easier.",
@@ -5012,7 +5012,7 @@
    "chals": [
     {
      "m": "Frightening him is what it comes to.",
-     "f": "Frightening him is what you will feel."
+     "f": "Frightening her is what you will feel."
     },
     {
      "m": "You will find someone asking what the point is.",
@@ -5020,15 +5020,15 @@
     },
     {
      "m": "You will carry his decision if it goes wrong.",
-     "f": "When his decision goes wrong, you will carry it."
+     "f": "When her decision goes wrong, you will carry it."
     },
     {
      "m": "You will be hurt when he takes the job.",
-     "f": "The day he takes the job will hurt."
+     "f": "The day she takes the job will hurt."
     },
     {
      "m": "You will discover his father upset with you.",
-     "f": "His father, you discover, is upset with you."
+     "f": "Her mother, you discover, is upset with you."
     },
     {
      "m": "You will be sorry you said it.",
@@ -5036,13 +5036,13 @@
     },
     {
      "m": "You will be afraid to advise again.",
-     "f": "Afraid to advise him after that is what you will be."
+     "f": "Afraid to advise her after that is what you will be."
     }
    ],
    "boosts": [
     {
      "m": "Ask him what he needs first.",
-     "f": "Ask what he needs before anything."
+     "f": "Ask what she needs before anything."
     },
     {
      "m": "Say it once.",
@@ -5050,13 +5050,13 @@
     },
     {
      "m": "Leave the door open.",
-     "f": "Keep the door open for him."
+     "f": "Keep the door open for her."
     }
    ],
    "life": {
     "work": {
      "m": "At work the new hire asked you about a job, and you told him the truth. Then you watched him leave. Tell the next one the same truth.",
-     "f": "At work the new hire asked you about a job, and you told him the truth. Then you watched him leave. Ask what the truth cost him."
+     "f": "At work a new hire asked you about a job, and you told her the truth. Then you watched her leave. Ask what the truth cost her."
     },
     "love": {
      "m": "You advise your partner's son about a job, and it upsets them. Then you sit and explain. Give the short version.",
@@ -5064,7 +5064,7 @@
     },
     "pressure": {
      "m": "When the world presses, the truth comes out fast. Then you are left and hear his side. Ask him for his side.",
-     "f": "When the world presses, the truth comes out fast. Then you are left and hear his side. Check what his side was."
+     "f": "When the world presses, the truth comes out fast. Then you are left and hear her side. Check what her side was."
     }
    },
    "themes": [
@@ -5139,11 +5139,11 @@
    ],
    "essence": {
     "m": "You told your friend's son the truth, and he took the job anyway.",
-    "f": "You told your friend's son the truth, and he took it anyway."
+    "f": "You told your friend's daughter the truth, and she took it anyway."
    },
    "step": {
     "m": "Ask before you advise today.",
-    "f": "Ask him first today, and advise after."
+    "f": "Ask her first today, and advise after."
    }
   }
  },
@@ -5222,7 +5222,7 @@
     },
     {
      "m": "You will be hurt when it looks like you defend the wrong man.",
-     "f": "It will hurt when you look like you are defending the wrong man."
+     "f": "Looking like you took the wrong side will hurt."
     },
     {
      "m": "You will end up seeing people saying you know nothing.",
@@ -5352,7 +5352,7 @@
   },
   "bridge": {
    "m": "Years ago you cut someone with a sentence. You met him again after years. You told him you were sorry. He told you it was not the time. He walked off. And you stood where you were.",
-   "f": "Years ago a sentence of yours cut someone. Years later he was in front of you. You said you were sorry. Not the time, he said. He walked off. And you stayed standing there."
+   "f": "Years ago a sentence of yours cut someone. Years later she was in front of you. You said you were sorry. Not the time, she said. She walked off. And you stayed standing there."
   },
   "detail": {
    "image": {
@@ -5370,7 +5370,7 @@
     },
     {
      "m": "You leave the decision with him.",
-     "f": "You leave the decision in his hands."
+     "f": "You leave the decision where it belongs, in her hands."
     },
     {
      "m": "You can be told it is not the time.",
@@ -5446,13 +5446,13 @@
     },
     {
      "m": "Leave the decision with him.",
-     "f": "Leave the deciding to him."
+     "f": "Leave the deciding to her."
     }
    ],
    "life": {
     "work": {
      "m": "On the job you apologised to a man you had cut years before, and he did not forgive you. Ask him what would settle it.",
-     "f": "On the job you apologised to a man you had cut years before, and he did not forgive you. Ask what would make it even."
+     "f": "On the job you apologised to a woman you had cut years before, and she did not forgive you. Ask what would make it even."
     },
     "love": {
      "m": "You asked forgiveness from someone in your partner's family, and it was given, barely. Ask what would make it even.",
@@ -5748,21 +5748,21 @@
   },
   "bridge": {
    "m": "Your friend gets tired fast now. He calls it exhaustion. One evening the two of you were alone. You told him he needs a doctor. He went quiet. Then he said he is afraid to go.",
-   "f": "The tiredness comes on your friend fast now. Exhaustion is what he calls it. Once the two of you sat alone. You told him he needs a doctor. Quiet followed. Then the fear of going came out."
+   "f": "The tiredness comes on your friend fast now. Exhaustion is what she calls it. Once the two of you sat alone. You told her she needs a doctor. Quiet followed. Then the fear of going came out."
   },
   "detail": {
    "image": {
     "m": "A man sitting with his friend, saying something about his tiredness.",
-    "f": "A woman sitting with her friend, saying something about his tiredness."
+    "f": "A woman sitting with her friend, saying something about her tiredness."
    },
    "traits": [
     {
      "m": "You tell your friend the truth about his health.",
-     "f": "You tell your friend the truth about what you see in him."
+     "f": "You tell your friend the truth about what you see in her."
     },
     {
      "m": "You pick the hour when he is calm.",
-     "f": "You wait for the hour when he is calm."
+     "f": "You wait for the hour when she is calm."
     },
     {
      "m": "You say it once, not five times.",
@@ -5770,7 +5770,7 @@
     },
     {
      "m": "You hear his fear without making it small.",
-     "f": "You hear his fear and you do not make it small."
+     "f": "You hear her fear and you do not make it small."
     },
     {
      "m": "The truth matters more to you than the polite thing.",
@@ -5778,23 +5778,23 @@
     },
     {
      "m": "You can ask the plain question.",
-     "f": "You can put the plain question to him."
+     "f": "You can put the plain question to her."
     },
     {
      "m": "You can let him be upset.",
-     "f": "You are free to let him take it badly."
+     "f": "You are free to let her take it badly."
     },
     {
      "m": "You can sit with a refusal.",
-     "f": "You can sit out a refusal from him."
+     "f": "You can sit out a refusal from her."
     },
     {
      "m": "You can accept it not being heard.",
-     "f": "You can accept it when he does not hear it."
+     "f": "You can accept it when she does not hear it."
     },
     {
      "m": "Staying after it is in your reach.",
-     "f": "You can stay with him after it."
+     "f": "You can stay with her after it."
     },
     {
      "m": "You remember the friend who tells the truth is rare.",
@@ -5804,7 +5804,7 @@
    "chals": [
     {
      "m": "Being in his business is how it lands.",
-     "f": "It will feel like you are in his business."
+     "f": "It will feel like you are in her business."
     },
     {
      "m": "You will end up seeing someone saying it is not your place.",
@@ -5812,7 +5812,7 @@
     },
     {
      "m": "You will carry his fear afterwards.",
-     "f": "His fear will be yours to carry afterwards."
+     "f": "Her fear will be yours to carry afterwards."
     },
     {
      "m": "His silence will sting.",
@@ -5824,7 +5824,7 @@
     },
     {
      "m": "The telling will be the regret.",
-     "f": "Having told him is what you will wish back."
+     "f": "Having told her is what you will wish back."
     },
     {
      "m": "The question a second time will be hard.",
@@ -5834,21 +5834,21 @@
    "boosts": [
     {
      "m": "Ask him about his health plainly.",
-     "f": "Ask him about his health without softening it."
+     "f": "Ask her about her health without softening it."
     },
     {
      "m": "Hear his fear.",
-     "f": "Hear his fear and leave it whole."
+     "f": "Hear her fear and leave it whole."
     },
     {
      "m": "Stay sitting with him once it is said.",
-     "f": "Sit with him once it is said."
+     "f": "Sit with her once it is said."
     }
    ],
    "life": {
     "work": {
      "m": "On the clock, you told a colleague he looked tired, and he went to the doctor. Ask him how he is sleeping.",
-     "f": "On the clock, you told a colleague he looked tired, and he went to the doctor. Ask how he is now."
+     "f": "On the clock, you told a colleague she looked tired, and she went to the doctor. Ask how she is now."
     },
     "love": {
      "m": "You told the one you live with the truth about their health, and it upset them. Then the two of you talked it through. Say what you left out of it.",
@@ -5863,7 +5863,7 @@
     {
      "name": {
       "m": "When You Told Him",
-      "f": "When You Told Him"
+      "f": "When You Said It"
      },
      "items": [
       0,
@@ -5875,7 +5875,7 @@
     {
      "name": {
       "m": "What He Said",
-      "f": "What He Said"
+      "f": "What She Said"
      },
      "items": [
       4,
@@ -5931,22 +5931,22 @@
    ],
    "essence": {
     "m": "You told your friend, and he said he was afraid.",
-    "f": "You told your friend what you saw, and he said he was afraid."
+    "f": "You told your friend what you saw, and she said she was afraid."
    },
    "step": {
     "m": "Ask your friend one plain question about his health today.",
-    "f": "Today, put one plain question to your friend about his health."
+    "f": "Today, put one plain question to your friend about her health."
    }
   }
  },
  "30": {
   "name": {
    "m": "The One Who Refuses the Big Man",
-   "f": "The One Who Refuses the Big Man"
+   "f": "The One Who Refuses the Family's Elder"
   },
   "bridge": {
    "m": "The elder of the family asked you to stay quiet about something his son did. You told him no. He looked at you. He told you that you know what you are doing. You said you do.",
-   "f": "The elder of the family asked you to keep quiet about something his son did. You told him no. He looked at you. You know what you are doing, he said. And you said you do."
+   "f": "The elder of the family asked you to keep quiet about a thing that happened. You told her no. She looked at you. You know what you are doing, she said. And you said you do."
   },
   "detail": {
    "image": {
@@ -5956,7 +5956,7 @@
    "traits": [
     {
      "m": "You can say no to a big man.",
-     "f": "Saying no to a big man is something you can do."
+     "f": "You can say no to the one everybody else agrees with."
     },
     {
      "m": "You say no without insults.",
@@ -5992,7 +5992,7 @@
     },
     {
      "m": "You can go back to respecting the man you refused.",
-     "f": "You can respect the man you refused, afterwards."
+     "f": "Respect for the one you refused comes after, and it comes."
     },
     {
      "m": "You remember a refusal is not a war.",
@@ -6002,7 +6002,7 @@
    "chals": [
     {
      "m": "Losing a big man is what it comes to.",
-     "f": "Losing a big man is what you will feel."
+     "f": "It will feel like you lost the whole family's favour."
     },
     {
      "m": "The whole family will know.",
@@ -6140,21 +6140,21 @@
  "31": {
   "name": {
    "m": "The One Who Warns Him",
-   "f": "The One Who Warns Him"
+   "f": "The One Who Warns Before the Loss"
   },
   "bridge": {
    "m": "Your friend is going into a partnership. And you saw something in the papers. You told him. He went quiet. He said he trusts the man. And you told him to read the papers again.",
-   "f": "A partnership is what your friend is going into. And you saw something in the papers. You told him. Quiet came. Trust is what he has in the man, he said. And he read the papers again, on your word."
+   "f": "A partnership is what your friend is going into. And you saw something in the papers. You told her. Quiet came. Trust is what she has in the partner, she said. And she read the papers again, on your word."
   },
   "detail": {
    "image": {
     "m": "A man sitting with his friend, reading the papers with him.",
-    "f": "A woman sitting with her friend, reading the papers with him."
+    "f": "A woman sitting with her friend, reading the papers with her."
    },
    "traits": [
     {
      "m": "You warn your friend before he loses.",
-     "f": "You warn your friend before he loses anything."
+     "f": "You warn your friend before she loses anything."
     },
     {
      "m": "You say exactly what you saw.",
@@ -6162,11 +6162,11 @@
     },
     {
      "m": "You ask before you judge a man.",
-     "f": "You ask first, then judge the man."
+     "f": "You ask first, then judge the papers."
     },
     {
      "m": "You can let him trust where you do not.",
-     "f": "Letting him trust a man you do not is within your reach."
+     "f": "Letting her trust a partner you do not is within your reach."
     },
     {
      "m": "One time is enough for you.",
@@ -6174,11 +6174,11 @@
     },
     {
      "m": "The papers are his to decide on.",
-     "f": "You leave the papers to him."
+     "f": "You leave the papers to her."
     },
     {
      "m": "A no from him does not end it.",
-     "f": "His no is not the end of it."
+     "f": "Her no is not the end of it."
     },
     {
      "m": "You can be thought to suspect everyone.",
@@ -6204,7 +6204,7 @@
     },
     {
      "m": "You will find your friend defending the man.",
-     "f": "You will hear your friend defending the man."
+     "f": "You will hear your friend defending the partner."
     },
     {
      "m": "The weight you carry is a worry that is not yours.",
@@ -6234,7 +6234,7 @@
     },
     {
      "m": "Leave the reading of it to him.",
-     "f": "Leave him to read it."
+     "f": "Leave her to read it."
     },
     {
      "m": "Ask again afterwards.",
@@ -6244,7 +6244,7 @@
    "life": {
     "work": {
      "m": "In the office you warned a colleague about a partner, and he went back over the papers. Tell him what you saw.",
-     "f": "In the office you warned a colleague about a partner, and he went back over the papers. Ask what he found in the papers."
+     "f": "In the office you warned a colleague about a partner, and she went back over the papers. Ask what she found in them."
     },
     "love": {
      "m": "You warned the one you live with about someone close to them, and it upset them. Then you both talked it through. Name the thing you agreed.",
@@ -6327,7 +6327,7 @@
    ],
    "essence": {
     "m": "You warned your friend, and he read the papers again.",
-    "f": "You warned your friend, and he read the papers a second time."
+    "f": "You warned your friend, and she read the papers a second time."
    },
    "step": {
     "m": "Warn one person today about something you saw.",
@@ -6342,7 +6342,7 @@
   },
   "bridge": {
    "m": "There is a lot between you and your father that was never said. You sat and wrote him a page. You put it in his hand. He sat and read it. Then he looked at you without a word.",
-   "f": "A lot sits between you and your father, never said. You sat down and wrote him a page. You put it in his hand. He read it there. Then he looked at you, and no word followed."
+   "f": "A lot sits between you and your mother, never said. You sat down and wrote her a page. You put it in her hand. She read it there. Then she looked at you, and no word followed."
   },
   "detail": {
    "image": {
@@ -6384,7 +6384,7 @@
     },
     {
      "m": "You can let it be read alone.",
-     "f": "What you are able to do is let him read it with nobody there."
+     "f": "What you are able to do is let her read it with nobody there."
     },
     {
      "m": "You are learning to say it aloud after.",
@@ -6540,7 +6540,7 @@
   },
   "bridge": {
    "m": "At work one of the workers was shorted on his pay. Nobody said anything. You said it. The pay got fixed. And the man walked off without a word.",
-   "f": "One of the workers got shorted on his pay at work. Nobody said anything. You said it. The pay got put right. And the man walked away saying nothing."
+   "f": "One of the women got shorted on her pay at work. Nobody said anything. You said it. The pay got put right. And she walked away saying nothing."
   },
   "detail": {
    "image": {
@@ -6550,7 +6550,7 @@
    "traits": [
     {
      "m": "You stand with the one who has no voice.",
-     "f": "You stand with the man who has no voice."
+     "f": "Somebody with no voice gets yours."
     },
     {
      "m": "You speak for the rights of someone absent.",
@@ -6604,7 +6604,7 @@
     },
     {
      "m": "You will carry another man's case.",
-     "f": "Another man's case will be yours to carry afterwards."
+     "f": "Somebody else's case will be yours to carry afterwards."
     },
     {
      "m": "Going unthanked will sting.",
@@ -6640,7 +6640,7 @@
    "life": {
     "work": {
      "m": "At the desk you got a worker's pay corrected after he was shorted, and he walked off without a word. Say what the pay was owed.",
-     "f": "At the desk you got a worker's pay corrected after he was shorted, and he walked off without a word. Ask what the shortfall was."
+     "f": "At the desk you got a worker's pay corrected after she was shorted, and she walked off without a word. Ask what the shortfall was."
     },
     "love": {
      "m": "You stood with someone in your partner's family who has no voice, and it brought them close. Once the standing there felt like too much. Say how long you will stand there.",
@@ -6738,7 +6738,7 @@
   },
   "bridge": {
    "m": "Your son asked about the old house that was sold. You told him you were the one who lost it. He went quiet. He asked why you never said. You told him you never found the time.",
-   "f": "Your son asked about the old house that got sold. You told him you were the one who lost it. Quiet came. He asked why it was never said. And you told him you never found the time."
+   "f": "Your daughter asked about the old house that got sold. You told her you were the one who lost it. Quiet came. She asked why it was never said. And you told her you never found the time."
   },
   "detail": {
    "image": {
