@@ -3910,3 +3910,29 @@ GATE_COVERAGE.md as one measure rather than a description.
   the blocking cap and 27 of 46 on the 3-word target.
 - Found while measuring, recorded not fixed: load_grandfather() (build.py:284) returns an empty floor
   map, so the "floor held" line always prints 0 and an every-decan column would always block.
+
+## v633 - the live-year repair: 1993, 1978, 2008, 1998 (31 Dec 12:16)
+
+Twelve files from the lane, hashes verified before anything moved: her columns rebuilt in all three
+registers for four served years whose female cards were about a man and whose names were defined by one.
+en_m09, en_m54, en_m24, en_m14; ar and arz for the same cycles. Changes are her column only - 124, 116,
+79, 51 leaves in English; 47/11/1/5 in ar and 104/12/3/5 in arz.
+
+- tools/qa_genderref.py added (new file, committed with the re-key): counts strings in one column that
+  name the other sex, walks name/bridge/detail leaves, skips theme and challenge-group labels. English
+  her column reads 0 on all four years now (was 119/112/79/51). Arabic still counts person words in her
+  column (33/30/22/35) and English his column counts "your wife" (5/51/6) - both are the tool's floor,
+  not faults: the samples are object pronouns ("وقته", "كلامه") and legitimate mentions ("سيصرخ فيك
+  الرجل مرة", "your wife has the plumber's number in her hand").
+- Re-key, with the gate's numbers: opener_grandfather en_m09 two his-column chal cards at 3 of 7
+  ('m|chals|25', 'm|chals|26') moved to the new sha; sentdup en_m09 197->0, en_m54 218->0, en_m14 1->0
+  dropped, ar_m14 1, ar_m54 18, arz_m54 63 (was 64) re-keyed; essdup ar_m14 2, ar_m54 4, arz_m14 1,
+  arz_m54 2, en_m24 2, en_m54 1 re-keyed, each its recorded count; delivered_shas +12.
+  Gate before the re-key: 11 problems, every one a voided baseline. After: pass.
+- Tools commit 55138ec (the guard refuses a dirty tree, and ship.py carries only SHIP_PATHS, so the
+  tool cannot share the content commit). Ship f23d492, aow-app-v633, 303 files verified.
+- Served shas read back at 12:17, all twelve matching the list Main sent: en_m09 3bc20ed8, ar_m09
+  b56c1558, arz_m09 2886e747, en_m54 7471da26, ar_m54 094e994b, arz_m54 5aea9a08, en_m24 f1c32957,
+  ar_m24 f8570889, arz_m24 ba86cc6a, en_m14 3e29054a, ar_m14 36963d3a, arz_m14 579653c8.
+- Left alone deliberately: 1993 d29's her theme labels now read "When You Said It / What She Said /
+  What You Did After", differing from his. The identical check excludes theme labels.
