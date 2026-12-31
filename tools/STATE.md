@@ -4172,3 +4172,18 @@ translation of his line.
 Queue after tonight: 1993 (flatness: 35% of English cells on two verbs, never read for it), the second-pass
 nine real echoes (1984 d35 love 0.67, d30 love, d20 love, d15 pressure, d6 work, d35 work; 1971 d18 love,
 d27 pressure; and the d7 pressure false positive stays out), then 46 when its lane brings it back.
+
+## v644 - 1970, the first year built under the rules (1 Jan 01:32)
+
+- 1970 (cycle 46), her column rewritten, 108 leaves per file, three registers. HEAD 92a4ca7.
+- Served digests: en 8a142bab / ar 10afcfee / arz 344a84f6.
+- First cycle to ship under the lifetrait gate: en mean 0.24 with 0 at 0.40 and max 0.39, ar 0.12 max 0.27,
+  arz 0.12 max 0.30. No ceiling, no growth.
+- Act families: en 29 distinct, top two 21%; ar 50, 19%; arz 47, 19% - the least flat of the seven live
+  cycles (1971 23%, 1993 35%).
+- Watch: only 8 of 108 her cells end without an act (7%), under the act ratio's 25% floor, which reads as
+  "a column of nothing but advice". Reported only because the year is served. A year built under the rules
+  may land too far on the advice side, so the floor is the half of the band a new lane is most likely to
+  trip - check it on 01.
+- Still to build, after 1993 and the second-pass nine: the scene count (recurring situations per file with
+  the words that carry them, top ones printed) and the closing-clause print (how every cell ends).
