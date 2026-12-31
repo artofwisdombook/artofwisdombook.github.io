@@ -21,6 +21,7 @@ import qa_join
 import qa_skel
 import qa_text
 import sentdup
+import qa_essdup
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -150,6 +151,7 @@ def register_share(dec, g):
 
 
 SENTDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "sentdup_baseline.json")
+ESDDUP_BASELINE_PATH = os.path.join(common.ROOT, "tools", "essdup_baseline.json")
 
 
 def _walk_pairs(obj, path=""):
@@ -200,6 +202,16 @@ def truncation(lang, text):
 def load_sentdup_baseline():
     try:
         with open(SENTDUP_BASELINE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    cards = data.get("files") if isinstance(data, dict) else None
+    return cards if isinstance(cards, dict) else {}
+
+
+def load_essdup_baseline():
+    try:
+        with open(ESDDUP_BASELINE_PATH, encoding="utf-8") as fh:
             data = json.load(fh)
     except (OSError, json.JSONDecodeError):
         return {}
@@ -1080,6 +1092,27 @@ def main():
                 "%s: %d sentence(s) served to both columns - the same sentence in his column and "
                 "hers (blocking at 1.00; the items are printed below)" % (name, len(identical)))
 
+    # ESSDUP: an essence that repeats one of the first three traits of its own column.
+    # The copy dice compares his column against hers, so a repeat inside one column was
+    # invisible to it. Held at the recorded count per file sha; a file not in the baseline
+    # must read 0, so no new year can ship with it.
+    essdup_base = load_essdup_baseline()
+    essdup_over = []
+    for (lang, cycle), data in files.items():
+        if len(data) < 2:
+            continue
+        name = "%s_m%02d" % (lang, cycle)
+        sha = file_sha(lang, cycle)
+        entry = essdup_base.get(sha) or {}
+        was = entry.get("essence_dup") if entry.get("name") == name else None
+        hits = qa_essdup.measure(data)
+        recorded = int(was) if was is not None else 0
+        essdup_over.append((name, len(hits), was))
+        if len(hits) > recorded:
+            problems.append(
+                "%s: %d essence(s) repeating one of the first three traits of the same column "
+                "(blocking; the reader meets the sentence twice)" % (name, len(hits)))
+
     try:
         dates = common.load_dates()
     except json.JSONDecodeError as exc:
@@ -1155,6 +1188,9 @@ def main():
           % (REGISTER_CAP, len(reg_over),
              "".join(" %s %.1f%%%s" % (k, v, "" if w is None else " (recorded %.1f)" % float(w))
                      for k, v, w in sorted(reg_over))))
+    print("essdup: essence repeating a trait in the same column (blocking) %s"
+          % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
+                     for k, n, w in sorted(essdup_over) if n) or " none"))
     print("sentdup: sentences served to both columns (blocking at 1.00, reported 0.85-0.99) %s"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w, _ in sorted(sentdup_over)) or " none"))
