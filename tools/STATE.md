@@ -4038,3 +4038,20 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
   m03 1987, m47 1971, m21 2005, m19 2003, m45 1969, m59 1983, m57 1981.
 - Waiting on Main: the corrected 44 files (fingerprints en 503ddf33, ar 44135405, arz 6aa55f00) for v639,
   and cycle 09's files for v640.
+
+## v639 - corrected 1968 and 1993, six files (1 Jan 00:53), and the digest lesson
+
+- Shipped six files in one push: the corrected 1968 (fourteen lifetrait cells) and 1993 (her three life
+  cells, 108 leaves per file). HEAD 8687ee2, 309 files verified, served sw.js aow-app-v639.
+- Main's stop arrived after the push had landed; he asked for correct-forward, not a revert. Served 44 is
+  the set whose whole-file shas are 503ddf33 / 44135405 / 6aa55f00, and the reader has since found two of
+  its fourteen cells contradicting their own cards (d27 love, d4 work). A third set (en 3eaac97b, ar
+  45e65508, arz 6fa97c1b) is going to the reader and will arrive as v640.
+- Served 09: 3ce862a5 / a40a7504 / bc71d730, lifeprint en 962b980c.
+- THE DIGEST LESSON: three numbers describe the same bytes. Main's cells digest (51b96e8e for en_m44),
+  my lifeprint (3e918cab) and the lane's "fingerprint" (503ddf33, which is the whole-file sha) do not
+  agree, and twenty variants of mine do not reproduce his. The lane is not consistent with itself either:
+  for 09 its fingerprint 962b980c is exactly my lifeprint, for 44 it is the file sha. tools/qa_lifeprint.py
+  is the published function from here, and the gate prints it for every file.
+- lifetrait still prints only. Making it block needs a threshold: 09 (cleared) reads 1 cell at 0.40 and 00
+  (live) reads 7 with one at 0.67, so "any cell at 0.40" would fail both.
