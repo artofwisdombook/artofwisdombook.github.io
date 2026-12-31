@@ -3936,3 +3936,24 @@ en_m09, en_m54, en_m24, en_m14; ar and arz for the same cycles. Changes are her 
   ar_m24 f8570889, arz_m24 ba86cc6a, en_m14 3e29054a, ar_m14 36963d3a, arz_m14 579653c8.
 - Left alone deliberately: 1993 d29's her theme labels now read "When You Said It / What She Said /
   What You Did After", differing from his. The identical check excludes theme labels.
+
+## v634 - 1964 enters the tree: cycle 40 registered and served (31 Dec 12:56)
+
+1964 (cycle 40, The Rising Name) had never been in app/content. Three files from the lane, hashes
+verified before anything moved, plus the registration the gate requires:
+
+- app/content/en_m40.json 4a258daa, ar_m40.json e98e61b1, arz_m40.json 1ffd968b, byte-identical to the
+  delivered files.
+- tools/common.py: CYCLES gains 40 between 27 and 41. app/content/complete.json: 40 added to all three
+  registers, sorted (ar and arz 48 cycles, en 47). tools/delivered_shas.json: the three files.
+- Gate on the tree: pass, 144 content files, aow-app-v634, no problems. Its top frame line reads OVER on
+  'Under pressure you' 35x in life.pressure.f, which is the slot's own lead-in and excluded by design.
+  No line-flag notes appeared at all - the build's line check does not read use, so the three-item lists
+  inside use cells are not read by it.
+- Commit shape: the two tools files went in 4fcc6f8 and the ship (5141e3f) carried the three content
+  files, complete.json, sw.js and out/content, 309 files verified. Main asked for one commit; the guard
+  refuses a dirty tree and ship.py carries only SHIP_PATHS, so tools cannot ride the ship commit.
+- Served read back at 12:57: en_m40 4a258daa, ar_m40 e98e61b1, arz_m40 1ffd968b, sw.js aow-app-v634,
+  served complete.json carries 40 in all three registers.
+- Still read but not served: en_m42 (cycle 42 in CYCLES, en file on disk, not in en complete.json).
+  Pre-existing, not introduced here.
