@@ -26,6 +26,7 @@ import qa_armirror
 import qa_usecopy
 import qa_acts
 import qa_lifeprint
+import qa_lifetrait
 import qa_partner
 
 OUT = os.path.join(common.ROOT, "out", "content")
@@ -969,6 +970,20 @@ def main():
     # family in most of them - and a reader who opens her love card and meets her mother eight times
     # should hear it from the gate. Reported, never blocking: the fault is not "no partner", it is a love
     # column whose subject is somewhere else, and the number is what makes that visible.
+    # LIFETRAIT (1 Jan 00:49). The mean of maxima hides the fault: a cell that restates one of her eleven
+    # traits scores about 0.09 across the mean, so 0.16 reads clean while fourteen cells sit at 0.40 or
+    # above. Both numbers print, per register, for every file. Reported, never blocking.
+    print("lifetrait: her life cells against the nearest of her eleven traits (mean of maxima, count >= %.2f)"
+          % qa_lifetrait.THRESHOLD)
+    for (lang, cycle), data in sorted(files.items()):
+        got = qa_lifetrait.measure(data, lang)
+        if not got:
+            continue
+        worst = ", ".join("%.2f d%d %s" % (w[0], w[1], w[2]) for w in got["worst"][:3])
+        print("  %-7s mean %.2f, %d of %d at %.2f or above%s"
+              % ("%s_m%02d" % (lang, cycle), got["mean"], got["over"], got["cells"],
+                 qa_lifetrait.THRESHOLD, ("  worst: " + worst) if got["over"] else ""))
+
     print("love partner: cells naming a partner / family / stranger / nobody, per column (reported)")
     for (lang, cycle), data in sorted(files.items()):
         got = qa_partner.measure(data, lang)
