@@ -47,3 +47,22 @@ block, held at a recorded count so it cannot grow).
 The general shape, said once so it is not rediscovered: a check that only measures what it was
 given will report clean on everything it was not given. When a check is added, the coverage line
 above is the thing to write down with it.
+
+## The harakat class (31 Dec 02:13)
+
+A cell where the only difference between his line and hers is a harakat - `ساعدته` against `ساعدتِه` - is a
+copy of his sentence with a kasra on it. Measured across all 141 files:
+
+| register | cells differing only by a harakat | cells differing only by a ة | of those, missed by the standard dice |
+| --- | --- | --- | --- |
+| ar | 175 | 0 | 0 |
+| arz | 3 | 0 | 0 |
+
+So the book's own measure - `qa_copydice`, which goes through `common.words_ar` and strips the harakat and
+the feminine marker before the dice - sees every one of them, at 1.00. Nothing in this class is invisible to
+the standard. What misses it is a checker that keeps the harakat: that is how ar_m45's lane reported 2 cells
+where the standard reads 9, and it is the same artefact class as the ACT and shadda faults found on 30 Dec.
+
+The gate itself still does not run the dice, which is the wiring item: when `qa_copydice` goes in as a block
+on growth, these 178 cells become visible as the debt they are. Worst files: ar_m50 30, ar_m49 19, ar_m18 18,
+ar_m00 17, ar_m59 15, ar_m58 13, ar_m10 12, ar_m57 11.
