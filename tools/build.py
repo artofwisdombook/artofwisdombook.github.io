@@ -25,6 +25,8 @@ import qa_essdup
 import qa_armirror
 import qa_usecopy
 import qa_acts
+import qa_lifeprint
+import qa_partner
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -952,6 +954,29 @@ def main():
                             "nothing but advice" % (name, share, qa_acts.FLOOR * 100))
     print("acts: %d slot(s) inside the band; verdict blocks a year not yet in complete.json and reports a "
           "served one" % len(acts_ok))
+
+    # LIFEPRINT (1 Jan 00:46, the reader's method). A file sha cannot travel between agents - JSON is
+    # re-serialised in transit - so a lane's sha claim cannot be checked by anyone else. The fingerprint
+    # of the content can: her 108 life cells in decan order, work then love then pressure, joined with
+    # newlines. Printed for every file the gate reads, so a substitution test settles whether two copies
+    # differ in content or only in serialisation.
+    print("")
+    print("lifeprint: sha256 of her 108 life cells (decan order, work/love/pressure)")
+    for (lang, cycle), data in sorted(files.items()):
+        print("  %-7s %s" % ("%s_m%02d" % (lang, cycle), qa_lifeprint.fingerprint(data)))
+
+    # LOVE PARTNER (1 Jan 00:46). Cycle 48 names a partner in none of its 36 love cells in any register -
+    # family in most of them - and a reader who opens her love card and meets her mother eight times
+    # should hear it from the gate. Reported, never blocking: the fault is not "no partner", it is a love
+    # column whose subject is somewhere else, and the number is what makes that visible.
+    print("love partner: cells naming a partner / family / stranger / nobody, per column (reported)")
+    for (lang, cycle), data in sorted(files.items()):
+        got = qa_partner.measure(data, lang)
+        m, f = got["m"], got["f"]
+        flag = "  <- no partner in either column" if not m["partner"] and not f["partner"] else ""
+        print("  %-7s m %2d/%2d/%2d/%2d | f %2d/%2d/%2d/%2d%s"
+              % ("%s_m%02d" % (lang, cycle), m["partner"], m["family"], m["stranger"], m["none"],
+                 f["partner"], f["family"], f["stranger"], f["none"], flag))
 
     # OPENERS: the within-card ceiling, then the absolute floor (see the top of the file).
     grand, floor_grand = load_grandfather()
