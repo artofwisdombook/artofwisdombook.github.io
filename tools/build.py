@@ -1110,6 +1110,11 @@ def main():
     # words from one Arabic root collide, and a cell can be flagged when it is genuinely different.
     # It over-counts, it never under-counts. The rule: a file's count may only go down, a rebuilt year
     # must reach 0, and a file not in the baseline must read 0.
+    # TWO RULES FOR --save-base, because the next person to run it can otherwise ratchet the ceiling
+    # up and quietly retire this gate: (1) the baseline records what the TREE carries, never what a
+    # lane hopes to reach - a lane's target lives in its own report, not in this file; (2) re-deriving
+    # is legitimate only when the files themselves changed. Re-deriving to clear a failure you did not
+    # fix is how a gate becomes decoration.
     armirror_base = load_armirror_baseline()
     armirror_counts = {}
     for _f in qa_armirror.all_files():

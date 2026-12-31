@@ -3796,3 +3796,22 @@ Found by running tools/qa_actcross.py before committing it, then by reading tool
 LESSON, the fourth of its kind this week: an instrument that reports zero on a register it cannot
 tokenise is worse than no instrument, because the zero travels as an assurance. Before any gate number
 is quoted for a language, run the gate on a file in that language with a known fault in it.
+
+## 31 December 2026, 04:20 - armirror wired, and why the baseline was re-derived once
+
+tools/qa_armirror.py (502e03df) and tools/armirror_baseline.json are in the tree and build.py gates on
+them. The gate reads 38,372 mirrored cells across 100 files, worst arz_m08 at 826.
+
+The baseline arrived holding ar_m20 at 22 and arz_m20 at 31, and neither file has ever read that on
+disk: v626 counted 34 and 49, v627 took them to 33 and 48. Those two numbers came from a lane's working
+copy, not from the tree, so the gate failed on m20 the moment it was wired and would have blocked all
+five lanes.
+
+Re-derived once, from the served tree, on Main's instruction: 100 files, 38,372 cells, m20 now 33 and 48.
+The 2004 lane's real ceiling is therefore 22 and 31 and it does not move down until their rewrite lands.
+
+TWO RULES NOW WRITTEN NEXT TO THE CHECK, for whoever runs --save-base next:
+1. The baseline records what the TREE carries, never what a lane hopes to reach. A lane's target lives
+   in its own report, not in the baseline.
+2. Re-deriving is legitimate only when the files themselves changed. Re-deriving to clear a failure you
+   did not fix is how a gate becomes decoration.
