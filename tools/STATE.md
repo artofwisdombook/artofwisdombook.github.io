@@ -3773,3 +3773,26 @@ gate arrived at 03:40. Rather than rewrite pushed history, the gate went out as 
 
 RESIDUE, not blocking and not on 24 September: Egyptian decan 19 male sits at exactly 0.80 against its
 first trait, on the line rather than above it, and the gate blocks only above the line.
+
+## 31 December 2026, 04:12-04:17 - the sentdup gate never read Arabic
+
+Found by running tools/qa_actcross.py before committing it, then by reading tools/build.py.
+
+1. The sentdup block had `if lang != "en" or len(data) < 2: continue`, so identical sentences served to
+   both columns were gated in English only. Every "zero sentences served to both columns" assurance for
+   an Arabic file came from a check that never opened one. Fixed at c370c02: the filter is gone and
+   tools/sentdup_baseline.json now holds 96 Arabic files at their recorded counts (3,077 identical
+   sentences), keyed by file sha. A file not in the baseline must read 0. Gate passes, 141 files.
+
+2. qa_actcross as sent was blind to English: its words() always used common.words_ar, which returns an
+   empty list for Latin text, so every English file read 0 pairs. On en_m20 the language-aware measure
+   finds 101 pairs at 0.55. Fixed to pick the tokeniser by register, same as qa_copydice. Arabic was
+   sound before the fix (ar_m20 69, arz_m20 49, unchanged after it).
+
+3. What the widened gate found in the live year: m20 carries 9 MSA and 2 Egyptian trait pairs where her
+   sentence is his with the feminine ending moved, four of them word for word. English m20 has none.
+   The list is /downloads/aow-m20-crosspairs-31dec.md, sent to Main for the 2004 lane. Not repaired here.
+
+LESSON, the fourth of its kind this week: an instrument that reports zero on a register it cannot
+tokenise is worse than no instrument, because the zero travels as an assurance. Before any gate number
+is quoted for a language, run the gate on a file in that language with a known fault in it.
