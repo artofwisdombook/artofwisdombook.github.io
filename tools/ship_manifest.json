@@ -2,7 +2,7 @@
  "files": {
   "app/content/ar_animals.json": "43a98c340982d1580fa88ce6093eb885e124923c7e128f33152e15acfe269c55",
   "app/content/ar_decans.json": "a26c8d66991a4b9f228cc9332b03798f3697c831aa1762dce3bb37c195d9d2ae",
-  "app/content/ar_m00.json": "b6c8c842c78c0a13ed3715b2c6e865da352f39a050735557597fc46f9876af86",
+  "app/content/ar_m00.json": "23f11ed6a4589e68dccc0cd7eeaca44bb518cb7a12001e43bc99c0b2054c2d0c",
   "app/content/ar_m01.json": "2ca4b68ca6d4f0f5fdfe52c921c0ae1e7a8746e6b6ce5ab01d327dc853473192",
   "app/content/ar_m02.json": "ac1813d9993d8412bcc6f3f284490b4c0c53ef5bb93b1655f4745a0b896b1b5b",
   "app/content/ar_m03.json": "7f7e71058e4c77ec4c08943933a4fe632d301dc63e438a3e606f4e1eb44d4d49",
@@ -53,7 +53,7 @@
   "app/content/ar_merge.json": "cca7334522fe334b05a669cf1b54bb07cd20601d9116df2e858afe4007a6c04c",
   "app/content/arz_animals.json": "0e68d7ca01482378a4ddef51057ae9b93df1189562c806622de06fc2c778e017",
   "app/content/arz_decans.json": "b04de5430e1ebcf35c89e0e2a5442369098ec54b98e00e1a911980adeb44ed49",
-  "app/content/arz_m00.json": "94b9e8a4b7d2f427427d6e5b9b58c97f08863b25b38059055eeaac1c2d5d3387",
+  "app/content/arz_m00.json": "2899f07d6f319e7ae8090d3b0ecf599d00dc15bdb9e8393d18768dd1eafb145f",
   "app/content/arz_m01.json": "b38d9701017ace9989f5bd06eb5489f7dcfe65b56c60c8bd39e17eec4268f85b",
   "app/content/arz_m02.json": "f9ec7aea0c96c555e605f29878085b21f28ebd114c04f8fd1814ea59c7e91e46",
   "app/content/arz_m03.json": "a98ee14ff123698242474914701674eea80a79046f92594a96f85096c1b7d379",
@@ -106,7 +106,7 @@
   "app/content/dates.json": "f15f6660122cc180812a48f39dbf2e93b9c4c660ed89a410c247bbd5f5a09a2f",
   "app/content/en_animals.json": "2569573494ba6ca9de58f30edd58ae8ca8393c1811243780c2e61c8932d04c2b",
   "app/content/en_decans.json": "fe98aa487bb27dd3be96015df3d82d00872ee59ecab16111c88d336ba496ebde",
-  "app/content/en_m00.json": "3b1beaba6c8e37f94bf6feb20a7267b1bc92261158f942c85c9498f37c6c6030",
+  "app/content/en_m00.json": "84d4fb5c5b3893fbf17028a43102fdb0c0c4cb6d284b3a7a304ed568f866cd49",
   "app/content/en_m01.json": "e9c2643865159c91ec5472d6b49655e1c56992a2302fa61decf07c8d52b91208",
   "app/content/en_m02.json": "d304783f4e57850544f58c7d530cc2d564b3cd344e5d8e5c83f24780cb4d5084",
   "app/content/en_m03.json": "9be979872af39d0539ef062201af94c8985d590ba42e4d2344d96495b4ffce87",
@@ -163,8 +163,8 @@
   "app/content/library_decans_en.json": "04a3950dbd596d1c4011dd16cbc3a27969948e76c04cc8958b929dfb0059f026",
   "app/content/rel.json": "5698f4da9213651ad735fc05fd19571d912879acf2e2c01a39fc795a37646ee2",
   "app/index.html": "8e4c66f383048438baebf34fedd8e126d362febbd46c1a45bf8ec9dd29e1bdc8",
-  "app/sw.js": "1bae548bc95dfb79b49ee9e4d83909d2fd5013f497d90e1f4e256466c25af631",
-  "out/content/ar_m0.json": "b6c8c842c78c0a13ed3715b2c6e865da352f39a050735557597fc46f9876af86",
+  "app/sw.js": "a1c8677317e6b74722d81f10793902dd05beeb03f7233c6d17c80f5783fbf476",
+  "out/content/ar_m0.json": "23f11ed6a4589e68dccc0cd7eeaca44bb518cb7a12001e43bc99c0b2054c2d0c",
   "out/content/ar_m1.json": "2ca4b68ca6d4f0f5fdfe52c921c0ae1e7a8746e6b6ce5ab01d327dc853473192",
   "out/content/ar_m10.json": "c2d4e73cbf48559f6573e55e6daea9922d120a3fcbce59df987bc62695d56609",
   "out/content/ar_m11.json": "f6ec7c5596ec21f1944bb23a298f6aeabae31824512ed0a50a66b7c36f2db81c",
@@ -212,7 +212,7 @@
   "out/content/ar_m7.json": "15cbd90f981855d5c109efdd5773b505b9c8b988a2912f91c4a35eb474aae8a5",
   "out/content/ar_m8.json": "e4934e6d1aab2fa88c50f4a66803e089d7a0f4e014470b517dc6958afbcc576b",
   "out/content/ar_m9.json": "b56c155812c40e1e595298f0d4bf029bad3e2256d4d3979b65e6a12909603c8c",
-  "out/content/arz_m0.json": "94b9e8a4b7d2f427427d6e5b9b58c97f08863b25b38059055eeaac1c2d5d3387",
+  "out/content/arz_m0.json": "2899f07d6f319e7ae8090d3b0ecf599d00dc15bdb9e8393d18768dd1eafb145f",
   "out/content/arz_m1.json": "b38d9701017ace9989f5bd06eb5489f7dcfe65b56c60c8bd39e17eec4268f85b",
   "out/content/arz_m10.json": "5e809d59c6f28a7f5434be5d3e3f1948dac6299af04522fca931efd86fb28609",
   "out/content/arz_m11.json": "17f0e4a78516aee013f9b0c4f00686e16be8448a0e499dc8dc312caac5847dd6",
@@ -261,7 +261,7 @@
   "out/content/arz_m8.json": "6962e3dad2dc670384033f2e9cb06a639aaaf105c77e36f6ff32ce82939b5469",
   "out/content/arz_m9.json": "2886e747ca8aa6deb0a45ca8f143409d2a4181aa13993bc0b9f9088a308ea9f6",
   "out/content/dates.json": "f15f6660122cc180812a48f39dbf2e93b9c4c660ed89a410c247bbd5f5a09a2f",
-  "out/content/en_m0.json": "3b1beaba6c8e37f94bf6feb20a7267b1bc92261158f942c85c9498f37c6c6030",
+  "out/content/en_m0.json": "84d4fb5c5b3893fbf17028a43102fdb0c0c4cb6d284b3a7a304ed568f866cd49",
   "out/content/en_m1.json": "e9c2643865159c91ec5472d6b49655e1c56992a2302fa61decf07c8d52b91208",
   "out/content/en_m10.json": "722d82bb7c4d389052b142f344acffb269f8299444b06fb09748b6a733b8b000",
   "out/content/en_m11.json": "b41ba992aa9fa4a2fe345dd08d177787d900911a3dc17b5ae1a44f98ba616d19",
@@ -310,5 +310,5 @@
   "out/content/en_m8.json": "5127f3932dd2ab1a65666d32e13c37822d290bea50759099a4c8b15fe31bc60d",
   "out/content/en_m9.json": "3bc20ed812db8194197f5e65e70fccdcda11bbe460d8d4c783f8af69f258833f"
  },
- "version": "aow-app-v635"
+ "version": "aow-app-v636"
 }
