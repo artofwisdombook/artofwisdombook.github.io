@@ -23,6 +23,7 @@ import qa_text
 import sentdup
 import qa_essdup
 import qa_armirror
+import qa_usecopy
 
 OUT = os.path.join(common.ROOT, "out", "content")
 # the work target: no single 3-word frame should open more than nine decans
@@ -1245,6 +1246,28 @@ def main():
         for h, g, d in items:
             print("  near %.2f: %s his d%s %s[%s] | her d%s %s[%s] | %s"
                   % (d, name, h[0], h[1], h[2], g[0], g[1], g[2], h[3]))
+    # USECOPY (31 Dec, Main): detail.use and detail.cost are the two slots with the most words on a card,
+    # and no dice in the book reads them - qa_copydice, qa_dup and qa_celloverlap walk traits, chals,
+    # boosts and life, and the identical-cell check compares these two only for exact equality. So his
+    # paragraph with one word moved is invisible. Measured at the standard cut (0.80, multiset dice, the
+    # qa_copydice words). Reported as a number, never as a verdict: the slot is three years old and the
+    # sweep that would fix a hit has not been scheduled.
+    _uc_rows = []
+    _uc_files = 0
+    for (lang, cycle), data in sorted(files.items()):
+        if not qa_usecopy.has_slot(data):
+            continue
+        _uc_files += 1
+        got = qa_usecopy.measure(data, lang)
+        if got["same"] or got["cross"]:
+            _uc_rows.append(("%s_m%02d" % (lang, cycle), len(got["same"]), len(got["cross"]),
+                             max(p["dice"] for p in got["same"] + got["cross"])))
+    print("usecopy: use and cost cells served to both columns at %.2f (reported, not blocking) "
+          "%d pair(s) in %d of %d file(s) carrying the slot%s"
+          % (qa_usecopy.THRESHOLD, sum(r[1] + r[2] for r in _uc_rows), len(_uc_rows), _uc_files,
+             "".join(" %s %d same + %d cross, worst %.2f" % r
+                     for r in sorted(_uc_rows, key=lambda r: -r[3])[:6])))
+
     # BRIDGES (30 Dec): reported, never blocking. A bridge shared by both columns is the signature
     # of the coverage-campaign years, not a cause of anything - the twenty years at 36 of 36 are
     # exactly 1969-1988 and every modern year differs. Counted here so it stops being rediscovered.
