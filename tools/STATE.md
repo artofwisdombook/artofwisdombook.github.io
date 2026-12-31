@@ -4187,3 +4187,15 @@ d27 pressure; and the d7 pressure false positive stays out), then 46 when its la
   trip - check it on 01.
 - Still to build, after 1993 and the second-pass nine: the scene count (recurring situations per file with
   the words that carry them, top ones printed) and the closing-clause print (how every cell ends).
+
+## The act ratio stops blocking (1 Jan 01:35, 8195e0e)
+
+Main's ruling, on the reader defending all eight of 1970's silent cells (the cup nobody has moved, the coat
+on the hook, the plate still full, the chair empty since Thursday): a cycle at 7% that a reader defends is
+better than one at 25% that pads. So the floor is withdrawn as a threshold and the ceiling with it - the
+count prints per slot every build and nothing in it can fail a ship.
+
+Gate state at the end of 1 Jan: **lifetrait blocks** (ceiling 0.50 on a changed file, no growth against the
+recorded count, every flagged cell printed beside the trait). **Printing only**: the act ratio, act families,
+lifeprint, love partner. That is one blocking measure and four descriptions, which is about right - every
+threshold added tonight turned out to be a description except the one the reader's nine calibrated.
