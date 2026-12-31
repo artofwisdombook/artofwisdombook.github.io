@@ -3885,3 +3885,28 @@ THE SHIP GUARD, df99776: ship.py refuses when anything outside SHIP_PATHS is lef
 the gate reads the working tree and the commit carries only SHIP_PATHS; build.py prints how many files
 are modified instead of asserting a clean tree. Consequence for patch handovers: apply, commit the tools
 files, then ship - the guard blocks the old apply-and-ship-in-one-step order.
+
+## 31 December 2026, 11:45 - the frame measure written down, and the exemption measured (6edc30c)
+
+Three lanes were working to three different ideas of a frame in one night. Main asked for the gate's
+own definition, then for the served-year debt on the blocking measure, then for both to go into
+GATE_COVERAGE.md as one measure rather than a description.
+
+- tools/GATE_COVERAGE.md: the measure in one paragraph (4-word run in 8+ decans blocks for a year not
+  yet in complete.json; 3-word run at 9 is a target that never blocks; the one-line sections carry no
+  frame at all), the exact unit from qa_skel.skel (every n-word window, counted by distinct decans, not
+  by occurrences), and a four-row table naming each check with its file and line. The old coverage row
+  for TARGET said "first three words", which was wrong: the target counts 3-word runs anywhere.
+- The hole, recorded not changed: build.py:898 exempts every cycle in complete.json from the blocking
+  cap, so 25 served files carry 56 failing section-columns and no build has ever said so.
+- tools/qa_framedebt.py (new, read-only, wired into nothing) regenerates the list. Served years on the
+  blocking measure: en 19 of 46 (46 section-columns, debt 373), ar 3 of 47 (18), arz 3 of 47 (17);
+  25 of 140 files and 408 cards in total. Worst English by biggest run: 1997 29x 'worth more to you',
+  2009 28x 'By Sunday write down', 2000 27x 'You go cold when', 2008 26x 'There will be a',
+  1999 26x 'worth more to you'. Order in the file: 2007-2009 together, then 2000 with its Arabic faces,
+  then 1997+1999, then 1968/1971/1978/1983, then the remaining nine years.
+- Correction sent to Main: the 23-of-47 given at 11:33 included en_m42, which is in CYCLES but not in
+  complete.json, and is not reproducible on the gate's definitions. On served files it is 19 of 46 on
+  the blocking cap and 27 of 46 on the 3-word target.
+- Found while measuring, recorded not fixed: load_grandfather() (build.py:284) returns an empty floor
+  map, so the "floor held" line always prints 0 and an every-decan column would always block.
