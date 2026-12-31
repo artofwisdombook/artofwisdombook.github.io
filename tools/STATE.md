@@ -4096,3 +4096,18 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
   used and the cells it classified as having no act, not only the counts; the lifetrait ceiling must print
   the cells it flags, not only the number. A count whose verb list is hidden is the same fault as a digest
   nobody can reproduce, and a false positive has to be arguable.
+
+## v641 and v642 - 1971 and 1988 rewritten (1 Jan 01:14-01:16)
+
+- v641: 1971 (cycle 47), her column rewritten, 108 leaves per file. HEAD 9bc1255. Served digests en
+  f2cd2097 / ar 614c3e82 / arz 624d3790.
+- v642: 1988 (cycle 04), same shape. HEAD 12f42d7. Served digests en 34cff937 / ar 46d8125c / arz 583c96f4.
+- Live at 01:16, all read off the site: 1984 en e958bf2c / ar 2aac8479 / arz 476fe6ae; 1993 en d72301e2 /
+  ar ede5556e / arz 16244131; 1968 en db212c1c / ar 20849eb8 / arz 7697e8a8; 1971 en f2cd2097 / ar
+  614c3e82 / arz 624d3790; 1988 en 34cff937 / ar 46d8125c / arz 583c96f4; 1972 en c4f5e0c8 / ar c6f111ef /
+  arz fc98b67d.
+- **1968's d26 pressure correction (digest 997bd936) never arrived as a file.** Live 1968 is the six-cell
+  version. Ask Main for the file; do not reconstruct a cell from a digest.
+- lifetrait on live content: 1984 en 0.26 with 7 at 0.40; 1993 en 0.24 with 1; 1968 en 0.28 with 0; 1971 en
+  0.31 with 2 (max 0.48); 1988 en 0.28 with 0; 1972 en 0.26 with 4. All Arabic 0. Three live cycles carry
+  cells above 0.40; none above 0.50. 1971 moved from 0 to 2 in its rewrite, which is the growth case.
