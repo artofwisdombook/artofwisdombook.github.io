@@ -4159,3 +4159,16 @@ Baseline, six live cycles (distinct / top-two share / no-act), her column:
 Nobody has read 1993 for this fault. The Arabic reads more varied than the English everywhere, which may be
 real or may be the cruder Arabic verb cut (first token after a leading particle), so treat the Arabic
 distinct counts as provisional until that cut gets the scrutiny the dice got.
+
+## The reader's ruling on Arabic, for the record (1 Jan 01:27)
+
+The Arabic column cannot certify that a cell is clean. She measured one cell at 0.57 against his in English
+and 0.32 in Arabic - the same cell - because his Arabic and her Arabic were translated separately and the
+shared sentence does not survive two translations. So the English decides whether a cell is right, and the
+Arabic is checked for meaning and register. A lane's Arabic numbers are evidence of register, never of
+cleanliness. This belongs beside the dice: it is the reason an Arabic year can read clean and still be a
+translation of his line.
+
+Queue after tonight: 1993 (flatness: 35% of English cells on two verbs, never read for it), the second-pass
+nine real echoes (1984 d35 love 0.67, d30 love, d20 love, d15 pressure, d6 work, d35 work; 1971 d18 love,
+d27 pressure; and the d7 pressure false positive stays out), then 46 when its lane brings it back.
