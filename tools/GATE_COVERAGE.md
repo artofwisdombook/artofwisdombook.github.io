@@ -17,7 +17,7 @@ block, held at a recorded count so it cannot grow).
 | identical cells | every section **including `name`**; excludes `themes[].name` and `chalThemes[].name`, which are the card's group labels | en, ar, arz | blocks a file not yet served; served files held in `tools/identical_baseline.json` |
 | title dice 0.80 | `name.m` vs `name.f`, content-word multiset dice | en, ar, arz | blocks a file not yet served; served files held |
 | Arabic folded title | `name.m` vs `name.f`, folded word multiset (see `ar_title_fold`) | ar, arz (arz added 30 Dec 23:24) | blocks above the per-file count in `tools/title_baseline.json` |
-| section skeletons | 4-word runs shared by more than 8 decans, `traits`/`chals`/`boosts` only | en, ar, arz | blocks cycles not in `complete.json`; live years reported |
+| section skeletons | 4-word runs anywhere in the line, shared by more than 8 decans, `traits`/`chals`/`boosts` only | en, ar, arz | blocks cycles not in `complete.json`; **every served year is exempt** - see "The hole" below |
 | openers | within-card cap and the absolute floor, `traits`/`chals`/`boosts`; life frames reported | en, ar, arz | blocks |
 | register share | trait slots, prose share | **en only** | blocks |
 | dist | life cells one word apart | **en only** | blocks |
@@ -29,7 +29,7 @@ block, held at a recorded count so it cannot grow).
 | bridges | identical between the columns | en, ar, arz | reports only |
 | read and held | files in `tools/hold_baseline.json` | en, ar, arz | blocks above the recorded count |
 | imperative debt | `tools/imperative_baseline.json` | en, ar, arz | reports; blocks above the count |
-| TARGET | nine-per-frame rule, first three words | en, ar, arz | reports only, never blocks |
+| TARGET | 3-word runs anywhere in the line, 9 decans, all six sections | en, ar, arz | reports only, never blocks; one line per file, the single worst run |
 
 ## The three coverage facts that cost time tonight
 
@@ -66,3 +66,103 @@ where the standard reads 9, and it is the same artefact class as the ACT and sha
 The gate itself still does not run the dice, which is the wiring item: when `qa_copydice` goes in as a block
 on growth, these 178 cells become visible as the debt they are. Worst files: ar_m50 30, ar_m49 19, ar_m18 18,
 ar_m00 17, ar_m59 15, ar_m58 13, ar_m10 12, ar_m57 11.
+
+## The frame measure, written down once (31 Dec 11:45)
+
+Three lanes spent one night working to three different ideas of "a frame", and the cost was prose
+rewritten to a measure the book does not use. This is the book's answer.
+
+**The measure.** A frame is a run of words repeating across decans of the same section and the same
+column. For `traits`, `chals` and `boosts` a frame is any **4-word run appearing in 8 or more decans**,
+and that blocks a year not yet in `complete.json`. The **3-word run with a cap of 9** is a target: it is
+printed, it never blocks, and a printed TARGET line is not a problem. The one-line sections -
+`life.work`, `life.love`, `life.pressure`, and `essence` and `step` - are excluded by design, because a
+reader sees one of those sentences per card: nothing in them counts as a frame, only copy, which the
+copy detectors measure.
+
+**The unit, exactly.** `qa_skel.skel(line, n)` (`tools/qa_skel.py:16`) strips punctuation and Arabic
+diacritics, splits on whitespace, and returns **every** run of n consecutive words in the line - not the
+first n, with no leading "you" dropped and nothing skipped. Each run is then counted by **distinct
+decans** carrying it anywhere in that section's cell (`qa_skel.measure`, `qa_skel.top`). The number is
+"how many of the 36 decans carry this phrase", not "how many times the phrase occurs": fourteen hits
+inside one decan count 1, and a two-word phrase is below the smallest unit any of these checks reads.
+
+| check | where | unit | cap | sections | blocks? |
+| --- | --- | --- | --- | --- | --- |
+| cross-decan repeat | `build.py:891-900`, `qa_skel.measure(data, 4, g)` | any 4-word run, distinct decans | 8 | traits, chals, boosts | yes, but only for cycles not in `complete.json` - every served year is exempt |
+| within-card opener | `build.py:903-926`, `opener()` at `build.py:258` | first 3 words of a line | 3 of 11 trait lines, 2 of 7 chal lines, per card | traits, chals | yes, at the count recorded per file sha in `tools/opener_grandfather.json` |
+| absolute floor | `build.py:929-950` | first 3 words | every decan | traits, chals, boosts | yes |
+| frame target | `build.py:1284-1300`, `qa_skel.top(data, 3, 1, g)` | any 3-word run, distinct decans | 9 | all six | **no** - printed as TARGET, one line per file, the single worst run only |
+
+The practical reading of that table: a frame is not a prefix, and the number that matters for a year
+still in the queue is the 4-word one at 8. Everything else the build prints about repetition is
+information. A lane that rewrites a `life` cell to break a frame is doing work the gate never asked
+for; a lane that leaves 22 decans of `chals` on one 3-word run is inside the target and still inside
+the blocking 4-word cap only if the 4-word run is over 8.
+
+## The hole: the blocking cap exempts every served year
+
+`build.py:898` gates `info["count"] > MAX_SHARED` **and** `(lang, cycle) not in shipped`. So no year
+already in `complete.json` can ever fail the frame cap, which is why years carry frames of 29 of 36
+decans while every build reads clean. That exemption was deliberate - a served year is live content and
+a build cannot rewrite it - but it means the gate has never once reported the debt it exists to find.
+
+Nothing here changes today. Lifting the exemption would block every ship until the sweep is done, so
+the exemption stays until the sweep is scheduled. What follows is the list to schedule from.
+
+### What lifting it would cost, measured 31 Dec 11:43
+
+Population: the 140 files in `complete.json` (46 en, 47 ar, 47 arz), measured with the gate's own
+functions on the served bytes. "Debt" is the sum over failing section-columns of (decans carrying the
+run - 8): a rough count of cards that would have to be rewritten, not a precise one. Regenerate the whole
+list with `python3 tools/qa_framedebt.py` (read-only, wired into nothing).
+
+| register | files over the cap | section-columns over | debt (cards) |
+| --- | --- | --- | --- |
+| en | 19 of 46 | 46 | 373 |
+| ar | 3 of 47 | 5 | 18 |
+| arz | 3 of 47 | 5 | 17 |
+| all | 25 of 140 | 56 | 408 |
+
+A correction worth keeping: an earlier count tonight said 23 of 47 English years. It included en_m42,
+which is in `common.CYCLES` but not in `complete.json` - read, not served - and it was cut differently
+from the gate's own definition. The numbers here are the ones to quote: **19 of 46 served English files**
+on the blocking measure, 27 of 46 on the 3-word target.
+
+Worst five served English files, blocking measure:
+
+| file | year | debt | worst runs |
+| --- | --- | --- | --- |
+| en_m13 | 1997 | 21 | `worth more to you` 29x traits.f |
+| en_m25 | 2009 | 67 | `By Sunday write down` 28x boosts.m, `Somebody will tell you` 26x chals.m |
+| en_m16 | 2000 | 26 | `You go cold when` 27x chals.m, `so say what you` 15x chals.f |
+| en_m24 | 2008 | 73 | `There will be a` 26x chals.f, `By Sunday note what` 25x boosts.f, `You would sooner be` 24x traits.f |
+| en_m15 | 1999 | 18 | `worth more to you` 26x traits.f |
+
+### The order to do it in
+
+1. **2007, 2008, 2009 together** (debt 49 + 73 + 67 = 189, half the English total, 17 section-columns).
+   These three share four frames - `By Sunday write down`, `You will be asked`, `You would sooner be`,
+   `There will be a` - so one rewrite pattern clears three years. This is the single biggest win and
+   the one where the corpus shows a campaign rather than a writer's habit.
+2. **2000** (debt 26). `You go cold when` 27x in his chals is the frame John already has in front of
+   him, and its Arabic face is the same fault: `ar_m16` chals.m `تبرد حين يحكم من` 14x and `arz_m16`
+   chals.m `فرد في جملة واحدة` 12x. One year, three registers, one job.
+3. **1997 and 1999** (debt 21 + 18). The same frame in both years, her traits, `worth more to you` at
+   29x and 26x. Two files, one pattern, and the highest single counts in the book.
+4. **1968, 1971, 1978, 1983** (debt 15 + 12 + 3 + 15). The old cluster: `You will be asked` 18x in
+   1968 chals.m, `has made you the` 18x in 1971 chals.f, `You are the one` 18x in 1983 traits.m.
+5. **The rest** (1993, 1995, 1996, 1998, 2001, 2002, 2004, 2005, 2006 - debt 74 between them). Each is
+   one or two section-columns. `You would rather be` in 1995 and 2001, `You will be told` in 1996 and
+   1998, `so say what you` in 2004, and 2002 the smallest in the book at 2.
+
+Arabic and Egyptian are 6 files and 35 cards between them, and 2000 is in both: do them with step 2.
+
+**What a rewrite costs beyond the frame.** The within-card cap and the floor are keyed to the file's
+sha, so editing a served file kills its recorded cards and the whole file must clear the cap at 3 of 11
+and 2 of 7. Of the 19 English files above, only `en_m09` (2 cards) and `en_m17` (1 card) carry recorded
+cards at all; the other 17 carry none, so their frames can be broken without meeting a second debt.
+
+**One more gap found while measuring.** `load_grandfather()` (`build.py:284`) returns an empty map for
+the floor, so the "floor held" line always prints 0 and an every-decan column would always block. No
+served year has one, so nothing has been lost, but the line is not evidence of anything.
