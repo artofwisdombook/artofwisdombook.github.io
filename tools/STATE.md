@@ -3976,3 +3976,15 @@ and the number before anything else happens.
   moved.
 - The 1969 lane's four hits are not in the tree: en_m45, ar_m45 and arz_m45 carry neither slot in any
   decan, so its file has not been delivered or it found them in another year. Raised with Main.
+
+## 31 Dec 14:03 - the all-pairs note, and what ar_m05 actually holds
+
+- GATE_COVERAGE.md gains the two narrower-measure notes: the dice is all-pairs across the file (sentdup,
+  any decan, any section, any index) so a per-decan screen under-reports - 2003 d0 read clean index-aligned
+  while the gate found his chals[3]/her chals[4] and his chals[4]/her chals[5] word for word - and use/cost
+  are read for exact equality only.
+- ar_m05 is 1989 (cycle 5). At HEAD, in the worktree and on the served site the file is one sha,
+  5a5b00ec: nothing dirty, no unowned copy. It carries one essence repeat the gate already holds at its
+  recorded count - d23 his essence against his trait[1] at 0.86 - and the lane's d16 female hit at 0.80
+  does not reproduce on the file at HEAD (her d16 essence scores 0.20 against her first three traits, and
+  nothing above 0.30 against any of her eleven).

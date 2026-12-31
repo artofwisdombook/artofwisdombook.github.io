@@ -166,3 +166,19 @@ cards at all; the other 17 carry none, so their frames can be broken without mee
 **One more gap found while measuring.** `load_grandfather()` (`build.py:284`) returns an empty map for
 the floor, so the "floor held" line always prints 0 and an every-decan column would always block. No
 served year has one, so nothing has been lost, but the line is not evidence of anything.
+
+## Two narrower measures a lane can mistake for the gate's (31 Dec 14:03)
+
+1. **The dice is all-pairs, not index-aligned.** `sentdup` splits every cell into sentences and compares
+   his column against hers across the whole file - any decan, any section, any index (`tools/sentdup.py`,
+   wired in `build.py`). A per-decan screen that compares his cell with her cell at the same index is
+   measuring something narrower than the gate. On 2003 (m19) decan 0 that screen read clean while the
+   gate found his `chals[3]` equal to her `chals[4]` and his `chals[4]` equal to her `chals[5]`, word for
+   word, plus two cross-index pairs at 0.95 and 0.86 the lane had not seen. A local check should call the
+   gate's own function rather than reimplement a per-decan version of it.
+
+2. **`detail.use` and `detail.cost` are read for exact equality only.** The identical-cell check walks both
+   slots; no dice in the book does, so his paragraph with one word moved is invisible to every measure the
+   gate had. `tools/qa_usecopy.py` now reads them at the standard cut, same-index and cross-column, and the
+   gate prints the number and blocks nothing. Only cycles 16, 20 and 40 carry either slot today, so the
+   line is quiet; it will speak the first time the year pass adds the slots to an old-shape year.
