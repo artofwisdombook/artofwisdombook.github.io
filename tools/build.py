@@ -25,6 +25,7 @@ import qa_essdup
 import qa_armirror
 import qa_usecopy
 import qa_acts
+import qa_actfam
 import qa_lifeprint
 import qa_lifetrait
 import qa_partner
@@ -1035,32 +1036,27 @@ def main():
             print("       cell:  %s" % cell)
             print("       trait: %s" % trait)
 
-    # LOVE PARTNER (1 Jan 00:46). Cycle 48 names a partner in none of its 36 love cells in any register -
-    # family in most of them - and a reader who opens her love card and meets her mother eight times
-    # should hear it from the gate. Reported, never blocking: the fault is not "no partner", it is a love
-    # column whose subject is somewhere else, and the number is what makes that visible.
-    # LIFETRAIT (1 Jan 00:49). The mean of maxima hides the fault: a cell that restates one of her eleven
-    # traits scores about 0.09 across the mean, so 0.16 reads clean while fourteen cells sit at 0.40 or
-    # above. Both numbers print, per register, for every file. Reported, never blocking.
-    print("lifetrait: her life cells against the nearest of her eleven traits (mean of maxima, count >= %.2f)"
-          % qa_lifetrait.THRESHOLD)
+    # ACT FAMILIES (1 Jan 01:24). 1971 measured clean on every dice and the reader still found nine decans
+    # wrong, because 37 of its 108 cells ran on two acts. This counts the leading verb of each cell's final
+    # sentence and prints the distinct verbs, the top five, the share sitting on the top two - the number
+    # that matters - and the cells it classifies as having no act, with their text, so a wrong
+    # classification can be argued with. Print only, never blocking.
+    print("")
+    print("act families: distinct leading verbs, top five, share on the top two, cells with no act")
     for (lang, cycle), data in sorted(files.items()):
-        got = qa_lifetrait.measure(data, lang)
-        if not got:
+        got = qa_actfam.measure(data, lang)
+        if not got["cells"]:
             continue
-        worst = ", ".join("%.2f d%d %s" % (w[0], w[1], w[2]) for w in got["worst"][:3])
-        print("  %-7s mean %.2f, %d of %d at %.2f or above%s"
-              % ("%s_m%02d" % (lang, cycle), got["mean"], got["over"], got["cells"],
-                 qa_lifetrait.THRESHOLD, ("  worst: " + worst) if got["over"] else ""))
-
-    print("love partner: cells naming a partner / family / stranger / nobody, per column (reported)")
-    for (lang, cycle), data in sorted(files.items()):
-        got = qa_partner.measure(data, lang)
-        m, f = got["m"], got["f"]
-        flag = "  <- no partner in either column" if not m["partner"] and not f["partner"] else ""
-        print("  %-7s m %2d/%2d/%2d/%2d | f %2d/%2d/%2d/%2d%s"
-              % ("%s_m%02d" % (lang, cycle), m["partner"], m["family"], m["stranger"], m["none"],
-                 f["partner"], f["family"], f["stranger"], f["none"], flag))
+        name = "%s_m%02d" % (lang, cycle)
+        print("  %-7s %2d distinct over %d cells; top two %d (%.0f%%); %d with no act"
+              % (name, got["distinct"], got["cells"], got["top_two"], got["top_two_share"] * 100,
+                 len(got["noact"])))
+        print("          " + ", ".join("%s %d" % (v, n) for v, n in got["verbs"][:5]))
+        for i, slot, text in got["noact"][:12]:
+            print("          no act d%d %s: %s" % (i, slot, text[:140]))
+        if len(got["noact"]) > 12:
+            print("          (and %d more no-act cells; the whole verb list and every no-act cell are in "
+                  "tools/qa_actfam.py --file %s --full)" % (len(got["noact"]) - 12, name))
 
     # OPENERS: the within-card ceiling, then the absolute floor (see the top of the file).
     grand, floor_grand = load_grandfather()
