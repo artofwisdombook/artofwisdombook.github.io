@@ -3728,3 +3728,25 @@ The month field is a custom control over a hidden <select>. Setting the select's
 change leaves January, and the reading then resolves to the wrong decan (24 Sep 2004 came back as
 decan 3, whose name is a different one entirely). Fire input and change, then read the value back
 before submitting.
+
+## 31 December 2026, 03:31 - v626: 2004 (m20) is a whole year in the specification shape
+
+Shipped v626, HEAD a111603, 303 files manifest-verified, gate pass on 141 content files.
+Served shas read back: en 13c93600, ar 28f36b18, arz ba53ff6d; sw.js `const V='aow-app-v626'`.
+All 36 decans, both columns, all three registers, detail.use and detail.cost on every decan.
+app/index.html is byte-identical to v625 - the four card fixes were the page's only change and they
+went in at v625. The commit touches only app/content + out/content for the three m20 files, sw.js and
+the ship manifest.
+
+Verified on the served site, not the tree: Egyptian female and male for 24 September 2004 both run the
+full fourteen screens with use and cost carrying the year's own text, both share cards draw name,
+title, essence, five traits and footer legibly, and a 12 March 2004 spot check (a different decan,
+decan 8) also reads in the new shape. Decan 27 contains the word door, or باب, zero times in any
+section of any of the three files.
+
+FAULT FOUND AND REPORTED, NOT FIXED HERE: in every register 10 or 11 of the 36 decans have the essence
+and the first trait as the same sentence at dice 0.80 or above - decan 27 male is exact in en and arz,
+so that reading meets the same sentence on the core card, on the strengths card and twice on the share
+card. English hits decans 3, 12, 25, 26 and 27; MSA 3, 12, 16, 20, 25, 26; Egyptian 3, 12, 16, 19, 20,
+25. The lane's dice gate compares his column against hers, so a repeat inside one column passes it.
+Any future intra-column check should compare essence against trait one.
