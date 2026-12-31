@@ -4055,3 +4055,18 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
   is the published function from here, and the gate prints it for every file.
 - lifetrait still prints only. Making it block needs a threshold: 09 (cleared) reads 1 cell at 0.40 and 00
   (live) reads 7 with one at 0.67, so "any cell at 0.40" would fail both.
+
+## v640 - 1968 corrected to six cells (1 Jan 00:56), and the digest reconciled
+
+- Six cells per register after the reader's full read: d0 work, d0 love, d4 work, d8 love, d8 pressure,
+  d27 love. 6 changed leaves per file, all under detail.life.*.f, zero outside. HEAD 115d14a, v640.
+- Served digests read off the site at 00:57 and matching Main's numbers exactly: en_m44 db212c1c,
+  ar_m44 20849eb8, arz_m44 7697e8a8, en_m09 d72301e2, ar_m09 ede5556e, arz_m09 16244131.
+- The digest is reconciled: the row format is `d<decan>|<slot>|<text>`, decan order, work then love then
+  pressure, newline joined. tools/qa_lifeprint.py writes exactly that now and reproduces Main's function
+  to the digit. The earlier three-way disagreement (his 51b96e8e, my 3e918cab, the lane's file sha) was
+  the row not carrying the decan and the slot.
+- Still to build: lifetrait blocking. Main's rule is a hard ceiling at 0.50 plus growth against a count
+  recorded per cycle per register at its last ship; the ceiling needs a changed-file test (digest differs
+  from the recorded one) or 00's live 0.67 blocks every future ship. Seed the baseline from tonight: 00 at
+  7 of 108 with a 0.67 max, 09 at 1, 68 and 72 at 0.
