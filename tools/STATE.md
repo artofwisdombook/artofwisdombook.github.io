@@ -3957,3 +3957,22 @@ verified before anything moved, plus the registration the gate requires:
   served complete.json carries 40 in all three registers.
 - Still read but not served: en_m42 (cycle 42 in CYCLES, en file on disk, not in en complete.json).
   Pre-existing, not introduced here.
+
+## usecopy - use and cost measured at the standard cut (31 Dec 14:00, b2c6b77)
+
+The 1969 lane found detail.use and detail.cost cells that were his sentences in her column, in the two
+slots with the most words on a card. No dice in the book reads them. Main asked for a read-only measure
+and the number before anything else happens.
+
+- tools/qa_usecopy.py (new, read-only): same-index (his use[i] against hers) and cross-column (his use[i]
+  against her use[j]) pairs at the standard cut, taken from qa_copydice rather than re-written so the two
+  cannot drift. build.py prints one line, never a verdict.
+- --prove injects three faults into real cells first: her cell set to his word for word, his with one word
+  moved, his moved onto another decan - caught in en_m16, ar_m16 and arz_m20, all three each.
+- The number: 0 pairs in 0 of the 9 files that carry the slot. Only m16, m20 and m40 carry use or cost at
+  all, in three registers each; every other year has neither.
+- Precision worth keeping: the identical-cell check does walk use and cost, for exact equality only. A
+  word-for-word copy there is already caught; the unread band is 0.80-0.99, his sentence with one word
+  moved.
+- The 1969 lane's four hits are not in the tree: en_m45, ar_m45 and arz_m45 carry neither slot in any
+  decan, so its file has not been delivered or it found them in another year. Raised with Main.
