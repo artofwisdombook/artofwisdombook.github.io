@@ -1042,20 +1042,20 @@ def main():
     # that matters - and the cells it classifies as having no act, with their text, so a wrong
     # classification can be argued with. Print only, never blocking.
     print("")
-    print("act families: distinct leading verbs, top five, share on the top two, cells with no act")
+    print("act families: distinct leading verbs, top five, share on the top two, cells that END without an act")
     for (lang, cycle), data in sorted(files.items()):
         got = qa_actfam.measure(data, lang)
         if not got["cells"]:
             continue
         name = "%s_m%02d" % (lang, cycle)
-        print("  %-7s %2d distinct over %d cells; top two %d (%.0f%%); %d with no act"
+        print("  %-7s %2d distinct over %d cells; top two %d (%.0f%%); %d end without an act"
               % (name, got["distinct"], got["cells"], got["top_two"], got["top_two_share"] * 100,
                  len(got["noact"])))
         print("          " + ", ".join("%s %d" % (v, n) for v, n in got["verbs"][:5]))
         for i, slot, text in got["noact"][:12]:
-            print("          no act d%d %s: %s" % (i, slot, text[:140]))
+            print("          ends without an act d%d %s: %s" % (i, slot, text[:140]))
         if len(got["noact"]) > 12:
-            print("          (and %d more no-act cells; the whole verb list and every no-act cell are in "
+            print("          (and %d more cells that end without an act; the whole verb list and every one are in "
                   "tools/qa_actfam.py --file %s --full)" % (len(got["noact"]) - 12, name))
 
     # OPENERS: the within-card ceiling, then the absolute floor (see the top of the file).
