@@ -179,60 +179,27 @@ report; the year ships as one unit when all 36 are done and the gates pass.
 written. Then descending toward 1961, then 2012 through 2026, one year at a time, both columns,
 all three registers.
 
-## The facet split (added 31 Dec, after decan 8)
+## Five named faults a writer checks by reading (not by the dice)
 
-Writing his column as a translation of hers lands at 0.85-1.00 and needs a dozen rewrites. Writing
-both from one list of the fusion's facets, and giving each column a different half of the list,
-lands at 0.75-0.81 with two or three fixes. So: list eleven facets of the fusion before writing,
-give hers the ones that sit in her world and his the ones that sit in his, and never let a cell in
-one column answer the same facet as a cell in the other. Both columns still describe the same
-fusion; they just do not describe the same eleven facts twice.
+The dice measures one thing: how much of his cell survives in hers. Four of the five faults below are invisible to it, and the fifth is only caught when the count is printed. Every writer checks these by reading the block before reporting it.
 
-## The two gate faults that go with the facet split
+**1. The mirror arriving through grammar.** Hers is his sentence with the feminine ending: same subject, same verb, same order. The dice sees only the last few cells of a block, and the writer who has just written his line writes hers by adding a ت. Test: cover his line, read hers alone, and ask whether it could have been written without his on the page. If not, rewrite hers from her own stance.
 
-1. His boosts must be written separately. A boost drafted for both columns in one breath comes out
-   identical, and build.py blocks a sentence served to both columns. This blocked 2004 decan 11.
-2. The bridge is the cell most likely to be a translation of hers in ar and arz, because both
-   columns end on the same closing move. Write his bridge last, and check it first.
+**2. The same-slot duplicate.** His cell in slot n says the same thing as her cell in slot n, in different words. The dice cannot see it because the wording differs; the checker's DUP rule catches only verbatim repeats. Test: for each slot, ask whose failure this is. A slot where both columns describe one weakness is one column's cell written twice.
 
-## Two rules that removed most of the fix passes (31 Dec)
+**3. The repeated opening.** Costs, challenges, and steps that begin with the same three words across adjacent decans ("you pay in the picture drawn of you", "this week say"). Each cell is clean alone; the year reads as a template. Test: read the first three words of every cost in the block in one column, top to bottom.
 
-1. A half-fixed cell reads clean to the eye and fails the measure. Rewrite the whole cell, then
-   measure the cell, never the sentence. A cell whose first sentence is new and whose second is
-   still hers scored 0.86 while looking rewritten.
-2. Write his column first, from his own situation, and do not open hers while his is on screen.
-   The 1969 lane went from six to eleven flagged cells a decan to none when they switched the order.
-   His first, hers second, then the dice.
+**4. The bridge that repeats a life line.** The bridge closes on a sentence already used verbatim in work, love, or pressure for the same decan. It passes the dice and passes the count. Test: read the bridge's last sentence next to the three life lines of the same decan.
 
-## The fault count: a screen to run per decan, not a judge
+**5. The wrong cell count.** Eleven traits, seven challenges, three boosts. A block written by appending rather than replacing drifts to eight or twelve, and every count-based gate downstream is then measuring the wrong thing. Test: print the counts per section for every decan in the file, not only the ones just written.
 
-Before a decan is called done, count how many of his eleven traits read as a fault and how many of
-hers do. Use the marker list. If the two counts are far apart, the decan is not done.
+A sixth, softer than the five: **his failure close to hers in subject.** Not the same sentence, not the same slot, but if both cells would be true of one person, one of them is in the wrong column. The dice cannot see it and neither can the DUP rule. Test: read the two columns side by side and ask whose traits you would be pleased to have; if the answer is always hers, his column is the shadow.
 
-Markers (English): fears, thinks, gets angry, leaves, loses, forgets, cannot, counts that as,
-stops, delays, doubts, carries the worry, does instead of, stays silent, hides, compares,
-cuts down.
+## Rule artefacts (found in the 1969 / cycle 45 rewrite, 31 Dec)
 
-Markers (MSA): يخاف، يظن، يغضب، يترك، يخسر، ينسى، لا يستطيع، يحسب ذلك، يتوقف، يؤجل، يشك،
-يحمل القلق، يفعل بدل، يصمت، يخفي، يقارن، يقلل من.
+These are not writer moods. They are properties of the shape that will bite any lane, and the checks below catch them only if you run the check that owns the cell.
 
-Markers (Egyptian): بيخاف، بيفتكر، بيزعل، بيسيب، بيخسر، بينسى، مش قادر، بيحسب ده، بيقف، بيأجل،
-بيشك، بيشيل القلق، بيعمل بدل، بيسكت، بيخبي، بيقارن، بيقلل من.
+1. The mirror through an imperative, in a boost. A boost is one short instruction, so the only thing separating his from hers is usually the imperative ending: "قول حدك في أول مجلس" against "قولي حدك في أول مجلس". The cross screen reads eleven traits against eleven traits; it does not read boosts. The dice reads boosts and catches a copy, but a one-letter move scores around 0.83 and reads as clean in a quick look. Rule: a boost in her column must name an act of hers, not his act with the imperative moved. Fixed d14 arz by giving her a different act (she writes what is hers and what is not on one sheet).
+2. The write that reports success on nothing. An old-shape decan has no detail.use and no detail.cost key. A write that sets detail["use"]["m"] on a decan without those keys either raises and saves nothing, or (with a silent path) saves the rest and drops the card. Tonight it raised after the in-memory edits, before the dump, so nothing was written, and the only visible sign was that the file's sha did not change. Rule: create the missing keys before the write (setdefault), and read the file back in the same call, checking the cells you added, not just the name. A check that reports success on nothing is worse than no check.
 
-The screen is not the judge. It is there so a writer cannot miss by an order of magnitude.
-
-WHY, in one line, because this is the part that gets misread: owning the failure is not the test.
-The test is whether his eleven traits are competences the way hers are, with his failures in his
-challenges and the price in his cost cell. A man reading his own card must not be handed a list of
-accusations.
-
-## Two more rules for the pair (31 Dec, after the shipped year failed the act test)
-
-1. Check each of hers against all eleven of his, not only the same index. A pair can be clean at the
-   same number and still be one act across the column: her trait 4 against his trait 2. Cross-pair at
-   0.80 or above is the same fault.
-2. Do not let the polarity become a rule. "He acts on the thing, she acts on the person the thing
-   lands on" is a good generator and a bad law: held across 36 decans it tells every reader the same
-   sentence about men and women. Invert it where the decan allows, and alternate across the year.
-   The test is a reader's test: take any three decans and ask whether one sentence about men and
-   women would explain all three. If it would, the split has become a rule and not a reading.
+Both were caught in the same block. Neither was caught by the dice or by the build gate.
