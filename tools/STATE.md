@@ -4111,3 +4111,17 @@ The night's last stretch, all of it driven by Main's sequencing and the reader's
 - lifetrait on live content: 1984 en 0.26 with 7 at 0.40; 1993 en 0.24 with 1; 1968 en 0.28 with 0; 1971 en
   0.31 with 2 (max 0.48); 1988 en 0.28 with 0; 1972 en 0.26 with 4. All Arabic 0. Three live cycles carry
   cells above 0.40; none above 0.50. 1971 moved from 0 to 2 in its rewrite, which is the growth case.
+
+## v643 - 1968 d26 pressure closed (1 Jan 01:18)
+
+One cell, one leaf per register: `/26/detail/life/pressure/f`, the shop order book. HEAD 064810f, v643.
+Served digests: en 997bd936 / ar cfadbbb7 / arz 330ecb76. Six cycles now live and digest-verified: 1984,
+1993, 1968, 1971, 1988, 1972.
+
+The lifetrait cells above 0.40 on live content, for the reader's re-read:
+- 1971 en: 0.48 d18 love (count the house money) against traits[6]; 0.44 d27 pressure (count the twelve
+  out) against traits[0].
+- 1984 en: 0.67 d35 love ("Let the evening end without starting anything" against "You let the evening end
+  without starting anything"), 0.52 d30 love, 0.45 d20 love, 0.43 d15 pressure, 0.43 d7 pressure,
+  0.43 d6 work, 0.42 d35 work.
+- 1971 moved 0 -> 2 in its rewrite and 1984 shipped at 7 from 0: the growth case, both ways.
