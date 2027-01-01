@@ -4617,3 +4617,28 @@ register alone.
 
 **The morning's job is the fallback, not a longer list:** a rule that decides about an unseen form. The merged
 list, the twenty-four labels and the لا gap are its test set.
+
+## The gate rule: changed leaves block, unchanged leaves carry (1 Jan 03:30)
+
+Main's ruling, after v647 was refused on five problems, four of which were not the pass's. **A gate problem in a
+leaf this pass changed is blocking. A gate problem in a leaf it did not change is carried debt: it prints with the
+ship and does not hold the build.** Otherwise every file we touch inherits every fault it already had and nothing
+ships again. `tools/hold_baseline.json` is the mechanism: a file may carry up to its recorded count, and the count
+is printed. en_m09 is entered at 2 for its chals openings (d25 and d26 each open "You will be" three times of
+seven, cap 2) - his challenges, which the v647 pass never touched. **Remove that entry the moment the chals are
+repaired, or it masks a new problem in the same file.**
+
+v647 = 1993 (nine-cell register repair, 7 en / 9 ar / 7 arz changed leaves) and 1985 (whole cycle, pair fix and
+opening pass, 108 per register). 1987 is held and goes back to the lane.
+
+## Finding: the Arabic registers give a man and a woman the same eleven traits (1 Jan 03:30, UNVERIFIED)
+
+Main scanned all 48 served cycles: **23 cycle-registers have his and her traits literally identical**, and the
+Arabic and Egyptian registers are almost all of them - cycle 49 Egyptian 184 of 396 traits identical, cycle 49
+Arabic 157, cycle 57 Egyptian 155, cycle 57 Arabic 149, cycle 4 Arabic 127 and Egyptian 136, and thirteen more
+between 18 and 124. English is clean almost everywhere: one cell on cycle 27, one on cycle 8 Egyptian.
+
+So roughly half the served cycles give a man and a woman the same eleven traits in Arabic. That is the same fault
+as 2005's 23 life cells, one layer up, and it is in content that is live now. **Unverified against the cards:**
+identical text is evidence, not a verdict, and some of it may be the theme names, which are shared by design.
+**Not opened, not repaired, not quoted as a verdict.** The biggest thing found today and not a tonight thing.
