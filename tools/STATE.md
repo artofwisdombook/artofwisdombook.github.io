@@ -5199,3 +5199,19 @@ ar_m06 not gated yet - it goes first next run.
 4. **ar_m06 gated** (sha 8c6b52ae) and **en_m06 held** until the lane fixes its traits and the two cells (d8
    essence, d32 chals[2] passive).
 5. The four-word scan, then nothing until a lane brings a whole register.
+
+## The next release's files, and the base to use (1 Jan 11:50)
+
+- **ar_m06** sha 8c6b52aecb3342271698b6a92a4e3ce8e536765e2dcefd239507cb45f8d4968d - chals.f 252, essence.f 36,
+  zero m. Partial register: challenges and essences fixed, traits still the mirror, Egyptian card not started.
+- **arz_m06** sha 09015f7556c2a0b6c664ebc559949daf32f2afa3a9ebd8310a7e0193efe01e15 - chals.f 252, essence.f 36,
+  zero m. Partial register on the same terms; traits untouched at 250 of 396.
+- **en_m06 holds.** The lane's 77618b63 carries the OLD trait column (250 of 396), so it reverts the first half of
+  the register - the merge hazard twice in two hours. The correct base when the traits come back is
+  **en_m06-final sha 7a558b3cd00f392ff000c328d9389ee19883098991f1311d2fae800e86c8a907**: new traits, new chals,
+  new essences, the seven de-passivized bridges, and both cell fixes on top.
+
+**The lane's instrument note, kept because it is the most honest one today:** English challenge mean 0.38 against
+Arabic's 0.05, and the reason is that English shares the subject and the verb form with his line where Arabic and
+Egyptian can differ in morphology alone. So **0 at 0.60 with the cross at 0 is the claim, not the mean** - a mean
+that cannot move is not evidence that anything improved.
