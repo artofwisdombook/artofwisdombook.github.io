@@ -20,6 +20,7 @@ import common
 import qa_join
 import qa_decanframe
 import qa_pressure
+import qa_wholedup
 import qa_skel
 import qa_text
 import sentdup
@@ -1510,6 +1511,30 @@ def main():
         print("  %-9s %dx %r in d%s %s.f of %d cells | any slot pooled in one decan %dx %r in d%s"
               % (r["name"], r["n"], r["run"], r["dec"], r["sec"], r["cells"],
                  r["pooled_n"], r["pooled_run"], r["pooled_dec"]))
+    # WHOLE-FILE REPEATS (Main, 1 Jan 14:40): the same sentence in two slots of the same column. A line
+    # that passes alone can still be wrong beside its neighbour - three en_m22 chals were verbatim copies
+    # of that decan's own life cell, and two decans had a boost identical to the step. The per-decan dice
+    # cannot see it (the cell it copies is already inside the ceiling) and neither can his-versus-hers (the
+    # copy is inside her own column). Blocking on NEW repeats only; carried ones are held at the baseline.
+    try:
+        wd_base = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "wholedup_baseline.json"))
+    except (OSError, json.JSONDecodeError):
+        wd_base = {}
+    wd_got = qa_wholedup.survey()
+    wd_new = 0
+    wd_carried = 0
+    for name in sorted(wd_got):
+        for g, dups in sorted(wd_got[name].items()):
+            carried = (wd_base.get(name, {}).get(g) or {})
+            for s in sorted(dups):
+                if s in carried:
+                    wd_carried += 1
+                else:
+                    wd_new += 1
+                    problems.append("%s %s: the same sentence in two slots - %r at %s"
+                                    % (name, g, s[:60], ", ".join(dups[s][:3])))
+    print("whole-file repeats: the same sentence in two slots of one column - %d new (blocking), %d carried"
+          % (wd_new, wd_carried))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))
