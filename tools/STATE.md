@@ -4562,3 +4562,18 @@ the table, d1 work on the face. One line beside the print-out, not a threshold c
 act, and this rule treats لا as a statement opener, so it reads quiet. 63 cells across ten cycles open their
 last sentence on لا. Diacritics are already stripped before matching. Compare functions with the lane rather
 than descriptions.
+
+### Reconciled against the lane's 1985 file (1 Jan 03:01)
+
+On /downloads/en_m01-e74bcdd8.json - the pre-repair cycle 01 the lane scored - this measure reads, her column:
+**28 cells at 0.45, mean 0.367, worst 0.67 at d20 pressure.** The lane reads 26 at 0.45 and worst 0.67 at the
+same cell. The worst cell matches to the digit and the count is two apart; the mean still differs (0.367 against
+0.30). Three tokenizers give the same 28 (Unicode word runs, ASCII letters with apostrophes, either), and no
+minimum-length filter moves it. So the file was the difference, not the convention, and two cells plus the mean
+are still open against their function. Recorded, not chased further tonight.
+
+**Known gap in the Arabic act rule - named, not fixed.** A prohibition on لا followed by an imperative is an
+act, and this rule treats لا as a statement opener, so it reads quiet. **63 cells across ten cycles open their
+last sentence on لا.** The lane's three forms to cover: alef-initial form IV imperatives (covered), prohibitions
+on لا plus an imperative (NOT covered), and 2fs present forms used as commands (covered). Diacritics are already
+stripped before matching. Fix it when the lane's function comes back, and re-run the twenty-four labels first.
