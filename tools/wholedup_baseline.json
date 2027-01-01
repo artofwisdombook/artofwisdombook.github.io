@@ -1,4 +1,12 @@
 {
+ "ar_m02": {
+  "f": {
+   "تخطط وهي تمشي": [
+    "d4/name",
+    "d4/bridge"
+   ]
+  }
+ },
  "ar_m03": {
   "f": {
    "تسألين عن القدر قبل أن تسألي عن النساء": [
@@ -9,9 +17,29 @@
     "d13/bridge",
     "d13/traits[0]"
    ],
+   "تسمعين خطوة في السلم فتعدلين طرحتك": [
+    "d18/bridge",
+    "d18/traits[1]"
+   ],
+   "تخلعين الحذاء عند الباب وتجلسين دقيقة": [
+    "d20/bridge",
+    "d20/traits[5]"
+   ],
+   "تعرفين أن الغرفة رجعت إلى حالها": [
+    "d23/bridge",
+    "d23/traits[3]"
+   ],
    "تجلسين في كل بيت كأنك من أهله": [
     "d26/bridge",
     "d26/traits[6]"
+   ],
+   "تغلقين الباب ساعة ولا أحد يسأل": [
+    "d28/bridge",
+    "d28/traits[2]"
+   ],
+   "تجلسين وأنت لا تدين بشيء": [
+    "d30/bridge",
+    "d30/traits[7]"
    ]
   }
  },
@@ -29,6 +57,10 @@
  },
  "ar_m13": {
   "f": {
+   "تسألين السؤال الثاني فتسكت الغرفة": [
+    "d6/bridge",
+    "d6/traits[0]"
+   ],
    "تفكرين بعشر سنوات والموسم السيئ لا يزحزحك": [
     "d14/bridge",
     "d14/traits[1]"
@@ -82,6 +114,10 @@
    "تعرفين ما يجري تحت الكلام وتقفين عند الحد": [
     "d8/essence",
     "d8/bridge"
+   ],
+   "تعرفين حدودك وتبقين المفاتيح في يدك": [
+    "d14/essence",
+    "d14/bridge"
    ]
   }
  },
@@ -91,6 +127,10 @@
     "d0/chals[1]",
     "d2/chals[4]"
    ],
+   "سعر شيئا واحدا تحتفظ به بالفطرة": [
+    "d1/boosts[0]",
+    "d1/life.work"
+   ],
    "قل ما تريده قبل أن تقول ما هو عادل": [
     "d5/boosts[1]",
     "d5/life.work"
@@ -98,6 +138,26 @@
    "تفضل الدقة على أن تكون محبوبا فتحقق ماذا كلفت الدقة": [
     "d13/chals[6]",
     "d14/chals[5]"
+   ],
+   "قلها مرة مكشوفة": [
+    "d29/boosts[1]",
+    "d29/life.love"
+   ],
+   "سمF جزء التسعين يوما": [
+    "d33/boosts[0]",
+    "d33/life.work"
+   ],
+   "قل إنها خطة": [
+    "d33/boosts[2]",
+    "d33/life.love"
+   ],
+   "تقولها قبل أن تقرر أن تقولها": [
+    "d34/essence",
+    "d34/traits[3]"
+   ],
+   "اسأل هل انتهت": [
+    "d34/boosts[2]",
+    "d34/life.love"
    ]
   },
   "f": {
@@ -125,6 +185,18 @@
    "اكتب اليوم ما رأيته قبل أن تتكلم": [
     "d5/step",
     "d5/boosts[0]"
+   ],
+   "قل الجزء الذي ينفعه أولا": [
+    "d30/bridge",
+    "d30/boosts[1]"
+   ],
+   "قطع الخمس سنوات إلى تسعين يوما": [
+    "d33/bridge",
+    "d33/boosts[0]"
+   ],
+   "عد إلى ثلاثة قبل الجملة": [
+    "d34/bridge",
+    "d34/boosts[0]"
    ]
   },
   "f": {
@@ -135,14 +207,26 @@
    "قولي اليوم رأيا واحدا بلا تسوية في آخره": [
     "d5/step",
     "d5/boosts[0]"
+   ],
+   "قولي لشخص إلى أين تأخذينه": [
+    "d33/step",
+    "d33/boosts[1]"
    ]
   }
  },
  "ar_m20": {
   "m": {
+   "أعط الحكم أولا والسبب بعده": [
+    "d5/boosts[1]",
+    "d5/life.work"
+   ],
    "هذا الأسبوع ادفع ثمن جملة صادقة واحدة": [
     "d16/step",
     "d16/boosts[0]"
+   ],
+   "هذا الأسبوع أرسل فاتورة حمل الجهتين": [
+    "d17/step",
+    "d17/boosts[0]"
    ],
    "هذا الأسبوع اكتب وعدا واحدا قبل أن تخرج من الغرفة": [
     "d22/step",
@@ -188,28 +272,103 @@
    ]
   }
  },
+ "ar_m40": {
+  "f": {
+   "ارجعي بالإصلاح لا بالسبب": [
+    "d34/bridge",
+    "d34/boosts[1]"
+   ]
+  }
+ },
  "ar_m41": {
   "m": {
+   "الشكر يذهب إلى غيره والذهاب يترك": [
+    "d20/essence",
+    "d20/bridge"
+   ],
    "لا بد أن يقول أحد الكلمة التي توقف الغرفة وهو أنت": [
     "d25/essence",
     "d25/life.work"
+   ],
+   "لا تحرقها ولا تضعها بعيدا": [
+    "d28/bridge",
+    "d28/traits[1]"
+   ],
+   "لا ترفع القلم": [
+    "d35/bridge",
+    "d35/traits[3]"
+   ]
+  },
+  "f": {
+   "تقولينها مرة فتتغير الغرفة ولا رجعة": [
+    "d25/essence",
+    "d25/life.work"
+   ],
+   "لا تقولين لها إنه كان مكتوبا": [
+    "d27/bridge",
+    "d27/traits[4]"
+   ],
+   "تتركين الجزء الذي قررتF فيه وحدك": [
+    "d30/bridge",
+    "d30/traits[1]"
+   ],
+   "نعمات تخرج بالشاي وتبقى": [
+    "d33/bridge",
+    "d33/traits[9]"
+   ],
+   "تسمعينه ولا تجيبينه": [
+    "d35/bridge",
+    "d35/traits[3]"
    ]
   }
  },
  "ar_m42": {
   "m": {
+   "من تحرك لا يشكر ويلام أحيانا": [
+    "d3/bridge",
+    "d3/life.work"
+   ],
+   "الإذن كان سيأتي وكان سيأتي متأخرا": [
+    "d4/bridge",
+    "d4/traits[1]",
+    "d4/life.work"
+   ],
    "الرسالة لم تكن مبكرة الاجتماع كان متأخرا": [
     "d7/bridge",
     "d7/traits[1]",
     "d7/life.work"
    ],
+   "الالتفات هو كل الإصلاح": [
+    "d9/traits[10]",
+    "d9/life.work"
+   ],
    "كل شيء يصل في الساعة نفسها والساعة تنجى ولا تدار": [
     "d11/bridge",
     "d11/life.work"
    ],
+   "الوصول لم ينسق والاستقبال شخص واحد": [
+    "d11/bridge",
+    "d11/traits[1]"
+   ],
    "الدرج لا يكلف شيئا وهو مغلق وكل شيء حين يفتح": [
     "d12/life.pressure",
     "d24/life.pressure"
+   ],
+   "لم يطلب منهم أن يجاروا": [
+    "d14/traits[1]",
+    "d14/life.work"
+   ],
+   "الكلام صحيح والجسد في مكان آخر": [
+    "d16/bridge",
+    "d16/traits[1]"
+   ],
+   "الصمت هو حيث تدفع السرعة": [
+    "d17/bridge",
+    "d17/traits[1]"
+   ],
+   "الجلوس ترتيب والوقوف حقيقة الأمر": [
+    "d23/bridge",
+    "d23/traits[1]"
    ],
    "صنعت في الفصل نفسه وتركت بالطريقة نفسها": [
     "d24/bridge",
@@ -223,9 +382,21 @@
     "d29/bridge",
     "d29/life.work"
    ],
+   "ما يحمل بصمت يحمل مرتين": [
+    "d30/bridge",
+    "d30/traits[5]"
+   ],
    "الوصول المبكر وقوف في غرفة لم تبدأ والوقوف ثمن السرعة": [
     "d31/bridge",
     "d31/life.work"
+   ],
+   "الأسبوع ينجى ولا يختار": [
+    "d32/bridge",
+    "d32/traits[1]"
+   ],
+   "الدقائق لم تكن فائضة وصنعت": [
+    "d34/bridge",
+    "d34/traits[1]"
    ],
    "ما يصرف على إنسان يصرف على النهار": [
     "d34/bridge",
@@ -248,6 +419,10 @@
    "عرس سميرة كان في الربيع وقد صار الشتاء تقريبا": [
     "d12/bridge",
     "d12/traits[1]"
+   ],
+   "الإبرة تدخل وتخرج والشرح لا يأتي": [
+    "d26/bridge",
+    "d26/traits[1]"
    ]
   }
  },
@@ -285,6 +460,14 @@
    ]
   }
  },
+ "ar_m46": {
+  "m": {
+   "ترفض الإمالة ولو لم ير أحد": [
+    "d27/essence",
+    "d27/bridge"
+   ]
+  }
+ },
  "ar_m50": {
   "f": {
    "البيت كله واقف فتتحركين أنت في الوقت الصعب": [
@@ -309,6 +492,10 @@
  },
  "arz_m13": {
   "f": {
+   "بتسألي السؤال التاني والأوضة بتسكت": [
+    "d6/bridge",
+    "d6/traits[0]"
+   ],
    "بتفكري بعشر سنين والموسم الوحش مش بيزحزحك": [
     "d14/bridge",
     "d14/traits[1]"
@@ -379,6 +566,10 @@
     "d11/essence",
     "d11/bridge"
    ],
+   "بتعرفي حدودك وبتخلي المفاتيح في إيدك": [
+    "d14/essence",
+    "d14/bridge"
+   ],
    "بتفهمي قبل ما حد يخلص كلامه وبتقفي عند حدك": [
     "d15/essence",
     "d15/bridge"
@@ -386,6 +577,10 @@
    "بتقفي قدام الناس قبل ما حد يطلب منك وبتقفي عند حدك": [
     "d18/essence",
     "d18/bridge"
+   ],
+   "بتقفي مع اللي حقه ضايع": [
+    "d23/bridge",
+    "d23/traits[0]"
    ],
    "حددي قبل ما تبدأي إيه اللي كفاية": [
     "d24/life.work",
@@ -399,6 +594,10 @@
     "d0/chals[1]",
     "d2/chals[4]"
    ],
+   "سعر حاجة واحدة بتحتفظ بيها بالفطرة": [
+    "d1/boosts[0]",
+    "d1/life.work"
+   ],
    "قول عايز ايه قبل ما تقول ايه العادل": [
     "d5/boosts[1]",
     "d5/life.work"
@@ -406,12 +605,36 @@
    "بتفضل الدقة على تبقى محبوب فاتأكد الدقة كلفت إيه": [
     "d13/chals[6]",
     "d14/chals[5]"
+   ],
+   "قولها مرة مكشوفة": [
+    "d29/boosts[1]",
+    "d29/life.love"
+   ],
+   "سمي جزء التسعين يوم": [
+    "d33/boosts[0]",
+    "d33/life.work"
+   ],
+   "قول إنها خطة": [
+    "d33/boosts[2]",
+    "d33/life.love"
+   ],
+   "بتقولها قبل ما تقرر إنك هتقولها": [
+    "d34/essence",
+    "d34/traits[3]"
+   ],
+   "اسأل هل خلصت": [
+    "d34/boosts[2]",
+    "d34/life.love"
    ]
   },
   "f": {
    "بتسكتي لما حد يحكم عليك فقولي جملة واحدة من اللي انتي شايفاه": [
     "d2/chals[4]",
     "d3/chals[3]"
+   ],
+   "اسألي السؤال الصغير وسيبي الجواب يطول": [
+    "d6/boosts[0]",
+    "d6/boosts[1]"
    ],
    "بتفضلي تبقى صح على تبقى محبوبة فحددي الجدال ده عن إيه": [
     "d10/chals[6]",
@@ -432,6 +655,18 @@
    "اكتب النهاردة اللي شوفته قبل ما تتكلم": [
     "d5/step",
     "d5/boosts[0]"
+   ],
+   "قول الجزء اللي ينفعه الأول": [
+    "d30/bridge",
+    "d30/boosts[1]"
+   ],
+   "قطع الخمس سنين لتسعين يوم": [
+    "d33/bridge",
+    "d33/boosts[0]"
+   ],
+   "عد لتلاتة قبل الجملة": [
+    "d34/bridge",
+    "d34/boosts[0]"
    ]
   },
   "f": {
@@ -442,14 +677,26 @@
    "قولي النهاردة رأي واحد من غير تسوية في آخره": [
     "d5/step",
     "d5/boosts[0]"
+   ],
+   "قولي لحد انتي واخداه فين": [
+    "d33/step",
+    "d33/boosts[1]"
    ]
   }
  },
  "arz_m20": {
   "m": {
+   "ادي الحكم الأول والسبب بعده": [
+    "d5/boosts[1]",
+    "d5/life.work"
+   ],
    "الأسبوع ده ادفع تمن جملة صادقة واحدة": [
     "d16/step",
     "d16/boosts[0]"
+   ],
+   "الأسبوع ده ابعت فاتورة شيل الناحيتين": [
+    "d17/step",
+    "d17/boosts[0]"
    ],
    "الأسبوع ده اكتب وعد واحد قبل ما تخرج من الأوضة": [
     "d22/step",
@@ -504,32 +751,106 @@
    "قولي عايزة إيه قبل ما تقولي العادل": [
     "d5/boosts[0]",
     "d5/life.pressure"
+   ],
+   "ارجعي بالإصلاح مش بالسبب": [
+    "d34/bridge",
+    "d34/boosts[1]"
    ]
   }
  },
  "arz_m41": {
   "m": {
+   "الشكر بيروح لحد تاني والرواح بيتساب": [
+    "d20/essence",
+    "d20/bridge"
+   ],
    "لازم يقول حد الكلمة اللي بتوقف الاوضة وهو انت": [
     "d25/essence",
     "d25/life.work"
+   ],
+   "مش بتحرقها ومش بتحطها بعيد": [
+    "d28/bridge",
+    "d28/traits[1]"
+   ],
+   "مش بترفع القلم": [
+    "d35/bridge",
+    "d35/traits[3]"
    ]
   },
   "f": {
    "بتقولي استني للصبح والبيبي بييجي على السلم": [
     "d10/name",
     "d10/essence"
+   ],
+   "بتقوليها مرة فالاوضة بتتغير ومفيش رجوع": [
+    "d25/essence",
+    "d25/life.work"
+   ],
+   "بتفضلي بعد ما الباقي يمشي": [
+    "d26/name",
+    "d26/bridge"
+   ],
+   "مش بتقوليلها كان مكتوب": [
+    "d27/bridge",
+    "d27/traits[4]"
+   ],
+   "بتسيبي الجزء اللي قررتي فيه لوحدك": [
+    "d30/bridge",
+    "d30/traits[1]"
+   ],
+   "نعمات بتطلع بالشاي وبتفضل قاعدة": [
+    "d33/bridge",
+    "d33/traits[9]"
    ]
   }
  },
  "arz_m42": {
   "m": {
+   "اللي اتحرك ما بيتشكرش وبيتلام ساعات": [
+    "d3/bridge",
+    "d3/life.work"
+   ],
+   "الإذن كان هيجي وكان هيجي متأخر": [
+    "d4/bridge",
+    "d4/traits[1]",
+    "d4/life.work"
+   ],
+   "الرسالة مكانتش بدري الاجتماع كان متأخر": [
+    "d7/bridge",
+    "d7/traits[1]",
+    "d7/life.work"
+   ],
+   "الالتفات هو كل الإصلاح": [
+    "d9/traits[10]",
+    "d9/life.work"
+   ],
    "كل حاجة بتوصل في نفس الساعة والساعة بتتعدى مش بتتدار": [
     "d11/bridge",
     "d11/life.work"
    ],
+   "الوصول ما اتنسقش والاستقبال شخص واحد": [
+    "d11/bridge",
+    "d11/traits[1]"
+   ],
    "الدرج ما بيكلفش حاجة وهو مقفول وكل حاجة لما يتفتح": [
     "d12/life.pressure",
     "d24/life.pressure"
+   ],
+   "ما اتطلبش منهم يجاروا": [
+    "d14/traits[1]",
+    "d14/life.work"
+   ],
+   "الكلام صح والجسد في حتة تانية": [
+    "d16/bridge",
+    "d16/traits[1]"
+   ],
+   "السكوت هو حيث السرعة بتتدفع": [
+    "d17/bridge",
+    "d17/traits[1]"
+   ],
+   "القعدة ترتيب والوقفة حقيقة الأمر": [
+    "d23/bridge",
+    "d23/traits[1]"
    ],
    "اتعملوا في نفس الفصل واتسابوا بنفس الطريقة": [
     "d24/bridge",
@@ -538,6 +859,14 @@
    "حاجة بطيئة بتتعمل على مهل وبتتخلص في اليوم اللي اتوعدت بيه والتخليص هو كل الحكاية": [
     "d29/bridge",
     "d29/life.work"
+   ],
+   "السرعة بتترفض مرة واحدة": [
+    "d33/bridge",
+    "d33/traits[3]"
+   ],
+   "الساعة ضدك والقعدة بتكسب": [
+    "d34/bridge",
+    "d34/traits[2]"
    ]
   },
   "f": {
@@ -548,6 +877,10 @@
    "فرح سميرة كان في الربيع وبقى الشتا تقريبا": [
     "d12/bridge",
     "d12/traits[1]"
+   ],
+   "الإبرة بتدخل وتطلع والشرح ما بييجيش": [
+    "d26/bridge",
+    "d26/traits[1]"
    ]
   }
  },
@@ -595,9 +928,21 @@
     "d10/traits[7]",
     "d21/traits[7]"
    ],
+   "سناء هتفهم إن النص مكان مؤقت": [
+    "d17/traits[8]",
+    "d17/chals[5]"
+   ],
    "بعد شهر هيفتكروا إنك كنتي في الأوضة": [
     "d21/traits[10]",
     "d21/chals[6]"
+   ]
+  }
+ },
+ "arz_m49": {
+  "f": {
+   "الميه بتفضل بعد ما تمشي": [
+    "d35/name",
+    "d35/traits[0]"
    ]
   }
  },
@@ -666,6 +1011,10 @@
    "you still know the date it happened": [
     "d2/bridge",
     "d2/traits[3]"
+   ],
+   "you weigh yourself against their paper": [
+    "d29/bridge",
+    "d29/traits[2]"
    ]
   }
  },
@@ -678,6 +1027,12 @@
   }
  },
  "en_m07": {
+  "m": {
+   "tell them what the quiet needs": [
+    "d21/life.love",
+    "d21/life.pressure"
+   ]
+  },
   "f": {
    "a letter was left with you and nobody has come for it": [
     "d19/traits[6]",
@@ -686,6 +1041,15 @@
    "you read the lease aloud at the meeting and the room went quiet": [
     "d28/traits[1]",
     "d28/chals[0]"
+   ]
+  }
+ },
+ "en_m08": {
+  "m": {
+   "you said yes": [
+    "d29/bridge",
+    "d29/bridge",
+    "d29/bridge"
    ]
   }
  },
@@ -722,6 +1086,10 @@
    "give the meeting one evening and no more": [
     "d21/step",
     "d21/life.work"
+   ],
+   "the list is on the bench": [
+    "d26/life.love",
+    "d26/life.pressure"
    ]
   },
   "f": {
@@ -769,9 +1137,25 @@
     "d13/chals[6]",
     "d14/chals[5]"
    ],
+   "say it once unwrapped": [
+    "d29/boosts[1]",
+    "d29/life.love"
+   ],
+   "name the ninetyday piece": [
+    "d33/boosts[0]",
+    "d33/life.work"
+   ],
+   "say it is a plan": [
+    "d33/boosts[2]",
+    "d33/life.love"
+   ],
    "you say it before you have decided whether to say it": [
     "d34/essence",
     "d34/traits[3]"
+   ],
+   "ask if it is finished": [
+    "d34/boosts[2]",
+    "d34/life.love"
    ]
   },
   "f": {
@@ -787,6 +1171,34 @@
    "the price is being the one who said it": [
     "d27/bridge",
     "d29/bridge"
+   ],
+   "accept the no": [
+    "d31/boosts[0]",
+    "d31/life.love"
+   ],
+   "go before the week is out": [
+    "d34/boosts[2]",
+    "d34/life.love"
+   ],
+   "use the answer": [
+    "d35/boosts[0]",
+    "d35/life.love"
+   ]
+  }
+ },
+ "en_m18": {
+  "m": {
+   "correct it once": [
+    "d17/boosts[0]",
+    "d17/life.love"
+   ],
+   "tell them what kept you": [
+    "d27/life.work",
+    "d27/life.love"
+   ],
+   "tell them why you left once": [
+    "d35/life.work",
+    "d35/life.love"
    ]
   }
  },
@@ -811,6 +1223,10 @@
    "cut the five years into ninety days": [
     "d33/bridge",
     "d33/boosts[0]"
+   ],
+   "count to three before the sentence": [
+    "d34/bridge",
+    "d34/boosts[0]"
    ],
    "you cannot have an experience without turning it into something to hand on": [
     "d35/essence",
@@ -891,6 +1307,14 @@
    "this week write down one promise before the warm moment ends": [
     "d22/step",
     "d22/boosts[0]"
+   ],
+   "show the page": [
+    "d25/step",
+    "d25/chals[2]"
+   ],
+   "ask what they want": [
+    "d25/chals[3]",
+    "d25/life.love"
    ],
    "this week ask one person what they want done with what they are about to tell you": [
     "d31/step",
@@ -1104,11 +1528,19 @@
    "one person is waiting to see if you mind": [
     "d22/life.pressure",
     "d25/life.pressure"
+   ],
+   "nobody has stood up": [
+    "d26/life.work",
+    "d26/life.love"
    ]
   }
  },
  "en_m53": {
   "f": {
+   "the file opens by itself": [
+    "d8/name",
+    "d8/bridge"
+   ],
    "the next client is at the door": [
     "d16/life.pressure",
     "d24/life.pressure"
@@ -1141,13 +1573,37 @@
  },
  "en_m58": {
   "m": {
+   "today stay up one hour alone": [
+    "d0/step",
+    "d0/boosts[0]"
+   ],
+   "today be in bed before one": [
+    "d6/step",
+    "d6/boosts[0]"
+   ],
+   "today walk ten minutes alone": [
+    "d7/step",
+    "d7/boosts[0]"
+   ],
+   "today wake before the alarm": [
+    "d8/step",
+    "d8/boosts[0]"
+   ],
    "today write the sentence you keep hearing": [
     "d11/step",
     "d11/boosts[0]"
    ],
+   "today close the clock and sleep": [
+    "d12/step",
+    "d12/boosts[0]"
+   ],
    "today silence the phone for two hours": [
     "d13/step",
     "d13/boosts[0]"
+   ],
+   "today ask somebody for no reason": [
+    "d14/step",
+    "d14/boosts[0]"
    ],
    "today finish the hard part at night": [
     "d22/step",
@@ -1156,6 +1612,10 @@
    "today take one step on your project": [
     "d28/step",
     "d28/boosts[0]"
+   ],
+   "today write one decision tonight": [
+    "d29/step",
+    "d29/boosts[0]"
    ],
    "today be up an hour before everybody": [
     "d34/step",

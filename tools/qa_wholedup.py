@@ -13,8 +13,11 @@ grouped. Any sentence that appears in two different slots of the same column is 
 locations. Blocking on NEW repeats only; carried ones are held at their recorded count, the same rule as
 every other baseline here, because the book as served has repeats of its own.
 
-Sentences shorter than MIN_WORDS are ignored: a two-word line like "Ask first." is a legitimate refrain and
-would flag every register.
+TWO FLOORS (Main, 1 Jan 14:49): within one decan, three words - the act is its own sentence and is often five
+or six words, so a chal built on the act shares a sentence a seven-word floor never looks at, and nine such
+sentences were found in en_m22 after the seven-word sweep called it clean. Across decans, seven words: short
+shared phrases there really are the book's vocabulary. Within a decan a shared sentence of any length is a
+fault; across decans only a long one is.
 
 Usage: python3 tools/qa_wholedup.py [FILE ...] [--save-base] [--all]
 """
@@ -30,7 +33,8 @@ import common
 
 CONTENT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "content")
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "wholedup_baseline.json")
-MIN_WORDS = 7
+MIN_WORDS_SAME = 3     # within one decan, a shared sentence of any real length is a fault
+MIN_WORDS_CROSS = 7    # across decans only a long one is (short shared acts are the book's vocabulary)
 SECTIONS = ("traits", "chals", "boosts", "life.work", "life.love", "life.pressure")
 
 
@@ -70,10 +74,17 @@ def measure(D, g):
     for loc, text in leaves(D, g):
         for s in sentences(text):
             n = norm(s)
-            if len(n.split()) < MIN_WORDS:
+            if len(n.split()) < MIN_WORDS_SAME:
                 continue
             where[n].append(loc)
-    dups = {s: locs for s, locs in where.items() if len(locs) > 1}
+    dups = {}
+    for s, locs in where.items():
+        if len(locs) < 2:
+            continue
+        same_decan = len({l.split("/")[0] for l in locs}) == 1
+        floor = MIN_WORDS_SAME if same_decan else MIN_WORDS_CROSS
+        if len(s.split()) >= floor:
+            dups[s] = locs
     return dups
 
 
