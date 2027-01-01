@@ -6018,3 +6018,23 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - NEXT: ar_m06 from d4 through the same sequence - write, cut, sweep, read, fix what the read finds, read again.
   Six passes, not one. The sheet, the brief and every row apply; the act question is a reader's and stays in
   every read.
+
+## 1 Jan 18:20 - THE SEQUENCE, as the method rather than as advice (Main, 18:19)
+
+- THREE WRITING RULES, all found by lanes doing the work, all in the brief: WRITE THE ESSENCE LAST (the second half
+  of the act goes missing on every first pass; written after the traits it has somewhere to arrive from); A
+  DIFFERENT SCENE, NOT DIFFERENT WORDS (the copy cut measures whether the two columns are the same scene, and it is
+  right to); THE BRIDGE MUST ADD SOMETHING THE CARD DOES NOT CONTAIN (past tense is not the test, new information
+  is - and an event that does not follow from the card is as bad as a restatement).
+- THE PASSES, in order, and six is the SHAPE of a register rather than a failure of the first attempt: cut, sweep,
+  pronoun, passive, chals, bridge-against-traits, cross-decan, then a blind read, then fix what the read finds,
+  then a read again. A register goes clean on the copy cut in the first hour and then takes five more passes at
+  faults only a reader can see.
+- ARABIC TAKES MORE, NOT FEWER: the cross-decan sweep fires harder because Arabic shares formulas more readily
+  than English, and the borrowed act is harder to see because the vocabulary will be entirely its own while the
+  act can still be somebody else's. The lane reads each card against its own sheet act line with the sheet's named
+  neighbours written down BEFORE the read, so a lift has nowhere to hide behind the wording.
+- THE SHAPE BASELINE MOVES ONCE PER REGISTER. Re-derive it when the next register lands rather than carrying the
+  English one into the Arabic: a ratchet set from an English register will not hold an Arabic one at the right
+  place, and a baseline that quietly stops meaning anything is worse than one that moves. The COVERAGE baseline
+  stays at v699 - a stricter bar the tree meets is worth more than one that records what the tree already does.
