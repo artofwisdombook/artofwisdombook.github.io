@@ -4876,3 +4876,31 @@ the known ones, printed as the unknown bucket, added once - and the re-issued di
 m19's declared split 10/8/9, the band 25 to 40 per cent, every non-declared cell ending on an act, and every
 silent cell printed with its sentence; (3) 2003 as v655 with Main's six note items; (4) the ar reconciliation
 number (196 against 5); (5) 2010's cycle 26 and ar_m51 d23/d32.
+
+## The act-head reference moved: Arabic pronouns on the imperative (1 Jan 10:19)
+
+`qa_acthead`'s act-head reference is now sha **2c37b6536aacb4c0eef0fba27f2a6515acd95ee82ad85421e823eb226aef500**,
+was c472ef37. Arabic and Egyptian attach the object pronoun to the imperative - اعرضيها، ضعيهما، دعييه، ورّيهم،
+قوليلهم، حطيها - and the closed lexicon held only the bare forms, so every cell with an attached pronoun scored as
+no-act and fell into the silence.
+
+**Consequences, in force from here:**
+- Every act count and every silence count produced before this is an undercount in ar and arz. **English is
+  unaffected** - the bug is Arabic morphology only. Do not adjust any threshold to compensate: the numbers were
+  wrong, the gate was not too tight.
+- The declared-silence gate change is built on the NEW head list, and m19's split and silent cells are re-checked
+  with it before they go in. With the fix, 26 r3 - previously declared over-band - sits at 9-10 of 36 per slot in
+  every register, inside the band. That is how large the artefact was.
+- This tool's own Arabic reading already carried most of it by shape: a pronoun-attached imperative ends in ي
+  followed by the pronoun, and the feminine-imperative rule catches it. Twenty-two of twenty-two forms from the
+  reader's list read as acts here.
+
+**m19 re-measured on this instrument, her column, silent of 36:** en work 8, love 7, pressure 5 (20 of 108);
+ar 8 / 9 / 7 (24); arz 7 / 10 / 7 (24). The reader reads 23 silent in English. **The two instruments still
+disagree on English by three cells**, so the declaration stays unwritten until that gap is closed - a declared
+count has to be measured by the instrument that will enforce it.
+
+**The lane doc line, in the rulebook's own words:** every word kept, multiset dice, the decan's own eleven,
+flagged at 0.40, and the COUNT is the number that blocks. The reader's instrument is a LOWER BOUND on that count
+rather than the gate itself, because it keeps every word but does not lemmatise - anyone reading the doc later
+needs to know which number they are looking at.
