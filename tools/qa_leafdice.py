@@ -6,9 +6,17 @@ leaves on her side. en_m53 shipped with his BRIDGE in her column - 36 of 36 at 0
 and his STEP in 27 of 36, while its traits read clean. The bridge is the closing statement, the last thing a
 reader reads.
 
-Per register, per leaf type, her leaf against his leaf at the same slot: the count over the line and the
-worst pair. Types: traits, chals, boosts, life (work, love, pressure), step, bridge. Dice is the standard one
-(qa_copydice.words and dice, three letters or more, multiset).
+Per register, per leaf type, her leaf against his leaf at the same slot: the count over the line, the count
+that is the identical string, and the worst pair. Types: traits, chals, boosts, life (work, love, pressure),
+step, bridge. Dice is the standard one (qa_copydice.words and dice, three letters or more, multiset).
+
+IT IS A COPY MEASURE IN EVERY LANGUAGE (Main, 1 Jan 14:49). It is tempting to call the Arabic row a register
+measure, because her Arabic line is his Arabic line with the gender ending moved and that looks grammatical.
+SPEC_SHAPE.md settles it the other way: "Her column is written from her own description, never from his line
+with the ending moved." Delete the ending and "ستسبق الناس" and "ستسبقين الناس" are the same sentence. A woman
+reading it is reading his trait with a feminine verb on it. So the row fires in Arabic and the identical-string
+column is printed beside the dice column, because in Arabic the dice runs high on pairs that are not literally
+identical and the two numbers together are what tell a copy from a coincidence.
 
 Report only, printed at every build. Usage: python3 tools/qa_leafdice.py [FILE ...] [--cut 0.60]
 """
@@ -49,10 +57,12 @@ def measure(D, lang, cut=CUT):
         if not hers.strip() or not his.strip():
             continue
         d = qa_copydice.dice(qa_copydice.words(hers, lang), qa_copydice.words(his, lang))
-        row = out.setdefault(sec, {"n": 0, "over": 0, "worst": 0.0, "at": ""})
+        row = out.setdefault(sec, {"n": 0, "over": 0, "same": 0, "worst": 0.0, "at": ""})
         row["n"] += 1
         if d >= cut:
             row["over"] += 1
+        if common.norm(hers) == common.norm(his):
+            row["same"] += 1
         if d > row["worst"]:
             row["worst"], row["at"] = d, loc
     return out
@@ -89,11 +99,14 @@ def main():
         worst = max(got.values(), key=lambda v: v["worst"]) if got else {"worst": 0, "at": ""}
         rows.append((total_over, total_n, name, got, worst))
     rows.sort(reverse=True)
-    print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only)" % cut)
+    print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only; a COPY measure in "
+          "every language - her Arabic line is his with the gender ending moved, which is the fault, not the "
+          "register). Format: type over/total (identical string)" % cut)
     for over, n, name, got, worst in rows:
         if files and name not in [os.path.basename(f)[:-5] for f in files]:
             continue
-        parts = "  ".join("%s %d/%d" % (t, got.get(t, {}).get("over", 0), got.get(t, {}).get("n", 0)) for t in TYPES)
+        parts = "  ".join("%s %d/%d (%d same)" % (t, got.get(t, {}).get("over", 0), got.get(t, {}).get("n", 0),
+                                                   got.get(t, {}).get("same", 0)) for t in TYPES)
         print("  %-9s total %3d/%3d  worst %.2f at %s  | %s" % (name, over, n, worst["worst"], worst["at"], parts))
     return 0
 
