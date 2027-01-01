@@ -1567,6 +1567,26 @@ def main():
             _lat[_k] += _c[_k]
     print("life cells end on an act or the named omission: act %d, named omission %d, neither %d "
           "(printed, never counted as a pass)" % (_lat["act"], _lat["omission"], _lat["other"]))
+    print("her leaf against her OWN traits, every leaf type (reporting only): the COPY row finds the copy fault, "
+          "this one finds the shape fault - a boost that restates a trait is a boost that is not an act")
+    _all = []
+    for (lang, cycle), data in sorted(files.items()):
+        m = qa_lifetrait.measure_all(data, lang)
+        _all.append(("%s_m%02d" % (lang, cycle), m))
+    _tot = {}
+    for _n, m in _all:
+        for k, v in m.items():
+            t = _tot.setdefault(k, {"over": 0, "n": 0, "notact": 0})
+            t["over"] += v["over"]; t["n"] += v["n"]; t["notact"] += v["notact"]
+    print("  TOTAL  " + "  ".join("%s %d/%d%s" % (k, _tot[k]["over"], _tot[k]["n"],
+          " (%d not an act)" % _tot[k]["notact"] if k == "boosts" else "") for k in qa_lifetrait.LEAF_TYPES if k in _tot))
+    for _n, m in sorted(_all, key=lambda x: -x[1].get("boosts", {}).get("over", 0))[:8]:
+        b = m.get("boosts") or {}
+        print("  %-9s boosts %3d/%d (%d not an act)  chals %d  bridge %d  life %d  essence %d  step %d"
+              % (_n, b.get("over", 0), b.get("n", 0), b.get("notact", 0),
+                 m.get("chals", {}).get("over", 0), m.get("bridge", {}).get("over", 0),
+                 m.get("life", {}).get("over", 0), m.get("essence", {}).get("over", 0),
+                 m.get("step", {}).get("over", 0)))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))
