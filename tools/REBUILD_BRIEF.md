@@ -93,8 +93,10 @@ which of the 36 decans it is, wrong no more than once in 36. A second reader doe
 key stays on the coordinator's side.
 
 **THE BLIND TEST RUNS AGAINST A STRIPPED SHEET, NOT THE SHEET.** Before sending anything to the reader, delete the
-summary table and the opposites table in full, then grep the stripped file for decan names and decan numbers and
-confirm nothing comes back that maps an act to a decan. Keep the entries and keep every cross-reference inside
+summary table and the opposites table in full and run `python3 tools/qa_blindcheck.py <stripped file>`: it exits 0
+only when no decan name or number sits beside an act outside that decan's own entry. It is a script and not a
+procedure on purpose - the file it has to catch is the one where the entries were stripped and a table at the back
+was forgotten, and a grep for decan names passes that file. Keep the entries and keep every cross-reference inside
 them - the opposite, the two either side, the trap - because those are the apparatus the test is supposed to run
 on: they tell a reader what a card is NOT, which is the discrimination. It is the one-page lookup that has to go.
 
