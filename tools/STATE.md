@@ -5307,3 +5307,27 @@ answer text alone did not give it away - reading the frame value in the page did
 
 Preview: /preview/ built from the same tree, screenshotted (work question and relationship question,
 MSA, reader born 15/7/1966), then deleted and polled to 404 in the same run.
+
+## Decan 20's alley is a callback - decision (a), leave it (1 Jan 13:50)
+
+Main read the v672 screenshots cold and thought the app was broken: both answers end on "الزقاق" with
+nothing in front of it. Read from the file, it is a callback, not a fragment:
+- the alley is the title of her reading, ar_m42 /20/name/f "التي تأخذ الزقاق خلف السينما", the line at
+  the top of the first page;
+- /20/bridge/f introduces and explains it; /20/detail/image/f, traits[0]-[5] and all three life cells
+  are alley cells; 21 occurrences, and decan 20 is the only decan of the 36 that uses the word;
+- the ask panel sits at step 12 of a reading the reader has just walked through.
+Decision: (a) leave it. No new slot rule, no rewrite of decan 20. A reader who has not read her reading
+is not who the card is for.
+
+Two translation drifts found on the way, handed to the traits lane by Main, not ours:
+- ar chals[4] "الدقيقتان تُحسبان والمخاطرة تصير الحكاية" vs en "Two minutes saved will be set against a
+  locked gate" - a different sentence, and the English one is better.
+- ar traits[6] drops "it opens on" from "You would rather know the gate than the street it opens on."
+
+Instrument lesson, third time today: my first grep searched the Arabic word for alley in the English file
+and returned zero, which would have made this a translation fault in the report. A count answers the
+question you asked it, not the question you meant.
+
+Also standing: sw.js asset caching (max-age=600, only navigations bypass it) is Main's to decide later.
+Do not change how sw.js fetches while the year pass is shipping.
