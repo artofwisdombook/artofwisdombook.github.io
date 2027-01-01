@@ -215,8 +215,18 @@ def _ar_first(sentence):
     return out
 
 
+AR_NARRATIVE = ("ي", "ت", "ن")
+AR_SKIP_FIRST = set("""التي اللي الذي الذين هو هي هم هما هن انا انت انتم احنا نحن هذا هذه ذلك تلك فيه فيها
+عليه عليها منه منها له لها""".split())
+
+
 def has_act_ar(text):
-    """True only when the cell ends on an imperative. Quiet by default."""
+    """True only when the cell ends on an imperative. Quiet by default.
+
+    Order is the whole rule (Main, 02:53, from the lane's detector): strip the particles, then the first-word
+    test, then the alef and taa shapes, and only then the narrative skip. Run the skip first and أعطيه،
+    أعيديها، تدفعي go quiet - the lane lost thirteen cells to exactly that.
+    """
     words = _ar_first(last_sentence(text))
     if not words:
         return True
@@ -224,29 +234,23 @@ def has_act_ar(text):
     while i < len(words) - 1 and words[i] in AR_PARTICLE:
         i += 1
     first = words[i]
-    if not first or first in AR_STATEMENT_OPEN:
+    if not first or first in AR_STATEMENT_OPEN or first in AR_SKIP_FIRST:
         return False
     if first in AR_IMP_LEX:
         return True
-    # THE FEMININE IMPERATIVE IS A SHAPE, not a list (1 Jan 02:50): قفي، امسكي، اتركي، انقلي، اطلبي، اسألي،
-    # خذي، اسكبي. Diacritics come off first (قفِي, اطلبِيها, امسكِيها), then the object pronoun (ه, ها, هم),
-    # then a word of three letters or more ending in ي is an act - with ت before the ي excluded (بيتي، حكايتي،
-    # بنتي are possessives) and the nouns that end that way stopped. Without this the reading under-reads the
-    # commonest act form in the book: thirteen false divergences on 1993's bytes.
-    def _fem(w):
-        for suf in ("ها", "هم", "ه"):
-            if w.endswith(suf) and len(w) - len(suf) >= 3:
-                w = w[:-len(suf)]
-                break
-        return (w.endswith("ي") and len(w) >= 3 and not w.endswith("تي")
-                and w not in AR_FEM_STOP)
-    if _fem(first):
+    # THE ALEF AND TAA SHAPES, before the narrative skip: أعطيه، أعيديها، اذهبي، تدفعي
+    if first.startswith("ا") and first.endswith(("ي", "يها", "يه", "يك", "وا")):
         return True
-    # an imperative carrying an object pronoun is still an imperative: صححيها, خديها, قوليها
-    for suf in ("ها", "هم", "ه", "ك", "نا", "ني"):
-        if first.endswith(suf) and len(first) > len(suf) + 1 and first[:-len(suf)] in AR_IMP_LEX:
-            return True
-    if (AR_IMP_ALEF.match(first) and first not in AR_STATEMENT_OPEN and first not in AR_ALEF_NOUN
-            and not first.endswith(AR_POSSESSIVE)):
+    if first.startswith("ت") and first.endswith("ي"):
+        return True
+    # THE DISCRIMINATOR: an initial ي, ت or ن that is not ات is narrative present, not an act - تقول، تفصل،
+    # تتكلم، تهدئ. This is what was flagging his column.
+    if first[0] in AR_NARRATIVE and not first.startswith("ات"):
+        return False
+    # THE FEMININE IMPERATIVE IS A SHAPE: قفي، امسكي، اتركي، انقلي، اطلبي، اسألي، خذي، اسكبي - the object
+    # pronoun handled, and ت before the ي excluded (بيتي، حكايتي are possessives).
+    if (re.search(r"ي(ل)?(ها|ه|هم|هما|ك|نا)?$", first) and len(first) >= 3
+            and not first.endswith("تي") and first not in AR_FEM_STOP):
         return True
     return False
+

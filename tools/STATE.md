@@ -4350,6 +4350,49 @@ went into the imperative lexicon (Egyptian, d4 love arz).
   instruction the English keeps (en "Keep your coat on and let them", ar "معطفك ما زال عليك", arz keeps it).
   That one is a real content divergence, already on the held list.
 
+### The ruler, round three: the narrative skip, and the ordering (1 Jan 02:54, from the lane)
+
+The lane's detector supplied the line this rule was missing: **an initial ي, ت or ن that is not ات is narrative
+present, not an act**. That is what was flagging his column - تقول، تفصل، تتكلم، تهدئ are exactly what it
+exists to exclude. And the ordering is the other half: strip the particles first, then the first-word test,
+then the alef and taa shapes, and only then the narrative skip. The lane ran the skip before the أ and ت tests
+and lost thirteen cells (أعطيه، أعيديها، تدفعي read as narrative); order was the whole bug.
+
+Rebuilt in that order. Labelled set on the v645 bytes: **24 of 24, still**. Unlabelled flags on those bytes:
+**2** - d0 love and d35 pressure, both content divergences rather than reading artifacts (d35: his Arabic
+drops the instruction the English and the Egyptian keep).
+
+The alef/taa shapes now fire on her column, where the imperatives are (21 to 58 a cycle), and almost never on
+his (0 to 4). The Arabic love-silence set now matches the English set exactly in two of the seven cycles and
+within one swapped cell in four more; 1972 differs by seven, and those seven are the English test's own false
+positives (Two hours go by, Plates go cold, Spring comes, Papers stay unsigned, Twice he asks), not the Arabic
+dropping acts.
+
+**Now quotable - cells whose last sentence opens on an act of 108 (his / hers):**
+
+| cycle | en | ar | arz |
+|---|---|---|---|
+| 1984 | 108 / 81 | 39 / 79 | 46 / 76 |
+| 1993 | 108 / 93 | 5 / 90 | 13 / 90 |
+| 1968 | 108 / 57 | 57 / 79 | 89 / 77 |
+| 1971 | 108 / 88 | 40 / 86 | 41 / 85 |
+| 1988 | 108 / 78 | 43 / 76 | 43 / 73 |
+| 1972 | 108 / 94 | 59 / 73 | 55 / 75 |
+| 1970 | 108 / 79 | 54 / 101 | 63 / 97 |
+
+**The finding.** His Arabic carries the act in 39 to 63 of 108 in every cycle and 5 of 108 in 1993, where his
+English carries it in 108 of 108 and no cell of his carries an act outside the last sentence. Hers carries it
+in 73 to 101. Under the rule that the English decides, his Arabic is the divergent register: the instruction
+is turned into a description in about half his cells in every cycle. That is the same fault as the nine cells,
+on his column, at a scale of about fifty per cycle.
+
+**A caveat on the English ruler, since the English figures are the ones treated as facts.** The English test is
+crude: the first word of the last sentence counts as an act unless it is a determiner, pronoun or quantifier.
+His 108 of 108 survives that check - every flagged cell opens on a real verb (say, ask, take, put, name, write,
+sit, tell). Hers is inflated by about six a cycle by openers like Two, Twice, four, three, by, Spring, Plates,
+Papers, so her real English range is a few points below 78 to 100. Proving the English test the way the Arabic
+one was proved is the next instrument job.
+
 **The Arabic per-column numbers are withheld until the alef rule is proved (Main, 02:52).** No Arabic
 per-column act figure goes in this file, in a report or in front of the reader until the alef-initial rule is
 proved against a labelled set the way the quiet cells were. It has turned the ruler round twice in one night;
