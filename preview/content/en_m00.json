@@ -1,0 +1,7130 @@
+{
+ "0": {
+  "name": {
+   "m": "The One Who Finds the Opening",
+   "f": "The One Who Is Already Through"
+  },
+  "bridge": {
+   "m": "Your hand is on the door before the meeting agrees. Half of it is open. You are through. They are still explaining.",
+   "f": "Your hand is on the door before the meeting agrees. Half of it is open. You are through. They are still explaining."
+  },
+  "detail": {
+   "image": {
+    "m": "A man stepping through a half-open door.",
+    "f": "A woman standing in a gap and pointing."
+   },
+   "traits": [
+    {
+     "m": "You see the opening before anyone agrees it is one.",
+     "f": "You name the gap while the room is still arguing about the plan."
+    },
+    {
+     "m": "Movement is faster than talk for you.",
+     "f": "You learn a new place by walking it, not by hearing about it."
+    },
+    {
+     "m": "You go through first and ask after.",
+     "f": "You take somebody with you who would not have gone alone."
+    },
+    {
+     "m": "The news comes back with you before the decision.",
+     "f": "The one detail that changes the vote comes back with you."
+    },
+    {
+     "m": "You do not wait for permission to move.",
+     "f": "You start on the thing while the others are still deciding who should."
+    },
+    {
+     "m": "People learn the road from you.",
+     "f": "People ask you which way in, and you walk them to it."
+    },
+    {
+     "m": "You read a place in a second.",
+     "f": "You know within a minute which person in the room will say yes."
+    },
+    {
+     "m": "The opening is not a big thing to you.",
+     "f": "You are surprised when a small thing you noticed turns out to matter."
+    },
+    {
+     "m": "You go in and out with the same calm.",
+     "f": "You sit down as if you had never left."
+    },
+    {
+     "m": "Speed is not recklessness in you.",
+     "f": "You move quickly and can say afterwards why."
+    },
+    {
+     "m": "You see the door somebody left open.",
+     "f": "You notice the thing everybody walked past and say it out loud."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will say you are reckless.",
+     "f": "The room will decide you are showing off."
+    },
+    {
+     "m": "The door will be shut when you get through.",
+     "f": "The gap will turn out to be a wall."
+    },
+    {
+     "m": "Somebody who should have walked with you will be left behind.",
+     "f": "The person you brought will be lost on the way."
+    },
+    {
+     "m": "The thing you did alone will be yours to answer for.",
+     "f": "A thing you did for somebody else will need explaining."
+    },
+    {
+     "m": "People will say you do not explain.",
+     "f": "People will say you decide for them."
+    },
+    {
+     "m": "The coming back will have no news in it.",
+     "f": "The story you bring back will be one nobody asked for."
+    },
+    {
+     "m": "A decision will be rushed and it will cost you.",
+     "f": "The room will be talked into it too early."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, go through the door before the meeting agrees.",
+     "f": "Today, say the gap out loud before the meeting closes it."
+    },
+    {
+     "m": "This week, carry one piece of news out.",
+     "f": "This week, take somebody with you through it."
+    },
+    {
+     "m": "By Sunday, draw the road you came through.",
+     "f": "By Sunday, write down who came with you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the door opens before the manager decides. Somebody is still explaining. The room has not finished the sentence. Go through first.",
+     "f": "Two queues at the counter and a third till has just lit up. Walk to it before the others see."
+    },
+    "love": {
+     "m": "At home somebody needs a decision quickly. The talk is still going. The hour is late for talking. Take the decision now.",
+     "f": "Sunday lunch and the table is set for six with one chair short. Bring a chair from the hall before anyone counts."
+    },
+    "pressure": {
+     "m": "A tight week shuts the door while the talk goes on. The clock is against you. Go through before it closes.",
+     "f": "The boiler man says Thursday and the flat is cold tonight. Ring the second number on the card."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Opening",
+      "f": "The Opening"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Door",
+      "f": "The Door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You find the opening before anyone agrees there is one, and you are through it.",
+    "f": "The meeting is still arguing when you go through the door it has not agreed on."
+   },
+   "step": {
+    "m": "Today go through one opening.",
+    "f": "Today go through the door before the room votes."
+   }
+  }
+ },
+ "1": {
+  "name": {
+   "m": "He Brings The News Back",
+   "f": "She Comes Back With The News"
+  },
+  "bridge": {
+   "m": "You went far and came back. You have information. People ask. You tell it as you saw it.",
+   "f": "You went far and came back. You have information. People ask. You tell it as you saw it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man returning with a bag and a fact.",
+    "f": "A woman coming back with a notebook of facts."
+   },
+   "traits": [
+    {
+     "m": "Information comes back with you, not an opinion.",
+     "f": "The name of the person who knows is what you bring back."
+    },
+    {
+     "m": "You separate what you saw from what you understood.",
+     "f": "You repeat it word for word and say whose words they are."
+    },
+    {
+     "m": "Your talk is short and specific.",
+     "f": "You tell it to the one person who has to act on it, first."
+    },
+    {
+     "m": "You ask two questions and return.",
+     "f": "You ring back the same evening with the answer."
+    },
+    {
+     "m": "People wait for your report.",
+     "f": "You are the one people ask when something has happened at home."
+    },
+    {
+     "m": "You add nothing to please anybody.",
+     "f": "You say the hard part to the person it belongs to."
+    },
+    {
+     "m": "You carry the details in your head.",
+     "f": "You remember who told you and when."
+    },
+    {
+     "m": "The road is part of the news to you.",
+     "f": "You notice what a person does while they tell you."
+    },
+    {
+     "m": "You say the part that does not please.",
+     "f": "You say it plainly and stay in the room after."
+    },
+    {
+     "m": "The talk has not got long before you are back.",
+     "f": "You tell them before somebody else does."
+    },
+    {
+     "m": "News is faster than a report for you.",
+     "f": "Telling somebody in person beats writing it for you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will call you a liar.",
+     "f": "It will be said that you twisted it."
+    },
+    {
+     "m": "They will ask you for a long report.",
+     "f": "Somebody will ask you to soften it and you will."
+    },
+    {
+     "m": "You will forget a detail that mattered.",
+     "f": "You will leave out the one thing they needed."
+    },
+    {
+     "m": "They will believe somebody else instead.",
+     "f": "They will hear it from somebody else first."
+    },
+    {
+     "m": "You will keep asking a thing with no answer.",
+     "f": "You will keep ringing a person who will not say."
+    },
+    {
+     "m": "The news will come back short.",
+     "f": "The telling will cost you the friendship."
+    },
+    {
+     "m": "People will think you are hiding something.",
+     "f": "Somebody will cry and you will wish you had waited."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, carry the news to the person it belongs to.",
+     "f": "Today, tell the person it is about before anybody else."
+    },
+    {
+     "m": "This week, go out with one question and come back with the answer.",
+     "f": "This week, ring back the same day with the answer."
+    },
+    {
+     "m": "By Sunday, tell one person the part they will not like.",
+     "f": "By Sunday, say the hard sentence out loud to somebody."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At the office the question needs an answer from outside. Nobody has gone to look. Come back with the answer.",
+     "f": "The stock sheet says nine and the shelf says six. Count the shelf and take the figure to the woman who orders."
+    },
+    "love": {
+     "m": "At home a question is unclear. Nobody has gone to ask. Go and look.",
+     "f": "Your sister asks what the clinic said and nobody has rung them. Ring and bring the hour to the table."
+    },
+    "pressure": {
+     "m": "The news you carry is not comfortable in a hard week. Somebody does not want it. Say it as it is.",
+     "f": "The scan result is in the envelope on the fridge. Nobody in the house has opened it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Road",
+      "f": "The Road"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You come back with the fact and not the opinion, and people wait for it.",
+    "f": "You come back with one number, and the argument in the room loses its subject."
+   },
+   "step": {
+    "m": "Today come back with one piece of news.",
+    "f": "Today bring back one number and nothing else."
+   }
+  }
+ },
+ "2": {
+  "name": {
+   "m": "The Man Who Walks In",
+   "f": "The Woman Who Walks In"
+  },
+  "bridge": {
+   "m": "The room is full of people talking. You are not one of them. You go in. Somebody looks. You sit down.",
+   "f": "The room is full of people talking. You are not one of them. You go in. Somebody looks. You sit down."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing in the middle of a strange room.",
+    "f": "A woman sitting in a room that is not hers."
+   },
+   "traits": [
+    {
+     "m": "You talk your way into a room that is not yours.",
+     "f": "You are remembered in a room you were not expected in."
+    },
+    {
+     "m": "Your confidence is not built on permission.",
+     "f": "You have walked into rooms where nobody knew your name and left with a friend."
+    },
+    {
+     "m": "You sit where somebody left a chair.",
+     "f": "You find the one person in the room who is also alone."
+    },
+    {
+     "m": "You speak little and listen much.",
+     "f": "You listen until you know who is being polite and who is not."
+    },
+    {
+     "m": "You leave with the calm you came in with.",
+     "f": "You leave when the useful part is over."
+    },
+    {
+     "m": "You never wait to be introduced.",
+     "f": "You introduce yourself to the person nobody is talking to."
+    },
+    {
+     "m": "The name matters less to you than the talk.",
+     "f": "You remember the face and forget the job title."
+    },
+    {
+     "m": "You find who decides in the room.",
+     "f": "You know which one at the table is not being asked."
+    },
+    {
+     "m": "Strangers become familiar with you quickly.",
+     "f": "People tell you their business in the first ten minutes."
+    },
+    {
+     "m": "You go in for a reason, not for curiosity.",
+     "f": "You go to a room to see one person and leave when you have."
+    },
+    {
+     "m": "Your exit is as orderly as your entrance.",
+     "f": "You say goodnight to the host, not to the room."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will call you an intruder.",
+     "f": "The first question will be who you came with."
+    },
+    {
+     "m": "The room will go quiet when you sit.",
+     "f": "The conversation shifts when you come near the table."
+    },
+    {
+     "m": "Something that is not yours will be answered for.",
+     "f": "The job nobody else wanted will land on you."
+    },
+    {
+     "m": "The request will come for you to leave.",
+     "f": "The invitation will turn out to be for somebody else."
+    },
+    {
+     "m": "Somebody's place will be taken, and paid for.",
+     "f": "They will take you for the one who arranges things."
+    },
+    {
+     "m": "Speaking will be met with silence.",
+     "f": "The useful thing will be said and repeated by somebody else."
+    },
+    {
+     "m": "The room will keep you a stranger.",
+     "f": "Years in the room will still leave you the guest."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, go into one room you were not invited to.",
+     "f": "Today, speak to the person at the edge of the room."
+    },
+    {
+     "m": "This week, find the person who decides.",
+     "f": "This week, learn one person's name and use it."
+    },
+    {
+     "m": "By Sunday, name one room you do not belong in.",
+     "f": "By Sunday, list who made you welcome."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting at work belongs to the people who decide. You are not invited. The talk needs somebody. Go in and listen.",
+     "f": "The training on the third floor is for the other department. The door at the back is open anyway."
+    },
+    "love": {
+     "m": "At home somebody brought people who are not your circle. The evening is not yours. Sit and listen.",
+     "f": "Your husband's work dinner and you know two people there. Find the wife standing by the coats."
+    },
+    "pressure": {
+     "m": "A door shut in your face in a hard week. Somebody said not here. Go back once more.",
+     "f": "The residents' meeting is upstairs and your name is not on the list. Go up and sit at the end."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Room",
+      "f": "The Room"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Shut Door",
+      "f": "The Shut Door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You can talk your way into a room that is not yours and out of it the same way.",
+    "f": "You are in the room you were not asked into, and nobody can say when you left."
+   },
+   "step": {
+    "m": "Today walk into one room that is not yours.",
+    "f": "Today walk into the room you were not asked into."
+   }
+  }
+ },
+ "3": {
+  "name": {
+   "m": "The Plan Made On The Way",
+   "f": "The Plan She Says Out Loud"
+  },
+  "bridge": {
+   "m": "The plan is still on paper. The chance is closing. You moved. The paper is still open.",
+   "f": "The plan is still on paper. The chance is closing. You moved. The paper is still open."
+  },
+  "detail": {
+   "image": {
+    "m": "A man walking with a sheet of paper in his hand.",
+    "f": "A woman closing a door and leaving the page."
+   },
+   "traits": [
+    {
+     "m": "You move before the plan is finished.",
+     "f": "You say the plan out loud and it changes while you say it."
+    },
+    {
+     "m": "The chance is faster than the meeting for you.",
+     "f": "Which part can wait and which cannot is clear to you."
+    },
+    {
+     "m": "You decide on half the information.",
+     "f": "You ask one person and then decide."
+    },
+    {
+     "m": "The paper comes after the movement.",
+     "f": "You have the conversation first and the paper afterwards."
+    },
+    {
+     "m": "You know the hour that cannot wait.",
+     "f": "You know the day the thing has to be decided by."
+    },
+    {
+     "m": "Delay costs you more than a mistake.",
+     "f": "A plan nobody has heard of costs you more than a wrong one."
+    },
+    {
+     "m": "You explain afterwards in two lines.",
+     "f": "You explain it to each person in the words they use."
+    },
+    {
+     "m": "Speed is not against thinking for you.",
+     "f": "You think best with somebody across the table."
+    },
+    {
+     "m": "You get ahead of the people who plan.",
+     "f": "You get the people who plan to agree with you."
+    },
+    {
+     "m": "A lost chance counts as a loss to you.",
+     "f": "A plan nobody carries out counts as lost to you."
+    },
+    {
+     "m": "You move while you are still unsure.",
+     "f": "You start the part that is clear and leave the rest open."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will move wrong and pay.",
+     "f": "You will talk a plan into shape and find nobody to do it."
+    },
+    {
+     "m": "People will call you hasty.",
+     "f": "People will say you change your mind."
+    },
+    {
+     "m": "You will find the chance was not what you saw.",
+     "f": "You will find the person you counted on has left."
+    },
+    {
+     "m": "The paper will come late and people will ask.",
+     "f": "Somebody will want it in writing and you will have nothing to hand over."
+    },
+    {
+     "m": "Somebody meant to come will be left behind.",
+     "f": "A plan made around somebody will reach them."
+    },
+    {
+     "m": "A mistake will be made in something that needed no speed.",
+     "f": "A date will be agreed that you cannot keep."
+    },
+    {
+     "m": "The middle will be stood in alone.",
+     "f": "Nobody else will know what was decided."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, move on the thing that has waited.",
+     "f": "Today, say the plan to the person who has to carry it."
+    },
+    {
+     "m": "This week, ask one question before the next decision.",
+     "f": "This week, ask the one who will do the work."
+    },
+    {
+     "m": "By Sunday, read the plan you skipped.",
+     "f": "By Sunday, put the plan in the words you said it in."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The chance at work is closing while the meeting decides. The date has not been written anywhere. Move on half the information.",
+     "f": "The new rota is a draft on the noticeboard. Say which two days you can take before it is printed."
+    },
+    "love": {
+     "m": "At home the decision that waits will be lost. The talk will not finish. Take the decision.",
+     "f": "The holiday has been talked about since March and no date is set. The week everyone means is the last one in July."
+    },
+    "pressure": {
+     "m": "A wrong move cost you in a hard week. The next chance is in front of you. Move again.",
+     "f": "The deposit is due on the ninth and the sum has not been said in the house. Name the figure at the table tonight."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Move",
+      "f": "The Move"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Chance",
+      "f": "The Chance"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You move before the plan closes, and the chance comes to you quickly.",
+    "f": "The plan is still open when you move, and it shuts behind you."
+   },
+   "step": {
+    "m": "Today move on one thing.",
+    "f": "Today move on one thing while the plan is open."
+   }
+  }
+ },
+ "4": {
+  "name": {
+   "m": "He Moves Without A Word",
+   "f": "She Moves And Tells Nobody"
+  },
+  "bridge": {
+   "m": "You moved yesterday. Nobody knows. The news arrived on its own. People call it nerve.",
+   "f": "You moved yesterday. Nobody knows. The news arrived on its own. People call it nerve."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on the road with nobody watching.",
+    "f": "A woman passing without being seen."
+   },
+   "traits": [
+    {
+     "m": "You move and do not announce it.",
+     "f": "You do the thing and let the credit go where it goes."
+    },
+    {
+     "m": "The news arrives after the movement.",
+     "f": "People find out from the result, not from you."
+    },
+    {
+     "m": "You let people work it out.",
+     "f": "You wait to be asked before you explain."
+    },
+    {
+     "m": "Talk comes after the move, not before.",
+     "f": "Being seen doing it beats being heard saying it."
+    },
+    {
+     "m": "You leave the steps unexplained.",
+     "f": "You have done a whole job and nobody knew it was happening."
+    },
+    {
+     "m": "You stay quiet in the meeting.",
+     "f": "You say nothing in the meeting and do it afterwards."
+    },
+    {
+     "m": "The work is clearer to you than the words.",
+     "f": "Handed the thing beats being told about it."
+    },
+    {
+     "m": "You hide the movement until it is done.",
+     "f": "You keep the plan in a drawer and not in a conversation."
+    },
+    {
+     "m": "You do not ask approval for what you did.",
+     "f": "You have done things without asking and told nobody after."
+    },
+    {
+     "m": "Calm is not weakness in you.",
+     "f": "Your quiet is taken for agreement and is not."
+    },
+    {
+     "m": "You go through and then tell it.",
+     "f": "You tell the story only when it is worth telling."
+    }
+   ],
+   "chals": [
+    {
+     "m": "They will call it running away.",
+     "f": "People will think you did nothing."
+    },
+    {
+     "m": "People will be surprised by something you did.",
+     "f": "The silence will hurt somebody."
+    },
+    {
+     "m": "Something nobody knew you began will be answered for.",
+     "f": "The thanks will go to you for the wrong thing."
+    },
+    {
+     "m": "They will ask why you kept it quiet.",
+     "f": "The question will be why you never told them."
+    },
+    {
+     "m": "A place will be taken and no thanks will come.",
+     "f": "The work will be noticed after somebody else mentions it."
+    },
+    {
+     "m": "It will be said you are not working.",
+     "f": "Somebody will decide you have no ambition."
+    },
+    {
+     "m": "The thing that mattered will go unsaid.",
+     "f": "The moment it needed saying will pass in silence."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, do one thing and keep it quiet.",
+     "f": "Today, do the thing and let somebody else report it."
+    },
+    {
+     "m": "This week, tell only the person who needs to know.",
+     "f": "This week, tell one person what you actually did."
+    },
+    {
+     "m": "By Sunday, name what you did not announce.",
+     "f": "By Sunday, note what you did and nobody saw."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you moved on something and people are asking who did it. Nobody saw it happen. Hold the line.",
+     "f": "The invoice folder has been a mess since the new system. Sort it on Saturday when the floor is empty."
+    },
+    "love": {
+     "m": "At home you did something and nobody saw. The news will not arrive. Leave it.",
+     "f": "The tap in the bathroom has dripped for a month. Change the washer and put the old one in the bin."
+    },
+    "pressure": {
+     "m": "An old quiet move comes back in a hard week. Somebody wants an answer. Take the next step.",
+     "f": "The transfer came through on Tuesday. Nobody at the table has been told."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Quiet Move",
+      "f": "The Quiet Move"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Silence",
+      "f": "The Silence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You move fast and tell nobody, and the news reaches them after it is done.",
+    "f": "You do the thing in the morning, and the telling of it reaches the team by afternoon."
+   },
+   "step": {
+    "m": "Today do one thing and do not say it.",
+    "f": "Today do one thing and let the telling find its own hour."
+   }
+  }
+ },
+ "5": {
+  "name": {
+   "m": "The Speed Nobody Asked For",
+   "f": "The Week She Does Not Stop"
+  },
+  "bridge": {
+   "m": "The decision was quick. The result came. Somebody said reckless. You keep walking.",
+   "f": "The decision was quick. The result came. Somebody said reckless. You keep walking."
+  },
+  "detail": {
+   "image": {
+    "m": "A man walking on with the talk behind him.",
+    "f": "A woman closing a door on a sentence."
+   },
+   "traits": [
+    {
+     "m": "Your speed is read as recklessness.",
+     "f": "The even temper is taken for coldness."
+    },
+    {
+     "m": "You keep walking after the words.",
+     "f": "You finish the thing while they are still arguing about it."
+    },
+    {
+     "m": "A word does not stop the movement.",
+     "f": "You have been called cold and gone on cooking the dinner."
+    },
+    {
+     "m": "You carry the result of your decision alone.",
+     "f": "You take the blame for a decision that was shared."
+    },
+    {
+     "m": "The explanation comes later for you.",
+     "f": "Doing the next thing well beats arguing about the last."
+    },
+    {
+     "m": "You hear it and continue.",
+     "f": "You hear what they say and keep the same face."
+    },
+    {
+     "m": "The result is more honest than the opinion to you.",
+     "f": "Being judged by what is finished suits you."
+    },
+    {
+     "m": "You rarely defend yourself.",
+     "f": "You have stood in a kitchen being told off and said nothing back."
+    },
+    {
+     "m": "You learn from the mistake quickly.",
+     "f": "The lesson stays and the argument goes."
+    },
+    {
+     "m": "The next move makes people forget the last one.",
+     "f": "The next good week makes them forget the last bad one."
+    },
+    {
+     "m": "You stay standing in front of the words.",
+     "f": "You go to bed without settling it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will be called reckless in front of people.",
+     "f": "The word hard will be used in front of people."
+    },
+    {
+     "m": "You will lose somebody who stood with you.",
+     "f": "Somebody who stood with you will stop calling."
+    },
+    {
+     "m": "A quick decision will come back to you.",
+     "f": "A decision you made for the family will come back to you."
+    },
+    {
+     "m": "An apology will be wanted from you.",
+     "f": "You will be asked to say sorry for being right."
+    },
+    {
+     "m": "A mistake will be made that cannot be repaired.",
+     "f": "Somebody will be lost over a thing you did well."
+    },
+    {
+     "m": "The word will stay stuck for years.",
+     "f": "Years later the word will still be in use."
+    },
+    {
+     "m": "The slowing down will be regretted once.",
+     "f": "Stopping to explain will cost you the hour."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, hold one decision and do not defend it.",
+     "f": "Today, let one hard word go past you."
+    },
+    {
+     "m": "This week, ask somebody who saw the result.",
+     "f": "This week, ask somebody who was in the room."
+    },
+    {
+     "m": "By Sunday, count what the speed bought you.",
+     "f": "By Sunday, count what the week cost and what it bought."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work your decision was called reckless. The result is not in yet. Stay with it.",
+     "f": "Two of them are arguing about who is behind on the orders. Keep filling the trays until the last one is done."
+    },
+    "love": {
+     "m": "At home somebody said a hard thing about your decision. The words are still in the room. Close the subject.",
+     "f": "Your mother-in-law says the soup is thin in front of everyone. Finish serving and sit down with your plate."
+    },
+    "pressure": {
+     "m": "A mistake from years ago came back in a hard week. People remember it. Explain in two lines.",
+     "f": "The March complaint is back on the desk with a new date. Answer the same three lines again, calmly."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Word",
+      "f": "The Word"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Judgement",
+      "f": "The Judgement"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "Your speed gets read as recklessness, and you keep walking.",
+    "f": "Somebody calls the speed reckless in front of the team, and you keep the pace you had."
+   },
+   "step": {
+    "m": "Today keep going on one decision.",
+    "f": "Today keep the pace when somebody calls it reckless."
+   }
+  }
+ },
+ "6": {
+  "name": {
+   "m": "The Man At The Wall",
+   "f": "The Woman At The Wall"
+  },
+  "bridge": {
+   "m": "People stand in front of a wall. You see a gap. Somebody says there is none. You step closer.",
+   "f": "People stand in front of a wall. You see a gap. Somebody says there is none. You step closer."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his hand flat on a wall.",
+    "f": "A woman walking a wall with one finger."
+   },
+   "traits": [
+    {
+     "m": "You see the door before anybody draws it.",
+     "f": "You hear about the way in from somebody standing there."
+    },
+    {
+     "m": "A wall is not an ending to you.",
+     "f": "You go round a thing by asking, not by pushing."
+    },
+    {
+     "m": "You come close and touch before you decide.",
+     "f": "You talk to the person who has been at the wall longest."
+    },
+    {
+     "m": "People say there is nothing and you keep looking.",
+     "f": "People say it cannot be done and you go and ask somebody else."
+    },
+    {
+     "m": "You know a wall from a shut door.",
+     "f": "You know the difference between a no and a not yet."
+    },
+    {
+     "m": "Your hand knows before your eye.",
+     "f": "Your ear catches the one person who knows a way."
+    },
+    {
+     "m": "You go round a thing one extra time.",
+     "f": "You go back and ask the same question differently."
+    },
+    {
+     "m": "A small gap is enough for you.",
+     "f": "One person saying yes is enough for you."
+    },
+    {
+     "m": "You ask the person standing there one question.",
+     "f": "You ask the one who has given up."
+    },
+    {
+     "m": "A dead end costs you time.",
+     "f": "A wrong question costs you a week."
+    },
+    {
+     "m": "You look for the opening, not the agreement.",
+     "f": "You look for who can open it, not for permission."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The wall will have no door in it when you get close.",
+     "f": "Somebody who cannot help will be asked."
+    },
+    {
+     "m": "A blank wall will wear you out.",
+     "f": "The asking will go on after the answer has come."
+    },
+    {
+     "m": "People will call it wasted time.",
+     "f": "The office will think you are bothering them."
+    },
+    {
+     "m": "The gap will be found filled with stone.",
+     "f": "The way in will turn out to be closed since last year."
+    },
+    {
+     "m": "A thing that is not a door will be touched.",
+     "f": "A maybe will be taken for a yes."
+    },
+    {
+     "m": "The coming back will be empty-handed.",
+     "f": "The coming home will be with nothing and you will say so."
+    },
+    {
+     "m": "They will laugh at your hand on the wall.",
+     "f": "Somebody will laugh at you for asking again."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, touch the wall.",
+     "f": "Today, ask one person who has been there longer."
+    },
+    {
+     "m": "This week, go round the place one extra time.",
+     "f": "This week, put the same question another way."
+    },
+    {
+     "m": "By Sunday, write down the gap you found.",
+     "f": "By Sunday, name who told you the way in."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The road closed in front of the team at work. Everybody is standing. Look for another opening.",
+     "f": "The permit has been refused twice at the same window. Ask the man who has been in the queue longest."
+    },
+    "love": {
+     "m": "At home a door shut between people. Somebody is set on it. Look for other words.",
+     "f": "Your brother has not spoken to your father since June. Your aunt knows what was said at the funeral."
+    },
+    "pressure": {
+     "m": "The wall in front of you has been shut for years. Somebody said there is no point. Put your hand on it.",
+     "f": "The loan file has sat at the bank since spring. Go in and ask for the woman who signed the last letter."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Wall",
+      "f": "The Wall"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Hand",
+      "f": "The Hand"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see the opening before anybody agrees the wall has one, and you go through.",
+    "f": "The wall has a way through it long before the room votes on the wall."
+   },
+   "step": {
+    "m": "Today put your hand on one wall.",
+    "f": "Today put your hand on the wall and find the way through."
+   }
+  }
+ },
+ "7": {
+  "name": {
+   "m": "The One Who Goes First",
+   "f": "The One Who Walks Ahead"
+  },
+  "bridge": {
+   "m": "The road is empty. Nobody is ready. You walked. People will come later.",
+   "f": "The road is empty. Nobody is ready. You walked. People will come later."
+  },
+  "detail": {
+   "image": {
+    "m": "A man alone on an empty road.",
+    "f": "A woman alone in the first light."
+   },
+   "traits": [
+    {
+     "m": "You walk first and wait for nobody.",
+     "f": "You go first and then stand at the turn until the others come."
+    },
+    {
+     "m": "Being alone on the road is not a problem to you.",
+     "f": "You would rather be on the road than in the argument about it."
+    },
+    {
+     "m": "You know how to go before the group is ready.",
+     "f": "You start the thing the family is still discussing."
+    },
+    {
+     "m": "Your step needs no applause.",
+     "f": "You have never asked anybody to come with you."
+    },
+    {
+     "m": "You leave a mark on the road.",
+     "f": "You leave a light on for whoever comes behind."
+    },
+    {
+     "m": "Fear arrives after you have walked.",
+     "f": "The fear comes at the door, not on the road."
+    },
+    {
+     "m": "You return and tell whoever is left.",
+     "f": "You describe the road so somebody else can take it."
+    },
+    {
+     "m": "Company is not a condition for movement to you.",
+     "f": "You would rather go alone than wait a week."
+    },
+    {
+     "m": "The difference between alone and cut off is clear to you.",
+     "f": "You know which of the ones behind you will actually come."
+    },
+    {
+     "m": "You walk in the hour people spend talking.",
+     "f": "You do the first part while the house is asleep."
+    },
+    {
+     "m": "You take the first step alone.",
+     "f": "You take the first step and it is always the quiet one."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will answer for walking alone.",
+     "f": "The question will come: why did you not wait."
+    },
+    {
+     "m": "Fear will come halfway with nobody beside you.",
+     "f": "The doubt will come at the point of no return."
+    },
+    {
+     "m": "They will say you left them behind.",
+     "f": "You will be told you went without them."
+    },
+    {
+     "m": "You will arrive before anybody is ready.",
+     "f": "You will get there first and have nobody to tell."
+    },
+    {
+     "m": "A mistake will be made with nobody to warn you.",
+     "f": "A wrong turn will be yours to find out about alone."
+    },
+    {
+     "m": "The people you left will have taken another road.",
+     "f": "They will have chosen another way by the time you are back."
+    },
+    {
+     "m": "The aloneness will be felt more than once.",
+     "f": "The quiet will get heavy some evenings."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, take the first step before anybody is ready.",
+     "f": "Today, do the first part before anybody is up."
+    },
+    {
+     "m": "This week, return and tell one person.",
+     "f": "This week, leave a light on for whoever follows."
+    },
+    {
+     "m": "By Sunday, see who followed.",
+     "f": "By Sunday, note who came after you and who did not."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the project needs somebody to start. Nobody raises a hand. Start alone.",
+     "f": "The shop has no one to open it on Sunday. Two people have said they are busy."
+    },
+    "love": {
+     "m": "At home the decision needs somebody to go first. Nobody wants to move. Go first.",
+     "f": "The family has argued about the care home for a year. Go and see it yourself on Thursday."
+    },
+    "pressure": {
+     "m": "The road is long and nobody is with you. Fear comes in the middle. Keep going to the last mark.",
+     "f": "The night bus leaves at half four and the road is dark. Your bag is by the door already."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Road",
+      "f": "The Road"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "Being Alone",
+      "f": "Being Alone"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You go first alone, and people follow later.",
+    "f": "You go first with nobody behind you, and the others come when the way is clear."
+   },
+   "step": {
+    "m": "Today take the first step alone.",
+    "f": "Today take the first step with nobody behind you."
+   }
+  }
+ },
+ "8": {
+  "name": {
+   "m": "The Map In His Hand",
+   "f": "The Map In Her Hand"
+  },
+  "bridge": {
+   "m": "You came back from the road. You have paper. People read it. You explain the line.",
+   "f": "You came back from the road. You have paper. People read it. You explain the line."
+  },
+  "detail": {
+   "image": {
+    "m": "A man spreading a map on a table.",
+    "f": "A woman drawing a line in the air."
+   },
+   "traits": [
+    {
+     "m": "A map comes back with you, not a story.",
+     "f": "What you bring back is directions, not a story."
+    },
+    {
+     "m": "The line is clearer than the words to you.",
+     "f": "The turn people always miss is the one you know."
+    },
+    {
+     "m": "You draw what you saw on paper.",
+     "f": "You walk the way once with them before they go alone."
+    },
+    {
+     "m": "You mark the wrong road too.",
+     "f": "You tell them the road that does not work."
+    },
+    {
+     "m": "People walk behind your drawing.",
+     "f": "People come to you before they set out."
+    },
+    {
+     "m": "You leave marks on the paper.",
+     "f": "You tell people which way you got wrong last time."
+    },
+    {
+     "m": "A map is a road to you, not a picture.",
+     "f": "A direction is only good to you if somebody can follow it."
+    },
+    {
+     "m": "You explain the line in a minute.",
+     "f": "Walking it with somebody beats explaining it."
+    },
+    {
+     "m": "The map is fixed after every trip.",
+     "f": "You ask whoever went after you how it went."
+    },
+    {
+     "m": "You can shorten the road for somebody else.",
+     "f": "The shorter way is yours to give away."
+    },
+    {
+     "m": "Paper is more honest than memory to you.",
+     "f": "You write it down because you have been misquoted before."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A wrong map will be followed once.",
+     "f": "Somebody will be sent the wrong way once."
+    },
+    {
+     "m": "Your drawing will be called unclear.",
+     "f": "Your directions will be called no sense at all."
+    },
+    {
+     "m": "An important turn will go unmarked.",
+     "f": "The turn that matters will be left out."
+    },
+    {
+     "m": "Somebody will walk behind you and lose the way.",
+     "f": "Somebody will follow your way and lose a day."
+    },
+    {
+     "m": "The road will change after you drew it.",
+     "f": "Directions will be given to a place that has moved."
+    },
+    {
+     "m": "The correcting of it will wear you out.",
+     "f": "Three redrawings will happen for one person."
+    },
+    {
+     "m": "They will ask you for another map.",
+     "f": "They will ask you again and you will draw it again."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, put the road on one sheet of paper.",
+     "f": "Today, draw the way for somebody who is going."
+    },
+    {
+     "m": "This week, explain the line to one person in a minute.",
+     "f": "This week, tell one person the turn to avoid."
+    },
+    {
+     "m": "By Sunday, redraw the part that failed.",
+     "f": "By Sunday, cross out the part that did not work."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "You came back from a job and people want the road. The questions start. Draw the line.",
+     "f": "The new girl starts Monday and nobody has shown her the system. Leave a sheet with the three screens she needs."
+    },
+    "love": {
+     "m": "At home somebody is lost in a decision. They do not know where to start. Draw them two steps.",
+     "f": "Your cousin is moving flats and does not know where to start. Take her the first two boxes."
+    },
+    "pressure": {
+     "m": "The map you carry has a wrong turn. Somebody walked it and lost the way. Correct it.",
+     "f": "The route you gave last time sent them an hour out. Ring and put the right junction in."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Map",
+      "f": "The Map"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Line",
+      "f": "The Line"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You come back from the road with a map that works for somebody else.",
+    "f": "What you bring back from the road is a way for somebody else to walk it."
+   },
+   "step": {
+    "m": "Today draw one line.",
+    "f": "Today leave one line somebody else can follow."
+   }
+  }
+ },
+ "9": {
+  "name": {
+   "m": "He Reads A Room",
+   "f": "She Knows Who Decides"
+  },
+  "bridge": {
+   "m": "You walked into the room. Your eye went round once. You knew who decides. Somebody was still introducing himself.",
+   "f": "You walked into the room. Your eye went round once. You knew who decides. Somebody was still introducing himself."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at the edge of a room, watching hands.",
+    "f": "A woman at the edge of a table, watching faces."
+   },
+   "traits": [
+    {
+     "m": "Your eye goes round the room once.",
+     "f": "You know before the food is served who is not speaking to whom."
+    },
+    {
+     "m": "You know who decides before the meeting starts.",
+     "f": "The one being managed is the one you spot."
+    },
+    {
+     "m": "Hands tell you more than words.",
+     "f": "Faces tell you more than the talk does."
+    },
+    {
+     "m": "You notice who is not speaking.",
+     "f": "You see which two in the room have fallen out."
+    },
+    {
+     "m": "You sit where you can see the door.",
+     "f": "You sit next to whoever is being left out."
+    },
+    {
+     "m": "A room tells you its order in a second.",
+     "f": "You know within a minute who is unhappy."
+    },
+    {
+     "m": "You watch what people do with their chairs.",
+     "f": "You watch who people look at before they answer."
+    },
+    {
+     "m": "You hear the pause before the answer.",
+     "f": "You hear the half-second before somebody lies."
+    },
+    {
+     "m": "Small movements reach you first.",
+     "f": "A change in a voice reaches you first."
+    },
+    {
+     "m": "Nobody has to tell you who matters.",
+     "f": "Nobody has to tell you who is being left out."
+    },
+    {
+     "m": "You leave knowing who runs the place.",
+     "f": "You leave knowing what happened after the room emptied."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will read a room wrong once and pay.",
+     "f": "You will read a face wrong and act on it."
+    },
+    {
+     "m": "Somebody will catch you looking.",
+     "f": "Your watching will be noticed."
+    },
+    {
+     "m": "Somebody will ask how you knew.",
+     "f": "Somebody will ask who told you."
+    },
+    {
+     "m": "You will trust a face that was acting.",
+     "f": "Manners will pass for kindness and you will believe it."
+    },
+    {
+     "m": "People will call you calculating.",
+     "f": "Somebody will call you nosy to your face."
+    },
+    {
+     "m": "The one who said nothing will be missed.",
+     "f": "The one who slipped out will not be noticed until later."
+    },
+    {
+     "m": "What your look gave away will be answered for.",
+     "f": "Your face will show what you understood."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, name who decides in the first room you enter.",
+     "f": "Today, speak to the one who has said nothing."
+    },
+    {
+     "m": "This week, watch a table for ten minutes.",
+     "f": "This week, notice who is being managed."
+    },
+    {
+     "m": "By Sunday, write what the room told you.",
+     "f": "By Sunday, mark who was left out."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting at work is full of talk and the decision is not with the talkers. The agenda has two items left and no time for either. Name the one who decides.",
+     "f": "Four people at the table and the talk stops when you come in. Sit beside the one who has said nothing."
+    },
+    "love": {
+     "m": "The evening at home turned and nobody said why. The quiet in the room is new. Read the faces before you answer.",
+     "f": "The Eid visit and your aunt has been in the kitchen since noon. Two of them have not asked her to sit."
+    },
+    "pressure": {
+     "m": "A wrong reading cost you in an important room. The next room is the same shape as the last one. Read the next room first.",
+     "f": "The tone changed when the name came up. Say the name again and watch who looks away."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Reading",
+      "f": "The Reading"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Eyes",
+      "f": "The Eyes"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read a room in one look and know who holds the decision.",
+    "f": "One look at the room and you know which name the decision belongs to."
+   },
+   "step": {
+    "m": "Today read one room before you speak.",
+    "f": "Today read the room before you sit down."
+   }
+  }
+ },
+ "10": {
+  "name": {
+   "m": "The Question Nobody Wanted",
+   "f": "The Question Left Unasked"
+  },
+  "bridge": {
+   "m": "The meeting was going well. Somebody asked the easy questions. You asked another one. Nobody said anything for a moment.",
+   "f": "The meeting was going well. Somebody asked the easy questions. You asked another one. Nobody said anything for a moment."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with his mouth shut in a room of talkers.",
+    "f": "A woman putting one question on the table."
+   },
+   "traits": [
+    {
+     "m": "You ask what the room was stepping round.",
+     "f": "You raise the thing everybody agreed to leave alone."
+    },
+    {
+     "m": "Silence does not frighten you.",
+     "f": "You can wait out a silence longer than most."
+    },
+    {
+     "m": "The easy question is not yours to ask.",
+     "f": "The thing people will talk about afterwards is what you raise."
+    },
+    {
+     "m": "You wait for the answer with everybody else.",
+     "f": "You do not fill the pause with another question."
+    },
+    {
+     "m": "You put the doubt on the table.",
+     "f": "You say the doubt in plain words."
+    },
+    {
+     "m": "You ask once and let it stand.",
+     "f": "You leave the question in the room and go to bed."
+    },
+    {
+     "m": "You say the line others crossed out.",
+     "f": "You read out the part that was deleted."
+    },
+    {
+     "m": "Your question is short.",
+     "f": "You put it in one sentence."
+    },
+    {
+     "m": "You take the quiet after it as an answer.",
+     "f": "What they do not say is where the answer is."
+    },
+    {
+     "m": "You want the fact, not the comfort.",
+     "f": "You would rather be told the truth than be reassured."
+    },
+    {
+     "m": "The money is where your question goes.",
+     "f": "Who is paying for it is what you want to know."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The room will blame you for the silence.",
+     "f": "The evening will be called ruined and your name on it."
+    },
+    {
+     "m": "The next meeting will go on without you.",
+     "f": "The next one will happen without you."
+    },
+    {
+     "m": "Somebody will answer with a joke.",
+     "f": "Somebody will laugh it off and change the subject."
+    },
+    {
+     "m": "The asking will land at the wrong hour.",
+     "f": "The asking will happen in front of the wrong person."
+    },
+    {
+     "m": "Your question will be read as an attack.",
+     "f": "It will be taken as an accusation."
+    },
+    {
+     "m": "An answer you did not want will come back.",
+     "f": "The answer will come and you will wish it had not."
+    },
+    {
+     "m": "They will ask you to stay quiet next time.",
+     "f": "Somebody will tell you to leave it alone."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, ask the question you have been holding.",
+     "f": "Today, ask it for the person who cannot."
+    },
+    {
+     "m": "This week, ask one question and wait for the answer.",
+     "f": "This week, let the silence run its length."
+    },
+    {
+     "m": "By Sunday, note what the question changed.",
+     "f": "By Sunday, count what the answer cost."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The plan at work has everyone nodding and one thing is not explained. The numbers on the screen have not been checked by anybody. Ask about the unexplained thing.",
+     "f": "The budget line called other has never been read out. Ask what is in it before the meeting closes."
+    },
+    "love": {
+     "m": "At home the talk stays on the surface and something sits underneath. The food is going cold while the real thing waits. Ask the question under it.",
+     "f": "The dinner stays on the weather and the school run. Say the money part once and let it sit."
+    },
+    "pressure": {
+     "m": "Your question angered somebody in an important room. The room has not forgotten it and neither have you. Ask it again later, quietly.",
+     "f": "The holiday money was left hanging in April. Put the question on the table tonight."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Silence",
+      "f": "The Silence"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask the question that stops the room, and then you keep quiet.",
+    "f": "The question goes in, the room stops, and you leave the quiet alone."
+   },
+   "step": {
+    "m": "Today ask one question and stop.",
+    "f": "Today ask the one question and let the quiet stay."
+   }
+  }
+ },
+ "11": {
+  "name": {
+   "m": "The One Who Leaves Early",
+   "f": "The One Who Leaves First"
+  },
+  "bridge": {
+   "m": "The meeting went on. The same point came round again. You got to your feet. Somebody raised his head. You were through the door.",
+   "f": "The meeting went on. The same point came round again. You got to your feet. Somebody raised his head. You were through the door."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing up while the table is still talking.",
+    "f": "A woman with her hand already on the door."
+   },
+   "traits": [
+    {
+     "m": "You leave when the talk starts repeating.",
+     "f": "You go when the useful part is finished."
+    },
+    {
+     "m": "Your time has a price you know.",
+     "f": "You can say what an evening is worth."
+    },
+    {
+     "m": "You stand up without a speech.",
+     "f": "You are at the door with your coat on while the talk goes on."
+    },
+    {
+     "m": "The door is always an option to you.",
+     "f": "You always know where your coat is."
+    },
+    {
+     "m": "Your goodbye is short.",
+     "f": "You say goodnight to the one who will notice."
+    },
+    {
+     "m": "You go while the meeting still has breath.",
+     "f": "The plates are still stacked when you leave."
+    },
+    {
+     "m": "A long meeting costs you more than a short one.",
+     "f": "A late evening costs you the next morning."
+    },
+    {
+     "m": "Staying to be seen is not your habit.",
+     "f": "You have never stayed to be counted."
+    },
+    {
+     "m": "Your exit is quiet.",
+     "f": "You are out of the room before the plates are cleared."
+    },
+    {
+     "m": "You know the moment the decision is done.",
+     "f": "You know when a conversation has said all it will say."
+    },
+    {
+     "m": "The hour you saved stays yours.",
+     "f": "The hour you get back is the best part of the evening."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will call you rude for leaving.",
+     "f": "You will be told you never stay."
+    },
+    {
+     "m": "The decision will be taken after you go.",
+     "f": "The thing will be decided in the kitchen after you leave."
+    },
+    {
+     "m": "Somebody will keep your chair and not your vote.",
+     "f": "Your chair will be kept and your view will not."
+    },
+    {
+     "m": "You will leave before the important part once.",
+     "f": "You will miss the one thing that mattered."
+    },
+    {
+     "m": "People will say you do not care.",
+     "f": "They will read it as not wanting to be there."
+    },
+    {
+     "m": "You will hear about it the next morning.",
+     "f": "What was said about you will reach you the next day."
+    },
+    {
+     "m": "A room that needed holding will be walked out of.",
+     "f": "A room that needed you to stay will be left."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, leave one talk at the point it repeats.",
+     "f": "Today, go when the useful part is over."
+    },
+    {
+     "m": "This week, leave one room before the end.",
+     "f": "This week, be home by the hour you said."
+    },
+    {
+     "m": "By Sunday, add up the hours you kept.",
+     "f": "By Sunday, add up the evenings you got back."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting at work ran long and the decision moved to tomorrow. Two people are already looking at their phones. Close the meeting and go.",
+     "f": "The training video is on its third repeat and the room is half asleep. Take your bag and go at the break."
+    },
+    "love": {
+     "m": "At home a small thing kept the evening going. The evening has one good hour left in it. Stay five more minutes.",
+     "f": "The wedding talk has gone round twice and the tea is cold. The bride's mother is still standing by the door."
+    },
+    "pressure": {
+     "m": "You left an important room early and the decision was taken without you. The note in your bag is out of date. Find out what was decided.",
+     "f": "The shift handover ran past six and the last bus goes at quarter past. Finish the note and leave."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Hour",
+      "f": "The Hour"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Door",
+      "f": "The Door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave a room before it ends, and you keep your hours.",
+    "f": "The meeting is still going when you stand up, and nobody counts your hours but you."
+   },
+   "step": {
+    "m": "Today leave one meeting early.",
+    "f": "Today leave one meeting before it ends."
+   }
+  }
+ },
+ "12": {
+  "name": {
+   "m": "The Man They Blame",
+   "f": "The Woman They Blame"
+  },
+  "bridge": {
+   "m": "You brought the news. People acted on it. The result came out wrong. Somebody is asking who said it.",
+   "f": "You brought the news. People acted on it. The result came out wrong. Somebody is asking who said it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a folded note in his hand.",
+    "f": "A woman standing in front of a table of questioners."
+   },
+   "traits": [
+    {
+     "m": "You name your source when you speak.",
+     "f": "You say the name before the news, every time."
+    },
+    {
+     "m": "The news arrives with its weight.",
+     "f": "You know how a sentence will land before you say it."
+    },
+    {
+     "m": "You say what you heard and from whom.",
+     "f": "You tell it as it was told to you and no further."
+    },
+    {
+     "m": "A wrong result comes back to you.",
+     "f": "You go back and correct it yourself."
+    },
+    {
+     "m": "You pass on nothing you cannot stand behind.",
+     "f": "You check it with one other person before it goes anywhere."
+    },
+    {
+     "m": "You keep the chain of the story.",
+     "f": "The order of who told whom is clear to you."
+    },
+    {
+     "m": "You answer for the words you carried.",
+     "f": "The blame lands on you for a sentence you only repeated."
+    },
+    {
+     "m": "You check the news once before it leaves you.",
+     "f": "You ring the person it is about before you tell it."
+    },
+    {
+     "m": "You take the blame without spreading it.",
+     "f": "It stops with you and goes no further."
+    },
+    {
+     "m": "The message and the messenger are one for you.",
+     "f": "The blame is better than leaving it wrong."
+    },
+    {
+     "m": "You correct the news as fast as you gave it.",
+     "f": "You correct it the same day you said it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Untrue news will travel with you.",
+     "f": "A thing that was not true will be repeated."
+    },
+    {
+     "m": "Somebody will blame the messenger.",
+     "f": "The person it was about will stop speaking to you."
+    },
+    {
+     "m": "A friend will be lost over a sentence.",
+     "f": "Somebody will be lost over a thing you passed on."
+    },
+    {
+     "m": "The request will come to name a name.",
+     "f": "The name will be asked for and you will give it."
+    },
+    {
+     "m": "The news will grow after it leaves you.",
+     "f": "The sentence will get bigger after it leaves you."
+    },
+    {
+     "m": "A source that was wrong will be defended.",
+     "f": "Somebody who was wrong will be stood by."
+    },
+    {
+     "m": "People will stop telling you things.",
+     "f": "After that nobody will tell you anything."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, put the source in the same sentence as the news.",
+     "f": "Today, say who told you before you say what."
+    },
+    {
+     "m": "This week, name where you heard it.",
+     "f": "This week, correct one thing you passed on."
+    },
+    {
+     "m": "By Sunday, tot up what your news set off.",
+     "f": "By Sunday, name who was hurt by a sentence."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you carried news and the team acted on it. The result is not what they said. Name the source.",
+     "f": "The delivery note has the wrong quantity and the store has already acted on it. Ring the depot and name the clerk who wrote it."
+    },
+    "love": {
+     "m": "At the table a sentence arrived wrong and somebody took it badly. The table has gone quiet at the wrong moment. Fix it in your own words.",
+     "f": "A sentence from your mother was passed round the family and arrived changed. The version at the funeral was not what she said."
+    },
+    "pressure": {
+     "m": "Incomplete news you brought cost people work. The gap is in the middle of the page. Admit the gap.",
+     "f": "The report you passed on had a page missing and two people worked from it. Go back to both and say which page."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The News",
+      "f": "The News"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Weight",
+      "f": "The Weight"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You carry the weight of every piece of news you pass on.",
+    "f": "Every piece of news you pass on is weight you carry after it has been used."
+   },
+   "step": {
+    "m": "Today give the source with the news.",
+    "f": "Today name where the news came from."
+   }
+  }
+ },
+ "13": {
+  "name": {
+   "m": "Selling The Idea",
+   "f": "The Sale Before The Work"
+  },
+  "bridge": {
+   "m": "The idea was still new. Somebody said present it. You did. Somebody got excited. You were not ready.",
+   "f": "The idea was still new. Somebody said present it. You did. Somebody got excited. You were not ready."
+  },
+  "detail": {
+   "image": {
+    "m": "A man drawing a shape in the air.",
+    "f": "A woman talking with both hands open."
+   },
+   "traits": [
+    {
+     "m": "You talk about the idea before it is ready.",
+     "f": "You talk about the idea in the kitchen before it has a name."
+    },
+    {
+     "m": "Your excitement is faster than your plan.",
+     "f": "You get other people excited and then go quiet."
+    },
+    {
+     "m": "You can make people see it.",
+     "f": "You can make a person see it and want it."
+    },
+    {
+     "m": "The first version leaves your mouth whole.",
+     "f": "The first telling is always better than the first try."
+    },
+    {
+     "m": "You promise the shape, not the details.",
+     "f": "You describe it well enough that somebody else offers to build it."
+    },
+    {
+     "m": "You sell the road you have not walked.",
+     "f": "You get a person to agree before you know if it works."
+    },
+    {
+     "m": "People believe you before the proof.",
+     "f": "People take your word for it and are usually right."
+    },
+    {
+     "m": "You draw the thing in the air.",
+     "f": "You sketch it on the back of a receipt."
+    },
+    {
+     "m": "Your words make a room lean forward.",
+     "f": "Your voice changes when the idea is good."
+    },
+    {
+     "m": "You build after the applause.",
+     "f": "You go home and start on the part you described."
+    },
+    {
+     "m": "You are honest about what is not built.",
+     "f": "You tell them which part is still only talk."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will promise more than you can make.",
+     "f": "You will promise a thing you cannot make alone."
+    },
+    {
+     "m": "Somebody will want it on Monday.",
+     "f": "Somebody will ask for it before the week is out."
+    },
+    {
+     "m": "The idea will arrive before the work.",
+     "f": "The picture will be finished before the thing is."
+    },
+    {
+     "m": "They will hold you to your own picture.",
+     "f": "They will hold you to the version you drew."
+    },
+    {
+     "m": "People will be disappointed by the real thing.",
+     "f": "The real one will be smaller than the one you described."
+    },
+    {
+     "m": "You will sell something you cannot finish.",
+     "f": "You will talk somebody into paying for it."
+    },
+    {
+     "m": "Your excitement will cost you a night.",
+     "f": "The building of it will keep you up."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, show one idea and say what is not built.",
+     "f": "Today, say which part is only talk."
+    },
+    {
+     "m": "This week, show the idea to one person only.",
+     "f": "This week, build the smallest part you described."
+    },
+    {
+     "m": "By Sunday, list what you promised and what exists.",
+     "f": "By Sunday, write the two lists side by side."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The idea was said at work before it was ready. Somebody asked for a date. Write down what you promised.",
+     "f": "The idea was described at the interview and the drawing is still rough. Two of them have already told their manager it works."
+    },
+    "love": {
+     "m": "At home an idea was told at the table and somebody's face lit up. The table is still warm and the plates are not cleared. Draw the first step.",
+     "f": "Your sister's plan for the shop was described at dinner. Sketch the opening week on the back of a receipt."
+    },
+    "pressure": {
+     "m": "You promised an idea before it was ready and somebody is asking now. The date on the email is three weeks old. Build the part you promised.",
+     "f": "You promised a date in June and the plan is still on one page. The date is on the whiteboard in the hall."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Idea",
+      "f": "The Idea"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Promise",
+      "f": "The Promise"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sell the idea before it is built, and the excitement runs ahead of the work.",
+    "f": "The idea is sold in the room while the work is still a drawing, and the room is ahead of the work."
+   },
+   "step": {
+    "m": "Today present one idea and one gap.",
+    "f": "Today show one idea and the gap beside it."
+   }
+  }
+ },
+ "14": {
+  "name": {
+   "m": "The Narrow Road",
+   "f": "The Road She Takes"
+  },
+  "bridge": {
+   "m": "The narrow road is in front of you. Somebody says take the wide one. You went into the narrow. One step, then the next.",
+   "f": "The narrow road is in front of you. Somebody says take the wide one. You went into the narrow. One step, then the next."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on a thin path between two walls.",
+    "f": "A woman stepping through a gap in a fence."
+   },
+   "traits": [
+    {
+     "m": "You take the road nobody else uses.",
+     "f": "You go the long way on purpose and can say why."
+    },
+    {
+     "m": "The wide road looks slow to you.",
+     "f": "You would rather walk a mile than stand in a queue."
+    },
+    {
+     "m": "You go one step at a time in a tight place.",
+     "f": "You take the bad ground at a walk and get through."
+    },
+    {
+     "m": "A narrow way is not a risk to you.",
+     "f": "You would rather arrive late under your own steam."
+    },
+    {
+     "m": "You arrive by the route others skip.",
+     "f": "You know the back way into most places you go."
+    },
+    {
+     "m": "You keep to the edge and keep moving.",
+     "f": "You keep going when the others turn back."
+    },
+    {
+     "m": "You know a short cut that breaks is no cut.",
+     "f": "You know which shortcut takes work from somebody."
+    },
+    {
+     "m": "You count the steps in a tight passage.",
+     "f": "You count what it will take before you start."
+    },
+    {
+     "m": "You come out where nobody expects.",
+     "f": "You turn up where they did not think to look."
+    },
+    {
+     "m": "The hard route teaches you the ground.",
+     "f": "You learn a place by walking it badly once."
+    },
+    {
+     "m": "You leave the wide road to the crowd.",
+     "f": "You let them take the easy way and do not argue."
+    }
+   ],
+   "chals": [
+    {
+     "m": "A tight place will hold you.",
+     "f": "A place nobody can reach will hold you."
+    },
+    {
+     "m": "The narrow road will take longer one day.",
+     "f": "The long way will cost you a day you needed."
+    },
+    {
+     "m": "Somebody will call it a show.",
+     "f": "It will be called doing it to be difficult."
+    },
+    {
+     "m": "The arrival will be alone and dusty.",
+     "f": "The arrival will be late and the shoes ruined."
+    },
+    {
+     "m": "What happened on the wide road will be missed.",
+     "f": "The thing everybody else was there for will be missed."
+    },
+    {
+     "m": "A short cut will cost you a day.",
+     "f": "A shortcut will cost you the evening."
+    },
+    {
+     "m": "The one that mattered will have you late.",
+     "f": "The one that mattered will be the one you are late for."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, take the narrow way once.",
+     "f": "Today, take the way round and time it."
+    },
+    {
+     "m": "This week, try the route nobody uses.",
+     "f": "This week, ask somebody why they take the long way."
+    },
+    {
+     "m": "By Sunday, compare the two roads on paper.",
+     "f": "By Sunday, note what the long way saved."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The wide route at work takes weeks and a narrow one sits unused. The wide route has a meeting every day for a month. Try the narrow one.",
+     "f": "The wide route means three buses and the side street is one. Walk the side street once on Tuesday and time it."
+    },
+    "love": {
+     "m": "The long way round at home takes the whole evening and a shorter one is harder. The evening is already half gone. Try the shorter way once.",
+     "f": "Sunday at your mother's means two buses round the ring road. Go through the market instead and arrive before the food."
+    },
+    "pressure": {
+     "m": "You were squeezed into a narrow road and arrived late. The map in your hand has a crossing out on it. Review the road on paper.",
+     "f": "The form went through the long window and came back late. Try the short window on the second floor."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Road",
+      "f": "The Road"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Wall",
+      "f": "The Wall"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You take the narrow road and arrive a little before the others.",
+    "f": "You take the narrow way and are there before the others have chosen their road."
+   },
+   "step": {
+    "m": "Today take one narrow road.",
+    "f": "Today take the narrow way."
+   }
+  }
+ },
+ "15": {
+  "name": {
+   "m": "He Hears It Outside",
+   "f": "She Hears The Other Version"
+  },
+  "bridge": {
+   "m": "The circle says the same thing again. Somebody outside says something else. You heard it. The circle is still saying the same thing.",
+   "f": "The circle says the same thing again. Somebody outside says something else. You heard it. The circle is still saying the same thing."
+  },
+  "detail": {
+   "image": {
+    "m": "A man standing at the edge of a circle, listening.",
+    "f": "A woman with one ear turned to the street."
+   },
+   "traits": [
+    {
+     "m": "You listen to people outside the circle.",
+     "f": "You listen to the one who was pushed out of the circle."
+    },
+    {
+     "m": "The outside voice reaches you first.",
+     "f": "You get the story from the one who was in the room."
+    },
+    {
+     "m": "You bring the news back in.",
+     "f": "You bring it back in and say where it came from."
+    },
+    {
+     "m": "A repeat inside the room does not satisfy you.",
+     "f": "You stop listening when the room starts agreeing."
+    },
+    {
+     "m": "You ask the one who left.",
+     "f": "You ring the one who stopped coming."
+    },
+    {
+     "m": "You hear the version nobody in the room has.",
+     "f": "You know what the ones who left are saying."
+    },
+    {
+     "m": "You keep the door to the outside open.",
+     "f": "You keep a chair for the one who is not speaking to anybody."
+    },
+    {
+     "m": "You can hold two stories at once.",
+     "f": "You can be angry at somebody and still hear them."
+    },
+    {
+     "m": "You test the circle's story against the street.",
+     "f": "You check what the family says against what happened."
+    },
+    {
+     "m": "You carry outside words inside without softening them.",
+     "f": "You repeat what was said and leave it standing."
+    },
+    {
+     "m": "A circle can be wrong together, and you know it.",
+     "f": "A room can agree and still be wrong, and you know it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The circle will be angry with the outside news.",
+     "f": "The family will be angry that you asked her."
+    },
+    {
+     "m": "You will be called disloyal.",
+     "f": "Loyalty will be the word used against you."
+    },
+    {
+     "m": "The outside voice will be called wrong.",
+     "f": "They will say the one who left is bitter."
+    },
+    {
+     "m": "You will bring in a thing that hurts.",
+     "f": "You will bring in a thing that spoils the evening."
+    },
+    {
+     "m": "They will ask whose side you are on.",
+     "f": "The room will want to know whose side you are on."
+    },
+    {
+     "m": "The circle will close the door on you.",
+     "f": "The door will shut on you for a while."
+    },
+    {
+     "m": "The outside will be believed too fast once.",
+     "f": "You will take an outsider's word too quickly."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, get one fact from outside the circle.",
+     "f": "Today, ring the one who stopped coming."
+    },
+    {
+     "m": "This week, find somebody who left the circle.",
+     "f": "This week, hear what happened from their side."
+    },
+    {
+     "m": "By Sunday, check the circle's story with one outsider.",
+     "f": "By Sunday, put both versions side by side and see where they part."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The circle at work says everything is fine and somebody outside says otherwise. The report says one thing and the corridor says another. Hear the outside one out.",
+     "f": "The day staff think the new system is fine and the night crew do not. Sit an hour with the night crew."
+    },
+    "love": {
+     "m": "The talk at home goes round the same point and somebody outside saw it differently. The same sentence has been said twice tonight. Ask the outsider what they saw.",
+     "f": "The family has decided about the house and the one who left has not been asked. Her view came in a phone call nobody repeated."
+    },
+    "pressure": {
+     "m": "You brought outside words in and the circle was angry. The room has gone polite in the way it does. Say it again, quietly.",
+     "f": "The committee has gone quiet in the way it does. Ask the one who stopped coming what happened."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Outside",
+      "f": "The Outside"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Circle",
+      "f": "The Circle"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hear from outside the circle and carry the new thing in.",
+    "f": "The thing that changes the meeting comes in with you from outside the circle."
+   },
+   "step": {
+    "m": "Today hear one voice from outside.",
+    "f": "Today hear the one voice from outside the circle."
+   }
+  }
+ },
+ "16": {
+  "name": {
+   "m": "Trying Before Asking",
+   "f": "The Try Before The Question"
+  },
+  "bridge": {
+   "m": "Somebody is explaining and you do not follow. You tried it with your hand. You understood. The explanation is still going.",
+   "f": "Somebody is explaining and you do not follow. You tried it with your hand. You understood. The explanation is still going."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with both hands inside a machine.",
+    "f": "A woman turning a part over in her fingers."
+   },
+   "traits": [
+    {
+     "m": "You learn a thing by doing it.",
+     "f": "You learn a thing by fixing it for somebody."
+    },
+    {
+     "m": "Your hand understands before your head.",
+     "f": "You can tell by weight whether a thing is right."
+    },
+    {
+     "m": "You try the small piece first.",
+     "f": "You take the smallest part out first and put it back."
+    },
+    {
+     "m": "Long explanations lose you.",
+     "f": "You ask them to show you instead of telling you."
+    },
+    {
+     "m": "You break a thing to see how it works.",
+     "f": "You open it up and find the worn part."
+    },
+    {
+     "m": "You ask only after you have tried.",
+     "f": "You only ask once you are stuck."
+    },
+    {
+     "m": "You move the part to learn the whole.",
+     "f": "You put the part back and see what changes."
+    },
+    {
+     "m": "A diagram means less to you than a try.",
+     "f": "You need the thing in your hand before you trust it."
+    },
+    {
+     "m": "You keep your hands on the problem.",
+     "f": "The broken thing stays on the table until it works."
+    },
+    {
+     "m": "You find the fault by touching it.",
+     "f": "You find the fault by the sound it makes."
+    },
+    {
+     "m": "You learn fast and break things slowly.",
+     "f": "You mend things properly and learn the trade that way."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Something that mattered will be broken.",
+     "f": "A thing somebody lent you will be broken."
+    },
+    {
+     "m": "Somebody will be angry at the try.",
+     "f": "Somebody will be angry that you opened it."
+    },
+    {
+     "m": "The warning in the instructions will be skipped.",
+     "f": "The note that said do not will be ignored."
+    },
+    {
+     "m": "A day will go on a thing a question would fix.",
+     "f": "An evening will go on a thing a question would have settled."
+    },
+    {
+     "m": "Somebody will tell you to read first.",
+     "f": "Somebody will tell you to leave it to the man."
+    },
+    {
+     "m": "The same attempt will be made twice the same way.",
+     "f": "The same attempt will be made twice."
+    },
+    {
+     "m": "A part you cannot replace will be lost.",
+     "f": "A piece nobody sells any more will be lost."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, take one thing apart and put it back.",
+     "f": "Today, fix one thing instead of asking about it."
+    },
+    {
+     "m": "This week, fix one small piece yourself.",
+     "f": "This week, mend the thing that has waited."
+    },
+    {
+     "m": "By Sunday, write what the try taught you.",
+     "f": "By Sunday, say what the fault turned out to be."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "Somebody at work is explaining a new system and the explanation is long. The screen has more buttons than the explanation has steps. Try one step yourself.",
+     "f": "The new till has a button nobody has pressed. The manual is still in the box."
+    },
+    "love": {
+     "m": "At home something is broken and the explaining is longer than the fixing. The screwdriver is on the table and the manual is not. Fix one small part.",
+     "f": "The blind in the front room has stuck since the winter. Take the bracket off and look at the cord."
+    },
+    "pressure": {
+     "m": "You tried with your hands and broke something and somebody was angry. The part is on the table in two pieces. Admit the try.",
+     "f": "The washing machine walks across the floor on the spin. Put a level on it before you ring anybody."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Hands",
+      "f": "The Hands"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Break",
+      "f": "The Break"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You try with your hands before you ask, and the movement teaches you.",
+    "f": "You put your hands on it before you ask anybody, and the hands learn first."
+   },
+   "step": {
+    "m": "Today try one thing by hand.",
+    "f": "Today try it with your hands before you ask."
+   }
+  }
+ },
+ "17": {
+  "name": {
+   "m": "The Plan In His Pocket",
+   "f": "The Plan In Her Pocket"
+  },
+  "bridge": {
+   "m": "You have a plan. Somebody asked. You said you had none. The plan is still in your head. And somebody feels it.",
+   "f": "You have a plan. Somebody asked. You said you had none. The plan is still in your head. And somebody feels it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man holding a folded page shut.",
+    "f": "A woman holding a page against her chest."
+   },
+   "traits": [
+    {
+     "m": "The plan stays in your head.",
+     "f": "You keep the plan to yourself until it has a shape."
+    },
+    {
+     "m": "You answer a question about it with nothing.",
+     "f": "You change the subject when somebody asks about it."
+    },
+    {
+     "m": "The plan comes out when it works.",
+     "f": "You bring it out finished and let them be surprised."
+    },
+    {
+     "m": "A half-built thing stays hidden.",
+     "f": "Nothing half-made leaves the house."
+    },
+    {
+     "m": "You carry the whole shape alone.",
+     "f": "You tell one person and nobody else."
+    },
+    {
+     "m": "You tell people the step, not the map.",
+     "f": "You ask for the one thing you need without saying why."
+    },
+    {
+     "m": "You are quiet about what you are building.",
+     "f": "You do the difficult part when nobody is around."
+    },
+    {
+     "m": "The result speaks for the plan.",
+     "f": "Being asked about it suits you better than announcing it."
+    },
+    {
+     "m": "The pieces stay in your own hands.",
+     "f": "You do the part that matters yourself."
+    },
+    {
+     "m": "You know when a plan is ready to be shown.",
+     "f": "You wait for the right week to say it."
+    },
+    {
+     "m": "You work in the dark and come out with it.",
+     "f": "You hand it over as if it had taken an afternoon."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will feel the plan and ask again.",
+     "f": "Somebody will ask and you will say nothing again."
+    },
+    {
+     "m": "People will call you secretive.",
+     "f": "They will feel you keep things from them."
+    },
+    {
+     "m": "The team will work on the wrong thing.",
+     "f": "The person who could have helped will not know."
+    },
+    {
+     "m": "Help you could have had will not come.",
+     "f": "Nobody will offer because nobody knows."
+    },
+    {
+     "m": "The plan will be too big to carry alone.",
+     "f": "The thing will get too heavy to hold on your own."
+    },
+    {
+     "m": "People will be surprised and not pleased.",
+     "f": "They will be hurt that you did not say."
+    },
+    {
+     "m": "They will ask why you hid it.",
+     "f": "Somebody will ask why you did not trust them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, put the whole plan on one page.",
+     "f": "Today, tell one person the plan."
+    },
+    {
+     "m": "This week, show the part that is ready.",
+     "f": "This week, show the one part that works."
+    },
+    {
+     "m": "By Sunday, name what you kept hidden.",
+     "f": "By Sunday, name who you kept it from."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The plan at work is in your head and the team is working on something else. The board is still blank and the team is on the other thing. Write the plan down.",
+     "f": "The stock room has been a mess since the refit. Clear one shelf on Sunday and say nothing about it."
+    },
+    "love": {
+     "m": "At home there is a decision in your head and somebody feels it. The question has been in the room for a week. Say the first step.",
+     "f": "The flat has been looked at twice and the deposit is in your head only. Bring out the paper with the figures on it."
+    },
+    "pressure": {
+     "m": "They asked about the plan and you said you had none and somebody went quiet. The silence has lasted longer than the question. Say the part that is ready.",
+     "f": "The plan for the shop is on one page in the drawer. Nobody has seen it and the lease runs out in March."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Plan",
+      "f": "The Plan"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Pocket",
+      "f": "The Pocket"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You keep the plan to yourself until it is ready, and people see only the result.",
+    "f": "The plan stays in your drawer until it holds, and the room sees the finished thing."
+   },
+   "step": {
+    "m": "Today write the plan on one page.",
+    "f": "Today keep the plan in the drawer one more day."
+   }
+  }
+ },
+ "18": {
+  "name": {
+   "m": "Early At The Door",
+   "f": "Early At The Table"
+  },
+  "bridge": {
+   "m": "The meeting is at nine. You are there at eight. Somebody is only waking up. The room is empty.",
+   "f": "The meeting is at nine. You are there at eight. Somebody is only waking up. The room is empty."
+  },
+  "detail": {
+   "image": {
+    "m": "A man alone in an empty hall with a paper cup.",
+    "f": "A woman at a table before the chairs fill."
+   },
+   "traits": [
+    {
+     "m": "You come early and the room is empty.",
+     "f": "You are in the room before the chairs are out."
+    },
+    {
+     "m": "The time before a meeting is yours.",
+     "f": "You like the quarter of an hour before anybody arrives."
+    },
+    {
+     "m": "You read the papers while the place is quiet.",
+     "f": "You have the papers read before the meeting starts."
+    },
+    {
+     "m": "Being first is not a wait to you.",
+     "f": "You do not mind being early and you do not fidget."
+    },
+    {
+     "m": "You use the empty hour.",
+     "f": "You get the small thing done before the day starts."
+    },
+    {
+     "m": "You arrive before the traffic.",
+     "f": "You build the delay into the journey and arrive calm."
+    },
+    {
+     "m": "Your early hour is not wasted.",
+     "f": "You count the quiet hour as part of the work."
+    },
+    {
+     "m": "You know which minutes are worth having.",
+     "f": "You know which hour of the day is yours."
+    },
+    {
+     "m": "You sit in the quiet before the noise.",
+     "f": "You take the chair facing the door."
+    },
+    {
+     "m": "You are ready before the hour starts.",
+     "f": "You are ready and waiting with your notes out."
+    },
+    {
+     "m": "You leave nothing to the last minute.",
+     "f": "You would rather be early than be noticed arriving late."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The waiting will be done alone and the waste felt.",
+     "f": "An hour nobody uses will be sat through alone."
+    },
+    {
+     "m": "Somebody will be late and you will mind.",
+     "f": "Somebody will be late and you will not say so."
+    },
+    {
+     "m": "The early hour will cost you sleep.",
+     "f": "The early start will cost you the evening before."
+    },
+    {
+     "m": "A locked door will be there when you arrive.",
+     "f": "Nobody will have come by the time you are there."
+    },
+    {
+     "m": "The room will put it down to nerves.",
+     "f": "The waiting will be read as nerves."
+    },
+    {
+     "m": "Your own thoughts will go round too long.",
+     "f": "Too long to think will be had before it starts."
+    },
+    {
+     "m": "The meeting will start late and take your hour.",
+     "f": "The start will be late and will eat the hour you made."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, be twenty minutes early to one thing.",
+     "f": "Today, sit down ten minutes before it starts."
+    },
+    {
+     "m": "This week, come early to one meeting.",
+     "f": "This week, use the quiet hour for one thing."
+    },
+    {
+     "m": "By Sunday, count the hours you spent waiting.",
+     "f": "By Sunday, note what the early hour gave you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The meeting at work is at ten and you are there at half past nine. The room is empty and the chairs are still stacked. Read the papers in the empty room.",
+     "f": "The handover is at seven and the ward is quiet at half six. Read the notes before the trolley comes round."
+    },
+    "love": {
+     "m": "The appointment at home is an hour away and everybody is still getting ready. The coats are on and nobody has moved. Use the hour for one small thing.",
+     "f": "The guests come at two and the table is laid by twelve. The house is ready an hour early."
+    },
+    "pressure": {
+     "m": "You arrived early and sat alone for half an hour and felt the time go. The clock on the wall is the only thing moving. Use the next early hour.",
+     "f": "The bus leaves at six and you are at the stop at twenty to. Take the notebook out and write the day down."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Hour",
+      "f": "The Hour"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Empty Room",
+      "f": "The Empty Room"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You arrive before the hour, and the time before it belongs to you.",
+    "f": "You are at the door before the hour, and the empty room is the best part of the day."
+   },
+   "step": {
+    "m": "Today arrive before the hour.",
+    "f": "Today be at the door before the hour."
+   }
+  }
+ },
+ "19": {
+  "name": {
+   "m": "The Opening That Closed",
+   "f": "The Gap That Shut"
+  },
+  "bridge": {
+   "m": "The gap you used to go through is shut. The brick is new. Nobody else has seen it. You are standing there.",
+   "f": "The gap you used to go through is shut. The brick is new. Nobody else has seen it. You are standing there."
+  },
+  "detail": {
+   "image": {
+    "m": "A man in front of a walled-up door.",
+    "f": "A woman touching new brick."
+   },
+   "traits": [
+    {
+     "m": "You notice the door that closed.",
+     "f": "You are the one who tells the others it is shut."
+    },
+    {
+     "m": "New brick is not a mystery to you.",
+     "f": "You can tell how long a wall has been up."
+    },
+    {
+     "m": "You turn to the next way without a scene.",
+     "f": "The new way is worked out before the dust settles."
+    },
+    {
+     "m": "A closed road is information.",
+     "f": "You want to know who shut it."
+    },
+    {
+     "m": "A wall does not hold you long.",
+     "f": "You are not the one who keeps going back to look."
+    },
+    {
+     "m": "You see the change before the others.",
+     "f": "You notice the way in has changed before anybody says."
+    },
+    {
+     "m": "You keep walking after the gap shuts.",
+     "f": "You go on and find the other way in."
+    },
+    {
+     "m": "You know when a way is finished.",
+     "f": "You know when a thing is over and stop trying."
+    },
+    {
+     "m": "You tell people the road is closed.",
+     "f": "You ring the ones who will walk into it."
+    },
+    {
+     "m": "You look for the second door.",
+     "f": "You ask the person who lives there which way in."
+    },
+    {
+     "m": "You carry no grudge against a wall.",
+     "f": "A closed way is not an insult to you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will lose a day at a shut door.",
+     "f": "You will go there out of habit and find it shut."
+    },
+    {
+     "m": "Somebody will still be trying the old way.",
+     "f": "Somebody will not believe you that it is closed."
+    },
+    {
+     "m": "You will be told you gave up early.",
+     "f": "You will be told you did not try."
+    },
+    {
+     "m": "The second door will be further.",
+     "f": "The other way will be twice as long."
+    },
+    {
+     "m": "The old road will be missed more than you say.",
+     "f": "It will be missed and nothing will be said."
+    },
+    {
+     "m": "The explaining will fall on people who do not want it.",
+     "f": "The telling will fall to you."
+    },
+    {
+     "m": "The brick will be stood at longer than you admit.",
+     "f": "One more look will be taken on the way past."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, stand in front of the brick once.",
+     "f": "Today, tell one person the way is shut."
+    },
+    {
+     "m": "This week, tell one person the road closed.",
+     "f": "This week, find the other way in."
+    },
+    {
+     "m": "By Sunday, name what the closed door cost.",
+     "f": "By Sunday, tot up what it cost you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the door you used to walk through is closed and somebody is still trying it. The brick is new and the handle is still there. Look for another door.",
+     "f": "The back entrance was bricked up over the summer. The handle is still on the wall."
+    },
+    "love": {
+     "m": "At home the old way of talking is closed and the other side will not hear it. The same argument has been had twice this month. Try different words.",
+     "f": "The old way of talking to your father ended at the funeral. Ask your uncle which way in now."
+    },
+    "pressure": {
+     "m": "You tried to go through a closed opening and lost a day. The longer way is on the map and you know it. Take the longer way.",
+     "f": "The permit route closed in April and the office says the same thing. Go round the long way and start today."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Brick",
+      "f": "The Brick"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Closed Door",
+      "f": "The Closed Door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You see the opening that closed, and you walk on without a long sulk.",
+    "f": "The door that shut stays shut, and you are already walking to the next one."
+   },
+   "step": {
+    "m": "Today look at the closed door.",
+    "f": "Today look once at the door that shut and walk on."
+   }
+  }
+ },
+ "20": {
+  "name": {
+   "m": "He Pays For News",
+   "f": "She Buys The Information"
+  },
+  "bridge": {
+   "m": "The information you need is not free. Somebody has it. You put the money down. You came back with it. And people ask why.",
+   "f": "The information you need is not free. Somebody has it. You put the money down. You came back with it. And people ask why."
+  },
+  "detail": {
+   "image": {
+    "m": "A man putting money on a counter for a folder.",
+    "f": "A woman with a receipt and a notebook."
+   },
+   "traits": [
+    {
+     "m": "You pay for what saves you a month.",
+     "f": "You pay somebody for the hour they spent learning it."
+    },
+    {
+     "m": "Information has a price you accept.",
+     "f": "You do not think knowledge should be free."
+    },
+    {
+     "m": "The cost is asked before the favour.",
+     "f": "You want the price in writing before anything is agreed."
+    },
+    {
+     "m": "A fact is not something you haggle over.",
+     "f": "You would rather pay the asking price than argue it down."
+    },
+    {
+     "m": "You buy the map, not the walk.",
+     "f": "You pay for the answer and do the walking yourself."
+    },
+    {
+     "m": "You know what a short cut is worth.",
+     "f": "You know what an afternoon of somebody's expertise is worth."
+    },
+    {
+     "m": "Once is enough and it lasts for years.",
+     "f": "You keep the number of the person who told you."
+    },
+    {
+     "m": "You keep the receipt and the source.",
+     "f": "You write down who told you and what you paid."
+    },
+    {
+     "m": "You would rather pay than guess.",
+     "f": "Paying beats asking a favour with you."
+    },
+    {
+     "m": "You value the hour more than the fee.",
+     "f": "The money goes before the evening does."
+    },
+    {
+     "m": "You pay quietly and say nothing after.",
+     "f": "What it cost stays between you and the receipt."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Information that was weak will be paid for.",
+     "f": "Somebody who turns out to be guessing will be paid."
+    },
+    {
+     "m": "People will ask why you spent it.",
+     "f": "Somebody will know where it was free."
+    },
+    {
+     "m": "Somebody will give you the same thing free later.",
+     "f": "A friend will tell you the same thing the next week."
+    },
+    {
+     "m": "One answer will be paid for twice.",
+     "f": "Two people will be paid for one answer."
+    },
+    {
+     "m": "Your spending will be called waste.",
+     "f": "The spending will be called a waste of money."
+    },
+    {
+     "m": "A seller who was guessing will be trusted.",
+     "f": "The word of somebody who wanted the fee will be taken."
+    },
+    {
+     "m": "The money will go and the answer will be thin.",
+     "f": "The money will go and the answer will be worth less than the fee."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, price one piece of information before you use it.",
+     "f": "Today, ask what it will cost before you agree."
+    },
+    {
+     "m": "This week, pay for one answer that saves a week.",
+     "f": "This week, pay somebody for their hour."
+    },
+    {
+     "m": "By Sunday, add up what the information saved.",
+     "f": "By Sunday, set what it saved against what it cost."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work one piece of information would cut a month of work and its owner sells it. The price is on a card and it is not small. Ask the price.",
+     "f": "The surveyor charges for an hour and his queue is a month. Pay the hour and put the receipt in the folder."
+    },
+    "love": {
+     "m": "At home a decision needs somebody who understands it and the expert charges. The fee is on the invoice and it is not itemised. Ask what it costs.",
+     "f": "The lawyer wants a fee to read the lease. Ask the price in writing before you agree."
+    },
+    "pressure": {
+     "m": "You paid for weak information and the money is gone. The receipt is in your pocket and the number is wrong. Ask about the source next time.",
+     "f": "The survey you bought last year was wrong on two points. The invoice for it is in the blue folder."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Price",
+      "f": "The Price"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Fee",
+      "f": "The Fee"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You buy the information that saves you time, and you pay without a speech.",
+    "f": "You pay for the number that saves a month, and the price is not discussed twice."
+   },
+   "step": {
+    "m": "Today ask what one piece of information costs.",
+    "f": "Today ask what the number costs before you pay."
+   }
+  }
+ },
+ "21": {
+  "name": {
+   "m": "Talking To Strangers",
+   "f": "The Talk With A Stranger"
+  },
+  "bridge": {
+   "m": "You are sitting next to somebody you do not know. You asked a question. He talked. You learned something. And the people who know him are surprised.",
+   "f": "You are sitting next to somebody you do not know. You asked a question. He talked. You learned something. And the people who know him are surprised."
+  },
+  "detail": {
+   "image": {
+    "m": "A man leaning towards a stranger on a bench.",
+    "f": "A woman asking a stranger at a bus stop."
+   },
+   "traits": [
+    {
+     "m": "You talk to people you were not introduced to.",
+     "f": "You talk to the person standing on their own."
+    },
+    {
+     "m": "A stranger is a source to you.",
+     "f": "A stranger is somebody with a story you do not have."
+    },
+    {
+     "m": "You ask one question and listen.",
+     "f": "You let the silence run until they fill it."
+    },
+    {
+     "m": "You take what you need from the talk.",
+     "f": "You give them something back before you go."
+    },
+    {
+     "m": "A reason is not needed for you to speak.",
+     "f": "You speak first and think about why afterwards."
+    },
+    {
+     "m": "You sit next to the one nobody knows.",
+     "f": "You sit beside the one nobody has spoken to."
+    },
+    {
+     "m": "You pick up what people outside your circle know.",
+     "f": "You learn the street from the people on it."
+    },
+    {
+     "m": "The stranger leaves with something too.",
+     "f": "They tell you more than they meant to."
+    },
+    {
+     "m": "You question the person nobody asked.",
+     "f": "The one everybody walks past is the one you ask."
+    },
+    {
+     "m": "Your questions are ordinary and people answer.",
+     "f": "You ask the plain question and wait for the plain answer."
+    },
+    {
+     "m": "You find the useful one in a crowd.",
+     "f": "You know within five minutes which one to ask."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will talk to somebody who was not safe.",
+     "f": "You will talk to somebody who wanted more than a word."
+    },
+    {
+     "m": "The story you got will be loose.",
+     "f": "The story will turn out to be half made up."
+    },
+    {
+     "m": "The question will come: why talk to him.",
+     "f": "Somebody will ask why you were talking to that one."
+    },
+    {
+     "m": "Somebody will tell you that you talk too much.",
+     "f": "You will be told you say too much."
+    },
+    {
+     "m": "The stranger will want more than a question.",
+     "f": "They will ring you after that and keep ringing."
+    },
+    {
+     "m": "You will pass on a story that was not checked.",
+     "f": "A thing heard at a bus stop will be repeated."
+    },
+    {
+     "m": "Somebody will be offended that you asked.",
+     "f": "Somebody will mind that you asked at all."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, talk to one person you were not introduced to.",
+     "f": "Today, speak to the one standing alone."
+    },
+    {
+     "m": "This week, talk to the person nobody talks to.",
+     "f": "This week, ask somebody their name and use it."
+    },
+    {
+     "m": "By Sunday, check one story a stranger told you.",
+     "f": "By Sunday, go and check what a stranger told you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody new is not from the circle and a word with them could open something. The new one eats lunch at a different hour from everybody. Put one question to him.",
+     "f": "The man on the loading bay has worked this depot for twenty years. Ask him what the old system did."
+    },
+    "love": {
+     "m": "At home there is a neighbour you never speak to and he has what you need. The neighbour's light is on at the same time every evening. Talk to him about the road.",
+     "f": "The woman in the flat below knows the landlord from before. Her light is on most evenings."
+    },
+    "pressure": {
+     "m": "You spoke to a stranger and the story he told was loose and it spread. The story has been repeated at two tables already. Find where it came from.",
+     "f": "The rumour reached the second floor in a day. Ask the man who started it why he said it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Stranger",
+      "f": "The Stranger"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Question",
+      "f": "The Question"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You talk to the stranger and take from him what you need.",
+    "f": "The stranger at the edge of the meeting gives you what the room would not."
+   },
+   "step": {
+    "m": "Today speak to one stranger.",
+    "f": "Today speak to the one at the edge of the room."
+   }
+  }
+ },
+ "22": {
+  "name": {
+   "m": "Leaving The Safe Side",
+   "f": "The Safe Side Left"
+  },
+  "bridge": {
+   "m": "There is a place with comfort. There is another place with risk. You got up from the comfort. You left. Somebody said come back.",
+   "f": "There is a place with comfort. There is another place with risk. You got up from the comfort. You left. Somebody said come back."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a bag, leaving a warm room.",
+    "f": "A woman at a door with the light behind her."
+   },
+   "traits": [
+    {
+     "m": "You leave the comfortable seat.",
+     "f": "You leave a place when it has gone small."
+    },
+    {
+     "m": "Comfort is a warning to you.",
+     "f": "You get restless when nothing is being asked of you."
+    },
+    {
+     "m": "You move while the place is still easy.",
+     "f": "You are out before the place is unbearable."
+    },
+    {
+     "m": "You take the first hard months.",
+     "f": "You live through the months with no money in them."
+    },
+    {
+     "m": "The old room is not needed.",
+     "f": "No way back is left open."
+    },
+    {
+     "m": "You go where the room is wider.",
+     "f": "You go where nobody has done the thing yet."
+    },
+    {
+     "m": "You know when a safe place has gone small.",
+     "f": "You know a place has gone small before anybody says."
+    },
+    {
+     "m": "You carry little and move.",
+     "f": "Most of it is left behind and not missed."
+    },
+    {
+     "m": "You accept the cold start.",
+     "f": "You start again where nobody knows your name."
+    },
+    {
+     "m": "You choose the place with room to grow.",
+     "f": "You choose the harder place on purpose."
+    },
+    {
+     "m": "You do not look back at the warm light.",
+     "f": "The old place never gets a call for comfort."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The first month will be hard.",
+     "f": "The first month will be colder than you planned."
+    },
+    {
+     "m": "The old place will call you back.",
+     "f": "Somebody from the old place will offer it back."
+    },
+    {
+     "m": "The comfort will be missed more than you say.",
+     "f": "It will be missed and nobody will be told."
+    },
+    {
+     "m": "The wider place will cost you sleep.",
+     "f": "The new place will cost you your evenings."
+    },
+    {
+     "m": "People will call you ungrateful.",
+     "f": "It will be said you did not appreciate it."
+    },
+    {
+     "m": "The doubt will come in the second week.",
+     "f": "The wish to go back will come in the second week."
+    },
+    {
+     "m": "A place that was good enough will be left.",
+     "f": "Good enough will turn out not to be enough."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, make one move the safe place would not.",
+     "f": "Today, do one thing the safe place would not allow."
+    },
+    {
+     "m": "This week, do one thing the safe place forbids.",
+     "f": "This week, say no to the thing that was comfortable."
+    },
+    {
+     "m": "By Sunday, count what the first month took.",
+     "f": "By Sunday, name what leaving cost."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the place is comfortable and has no growth and another place is risky and growing. The comfortable place has not asked anything of you for a year. Take a step towards it.",
+     "f": "The job is easy and nothing has been asked of you since March. The other offer is in the drawer with a start date."
+    },
+    "love": {
+     "m": "At home the evening is comfortable and nobody moves and something needs changing. The same evening has been happening since spring. Start the change.",
+     "f": "Every Friday looks like the last one and the sofa has a dent in it. Say the one thing that has to change."
+    },
+    "pressure": {
+     "m": "You fell in the first month after leaving the comfortable place and the fear is big. The new place is quiet at nine in the evening. Finish one more month.",
+     "f": "The rent is tight until June and the neighbours are quiet. Four months of it are already on the calendar."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Comfort",
+      "f": "The Comfort"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Cold Start",
+      "f": "The Cold Start"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You leave the comfortable place for a wider one, and you carry the first months of it.",
+    "f": "The room that fits is behind you, and the wider one has no chairs in it yet."
+   },
+   "step": {
+    "m": "Today begin one step towards the new.",
+    "f": "Today take one step towards the wider room."
+   }
+  }
+ },
+ "23": {
+  "name": {
+   "m": "Coming Back To Explain",
+   "f": "The Return To Explain"
+  },
+  "bridge": {
+   "m": "You were away. You came back. People want to understand. You sat down. You explained from the beginning. And somebody still does not follow.",
+   "f": "You were away. You came back. People want to understand. You sat down. You explained from the beginning. And somebody still does not follow."
+  },
+  "detail": {
+   "image": {
+    "m": "A man drawing steps on a napkin.",
+    "f": "A woman with a page, explaining to two people."
+   },
+   "traits": [
+    {
+     "m": "You come back and explain from the start.",
+     "f": "You ask what they already know before you start."
+    },
+    {
+     "m": "You draw the steps for people.",
+     "f": "You put it in the words they already use."
+    },
+    {
+     "m": "You answer the same question twice.",
+     "f": "It is said as many times as it takes."
+    },
+    {
+     "m": "You make the story simple.",
+     "f": "You leave out the part that is only interesting to you."
+    },
+    {
+     "m": "You leave nobody in the dark.",
+     "f": "You watch their faces for the one who is lost."
+    },
+    {
+     "m": "You sit down until it is clear.",
+     "f": "You stay until they can repeat it."
+    },
+    {
+     "m": "You use one example, not five.",
+     "f": "You use the example from their own week."
+    },
+    {
+     "m": "You check who understood.",
+     "f": "You ask the one who has not spoken."
+    },
+    {
+     "m": "You explain without defending.",
+     "f": "The telling has no blame in it."
+    },
+    {
+     "m": "You go back over the beginning.",
+     "f": "When somebody looks lost you start again."
+    },
+    {
+     "m": "The explanation gets the time it needs.",
+     "f": "The explanation takes the evening and you give it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will still not understand.",
+     "f": "Somebody will nod and understand nothing."
+    },
+    {
+     "m": "You will explain the same thing three times.",
+     "f": "You will say it a fourth time in different words."
+    },
+    {
+     "m": "Your patience will run out in the room.",
+     "f": "Your patience will go in front of everybody."
+    },
+    {
+     "m": "People will ask for the short version.",
+     "f": "They will ask you to get to the point."
+    },
+    {
+     "m": "Somebody will say it is showing off.",
+     "f": "The explaining will be taken for vanity."
+    },
+    {
+     "m": "You will explain and be doubted anyway.",
+     "f": "You will explain it well and be doubted."
+    },
+    {
+     "m": "An evening will be lost to one sentence.",
+     "f": "One misunderstanding will cost you the evening."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, explain one thing from the beginning.",
+     "f": "Today, ask what they know before you explain."
+    },
+    {
+     "m": "This week, draw the steps for one person.",
+     "f": "This week, let somebody say it back to you."
+    },
+    {
+     "m": "By Sunday, write the explanation in five lines.",
+     "f": "By Sunday, write it in the words they used."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back from a job and people are not following. The steps are on the page and the page is not being read. Explain the steps on paper.",
+     "f": "The two on the early shift are not following the new sheet. Sit with them and use Tuesday's order as the example."
+    },
+    "love": {
+     "m": "At home a decision happened and somebody does not follow it. The decision is in the past and the question is still live. Sit and explain from the start.",
+     "f": "The decision about the school was made in June and your mother still asks. Go through it from the beginning at her table."
+    },
+    "pressure": {
+     "m": "You explained once and somebody still did not follow and your nerves went. The nerves went in front of somebody who matters. Explain with one example.",
+     "f": "You explained it once and one of them is still lost. Take it slowly from the top with the morning's orders."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Explanation",
+      "f": "The Explanation"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Patience",
+      "f": "The Patience"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You come back to explain what you did, until people understand it.",
+    "f": "You go back and say it again until the person across the table has it."
+   },
+   "step": {
+    "m": "Today make sure one person understood.",
+    "f": "Today say it again until the person across the table has it."
+   }
+  }
+ },
+ "24": {
+  "name": {
+   "m": "A Decision Made Fast",
+   "f": "The Decision Taken Fast"
+  },
+  "bridge": {
+   "m": "The decision had been waiting a day. You took it in an hour. The result showed. Somebody said if you had waited.",
+   "f": "The decision had been waiting a day. You took it in an hour. The result showed. Somebody said if you had waited."
+  },
+  "detail": {
+   "image": {
+    "m": "A man signing a page in a hurry.",
+    "f": "A woman closing a folder with her coat on."
+   },
+   "traits": [
+    {
+     "m": "You take the decision in an hour.",
+     "f": "You decide after one conversation and not five."
+    },
+    {
+     "m": "The details arrive after you decide.",
+     "f": "You sort the details out on the way home."
+    },
+    {
+     "m": "You would rather move than wait a week.",
+     "f": "You would rather be wrong now than right in a month."
+    },
+    {
+     "m": "You carry the result without complaint.",
+     "f": "The blame lands on you in front of the others."
+    },
+    {
+     "m": "You know which decisions cannot wait.",
+     "f": "You can tell which ones have to be taken this week."
+    },
+    {
+     "m": "You choose before the file is full.",
+     "f": "What is on the table is what you decide with."
+    },
+    {
+     "m": "Taking the decision is yours alone.",
+     "f": "You take the one nobody else will."
+    },
+    {
+     "m": "You accept the cost of speed.",
+     "f": "You would rather carry the cost than the delay."
+    },
+    {
+     "m": "You fix what the hurry broke.",
+     "f": "The thing the hurry spoiled is mended afterwards."
+    },
+    {
+     "m": "A decision once made is not reopened.",
+     "f": "The decision stands once it is made."
+    },
+    {
+     "m": "You decide while others are still asking.",
+     "f": "You decide before the others have asked permission."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The result will show the missing detail.",
+     "f": "The missing thing will show up in the result."
+    },
+    {
+     "m": "The word will come that you should have waited.",
+     "f": "The question will come back: why did you not ask."
+    },
+    {
+     "m": "A cost you did not count will land on you.",
+     "f": "The cost will fall on somebody who did not choose."
+    },
+    {
+     "m": "Half a file will be decided on.",
+     "f": "The decision will be made before the papers come."
+    },
+    {
+     "m": "The team will have to catch up.",
+     "f": "The others will have to catch up with you."
+    },
+    {
+     "m": "The question will be why the hurry.",
+     "f": "The rush will be questioned in front of everybody."
+    },
+    {
+     "m": "One decision will be undone at your own cost.",
+     "f": "One of them will have to be taken back."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, close one decision that has waited.",
+     "f": "Today, decide the one that has waited a week."
+    },
+    {
+     "m": "This week, decide one thing before the file is full.",
+     "f": "This week, ask one person and then decide."
+    },
+    {
+     "m": "By Sunday, count what the fast decision cost.",
+     "f": "By Sunday, name who the decision cost."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the decision has waited a day and the team is waiting and the details are not complete. The file is thin and the team is standing. Decide now.",
+     "f": "The order has to go in before the supplier closes at four. Decide with what is on the desk and write the reason under it."
+    },
+    "love": {
+     "m": "The decision at home has waited and a week is going and the talk does not end. The week is nearly gone and the talk has not moved. Take the decision tonight.",
+     "f": "The school form has been on the table since Monday and the deadline is Friday. Fill it in tonight and tell them at breakfast."
+    },
+    "pressure": {
+     "m": "A quick decision showed its error and somebody was affected and the time will not come back. The cost has already fallen on somebody. Fix what can be fixed.",
+     "f": "The quick answer in May cost two days of repair. The cost fell on the two who covered the shift."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Decision",
+      "f": "The Decision"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Hurry",
+      "f": "The Hurry"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You decide fast and the details catch up later, and you carry the result.",
+    "f": "The decision is made in the morning and the details arrive all week to be carried."
+   },
+   "step": {
+    "m": "Today take one decision.",
+    "f": "Today take the decision and let the details arrive."
+   }
+  }
+ },
+ "25": {
+  "name": {
+   "m": "The Distance Misjudged",
+   "f": "The Road Measured Wrong"
+  },
+  "bridge": {
+   "m": "You said the road was an hour. It took two. You said the price was a hundred. It became a hundred and fifty. And you kept walking.",
+   "f": "You said the road was an hour. It took two. You said the price was a hundred. It became a hundred and fifty. And you kept walking."
+  },
+  "detail": {
+   "image": {
+    "m": "A man looking at a long road with a watch.",
+    "f": "A woman counting on her fingers at a table."
+   },
+   "traits": [
+    {
+     "m": "You measure by feel and come out short.",
+     "f": "You give a time that is too hopeful."
+    },
+    {
+     "m": "Your first number is optimistic.",
+     "f": "You answer with the shortest time it could take."
+    },
+    {
+     "m": "You correct the figure after you move.",
+     "f": "You ring them with the real number."
+    },
+    {
+     "m": "You tell people the new number.",
+     "f": "You correct the time in writing."
+    },
+    {
+     "m": "You learn the real cost by paying it.",
+     "f": "You learn what a thing costs by doing it."
+    },
+    {
+     "m": "You keep walking after the estimate breaks.",
+     "f": "You keep going after the plan is already late."
+    },
+    {
+     "m": "You say the true time when you know it.",
+     "f": "Saying it is late beats saying nothing."
+    },
+    {
+     "m": "You check the number on paper after.",
+     "f": "You write the real time down for next time."
+    },
+    {
+     "m": "You know your own optimism.",
+     "f": "You know you are too hopeful with hours."
+    },
+    {
+     "m": "You give the second figure honestly.",
+     "f": "The second number is given plainly."
+    },
+    {
+     "m": "You measure the road with your feet.",
+     "f": "You count the road in the hours it took you."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will have waited on your number.",
+     "f": "Somebody will have waited on the time you gave."
+    },
+    {
+     "m": "You will arrive late and explain the road.",
+     "f": "You will arrive late and have to say why."
+    },
+    {
+     "m": "The price will come out above your figure.",
+     "f": "The bill will be more than you said."
+    },
+    {
+     "m": "People will stop trusting your estimate.",
+     "f": "Nobody will believe your times after that."
+    },
+    {
+     "m": "You will promise a date you cannot hold.",
+     "f": "A day will be promised that you cannot keep."
+    },
+    {
+     "m": "A day will be lost to the difference.",
+     "f": "The difference will cost you a day off."
+    },
+    {
+     "m": "They will ask why you did not check.",
+     "f": "Somebody will ask why you did not look first."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, check the time before you promise anything.",
+     "f": "Today, give the honest time and not the hopeful one."
+    },
+    {
+     "m": "This week, check one estimate on paper.",
+     "f": "This week, ring somebody and correct a time."
+    },
+    {
+     "m": "By Sunday, compare what you said with what happened.",
+     "f": "By Sunday, compare the time you said with the time it took."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you told the manager the project ends Friday and half of it is left. Half of it is still in pieces on the screen. Give the real date.",
+     "f": "You told the office the job would take two days and the second day is half done. Ring them before they ring you."
+    },
+    "love": {
+     "m": "At home you promised a time you will not make and somebody is waiting. The hour you gave has already gone past. Give the new time.",
+     "f": "You said you would be back by eight and the clock in the hall says twenty past."
+    },
+    "pressure": {
+     "m": "Your estimate came out short and somebody with you was late and the numbers showed. The numbers are on the page in your own hand. Review your numbers on paper.",
+     "f": "The estimate came out short and the driver waited an hour in the car park. Give the new hour in writing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Number",
+      "f": "The Number"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Gap",
+      "f": "The Gap"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You measure by feel and come out short, and you correct after the movement.",
+    "f": "You measure by feel, come out short, and count it again on the way back."
+   },
+   "step": {
+    "m": "Today count the time twice.",
+    "f": "Today write the time down twice."
+   }
+  }
+ },
+ "26": {
+  "name": {
+   "m": "Learning From The Error",
+   "f": "The Error That Taught"
+  },
+  "bridge": {
+   "m": "The error cost. The result is visible. People are still talking. And you are going through the papers.",
+   "f": "The error cost. The result is visible. People are still talking. And you are going through the papers."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at a desk with the same page twice.",
+    "f": "A woman writing in a notebook beside a broken part."
+   },
+   "traits": [
+    {
+     "m": "You go back through the papers.",
+     "f": "You go over the whole thing again in the evening."
+    },
+    {
+     "m": "You take one lesson, not ten.",
+     "f": "You take one thing to do differently."
+    },
+    {
+     "m": "The lesson is written down.",
+     "f": "You write it on a card and keep it where you will see it."
+    },
+    {
+     "m": "You read the error before the next decision.",
+     "f": "You look at the card before you decide anything."
+    },
+    {
+     "m": "You do not hide the mistake.",
+     "f": "You say what you got wrong before anybody asks."
+    },
+    {
+     "m": "You name what you would do differently.",
+     "f": "You say plainly what you would change."
+    },
+    {
+     "m": "You keep the note where you will see it.",
+     "f": "It goes on the wall by the desk."
+    },
+    {
+     "m": "The same error does not happen twice.",
+     "f": "The second time you catch it early."
+    },
+    {
+     "m": "You ask what you missed.",
+     "f": "You ask the one who saw it what you missed."
+    },
+    {
+     "m": "You build the next thing on the lesson.",
+     "f": "You change the way you start the next one."
+    },
+    {
+     "m": "You take the cost without theatre.",
+     "f": "You pay what it cost and do not perform it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "An error you already wrote down will come back.",
+     "f": "The same thing will be done again after it is written down."
+    },
+    {
+     "m": "The lesson will be clear and unread.",
+     "f": "The card will stay in the drawer."
+    },
+    {
+     "m": "People will keep talking about it.",
+     "f": "People will keep bringing it up."
+    },
+    {
+     "m": "The same mistake will be paid for twice.",
+     "f": "One lesson will be paid for twice."
+    },
+    {
+     "m": "Somebody will tell you to go easy on yourself.",
+     "f": "Somebody will tell you to stop going over it."
+    },
+    {
+     "m": "The wrong lesson will be learned once.",
+     "f": "The wrong thing will be taken from it once."
+    },
+    {
+     "m": "The note will stay in the drawer.",
+     "f": "The note will turn up a year later."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, go back through the papers once.",
+     "f": "Today, say out loud what you got wrong."
+    },
+    {
+     "m": "This week, apply the lesson to one decision.",
+     "f": "This week, change one thing you do at the start."
+    },
+    {
+     "m": "By Sunday, see if the note was read.",
+     "f": "By Sunday, check whether the card is still where you put it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the error cost the team a week and the talk is still going round. The week is gone and the team is still talking about it. Write the lesson on one page.",
+     "f": "The order went out wrong twice from the same shelf. Two customers have rung about it."
+    },
+    "love": {
+     "m": "At home an old error came back in an argument and the lesson was never written. The same argument has come back in a different room. Say what you understood.",
+     "f": "It started again over the dishes and it is the same one as March. Name it at the kettle before it grows."
+    },
+    "pressure": {
+     "m": "The error happened a second time and the lesson was written and unread. The note is where you left it and it has not been read. Read it before the next decision.",
+     "f": "The same slip came back and the card about it is still in the drawer. Take the card out before you sign anything."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Error",
+      "f": "The Error"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Lesson",
+      "f": "The Lesson"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You read the error and take a lesson from it, and you build on it next time.",
+    "f": "The error gets read once more, and the next plan is built on what it said."
+   },
+   "step": {
+    "m": "Today read the error once more.",
+    "f": "Today read the error once more before the next plan."
+   }
+  }
+ },
+ "27": {
+  "name": {
+   "m": "The Hunch He Follows",
+   "f": "The Numbers She Ignores"
+  },
+  "bridge": {
+   "m": "The numbers say one thing. Something inside you says another. You went after the thing inside. And they are asking for the reason.",
+   "f": "The numbers say one thing. Something inside you says another. You went after the thing inside. And they are asking for the reason."
+  },
+  "detail": {
+   "image": {
+    "m": "A man walking towards a door with no paper in his hand.",
+    "f": "A woman turning away from a screen."
+   },
+   "traits": [
+    {
+     "m": "You move before the numbers agree.",
+     "f": "You know before somebody says it out loud."
+    },
+    {
+     "m": "Something inside you speaks first.",
+     "f": "You get a feeling about a person and it stays."
+    },
+    {
+     "m": "You take a small step on the hunch.",
+     "f": "You ring them to see if they are all right."
+    },
+    {
+     "m": "You carry the result of the feeling.",
+     "f": "You carry the worry until you know."
+    },
+    {
+     "m": "You know a hunch from a wish.",
+     "f": "You can tell a bad feeling from a bad mood."
+    },
+    {
+     "m": "The hunch stays small until it proves.",
+     "f": "You say nothing about it until it turns out true."
+    },
+    {
+     "m": "The body is asked before the sheet.",
+     "f": "You read a room before you read a message."
+    },
+    {
+     "m": "You test the feeling with one move.",
+     "f": "You ask one careful question to check it."
+    },
+    {
+     "m": "You admit when the hunch was wrong.",
+     "f": "You say you were wrong about them."
+    },
+    {
+     "m": "You trust the thing you cannot show.",
+     "f": "You trust a feeling about a person you cannot prove."
+    },
+    {
+     "m": "You move and let the evidence catch up.",
+     "f": "You act on it and let the rest come out."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The hunch will be wrong and the numbers right.",
+     "f": "Your feeling about somebody will be wrong."
+    },
+    {
+     "m": "The feeling will have to be explained.",
+     "f": "You will have to say why you thought it."
+    },
+    {
+     "m": "You will look foolish when the sheet wins.",
+     "f": "You will look foolish for worrying."
+    },
+    {
+     "m": "You will follow a wish and call it a hunch.",
+     "f": "Your own wish will pass for a warning."
+    },
+    {
+     "m": "A week will be lost on a feeling.",
+     "f": "A week will go on worrying about nothing."
+    },
+    {
+     "m": "People will stop trusting your moves.",
+     "f": "Somebody will call it imagination."
+    },
+    {
+     "m": "The reason will not come out in words.",
+     "f": "What told you will not be sayable."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, put the hunch into one sentence.",
+     "f": "Today, ask the person you have been thinking about."
+    },
+    {
+     "m": "This week, test one feeling with a move.",
+     "f": "This week, put one feeling to the test with a question."
+    },
+    {
+     "m": "By Sunday, set the hunch against the result.",
+     "f": "By Sunday, note what the feeling was and what happened."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "The numbers at work say wait and something inside you says move. The sheet says one thing and the morning says another. Take a small step.",
+     "f": "The lorry is late and nobody has rung to say why. Ring the depot and ask one careful question."
+    },
+    "love": {
+     "m": "At home there is a decision and the numbers do not convince and something inside you is clear. The decision has a week left in it. Put it plainly.",
+     "f": "Your cousin has not rung back in three days and her car was not outside on Sunday."
+    },
+    "pressure": {
+     "m": "You followed a feeling and it was wrong and the numbers were right. The feeling was strong and the figures were right. Review the feeling on paper.",
+     "f": "The feeling about the new driver has stayed a week. Ask the one who trained him a plain question."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Hunch",
+      "f": "The Hunch"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Feeling",
+      "f": "The Feeling"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You follow your hunch and move before the evidence, and you carry the result.",
+    "f": "You say what your hunch is out loud, move before the evidence, and answer for it."
+   },
+   "step": {
+    "m": "Today say what your hunch is.",
+    "f": "Today say the hunch out loud."
+   }
+  }
+ },
+ "28": {
+  "name": {
+   "m": "Measuring The Road",
+   "f": "The Road Counted"
+  },
+  "bridge": {
+   "m": "The road is in front of you. Somebody says it is close. You measure it. The distance is not what they said.",
+   "f": "The road is in front of you. Somebody says it is close. You measure it. The distance is not what they said."
+  },
+  "detail": {
+   "image": {
+    "m": "A man with a string across a map.",
+    "f": "A woman with a ruler and a list."
+   },
+   "traits": [
+    {
+     "m": "You measure before you walk.",
+     "f": "You work out the days before you promise any."
+    },
+    {
+     "m": "Somebody's word is not enough for the distance.",
+     "f": "A stated time is a guess to you until you check it."
+    },
+    {
+     "m": "You put the number on paper.",
+     "f": "You put the dates where everybody can see them."
+    },
+    {
+     "m": "You count the road in hours, not miles.",
+     "f": "You count the road in days off."
+    },
+    {
+     "m": "You give the real figure, even when it is long.",
+     "f": "You give the long answer when the long one is true."
+    },
+    {
+     "m": "You build the plan on the measurement.",
+     "f": "You fit the plan to the evenings you have."
+    },
+    {
+     "m": "You check the number twice.",
+     "f": "You look at the date against the rest of the month."
+    },
+    {
+     "m": "A short-looking road does not fool you.",
+     "f": "You know which jobs take an afternoon and which take a month."
+    },
+    {
+     "m": "You tell people the true distance.",
+     "f": "You tell them what it will cost them in evenings."
+    },
+    {
+     "m": "You measure the return too.",
+     "f": "The way back is counted before you go."
+    },
+    {
+     "m": "The number stays in front of you.",
+     "f": "You keep the list where you can see it."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The measurement will be wrong and the arrival late.",
+     "f": "The counting of days will go wrong and the arrival will be late."
+    },
+    {
+     "m": "Somebody will say you are slow.",
+     "f": "The counting will be called too careful."
+    },
+    {
+     "m": "The number will be right and the road slower.",
+     "f": "The count will be right and it will still take longer."
+    },
+    {
+     "m": "People will ask why you did not trust them.",
+     "f": "Somebody will be hurt that you checked."
+    },
+    {
+     "m": "The measuring will be done and the lateness will still happen once.",
+     "f": "The plan will be made and the day still missed."
+    },
+    {
+     "m": "People will be bored by the figures.",
+     "f": "Your counting will bore them."
+    },
+    {
+     "m": "A number that changed will be planned on.",
+     "f": "The week will change after you have planned on it."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, take one measurement yourself.",
+     "f": "Today, count the hours before you say yes."
+    },
+    {
+     "m": "This week, set one estimate against the road.",
+     "f": "This week, write one date on the calendar."
+    },
+    {
+     "m": "By Sunday, compare the number with the arrival.",
+     "f": "By Sunday, compare what you counted with what it took."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody said the project is two weeks and the real distance is not that. Two weeks has been said out loud in a meeting. Measure it on paper.",
+     "f": "Ten days has been said for the fit-out and the calendar says otherwise. Put the dates on the wall where the others read them."
+    },
+    "love": {
+     "m": "The road at home takes longer than expected and everybody is waiting. The hour has gone past and nobody has said so. Measure the real time.",
+     "f": "The drive to your mother's is six hours and everyone has planned for four. Say the true number at the table."
+    },
+    "pressure": {
+     "m": "You measured wrong and arrived late and the number was in front of you. The number is written down and the arrival is written down. Check the sum on paper.",
+     "f": "The last job ran three days over and the arrival time was written down. Both are in the same book."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Measurement",
+      "f": "The Measurement"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Figures",
+      "f": "The Figures"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You measure the distance yourself before you walk, and you build on the number.",
+    "f": "You pace the distance yourself before you promise it, and the number you give is yours."
+   },
+   "step": {
+    "m": "Today measure one distance.",
+    "f": "Today pace the distance before you promise it."
+   }
+  }
+ },
+ "29": {
+  "name": {
+   "m": "Tired Of The Road",
+   "f": "Weary Of The Road"
+  },
+  "bridge": {
+   "m": "You walked a long way. Your leg hurts. The way is still long. Somebody says keep going. And you sit down a little.",
+   "f": "You walked a long way. Your leg hurts. The way is still long. Somebody says keep going. And you sit down a little."
+  },
+  "detail": {
+   "image": {
+    "m": "A man sitting on a low wall with dust on his shoes.",
+    "f": "A woman resting against a railing."
+   },
+   "traits": [
+    {
+     "m": "You sit down when the leg hurts.",
+     "f": "You stop at the hour you said you would."
+    },
+    {
+     "m": "You take the short rest before the long walk.",
+     "f": "You take the evening back before the week takes it."
+    },
+    {
+     "m": "You go on with a shorter step.",
+     "f": "You do the small part and leave the rest."
+    },
+    {
+     "m": "You know tiredness from laziness.",
+     "f": "You can tell tired from bored."
+    },
+    {
+     "m": "You stop before the body forces it.",
+     "f": "You stop when the work starts going wrong."
+    },
+    {
+     "m": "You say out loud that you are tired.",
+     "f": "You say out loud that you are finished for the day."
+    },
+    {
+     "m": "You take the break without apologising.",
+     "f": "You go to bed without finishing it."
+    },
+    {
+     "m": "You come back to the road after the rest.",
+     "f": "The next morning is better for the early night."
+    },
+    {
+     "m": "You cut the day into shorter pieces.",
+     "f": "You do the hard thing in the morning and the rest after."
+    },
+    {
+     "m": "You never pretend to be strong.",
+     "f": "Fine is never a word you use about yourself."
+    },
+    {
+     "m": "You rest and then move again.",
+     "f": "The evening is yours and the morning starts again."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The rest will cost you an hour.",
+     "f": "The rest will take the afternoon off you."
+    },
+    {
+     "m": "It will be called giving up.",
+     "f": "Somebody will read it as giving up."
+    },
+    {
+     "m": "You will sit longer than you meant.",
+     "f": "The sitting will run past what you planned."
+    },
+    {
+     "m": "The road will still be long after.",
+     "f": "The work will still be there after the rest."
+    },
+    {
+     "m": "The stop will make you late.",
+     "f": "Something will be missed because you stopped."
+    },
+    {
+     "m": "Your body will ask again sooner.",
+     "f": "Your body will ask again the next week."
+    },
+    {
+     "m": "Somebody will tell you to keep going.",
+     "f": "Somebody will tell you it is not that bad."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, sit down for fifteen minutes with nothing to do.",
+     "f": "Today, sit down before you are finished."
+    },
+    {
+     "m": "This week, take one rest before you need it.",
+     "f": "This week, take one evening back."
+    },
+    {
+     "m": "By Sunday, count the stops you took.",
+     "f": "By Sunday, count the hours you rested and the hours you worked."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the work grew and the road is long and the body asks for a stop. The desk is still full and the afternoon is gone. Take a quarter of an hour off.",
+     "f": "The van is loaded and the last two deliveries will not fit today. The clipboard is on the seat where you left it."
+    },
+    "love": {
+     "m": "At home the day is long and nobody sees it and the tiredness is big. Nobody in the house has asked how the day went. Sit with somebody a while.",
+     "f": "The shift was twelve hours and the kettle is still warm. Pour two cups and sit at the table with her."
+    },
+    "pressure": {
+     "m": "You sat in the middle of the road and the delay grew and somebody was affected. The delay has already cost somebody an evening. Set the next step.",
+     "f": "You stopped halfway and the other one waited an hour. Fix the hour for tomorrow and be there."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Rest",
+      "f": "The Rest"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Body",
+      "f": "The Body"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You get tired of the road and sit, and you go on with a shorter step.",
+    "f": "The road is tiring and you sit, then go on with a shorter step."
+   },
+   "step": {
+    "m": "Today sit down for a quarter of an hour.",
+    "f": "Today sit a quarter of an hour and go on shorter."
+   }
+  }
+ },
+ "30": {
+  "name": {
+   "m": "He Asks Somebody Older",
+   "f": "She Sits Down And Asks"
+  },
+  "bridge": {
+   "m": "Somebody crossed this road before you. You sat next to him. You asked. He told you something you did not know.",
+   "f": "Somebody crossed this road before you. You sat next to him. You asked. He told you something you did not know."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on a bench beside an older man.",
+    "f": "A woman listening to an older woman at a table."
+   },
+   "traits": [
+    {
+     "m": "You ask the one who went first.",
+     "f": "You find the one woman who has already been through it."
+    },
+    {
+     "m": "You sit next to the older one.",
+     "f": "You sit with her until she gets to the part that matters."
+    },
+    {
+     "m": "You ask one question, then wait.",
+     "f": "You put one question and then say nothing."
+    },
+    {
+     "m": "You pick up the experience quickly.",
+     "f": "The part of her story that is yours is the part you keep."
+    },
+    {
+     "m": "Pretending to know is not for you.",
+     "f": "You say plainly that you do not know how."
+    },
+    {
+     "m": "You look for the one who already did it.",
+     "f": "You look for the one who has already buried somebody."
+    },
+    {
+     "m": "You listen past the first story.",
+     "f": "You ask what the first year was actually like."
+    },
+    {
+     "m": "What they would do differently is what you want to hear.",
+     "f": "You ask what she would change if she did it again."
+    },
+    {
+     "m": "The useful part is taken, the rest left.",
+     "f": "You keep the sentence and leave the rest."
+    },
+    {
+     "m": "You thank them and go.",
+     "f": "You thank her and take the plate to the kitchen."
+    },
+    {
+     "m": "You know what you do not know.",
+     "f": "You are clear about what you have not done yet."
+    }
+   ],
+   "chals": [
+    {
+     "m": "The older one will say it will not help you.",
+     "f": "She will tell you that you will learn it yourself."
+    },
+    {
+     "m": "A story will come instead of an answer.",
+     "f": "A story will come and no answer."
+    },
+    {
+     "m": "Somebody will say you are too young.",
+     "f": "The word will come that you will understand later."
+    },
+    {
+     "m": "The advice will be out of date.",
+     "f": "The advice will be for a life that is not yours."
+    },
+    {
+     "m": "The wrong person will be asked once.",
+     "f": "Somebody who never did it will be asked."
+    },
+    {
+     "m": "A long wait will be had for one sentence.",
+     "f": "An evening will be spent waiting for one sentence."
+    },
+    {
+     "m": "Advice that does not fit will be taken.",
+     "f": "The advice will be for another life and followed anyway."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, spend an hour with somebody who went first.",
+     "f": "Today, ask her what she would do differently."
+    },
+    {
+     "m": "This week, ask the one who did it before.",
+     "f": "This week, listen past the first story."
+    },
+    {
+     "m": "By Sunday, check the advice against your road.",
+     "f": "By Sunday, write down the one sentence you kept."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody ran the project before you and has experience that was never written down. The project is on paper and the experience is not. Sit next to him.",
+     "f": "The woman who ran this section before the refit still comes on Thursdays. Ask her for one hour and put the question plainly."
+    },
+    "love": {
+     "m": "At home an older member of the family went through something like this. The story has been told in pieces over the years. Hear the story out.",
+     "f": "Your aunt went through the same year with her mother. Ask her what the first month was like."
+    },
+    "pressure": {
+     "m": "You asked somebody older and he told you the advice would not help. The answer came back flat and quick. Ask somebody else.",
+     "f": "The first one you asked said the advice would not help. Go to the one who tried it herself."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Experience",
+      "f": "The Experience"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Older One",
+      "f": "The Older One"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You ask the one who crossed the road before you, and you take the experience quickly.",
+    "f": "You find the one who crossed this before and take the years in an afternoon."
+   },
+   "step": {
+    "m": "Today sit with somebody older.",
+    "f": "Today sit with the one who crossed before you."
+   }
+  }
+ },
+ "31": {
+  "name": {
+   "m": "Leaving The News Behind",
+   "f": "The News Left Behind"
+  },
+  "bridge": {
+   "m": "The news arrived. You set it down on the table. People will read it. You got up. The road still has something in it.",
+   "f": "The news arrived. You set it down on the table. People will read it. You got up. The road still has something in it."
+  },
+  "detail": {
+   "image": {
+    "m": "A man putting a folder on a desk and turning.",
+    "f": "A woman leaving a table with the papers still on it."
+   },
+   "traits": [
+    {
+     "m": "You hand it over and go.",
+     "f": "You hand it to the one who will have to live with it."
+    },
+    {
+     "m": "The paper belongs to the people it is for.",
+     "f": "No copy stays with you."
+    },
+    {
+     "m": "You never wait for the reaction.",
+     "f": "You never stay to watch it read."
+    },
+    {
+     "m": "You leave the news on the table.",
+     "f": "You leave it on the desk with their name on it."
+    },
+    {
+     "m": "You go back to the road.",
+     "f": "You go back to your own work."
+    },
+    {
+     "m": "You do not stay to be thanked.",
+     "f": "You leave before anybody can thank you."
+    },
+    {
+     "m": "You keep nothing of the news.",
+     "f": "The answer stays in that room."
+    },
+    {
+     "m": "You deliver and turn round.",
+     "f": "You say it once and go."
+    },
+    {
+     "m": "You leave the reading to them.",
+     "f": "What they do with it is theirs."
+    },
+    {
+     "m": "You carry no opinion after the handover.",
+     "f": "What you would do is not said."
+    },
+    {
+     "m": "You are gone before the questions.",
+     "f": "You are out of the room before the questions start."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will be angry that you left.",
+     "f": "Somebody will be angry that you did not stay."
+    },
+    {
+     "m": "Somebody will want the explanation later.",
+     "f": "The explanation will be wanted afterwards."
+    },
+    {
+     "m": "The news will be read wrong without you.",
+     "f": "They will read it wrong and blame you."
+    },
+    {
+     "m": "Somebody will call you cold.",
+     "f": "It will be said you did not care."
+    },
+    {
+     "m": "You will miss the decision about your own news.",
+     "f": "The thing will be decided without you."
+    },
+    {
+     "m": "They will want you back.",
+     "f": "They will ring you back the same evening."
+    },
+    {
+     "m": "You will hear the reaction second hand.",
+     "f": "You will hear what they said from somebody else."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, leave one piece of news on a desk and walk.",
+     "f": "Today, hand it over and leave the room."
+    },
+    {
+     "m": "This week, deliver one thing and turn round.",
+     "f": "This week, do not stay to watch it read."
+    },
+    {
+     "m": "By Sunday, see how the news was read.",
+     "f": "By Sunday, note what they did with it."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you brought an important report and handed it over and sat waiting for opinions. The report is on the desk and the room is quiet. Hand it over and walk.",
+     "f": "The audit note is finished and the manager leaves at five. The envelope is still on your side of the desk."
+    },
+    "love": {
+     "m": "At home you told something important and nobody answered and you left the room. The sentence has been said and nobody has picked it up. Leave the news and go.",
+     "f": "Your brother heard about the money from his wife. The kitchen went quiet when you came in."
+    },
+    "pressure": {
+     "m": "You handed over the news and left and people were angry and the news was true. The anger is still in the room and the news has not changed. Go back and explain once.",
+     "f": "The letter went out on Monday and the phone has not stopped. Take the calls yourself and answer the same way."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Handover",
+      "f": "The Handover"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Table",
+      "f": "The Table"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You hand over the news and go on, and the paper stays with the people it belongs to.",
+    "f": "The news leaves your hands and the paper stays with the person it belongs to."
+   },
+   "step": {
+    "m": "Today hand over one piece of news and go.",
+    "f": "Today hand the news over and keep the paper moving."
+   }
+  }
+ },
+ "32": {
+  "name": {
+   "m": "Teaching Somebody To Move",
+   "f": "The Teacher Of Movement"
+  },
+  "bridge": {
+   "m": "Somebody wants to walk and does not know where to start. You stood beside him. You gave him one step. He walked.",
+   "f": "Somebody wants to walk and does not know where to start. You stood beside him. You gave him one step. He walked."
+  },
+  "detail": {
+   "image": {
+    "m": "A man pointing at a first step on a stair.",
+    "f": "A woman showing a hand where to begin."
+   },
+   "traits": [
+    {
+     "m": "You give people one step, not the map.",
+     "f": "You show somebody once and then let them do it badly."
+    },
+    {
+     "m": "You stand beside them for the first move.",
+     "f": "You stand close enough to catch it and no closer."
+    },
+    {
+     "m": "The mistake is theirs to make.",
+     "f": "You let the first attempt be wrong."
+    },
+    {
+     "m": "You teach by showing once.",
+     "f": "You would rather they did it slowly than watched you."
+    },
+    {
+     "m": "Carrying people up the stair is not your way.",
+     "f": "You have never done a job for somebody who could learn it."
+    },
+    {
+     "m": "They finish alone and you let them.",
+     "f": "You step out and come back to check."
+    },
+    {
+     "m": "You make the first step small.",
+     "f": "You start them on the smallest piece."
+    },
+    {
+     "m": "You watch and say nothing.",
+     "f": "You say nothing while they work it out."
+    },
+    {
+     "m": "The credit is theirs to take.",
+     "f": "You let them believe they thought of it."
+    },
+    {
+     "m": "You step back when they are moving.",
+     "f": "You get out of the way before they finish."
+    },
+    {
+     "m": "You teach the movement, not the answers.",
+     "f": "You teach the habit and not the trick."
+    }
+   ],
+   "chals": [
+    {
+     "m": "They will come back for every step.",
+     "f": "The ringing will start before every small thing."
+    },
+    {
+     "m": "The request will come to do it for them.",
+     "f": "They will ask you to do it just this once."
+    },
+    {
+     "m": "The mistake they make will cost you.",
+     "f": "Their mistake will be blamed on your teaching."
+    },
+    {
+     "m": "Their road will be blamed on you.",
+     "f": "The blame for teaching them wrong will land on you."
+    },
+    {
+     "m": "Somebody who does not move will be taught.",
+     "f": "Months will go on somebody who does not try."
+    },
+    {
+     "m": "The holding on will last past the point.",
+     "f": "The helping will go on after they could manage."
+    },
+    {
+     "m": "They will not thank you.",
+     "f": "They will forget who showed them."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, show one person where to put the first foot.",
+     "f": "Today, show somebody the smallest first step."
+    },
+    {
+     "m": "This week, show somebody the first move once.",
+     "f": "This week, keep your hands off while they try."
+    },
+    {
+     "m": "By Sunday, count the steps they took without you.",
+     "f": "By Sunday, list what they did without you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody new is learning and making mistakes. The mistake is small and it is theirs to make. Let the mistake happen.",
+     "f": "The new one is on the till for the first time and the queue is short. Stand back two steps and let her finish the sale."
+    },
+    "love": {
+     "m": "At home somebody wants to start something and does not know where. The thing they want to start is still on the table. Teach the first step only.",
+     "f": "Your daughter wants to cook the Friday meal and the kitchen is small. The recipe is open at the first page."
+    },
+    "pressure": {
+     "m": "The one you taught now asks you before every step. The question comes before every small step. Leave him one step alone.",
+     "f": "She now asks before every button. Let her do the next order alone and say nothing."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The First Step",
+      "f": "The First Step"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Stair",
+      "f": "The Stair"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You teach somebody to move with one step, and you leave him to finish alone.",
+    "f": "You teach one step and then stand back while somebody else takes it."
+   },
+   "step": {
+    "m": "Today teach somebody one step.",
+    "f": "Today teach one step and stand back."
+   }
+  }
+ },
+ "33": {
+  "name": {
+   "m": "Coming Home",
+   "f": "The Way Back Home"
+  },
+  "bridge": {
+   "m": "The road is finished. The door you left is in front of you. Somebody inside is waiting. And you stand a moment.",
+   "f": "The road is finished. The door you left is in front of you. Somebody inside is waiting. And you stand a moment."
+  },
+  "detail": {
+   "image": {
+    "m": "A man at his own door with a bag down.",
+    "f": "A woman in a doorway, not yet inside."
+   },
+   "traits": [
+    {
+     "m": "You stand outside your own door a moment.",
+     "f": "You stand on the step a second before the key turns."
+    },
+    {
+     "m": "You come home and take the room in.",
+     "f": "You walk through the house before you sit down."
+    },
+    {
+     "m": "You sit in your old place first.",
+     "f": "You go to the window before the chair."
+    },
+    {
+     "m": "One story, not all of them, comes out.",
+     "f": "You give them one story and keep the rest."
+    },
+    {
+     "m": "You need an hour before the questions.",
+     "f": "You want an hour before anybody asks anything."
+    },
+    {
+     "m": "You come back and notice what changed.",
+     "f": "You see what has been moved."
+    },
+    {
+     "m": "The road stays with you at first.",
+     "f": "The road is still loud in your head the first night."
+    },
+    {
+     "m": "You go back to your chair.",
+     "f": "You put your things down and leave them there."
+    },
+    {
+     "m": "You take the quiet of the house.",
+     "f": "You sit in the kitchen and let the house go on."
+    },
+    {
+     "m": "The road comes out in pieces.",
+     "f": "It comes out in pieces over a week."
+    },
+    {
+     "m": "The first evening is taken slowly.",
+     "f": "The first night home is a slow one."
+    }
+   ],
+   "chals": [
+    {
+     "m": "You will feel a stranger at home.",
+     "f": "You will feel like a guest in your own kitchen."
+    },
+    {
+     "m": "Nobody will ask about the road.",
+     "f": "Nobody will ask how it was."
+    },
+    {
+     "m": "The questions will come all at once.",
+     "f": "They will all ask at the same time."
+    },
+    {
+     "m": "Too much stays inside.",
+     "f": "The hard part will stay with you."
+    },
+    {
+     "m": "You will sit in the old chair too long.",
+     "f": "You will sit too long before you speak."
+    },
+    {
+     "m": "The telling will be wanted at once.",
+     "f": "They will want the whole story the first night."
+    },
+    {
+     "m": "The house will be found changed.",
+     "f": "Things will be found moved and nobody will say."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, stand inside your own door a moment.",
+     "f": "Today, take an hour before the questions."
+    },
+    {
+     "m": "This week, take an hour before the questions.",
+     "f": "This week, give them one story and keep the rest."
+    },
+    {
+     "m": "By Sunday, tell the road in two pieces.",
+     "f": "By Sunday, tell the hard part to one person."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work you came back from a long job and the office changed. The desks have been moved since you left. Sit in your old place a while.",
+     "f": "You are back after three weeks and the shelves have been rearranged. Walk the aisles once before you start."
+    },
+    "love": {
+     "m": "At home you came back and nobody asked about the road and the talk is inside you. Nobody has asked and the road is still in your head. Give them one story.",
+     "f": "You are through the door and the questions start before the bag is down. Ask for an hour and take it upstairs."
+    },
+    "pressure": {
+     "m": "You came home and felt a stranger and the questions are many. The questions come faster than the answers. Sit at your ease first.",
+     "f": "You got back on Friday and the hallway filled before you sat down. Two of them are still waiting for an answer."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Return",
+      "f": "The Return"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Door",
+      "f": "The Door"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You come home after the road, and you stand a moment before you go in.",
+    "f": "You come home off the road and stand a moment at your own door."
+   },
+   "step": {
+    "m": "Today come home and sit in your place.",
+    "f": "Today stand a moment at your own door."
+   }
+  }
+ },
+ "34": {
+  "name": {
+   "m": "Telling The Road",
+   "f": "The Road Told"
+  },
+  "bridge": {
+   "m": "There are people in the room. Somebody asked about the road. You told it. People went quiet. And somebody asked for a detail.",
+   "f": "There are people in the room. Somebody asked about the road. You told it. People went quiet. And somebody asked for a detail."
+  },
+  "detail": {
+   "image": {
+    "m": "A man talking to a room with his hands on a table.",
+    "f": "A woman telling a story to three people."
+   },
+   "traits": [
+    {
+     "m": "You tell the road as it happened.",
+     "f": "You give it to the ones who are going next."
+    },
+    {
+     "m": "You keep the detail that matters.",
+     "f": "You keep the one detail that will save them a day."
+    },
+    {
+     "m": "Nothing is made bigger.",
+     "f": "You tell it smaller than it felt."
+    },
+    {
+     "m": "You give the hour and the weather.",
+     "f": "You say how long it took and what it cost."
+    },
+    {
+     "m": "You tell the part where you were wrong.",
+     "f": "You say the part you would do differently."
+    },
+    {
+     "m": "You answer the questions as they come.",
+     "f": "You answer what they ask and let the rest go."
+    },
+    {
+     "m": "You leave out what is not yours to tell.",
+     "f": "You leave other people's business out of it."
+    },
+    {
+     "m": "You let people take what serves them.",
+     "f": "You let them take the piece they came for."
+    },
+    {
+     "m": "Once, properly, is how you tell it.",
+     "f": "Once is all it gets."
+    },
+    {
+     "m": "You keep the small true things.",
+     "f": "The small things stay in."
+    },
+    {
+     "m": "You stop when the story ends.",
+     "f": "You stop when you have nothing more to add."
+    }
+   ],
+   "chals": [
+    {
+     "m": "Somebody will take the wrong thing from it.",
+     "f": "The wrong lesson will be taken from it."
+    },
+    {
+     "m": "The story will be wanted again.",
+     "f": "They will ask you to tell it again."
+    },
+    {
+     "m": "The detail will be repeated wrong.",
+     "f": "The detail will come back to you changed."
+    },
+    {
+     "m": "People will believe more than you meant.",
+     "f": "More will be believed than you ever said."
+    },
+    {
+     "m": "The part that mattered will be left out.",
+     "f": "The thing they needed will be left out."
+    },
+    {
+     "m": "Somebody will ask for the parts you cannot tell.",
+     "f": "Somebody will ask about the part you cannot say."
+    },
+    {
+     "m": "The story will change in other mouths.",
+     "f": "It will be a different story by Sunday."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, tell the road in the order it happened.",
+     "f": "Today, say where you got it wrong."
+    },
+    {
+     "m": "This week, tell the road to somebody who will use it.",
+     "f": "This week, tell it to the one who is going."
+    },
+    {
+     "m": "By Sunday, write the road in ten lines.",
+     "f": "By Sunday, pick out the detail that mattered."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work somebody new will walk the same road and has questions. The questions are the ones you asked at the start. Tell him what happened.",
+     "f": "The new one starts on Monday and has never done the run. Nobody has told her what the day costs."
+    },
+    "love": {
+     "m": "At home the room has people who do not know the road and your story would save them time. The room has people in it who have not been anywhere. Tell it once.",
+     "f": "Two of them have never been further than the coast. Tell the account once and let them take what serves them."
+    },
+    "pressure": {
+     "m": "You told the road and somebody took from it what you did not mean. The detail has already been repeated wrong once. Clear up the detail.",
+     "f": "Two people have the account wrong and both are quoting you. Correct the one sentence and leave it."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Story",
+      "f": "The Story"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Detail",
+      "f": "The Detail"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You tell the road as it happened, and people take from it what serves them.",
+    "f": "The road gets told once, as it happened, and each person takes what serves them."
+   },
+   "step": {
+    "m": "Today tell the road once.",
+    "f": "Today say the journey through once, in order."
+   }
+  }
+ },
+ "35": {
+  "name": {
+   "m": "Sitting After The Road",
+   "f": "The Rest After The Road"
+  },
+  "bridge": {
+   "m": "The journey is over. The sun is going down. You sat on the first bench. Nobody is asking for anything. And you are quiet.",
+   "f": "The journey is over. The sun is going down. You sat on the first bench. Nobody is asking for anything. And you are quiet."
+  },
+  "detail": {
+   "image": {
+    "m": "A man on a bench in the last light.",
+    "f": "A woman sitting with her hands still."
+   },
+   "traits": [
+    {
+     "m": "You sit down when the road ends.",
+     "f": "You sit down when the last thing is put away."
+    },
+    {
+     "m": "The quiet is rest to you, not laziness.",
+     "f": "You need the still hour more than the praise."
+    },
+    {
+     "m": "You look back over what passed.",
+     "f": "You go over the week while it is still fresh."
+    },
+    {
+     "m": "You take an hour with nothing in it.",
+     "f": "An hour with nothing in it is kept."
+    },
+    {
+     "m": "The silence stays unfilled.",
+     "f": "The radio stays off in your quiet."
+    },
+    {
+     "m": "You let the day end.",
+     "f": "You let the evening end without starting anything."
+    },
+    {
+     "m": "You sit and the work is finished.",
+     "f": "The day is done and you sit with it."
+    },
+    {
+     "m": "You need the still hour.",
+     "f": "You need the hour after everybody is in bed."
+    },
+    {
+     "m": "You see the road better from the bench.",
+     "f": "You understand the day better once you have stopped."
+    },
+    {
+     "m": "You say nothing and that is the point.",
+     "f": "Nothing needs saying and you say nothing."
+    },
+    {
+     "m": "You get up when you are rested.",
+     "f": "You get up when you have had enough rest."
+    }
+   ],
+   "chals": [
+    {
+     "m": "People will think you are late.",
+     "f": "Somebody will think you are being slow."
+    },
+    {
+     "m": "People will wonder what you are doing.",
+     "f": "The question will be what you are doing sitting there."
+    },
+    {
+     "m": "Somebody will call you lazy once.",
+     "f": "The word lazy will be used about you once."
+    },
+    {
+     "m": "The hour will be taken by somebody else.",
+     "f": "Somebody's errand will take the hour."
+    },
+    {
+     "m": "You will sit too long after a long road.",
+     "f": "You will sit too long and lose the evening."
+    },
+    {
+     "m": "The sitting will need explaining.",
+     "f": "You will have to explain that you are resting."
+    },
+    {
+     "m": "You will feel guilty for the quiet.",
+     "f": "The sitting will come with guilt."
+    }
+   ],
+   "boosts": [
+    {
+     "m": "Today, keep one hour with nothing in it.",
+     "f": "Today, keep the hour after the work."
+    },
+    {
+     "m": "This week, take one still hour after work.",
+     "f": "This week, sit down before the evening starts."
+    },
+    {
+     "m": "By Sunday, set down what the quiet showed you.",
+     "f": "By Sunday, list what the quiet gave you."
+    }
+   ],
+   "life": {
+    "work": {
+     "m": "At work the long project ended and the hour after it is not laziness. The desk is clear and the phone has stopped. Sit an hour with no work.",
+     "f": "The stocktake is signed off and the back room is tidy. Sit for an hour with nothing open in front of you."
+    },
+    "love": {
+     "m": "The day at home was long and nobody is asking for anything. Nobody wants anything and the evening is open. Sit at your ease for an hour.",
+     "f": "The house is quiet and everybody is in bed. Let the evening end without starting anything."
+    },
+    "pressure": {
+     "m": "You sat after the road and people thought you were late and the rest was needed. The sitting was noticed and the rest was needed. Explain the rest once.",
+     "f": "You took the Monday off and two of them called it a sick day. The Monday was needed."
+    }
+   },
+   "themes": [
+    {
+     "name": {
+      "m": "The Bench",
+      "f": "The Bench"
+     },
+     "items": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": {
+      "m": "What It Cost You",
+      "f": "What It Cost You"
+     },
+     "items": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Gained",
+      "f": "What You Gained"
+     },
+     "items": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "chalThemes": [
+    {
+     "name": {
+      "m": "The Quiet",
+      "f": "The Quiet"
+     },
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": {
+      "m": "What Is Held Against You",
+      "f": "What Is Held Against You"
+     },
+     "items": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": {
+      "m": "What You Measure",
+      "f": "What You Measure"
+     },
+     "items": [
+      5,
+      6
+     ]
+    }
+   ],
+   "essence": {
+    "m": "You sit after the road and see what passed, and the quiet is rest, not laziness.",
+    "f": "The work is done and the quiet after it is rest, not idleness."
+   },
+   "step": {
+    "m": "Today sit an hour after the work.",
+    "f": "Today sit an hour and let the quiet be rest."
+   }
+  }
+ }
+}
