@@ -1657,13 +1657,19 @@ def main():
             continue
         if not _now or _now == _want:
             continue
-        _cert_stale.append(_n)
-        problems.append("%s: certification earned on different bytes - recorded %s, this file is %s. The decan "
-                        "read is on the bytes, not on the register: this file has not been read"
-                        % (_n, _want[:12], _now[:12]))
-    print("certification keyed to bytes: %d register(s) certified on a recorded sha, %d of them now holding a "
-          "different file (refused until read on these bytes)" % (len([1 for _v in _creg2.values() if _v.get("bytes_sha256")]),
-                                                                 len(_cert_stale)))
+        _cert_stale.append((_n, _want, _now))
+    # A DEMOTION, NOT A REFUSAL (Main, 1 Jan 17:42). Blocking a change to an uncertified register would stop the
+    # partial corrections that reduce harm - ar_m49 and arz_m49 tonight were exactly that - so the ship goes
+    # through and the LABEL does not survive the edit: the moment a certified register's bytes change, it stops
+    # counting as good until a read records the new sha. Same principle as copy-only: never block the fix, never
+    # let the label outrun the evidence. The record in the file stays as the history of what was read on which
+    # bytes; the demotion is derived here, so it cannot go stale and cannot be forgotten.
+    print("certification keyed to bytes: %d register(s) certified on a recorded sha, %d demoted (bytes changed, "
+          "no read on these bytes yet)" % (len([1 for _v in _creg2.values() if _v.get("bytes_sha256")]),
+                                           len(_cert_stale)))
+    for _n, _want, _now in _cert_stale:
+        print("  DEMOTED %-9s certified on %s, this file is %s - not certified on these bytes until a read "
+              "records the new sha" % (_n, _want[:12], _now[:12]))
     print("certification refusal: %d register(s) in the tree are not certified; a change to any of them is refused "
           "until a reader certifies it (Main, 16:05: no certification, no ship)" % len(_cert_ship))
     # DECAN CERTIFICATION IS THE FIRST ROW (Main, 1 Jan 16:02). Every instrument tonight asked "is this cell the
@@ -1683,8 +1689,9 @@ def main():
     # on the wrong question, so it is marked copy-only in the file and counted separately here. The number of
     # registers actually good is the number that has passed a decan read. This changes no refusal: it stops a
     # number from being read as more than it is.
-    _cdecan = sorted(n for n in _cok if (_creg[n].get("decan_tested") is True))
-    _ccopy = sorted(n for n in _cok if (_creg[n].get("decan_tested") is not True))
+    _stale_names = {n for n, _w, _x in _cert_stale}
+    _cdecan = sorted(n for n in _cok if (_creg[n].get("decan_tested") is True) and n not in _stale_names)
+    _ccopy = sorted(n for n in _cok if (_creg[n].get("decan_tested") is not True) and n not in _stale_names)
     _cbad = sorted(n for n, v in _creg.items() if v.get("status") == "failed")
     _cmiss = sorted("%s_m%02d" % (lang, cyc) for (lang, cyc) in files if "%s_m%02d" % (lang, cyc) not in _creg)
     print("")
@@ -1704,6 +1711,47 @@ def main():
         _c = _creg[_n]
         print("    %-9s decans %-9s %s  (reader %s, %s)" % (
             _n, _c.get("status"), ("- " + _c.get("note")) if _c.get("note") else "", _c.get("reader"), _c.get("date")))
+    # THE CROSS-DECAN ROW (Main, 1 Jan 17:43). Every dice in this tree compares his column against hers inside one
+    # decan, and every duplicate check compares one slot against another slot inside one card. Not one compared
+    # decan 11 against decan 33, so a block of text lifted from one decan to another left every instrument silent -
+    # on en_m06 the blind reader found d11 carrying six of d33's seven challenges, reworded enough that no
+    # threshold we own fires. This runs on the registers that CHANGED in this tree (it is 2 to 3 seconds per
+    # register, so it is not a whole-book row), and a block of three or more cells naming the same other decan at
+    # a mean of 0.50 or above blocks: a decan that tells the reader another decan's risks is the fault the whole
+    # rebuild exists to remove.
+    try:
+        _st = subprocess.run(["git", "status", "--porcelain", "--", "app/content"], cwd=common.ROOT,
+                             capture_output=True, text=True, timeout=20).stdout
+        _changed = sorted({os.path.basename(ln.split()[-1])[:-5] for ln in _st.splitlines() if ln.strip()
+                           and ln.split()[-1].endswith(".json")})
+    except (OSError, subprocess.SubprocessError):
+        _changed = []
+    try:
+        import qa_crossdecan
+    except ImportError:
+        qa_crossdecan = None
+    if qa_crossdecan and _changed:
+        print("")
+        print("cross-decan (one decan against every other, same leaf type, same column) on the %d register(s) that "
+              "changed: a block of %d or more cells naming the same other decan at a mean of %.2f or above blocks"
+              % (len(_changed), qa_crossdecan.MIN_CELLS, qa_crossdecan.FLAG_MEAN))
+        for _nm in _changed:
+            if "_m" not in _nm:
+                continue
+            _lg, _cy = _nm.split("_m")
+            try:
+                _dd = common.load_content(_lg, int(_cy))
+            except (OSError, json.JSONDecodeError, ValueError):
+                continue
+            _bl = qa_crossdecan.blocks(_dd, _lg)
+            _flag = [b for b in _bl if b[5] >= qa_crossdecan.FLAG_MEAN]
+            print("  %-9s %d block(s) of %d+ cells, %d flagged%s"
+                  % (_nm, len(_bl), qa_crossdecan.MIN_CELLS, len(_flag),
+                     ("  worst: " + ", ".join("%s d%d->d%d %s mean %.2f" % (b[0], b[2], b[3], b[1], b[5])
+                                             for b in _flag[:4])) if _flag else ""))
+            for _g, _kind, _i, _j, _items, _mean in _flag:
+                problems.append("%s: BLOCK LIFT - %s column, %s, d%d against d%d, %d cell(s) at a mean of %.2f - "
+                                "a decan carrying another decan's block" % (_nm, _g, _kind, _i, _j, len(_items), _mean))
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
           "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
     for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:
