@@ -4521,3 +4521,44 @@ exactly has matched the reader's patience rather than the fault. The five extras
 (The door shut while you were still in the room / You hear the kitchen door shut and the talk go on), d2
 pressure 0.50, d5 pressure 0.50, d25 love 0.50, d34 pressure 0.50. The one of her sixteen the line misses is
 d31 pressure at 0.46.
+
+### The reader's convention, implemented exactly, and where it still does not reconcile (1 Jan 03:01)
+
+Tokens: lowercase, every run of Unicode word characters that is not a digit, stopwords kept, multiset dice
+("neighbour's" is two tokens). Comparison set: the same decan's traits, the f field only. Cut 0.45.
+`tools/qa_openertrait.py --reader-cut` runs exactly this.
+
+On 1985 English, hers: **mean 0.302 against the lane's 0.30, so the token rule is right** - but 8 cells at 0.45,
+not 26, and the worst is 0.75 at d24 work, not 0.67 at d20 pressure. The mean agrees and the tail does not, and
+that cannot come from the tokenizer. Six other pools were tried on the same file: same decan f and m (14), all
+decans f (46), all decans f and m (55), decan plus the card name (8), plus the bridge (8), trait's first
+sentence only (8), trait cut to words of three letters or more (5). None gives 26. **The difference is in the
+trait set or the file, and it needs their qa_first or their 1985 bytes to settle - not another guess.**
+
+Retrospective in this convention, English, cells at 0.45 and mean of maxima, hers / his:
+
+| cycle | hers | his |
+|---|---|---|
+| 1970 | 3 / 0.28 | 13 / 0.30 |
+| 2005 | 8 / 0.31 | 19 / 0.36 |
+| 1993 | 3 / 0.26 | 11 / 0.32 |
+| 1987 | 5 / 0.29 | 14 / 0.32 |
+| 1985 | 8 / 0.30 | 8 / 0.30 |
+| 1972 | 4 / 0.28 | 13 / 0.34 |
+| 1968 | 0 / 0.29 | 16 / 0.35 |
+| 1971 | 5 / 0.31 | 7 / 0.30 |
+| 1988 | 10 / 0.33 | 17 / 0.33 |
+| 1984 | 3 / 0.27 | 6 / 0.30 |
+
+So his column does not move to 30 to 70 in this convention; it sits at 6 to 19 against her 0 to 10, roughly
+double hers, which is the same shape as the other two his-column findings.
+
+**The card's own prop now prints.** Any candidate row whose sentence shares two or more words with the decan's
+card name carries a note saying so - d23 love is The Kitchen Door Shut, so every cell there carries a door. On
+1987 in the reader's cut the top rows are prop-driven: d35 work and d35 love on The Door Left Open, d21 love on
+the table, d1 work on the face. One line beside the print-out, not a threshold change and not a special case.
+
+**Known gap in the Arabic act rule, from the lane's list:** a prohibition on لا followed by an imperative is an
+act, and this rule treats لا as a statement opener, so it reads quiet. 63 cells across ten cycles open their
+last sentence on لا. Diacritics are already stripped before matching. Compare functions with the lane rather
+than descriptions.

@@ -13,6 +13,7 @@ cycles; nothing here blocks a build.
   python3 tools/qa_openertrait.py                                  the retrospective table
 """
 import argparse, json, os, re, sys
+from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, qa_copydice
@@ -24,12 +25,32 @@ SHOW = 0.48      # set by Main 1 Jan 02:58: the candidate line. Calibrated again
 WATCH = 0.40     # the whole-cell gate's line, kept so the two can be read together
 
 
+def reader_words(s):
+    """The reader's cut, exactly as the lane relayed it (Main, 03:00): lowercase, every run of Unicode word
+    characters that is not a digit, stopwords kept, multiset dice. "neighbour's" is two tokens."""
+    return Counter(t for t in re.findall(r"\w+", (s or "").lower()) if not t.isdigit())
+
+
+def card_name(data, i):
+    nm = (data.get(str(i)) or data.get(i) or {}).get("name") or {}
+    return (nm.get("f") or nm.get("m") or "") if isinstance(nm, dict) else str(nm)
+
+
+def prop_note(name, sentence, trait):
+    """A cell can score high on the card's own prop and still be right: d23 is The Kitchen Door Shut, so every
+    cell in that decan carries a door and the score always sees the trait's door. One line, not a special case
+    for one cell - the same class of thing as a quiet cell being legal."""
+    nm = {w for w in reader_words(name) if len(w) > 2}
+    shared = nm & {w for w in reader_words(sentence) if len(w) > 2}
+    return ("  [card's own prop: %s - a cell can score here and be right]" % name) if len(shared) >= 2 else ""
+
+
 def first_sentence(text):
     parts = [p for p in re.split(r"(?<=[.!?\u061f])\s+", (text or "").strip()) if p.strip()]
     return parts[0] if parts else ""
 
 
-def measure(data, lang, col, cross=False):
+def measure(data, lang, col, cross=False, reader_cut=False):
     """[(score, decan, slot, trait_index, trait_text, sentence)] one row per cell.
 
     cross=True compares against every trait line in the cycle, not only the decan's own eleven - a cell can
@@ -52,11 +73,11 @@ def measure(data, lang, col, cross=False):
             if not isinstance(text, str) or not text.strip():
                 continue
             sent = first_sentence(text)
-            mine = qa_copydice.words(sent, lang)
+            mine = reader_words(sent) if reader_cut else qa_copydice.words(sent, lang)
             best, at, ttext = 0.0, -1, ""
             for j, t in enumerate(traits if pool is None else pool):
                 other = (t.get(col) if isinstance(t, dict) else t) if pool is None else t
-                d = qa_copydice.dice(mine, qa_copydice.words(other or "", lang))
+                d = qa_copydice.dice(mine, reader_words(other) if reader_cut else qa_copydice.words(other or "", lang))
                 if d > best:
                     best, at, ttext = d, j, other
             rows.append((round(best, 4), i, slot, at, ttext, sent))
@@ -70,13 +91,18 @@ def main():
     ap.add_argument("--col", default="f")
     ap.add_argument("--cycles", default="")
     ap.add_argument("--cross", action="store_true")
+    ap.add_argument("--reader-cut", action="store_true",
+                    help="stopwords kept, multiset dice - the reader's convention. The 0.48 line was calibrated "
+                         "in the other cut, so do not read one against the other.")
     a = ap.parse_args()
     if a.cycle is not None:
-        rows = measure(common.load_content(a.lang, a.cycle), a.lang, a.col, a.cross)
+        data = common.load_content(a.lang, a.cycle)
+        rows = measure(data, a.lang, a.col, a.cross, a.reader_cut)
         rows.sort(reverse=True)
         for r in rows:
             if r[0] >= WATCH:
-                print("candidate %.2f  d%-2d %-8s trait%d  %s\n                  cell: %s" % (r[0], r[1], r[2], r[3], r[4][:110], r[5][:110]))
+                print("candidate %.2f  d%-2d %-8s trait%d  %s\n                  cell: %s%s" % (
+                    r[0], r[1], r[2], r[3], r[4][:110], r[5][:110], prop_note(card_name(data, r[1]), r[5], r[4])))
         print("cells %d | at %.2f+ %d | at %.2f+ %d | max %.2f | mean %.3f"
               % (len(rows), SHOW, sum(1 for r in rows if r[0] >= SHOW), WATCH,
                  sum(1 for r in rows if r[0] >= WATCH), rows[0][0], sum(r[0] for r in rows) / len(rows)))
@@ -86,7 +112,7 @@ def main():
     for c in cycles:
         for lang in ("en", "ar", "arz"):
             for col in ("f", "m"):
-                rows = measure(common.load_content(lang, c), lang, col, a.cross)
+                rows = measure(common.load_content(lang, c), lang, col, a.cross, a.reader_cut)
                 if not rows:
                     continue
                 vals = [r[0] for r in rows]
