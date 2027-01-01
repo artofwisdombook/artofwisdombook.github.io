@@ -5853,3 +5853,11 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   STATE.md line 55). Lanes produce and hand over; the key never enters the tree. One writer, many producers.
 - Nothing else in the gate changes tonight: certification, screen, ratchet and copy stay exactly as they are until
   the pilot lands and a rebuilt register has been seen through them.
+
+## HOLD from Main, 1 Jan 16:30
+
+- DO NOT GATE NAME-COLUMN FILES FOR SUSPECT CYCLES. m12 and m14 are served and stay. Anything further from the name
+  lane on m01, m02, m03, m04, m05 or m59 is held - those cycles are inside the 30 that get rebuilt whole from
+  DECAN_SHEET.md. m25 is not suspect, so a file for m25 is fine.
+- NEXT REAL TEST: when the pilot's six decans are in, all three of m06's registers go through the gate as ONE
+  cycle-sized handover. That is the first test of shipping by cycle; time it end to end (handover to served).
