@@ -5354,3 +5354,32 @@ shipped file her traits repeating her own decan's pressure-cell opening number 1
 four words in ar, 9 and 3 in arz. At four words the seven cells are ar decans 1, 22, 26, 32 and arz 1, 22,
 26 - the trait takes the cell's opening and turns it into a second-person line. I could not reproduce 20;
 the lane's count is the one to trust because it will measure the revision it fixes.
+
+## v674, v675, and the pressure line in the gate (1 Jan 14:01)
+
+v674: m50 correction, the pressure-cell echo out. Gate pass, HEAD 1deb90d. Served = tree for ar_m50
+(56cfab77), en_m50 (478ff47b), arz_m50 (e750209c); sw v674.
+v675: m57 pressure pass. Gate pass on HEAD 68fb75a, ship HEAD eb56723. Served = tree for ar_m57
+(e23d70ab), en_m57 (fd5d1b0e), arz_m57 (55eae95b); sw v675.
+Both verified before copying: shas, path sets, changed leaves only /<decan>/detail/traits[N]/f, no male cells.
+
+Frame numbers, her column, per decan as well as per column (the rule Main set at 13:54):
+- m50: ar 'تدفعين ثمن أن' 10 decans/10 cells max 1; en 'You take the' 16 decans/18 cells max 2;
+  arz 'بتدفعي تمن إن' 7 decans/7 cells max 1.
+- m57: ar 'سيقال إنك لا' 6 decans (chals.f) max 1; en 'You will not' 11 decans (traits.f) max 1;
+  arz 'هيتقال إنك مش' 9 decans (chals.f) max 1.
+
+NEW GATE LINE, reporting only: tools/qa_pressure.py + a block in build.py after the openers print.
+It measures her trait cells against her own decan's life.pressure cell at dice >= 0.40, and prints per
+register cells / open3 / open4 / worst, ten worst first. It prints TWO scopes: every trait slot, and
+her t6 alone. The wider one is there because the echo that survived the first m50 pass sits at
+traits[7] (ar and arz d1, opening four words shared with the pressure cell, dice 0.48 and 0.50), and a
+t6-only line would not print it. Live numbers at v675: all slots 68 registers / 295 cells, worst en_m20
+0.78; t6 alone 12 registers / 15 cells, worst en_m53 0.54.
+
+DISAGREEMENT WITH THE TRAITS LANE'S SURVEY, reported to Main and open: the lane reports 12 registers /
+20 cells / worst en_m06 0.72. My t6 scope gives 12 / 15 / 0.54; my all-slots scope gives 68 / 295 / 0.78.
+Register sets overlap 10 of 12 (mine has en_m20, en_m16; theirs has en_m21, en_m07). en_m06 at 0.72 I
+cannot reproduce under either scope: all slots 0.58, t6 0.43. My cut is qa_celloverlap's stated one
+(three letters or more count), so a dice in this line means what a dice in the copy index means. Do not
+change the cut to make the numbers agree.
