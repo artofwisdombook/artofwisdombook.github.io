@@ -189,22 +189,53 @@ COVER_MINLEN = 2
 COVER_MINCOUNT = 3
 
 
-def his_coverage(hers, his):
-    toks = _AR.findall(_MARKS.sub("", (his or "").lower()))
-    h = [t for t in toks if len(t) >= COVER_MINLEN]
+_EN = re.compile(r"[a-z']+")
+
+
+def cover_tokens(s, lang):
+    """The one cut, in one place (Main, 16:00): Arabic letters with every diacritic stripped INCLUDING THE KASRA
+    (common.words kept the feminine -i marker as its own token, so انتظرتِ and انتظرت compared as different words
+    and the ending - the entire fault - vanished); English words lowercased. Tokens of two letters or more."""
+    s = (s or "").lower()
+    if lang in ("ar", "arz"):
+        return _AR.findall(_MARKS.sub("", s))
+    return _EN.findall(s)
+
+
+def opening_copy(hers, his, lang):
+    """His first three tokens, in order, at the start of hers - containment is blunt on short cells and this
+    catches the shape directly."""
+    h = [t for t in cover_tokens(his, lang) if len(t) >= COVER_MINLEN]
+    if len(h) < COVER_MINCOUNT:
+        return False
+    m = cover_tokens(hers, lang)
+    return m[:COVER_MINCOUNT] == h[:COVER_MINCOUNT]
+
+
+def his_coverage(hers, his, lang="ar"):
+    h = [t for t in cover_tokens(his, lang) if len(t) >= COVER_MINLEN]
     if len(h) < COVER_MINCOUNT:
         return None
-    m = _AR.findall(_MARKS.sub("", (hers or "").lower()))
+    m = cover_tokens(hers, lang)
     return sum((Counter(h) & Counter(m)).values()) / float(len(h))
 
 
 def coverage(D, lang):
     """{loc: coverage} over the prose leaves of one file, names excluded."""
     out = {}
-    if lang not in ("ar", "arz"):
-        return out
     for sec, loc, hers, his in pairs(D, lang):
-        v = his_coverage(hers, his)
+        v = his_coverage(hers, his, lang)
         if v is not None:
             out["%s %s" % (sec, loc)] = v
+    return out
+
+
+def coverage_detail(D, lang):
+    """{loc: (containment, opening)} for every measured cell of one file."""
+    out = {}
+    for sec, loc, hers, his in pairs(D, lang):
+        v = his_coverage(hers, his, lang)
+        if v is None:
+            continue
+        out["%s %s" % (sec, loc)] = (v, opening_copy(hers, his, lang))
     return out

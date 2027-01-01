@@ -72,20 +72,11 @@ STOP = {}
 
 
 def containment(hers, his, lang):
-    h = [t for t in toks(his, lang) if len(t) >= MINLEN]
-    if len(h) < MINCOUNT:
-        return None
-    m = toks(hers, lang)
-    return sum((Counter(h) & Counter(m)).values()) / float(len(h))
+    return L.his_coverage(hers, his, lang)
 
 
 def opening(hers, his, lang):
-    """His first three tokens, in order, at the start of hers."""
-    h = [t for t in toks(his, lang) if len(t) >= MINLEN]
-    if len(h) < MINCOUNT:
-        return False
-    m = toks(hers, lang)
-    return m[:MINCOUNT] == h[:MINCOUNT]
+    return L.opening_copy(hers, his, lang)
 
 
 def cells(D, lang):
