@@ -22,6 +22,7 @@ import qa_skel
 import qa_text
 import sentdup
 import qa_essdup
+import qa_femform
 import qa_armirror
 import qa_usecopy
 import qa_acts
@@ -1285,6 +1286,44 @@ def main():
             problems.append(
                 "%s: %d NEW sentence(s) served to both columns (blocking at 1.00; the items are printed "
                 "below). %d carried, %d fixed." % (name, len(new_hits), len(carried), len(fixed)))
+
+    # FEMFORM: her Arabic verb must be feminine (Main, 1 Jan 12:21). Rules 2 and 3 block - the jussive لا +
+    # ت...ن and the bare masculine imperative - because those are the two that found real lines. Rule 1 (a first
+    # word starting with ت and ending in ن but not ين) and rule 4 (a prohibition written with the indicative ين)
+    # PRINT only: twelve of thirteen rule-1 flags were third-person feminine verbs and rule 4 fires on her trait
+    # column describing her, where the indicative is correct and the sentence is not a command. Both are rule 1's
+    # wall one form over - with no marker in the text the count is a reading. New-only, like essdup and sentdup.
+    fem_base = {}
+    try:
+        fem_base = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                               "femform_baseline.json"), encoding="utf-8")).get("keys") or {}
+    except (OSError, json.JSONDecodeError, AttributeError):
+        fem_base = {}
+    print("")
+    print("femform: her Arabic verb must be feminine (rules 2 and 3 block on NEW; rules 1 and 4 print)")
+    for (lang, cycle), data in files.items():
+        if lang not in ("ar", "arz") or len(data) < 2:
+            continue
+        name = "%s_m%02d" % (lang, cycle)
+        hits = qa_femform.scan_data(data, lang)
+        keys_now = {"%s|%s|%s|%s" % (d, where, rule.split()[0], word) for d, where, rule, word, _s in hits}
+        recorded = set(fem_base.get(name) or [])
+        new_hits = keys_now - recorded
+        fixed = recorded - keys_now
+        carried = keys_now & recorded
+        blocking_new = {k for k in new_hits if k.split("|")[2] in ("2", "3")}
+        if hits or recorded:
+            print("  %-7s old %d, new %d, carried %d, new %d (blocking %d), fixed %d"
+                  % (name, len(recorded), len(keys_now), len(carried), len(new_hits),
+                     len(blocking_new), len(fixed)))
+        for d, where, rule, word, sentence in hits:
+            key = "%s|%s|%s|%s" % (d, where, rule.split()[0], word)
+            if key in blocking_new:
+                print("    NEW %s d%s %s %s %s | %s" % (name, d, where, rule, word, sentence[:90]))
+        if blocking_new:
+            problems.append("%s: %d NEW line(s) where her Arabic verb is not feminine (blocking on rules 2 and "
+                            "3; %d carried, %d fixed). The fix is one letter and the reader sees it first."
+                            % (name, len(blocking_new), len(carried), len(fixed)))
 
     # ARMIRROR: an Arabic her cell that is his cell with the ending moved. The dice reads words the
     # same way in every language, so a cell that is his with the ending moved scores about 0.67 and

@@ -354,3 +354,30 @@ can read exactly one of them as the fault.**
 **What it needs before it can block:** a second-person test rule 1 does not have. Either the line must carry
 another 2fs marker (a ـين verb, a ـك pronoun) or the check blocks only on rule 3 and the jussive, which are the
 two that found real lines. That is a decision, not a build step.
+
+## BUILT: the feminine-form check blocks on rules 2 and 3 (1 Jan 12:24)
+
+`tools/qa_femform.py` is wired into the gate. **Rules 2 and 3 block on NEW lines; rules 1 and 4 print.**
+
+- **Rule 2** - لا + a word starting with ت and ending in ن but not ين: the jussive, which takes ي in the feminine.
+- **Rule 3** - the bare masculine imperative where the feminine adds ي: قول، اعمل، اسأل، خذ، امش، اكتب، اسمع.
+  This is the rule that found the one real line in the whole library, ar_m41 d0 "اكتب عدد الأسابيع", fixed at
+  v663.
+- **Rule 1 prints** - a first word starting with ت ending in ن but not ين flags twelve third-person feminine verbs
+  for every real 2fp one (تقارن، تأتمن، تحسّن، تراهن، تزن، تظن). A check that fires on every 3fs verb gets
+  switched off within a week.
+- **Rule 4 prints** - لا + ت...ين as a prohibition fires 30 times in ar_m50 and 24 in ar_m41, and most are her
+  trait column describing her, where the indicative is correct and the sentence is not a command at all.
+
+New-only like essdup and sentdup: the baseline holds 889 keys across the 98 Arabic files at v666, a new key
+blocks and prints its line, carried keys print, fixed keys print. **Proved before trusting it:** a bare اكتب
+planted in ar_m41 d1 love produced `NEW ar_m41 d1 life.love 3 imperative اكتب | ...` and GATE FAIL; the tree was
+restored and nothing shipped.
+
+## The general rule: a name-only edit is 37 bytes and five baselines (1 Jan 12:21)
+
+The name lane's words, and the clearest statement of it anyone has made. Any pass that touches a file pays every
+sha-keyed baseline on it, and if the gate cannot distinguish carried from new then every small fix costs a full
+register repair. The opener and floor baselines now fall back to the file NAME after the sha lookup misses, so a
+card carries its recorded count across a sha change and only a NEW over-cap card blocks. That is what lets nine
+names into en_m08 without waiting for his column's five faults to be fixed.
