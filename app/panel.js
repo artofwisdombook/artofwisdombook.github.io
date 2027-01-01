@@ -67,7 +67,11 @@
   /* ---------- frames ---------- */
   var FRAMES = {
     en: [[/\b(should i|shall i|do i|is it right to|is it worth|worth it)\b/, 'decide'], [/\b(why do i|why am i|why does it|what is wrong with me)\b/, 'explain'], [/\b(how do i|how can i|what do i do|where do i start|how to)\b/, 'how'], [/\b(this week|right now|today|tonight)\b/, 'now'], [/\b(is it me|am i the problem|my fault)\b/, 'me']],
-    ar: [[/(اعمل ايه|أعمل إيه|اقرر|أقرر|ولا لا|ولا لأ|انسب|أنسب|اتواصل|أتواصل|اكلمه|أكلمه|ارجعله|أرجعله|أغير إيه|أغيّر إيه|اغير ايه)/, 'decide'], [/(ليه انا|ليه أنا|ليه بحس|إيه السبب|ايه السبب|بشتكي من ايه)/, 'explain'], [/(اعملها ازاي|أعملها إزاي|ازاي ابدأ|إزاي أبدأ|ابدأ منين|أبدأ منين|اعمل ايه في|أشيل إيه|اشيل ايه|أشيل ايه)/, 'how'], [/(الاسبوع ده|الأسبوع ده|دلوقتي|دلوقت|النهارده|النهاردة)/, 'now'], [/(انا غلط|أنا غلط|المشكله فيا|المشكلة فيا)/, 'me']]
+    /* the MSA reader's decision question never reached the decide frame: every marker in this list was
+       Egyptian, so "هل أترك الوظيفة؟" fell through to explain and the situation slot answered it with a
+       scene. The frame is the thing that picks eligible slots (Main, 1 Jan 13:39), so it has to read both
+       registers. Egyptian forms kept exactly as they were. */
+    ar: [[/(اعمل ايه|أعمل إيه|اقرر|أقرر|ولا لا|ولا لأ|انسب|أنسب|اتواصل|أتواصل|اكلمه|أكلمه|ارجعله|أرجعله|أغير إيه|أغيّر إيه|اغير ايه|هل اترك|هل استمر|هل اتواصل|هل ابدا|هل اغير|هل اكلم|هل ارجع|هل ينبغي|ينبغي ان|ماذا افعل|ما اول شيء|كيف افعل|من اين ابدا|هي اترك|هي ابدا)/, 'decide'], [/(ليه انا|ليه أنا|ليه بحس|إيه السبب|ايه السبب|بشتكي من ايه)/, 'explain'], [/(اعملها ازاي|أعملها إزاي|ازاي ابدأ|إزاي أبدأ|ابدأ منين|أبدأ منين|اعمل ايه في|أشيل إيه|اشيل ايه|أشيل ايه)/, 'how'], [/(الاسبوع ده|الأسبوع ده|دلوقتي|دلوقت|النهارده|النهاردة)/, 'now'], [/(انا غلط|أنا غلط|المشكله فيا|المشكلة فيا)/, 'me']]
   };
 
   /* ---------- shapes: topic x frame -> ordered slots ----------
