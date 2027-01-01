@@ -4257,6 +4257,17 @@ reading built on verb shape (imperative morphology) plus a statement-particle li
 إن، أن، ثم، لما) rather than the current particle-only list. That is the same weak half the act-families
 caveat flagged.
 
+### The parity method: sweep the pairs on the English before the act is copied (1 Jan 02:52)
+
+From the reader on the nine-cell repair. A parity repair that copies an act across registers multiplies every
+English pair by three. Seven of the fourteen edits imported an act into a register that had none, and four of
+those landed on an act that already had a neighbour: d9 work onto d9 love's act, d24 work onto d2's phrase,
+d30 pressure onto d16's tail, d32 pressure onto d32 work's act. In three of the four the English was the source,
+which means the English already carried the pair and the copy made it three registers wide.
+
+**So the pair sweep runs on the English before the act is copied, never after.** Any future parity repair
+checks the English cell against its neighbours in the same decan first, and only then copies the act across.
+
 ## Register parity, adjudicated (1 Jan 02:20)
 
 The reader ruled the nineteen unknown flags: eleven real, eight false. With the five known cells the
@@ -4339,34 +4350,32 @@ went into the imperative lexicon (Egyptian, d4 love arz).
   instruction the English keeps (en "Keep your coat on and let them", ar "معطفك ما زال عليك", arz keeps it).
   That one is a real content divergence, already on the held list.
 
-**What the fixed ruler shows, and what it does not.** Act share, seven live cycles, cells whose last sentence
-opens on an act of 108 (his / hers):
+**The Arabic per-column numbers are withheld until the alef rule is proved (Main, 02:52).** No Arabic
+per-column act figure goes in this file, in a report or in front of the reader until the alef-initial rule is
+proved against a labelled set the way the quiet cells were. It has turned the ruler round twice in one night;
+the English figures are the only ones treated as facts.
 
-| cycle | en | ar | arz |
-|---|---|---|---|
-| 1984 | 108 / 81 | 84 / 81 | 90 / 80 |
-| 1993 | 108 / 93 | 6 / 92 | 13 / 91 |
-| 1968 | 108 / 85 | 68 / 80 | 99 / 80 |
-| 1971 | 108 / 88 | 74 / 86 | 75 / 84 |
-| 1988 | 108 / 78 | 77 / 76 | 81 / 66 |
-| 1972 | 108 / 94 | 87 / 79 | 95 / 77 |
-| 1970 | 108 / 79 | 79 / 101 | 81 / 99 |
+What the English says, seven live cycles, cells whose last sentence opens on an act of 108 (his / hers):
+1984 108 / 81, 1993 108 / 93, 1968 108 / 85, 1971 108 / 88, 1988 108 / 78, 1972 108 / 94, 1970 108 / 79.
 
-**The alef rule is not trustworthy yet, and it fires almost only on his column.** Of his Arabic acts, 25 to 40
-per cycle are flagged by the alef-initial rule alone (1984: 37 of 84; 1971: 34 of 74; 1988: 34 of 77; 1972: 28
-of 87; 1970: 25 of 79), against 0 to 4 per cycle on hers. Sampling 1993's his-column Arabic shows why: تقول،
-تفصل، تتكلم، تهدئ، أمسكت are present and past tense, read as acts. So no Arabic per-column comparison can be
-quoted until that rule is proved against a labelled set of past-tense openings the way the quiet cells were.
-His Arabic in 1993 (6 of 108, and those six are the false positives) still stands out against his 68 to 99
-elsewhere, and needs the alef check before it is called a divergence.
+Act in an earlier sentence but not the last, English, of 108: his 0 in all seven cycles; hers 1 to 4 a cycle,
+11 in total. The Arabic figures for this exist and are withheld with the rest.
 
-Act in an earlier sentence but not the last, of 108: his English 0 in all seven cycles; hers English 1-4 per
-cycle (11 in total); Arabic 11 (his) and 11-15 (hers) but measured with the alef rule in play, so not yet
-quotable.
+**The alef rule is the next thing to prove.** Of his Arabic acts, 25 to 40 a cycle are flagged by the
+alef-initial rule alone against 0 to 4 a cycle on hers, and sampling shows why: تقول، تفصل، تتكلم، تهدئ، أمسكت
+are present and past tense, read as acts. Until a labelled set of past-tense and present-tense openings is
+built and the rule is proved against it, the Arabic columns cannot be compared.
 
-**Observation, not a verdict (Main, 02:50).** His English column ends on an act in 108 of 108 cells in every
-one of the seven cycles; hers runs 78 to 100. His column has no silent cell anywhere and hers has about a
-third. The reader's rule for her column - that a column where every cell instructs has no room in it, and
+**1993's his-column Arabic is the outlier and it predates v646.** His Arabic there reads 6 of 108 while the
+other six cycles read far higher, and the six are the false positives above. The shipped bytes were checked
+against the pre-ship bytes: his-column Arabic acts were 6 before and 6 after, and all 108 cells are
+byte-identical. If it holds after the alef proof it is the same fault as the nine cells at a scale of a
+hundred, and it is the first thing to settle once the ruler is sound.
+
+**A rule, sharpened (Main, 02:52).** His English ends on an act in 108 of 108 cells in every one of the seven
+cycles, and no cell of his carries an act anywhere but the last sentence. So the gap is not sitting earlier in
+his cells: it is entirely about whether the last sentence instructs. Hers runs 78 to 100 and does carry acts in
+earlier sentences, 11 cells across the seven cycles. The reader's rule for her column - that a column where every cell instructs has no room in it, and
 about a third should carry no instruction - has never been applied to his, because every pass we have run has
 been on hers. It may be the design (his cards may all carry a doing) or the same fault at a larger scale, and
 it would explain why the two columns read differently in kind and not only in content. **Unverified.** It
