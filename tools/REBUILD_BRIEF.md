@@ -86,6 +86,28 @@ read that killed the old file. A register can be certified and dirty, or
 uncertified and clean - m45 is clean on both copy tests and fails the decan anchors, which is the
 case that proves the pair of facts must always be shown together.
 
+## The blind test, and the sixth thing to strip
+
+The discrimination test is the one a writer cannot run on their own work: cover the name, read the card, name
+which of the 36 decans it is, wrong no more than once in 36. A second reader does it, never the writer, and the
+key stays on the coordinator's side.
+
+**THE BLIND TEST RUNS AGAINST A STRIPPED SHEET, NOT THE SHEET.** Before sending anything to the reader, delete the
+summary table and the opposites table in full, then grep the stripped file for decan names and decan numbers and
+confirm nothing comes back that maps an act to a decan. Keep the entries and keep every cross-reference inside
+them - the opposite, the two either side, the trap - because those are the apparatus the test is supposed to run
+on: they tell a reader what a card is NOT, which is the discrimination. It is the one-page lookup that has to go.
+
+This is not a hypothetical. On 1 January a coordinator stripped the objects from the entries, sent the sheet, and
+got 36 of 36 back - a perfect score on a void test, because the summary table at the back still carried one row per
+decan with the number, the name, the quality, the act and the object. A reader holding that does not have to know
+what a card is about; they find the row whose act looks most like the card. The reader spotted the leak and said so
+before the coordinator did.
+
+The general shape, and it has cost this project more than any single measure: **a file that has to be blind is blind
+only when you have looked at the whole of it, not at the part you edited.** Strip one channel and the others stay
+open. Check the stripped artifact, not your edit of it.
+
 ## Shipping
 
 One handover per cycle: all three registers, one message, three served digests in the report. The
