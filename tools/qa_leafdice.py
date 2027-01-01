@@ -26,7 +26,26 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import re
+from collections import Counter
+
 import common, qa_copydice
+
+_AR = re.compile(r"[\u0600-\u06ff]+", re.U)
+_MARKS = re.compile(r"[\u064b-\u0652\u0670\u0640]")
+
+
+def words_strict(line, lang):
+    """THE STRICT CUT (Main, 1 Jan 14:52): every token of two letters or more, no prefix or suffix stripping,
+    no length filter. The lenient cut in qa_copydice drops one- and two-letter tokens, and in Arabic those are
+    the whole construction - إن، ما، من، ده، زي - so a man's sentence with a feminine ending on it scores clean.
+    Measured on arz_m49 chals: 22 of 252 over 0.60 strict, 0 of 252 lenient. The strict number is the honest one
+    and it is printed beside the lenient one so the difference is never invisible again."""
+    if lang in ("ar", "arz"):
+        toks = _AR.findall(_MARKS.sub("", (line or "").lower()))
+    else:
+        toks = re.findall(r"[\w']+", (line or "").lower())
+    return Counter(t for t in toks if len(t) > 1)
 
 CONTENT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "content")
 CUT = 0.60
@@ -60,11 +79,17 @@ def measure(D, lang, cut=CUT):
         if not hers.strip() or not his.strip():
             continue
         d = qa_copydice.dice(qa_copydice.words(hers, lang), qa_copydice.words(his, lang))
-        row = out.setdefault(sec, {"n": 0, "over": 0, "same": 0, "worst": 0.0, "at": "", "vals": {}})
+        ds = qa_copydice.dice(words_strict(hers, lang), words_strict(his, lang))
+        row = out.setdefault(sec, {"n": 0, "over": 0, "over_strict": 0, "same": 0, "worst": 0.0,
+                                   "worst_strict": 0.0, "at": "", "vals": {}})
         row["vals"][round(d, 2)] = row["vals"].get(round(d, 2), 0) + 1
         row["n"] += 1
         if d >= cut:
             row["over"] += 1
+        if ds >= cut:
+            row["over_strict"] = row.get("over_strict", 0) + 1
+        if ds > row.get("worst_strict", 0.0):
+            row["worst_strict"] = ds
         if common.norm(hers) == common.norm(his):
             row["same"] += 1
         if d > row["worst"]:
@@ -104,8 +129,8 @@ def main():
         rows.append((total_over, total_n, name, got, worst))
     rows.sort(reverse=True)
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only; a COPY measure in "
-          "every language - her Arabic line is his with the gender ending moved, which is the fault, not the "
-          "register). Format: type over/total (identical string)" % cut)
+          "every language). Format: type STRICT|lenient/total - strict is every token of two letters or more "
+          "with no stripping, and it is the honest number" % cut)
     for over, n, name, got, worst in rows:
         if files and name not in [os.path.basename(f)[:-5] for f in files]:
             continue
@@ -116,8 +141,8 @@ def main():
                 return ""
             val, n = max(vals.items(), key=lambda kv: kv[1])
             return ", %d at %.2f" % (n, val) if n >= 18 else ""
-        parts = "  ".join("%s %d/%d (%d same%s)" % (t, got.get(t, {}).get("over", 0), got.get(t, {}).get("n", 0),
-                                                    got.get(t, {}).get("same", 0), unif(t)) for t in TYPES)
+        parts = "  ".join("%s %d|%d/%d" % (t, got.get(t, {}).get("over_strict", 0), got.get(t, {}).get("over", 0),
+                                            got.get(t, {}).get("n", 0)) for t in TYPES)
         print("  %-9s total %3d/%3d  worst %.2f at %s  | %s" % (name, over, n, worst["worst"], worst["at"], parts))
     return 0
 
