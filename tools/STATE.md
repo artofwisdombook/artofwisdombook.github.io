@@ -4386,12 +4386,32 @@ in 73 to 101. Under the rule that the English decides, his Arabic is the diverge
 is turned into a description in about half his cells in every cycle. That is the same fault as the nine cells,
 on his column, at a scale of about fifty per cycle.
 
+**The table's obvious reading is the wrong one (Main, 02:54), and it is recorded here as a rule.** The
+reader's rule is a column where every cell instructs has no room in it, and about a third of the cells should
+carry no instruction - roughly 72 acts out of 108, not 108. So his English at 108 of 108 is not the standard
+his Arabic is failing: **his English is the outlier in the opposite direction**, instructing in every cell of
+every cycle with no silence anywhere. His Arabic at 39 to 63 sits below the third-silent mark; hers at about
+70 to 95 sits about on it.
+
+**The repair nobody should commission is the one this table invites:** copying his English acts into his Arabic
+would take a column that already has some silence and give it none, multiplying the fault instead of fixing it.
+Same trap as the parity repair, one column over. It must not be commissioned, and no cell of his may be touched
+on the strength of the English.
+
+The finding, narrowed: his English column has no silent cell in any cycle, and his Arabic has silence in places
+his English does not. Both are divergences and they point in opposite directions, so **neither register can be
+the authority for the other**. The authority is the rulebook's third, and on that measure his English is the one
+that is wrong. It belongs to the full pass, with her column's own numbers beside it, and it needs a decision
+about what his silence is for before any cell is touched. Not opened.
+
 **A caveat on the English ruler, since the English figures are the ones treated as facts.** The English test is
 crude: the first word of the last sentence counts as an act unless it is a determiner, pronoun or quantifier.
 His 108 of 108 survives that check - every flagged cell opens on a real verb (say, ask, take, put, name, write,
 sit, tell). Hers is inflated by about six a cycle by openers like Two, Twice, four, three, by, Spring, Plates,
 Papers, so her real English range is a few points below 78 to 100. Proving the English test the way the Arabic
-one was proved is the next instrument job.
+one was proved is the next instrument job, and it runs after the reader's verdicts, not before: a labelled
+set of the cells it calls acts and the cells it calls quiet, including the seven in 1972 and the Two, Twice,
+Plates, Papers and Spring openers.
 
 **The Arabic per-column numbers are withheld until the alef rule is proved (Main, 02:52).** No Arabic
 per-column act figure goes in this file, in a report or in front of the reader until the alef-initial rule is
