@@ -4796,3 +4796,19 @@ with a feminine ending on it.
 
 **Morning order: 1992's d2 work, 2010's cycle, ar_m51, then the whole-library re-run against the converged
 instrument.**
+
+## The pending card: the year is now in the visitor's century, and MSA is in فصحى (1 Jan 09:23)
+
+Found by opening the live app as a visitor with 1962 and with 2016.
+
+**The offered year came from today.** A 1962 visitor was offered "the finished reading for 2024" - the nearest
+written cycle labelled with the year that cycle would be for someone born now, sixty-two years from their own.
+`yearOfCycleNear(cyc, birthYear)` now maps the alternative cycle to the nearest year with that cycle to the
+visitor's own birth year: 1961, 1962 and 1963 are offered 1964; 2012 and 2016 are offered 2011; 2023 is offered
+2024. The button names that year and never the current one.
+
+**The MSA pending card was dialect.** "السنة دي لسه بتتكتب" and "دلوقتي" are Egyptian; the two Arabic entries
+differed only by "مش خلصت" against "ما خلصتش", which means the MSA strings were never written. Now:
+"هذه السنة قيد الكتابة", "سنة {year} لم تكتمل بعد. قراءات تلك السنة تُكتب الآن، ولا شيء هنا معطوب.", and
+"اقرأ القراءة المكتملة لسنة {year}". The rest of the Arabic page was checked for the same fault; the only three
+dialect strings on that page were these.
