@@ -4812,3 +4812,41 @@ differed only by "مش خلصت" against "ما خلصتش", which means the MSA 
 "هذه السنة قيد الكتابة", "سنة {year} لم تكتمل بعد. قراءات تلك السنة تُكتب الآن، ولا شيء هنا معطوب.", and
 "اقرأ القراءة المكتملة لسنة {year}". The rest of the Arabic page was checked for the same fault; the only three
 dialect strings on that page were these.
+
+## v653 verified on the live app (1 Jan 09:26)
+
+Opened as a visitor, born 15 July 1962, on the MSA setting: "هذه السنة قيد الكتابة" / "سنة 1962 لم تكتمل بعد.
+قراءات تلك السنة تُكتب الآن، ولا شيء هنا معطوب." / "اقرأ القراءة المكتملة لسنة 1964". The offered year is now
+1964, in the visitor's own century, and the copy is فصحى. Screenshot /downloads/cloud-browser-20270101-072630.png.
+Served sw.js: aow-app-v653.
+
+## The silence rule, as Main stated it at 09:26 (NOT YET BUILT)
+
+**The band is necessary and not sufficient.** A slot inside its declared 25 to 40 per cent band passes only when
+each silent cell in it is HERS: a silence that names her own omission is her card's failure state and belongs; a
+silence that names nobody's is the card with the person taken out and could belong to any decan two doors away.
+2003 has 34 silent cells inside a legal band and 18 of them are nobody's - d33 has all three, so the decan never
+does the thing it is named for.
+
+So the gate does not settle this and must not pretend to. What it does:
+- each slot declares its silence count in the file's QA, band 25 to 40 per cent per slot per register;
+- the gate fails if a slot's silence falls outside its declared band;
+- every cell not declared silent must end on an act;
+- and **for every silent cell the gate prints the sentence**, so a person can ask whose absence it is. A person
+  reads them; the gate does not judge them.
+
+That is the tenth thing tonight a number could not see.
+
+## The shared English lexicon is still short (1 Jan 09:26)
+
+Twelve imperatives 2003 uses were missing: call, cross, feed, rub, pack, draft, run, lay, sound, apologise. With
+them in, 2003 reads 74 acts / 34 silent; without them, 62 / 46. The six reference digests from last night do not
+move, but every count anyone quotes until this is fixed is low by however many of these verbs their cycle uses.
+
+**The list must be built from the corpus, not from memory:** every first token of every life cell in the whole
+library, minus the ones already known, printed as the unknown bucket, and added once. One pass and it stops being
+a running problem. Fourth lexicon fault in twenty-four hours, all the same fault: the list is the instrument's
+boundary and it fails silently in whichever direction it is wrong.
+
+Queue after that: 1992's d2 work (drafted, not applied - see below), the ar reconciliation number, 2010's cycle 26,
+ar_m51 d23/d32.
