@@ -1,5 +1,12 @@
 # -*- coding: utf-8 -*-
-"""A line that passes alone but is wrong beside its neighbour: the same sentence in two slots.
+
+"""THE COMPARISON STRIPS PUNCTUATION BEFORE IT COMPARES (Main, 1 Jan 14:57). Commas, full stops, dashes, colons
+and question marks come out and whitespace collapses, so "لأ منك بتتقال بهدوء ومحدش بيزعل." and
+"لأ منك بتتقال بهدوء، ومحدش بيزعل." are ONE sentence. A sweep that normalises whitespace only reads those as two
+different strings and reports zero on a file that repeats a sentence in two slots; that happened twice tonight,
+once in Main's own sweep and once in a lane's. A comma is not a difference.
+
+A line that passes alone but is wrong beside its neighbour: the same sentence in two slots.
 
 THE CLASS (Main, 1 Jan 14:40, from the en_m22 lane's whole-file check): three of its chals were verbatim
 copies of that decan's own life cell, and two decans had a boost identical to the step. Every one of those

@@ -5724,3 +5724,12 @@ trait sentence is ruled a finding rather than a fault.
   description ("Both are still in the house.", "The card stays where it is.") and need an act or an omission.
   The state group is concentrated in the old-shape registers: m00-m04, m18, m42, m44, m47, m48.
   Arabic and Egyptian are NOT yet classified by this instrument - the stoplist is English.
+
+- arz_m49 SECOND file (sha256 e006cd8b) also refused, on two cells the lane's sweep does not cover:
+  (a) d28 pressure.f reuses trait[3]'s closing clause - "لما الكلمة تتأخر، اللي مستني بيعد الأيام. والكلمة مابتتبعتش،
+  والتليفون بيفضل ساكت." against trait[3] "اللي مستني بيعد الأيام، والتليفون ساكت." (0.67 gate measure, 0.56 strict);
+  (b) d30 essence repeats trait[0] with the middle swapped - "بتنزلي أول درجة معاه، وبعدها الحبل في إيده." against
+  "بتنزلي معاه مرة واحدة، وبعدها الحبل في إيده." Both are her-own-column repeats: the lane checked duplicates between
+  leaves and her-against-his, not the life cell against her own trait, nor essence against her own traits.
+- The same-decan check's docstring now carries the punctuation rule in its own words (Main, 14:57): commas, stops,
+  dashes, colons and question marks out, whitespace collapsed - a comma is not a difference.
