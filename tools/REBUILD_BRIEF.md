@@ -69,7 +69,18 @@ cycle and do not start a second one until the first is shipped.
   not read the ratchet as permission to stop early.
 - **After any voice pass, re-run the cut.** A voice fix and a vocabulary fix are the same cells:
   making him active pulls him toward her wording.
-- **Pronouns in her column.** `python3 tools/qa_pronoun.py <file>` scans the FEMALE column for she, her, hers,
+- **The pronoun question, which is not a check.** When you see hers, herself or her own in her column, ask **who
+  else in this sentence it could be**. If there is somebody - a sister, a mother, a bride, a colleague - it is
+  prose about a real second person and it is fine. If there is nobody else in the sentence, the only woman is the
+  reader, and the pronoun is the sheet's third person left behind when the act line became the card's first line:
+  the sentence is still his. Three worked cases, all en_m06, none of which had a second woman anywhere in the
+  sentence: "You say who may use what is hers, once, and you do not explain the decision"; "You name a mood as not
+  hers before you answer the question about her own"; "You hold the history of the people around her and you never
+  put it down."
+  A possessive pronoun in a register full of sisters, mothers and brides is not evidence of anything on its own -
+  three cells surfaced by the pattern in en_m14, en_m23 and en_m25 dissolved on reading, because each had a second
+  woman in it. The question resolves both sets in one reading; the pattern cannot.
+- **Pronouns in her column, the row.** `python3 tools/qa_pronoun.py <file>` scans the FEMALE column for she, her, hers,
   herself, he, him, his, himself. A pronoun there is the fingerprint of a column converted from his rather than
   written, and it is the one instance of the fault that needs no threshold. It REPORTS and does not block: across
   the 48 English registers it fires 4,052 times and almost all of them are a third person in the scene ("her
