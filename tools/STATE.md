@@ -4917,3 +4917,23 @@ which count is real. Written here in those words.
 d18 still carry the same act in work and pressure, d24 is a weaker pair rather than a clean one, and the verb
 spread is say 24 and ask 16 of 81 heads, 49 per cent on two heads against the rulebook's third. It goes back to
 the lane that built it and is not in this queue.
+
+## The Arabic say/tell/name boundary, declared (1 Jan 10:25)
+
+The cycle 00 lane's finding, recorded as a declaration with evidence rather than a complaint: **Arabic قولي is the
+only head the lane's shared lexicon accepts for say, tell and name.** It tested أخبري، اذكري، علّمي، حدّثي on the
+reader's script and every one came back no-act. So the Arabic top-two share of 39 per cent on قولي and اتصلي is a
+**lexicon boundary, not a writing fault** - an Arabic register physically cannot spread its verbs without raising
+its own silence count. The lane could have written the four heads and watched its silence rise, and it did not.
+
+Two consequences in force:
+1. **Until the lexicon accepts those four heads, Arabic and Egyptian verb concentration is not a fault**, and no
+   lane may rewrite an Arabic cell to satisfy it. Changing a cell to move a number is how we got the nine escapes.
+2. They go into the corpus lexicon pass: أخبري، اذكري، علّمي، حدّثي, plus whatever the reader's list already
+   carries. Then re-measure the Arabic shares, because the denominators move and the 39 per cent either falls on
+   its own or turns out to be real.
+
+**This tool already accepts all four**, and قولي and اتصلي, in both Arabic registers - they read as acts here by
+the feminine-imperative shape rather than by list, which is why the boundary bit the lane's instrument and not
+this one. That is the third time tonight the same difference has decided a number, and it is the argument for the
+corpus pass being one instrument's pass rather than five.
