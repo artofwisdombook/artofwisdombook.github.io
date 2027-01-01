@@ -4706,3 +4706,31 @@ m19 2003, m21 2005, m40 1964, m42 1966, m44 1968, m45 1969, m46 1970, m47 1971, 
 
 **m18 is 2002 and one birth year, not two.** 1962 and 2022 are both **cycle 38**, which has not been through
 tonight's pass at all and needs one. Cycle 18 (2002) is the one that just cleared.
+
+## The worst content fault we have found, live: her traits are his text (1 Jan 03:58)
+
+**arz_m03's 139 is not a carried count like en_m02's 10, and the two must not be read together.** en_m02's ten
+essences repeating a first trait is a writing fault in one file. arz_m03's 139 is his and her **traits** being
+literally the same text in that register: a woman born in 1987 reading the Egyptian register gets a man's traits
+in her own section. That is the library-wide finding from tonight showing up inside a file we just shipped, it is
+live, and it is not a cell edit. It is not a regression - the old file read 139 and the new file reads 139 - so
+v648 was right to ship, but **this is the first thing in the morning and the 1 PM update leads with it.**
+
+The library-wide table (Main, 03:29): 23 cycle-registers have his and her traits literally identical; cycle 49
+Egyptian 184 of 396, cycle 49 Arabic 157, cycle 57 Egyptian 155, cycle 57 Arabic 149, cycle 4 Arabic 127 and
+Egyptian 136, thirteen more between 18 and 124. English is clean almost everywhere - one cell on cycle 27, one on
+cycle 8 Egyptian. Unverified against the cards; some may be the shared theme names.
+
+## What a visitor sees on an unwritten cycle (1 Jan 03:58)
+
+Twelve cycles were never written: 28 to 39, which on the app's own mapping are 2012 to 2023, plus 1962 and 1963
+(both cycle 38). A visitor whose birth year lands on one of them is not shown an error and not shown another
+year's reading. `yearPending()` fires when the cycle is missing from `complete.json`, and `renderPending()` draws
+the card **"This year is still being written"** with the note "{year} is not finished yet. The readings for that
+year are being written now, and nothing here is broken." and one button, **"Read the finished reading for
+{year}"**, which moves them to the nearest written cycle only if they press it. Arabic has the same card in its
+own words. The date-override readings still win over the year if one exists for that exact day.
+
+Coverage, from the app's own `app/content/complete.json`: **48 cycles served in at least one register, 47 with a
+complete reading in all three.** The one exception is English, which lists 47 - so no year is English-only; there
+is one year served in Arabic and Egyptian but not English, and 47 served in all three.
