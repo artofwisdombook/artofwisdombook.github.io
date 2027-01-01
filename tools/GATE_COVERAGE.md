@@ -333,3 +333,24 @@ its delta; the per-cell ceiling at 0.60 does the blocking, on new or worse cells
 
 **The near-miss sentdup pass (0.85-0.99) now runs on demand** rather than every build: it cost about thirty
 seconds and it never blocked. `sentdup.measure(data, "diff")` with `near` set reproduces it.
+
+## BUILT PRINT-ONLY: the feminine-form check, and what it actually finds (1 Jan 12:07)
+
+`tools/qa_femform.py`, the lane's three rules, over every her-side line in ar and arz: **13 lines flagged, and I
+can read exactly one of them as the fault.**
+
+- **The one real line:** ar_m41 d0 life.work "اكتب عدد الأسابيع على ظهر الورقة." - a bare masculine imperative
+  where the feminine adds ي. That is rule 3 working.
+- **The other twelve are third-person feminine or passive verbs**: تقارن، تأتمن، تحسّن، تراهن، توازن، تزن، تظن،
+  تُعلن، تُسكن، تجلسان. Rule 1 - first word starts with ت and ends with ن but not ين - cannot tell 3fs from 2fp in
+  unvocalised text. It is the same wall as this morning's 196: with no marker in the text, the count is a reading.
+
+**Two traps found while building it, both the lane's trap with ترتيب.**
+- Diacritics split tokens: قولِي was read as قول + ي and flagged twenty-three times in ar_m09 as a bare
+  imperative. The tokeniser now keeps the harakat and strips them after.
+- قول opens seven lines of ar_m16 as a verbal noun ("saying the sentence ... equals money") and تمن is ثمن, the
+  price, written with ت in Egyptian - nine lines in arz. Both are excluded by name, not by rule.
+
+**What it needs before it can block:** a second-person test rule 1 does not have. Either the line must carry
+another 2fs marker (a ـين verb, a ـك pronoun) or the check blocks only on rule 3 and the jussive, which are the
+two that found real lines. That is a decision, not a build step.
