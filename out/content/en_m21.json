@@ -106,7 +106,7 @@
    "life": {
     "work": {
      "m": "A shop opens and the work is already half done. Say who got up for it.",
-     "f": "The shop opens and half the work is already done. Name the person who got up for it."
+     "f": "The shop opens and half the work is already done. The shutter was up before the street woke, and nobody was asked for help."
     },
     "love": {
      "m": "You are awake and someone else is asleep beside you. Wait for them.",
@@ -308,7 +308,7 @@
     },
     "love": {
      "m": "Someone is ready to talk tonight and not tomorrow. Sit down now.",
-     "f": "Somebody wants to talk tonight and will not want to tomorrow. Sit down while they do."
+     "f": "Somebody wants to talk tonight and will not want to tomorrow. The kettle went on and they started where they wanted to start."
     },
     "pressure": {
      "m": "A moment arrives and you are still deciding. Decide before it passes.",
@@ -704,11 +704,11 @@
     },
     "love": {
      "m": "You have arranged the week and someone is not in it. Put them back in.",
-     "f": "The week is arranged and somebody is missing from it. Put them back."
+     "f": "The week is arranged and somebody is missing from it. One thing came off Thursday and their name went into the gap."
     },
     "pressure": {
      "m": "Every hour of the day is taken and someone needs one. Give the hour.",
-     "f": "Every hour is taken and somebody needs one. Give it up."
+     "f": "Every hour is taken and somebody needs one. You gave them the hour you had kept for yourself and said nothing about it."
     }
    },
    "themes": [
@@ -898,7 +898,7 @@
    "life": {
     "work": {
      "m": "Something is turning in the day and nobody has noticed. Say so.",
-     "f": "Something in the day is turning and nobody has noticed. Say so."
+     "f": "Something in the day is turning and nobody has noticed. Name it before the room does."
     },
     "love": {
      "m": "Knowing something about someone and not saying it costs you. Say it kindly.",
@@ -906,7 +906,7 @@
     },
     "pressure": {
      "m": "A bad week is coming and the people around you do not know. Tell them.",
-     "f": "A hard week is coming and nobody at the table knows yet. Say it."
+     "f": "A hard week is coming and nobody at the table knows yet. You said it to the two people who could still change it, and not to the room."
     }
    },
    "themes": [
@@ -1096,7 +1096,7 @@
    "life": {
     "work": {
      "m": "The good hours are given out and the same people get them. Name it.",
-     "f": "The best hours go to the same names every week. Say whose."
+     "f": "The best hours go to the same names every week. Name whose."
     },
     "love": {
      "m": "One of you takes the easy hour at home and the other takes the hard one. Swap once.",
@@ -1690,7 +1690,7 @@
    "life": {
     "work": {
      "m": "The meeting is about the budget and everyone is angry about last week. Say that.",
-     "f": "The meeting is about the budget and the anger is about last week. Say it."
+     "f": "The meeting is about the budget and the anger is about last week. Name it before the meeting ends."
     },
     "love": {
      "m": "A small thing is said and something bigger is under it. Ask about that one.",
@@ -1698,7 +1698,7 @@
     },
     "pressure": {
      "m": "The room is quiet and the quiet is the problem. Name the quiet.",
-     "f": "The room has gone quiet and the quiet is the problem. Name it."
+     "f": "The room has gone quiet and the quiet is the problem. You said it in the corridor to the one person who could carry it, not in the meeting."
     }
    },
    "themes": [
@@ -1896,7 +1896,7 @@
     },
     "pressure": {
      "m": "The day is already decided and the others are catching up. Slow down.",
-     "f": "The others are still putting their coats on and your morning is already mapped to six. Stand at the door and wait for one of them to say the first thing."
+     "f": "The others are still putting their coats on and your morning is already mapped to six. The far end of the corridor got reached before anyone asked, and the door stayed open behind."
     }
    },
    "themes": [
@@ -2086,7 +2086,7 @@
    "life": {
     "work": {
      "m": "By eight the deadline is visible and the work speeds up. Say what the hour is doing.",
-     "f": "By eight the deadline is in sight and the work speeds up. Say what the hour is doing."
+     "f": "By eight the deadline is in sight and the work speeds up. You told somebody the clock was running and went quiet until it stopped."
     },
     "love": {
      "m": "You give a person a time and then watch the clock. Give them the time and not the clock.",
@@ -2288,7 +2288,7 @@
     },
     "love": {
      "m": "A person fills every hour and you start looking at the door. Say what you need.",
-     "f": "Somebody fills every hour and you start looking at the door. Say what you need."
+     "f": "Somebody fills every hour and you start looking at the door. You took the first hour of the morning for yourself and told them which one it was."
     },
     "pressure": {
      "m": "The room is small and the day is booked and you want to run. Stay one hour.",
@@ -2482,7 +2482,7 @@
    "life": {
     "work": {
      "m": "The work grows by an hour a day and nobody sees it. Say what it will be.",
-     "f": "The work grows an hour at a time and nobody sees it. Say what it will be."
+     "f": "The work grows an hour at a time and nobody sees it. Twenty minutes this morning, and twenty more tomorrow."
     },
     "love": {
      "m": "A person gets twenty minutes a day and it adds up. Give the twenty minutes.",
@@ -2490,7 +2490,7 @@
     },
     "pressure": {
      "m": "Someone wants it done by Friday and it takes months. Say what a month buys.",
-     "f": "Somebody wants it by Friday and it takes months. Say what a month buys."
+     "f": "Somebody wants it by Friday and it takes months. Put a number on what a month buys."
     }
    },
    "themes": [
@@ -2882,11 +2882,11 @@
     },
     "love": {
      "m": "You keep the door open for a person and call it love. Say the term.",
-     "f": "You keep the door open for somebody and call it love. Say the term."
+     "f": "You keep the door open for somebody and call it love. You wrote the term down before anybody moved in, and kept it to one line."
     },
     "pressure": {
      "m": "You hold the key and the hour is worth more than you said. Say so before the work.",
-     "f": "The price you gave in March has doubled and the next job starts Monday. Name the new number to him before Monday."
+     "f": "The price you gave in March has doubled and the next job starts Monday. Put the new number to him before Monday."
     }
    },
    "themes": [
@@ -3084,7 +3084,7 @@
     },
     "pressure": {
      "m": "You see the answer and the room is still reading the question. Say the hour you need.",
-     "f": "The room is still on the question while you have the answer. Say how long you need."
+     "f": "The room is still on the question while you have the answer. Give the number of minutes and stop."
     }
    },
    "themes": [
@@ -3476,11 +3476,11 @@
     },
     "love": {
      "m": "You say a person's hard thing gently and they never hear it. Say it plainly.",
-     "f": "A hard thing gets said gently and does not arrive. Say it plainly."
+     "f": "A hard thing gets said gently and does not arrive. You said it again in their own words, and then you stopped talking."
     },
     "pressure": {
      "m": "They are waiting for you to say it in their words. Say it and step back.",
-     "f": "They are waiting for their own words back. Give them and step back."
+     "f": "They are waiting for their own words back. Hand them back and step back."
     }
    },
    "themes": [
@@ -3670,7 +3670,7 @@
    "life": {
     "work": {
      "m": "Something goes wrong in the first hour and you are already in front. Name what the room owes you.",
-     "f": "It goes wrong in the first hour and you are already standing. Say what the standing took."
+     "f": "It goes wrong in the first hour and you are already standing. The landing had somebody on it before anyone called, and it stayed till morning."
     },
     "love": {
      "m": "You guard a person from a thing they wanted to try. Ask first.",
@@ -3678,7 +3678,7 @@
     },
     "pressure": {
      "m": "Everyone is looking at you to stand up. Say how long you can hold it.",
-     "f": "The house is awake and looking at you. Say how many nights you can hold."
+     "f": "The house is awake and looking at you. Name the number of nights you can hold."
     }
    },
    "themes": [
@@ -4066,15 +4066,15 @@
    "life": {
     "work": {
      "m": "You walk into the meeting and read it before you sit. Say your own state too.",
-     "f": "You walk into the meeting and know the room before you sit. Say your own state as well."
+     "f": "You walk into the meeting and know the room before you sit. Name your own state as well."
     },
     "love": {
      "m": "You take a person's mood before you know yours. Say yours first.",
-     "f": "You take somebody’s mood before you know yours. Say yours first."
+     "f": "You take somebody’s mood before you know yours. You said yours at the sink afterwards, and only to the one who was still there."
     },
     "pressure": {
      "m": "The room is tense and the time is short. Say what you need before you steady it.",
-     "f": "The room is tight and the hour is late. Say what you need before you steady it."
+     "f": "The room is tight and the hour is late. You turned the evening at the point it was going bad, and nobody noticed you had done it."
     }
    },
    "themes": [
@@ -4264,11 +4264,11 @@
    "life": {
     "work": {
      "m": "The meeting fills and you wake up in it. Say what you will do after.",
-     "f": "The room fills and you come awake inside it. Say what you will do after they go."
+     "f": "The room fills and you come awake inside it. Write down what you will do after they go."
     },
     "love": {
      "m": "You are easy and funny in company and quiet alone. Say which one you are.",
-     "f": "You are easy and funny with company and quiet alone. Say which one is you."
+     "f": "You are easy and funny with company and quiet alone. The hour after they leave is the one you keep, and you keep it whole."
     },
     "pressure": {
      "m": "Nobody has eaten and the hour is here. Eat first, then speak.",
@@ -4462,7 +4462,7 @@
    "life": {
     "work": {
      "m": "Someone's work is nearly good and you can see it. Say where.",
-     "f": "Somebody’s work is nearly good and you can see where. Say where."
+     "f": "Somebody’s work is nearly good and you can see where. Mark the place it gets good."
     },
     "love": {
      "m": "You make a person bigger and forget to say what you need. Say your own need in the same breath.",
@@ -5060,7 +5060,7 @@
     },
     "love": {
      "m": "You check a person's week like a ledger. Put the pen down.",
-     "f": "A person’s week gets checked like a ledger. Put the pen down."
+     "f": "A person’s week gets checked like a ledger. Set the pen down."
     },
     "pressure": {
      "m": "Someone worked hard and the work is short. Say the good and then the gap.",
@@ -5254,7 +5254,7 @@
    "life": {
     "work": {
      "m": "The project is dead and the hour is free. Say whether it is worth it.",
-     "f": "The job is dead and the hour is free. Say what it was worth."
+     "f": "The job is dead and the hour is free. The pieces came home and sat where they could be seen."
     },
     "love": {
      "m": "You keep a relationship alive past its hour. Ask what it is for now.",
@@ -5262,7 +5262,7 @@
     },
     "pressure": {
      "m": "The thing is nearly gone and you are still working. Say how long.",
-     "f": "The thing is nearly gone and you are still at it. Say how long."
+     "f": "The thing is nearly gone and you are still at it. You kept your hands on it past the hour you had named, and told nobody."
     }
    },
    "themes": [
@@ -6050,11 +6050,11 @@
     },
     "love": {
      "m": "You know something a person should hear. Say it while the day is still open.",
-     "f": "You know something somebody should hear. Say it while the day is still open."
+     "f": "You know something somebody should hear. Bring it up while the day is still open."
     },
     "pressure": {
      "m": "The room is building on a version that is not true. Stop it.",
-     "f": "They have agreed a version of Thursday that did not happen. Say what happened before the plan is written round it."
+     "f": "They have agreed a version of Thursday that did not happen. Put what happened on the table before the plan is written round it."
     }
    },
    "themes": [
@@ -6446,7 +6446,7 @@
     },
     "love": {
      "m": "A person asks to come back and the door is shut. Say why.",
-     "f": "She has asked to come back and the door has been shut since the spring. Give her the reason at the door, once, and no story round it."
+     "f": "She has asked to come back and the door has been shut since the spring. Tell her the reason at the door, once."
     },
     "pressure": {
      "m": "The line is at the door and the day is going. Decide and say it.",
@@ -6842,7 +6842,7 @@
     },
     "love": {
      "m": "You say the hard thing the moment you come in. Give the hour first.",
-     "f": "The hard thing comes out the moment you come in. Give the hour first."
+     "f": "The hard thing comes out the moment you come in. Set the hour first."
     },
     "pressure": {
      "m": "The room is not ready and you have the thing in your mouth. Hold it one hour.",
@@ -7036,7 +7036,7 @@
    "life": {
     "work": {
      "m": "You solved it in the first hour. Say how, before the hour closes.",
-     "f": "It was solved in the first hour. Say how, before the hour closes."
+     "f": "It was solved in the first hour. Show how, before the hour closes."
     },
     "love": {
      "m": "A person is learning how to love you. Tell them what works.",
@@ -7044,7 +7044,7 @@
     },
     "pressure": {
      "m": "The room needs the lesson and the hour is going. Say the shortest version.",
-     "f": "The new one is holding the tool wrong and the van leaves in ten minutes. Say the one thing that matters and put her hand right."
+     "f": "The new one is holding the tool wrong and the van leaves in ten minutes. Fix her hand and tell her the one thing that matters."
     }
    },
    "themes": [
