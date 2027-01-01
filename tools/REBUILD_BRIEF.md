@@ -1,0 +1,101 @@
+# The rebuild brief
+
+Written 1 January 2027, after the decan test. This is the brief for any lane that rebuilds a cycle
+of the reading app. Read it in full before you open the sheet. It replaces every earlier brief on
+this work, and where it disagrees with anything you were told before, this wins.
+
+## What the job is
+
+The app is built from 36 decans times 60 year cycles. In 30 of the 48 written cycles the decan was
+never used: every card in the year is the year's animal repeated at all 36 positions. So two people
+born eleven months apart in the same year read the identical card, while the page prints each
+decan's name above it. That is the fault.
+
+A rebuild writes the 36 decan cards of a cycle from `tools/DECAN_SHEET.md`, in all three languages:
+`en`, `ar` and `arz`. Three registers per cycle. Thirty cycles. 90 registers.
+
+**The sheet is a specification, not copy.** Nothing in it is written to be published. You write your
+own register from an entry, in your own language, in your own voice. The three registers are three
+writings of one specification, not one text and two translations.
+
+## The order
+
+`tools/REBUILD_ORDER.md`, earliest birth year first unless Main says otherwise. Do not pick your own
+cycle and do not start a second one until the first is shipped.
+
+## The method, per decan
+
+1. **Read the sheet entry and hold six things:** the one act, the object, its opposite, the two
+   decans either side (forbidden in this card), the trap, and the animal line.
+2. **Write HIS column from the sheet entry first. Then hers.** Never hers first with his written
+   from hers. Measured: writing his from her card lands the first pass at 8 to 14 cells over; writing
+   his from the sheet lands it at 1 to 8. This is the single biggest time-saver in the brief.
+3. **Second person, active voice, both columns.** His column is not a description of a man and hers
+   an address to a woman. Every essence starts "You" and does something.
+4. **The animal gets one clause of method and nothing else.** Never the act, the object, the
+   standard or the remedy. Check it **word by word against the animal's vocabulary, whatever the
+   sense** - "line" in "read one line", "straight" in "straight answer" are the animal creeping back
+   as ordinary English and a check for subject matter will never see it. Decans 02, 24 and 25 take no
+   animal vocabulary at all.
+5. **The act travels, the vehicle does not.** The sheet specifies the act; you find the vehicle that
+   carries it in your language. Say the act aloud in the target language and see whether it still
+   means the same thing. Three known cases: 21's light (ألقي الضوء على means to shed light on a
+   subject, so it reads as explaining somebody rather than giving them attention), 16's chosen
+   (اختار is flat and the warm Egyptian drifts toward destiny), 22's cheque (reads as a bank
+   instrument, not patronage).
+6. **The reader sees one card.** Check that the eleven traits inside your card do not all share one
+   construction - that reads as a tic in a single reading. Sameness ACROSS cards is invisible to the
+   reader and is not worth fixing.
+7. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
+   move, the verb is fixed by the act and only what is said and to whom can move. Write those from
+   the sheet entry twice before measuring once.
+
+## The checks, before you measure
+
+- **`tools/qa_cut.py` is the only tool.** Do not write your own copy of the cut. Run
+  `python3 tools/qa_cut.py app/content/<file>.json`. If it prints
+  `(NONE - the cut cannot tokenise this file)`, your cut is broken, not the file.
+- **Containment at 0.60, blocking.** Opening test at four tokens, blocking; three tokens reported.
+- **Her cells against her own eleven traits at 0.60, blocking.**
+- **Within-decan duplicates, zero.**
+- **Every cell against the sheet entry, not against the neighbouring column.** Copy-paste between
+  columns has put the wrong text in the wrong cell three times in one night.
+- **After any voice pass, re-run the cut.** A voice fix and a vocabulary fix are the same cells:
+  making him active pulls him toward her wording.
+- **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
+  against "you would rather be thought slow than be thought easy" scores under 0.60 and passes. Read
+  the two columns side by side and decide for yourself; no detector is built and none should be.
+
+## The certifying read
+
+A register is not done because the cut says zero. A person reads it against the decan anchors and
+signs it with a name and a date. The screen (`tools/qa_cut.py`'s decan-nearness companion) decides
+who gets read; it never decides whether a register passes. A register can be certified and dirty, or
+uncertified and clean - m45 is clean on both copy tests and fails the decan anchors, which is the
+case that proves the pair of facts must always be shown together.
+
+## Shipping
+
+One handover per cycle: all three registers, one message, three served digests in the report. The
+gate refuses an uncertified register and refuses any register worse than its baseline on containment
+or on the opening test. Every report line says **improved, not clean**, unless the register is
+certified.
+
+## Reporting
+
+- Give the **cell delta and the register delta separately** and say which one means something. On a
+  36-decan file, moving the register by five cells while one card goes from 5 over to 0 is the card
+  that matters, and a report that says only "205 to 200" looks like a win it did not earn.
+- **Quote every count with the commit it was measured at.** Every number here is a snapshot of a
+  tree, and the tree moves under other lanes.
+- **Report your own errors before someone else finds them.** Every lane that did this tonight is the
+  reason the numbers can be trusted.
+
+## What not to do
+
+- Do not push. You produce, you hand over, Main routes it through the deploy lane. If you have no
+  credentials, that is the design and not a fault to work around.
+- Do not write your own copy of a measure.
+- Do not paraphrase the other column and call it a second writing.
+- Do not invent a vehicle by translating the English one.
+- Do not fix a register you were not given.
