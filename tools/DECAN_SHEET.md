@@ -129,7 +129,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 15, The Quick Mind — it arrives first and enjoys the arrival more than the staying.
 
-**The two either side.** 00 The Quiet Builder (she shows the finished thing and answers the questions about the years afterwards, without apologising for the silence); 02 The Bookkeeper (she produces the exact words from months ago at the moment the cost of silence becomes real). Neither belongs in this card.
+**The two either side.** 00 The Quiet Builder (she shows the finished thing and answers the questions about the years afterwards, without apologising for the silence); 02 The Bookkeeper (she produces the words from months ago, word for word, at the moment the cost of silence becomes real). Neither belongs in this card.
 
 **The trap.** 14, The Landlord — if the card is about a boundary and a key rather than a price and a wait. Also 12, The Steady Accumulator — both hold still for years and both read as unmoved. If the object is a ledger line and the traits are about the weekly act, it is 12's card; 01's object is a price and its traits are about worth.
 
@@ -144,7 +144,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She remembers the words someone used years ago and can produce them. She does what she said she would do, and quietly downgrades people who do not, without announcing the downgrade. She would rather be accurate than liked, and has paid for that in rooms where accuracy was not the point.
 
-**The one act.** She produces the exact words from months ago at the moment the cost of silence becomes real.
+**The one act.** She produces the words from months ago, word for word, at the moment the cost of silence becomes real.
 
 **The object.** The receipt, her own note of what was said and when.
 
@@ -175,7 +175,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 20, The Harbor — it takes the temperature of the room before her own and loses her own read.
 
-**The two either side.** 02 The Bookkeeper (she produces the exact words from months ago at the moment the cost of silence becomes real); 04 The Signal Reader (she puts one person next to another and says why, then leaves them to it). Neither belongs in this card.
+**The two either side.** 02 The Bookkeeper (she produces the words from months ago, word for word, at the moment the cost of silence becomes real); 04 The Signal Reader (she puts one person next to another and says why, then leaves them to it). Neither belongs in this card.
 
 **The trap.** 33, The Long Vision — if the card is about years from now rather than how the pieces fit today.
 
@@ -313,7 +313,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 12, The Steady Accumulator — it adds a small amount every week for years and is unmoved by hurry.
 
-**The two either side.** 08 The Undercurrent (she names the thing under the conversation out loud instead of acting on it quietly); 10 The Front Runner (she takes the last seat before anyone has chosen, and she makes sure the room sees it). Neither belongs in this card.
+**The two either side.** 08 The Undercurrent (she names the thing under the conversation out loud instead of acting on it quietly); 10 The Front Runner (she takes the last seat before anyone has chosen, and does not let the room miss it). Neither belongs in this card.
 
 **The trap.** 10, The Front Runner — if the card needs an audience or a score rather than a stalled room.
 
@@ -328,7 +328,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She competes with the people she loves and is generous about it. A challenge moves her faster than a plan, a reward or a good reason, and the wrong person has learned to use that. When she wins she makes sure everyone gets some of it; when she loses she goes quiet for a day and comes back as if nothing happened.
 
-**The one act.** She takes the last seat before anyone has chosen, and she makes sure the room sees it.
+**The one act.** She takes the last seat before anyone has chosen, and does not let the room miss it.
 
 **The object.** The scoreboard.
 
@@ -359,7 +359,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 14, The Landlord — it holds what is hers, keeps the keys, and does not explain.
 
-**The two either side.** 10 The Front Runner (she takes the last seat before anyone has chosen, and she makes sure the room sees it); 12 The Steady Accumulator (she does the small thing this week that she did last week, and does not announce it). Neither belongs in this card.
+**The two either side.** 10 The Front Runner (she takes the last seat before anyone has chosen, and does not let the room miss it); 12 The Steady Accumulator (she does the small thing this week that she did last week, and does not announce it). Neither belongs in this card.
 
 **The trap.** 33, The Long Vision — if the card is a plan she is executing rather than a departure.
 
@@ -635,7 +635,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 05, The Fair Witness — it weighs both sides fairly and stays outside the fight.
 
-**The two either side.** 22 The Patron (she gives a number she decided in advance and stays inside it without explaining why); 24 The Precision Worker (she stops the line at the fault, and says what the fault is before she says whose it is). Neither belongs in this card.
+**The two either side.** 22 The Patron (she gives a number she decided in advance and stays inside it without explaining why); 24 The Precision Worker (she stops the work at the fault, and says what the fault is before she says whose it is). Neither belongs in this card.
 
 **The trap.** 18, The Protector — if the card is someone in danger rather than a principle in public.
 
@@ -650,7 +650,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She would rather fix the process than complain about the result, and usually ends up doing both. Her standards are applied to herself first and far more harshly than to anyone else, and she calls that being fair. She notices the thing nobody thanked her for and keeps noticing it for years.
 
-**The one act.** She stops the line at the fault, and says what the fault is before she says whose it is.
+**The one act.** She stops the work at the fault, and says what the fault is before she says whose it is.
 
 **The object.** The wrong figure she stopped.
 
@@ -658,7 +658,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 15, The Quick Mind — it finishes nothing because the next thing arrived first.
 
-**The two either side.** 23 The Standard-Bearer (she stands up in the room for someone who is not in it, before she has heard the whole story); 25 The Auditor (she says the flaw and then what would make it work, in that order, before the meeting ends). Neither belongs in this card.
+**The two either side.** 23 The Standard-Bearer (she stands up in the room for someone who is not in it, before she has heard the whole story); 25 The Auditor (she says the flaw and then what would make it hold, in that order, before the meeting ends). Neither belongs in this card.
 
 **The trap.** 25, The Auditor — if the card is scepticism or praise rather than the eye catching the detail.
 
@@ -673,7 +673,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She is the conscience of the group, the one who remembers the promise when everyone else has moved on. She does not give praise easily, so when she does people keep it for years, and she underestimates what it is worth. She can find the flaw in a plan in four minutes, and has been asked to wait before saying so.
 
-**The one act.** She says the flaw and then what would make it work, in that order, before the meeting ends.
+**The one act.** She says the flaw and then what would make it hold, in that order, before the meeting ends.
 
 **The object.** The promise someone made, written in the minutes.
 
@@ -681,7 +681,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 16, The Charmer — it makes the room feel good and does not check anything.
 
-**The two either side.** 24 The Precision Worker (she stops the line at the fault, and says what the fault is before she says whose it is); 26 The Restorer (she takes on the thing everyone else has given up on, and says early whether it can be saved). Neither belongs in this card.
+**The two either side.** 24 The Precision Worker (she stops the work at the fault, and says what the fault is before she says whose it is); 26 The Restorer (she takes on the thing everyone else has given up on, and says at the start whether it can be saved). Neither belongs in this card.
 
 **The trap.** 13, The Craftsman — if the card is her own making rather than her reviewing someone else's.
 
@@ -696,7 +696,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She is drawn to what has been used: the old jacket, the inherited table, the friend everyone else stopped calling. She keeps the working order of her life quietly, tools oiled and accounts straight, and nobody sees the work. She will spend more on a repair than the thing is worth and defend it as a principle, which it half is.
 
-**The one act.** She takes on the thing everyone else has given up on, and says early whether it can be saved.
+**The one act.** She takes on the thing everyone else has given up on, and says at the start whether it can be saved.
 
 **The object.** The broken object she took on.
 
@@ -704,7 +704,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 10, The Front Runner — it takes the last seat before anyone has chosen and needs the room to see it.
 
-**The two either side.** 25 The Auditor (she says the flaw and then what would make it work, in that order, before the meeting ends); 27 The Balancer (she says her own preference first, before she has heard anyone else's). Neither belongs in this card.
+**The two either side.** 25 The Auditor (she says the flaw and then what would make it hold, in that order, before the meeting ends); 27 The Balancer (she says her own preference before she has heard anyone else's). Neither belongs in this card.
 
 **The trap.** 13, The Craftsman — if the card is a standard she is building to rather than something she picked up from someone else.
 
@@ -719,7 +719,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She will give up her own position to keep the peace and then be quietly furious about it for a week. She is good at seeing what each person needs and has almost no practice at saying what she needs. Decisions sit with her a long time, because every option has a real claim on her.
 
-**The one act.** She says her own preference first, before she has heard anyone else's.
+**The one act.** She says her own preference before she has heard anyone else's.
 
 **The object.** The chair she finally takes.
 
@@ -727,7 +727,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 28, The Referee — it stops the fight in front of everyone and judges it from outside.
 
-**The two either side.** 26 The Restorer (she takes on the thing everyone else has given up on, and says early whether it can be saved); 28 The Referee (she stops the fight in front of everyone, invited or not, and says whose side she is on). Neither belongs in this card.
+**The two either side.** 26 The Restorer (she takes on the thing everyone else has given up on, and says at the start whether it can be saved); 28 The Referee (she stops the fight in front of everyone, invited or not, and says whose side she is on). Neither belongs in this card.
 
 **The trap.** 5, The Fair Witness — if the card is her judgement of others rather than her own adjustment.
 
@@ -750,7 +750,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 27, The Balancer — it gives up her own position to keep the peace and is furious about it later.
 
-**The two either side.** 27 The Balancer (she says her own preference first, before she has heard anyone else's); 29 The Diplomat (she says the hard thing in words the other person can actually hear). Neither belongs in this card.
+**The two either side.** 27 The Balancer (she says her own preference before she has heard anyone else's); 29 The Diplomat (she says the hard thing in words the other person can actually hear). Neither belongs in this card.
 
 **The trap.** 30, The Straight Shooter — if the card is honesty rather than a fight being stopped. Also 05, The Fair Witness — if the card shows her stating the fair version and then standing somewhere, it is 05's card; 28's traits are about the rule and the weaker person, and 28 stops the fight before it weighs it.
 
@@ -842,7 +842,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 07, The Safe House — it makes the bed before the story is finished and never sets a limit on the stay.
 
-**The two either side.** 31 The Confessor (she receives the thing told to nobody, and gives one of her own back in return); 33 The Long Vision (she names the ninety-day piece of a five-year plan, and does its first week). Neither belongs in this card.
+**The two either side.** 31 The Confessor (she receives the thing told to nobody, and gives one of her own back in return); 33 The Long Vision (she names the ninety-day piece of the five-year aim, and does its opening week). Neither belongs in this card.
 
 **The trap.** 14, The Landlord — if the card is what is hers rather than who is worthy of the inside.
 
@@ -857,7 +857,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She can see the shape of a thing long before it exists, and the middle of the work is where she loses heart. She makes decisions on where something is going, not where it is, and has been wrong in ways nobody could have predicted. She needs a horizon the way other people need a routine.
 
-**The one act.** She names the ninety-day piece of a five-year plan, and does its first week.
+**The one act.** She names the ninety-day piece of the five-year aim, and does its opening week.
 
 **The object.** The drawing of the year that is not here yet.
 
@@ -888,7 +888,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 02, The Bookkeeper — it keeps the record and says nothing until the record is needed.
 
-**The two either side.** 33 The Long Vision (she names the ninety-day piece of a five-year plan, and does its first week); 35 The Teacher (she hands the lesson over and lets the student do it wrong). Neither belongs in this card.
+**The two either side.** 33 The Long Vision (she names the ninety-day piece of the five-year aim, and does its opening week); 35 The Teacher (she hands the lesson over and lets the student do it wrong). Neither belongs in this card.
 
 **The trap.** 30, The Straight Shooter — if the card is a considered truth rather than a sentence that escaped.
 
@@ -926,7 +926,7 @@ turns out to be swappable, say so rather than writing around it.
 | --- | --- | --- | --- | --- |
 | 00 | The Quiet Builder | Builds the thing before explaining it, and treats the explaining as an interruption. | she shows the finished thing and answers the questions about the years afterwards, without apologising for the silence | the finished object itself, on the table, not a photograph of it |
 | 01 | The Slow Investor | Waits for the price to be right, and trusts the waiting as a method rather than a fear. | she names the price she will not go above and then does not go above it, in front of the person asking | a written figure, the price she has decided on |
-| 02 | The Bookkeeper | Keeps an exact record of what was said and done, and pays for keeping it. | she produces the exact words from months ago at the moment the cost of silence becomes real | the receipt, her own note of what was said and when |
+| 02 | The Bookkeeper | Keeps an exact record of what was said and done, and pays for keeping it. | she produces the words from months ago, word for word, at the moment the cost of silence becomes real | the receipt, her own note of what was said and when |
 | 03 | The Wide-Angle Thinker | Sees the shape of a situation from outside it, and is a stranger in the room. | she says where the structure breaks before the meeting starts, as a consequence and not a verdict | the drawing of the whole thing on one page |
 | 04 | The Signal Reader | Knows how a thing got said before the room knows, and holds the map of who is where. | she puts one person next to another and says why, then leaves them to it | the list of names with what each one is good for |
 | 05 | The Fair Witness | Can state the fair version of either side, and therefore stands nowhere. | she states the other side's case better than they stated it, and then says where she stands | the two accounts, side by side |
@@ -934,7 +934,7 @@ turns out to be swappable, say so rather than writing around it.
 | 07 | The Safe House | Makes room for people in trouble, and never sets a limit on the stay. | she makes the bed before the story is finished, and says how long the bed is for | the made bed |
 | 08 | The Undercurrent | Reads what a conversation is covering, and is usually right about it. | she names the thing under the conversation out loud instead of acting on it quietly | the unsaid line, written down or said once |
 | 09 | The First Mover | Starts before the room has decided, and pays in aftermath. | she starts the thing while the room is still asking whether to start | the first step already taken: a signed form, a booked slot |
-| 10 | The Front Runner | Runs on being watched, and is flat when nobody is. | she takes the last seat before anyone has chosen, and she makes sure the room sees it | the scoreboard |
+| 10 | The Front Runner | Runs on being watched, and is flat when nobody is. | she takes the last seat before anyone has chosen, and does not let the room miss it | the scoreboard |
 | 11 | The Open Road | Needs the horizon in sight, and leaves good things to keep it. | she leaves a good situation and can say exactly what was wrong with it | the ticket |
 | 12 | The Steady Accumulator | Adds a small amount every week for years, and is unmoved by hurry. | she does the small thing this week that she did last week, and does not announce it | the ledger line added this week |
 | 13 | The Craftsman | Knows a good thing from a nearly good thing at a glance, and cannot unsee the difference. | she sends back the nearly good one and makes it again, and can say what was wrong with it | the tool she keeps clean |
@@ -948,16 +948,16 @@ turns out to be swappable, say so rather than writing around it.
 | 21 | The Stage Heart | Is more herself with people watching, and has to schedule the quiet. | she puts the light on someone who has less of it, and does not take it back | the light |
 | 22 | The Patron | Makes the people around her larger, and pays for it quietly. | she gives a number she decided in advance and stays inside it without explaining why | the cheque |
 | 23 | The Standard-Bearer | Takes the front for a cause that is not hers, if it is right. | she stands up in the room for someone who is not in it, before she has heard the whole story | the letter she signs for someone else |
-| 24 | The Precision Worker | Sees the fault before the whole, and cannot leave it. | she stops the line at the fault, and says what the fault is before she says whose it is | the wrong figure she stopped |
-| 25 | The Auditor | Checks the work rather than the story, and is not moved by enthusiasm. | she says the flaw and then what would make it work, in that order, before the meeting ends | the promise someone made, written in the minutes |
-| 26 | The Restorer | Brings back what others abandoned, and is usually right that it can be saved. | she takes on the thing everyone else has given up on, and says early whether it can be saved | the broken object she took on |
-| 27 | The Balancer | Feels the imbalance in a room and corrects herself first. | she says her own preference first, before she has heard anyone else's | the seat she stops offering |
+| 24 | The Precision Worker | Sees the fault before the whole, and cannot leave it. | she stops the work at the fault, and says what the fault is before she says whose it is | the wrong figure she stopped |
+| 25 | The Auditor | Checks the work rather than the story, and is not moved by enthusiasm. | she says the flaw and then what would make it hold, in that order, before the meeting ends | the promise someone made, written in the minutes |
+| 26 | The Restorer | Brings back what others abandoned, and is usually right that it can be saved. | she takes on the thing everyone else has given up on, and says at the start whether it can be saved | the broken object she took on |
+| 27 | The Balancer | Feels the imbalance in a room and corrects herself first. | she says her own preference before she has heard anyone else's | the chair she finally takes |
 | 28 | The Referee | Stops the fight in front of everyone, invited or not. | she stops the fight in front of everyone, invited or not, and says whose side she is on | the rule, the line drawn in the room |
 | 29 | The Diplomat | Says the hard thing so the door stays open, sometimes so softly it is missed. | she says the hard thing in words the other person can actually hear | the wrapped sentence, the hard thing with a handle on it |
 | 30 | The Straight Shooter | Says the true thing early, and is rarely thanked for the timing. | she says the true thing before it can be buried, and says why she is saying it | the date nobody wanted said |
 | 31 | The Confessor | People hand her what they have told nobody, and cannot say why. | she receives the thing told to nobody, and gives one of her own back in return | the confession |
 | 32 | The Gatekeeper | Decides who comes in, decides fast, and does not explain. | she refuses someone at the door and does not explain the decision | the door she keeps |
-| 33 | The Long Vision | Lives about five years ahead of the life she is in. | she names the ninety-day piece of a five-year plan, and does its first week | the calendar for a year that is not here |
+| 33 | The Long Vision | Lives about five years ahead of the life she is in. | she names the ninety-day piece of the five-year aim, and does its opening week | the drawing of the year that is not here yet |
 | 34 | The Blunt Messenger | Says it before deciding to say it, and the room learns with her. | she says the sentence, then stays in the room ten minutes without defending it | the sentence that got out |
 | 35 | The Teacher | Turns every experience into something she can hand to someone else. | she hands the lesson over and lets the student do it wrong | the notebook she hands over |
 
@@ -1007,26 +1007,26 @@ turns out to be swappable, say so rather than writing around it.
 | decan | most likely to become | the sentence that tells you it has |
 | --- | --- | --- |
 | 00 The Quiet Builder | 12, The Steady Accumulator — if the card is a weekly habit that adds up rather than one unfinished thing. |
-| 01 The Slow Investor | 14, The Landlord — if the card is about a boundary and a key rather than a price and a wait. |
+| 01 The Slow Investor | 14, The Landlord — if the card is about a boundary and a key rather than a price and a wait. Also 12, The Steady Accumulator — both hold still for years and both read as unmoved. If the object is a ledger line and the traits are about the weekly act, it is 12's card; 01's object is a price and its traits are about worth. |
 | 02 The Bookkeeper | 19, The Keeper — if the card is about a family's past rather than about who promised what. |
 | 03 The Wide-Angle Thinker | 33, The Long Vision — if the card is about years from now rather than how the pieces fit today. |
-| 04 The Signal Reader | 6, The Deep Listener — if the card is one person's meaning rather than a map of several people. |
-| 05 The Fair Witness | 27, The Balancer — if the card shows her adjusting her own position rather than naming the fair version. |
+| 04 The Signal Reader | 6, The Deep Listener — if the card is one person's meaning rather than a map of several people. Also 17, The Translator — if the traits are about belonging to several worlds and changing register, it is 17's card; 04's are about the information and the placement. |
+| 05 The Fair Witness | 27, The Balancer — if the card shows her adjusting her own position rather than naming the fair version. Also 28, The Referee — both acts end on taking a side. If the side is taken after stopping a fight, it is 28's card; 05 weighs both cases first and the traits are about seeing them, not about the rule. |
 | 06 The Deep Listener | 8, The Undercurrent — if the card is about what a room conceals rather than what one person means. |
 | 07 The Safe House | 20, The Harbor — if the card is about her taking on a mood rather than about who is allowed in. |
 | 08 The Undercurrent | 31, The Confessor — if the card is someone choosing to tell her rather than her seeing it. |
 | 09 The First Mover | 10, The Front Runner — if the card needs an audience or a score rather than a stalled room. |
 | 10 The Front Runner | 15, The Quick Mind — if the card is boredom and unfinished tabs rather than a scoreboard. |
 | 11 The Open Road | 33, The Long Vision — if the card is a plan she is executing rather than a departure. |
-| 12 The Steady Accumulator | 0, The Quiet Builder — if the card is one unfinished object rather than a weekly practice. |
+| 12 The Steady Accumulator | 0, The Quiet Builder — if the card is one unfinished object rather than a weekly practice. Also 01, The Slow Investor — if the object is a price and the traits are about what a thing is worth, it is 01's card; 12's object is the line added this week. |
 | 13 The Craftsman | 24, The Precision Worker — if the card is finding faults rather than the quality of the thing she made. |
 | 14 The Landlord | 32, The Gatekeeper — if the card is who is worthy rather than what is hers. |
 | 15 The Quick Mind | 9, The First Mover — if the card is a stalled room rather than her own unfinished tabs. |
 | 16 The Charmer | 21, The Stage Heart — if the card is about needing to be seen rather than her effect on others. |
-| 17 The Translator | 3, The Wide-Angle Thinker — if the card is seeing a structure from outside rather than carrying two languages between people. |
+| 17 The Translator | 3, The Wide-Angle Thinker — if the card is seeing a structure from outside rather than carrying two languages between people. Also 04, The Signal Reader — both qualities are the person who belongs to several worlds. If the traits are about holding the map of who is where and placing people, it is 04's card; 17's are about changing register between two people and ending up tired. |
 | 18 The Protector | 23, The Standard-Bearer — if the card is a principle in public rather than a person being shielded. |
 | 19 The Keeper | 2, The Bookkeeper — if the card is a promise or a receipt rather than a family's past. |
-| 20 The Harbor | 7, The Safe House — if the card is who is allowed in rather than whose mood she takes on. |
+| 20 The Harbor | 7, The Safe House — if the card is who is allowed in rather than whose mood she takes on. Also 31, The Confessor — the two qualities are the same sentence ("people tell her things they have told nobody"). If the traits are about what people confide in her, it is 31's card; 20's traits are about the mood she takes on and names as not hers. |
 | 21 The Stage Heart | 16, The Charmer — if the card is her effect on others rather than what the room does for her. |
 | 22 The Patron | 35, The Teacher — if the card is a lesson rather than someone's growth being paid for. |
 | 23 The Standard-Bearer | 18, The Protector — if the card is someone in danger rather than a principle in public. |
@@ -1034,10 +1034,10 @@ turns out to be swappable, say so rather than writing around it.
 | 25 The Auditor | 13, The Craftsman — if the card is her own making rather than her reviewing someone else's. |
 | 26 The Restorer | 13, The Craftsman — if the card is a standard she is building to rather than something she picked up from someone else. |
 | 27 The Balancer | 5, The Fair Witness — if the card is her judgement of others rather than her own adjustment. |
-| 28 The Referee | 30, The Straight Shooter — if the card is honesty rather than a fight being stopped. |
+| 28 The Referee | 30, The Straight Shooter — if the card is honesty rather than a fight being stopped. Also 05, The Fair Witness — if the card shows her stating the fair version and then standing somewhere, it is 05's card; 28's traits are about the rule and the weaker person, and 28 stops the fight before it weighs it. |
 | 29 The Diplomat | 34, The Blunt Messenger — if the card is a sentence escaping her rather than the door staying open. |
 | 30 The Straight Shooter | 34, The Blunt Messenger — if the card is a sentence that got out rather than a truth she decided to say. |
-| 31 The Confessor | 8, The Undercurrent — if the card is her reading a room rather than someone choosing to tell her. |
+| 31 The Confessor | 8, The Undercurrent — if the card is her reading a room rather than someone choosing to tell her. Also 20, The Harbor — if the traits are about absorbing a mood and losing her own read, it is 20's card; 31's traits are about what is handed to her and what she gives back. |
 | 32 The Gatekeeper | 14, The Landlord — if the card is what is hers rather than who is worthy of the inside. |
 | 33 The Long Vision | 3, The Wide-Angle Thinker — if the card is how the pieces fit now rather than years from now. |
 | 34 The Blunt Messenger | 30, The Straight Shooter — if the card is a considered truth rather than a sentence that escaped. |
