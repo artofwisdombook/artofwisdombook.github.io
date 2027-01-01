@@ -74,6 +74,26 @@ animals and ask whether the two cards differ in what she does, not only in how. 
 only in how, the sheet is doing all the work and Main should be told so rather than sold a
 sixty-cycle product.
 
+**The act travels, the vehicle does not.** The sheet specifies the act; each language's writer
+finds the vehicle that carries it in that language. This is not a translation problem and it is
+not solved by a better translation: it is the writer's job in each language, and the test is to
+say the act aloud in the target language and see whether it still means the same thing. Three
+from the English pilot that do not travel as written:
+
+- **21, the light.** ألقي الضوء على means to shed light on a subject, so the act reads as
+  explaining somebody rather than giving them attention. The vehicle is found again: sit beside
+  the one nobody has noticed and stay there.
+- **16, the chosen.** اختار is flat and correct but cold, and the warm Egyptian that replaces it
+  drifts toward destiny. The act is that one person is made to feel singled out; the vehicle is
+  whatever says that in the language without saying fate.
+- **22, the cheque.** A cheque reads as a bank instrument, and a woman writing one reads as a
+  businesswoman rather than a patron. The act is the number she decided in advance; the vehicle
+  may be a folded note with a figure on it.
+
+In all three the act survives and the vehicle is found again. A register that carries the English
+vehicle across is a translation, and a translated register is the mirror of the fault this whole
+sheet exists to stop.
+
 ## The discrimination test
 
 Before calling a decan written, apply all four:

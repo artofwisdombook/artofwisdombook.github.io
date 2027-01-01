@@ -44,8 +44,10 @@ cycle and do not start a second one until the first is shipped.
    (اختار is flat and the warm Egyptian drifts toward destiny), 22's cheque (reads as a bank
    instrument, not patronage).
 6. **The reader sees one card.** Check that the eleven traits inside your card do not all share one
-   construction - that reads as a tic in a single reading. Sameness ACROSS cards is invisible to the
-   reader and is not worth fixing.
+   construction - that reads as a tic in a single reading. This is about CONSTRUCTION, not about
+   idea: a repeated sentence shape across cards is not the reader's complaint and is not worth
+   fixing, but a repeated IDEA across cards is the entire fault you were hired to repair. Every card
+   must carry its own decan's act and its own object, and that is what the sheet is for.
 7. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
    move, the verb is fixed by the act and only what is said and to whom can move. Write those from
    the sheet entry twice before measuring once.
@@ -60,6 +62,11 @@ cycle and do not start a second one until the first is shipped.
 - **Within-decan duplicates, zero.**
 - **Every cell against the sheet entry, not against the neighbouring column.** Copy-paste between
   columns has put the wrong text in the wrong cell three times in one night.
+- **The gate's bar is the ratchet, not zero.** A changed register is refused if it is WORSE than the
+  record it inherited on containment or on the opening test, or if any cell is new or worse. Zero is
+  the target; the ratchet is what refuses you. A register can ship with cells still over and should,
+  as long as it came down. Do not hold a rebuilt register back because the number is not zero, and do
+  not read the ratchet as permission to stop early.
 - **After any voice pass, re-run the cut.** A voice fix and a vocabulary fix are the same cells:
   making him active pulls him toward her wording.
 - **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
@@ -69,8 +76,13 @@ cycle and do not start a second one until the first is shipped.
 ## The certifying read
 
 A register is not done because the cut says zero. A person reads it against the decan anchors and
-signs it with a name and a date. The screen (`tools/qa_cut.py`'s decan-nearness companion) decides
-who gets read; it never decides whether a register passes. A register can be certified and dirty, or
+signs it with a name and a date. The screen is `tools/qa_decannear.py` - not a flag on qa_cut.py,
+which prints the copy cut and nothing else. The screen decides who gets read; it never decides
+whether a register passes.
+
+You do not need to perform an anchor read to start: 93 registers are already marked FAILED on the
+anchor read that condemned them, and a rebuild is certified by its own read at the end, not by the
+read that killed the old file. A register can be certified and dirty, or
 uncertified and clean - m45 is clean on both copy tests and fails the decan anchors, which is the
 case that proves the pair of facts must always be shown together.
 
@@ -79,7 +91,7 @@ case that proves the pair of facts must always be shown together.
 One handover per cycle: all three registers, one message, three served digests in the report. The
 gate refuses an uncertified register and refuses any register worse than its baseline on containment
 or on the opening test. Every report line says **improved, not clean**, unless the register is
-certified.
+certified - that is a reporting rule and not a field in the gate, so write it yourself.
 
 ## Reporting
 
