@@ -363,7 +363,7 @@
     var list = candidates(kind);
     if (!list.length) return null;
     var lang = L();
-    var lex = LEX[lang];
+    var lex = LEX[lang] || LEX.ar;   /* the two Arabic registers share one lexicon until the MSA one is written */
     var topicLex = lex[currentTopic] || null;
     var askedRole = roleOf(q, lang);
     /* never quote a line that names a role the question did not ask about */
