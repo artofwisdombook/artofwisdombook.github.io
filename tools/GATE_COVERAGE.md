@@ -310,3 +310,26 @@ Two notes from that lane worth keeping beside the rule. Its three remaining adja
 script - the fourth time today a lane found its own instrument wrong. And it reports d28 her[1] word-for-word
 identical to his[0] ("المقدمة عندك مكان هادئ لا مكان عالٍ"), a line it had written itself from the same image,
 which the index scored 1.00: the cross catches what the index cannot even when the same hand writes both.
+
+## BUILT: new-only blocking for essdup, sentdup and lifetrait (1 Jan 12:05)
+
+Main's ruling, 11:39: three releases in a row were held by carried debt while fixing thirteen, four and three
+real faults. A sha-keyed count cannot tell a fix from a break - it only knows the file changed.
+
+**What changed.** The essdup and sentdup baselines now record the hit KEYS of the last ship (`keys`, per file
+name), not only their number, so the gate can say which of three things happened:
+
+- a key that is **new** blocks, and the sentence is printed beside it;
+- a key that was there before is **carried**, printed, and never blocks;
+- a key that has gone is **fixed**, printed, and the number it moves is shown.
+
+Five columns are printed per file: **old / new / carried / new / fixed**. The 224 essence keys and 2,982
+identical-sentence keys of the tree at v660 are seeded, so the first run after this change carries everything it
+finds and blocks on nothing.
+
+**lifetrait no longer blocks on the 0.40 count** - it grew 19 to 83 on the en_m06 merge with no lifted sentence
+below 0.60, because between 0.40 and 0.60 is one person's subject matter on one card. The count still prints, with
+its delta; the per-cell ceiling at 0.60 does the blocking, on new or worse cells only.
+
+**The near-miss sentdup pass (0.85-0.99) now runs on demand** rather than every build: it cost about thirty
+seconds and it never blocked. `sentdup.measure(data, "diff")` with `near` set reproduces it.
