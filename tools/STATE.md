@@ -5489,3 +5489,26 @@ us would expect in a reading - it reads like something that came through a trans
 not as a job of its own: when there is a reason to open en_m22, report what those five lines actually say.
 The flag measure stays as it is - per section inside the decan, pooled number printed beside it, do not
 switch the flag to the pooled number. That is now a decision on the record, not a caveat.
+
+## en_m22 blocked by the gate, nothing shipped (1 Jan 14:21)
+
+The rewrite is hers in content and not in voice. Gate fail on the tree carrying it (HEAD 11d49f1), three
+problems, all en_m22:
+- register rule en_m22|f: 43.7% of trait lines carry no second person and do not open on a verb (cap 20%);
+  my own count 174 of 396. The column was written ABOUT her: "The building goes up before anything has been
+  announced." "One thing is finished before the next one is started."
+- /d5/detail/traits[0]/f passive with the reader as agent: "The fair version of either side can be put by you."
+- /d33/detail/traits[3]/f: "Something distant is needed by you the way other people need a routine."
+Same class as the en_m06 lane's, fixed there by changing the verb rather than the meaning. Nothing shipped:
+en_m06's pass2 (verified, 7 leaves, all traits.f) waits in the same tree. Local commit unpushed.
+
+What did land in the check:
+- against SERVED, en_m22 is 540 leaves: 36 name.f, 108 life.*.f, 396 traits.f, nothing else, his column untouched.
+- the shared-4-gram measure passes its first real test: served en_m22 18 of 36 decans carrying >=2 runs
+  (79 runs, worst 7), new file 0 of 36, 0 runs. It undercounts against the reader's 33, so it is a floor.
+  Guard added: a shared 4-gram must contain at least two content words, or 110 of 144 registers flag on
+  runs like "and you will be".
+- life cross: worst d28 life.work 0.42, not his scene with her nouns (hers: two of them fighting, say what
+  you lose; his: two men not speaking, say which version you believe). Next 0.36, 0.34, 0.31, 0.30.
+
+tools/qa_4gram.py is in the tree and committed; the full 144-register table has not been produced yet.
