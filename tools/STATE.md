@@ -5054,3 +5054,30 @@ moved, gate re-run and passing on HEAD a83ece7 with the same 32 held.
   again: a rule that looks right on the list is wrong on the language.
 - Eleven imperatives recovered and named in AR_IMP_LEX: أغلق أعطه اذهب أرِ أبقِ ابلعيهن اديهوله اسألهم املاها
   اتبص اقرا. Three stay quiet on purpose: اتباعت، اتدلت، اتقرا are passive or narrative openings.
+
+## The ar reconciliation: 196 is a ghost, and nine real ones are live (1 Jan 11:13)
+
+The class as Main defined it - every ت-prefixed token ending in ن, the ون forms, and any pronoun suffixed to one -
+counted across every ar file: **25,145 tokens** (26,563 with decans, animals and merge), her column 23,740, her
+trait column 13,377. **23,980 are ـين**, the feminine singular address the book uses everywhere; 1,036 are ـون;
+682 fall in the ambiguous ـن bucket over 86 distinct words (تظن 145, تكن 113, تقارن 52, تعلن 47, تعبان 30, تزن
+29, تحزن 27), and those are third-person feminine singular verbs and one noun.
+
+**No scope produces 196 and the four per-year numbers do not either.** The nearest total is 187 cells in her
+column holding a ت-prefixed ـن token, and its per-file shape is the opposite of the claim: 1999 (m15) 7, 2001
+(m17) 3, 2007 (m23) 1, 2005 (m21) 1, against a claimed 26, 21, 20, 15. The total can be made to look close; the
+distribution cannot.
+
+**Two facts settle it.** Not one token in the whole ar corpus carries the vocalised feminine-plural marker - zero
+of 682 has a fatha or shadda on the ن - so in unvocalised text this class is a judgment about which reading of a
+bare form is meant, never a measurement. And تتركن itself appears **nine times in the entire corpus, all nine in
+ar_m19**.
+
+**Those nine are a live fault in a file we shipped today** (v655): her traits and chals at d11 traits[2], d11
+chals[2], d12 traits[10], d14 traits[8], d16 traits[10], d16 chals[4], d17 chals[1], d20 traits[1], d20
+chals[1]. The proof is inside one sentence - d12 traits[10] "تتركن ما اشتريت سنوات لا تلمسينه وتتفقدينه مرة في
+الموسم" carries تتفقدينه, second person feminine singular, beside تتركن in the same sentence about the same woman.
+The English is singular throughout. So v652's seven were seven of sixteen, not seven of 196, and nine went out
+with 2003. **Lane content fix, reported to Main, not touched here.**
+
+arz_m19's nine تمن are the noun ثمن, the price, written with ت in Egyptian - read and cleared, not a fault.
