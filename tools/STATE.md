@@ -5620,3 +5620,25 @@ Not yet fixed - Main to say whether it ships on its own.
 
 STILL OWED: the act rule (unblocks en_m19, ar_m19 015703a1, arz_m19), the self-contradiction line, and the
 queue list with the carried-debt column and the page answer at the top.
+
+## v688-v691: the decan titles fixed, m12 and m14 names shipped (1 Jan 14:44)
+
+v688 ar_decans.json: TWELVE person-noun titles given their feminine form - d9 صاحبة البداية, d22 رافعة الناس,
+d23 حاملة الراية, d24 صاحبة العين الدقيقة, d25 المراجعة, d26 المصلّحة, d27 الموازنة, d29 الدبلوماسية,
+d30 الصريحة, d32 حارسة الباب, d33 صاحبة النظر البعيد, d35 المعلّمة. Left as genuine noun phrases: d7, d8, d15,
+d20, d21, d28, d31, d34. d3 already read صاحبة الصورة الكاملة - these missed a pass, they were not a rule.
+v690 en_m12 (d40590c8) and v691 en_m14 (f1287055): 72 changed leaves each, every one name.m or name.f. His 36
+names change too and lose the word Man - a decision recorded in the commit.
+
+THE DECAN TITLE IS DEAD ON EVERY DATED PATH, walked not read: a 1962 reading and a 2015 reading both show the
+"هذه السنة قيد الكتابة" card with no decan card and no .decanName element, and a 1966 (decan 9) reading shows
+the year name with no title. So the fallback never fires for a dated reader.
+
+en_m22 (f1e91d8d) BLOCKED on one sentence: d28 chals his[6] and her[4] are identical - "Both of them will hold
+the settled row against you." Everything else verified: 1008 leaves, name/essence/traits/chals/boosts/life/
+step/bridge .f only, zero off .f.
+
+OWED, in the order I would do them: (1) the whole-file repeat check across every rendered leaf - an hour, and
+it catches the class that reverted v686; (2) the act rule - half a night; (3) the queue list with the
+carried-debt column - an hour; (4) the contradiction line (essence/bridge against name and traits) - a day,
+possibly not measurable, nearest honest version is a shared-subject test.
