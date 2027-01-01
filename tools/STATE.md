@@ -6006,3 +6006,15 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   standing rule asks for: fix everything, then final, then read, then ship.
 - KNOWN AND ACCEPTED, NOT BLOCKING (Main, 18:14): two bridges restate (d19, d23) and one stock-phrase pair remains
   by ruling. Both are logged for the next pass on this register, which comes when the year is revisited.
+
+## 1 Jan 18:19 - SHIPPED: aow-app-v701, en_m06 certified, served digest verified
+
+- aow-app-v701, ship commit 98e1a02, 309 files verified byte for byte against the gate. Served
+  https://artofwisdombook.github.io/app/content/en_m06.json = 62155060... matching the gate's sha and the read's
+  sha; sw.js reads const V='aow-app-v701'. Took 48 s to flip from v700 (CDN lag; the asset cache max-age=600 is
+  why a returning reader can hold the previous file for up to ten minutes).
+- After the ship: skel baseline re-derived (--save-base, 80bf05b) so the shape ratchet records the shipped tree.
+  Coverage baseline left at v699 deliberately - stricter, and re-deriving would only record what the tree meets.
+- NEXT: ar_m06 from d4 through the same sequence - write, cut, sweep, read, fix what the read finds, read again.
+  Six passes, not one. The sheet, the brief and every row apply; the act question is a reader's and stays in
+  every read.
