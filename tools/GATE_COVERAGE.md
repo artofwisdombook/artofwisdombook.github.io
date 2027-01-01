@@ -288,3 +288,25 @@ and any imperative that is not feminine.** Print per file, block on new.
 starts with ت, and corrected the rule to "starts with ت and ends in ين" before re-reporting. A rule that reads
 right on the list and wrong on the language is the fourth instance today; the lane's correction is the reason to
 trust its numbers over a fresh invention.
+
+### The feminine-form check, in the lane's own words (1 Jan 11:53)
+
+Three rules, from the lane that found the fault in ar_m50. Use these; do not invent a variant.
+
+1. **The first word of the line starts with ت and ends with ن but not with ين**, and the line is second person.
+   That catches تتركن، تترك، تقول sitting in a feminine column. The ending test is what makes it usable - ترتيب،
+   تغيير and طريق all start with ت and are nouns, and a first-letter test alone flags half the register. The lane
+   hit exactly that and tightened the rule after ترتيب was counted as a verb and inflated a decan's count.
+2. **لا + a word starting with ت and ending in ن but not ين** - the jussive, which takes ي in the feminine: لا
+   تتركي، لا تكملي، لا تنسي. This caught seven lines in a single block of ar_m50.
+3. **The imperative** - a bare command where the feminine adds ي: قول، اعمل، اسأل، خذ، امش. The life cells in that
+   file already use قولي and اعملي, so a bare قول in her column is the fault.
+
+**Report the line, not just the count.** The fix is one letter and the reader sees it before any measure does; a
+number tells nobody which sentence to open.
+
+Two notes from that lane worth keeping beside the rule. Its three remaining adjacency flags (الحذرون، الغرفة،
+تسمعينه) are artefacts of its own classifier and it checked them by eye rather than changing a line to satisfy a
+script - the fourth time today a lane found its own instrument wrong. And it reports d28 her[1] word-for-word
+identical to his[0] ("المقدمة عندك مكان هادئ لا مكان عالٍ"), a line it had written itself from the same image,
+which the index scored 1.00: the cross catches what the index cannot even when the same hand writes both.
