@@ -6144,3 +6144,17 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   OBJECT (d10's envelope at 0.19 against d01's object, d06's boost at 0.24 against d19's act - both noise). All four
   are read by a person or not at all; the rows that exist for them are DRIFT MAPS, not detectors, and their silence
   proves nothing.
+
+## 1 Jan 20:03 - where the two unmeasurable faults hide
+
+- A BORROWED ACT HIDES IN A REMEDY (Main, 20:03): d06's third boost in 1990 hands back a small fact it has been
+  keeping - d19's act in d06's own words - because a remedy is written last and written fast, and the neighbour's
+  act looks like a good way to lower one of the card's own items. READ THE REMEDY CELLS FIRST: the boosts and the
+  step, ahead of the traits and the challenges.
+- A BORROWED OBJECT HIDES AT THE END OF A BRIDGE: d10's bridge ends "The envelope with the number on it is still in
+  your bag" - the event and consequence are 10's, the last noun is 01's. A bridge may introduce new things and the
+  final clause is where a writer reaches for a concrete noun to close on. READ THE LAST SENTENCE OF EVERY BRIDGE for
+  whose object it is, separately from whether the bridge added an event.
+- NEITHER HAS A MEASURE AND NEITHER WILL GET ONE. They are the first two entries in the reading order of any pass,
+  which is now: remedies (boosts, step) for a borrowed act, bridge last sentences for a borrowed object, then the
+  rows, then the read.

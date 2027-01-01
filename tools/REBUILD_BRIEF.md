@@ -192,6 +192,20 @@ clearing its throat. The chals floor is absolute and does not look past the open
 The test that separates them is the one in the checks: is the repetition carrying meaning? A signpost does; a tic does
 not. A lane that cannot tell them apart will either leave a tic in or strip a signpost out.
 
+## Where a borrowed act and a borrowed object hide
+
+Neither has a measure and neither will get one. Both have a PLACE, and the place is what to read first.
+
+**A BORROWED ACT HIDES IN A REMEDY.** Decan 06's third boost in 1990 hands back a small fact it has been keeping -
+decan 19's act, in 06's own words. It happens because a remedy is written last and written fast: the writer holds the
+card as a list of things she does, and the neighbour's act looks like a good way to lower one of them. So read the
+REMEDY CELLS first - the boosts and the step - ahead of the traits and the challenges.
+
+**A BORROWED OBJECT HIDES AT THE END OF A BRIDGE.** Decan 10's bridge in 1990 ends "The envelope with the number on
+it is still in your bag" - the event and the consequence are 10's and the last noun is 01's. A bridge is allowed to
+introduce new things, and the final clause is where a writer reaches for a concrete noun to close on. So read the
+LAST SENTENCE of every bridge for whose object it is, separately from whether the bridge added an event.
+
 ## The sheet collision check
 
 The sheet is what thirty registers are written from, so a collision in it is a collision in all thirty - and it is
