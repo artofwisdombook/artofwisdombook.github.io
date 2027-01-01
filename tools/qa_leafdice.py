@@ -234,7 +234,9 @@ def opening_copy(hers, his, lang, frames=None, sec=None, n=OPEN_BLOCK):
     m = cover_tokens(hers, lang)
     if m[:n] != h[:n]:
         return False
-    if frames and sec is not None and (sec, tuple(h[:n])) in frames:
+    # the frame is excluded on its three-token opening whatever n is: a four-token run that opens on the section's
+    # own frame is the frame plus one word, not a copied sentence (Main, 16:04: a three-token opening is a scene).
+    if frames and sec is not None and (sec, tuple(h[:OPEN_REPORT])) in frames:
         return False
     return True
 
