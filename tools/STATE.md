@@ -4312,3 +4312,22 @@ Consequences to keep in view:
   English; his Arabic column reads almost entirely non-act (100 per cent in all three slots on 1993) because
   his register there is statements. The old "24 to 25 of 36" for Arabic was an artefact of the old default.
 - Nothing is wired: regparity prints nowhere, the act ratio and act families are print-only.
+
+## The Arabic reading, round two: it now under-reads (1 Jan 02:50)
+
+The 24-of-24 result held on the labelled set, but the wider behaviour shows the other half of the problem:
+on the v645 bytes the scan now flags 29 cells, and the 13 that are not in the labelled set are all Arabic
+cells that DO end on an imperative the shape rules miss - the feminine imperative, which is the commonest
+act form in this book: قفي، أوقفيه، اسأليه، امسكيها، اتركيها، انقلي، اطلبيها، خذيها. So the reading must add
+the feminine imperative as a shape (a stripped word ending in ي, with the object pronoun handled and a stop
+list for the nouns that end that way: التي، اللي، في، على، حتى، نادي).
+
+Act share, seven live cycles, cells ending on an act of 108 (her column and his):
+1984 en 108/81, ar 84/72, arz 87/66 | 1993 en 108/93, ar 1/76, arz 0/76 | 1968 en 108/85, ar 68/41, arz
+99/49 | 1971 en 108/88, ar 74/65, arz 75/61 | 1988 en 108/78, ar 77/60, arz 81/49 | 1972 en 108/94, ar 87/64,
+arz 95/66 | 1970 en 108/100, ar 79/74, arz 81/66.
+
+His English column ends on an act in 108 of 108 in every cycle. Her English does not (78-100). The Arabic
+columns cannot be compared until the feminine imperative is read, and 1993's ar 1 and arz 0 are the
+under-read rather than a finding. The "act not in the last sentence" count is queued behind the fix because
+the same short ruler would understate it.
