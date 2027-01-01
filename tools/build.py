@@ -661,6 +661,24 @@ def main():
         problems.append("%s: complete year(s) on disk and absent from complete.json - a reader born in that "
                         "year is told the reading is pending; add the cycle to complete.json or hold the "
                         "file in tools/hold_baseline.json with a reason" % ", ".join(invisible))
+    # A HELD FILE THAT HAS PAID ITS DEBT MUST NOT STAY INVISIBLE (Main, 1 Jan 13:19). en_m42 sat live and clean
+    # from v665 with 42 absent from complete.json's English list, because it was in hold_baseline and the guard
+    # above exempts held files. An English reader born 1966 or 2026 was told the year was still being written
+    # while the Arabic reader got their reading - the app contradicting itself. So: a held file with 36 decans,
+    # absent from complete.json, and no problem still naming it, is a finished register nobody can reach.
+    promote = []
+    for (l, c) in unserved:
+        name_ = "%s_m%02d" % (l, c)
+        data = files.get((l, c)) or {}
+        if len([k for k in data if k.isdigit()]) != 36 or name_ not in held_files:
+            continue
+        promote.append(name_)
+    if promote:
+        # REPORTED, not blocked: whether a held register is ready to serve is a judgement about its debt, not a
+        # count. What must never happen silently again is that it is invisible - so every build names it.
+        print("HELD BUT COMPLETE and absent from complete.json (a reader born that year is told it is being "
+              "written): %s - add the cycle to complete.json and drop the hold entry when it is ready"
+              % ", ".join(promote))
     if unserved:
         print("read but not served: %s" % ", ".join("%s_m%02d" % (l, c) for l, c in unserved))
     for l, c in sorted(in_complete - on_disk):
