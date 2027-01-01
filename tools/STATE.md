@@ -5974,3 +5974,22 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   kept, made, allowed, said): A PATTERN'S COVERAGE IS A CLAIM ABOUT THE LANGUAGE, AND IT IS ALWAYS NARROWER THAN
   THE CLAIM THE LANE THINKS IT IS MAKING. The test is to run it on a file you know is bad - which is what the
   stock row just failed, in public, one message after I wrote the rule down.
+
+## 1 Jan 18:14 - the ship condition, and the family of questions that has no measure
+
+- THE SHIP CONDITION (Main, 1 Jan 18:13), now in the brief's Shipping section so nobody re-derives it: a gate pass
+  on sha X AND a read on the SAME sha X returning 36 of 36 with no borrowed act. Nothing else blocks. REPORTED and
+  not blocking: bridge ADDS/RESTATES counts, stock-phrase repeats, shared frames with no content words, cross-card
+  bridge shape pairs. BLOCKING: wrong decan, borrowed act, a copied sentence across decans, a template, a pronoun
+  defect, a passive, or a count a lane reports at zero and the gate finds. A register ninety-nine per cent right
+  and honestly documented beats a register never finished.
+- THE STOCK-PHRASE ROW IS A REPORT PERMANENTLY (Main, 18:13). 22,745 fires on grammatical scaffolding is the row
+  measuring the language rather than the book, and nothing built tonight separates "the room went quiet" from "you
+  know what the". It joins the family of questions that have no threshold and never will: THE BORROWED ACT (a card
+  doing another decan's act in its own vocabulary - 0.08 on every word measure), THE MIRROR (two columns saying the
+  same thing with different words - the dice passes it), and now THE STOCK PHRASE (an image the book repeats). All
+  three are read by a person or not at all.
+- THE TENTH LESSON, and the one to keep if only one is kept: THE INSTRUMENT DOES NOT FAIL HERE, THE BRIEF DOES. The
+  reader answers what you ask and only what you ask - four reads were asked to name the decan and all four did;
+  the fifth was also asked about borrowed acts and found two. Also: THE READ BRIEF HAS A BUDGET - the fourth reader
+  died on its output limit and produced nothing, which costs a whole cycle.

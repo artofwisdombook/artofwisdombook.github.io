@@ -179,6 +179,19 @@ read, and the target at the end of the thirty cycles is not "certified" but "cer
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
 
+## The tenth lesson: the instrument does not fail here, the brief does
+
+A gate pass and a clean read together still do not mean the file is right, because THE READER ANSWERS WHAT YOU ASK
+AND ONLY WHAT YOU ASK. Four reads were asked "can you name the decan" and all four said yes. The fifth was asked
+that plus "does any card perform another decan's act" and found two - decan 25's third boost producing the minutes
+at the moment a promise is denied, which is decan 02's act in the Auditor's vocabulary, and decan 20's bridge
+receiving and keeping a stranger's thing, which is 06's and 31's. So the questions ARE the instrument: a brief that
+does not ask for a fault will not find it, however careful the reader. Every read asks, by name, about the decan
+map, the borrowed act, and whether each closing paragraph adds or restates.
+
+**THE READ BRIEF HAS A BUDGET.** A reader that dies on its output limit produces no read at all, which costs a
+whole cycle: one line per card capped at ten words, then four short answers, is a brief that comes back.
+
 ## Two more instrument lessons, and the one that has no measure at all
 
 NINTH: A PATTERN'S COVERAGE IS A CLAIM ABOUT THE LANGUAGE, AND IT IS ALWAYS NARROWER THAN THE CLAIM THE LANE
@@ -265,6 +278,19 @@ And: **the bridge is not where the act lives.** In all thirty-six cards the brid
 assembled from the card's own opening traits and can only restate them.
 
 ## Shipping
+
+**THE SHIP CONDITION (Main, 1 Jan 18:13), and nothing else blocks:**
+
+- a gate pass on sha X, AND
+- a read on the SAME sha X that returns 36 of 36 with NO BORROWED ACT.
+
+REPORTED, NOT BLOCKING - quality notes for the next register, not reasons to hold this one: bridge ADDS/RESTATES
+counts, stock-phrase repeats, shared frames with no content words, cross-card bridge shape pairs.
+
+BLOCKING: a card that names the wrong decan, a borrowed act, a copied sentence across decans, a template, a
+pronoun defect, a passive, or a count a lane reports at zero and the gate finds.
+
+A register that is ninety-nine per cent right and honestly documented beats a register that is never finished.
 
 One handover per cycle: all three registers, one message, three served digests in the report. The
 gate refuses an uncertified register and refuses any register worse than its baseline on containment
