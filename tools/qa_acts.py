@@ -43,8 +43,13 @@ FLOOR = 0.25     # fewer than this share without an act: a column of nothing but
 SLOTS = ("work", "love", "pressure")
 COLUMNS = ("m", "f")
 
+# Built from the corpus, 1 Jan 10:33: every first token of every English life cell in the library was listed
+# (260 distinct, 5184 cells), and the ones that are not imperatives were added here. They are the false acts the
+# permissive test used to count - "Two hours go by", "Plates go cold", "Spring comes", "Papers stay unsigned".
 EN_NON = set("""you the a an it they he she people some there this that those these everyone nobody no not one his her their your
-my we i anyone someone nothing everything everybody anybody somebody neither either both all most many few""".split())
+my we i anyone someone nothing everything everybody anybody somebody neither either both all most many few
+two three four six then by yours tonight when what from standing back rooms under none coffee plates whatever
+next spring silence twice papers own""".split())
 EN_LEAD = set("""each every before after when if once while until since then now later still even and but so because though although
 at in on for with without by from to of as only just first last next again also too""".split())
 

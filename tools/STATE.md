@@ -4937,3 +4937,22 @@ Two consequences in force:
 the feminine-imperative shape rather than by list, which is why the boundary bit the lane's instrument and not
 this one. That is the third time tonight the same difference has decided a number, and it is the argument for the
 corpus pass being one instrument's pass rather than five.
+
+## The corpus lexicon pass, English (1 Jan 10:35)
+
+Every first token of every English life cell in the library, listed: **260 distinct tokens over 5,184 cells.** The
+ones that are not imperatives were the false acts the permissive test used to count - "Two hours go by", "Plates
+go cold", "Spring comes", "Papers stay unsigned", "Twice he asks". They are now in EN_NON: two, three, four, six,
+then, by, yours, tonight, when, what, from, standing, back, rooms, under, none, coffee, plates, whatever, next,
+spring, silence, twice, papers, own.
+
+**What it moves on m19's English silence: 20 of 108 to 22** (work 8, love 8, pressure 6) against the reader's 23
+(10/8/9). Two of the three cells closed; the remaining one is in work and pressure. So the gap was mostly the
+lexicon, as Main predicted, and what is left is either lemmatisation on the reader's side or a different sentence
+split - to be named rather than smoothed.
+
+Every English act ratio and silence count printed before this is high on acts by the number of cells that open on
+those tokens. The change is print-only in the gate: nothing blocks, and no content moved.
+
+The unknown bucket is now a tool run, not a one-off: the same listing for ar and arz follows, and after that the
+list is rebuilt from the corpus whenever a cycle is added rather than grown by hand.
