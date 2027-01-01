@@ -4780,3 +4780,19 @@ Read and left alone as correct third-person feminine singular: تعلن، تشح
 "تتكلمون", ar_m46 "تجلسون فيه ثلاثتكم", ar_m47 "تتكلمون في الرقم" and "تتقاسمون الشقة", ar_m59 "الجميع تعبانون".
 One doubtful cell left as written: ar_m12 d33 traits "تقولين للشركاء إلى أين تمشون، ويتبعونك" - تمشون reads as
 quoted speech, not as the addressed-woman fault.
+
+## Standing caution: a wrong form can hide a content fault (1 Jan 08:22)
+
+Correcting ar_m51 d23 work's ending (موجودًا to موجودة) took the cell to 0.421 against her own trait, because the
+cell was an echo all along and **the wrong ending was hiding it from the dice.** A grammatical error masking a
+content fault is not something any instrument we built would have found, and the same thing may be true elsewhere:
+**an ending, a plural, a form that is wrong in a way that keeps two cells far enough apart to read clean.** So a
+grammar fix is not always a no-op on the content measures - re-run the dice on any cell whose form is corrected,
+and treat a score that rises across 0.40 as a question about the cell, not about the fix.
+
+ar_m51 d23 work and d32 pressure go in the morning kickoff. The fix for d23 work: her line has to be her act, not
+the trait with a noun changed - the trait is "يتكلم الناس بحرية وأنتِ موجودة" and the cell cannot be that sentence
+with a feminine ending on it.
+
+**Morning order: 1992's d2 work, 2010's cycle, ar_m51, then the whole-library re-run against the converged
+instrument.**
