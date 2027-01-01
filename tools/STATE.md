@@ -5215,3 +5215,25 @@ ar_m06 not gated yet - it goes first next run.
 Arabic's 0.05, and the reason is that English shares the subject and the verb form with his line where Arabic and
 Egyptian can differ in morphology alone. So **0 at 0.60 with the cross at 0 is the claim, not the mean** - a mean
 that cannot move is not evidence that anything improved.
+
+## v660: names, ar_m50, and the two m06 partials, served (1 Jan 12:00)
+
+Served sw.js `aow-app-v660`, HEAD 9738b53. Verified from the site, not the build log: en_m55 9aa1f844, ar_m50
+30a096c7, ar_m06 8c6b52ae, arz_m06 09015f75, en_m18 b4aae569 - each the bytes Main verified.
+
+- **Forty of her names rewritten across seven English registers.** 40 leaves, every one `name/f`. Identical
+  between the columns 446 to 406, at 0.80 513 to 473. The lane refused the pronoun swap - "Says What She Did"
+  measures 0.86 against his and would have landed on the title-dice fault - and wrote each name from her own
+  bridge instead. All forty now sit at 0.53 or below against his.
+- **ar_m50's trait column rebuilt: 396 leaves, 355 of 396 at 0.80 to zero, 103 verbatim copies to zero, highest
+  pair 0.50.** The worst column measured in this book, and it took one pass. Partial register: cells still the
+  mirror.
+- **ar_m06 and arz_m06**: challenges and essences fixed (252 and 36 leaves each), partial registers - their traits
+  are still the mirror and the Egyptian trait card is not started.
+
+**Carried and recorded at the new shas:** essence repeats for en_m52 (6), en_m53 (2), en_m55 (3) and ar_m50 (4);
+ar_m50's 34 identical sentences and 41 trait echoes, all pre-existing in his column or in traits this file did not
+touch; arz_m06's one identical sentence.
+
+**en_m55's sha from Main's run was 5b6fb925 and the attached file hashes to 9aa1f844** - the same file Main
+attached, 13 name/f leaves, and it is what shipped. Reported to Main for reconciliation, not silently resolved.
