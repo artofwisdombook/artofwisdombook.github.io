@@ -36,10 +36,6 @@
    "identical": 0,
    "name": "ar_m02"
   },
-  "129cd7ba1a16890a712dcab50a43c0e549b6f3db8b174482134a6d627cda3d12": {
-   "identical": 1,
-   "name": "arz_m21"
-  },
   "136b1136c2e0fce59d6f47d28b55363bee57f91969969b8326bf6165f84a05b7": {
    "identical": 118,
    "name": "en_m06"
@@ -890,10 +886,6 @@
    "identical": 152,
    "name": "ar_m58"
   },
-  "9bf0d79ef21e53011cdc073a1a3b259b3eb087b4816d517d02ac7d492dfd64eb": {
-   "identical": 0,
-   "name": "ar_m21"
-  },
   "36963d3a4843835bd26efb75a7073395647e0aa188f24f25b89e8b23dcb4adcc": {
    "identical": 1,
    "name": "ar_m14"
@@ -966,6 +958,14 @@
   "3382580aaac1a056bc1b53df5852d975fce7795f0405e44949e24778f1772f9d": {
    "identical": 0,
    "name": "arz_m46"
+  },
+  "2ecd7be738b50d532bea4126ffb660e6b6e5160d0d3aecc8a8e745da11f39ab1": {
+   "identical": 0,
+   "name": "ar_m21"
+  },
+  "cc04cb5a007ab189f44a190f07375f8df1306c4a9421d70761ad6f660e76ec64": {
+   "identical": 1,
+   "name": "arz_m21"
   }
  },
  "note": "diff-scope identical sentences served to both columns, keyed by file sha. Generated 29 Dec 2026 from the 44 served years: median 182, range 0-977. A file not in this map is held to 0. 1968 ar/arz (30 Dec): new files, no served copy - recorded at their own first count, 213 and 212 diff-scope identical sentences, so a future rebuild is held at that line instead of 0. 1972 ar/arz (30 Dec): rebuilds replacing served files that carried 514 and 516. Recorded at the new files own counts, 128 and 216 - lower than what was served, so the tighter line holds. arz_m17 (30 Dec): one-cell repair, Latin fragment written back to Arabic; recorded at its own count 0. en_m43 (30 Dec): new year file, no served copy - recorded at its own first count, 8. en_m43 rebuild (30 Dec): 17 cells rewritten at the content-word dice definition; recorded at 8. 1966 en/ar/arz (30 Dec): new files with no served copy, recorded at their own first counts 202/200/198. en_m42 shipped as the fixed file 27a3bfc7 after three word-swap cells were rewritten before the build. en_m19 repair (30 Dec): her column rewritten out of her kitchen, his column untouched; recorded at 6. 1977 ar/arz (30 Dec): rebuilt in both registers, recorded at the counts they actually carry, 216 and 217 - my first entry said 0 and that was a guess written before the measurement, corrected here. 31 Dec 2026: 37 ar content files re-keyed after the feminine-singular sweep (تتركن to تتركين, تتركنها, ستتعبن, تذهبن, and the masculine plural aimed at one woman in her column). No count moved: every re-keyed entry carries the number it carried before the edit, and the measured count before and after is identical file by file. armirror stayed at its own per-file ceiling - the 71 her cells the corrected ending exposed were rewritten rather than the ceiling raised."
