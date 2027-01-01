@@ -5237,3 +5237,27 @@ touch; arz_m06's one identical sentence.
 
 **en_m55's sha from Main's run was 5b6fb925 and the attached file hashes to 9aa1f844** - the same file Main
 attached, 13 name/f leaves, and it is what shipped. Reported to Main for reconciliation, not silently resolved.
+
+## v661 to v665: names, en_m06, en_m42, cycle 42 whole in three languages (1 Jan 12:19)
+
+- **v661** m16's name pair, six leaves: his d19 takes a name of its own where two decans carried the same one, her
+  d2 stops being his name with a word moved. The woman's column was the correct one, so the repair is in his.
+- **v662** en_m06 complete: 691 leaves, traits 250 of 396 at 0.80 to zero, chals 157 of 252 to zero, essences 34
+  of 36 to one, and the echo against her own traits gone (zero cells at 0.60, highest 0.59).
+- **v663** ar_m41 d0 her work cell: اكتب to اكتبي, one letter, the only real line the feminine-form check found.
+- **v664** en_m42 whole: 108 life leaves, life against his 108 of 108 at 0.50 to zero, mean 0.87 to 0.27, every
+  other field already clean. **The second complete register after 1999.**
+- **v665** ar_m42 and arz_m42: 108 leaves each, life at 0.50 to zero in both, ar mean 0.83 to 0.05 and arz 0.82 to
+  0.04. **Cycle 42 is the first register whole in three languages**, built in sequence off one finished source,
+  and the first where the same 36 indices end with no task in all three - two doings and one fact per decan, the
+  declared-silence ruling met by construction across a translation.
+
+## ar_m57 is the worst trait column measured, and the queue order changes (1 Jan 12:11)
+
+Served tree, stemmed: **356 of 396 at 0.80, 394 at 0.40, 149 identical strings, 399 pairs on the 11x11 cross at
+0.60** - worse than ar_m50 was on every count, and ar_m50 was the worst column anyone had measured. Every one of
+its first six decans carries a 1.00 pair. **ar_m57 goes at the head of the trait queue, ahead of ar_m49.**
+
+On a column this completely mirrored the index certifies almost nothing: 394 of 396 at 0.40 means the column is a
+copy by construction, and the cross at 0.60 is the only instrument that can see a sentence moved rather than
+substituted.
