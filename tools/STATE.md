@@ -5481,3 +5481,11 @@ Correction made: en_m06's worst single decan is d5, not d31 - d31 is where the P
 (7x 'the other road'). Name the decan whenever the number is quoted.
 
 en_m06 itself is untouched, per Main; it goes to the traits lane as a queue entry.
+
+## Standing note: en_m22 d16 'and the agent' (1 Jan 14:11)
+
+Main, 14:11: en_m22 carries "and the agent" five times in d16 traits.f, and that is not a phrase either of
+us would expect in a reading - it reads like something that came through a translation. Not tonight and
+not as a job of its own: when there is a reason to open en_m22, report what those five lines actually say.
+The flag measure stays as it is - per section inside the decan, pooled number printed beside it, do not
+switch the flag to the pooled number. That is now a decision on the record, not a caveat.
