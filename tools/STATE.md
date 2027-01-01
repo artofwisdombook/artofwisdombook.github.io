@@ -4758,3 +4758,25 @@ opens on 2008's d2 work and 2008's 26.
 m28 is 2008 and it is one of the twelve cycles with no content at all. **Three mapping slips tonight, every one of
 them a year typed from memory rather than worked through the formula.** Write the year beside the cycle from
 `((y - 4) % 60 + 60) % 60` and never from recall.
+
+## The Arabic feminine-singular pass, run fresh against this tree (1 Jan 08:19)
+
+The lane's 232-cell patch does not belong to this repo - its base 5fe2fbb is not here, 0 of its 265 removed cells
+exist anywhere in app/content, and it carries 193 تتركن against 5 in the tree. So the two rules were run fresh on
+this tree and every hit read. **The fault is nine cells here, not 232.**
+
+Fixed and shipped in **v652**: ar_m40 four cells (d11 chals, d13 traits, d14 traits, d18 traits - تتركن/تتركنها to
+تتركين/تتركينها), ar_m45 three cells (d0 traits, d6 traits - تتركون to تتركين - and d11 chals - تتركن to تتركين).
+That is every occurrence of تتركن and تتركون in her column in the whole book.
+
+Held, and it is a finding rather than a fix: **ar_m51 d23 work and d32 pressure address her with a masculine
+ending (موجودًا for موجودة).** The ending fix is right, but correcting d23 work raises it to 0.421 against her own
+trait and the gate refuses it: the cell is "في العمل يتكلم الفريق بحرية حين تكون موجودة" against the trait "يتكلم
+الناس بحرية وأنتِ موجودة". It was an echo all along and the wrong ending was hiding it from the dice. That cell
+needs rewriting so her line is her act, not the trait restated, and d32 pressure goes with it.
+
+Read and left alone as correct third-person feminine singular: تعلن، تشحن، تسكن، تحزن، تظن، تحضن، تضمن، تقارن،
+تخمن، تزن، تسخن، تتخن، تتحسن، توزن، تحسن، ترن. Left alone as correct plural: ar_m08 "قلت كما تحبون", ar_m09
+"تتكلمون", ar_m46 "تجلسون فيه ثلاثتكم", ar_m47 "تتكلمون في الرقم" and "تتقاسمون الشقة", ar_m59 "الجميع تعبانون".
+One doubtful cell left as written: ar_m12 d33 traits "تقولين للشركاء إلى أين تمشون، ويتبعونك" - تمشون reads as
+quoted speech, not as the addressed-woman fault.
