@@ -4642,3 +4642,21 @@ So roughly half the served cycles give a man and a woman the same eleven traits 
 as 2005's 23 life cells, one layer up, and it is in content that is live now. **Unverified against the cards:**
 identical text is evidence, not a verdict, and some of it may be the theme names, which are shared by design.
 **Not opened, not repaired, not quoted as a verdict.** The biggest thing found today and not a tonight thing.
+
+## Next build's two jobs (Main, 1 Jan 03:33) - recorded, not started
+
+1. **The four-word scan, printed per register per cycle above the dice table, in every build.** Every four-word
+   run in every life cell, lowercased, punctuation to spaces, ranked by how many cells carry it, printed at two or
+   more. Not a ceiling. Six cycles passed every gate tonight and all six were carrying a repeated clause, and this
+   is the only measure that found them: 02 repeats an act across slots in nineteen of 36 decans with no
+   intra-decan pair reaching 0.45, because the dice divide by cell length and what repeats is a clause, not a cell.
+   A build that ships a formula should say so on its face.
+
+2. **Put each held count's expiry in the gate's own output.** It prints "read and held: 32 problem(s) at their
+   recorded count" and nothing about what each is waiting on. It should print, per file, what the debt is waiting
+   for, so a held count cannot outlive its reason without a build showing it. en_m09 at 2 waits on 1993's chals
+   openings and is live. en_m42 at 30 waits on 1966, which has no lane tonight, and should read as a standing debt
+   rather than a live one.
+
+1987 stays held: the reader read revision 4 and it does not clear - four cells, three of them that pass's own
+footprint, including a card failure on d13 love where the coat left the cell. Its lane has the four.
