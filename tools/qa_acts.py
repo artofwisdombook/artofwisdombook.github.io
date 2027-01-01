@@ -73,20 +73,7 @@ def has_act(text, lang):
             if rest:
                 first = rest[0].lower().strip(".,")
         return first not in EN_NON
-    first = words[0].strip("\u060c.,\u061f!:;\u061b")
-    if first in AR_LEAD and len(words) > 1:
-        first = words[1].strip("\u060c.,\u061f!:;\u061b")
-    if first in AR_IMP_EXCEPT:
-        return True
-    if first in AR_NON:
-        return False
-    if first.startswith("\u0627\u0644"):          # definite noun: a nominal sentence
-        return False
-    if first.startswith("\u0628") and len(first) > 2:  # Egyptian present (بيقول, بتعمل)
-        return False
-    if first[:1] in ("\u062a", "\u064a", "\u0646") and len(first) >= 4:  # present-tense prefix
-        return False
-    return True
+    return has_act_ar(text)
 
 
 def measure(data, lang):
@@ -187,3 +174,62 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+# THE ARABIC ACT IS AN IMPERATIVE, TESTED BY SHAPE (1 Jan 02:20, after the register-parity read). The old
+# rule was a particle list with "act" as the default, and Arabic statements open on nouns and on negative
+# particles that no list will ever hold - so quiet cells read as acts (eight false divergences in 1993) and
+# statements opening on لم read as acts too (the d27 work miss). The default is now QUIET: a cell has an act
+# only when its last sentence opens on an imperative.
+AR_PARTICLE = set("و ف ثم".split())
+AR_STATEMENT_OPEN = set("""لم لن لا ما مش موش قد لقد كان كانت سوف س إن أن كي لكي حتى لو لولا عشان علشان
+لأن لان هذا هذه ذلك تلك هو هي هم هما هن أنا انا أنت انت أنتي انتي إحنا احنا نحن الذي التي الذين اللي
+في من على عن إلى الى عند مع بعد قبل بين خلال ضد نحو كل بعض أحد احد حد محدش فيه فيها""".split())
+# Form I and derived imperatives: اِفعل / أَفعِل and the derived stems (است..., ان..., ات...)
+AR_IMP_ALEF = re.compile(r"^[اأإ](?!ل|ن|و|ي|ا)[\u0621-\u064A]{2,}$")
+# An alef-initial word is only an imperative when it is not carrying a possessive suffix (أختك, ابنه) and is
+# not one of the common nouns that open a sentence. Without both tests the pattern reads "اختك" as a verb.
+AR_ALEF_NOUN = set("""اخت اخ ابن اب ام ابو ابنتي اسم احد ابدا اخر اول انا انت انتم انا اه ايه ايوه اكتر اقل
+الدنيا الناس الوقت الكلام الشغل البيت الحكايه الحكاية""".split())
+AR_POSSESSIVE = ("ك", "ه", "ها", "هم", "نا")
+# hollow, defective and doubled imperatives, and the common Egyptian ones: قل قولي خد خدي سيبي بص حطي ورّي
+AR_IMP_LEX = set("""قل قولي قولوا قول خد خدي خذوا خذي خذ سيبي سيب سيبوا بص بصي بصوا شوف شوفي شوفوا حطي حط
+حطوا ورّي وري سمي سمّي ضعي ضع ضعوا اقرئي اقرايه اقرأ اقرأي روحي روح روحوا خلي خليك خليكي تعالي تعالى تعالوا
+اعملي اعمل اكتبي اكتب اسمعي اسمع راجعي راجع حددي حدد سجلي سجل كلمي كلم اهدي اهدأ ركزي ركز جربي جرب
+استني استنى اطمني اطمن كملي كمل سامحي سامح فكري فكر قرري قرر حافظي حافظ ابدئي ابدأ نظمي نظم رتبي رتب
+واصلي واصل غيري غير زوري زور كرري كرر ساعدي ساعد اسألي اسأل اسأليه اسأليها ضيفي ضيف اذكري اذكر افتحي افتح
+اقفلي اقفل انزلي انزل اطلعي اطلع اجلسي اجلس قومي قوم نمي نام اربطي اربط فكي فك ارسمي ارسم عدّي عد
+حسبي احسبي احسب شربي اشربي اشرب كلي اكل اكلي نامي خديها سيبيها صححي صحح عدلي عدل صححيه عدليه""".split())
+
+
+def _ar_first(sentence):
+    words = [w for w in re.split(r"\s+", sentence.strip()) if w]
+    out = []
+    for w in words:
+        out.append(re.sub(r"[\u064b-\u0652\u0670\u0640]", "", w).translate(
+            str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"}))
+            .strip("،.,؟!:؛\"'«»()"))
+    return out
+
+
+def has_act_ar(text):
+    """True only when the cell ends on an imperative. Quiet by default."""
+    words = _ar_first(last_sentence(text))
+    if not words:
+        return True
+    i = 0
+    while i < len(words) - 1 and words[i] in AR_PARTICLE:
+        i += 1
+    first = words[i]
+    if not first or first in AR_STATEMENT_OPEN:
+        return False
+    if first in AR_IMP_LEX:
+        return True
+    # an imperative carrying an object pronoun is still an imperative: صححيها, خديها, قوليها
+    for suf in ("ها", "هم", "ه", "ك", "نا", "ني"):
+        if first.endswith(suf) and len(first) > len(suf) + 1 and first[:-len(suf)] in AR_IMP_LEX:
+            return True
+    if (AR_IMP_ALEF.match(first) and first not in AR_STATEMENT_OPEN and first not in AR_ALEF_NOUN
+            and not first.endswith(AR_POSSESSIVE)):
+        return True
+    return False
