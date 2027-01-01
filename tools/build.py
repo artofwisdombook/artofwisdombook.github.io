@@ -1652,11 +1652,23 @@ def main():
     except (OSError, json.JSONDecodeError, AttributeError):
         _creg = {}
     _cok = sorted(n for n, v in _creg.items() if v.get("status") == "certified")
+    # THE COUNT FLATTERED THE TREE (Main, 1 Jan 17:28). Twenty-two registers were certified before this row
+    # existed, and the finding that started the rebuild was that in 30 of 48 written cycles the decan was never
+    # used - both cannot be true of the same book. A register certified on the copy measures alone was certified
+    # on the wrong question, so it is marked copy-only in the file and counted separately here. The number of
+    # registers actually good is the number that has passed a decan read. This changes no refusal: it stops a
+    # number from being read as more than it is.
+    _cdecan = sorted(n for n in _cok if (_creg[n].get("decan_tested") is True))
+    _ccopy = sorted(n for n in _cok if (_creg[n].get("decan_tested") is not True))
     _cbad = sorted(n for n, v in _creg.items() if v.get("status") == "failed")
     _cmiss = sorted("%s_m%02d" % (lang, cyc) for (lang, cyc) in files if "%s_m%02d" % (lang, cyc) not in _creg)
     print("")
     print("decan certification (FIRST ROW, reader-certified, cannot be scripted): %d certified, %d failed, "
           "%d uncertified of %d registers" % (len(_cok), len(_cbad), len(_cmiss), len(files)))
+    print("  certified on a DECAN READ (the only registers actually good): %d - %s"
+          % (len(_cdecan), " ".join(_cdecan) or "none"))
+    print("  certified on COPY ONLY, decan not tested: %d - %s"
+          % (len(_ccopy), " ".join(_ccopy) or "none"))
     print("  certified: %s" % (" ".join(_cok) or "none"))
     print("  FAILED, written from the cycle's animal: %s" % (" ".join(_cbad) or "none"))
     print("  UNCERTIFIED, no prose pass may be dispatched to these and they do not ship: %d register(s)%s"
