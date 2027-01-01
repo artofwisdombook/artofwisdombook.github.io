@@ -131,7 +131,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 00 The Quiet Builder (she shows the finished thing and answers the questions about the years afterwards, without apologising for the silence); 02 The Bookkeeper (she produces the exact words from months ago at the moment the cost of silence becomes real). Neither belongs in this card.
 
-**The trap.** 14, The Landlord — if the card is about a boundary and a key rather than a price and a wait.
+**The trap.** 14, The Landlord — if the card is about a boundary and a key rather than a price and a wait. Also 12, The Steady Accumulator — both hold still for years and both read as unmoved. If the object is a ledger line and the traits are about the weekly act, it is 12's card; 01's object is a price and its traits are about worth.
 
 **The animal line.** One clause of method: how she waits. Never the price and never the timing.
 
@@ -200,7 +200,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 03 The Wide-Angle Thinker (she says where the structure breaks before the meeting starts, as a consequence and not a verdict); 05 The Fair Witness (she states the other side's case better than they stated it, and then says where she stands). Neither belongs in this card.
 
-**The trap.** 6, The Deep Listener — if the card is one person's meaning rather than a map of several people.
+**The trap.** 6, The Deep Listener — if the card is one person's meaning rather than a map of several people. Also 17, The Translator — if the traits are about belonging to several worlds and changing register, it is 17's card; 04's are about the information and the placement.
 
 **The animal line.** One clause of method: how she gathers what she knows. Never the map and never the placement.
 
@@ -223,7 +223,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 04 The Signal Reader (she puts one person next to another and says why, then leaves them to it); 06 The Deep Listener (she asks the second question, and then says what she thinks, once). Neither belongs in this card.
 
-**The trap.** 27, The Balancer — if the card shows her adjusting her own position rather than naming the fair version.
+**The trap.** 27, The Balancer — if the card shows her adjusting her own position rather than naming the fair version. Also 28, The Referee — both acts end on taking a side. If the side is taken after stopping a fight, it is 28's card; 05 weighs both cases first and the traits are about seeing them, not about the rule.
 
 **The animal line.** One clause of method: how she weighs. Never the fairness and never the standing.
 
@@ -384,7 +384,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 11 The Open Road (she leaves a good situation and can say exactly what was wrong with it); 13 The Craftsman (she sends back the nearly good one and makes it again, and can say what was wrong with it). Neither belongs in this card.
 
-**The trap.** 0, The Quiet Builder — if the card is one unfinished object rather than a weekly practice.
+**The trap.** 0, The Quiet Builder — if the card is one unfinished object rather than a weekly practice. Also 01, The Slow Investor — if the object is a price and the traits are about what a thing is worth, it is 01's card; 12's object is the line added this week.
 
 **The animal line.** One clause of method: how she repeats. Never the ledger and never the interval.
 
@@ -499,7 +499,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 16 The Charmer (she makes one person in the room feel chosen, in the first ten minutes); 18 The Protector (she moves before the threat is named, and asks afterwards whether it was wanted). Neither belongs in this card.
 
-**The trap.** 3, The Wide-Angle Thinker — if the card is seeing a structure from outside rather than carrying two languages between people.
+**The trap.** 3, The Wide-Angle Thinker — if the card is seeing a structure from outside rather than carrying two languages between people. Also 04, The Signal Reader — both qualities are the person who belongs to several worlds. If the traits are about holding the map of who is where and placing people, it is 04's card; 17's are about changing register between two people and ending up tired.
 
 **The animal line.** One clause of method: how she moves between rooms. Never the two versions.
 
@@ -568,7 +568,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 19 The Keeper (she hands the document to the person it belongs to and stops being the only place it is kept); 21 The Stage Heart (she puts the light on someone who has less of it, and does not take it back). Neither belongs in this card.
 
-**The trap.** 7, The Safe House — if the card is who is allowed in rather than whose mood she takes on.
+**The trap.** 7, The Safe House — if the card is who is allowed in rather than whose mood she takes on. Also 31, The Confessor — the two qualities are the same sentence ("people tell her things they have told nobody"). If the traits are about what people confide in her, it is 31's card; 20's traits are about the mood she takes on and names as not hers.
 
 **The animal line.** One clause of method: how she absorbs. Never the mood and never the two seconds.
 
@@ -731,7 +731,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The trap.** 5, The Fair Witness — if the card is her judgement of others rather than her own adjustment.
 
-**The animal line.** One clause of method: how she adjusts. Never the chair and never the preference.
+**The animal line.** One clause of method: how she adjusts. Never the seat and never the preference.
 
 
 ---
@@ -752,7 +752,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 27 The Balancer (she says her own preference first, before she has heard anyone else's); 29 The Diplomat (she says the hard thing in words the other person can actually hear). Neither belongs in this card.
 
-**The trap.** 30, The Straight Shooter — if the card is honesty rather than a fight being stopped.
+**The trap.** 30, The Straight Shooter — if the card is honesty rather than a fight being stopped. Also 05, The Fair Witness — if the card shows her stating the fair version and then standing somewhere, it is 05's card; 28's traits are about the rule and the weaker person, and 28 stops the fight before it weighs it.
 
 **The animal line.** One clause of method: how she stops it. Never the rule and never the side.
 
@@ -821,7 +821,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The two either side.** 30 The Straight Shooter (she says the true thing before it can be buried, and says why she is saying it); 32 The Gatekeeper (she refuses someone at the door and does not explain the decision). Neither belongs in this card.
 
-**The trap.** 8, The Undercurrent — if the card is her reading a room rather than someone choosing to tell her.
+**The trap.** 8, The Undercurrent — if the card is her reading a room rather than someone choosing to tell her. Also 20, The Harbor — if the traits are about absorbing a mood and losing her own read, it is 20's card; 31's traits are about what is handed to her and what she gives back.
 
 **The animal line.** One clause of method: how she receives it. Never the confession and never her own.
 
@@ -951,13 +951,13 @@ turns out to be swappable, say so rather than writing around it.
 | 24 | The Precision Worker | Sees the fault before the whole, and cannot leave it. | she stops the line at the fault, and says what the fault is before she says whose it is | the wrong figure she stopped |
 | 25 | The Auditor | Checks the work rather than the story, and is not moved by enthusiasm. | she says the flaw and then what would make it work, in that order, before the meeting ends | the promise someone made, written in the minutes |
 | 26 | The Restorer | Brings back what others abandoned, and is usually right that it can be saved. | she takes on the thing everyone else has given up on, and says early whether it can be saved | the broken object she took on |
-| 27 | The Balancer | Feels the imbalance in a room and corrects herself first. | she says her own preference first, before she has heard anyone else's | the chair she finally takes |
+| 27 | The Balancer | Feels the imbalance in a room and corrects herself first. | she says her own preference first, before she has heard anyone else's | the seat she stops offering |
 | 28 | The Referee | Stops the fight in front of everyone, invited or not. | she stops the fight in front of everyone, invited or not, and says whose side she is on | the rule, the line drawn in the room |
 | 29 | The Diplomat | Says the hard thing so the door stays open, sometimes so softly it is missed. | she says the hard thing in words the other person can actually hear | the wrapped sentence, the hard thing with a handle on it |
 | 30 | The Straight Shooter | Says the true thing early, and is rarely thanked for the timing. | she says the true thing before it can be buried, and says why she is saying it | the date nobody wanted said |
 | 31 | The Confessor | People hand her what they have told nobody, and cannot say why. | she receives the thing told to nobody, and gives one of her own back in return | the confession |
 | 32 | The Gatekeeper | Decides who comes in, decides fast, and does not explain. | she refuses someone at the door and does not explain the decision | the door she keeps |
-| 33 | The Long Vision | Lives about five years ahead of the life she is in. | she names the ninety-day piece of a five-year plan, and does its first week | the drawing of the year that is not here yet |
+| 33 | The Long Vision | Lives about five years ahead of the life she is in. | she names the ninety-day piece of a five-year plan, and does its first week | the calendar for a year that is not here |
 | 34 | The Blunt Messenger | Says it before deciding to say it, and the room learns with her. | she says the sentence, then stays in the room ten minutes without defending it | the sentence that got out |
 | 35 | The Teacher | Turns every experience into something she can hand to someone else. | she hands the lesson over and lets the student do it wrong | the notebook she hands over |
 
@@ -1074,7 +1074,7 @@ turns out to be swappable, say so rather than writing around it.
 | 24 | The Precision Worker | NOT AT ALL. This card is the eye; an animal's method words turn it into a technique. |
 | 25 | The Auditor | NOT AT ALL. This card is the check; the animal would read as the method being the point. |
 | 26 | The Restorer | one clause of method: how she repairs. Never the object and never the verdict on it. |
-| 27 | The Balancer | one clause of method: how she adjusts. Never the chair and never the preference. |
+| 27 | The Balancer | one clause of method: how she adjusts. Never the seat and never the preference. |
 | 28 | The Referee | one clause of method: how she stops it. Never the rule and never the side. |
 | 29 | The Diplomat | one clause of method: how she wraps it. Never the wrapped sentence. |
 | 30 | The Straight Shooter | one clause of method: how she times it. Never the date and never the reason. |
