@@ -203,11 +203,22 @@ AR_STATEMENT_OPEN = set("""لم لن لا ما مش موش قد لقد كان ك
 لأن لان هذا هذه ذلك تلك هو هي هم هما هن أنا انا أنت انت أنتي انتي إحنا احنا نحن الذي التي الذين اللي
 في من على عن إلى الى عند مع بعد قبل بين خلال ضد نحو كل بعض أحد احد حد محدش فيه فيها""".split())
 # Form I and derived imperatives: اِفعل / أَفعِل and the derived stems (است..., ان..., ات...)
+# NOT APPLIED, deliberately (1 Jan 11:07). This pattern excludes an initial ال, which would be the article rule
+# Main ruled out: it costs البسيه، البسي، التقفي، التفتي، القي - five real acts - to buy sixteen false ones. The
+# noun side is handled by the named stems in AR_ALEF_NOUN instead. Kept so the next reader does not wire it in
+# believing it was an oversight.
 AR_IMP_ALEF = re.compile(r"^[اأإ](?!ل|ن|و|ي|ا)[\u0621-\u064A]{2,}$")
 # An alef-initial word is only an imperative when it is not carrying a possessive suffix (أختك, ابنه) and is
 # not one of the common nouns that open a sentence. Without both tests the pattern reads "اختك" as a verb.
+# Named noun stems, never the article (Main, 1 Jan 11:04). The corpus pass found fourteen definite nouns opening
+# a cell that the alef shape reads as an imperative - الكرسي، الصينيه، الكراسي، الليل. A blanket "starts with ال
+# is a noun" rule would also take البسيه، البسي، التقفي، التفتي، القي, which are real imperatives that only look
+# definite because _ar_first folds أ to ا (ألبسي becomes البسي). So the nouns are named here, one by one, and the
+# article decides nothing. A new cycle's noun will read as an act until its stem is named - that is the same
+# failure the lexicon has, and the reason the corpus listing runs per cycle rather than once.
 AR_ALEF_NOUN = set("""اخت اخ ابن اب ام ابو ابنتي اسم احد ابدا اخر اول انا انت انتم انا اه ايه ايوه اكتر اقل
-الدنيا الناس الوقت الكلام الشغل البيت الحكايه الحكاية""".split())
+الدنيا الناس الوقت الكلام الشغل البيت الحكايه الحكاية
+الكرسي الصينيه الكراسي الليل الليله الدليل الصواني الاسيله العايله الطواري الميه العربيه الحكايه العيله""".split())
 AR_POSSESSIVE = ("ك", "ه", "ها", "هم", "نا")
 # nouns that end in ي and are not verbs
 AR_FEM_STOP = set("""التي اللي في علي الي حتي نادي التاني الثاني الباقي معي عندي لي بي شي كي كفي
@@ -219,7 +230,12 @@ AR_IMP_LEX = set("""قل قولي قولوا قول خد خدي خذوا خذي 
 استني استنى اطمني اطمن كملي كمل سامحي سامح فكري فكر قرري قرر حافظي حافظ ابدئي ابدأ نظمي نظم رتبي رتب
 واصلي واصل غيري غير زوري زور كرري كرر ساعدي ساعد اسألي اسأل اسأليه اسأليها ضيفي ضيف اذكري اذكر افتحي افتح
 اقفلي اقفل انزلي انزل اطلعي اطلع اجلسي اجلس قومي قوم نمي نام اربطي اربط فكي فك ارسمي ارسم عدّي عد
-حسبي احسبي احسب لف لفي لفوا شربي اشربي اشرب كلي اكل اكلي نامي خديها سيبيها صححي صحح عدلي عدل صححيه عدليه""".split())
+حسبي احسبي احسب لف لفي لفوا شربي اشربي اشرب كلي اكل اكلي نامي خديها سيبيها صححي صحح عدلي عدل صححيه عدليه
+اغلق اعطه اذهب ار ابق ابلعيهن اديهوله اسالهم املاها اتبص اقرا""".split())
+# The last eleven are from the corpus listing of 1 Jan 11:00: masculine and Egyptian imperatives that fell through
+# every shape test and read silent - أغلق، أعطه، اذهب، أرِ، أبقِ، ابلعيهن، اديهوله، اسألهم، املاها، اتبص، اقرا.
+# Three more from that listing stay out on purpose because they are not imperatives: اتباعت، اتدلت، اتقرا are
+# passive and narrative openings, and quiet is the right answer for them.
 
 
 def _ar_first(sentence):
@@ -241,6 +257,12 @@ AR_NARRATIVE = ("ي", "ت", "ن")
 AR_SKIP_FIRST = set("""التي اللي الذي الذين هو هي هم هما هن انا انت انتم احنا نحن هذا هذه ذلك تلك فيه فيها
 عليه عليها منه منها له لها""".split())
 
+# A conjunction fused to a word that is not a verb: وفي، واللي، وهي، والليل، والباقي (1 Jan 11:07). Used by
+# has_act_ar to strip the و/ف before the shape tests, and never applied to a token whose remainder is a known
+# imperative - وقفي، وضحي، واصلي keep their و.
+AR_FUSED_NONVERB = (AR_STATEMENT_OPEN | AR_SKIP_FIRST | AR_FEM_STOP | AR_ALEF_NOUN
+                    | set("""هو هي هم هما هن انا انت انتم احنا نحن اللي الذي التي""".split()))
+
 
 def has_act_ar(text):
     """True only when the cell ends on an imperative. Quiet by default.
@@ -256,10 +278,24 @@ def has_act_ar(text):
     while i < len(words) - 1 and words[i] in AR_PARTICLE:
         i += 1
     first = words[i]
+    # THE FUSED PARTICLE, before anything else looks at the shape: وفي آخر اليوم، واللي معاك، وهي محزومة. The
+    # loop above strips only a bare و/ف/ثم, so a preposition or pronoun fused to the conjunction survives as one
+    # token, ends in ي, and the feminine shape reads a statement as an act - twenty-six cells in ar_m08 alone.
+    # Guarded on both sides: the remainder must be a word known not to be a verb, so وقفي وضحي واصلي keep their و.
+    if (first[:1] in ("و", "ف") and first[1:] in AR_FUSED_NONVERB
+            and first[1:] not in AR_IMP_LEX and first[1:] not in AR_IMP_LEX_LANE
+            and first not in AR_IMP_LEX and first not in AR_IMP_LEX_LANE):
+        # The last guard is not decoration: فكّي is an imperative that starts with ف, and stripping it leaves كي,
+        # which is in AR_FEM_STOP - the first run of this rule turned فكّي المفصلة quiet in three cells.
+        first = first[1:]
     if not first or first in AR_STATEMENT_OPEN or first in AR_SKIP_FIRST:
         return False
     if first in AR_IMP_LEX or first in AR_IMP_LEX_LANE:
         return True
+    # THE NAMED NOUN STEMS, before the alef and feminine shapes: الكرسي، الصينيه، الكراسي، الليل. The article is
+    # not the test - see the note on AR_ALEF_NOUN - so a noun that opens a cell is quiet only once it is named.
+    if first in AR_ALEF_NOUN:
+        return False
     # THE ALEF AND TAA SHAPES, before the narrative skip: أعطيه، أعيديها، اذهبي، تدفعي
     if first.startswith("ا") and first.endswith(("ي", "يها", "يه", "يك", "وا")):
         return True

@@ -5035,3 +5035,22 @@ boundary.
 must name the noun stems, not the article.
 
 No count moved tonight: the declaration is English. Nothing changed in the instrument pending Main's word.
+
+## The Arabic instrument, fixed: dead constants and fused particles (1 Jan 11:09)
+
+The corpus listing (above) found it wrong in both directions; the fix is in `qa_acts.py`, print-only, no content
+moved, gate re-run and passing on HEAD a83ece7 with the same 32 held.
+
+**Her column, all 48 files: ar acts 4507 to 4469, arz 4507 to 4439, en unchanged at 4807 with 0 cells changed.**
+47 cells in ar and 72 in arz were statements or nouns read as acts; 9 and 4 were imperatives read as silent.
+
+- AR_IMP_ALEF and AR_ALEF_NOUN were dead constants, so the alef test was a bare startswith("ا") and every
+  definite noun read as an act. **The fix is the named noun stems, not the article** - a blanket "starts with ال
+  is a noun" costs البسيه البسي التقفي التفتي القي, five real acts, to buy sixteen false ones.
+- AR_FUSED_NONVERB strips a و/ف fused to a word that is not a verb: وفي 26 cells in ar_m08, واللي, وهي, والليل,
+  والباقي.
+- **The first run of the fused rule turned فكّي quiet in three cells** (ف + كي, and كي is in AR_FEM_STOP). Caught
+  by diffing every changed cell, fixed with a lexicon guard on both sides. The lesson is the morning's lesson
+  again: a rule that looks right on the list is wrong on the language.
+- Eleven imperatives recovered and named in AR_IMP_LEX: أغلق أعطه اذهب أرِ أبقِ ابلعيهن اديهوله اسألهم املاها
+  اتبص اقرا. Three stay quiet on purpose: اتباعت، اتدلت، اتقرا are passive or narrative openings.

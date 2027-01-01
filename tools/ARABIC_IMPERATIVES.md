@@ -59,3 +59,43 @@ not a noun phrase is probably a 2fs imperative if it ends in ي or is a-initial 
 heuristic was not built. Until it is, treat the Arabic act count as understated by up to ten cells
 per slot on a new cycle, and prefer the aligned English act map when the three registers were
 written in the same batch.
+
+## The article is not a rule, and the alef test was reading nouns as imperatives (1 Jan 11:09)
+
+The corpus listing over every her cell in ar and arz (5,184 each) found the Arabic instrument wrong in both
+directions, and the two dead constants were the cause of one half.
+
+**AR_IMP_ALEF (the pattern with the ال exclusion) and AR_ALEF_NOUN were defined at lines 206 and 209 and never
+referenced.** The alef test in has_act_ar was a bare startswith("ا"), so every definite noun that opens a cell
+read as an imperative: الكرسي، الصينيه، الكراسي، الليل، الليلة، الصواني، العائلة، الحكاية، المية، العربية,
+الطوارئ. Thirty-six cells across the two registers.
+
+**The fix is NOT the article rule, and this is the part to keep.** A blanket "starts with ال is a noun" would
+also take البسيه، البسي، التقفي، التفتي، القي - five real imperatives that only look definite because _ar_first
+folds أ to ا, so ألبسي becomes البسي. Naming the article would cost five real acts to buy sixteen false ones. The
+noun stems are named in AR_ALEF_NOUN instead, one by one, and AR_IMP_ALEF is left in the file with a note saying
+it is deliberately not applied so the next reader does not wire it in believing it was an oversight.
+
+The second half was a conjunction fused to the next word: وفي، واللي، وهي، والليل، والباقي. The particle strip
+removed only a bare و/ف/ثم, so a preposition or pronoun fused to the conjunction survived as one token, ended in
+ي, and the feminine shape read a statement as an act - twenty-six cells in ar_m08 alone. AR_FUSED_NONVERB strips
+the و/ف, guarded on both sides so a token whose remainder is a known imperative keeps its و.
+
+**The guard earned itself immediately.** The first run of the fused rule turned فكّي المفصلة quiet in three cells:
+فكّي is an imperative that starts with ف, and stripping it leaves كي, which is in AR_FEM_STOP. Caught by diffing
+every changed cell before and after, not by the total moving. That diff is now part of the pass.
+
+**Measured, per register, her column, all 48 files:**
+
+| | acts before | acts after | cells that were false acts | cells that were false silents |
+|---|---|---|---|---|
+| ar | 4507 | 4469 | 47 | 9 |
+| arz | 4507 | 4439 | 72 | 4 |
+| en | 4807 | 4807 | 0 | 0 |
+
+The eleven imperatives the listing recovered are named in AR_IMP_LEX with their source: أغلق، أعطه، اذهب، أرِ،
+أبقِ، ابلعيهن، اديهوله، اسألهم، املاها، اتبص، اقرا. Three stay quiet on purpose because they are not
+imperatives: اتباعت، اتدلت، اتقرا open passively or narratively.
+
+The gate's Arabic act line is a report, not a check - build.py's blocking imperative check is English-only - so
+nothing blocks on this and no content moved. What moved is every Arabic act count ever printed.
