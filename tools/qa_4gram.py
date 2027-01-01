@@ -10,6 +10,12 @@ symptom, not the evidence. The n-gram compares her line with HIS LINE, inside on
 PROOF IT WAS BUILT TO REPRODUCE: en_m19 per decan, d3 eight, d1 six, d2 six, d5 five, d4 five, d33 two,
 d32 two, zero on the other twenty-eight. The reader's own verdict on that register named eight decans.
 
+THE GUARD THAT MAKES IT USABLE (Main, 1 Jan 14:21): a shared 4-gram counts only when at least two of its
+four words are content words. Without that guard the measure fires on 110 of 144 registers, 62 of them at
+36 of 36 decans, on runs like "and you will be" - a measure that fires on most of the book is not
+measuring. The guard is the same lesson as the pooled frame count and the loose opening definition; do not
+remove it to make a number look stronger.
+
 IT UNDERCOUNTS, and the number is a floor, not a total: a decan that is his idea with her nouns and no
 shared wording shares no 4-gram and reads zero. m19 has at least one of those (d16).
 
@@ -96,7 +102,8 @@ def main():
         decans, carrying = measure(D, lang)
         rows.append((len(carrying), name, decans, carrying, D, lang))
     rows.sort(reverse=True)
-    print("shared four-word runs, her line against his in the same slot (reporting only): a decan carries "
+    print("shared four-word runs, her line against his in the same slot (reporting only; a FLOOR, not a "
+          "total - a decan that is his idea with her nouns shares no run and reads zero): a decan carries "
           "the shape at %d or more runs" % CARRY)
     print("  %d register(s) with any; worst %d decans of 36"
           % (sum(1 for r in rows if r[0]), rows[0][0] if rows else 0))
