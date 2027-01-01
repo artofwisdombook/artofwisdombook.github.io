@@ -4975,3 +4975,19 @@ what, from are clause openers; tonight, spring, back are time and place; the, a,
 his, your, yours, one, both, neither, none, nothing, nobody are determiners and pronouns; rooms, coffee, plates,
 papers, silence, whatever, under, standing, own are the nouns and modifiers that open a scene rather than an act.
 A lane that sees only the list will add to it, so the reason travels with the token.
+
+## The English instrument can see silence now - and m19's five are not in these bytes (1 Jan 10:40)
+
+`has_act` for English now reads an act as **a last sentence that opens on a verb**, from a list built on the
+corpus: 260 distinct first tokens over 5,184 cells, 220 of them imperatives, plus the reader's twelve (rub,
+cancel, draft, sound among them). The old test read 108 of 108 for most of the library; this one reads silence.
+
+**On the bytes Main sent (en_m19 sha e9229f84), m19 reads 23 silent of 108**, and the cells are listed in the run
+report. **The reader's five - d8 love, d8 pressure, d14 work, d24 work, d34 work - are all acts in these bytes:**
+"Say what everyone is avoiding", "Say out loud what the house is feeling", "Hand them one page before the first
+day", "Run the list once more and sign the slip", "Catch the person before the day ends". So the reader read a
+different revision of m19, not a different measure. That is the fourth time tonight two copies have been mistaken
+for one, and the sha is the only thing that settles it.
+
+**Do not declare 5 and do not declare 23.** The declaration goes in against the revision that ships, measured by
+this instrument, once Main confirms which m19 bytes the reader read.

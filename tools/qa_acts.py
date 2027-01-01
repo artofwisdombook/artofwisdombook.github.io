@@ -46,6 +46,8 @@ COLUMNS = ("m", "f")
 # Built from the corpus, 1 Jan 10:33: every first token of every English life cell in the library was listed
 # (260 distinct, 5184 cells), and the ones that are not imperatives were added here. They are the false acts the
 # permissive test used to count - "Two hours go by", "Plates go cold", "Spring comes", "Papers stay unsigned".
+EN_VERBS = set("""accept add admit agree announce answer apologise arrive ask bank be begin bend blow boil book break breathe bring buy call calm cancel carry catch change check choose claim clean clear close collect come compare concede cook copy correct count cross cut decide dial divide do draft draw dress drive drop dry eat empty enjoy enter explain face fasten feed feel fetch file fill find finish fit fix fold follow gather get give go greet hand hang have hear help hold hunt keep kneel knock label lay lead lean learn leave let level lie lift light line list listen lock look loosen lose lower make mark measure meet mend miss move name note notice offer open order pack park pass patch pay pick plan point pour praise price produce promise prop pull push put raise reach read rearrange redraw refuse remember repeat reply report request rest return rework ring rinse rub run save say scrub search see sell send serve set settle sew shake show shut sign sit sketch sleep slow sort sound speak spend split spread stack stand start state stay step stop straighten study suggest swallow swap sweep take talk tap teach tear tell test text thank tip trace trust try tuck turn unlock unpack unpick update use wait walk warm wash watch wear weigh whisper widen wipe work wrap write zip""".split())
+
 EN_NON = set("""you the a an it they he she people some there this that those these everyone nobody no not one his her their your
 my we i anyone someone nothing everything everybody anybody somebody neither either both all most many few
 two three four six then by yours tonight when what from standing back rooms under none coffee plates whatever
@@ -73,6 +75,16 @@ def has_act(text, lang):
         return True
     first = words[0].lower().strip(".,")
     if lang == "en":
+        # THE VERB LIST, BUILT FROM THE CORPUS (1 Jan 10:40). Every first token of every English life cell in the
+        # library was listed - 260 distinct over 5,184 cells - and the 220 that are imperatives are here. An act is
+        # now a cell whose last sentence OPENS ON A VERB, not one that merely avoids a stop-list word: the old test
+        # read 108 of 108 for most of the library and could not see silence at all.
+        if first in EN_LEAD and "," in s:
+            rest = s.split(",", 1)[1].strip().split()
+            if rest:
+                first = rest[0].lower().strip(".,")
+        return first in EN_VERBS
+    if False:
         if first in EN_LEAD and "," in s:
             rest = s.split(",", 1)[1].strip().split()
             if rest:
