@@ -35,6 +35,11 @@ def leaves(D):
     for key in sorted([k for k in D if str(k).isdigit()], key=int):
         d = D[key]
         det = d.get("detail") or {}
+        # THE NAME AND IMAGE FIELDS ARE NOT SCANNED (Main, 1 Jan 17:24, from the en_m06 lane's scan of the whole
+        # female column: 29 hits, 2 decan titles and 27 in the IMAGE field, every one correct because the image is
+        # written about a woman in the third person by design - "A woman with a shoebox of receipts open on her
+        # knees". A row that returns 27 false hits per register is a row nobody reads by the third register. With
+        # name and image exempt, en_m06 reads 0 and so does the shipped file.
         # THE NAME FIELD IS NOT SCANNED. Card titles in this book are third person by design - "Closing the Road
         # Behind Her", "Ahead of Her Own Time" - and 196 of the 4,052 hits in the English tree are there. A check
         # that fires on every title is a check nobody reads.

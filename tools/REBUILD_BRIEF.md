@@ -85,11 +85,19 @@ cycle and do not start a second one until the first is shipped.
   written, and it is the one instance of the fault that needs no threshold. It REPORTS and does not block: across
   the 48 English registers it fires 4,052 times and almost all of them are a third person in the scene ("her
   brother", "the new assistant ... her second morning"), so read the hits and judge them. The name field is
-  excluded - card titles are third person by design.
+  excluded, and so is the IMAGE field: the image is written about a woman in the third person by design, and in
+  en_m06 the image accounts for 27 of 29 hits in the whole female column. With name and image exempt, en_m06 reads 0
+  and so does the shipped file.
 - **The pronoun check does not transfer to Arabic or Egyptian.** The pronoun is inside the verb and the ending is
   already feminine, so the string match finds nothing whether the column was written or converted. A zero there is
   not a pass. The Arabic equivalent is the reader's test: the two columns side by side, asking whether the
   difference is grammatical or real.
+- **The back-translation test, for a pair the dice has already passed.** Translate HIS cell back into English and
+  HER cell back into English, and ask whether you get two different sentences or one sentence twice. In Arabic this
+  is the only copy test that works, because the pronoun lives inside the verb and the ending is already feminine so
+  the dice sees tokens move when nothing moved. In English, paraphrase each into a neutral sentence and compare.
+  About one cell per decan comes back as one sentence twice, and those are the cells to rewrite. Same family as the
+  mirror: the dice measures tokens, and the reader asks whether the two sentences do the same thing.
 - **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
   against "you would rather be thought slow than be thought easy" scores under 0.60 and passes. Read
   the two columns side by side and decide for yourself; no detector is built and none should be.
