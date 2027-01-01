@@ -4508,3 +4508,16 @@ exhaustive, and the extras want her eye rather than a label.
 **Third his-column observation, recorded under the same rule as the others.** His column opens on a trait line
 more often than hers in almost every cycle (1988 25 against 12, 1968 18 against 1, 2005 24 against 9). Not
 opened, not repaired, not a verdict until it has a labelled set behind it.
+
+### The opener measure is set at 0.48, print only (1 Jan 02:58)
+
+Main's call. `tools/qa_openertrait.py` prints every life cell whose first sentence scores 0.48 or more against
+the decan's eleven traits, labelled **candidates, not faults**. On the 1987 bytes that is her fifteen of sixteen
+plus five extras: twenty cells for a reader to look at, a morning's work rather than a rewrite. It does not
+block, and the label on the print-out says candidates.
+
+Her sixteen is a floor, not a ceiling, and that is the rule to carry: an instrument that matches a labelled set
+exactly has matched the reader's patience rather than the fault. The five extras on 1987, for her: d23 love 0.56
+(The door shut while you were still in the room / You hear the kitchen door shut and the talk go on), d2
+pressure 0.50, d5 pressure 0.50, d25 love 0.50, d34 pressure 0.50. The one of her sixteen the line misses is
+d31 pressure at 0.46.

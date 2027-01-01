@@ -18,7 +18,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, qa_copydice
 
 SLOTS = ("work", "love", "pressure")
-SHOW = 0.45      # the reader's line on 1987
+SHOW = 0.48      # set by Main 1 Jan 02:58: the candidate line. Calibrated against the reader's sixteen on
+                 # the 1987 bytes (0.46 to 0.71, median 0.57) against the other ninety-two (median 0.35,
+                 # max 0.56): 15 of the sixteen and five extras. These are CANDIDATES, not faults.
 WATCH = 0.40     # the whole-cell gate's line, kept so the two can be read together
 
 
@@ -74,7 +76,7 @@ def main():
         rows.sort(reverse=True)
         for r in rows:
             if r[0] >= WATCH:
-                print("%.2f  d%-2d %-8s trait%d  %s\n             cell: %s" % (r[0], r[1], r[2], r[3], r[4][:96], r[5][:96]))
+                print("candidate %.2f  d%-2d %-8s trait%d  %s\n                  cell: %s" % (r[0], r[1], r[2], r[3], r[4][:110], r[5][:110]))
         print("cells %d | at %.2f+ %d | at %.2f+ %d | max %.2f | mean %.3f"
               % (len(rows), SHOW, sum(1 for r in rows if r[0] >= SHOW), WATCH,
                  sum(1 for r in rows if r[0] >= WATCH), rows[0][0], sum(r[0] for r in rows) / len(rows)))
