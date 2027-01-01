@@ -5331,3 +5331,26 @@ question you asked it, not the question you meant.
 
 Also standing: sw.js asset caching (max-age=600, only navigations bypass it) is Main's to decide later.
 Do not change how sw.js fetches while the year pass is shipping.
+
+## v673 - m50 (1974) her traits rebuilt in three registers (1 Jan 13:55)
+
+Shipped aow-app-v673, HEAD 5f23267. Gate pass on HEAD da93243: 144 content files, 31 dates, nothing
+regressed; ship verified 309 files byte for byte. Served bytes match the tree for ar_m50 (0a2f916d4b74),
+en_m50 (cd78ed6274a1), arz_m50 (9ece1ed348c7); sw.js const V='aow-app-v673'.
+
+Verified before copying, not after: shas as sent, 3168 leaves each, identical path sets across the three,
+396 traits.f and 396 traits.m in each, changed cells only /<decan>/detail/traits[N]/f (ar 19, en 396,
+arz 396), his column untouched in all three.
+
+Frame numbers, her column, qa_skel.top n=3 - print per decan as well as per column from here on (Main,
+1 Jan 13:54):
+- ar 'تدفعين ثمن أن' 10 decans / 10 cells, max 1 per decan, 26 decans without it.
+- en 'You take the' 16 decans / 18 cells, 14 once, 2 twice, max 2 per decan, 20 without it.
+- arz 'بتدفعي تمن إن' 7 decans / 7 cells, max 1 per decan, tied with the chal frame 'هتزهقي من اللي' at 7.
+Main's 18 for English is the cell count; the decan count is 16 on this file. Both true, different units.
+
+The pressure-echo fault Main flagged (said to be 20 cells, being fixed by the traits lane): from the
+shipped file her traits repeating her own decan's pressure-cell opening number 14 at three words and 4 at
+four words in ar, 9 and 3 in arz. At four words the seven cells are ar decans 1, 22, 26, 32 and arz 1, 22,
+26 - the trait takes the cell's opening and turns it into a second-person line. I could not reproduce 20;
+the lane's count is the one to trust because it will measure the revision it fixes.
