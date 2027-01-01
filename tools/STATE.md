@@ -5598,3 +5598,25 @@ nothing still fails; print the silence count per register for work, love, pressu
 SPEC_SHAPE.md's life row). It unblocks en_m19, ar_m19 (sha 015703a1) and arz_m19. Then the queue list with
 the carried-debt column and the page answer at its top. Also queued: the single ar_m46 "تدفعن" cell, for a
 lane to read rather than sweep.
+
+## v687 revert served; the decan title is dead data on a year reading (1 Jan 14:38)
+
+v687 served: en_m22 0137fd42, ar_m22 9fcdb6f6, sw v687. The v686 files were half-converted cards - the rewrite
+changed 15 leaves per decan (name.f, traits.f, the three life cells) and left essence, chals, boosts, step and
+bridge from the old card, so d9 read name "The One Who Has Already Started" over essence "You do not cross
+the pavement to the shop that closed". Main found it by reading the held files field by field. en_m27 has the
+same split and must not be gated as a register until it is whole (28 of 28).
+
+GATE GAP FOUND: nothing asks whether one card contradicts itself. Main wants a line: for each decan, the
+essence and the bridge must not describe a scene the name and traits have left. No measure exists yet.
+
+THE DECAN TITLE, WALKED AT v687 (MSA, 25/3/1966, decan 9, title.f "صاحب البداية"): it does NOT render on a
+year reading. The core card shows the year file's name and there is no .decanName element in the DOM; across
+all eight cards the string never appears, and "صاحبة" never appears either. The code path exists (core-card
+fallback when there is no merge entry, and the deep card at line 1018) but neither fired. ar_decans.json IS
+live for use/cost fallback, which carry no gender. So the 20-of-36 title fault (d9 صاحب البداية, d24, d33,
+d22, d23, d25 against d3's correct صاحبة) is a source-file trap, not a live fault on the year reading.
+Not yet fixed - Main to say whether it ships on its own.
+
+STILL OWED: the act rule (unblocks en_m19, ar_m19 015703a1, arz_m19), the self-contradiction line, and the
+queue list with the carried-debt column and the page answer at the top.
