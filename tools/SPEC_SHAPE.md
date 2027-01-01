@@ -110,11 +110,30 @@ the hand-off.
 - core card: name, the hello line, essence. The eleven traits are shown on their own card.
 - traits and chals cards: the three groups, in order.
 - step card: detail.step.
-- use and cost cards: read from `{lang}_decans.json`, not from the year file, and skipped
-  entirely on a year reading by the skip rule at app/index.html line 800.
-- boosts, life, merge (bridge) and ask cards: also skipped on a year reading by the same line.
-So a year file can be complete and still not show six of its cards. The page fixes are the deploy
-lane's; a content lane reports them and does not patch index.html.
+- use and cost cards: rendered. `detail.use` and `detail.cost` come from the year file when it carries
+  them, and fall back to `{lang}_decans.json` when it does not.
+- boosts, life, merge (bridge) and ask cards: rendered on a year reading.
+
+**THIS SECTION WAS STALE UNTIL 1 JAN 2027, and it was believed, which is why it is written out here.**
+It used to say that use, cost, boosts, life, merge and ask were "skipped entirely on a year reading by
+the skip rule at app/index.html line 800", and that a year file could be complete and show six cards
+fewer. That was true of an older page. The skip rule is gone, line 800 is now the ask panel code, and
+the step list at app/index.html line 610 carries all eighteen steps. Verified on 1 Jan by walking a live
+year reading at aow-app-v684 (Arabic, born 15/7/1966, cycle 42) and reading the words off every card.
+
+The order a reader actually meets, walked on that reading:
+1. the opening card, name and title
+2. the second pattern
+3. use - "كيف تستخدمها"
+4. cost - "وماذا تكلفك"
+5. traits - "ما تجيده", the eleven lines
+6. chals - "أين تتعثر"
+7. boosts - "ما يجعلها تعمل"
+8. life - "في الحياة", work, love and pressure
+9. step - "شيء واحد هذا الأسبوع"
+10. the one-tap poll
+11. the optional next-phase offer
+then ask, share, partner, daily, dbridge and bridge.
 
 ## Gates, before a year is handed over
 
