@@ -4956,3 +4956,22 @@ those tokens. The change is print-only in the gate: nothing blocks, and no conte
 
 The unknown bucket is now a tool run, not a one-off: the same listing for ar and arz follows, and after that the
 list is rebuilt from the corpus whenever a cycle is added rather than grown by hand.
+
+## The corrected English act distribution, and why it is not the number for John (1 Jan 10:38)
+
+With the corpus stop-list in, English her column, cells ending on an act of 108, all 48 files: **min 73, median
+108, max 108; every file at or above the 72 target; none below 50.** The twenties block, m20 to m27 (2004 to 2011):
+107, 108, 107, 108, 108, 108, 107, 108 - min 107, median 108.
+
+**That distribution is not evidence about silence, and must not go in front of John.** The gate's English test
+reads a cell as an act unless its last sentence opens on a stop-list word, so it cannot see a cell that ends on a
+situation - it reports 108 of 108 for most of the library while the reader's verb-list instrument reads about 85.
+The two instruments are not the same measure, and the 72 target, the median and the twenties block only mean
+something on the reader's. What the gate's number does say is that its own instrument has almost no power to
+distinguish the two shapes, which is why the declaration has to be built on a measure that does.
+
+**The stop-list with a reason per token, for the lane doc:** two, three, four, six are counts; then, by, when,
+what, from are clause openers; tonight, spring, back are time and place; the, a, an, it, you, she, he, they, her,
+his, your, yours, one, both, neither, none, nothing, nobody are determiners and pronouns; rooms, coffee, plates,
+papers, silence, whatever, under, standing, own are the nouns and modifiers that open a scene rather than an act.
+A lane that sees only the list will add to it, so the reason travels with the token.
