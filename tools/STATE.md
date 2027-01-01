@@ -5460,3 +5460,24 @@ Main's next look at 1990's English.
 
 Rejected on sight, per Main: 23d477c5 and 31ba57b1 (built on a v623 base, 289 and 288 stale leaves outside
 traits). If they arrive by any route, do not ship them.
+
+## The worst-single-decan frame line, in the gate (1 Jan 14:11)
+
+Main's last ask: for every register, the highest number of times any one three-word frame repeats inside
+ONE decan of her column, flagging 3 or over - the number that maps to a reader rather than to a lane.
+
+tools/qa_decanframe.py, wired into build.py after the pressure line, every flagged register printed.
+Live at v676: 49 of 144 registers at 3 or over, 36 exactly 3, 9 at 4, 4 at 5, none above 5. Worst four:
+en_m20 5x 'the one who' d35 traits.f (11 cells); en_m06 5x 'and you will' d5 chals.f (7 cells);
+en_m22 5x 'and the agent' d16 traits.f; en_m44 5x 'on the roof' d33 traits.f.
+
+The measure choice, stated in the module docstring: the FLAG is per section inside the decan (five of
+eleven challenges opening the same way), because the literal pooled "any slot" reading flags 125 of 144
+and is dominated by ordinary phrases ('the one who', 'in your head'). The pooled number is printed on
+every line beside it, so the wider reading is never hidden; it just does not set the flag. Main has been
+told and can flip it in one line if wanted.
+
+Correction made: en_m06's worst single decan is d5, not d31 - d31 is where the POOLED count peaks
+(7x 'the other road'). Name the decan whenever the number is quoted.
+
+en_m06 itself is untouched, per Main; it goes to the traits lane as a queue entry.
