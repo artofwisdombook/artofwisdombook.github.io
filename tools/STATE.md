@@ -5787,3 +5787,15 @@ trait sentence is ruled a finding rather than a fault.
 - THE TWO FILES ARE NOT SHIPPED. Under the rule Main asked for they do not pass, and he said not to ship against
   a leafdice number until the rule is written down. Written now; the four cells his lane is reading decide whether
   the measure is too blunt or the registers are still his.
+
+## THE DIRECTIONAL SWEEP (Main, 16:00) - the map that replaces the queue
+
+tools/COVERAGE_SWEEP.md, 144 registers, all three languages, worst first. Cut: his tokens two letters or more,
+diacritics stripped including the kasra, his side three or more tokens, multiset containment, flag 0.60, plus the
+opening test (his first three tokens at the start of hers). Names excluded, 972 cells per register.
+- TOTALS: 57600 cells over containment and 20235 caught by the opening test, of 139706 measured.
+  en 14372 of 46656; ar 21181 of 46536; arz 22047 of 46514.
+- CLEAN ON BOTH: 2 of 144 - ar_m45 and arz_m45.
+- The measure agrees with the dice where the dice was right (en_m49 661, en_m27 849, ar_m22 764) and disagrees
+  where the dice was fooled (served ar_m49 45, arz_m49 51; en_m22 2, the register rewritten from her own
+  description). That is the evidence it discriminates rather than firing on everything.
