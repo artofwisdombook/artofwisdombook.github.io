@@ -4294,3 +4294,21 @@ English, 35 in each Arabic register, all under detail.life.*.f, zero outside. HE
 - d8/d34 is a card twin (both the woman who admits it to her son), not a cell twin; no cell edit fixes it.
   d19: three deliveries and no cost - the pressure cell is where the not-being-forgiven belongs on the full
   pass.
+
+## The Arabic act reading rebuilt (1 Jan 02:49, a81b44e)
+
+An act in Arabic exists only when the last sentence opens on an imperative: the derived and Form I patterns,
+a lexicon for hollow and defective forms, an object pronoun stripped and retried (صححيها), possessive-suffixed
+and common nouns excluded (أختك). Default is quiet, which is the inversion that fixes both directions.
+
+Validated against tools/regparity_cases.json on the v645 bytes: **24 of 24** - all sixteen divergent cells
+flag, all eight quiet cells stay quiet. Three iterations, no special cases: أختك read as an imperative
+(alef-initial noun), صححيها read as quiet (possessive suffix on an imperative); both fixes are general rules.
+
+Consequences to keep in view:
+- On the same bytes the scan now flags 29 cells, not 23. Six new candidates, unadjudicated - send them to the
+  reader in the same table format before they count.
+- The Arabic act share moves a long way: 1984 her column 72 of 108 (MSA) and 66 (Egyptian) against 81 in
+  English; his Arabic column reads almost entirely non-act (100 per cent in all three slots on 1993) because
+  his register there is statements. The old "24 to 25 of 36" for Arabic was an artefact of the old default.
+- Nothing is wired: regparity prints nowhere, the act ratio and act families are print-only.
