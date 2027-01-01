@@ -5712,3 +5712,15 @@ her column, each pair identical once punctuation is normalised:
 The lane reported zero within-decan duplicates. Its count is comma-sensitive; the gate's is not, and a reader
 reads the same sentence twice either way. Waiting on Main: the lane fixes the eight, or the bridge reusing a
 trait sentence is ruled a finding rather than a fault.
+
+- arz_m49 reverted in the tree to the served version (sha256 6118d761...); the lane's file stays in /downloads for
+  its lane. The gate keeps its same-decan rule unchanged (Main, 14:57: a comma is not a difference, and the
+  bridge reusing a trait sentence is a fault).
+- qa_lifeact.py splits the "neither" bucket by Main's test: HER NOT-DOING (a negation bound to her action or her
+  words) passes, a STATE description is a finding. English, 48 registers: act 4781, named omission 48, her
+  not-doing 24, state 331 of 5184 life cells.
+  Per register, every shape-passed one reads 108 act / 0 other except **m19: 86 act, 3 omission, 5 her
+  not-doing, 14 state** - so m19 is not the 8-leaf morning job; fourteen English life cells end on a
+  description ("Both are still in the house.", "The card stays where it is.") and need an act or an omission.
+  The state group is concentrated in the old-shape registers: m00-m04, m18, m42, m44, m47, m48.
+  Arabic and Egyptian are NOT yet classified by this instrument - the stoplist is English.

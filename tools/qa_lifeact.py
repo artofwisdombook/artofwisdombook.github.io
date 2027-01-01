@@ -52,6 +52,24 @@ def cells(path):
                 yield k, slot, cell
 
 
+# Main's test for the "neither" bucket (1 Jan 14:57): a named omission counts when the sentence says WHAT SHE
+# DID NOT DO. "The card stays where it is" describes a card. "Nobody heard from you that you were tired" names
+# what she did not say. So the third bucket splits in two: her omission (a negation bound to her action or her
+# words) and a state description (a negation-free, or world-facing, picture).
+HER_NEG = re.compile(
+    r"\b(?:you|your|yours)\b[^.?!]{0,60}\b(?:not|never|nobody|nothing|no one|none)\b"
+    r"|\b(?:not|never|nobody|nothing|no one|none)\b[^.?!]{0,40}\b(?:you|your)\b"
+    r"|\b(?:from you|to you|of you|about you|with you)\b[^.?!]{0,40}\b(?:not|never|nobody|nothing)\b"
+    r"|\b(?:not|never|nobody|nothing)\b[^.?!]{0,40}\b(?:from you|to you|of you|about you|with you)\b",
+    re.I)
+
+
+def split_other(cell):
+    """'her' when the last sentence names what she did not do, 'state' when it only describes."""
+    last = last_sentence(cell)
+    return "her" if HER_NEG.search(last) else "state"
+
+
 def corpus(paths):
     firsts = Counter()
     for p in paths:
@@ -78,6 +96,7 @@ def run(paths, min_count=5):
                 c["omission"] += 1
             else:
                 c["other"] += 1
+                c[split_other(cell)] += 1
                 other.append((dec, slot, last_sentence(cell)[:90]))
         rows.append((name, c, other))
     return rows, imperatives
@@ -99,13 +118,14 @@ def main(argv):
     for name, c, other in rows:
         for k in c:
             tot[k] += c[k]
-        line = "  %-5s act %3d  omission %3d  other %3d" % (name, c["act"], c["omission"], c["other"])
+        line = "  %-5s act %3d  omission %3d  other %3d (her not-doing %d, state %d)" % (
+            name, c["act"], c["omission"], c["other"], c["her"], c["state"])
         if other:
             line += "   other: " + "; ".join("d%s.%s %s" % o for o in other[:3])
         print(line)
-    print("  TOTAL  act %d  omission %d  other %d  (%.1f%% read)" % (
-        tot["act"], tot["omission"], tot["other"],
-        100.0 * (tot["act"] + tot["omission"]) / max(1, sum(tot.values()))))
+    print("  TOTAL  act %d  omission %d  other %d  (her not-doing %d, state %d)  (%.1f%% read)" % (
+        tot["act"], tot["omission"], tot["other"], tot["her"], tot["state"],
+        100.0 * (tot["act"] + tot["omission"] + tot["her"]) / max(1, sum(tot.values()))))
 
 
 if __name__ == "__main__":
