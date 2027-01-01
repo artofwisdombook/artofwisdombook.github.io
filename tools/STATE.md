@@ -6158,3 +6158,21 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - NEITHER HAS A MEASURE AND NEITHER WILL GET ONE. They are the first two entries in the reading order of any pass,
   which is now: remedies (boosts, step) for a borrowed act, bridge last sentences for a borrowed object, then the
   rows, then the read.
+
+## 1 Jan 20:22 - the essence rule, the half-act rule, and the score-or-price test
+
+- THE ESSENCE'S SECOND HALF IS A CONSEQUENCE IN THE WORLD (Main, 1 Jan 20:21, from the gate's six-essence read). The
+  rule that stopped essences quoting traits produced a quieter version of the same fault: four of six male essences
+  in en_m42 took their second half from a trait, paraphrased as a cost - d6 (t1/t4/t9 in a row), d24 (t1 with the
+  wording moved), d30 (t4), d34 (t8). d19 is the standard and it was the one that had been the pure duplicate: "the
+  quiet that follows is the point" is a consequence no trait states. Also caught there: "goes to the person it was
+  always theirs" does not parse; it wants "the person it always belonged to".
+- A REMEDY MAY TAKE ITS SCENE FROM THE COLUMN; IT MAY NOT TAKE ONLY HALF OF THE CARD'S ACT. d06's female boost said
+  only "say one opinion out loud" - the saying, never the asking - while his performed both halves. The scene may
+  differ; the half may not.
+- THE OBJECT TEST IS SCORE OR PRICE. A number in a cell is either a score (10's scoreboard) or a price (01's written
+  figure). The board with the week's numbers on the wall behind her is a score; the moment it reads as a price it is
+  01's in a new envelope.
+- GATE ON final2 38ea8710 (superseded before it could ship): FAIL on exactly one cell - en_m42 chals m d30, three of
+  seven open "You will say" ([0], [2], [4]) against a cap of 2 - everything else clean, copy cut 0 of 972, 0 at
+  four. final3 must clear that cell as well as the essences, or it will fail on the same card.

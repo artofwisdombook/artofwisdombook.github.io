@@ -192,6 +192,30 @@ clearing its throat. The chals floor is absolute and does not look past the open
 The test that separates them is the one in the checks: is the repetition carrying meaning? A signpost does; a tic does
 not. A lane that cannot tell them apart will either leave a tic in or strip a signpost out.
 
+## The essence: the act in her voice, and the second half is a consequence
+
+The essence arrives from the traits and must not quote them - but the rule that fixed the quoting produced a second
+fault one level down: the essence took its SECOND HALF from a trait, paraphrased as a cost. Four of six male essences
+in en_m42 read that way on 1 Jan (d6, d24, d30, d34), each ending on the trait that describes her doing the thing
+rather than on anything that happens because she did it.
+
+THE STANDARD IS d19: "The paper leaves your keeping and goes to the person it was always theirs. After that you are no
+longer the only place it exists, and the quiet that follows is the point." The second half is a consequence in the
+world - the quiet afterwards - and no trait states it.
+
+So: the essence carries the act, and its second half is what HAPPENS because of the act. A trait paraphrased as a cost
+is the same fault as the trait quoted, one level quieter, and a reader meets it before anything else on the card.
+
+**A REMEDY MAY TAKE ITS SCENE FROM THE COLUMN; IT MAY NOT TAKE ONLY HALF OF THE CARD'S ACT.** Decan 06's female
+boost first said only "say one opinion out loud in the room where you formed it" - the saying, never the asking -
+while his cell performed both halves. The scene may differ between the columns; which half of the act the remedy
+performs may not.
+
+**THE OBJECT TEST IS SCORE OR PRICE.** When a cell carries a number, ask whether it is a score or a price. Decan
+10's object is the scoreboard; decan 01's is a written figure, the price she has decided on. A board with the week's
+numbers on it, on the wall behind her, is 10's. The moment the number reads as a price it is 01's again in a new
+envelope.
+
 ## Where a borrowed act and a borrowed object hide
 
 Neither has a measure and neither will get one. Both have a PLACE, and the place is what to read first.
