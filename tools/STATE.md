@@ -5773,3 +5773,17 @@ trait sentence is ruled a finding rather than a fault.
 - ar_m49 d4 chals[1] reads 0.600 on BOTH cuts (3 shared tokens of 6 hers and 4 his: 2x3/10), so the lane's 0.57 is
   a third tokenisation, not a boundary difference. The cell is not a copy on reading.
 - en_m53 CLOSED: served at 7c8261c2, out of the bridge block.
+
+## The copy measure is DIRECTIONAL - ruled, written into SPEC_SHAPE.md, measured on the two corrected files
+
+- Rule: his coverage inside hers. Tokens from two Arabic letters, every diacritic stripped INCLUDING THE KASRA
+  (common.words kept the feminine -i marker, so "انتظرتِ" and "انتظرت" were two tokens and the ending vanished),
+  his side needs three or more tokens, flag 0.60. Implemented as qa_leafdice.his_coverage / coverage, baseline
+  tools/coverage_baseline.json derived on the served tree at v695 (96 Arabic files, 43228 of 93050 cells at or
+  above 0.60 - the Arabic column really is largely his).
+- ON THE TWO CORRECTED FILES: ar_m49-a0bcb28f 35 of 969 over 0.60, worst 0.80; arz_m49-e711cdaf 50 of 969 over,
+  worst 0.75. Main's own run of the same idea gives 40 and 72 with worst 0.80 and 0.83 - the difference is
+  tokenisation on his side, and it is the number to settle before either file ships.
+- THE TWO FILES ARE NOT SHIPPED. Under the rule Main asked for they do not pass, and he said not to ship against
+  a leafdice number until the rule is written down. Written now; the four cells his lane is reading decide whether
+  the measure is too blunt or the registers are still his.

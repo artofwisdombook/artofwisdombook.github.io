@@ -8,6 +8,25 @@ from a memory of one decan.
 The sample it was derived from: app/content/ar_m20.json, arz_m20.json, en_m20.json, decan 27,
 her column only. That decan is the calibration cell for every rule below.
 
+## The copy measure is DIRECTIONAL (ruled 1 Jan 16:00, from Main's 15:57 finding)
+
+The fault is HIS SENTENCE SURVIVING IN HER COLUMN. So the measure asks one question: how much of his cell
+reappears inside hers? A symmetric dice asks a different question and gets the wrong answer, because she is
+usually the longer cell: his five tokens shared out of a union of ten reads 0.40 while his sentence sits whole
+inside her line. Every "0 of 972" produced by a symmetric measure is therefore a report about similarity, not
+about the fault.
+
+Definition, and it is the one the gate enforces:
+- his cell, every token of two letters or more (in Arabic the construction words - من، إن، ما، ده، زي - are two
+  letters and carry the sentence; the three-letter floor was the lenient cut in a different costume);
+- every diacritic stripped INCLUDING THE KASRA: common.words kept the feminine -i marker as its own token, so
+  "انتظرتِ" and "انتظرت" compared as different words and the ending, which is the entire fault, vanished;
+- his side needs at least three such tokens, otherwise the cell is not measured;
+- the score is the share of his tokens that reappear in hers, flag at 0.60.
+
+Her column must be written from her own description, so a cell at or above the flag is a fault whether or not
+her sentence is longer, more specific, or better than his.
+
 ## The one rule
 
 A reading is a specification of a person, not a story about one.

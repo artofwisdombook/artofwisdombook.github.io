@@ -175,3 +175,36 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+# THE DIRECTIONAL MEASURE (ruled 1 Jan 16:00, after Main's 15:57 finding). The fault is HIS SENTENCE SURVIVING IN
+# HER COLUMN, so the measure is the fraction of his cell that reappears inside hers - not a symmetric dice, which
+# rewards her for adding a clause: his five tokens shared out of a union of ten reads 0.40 while his sentence is
+# still whole inside her cell. Tokens are the Arabic letters with every diacritic stripped INCLUDING THE KASRA
+# (the feminine -i marker was surviving as its own token in common.words, so "انتظرتِ" and "انتظرت" compared as
+# different words and the ending - the entire fault - disappeared from the comparison). A token counts from two
+# letters, because in Arabic the construction words (من، إن، ما، ده، زي) are two letters and carry the sentence.
+# His side needs at least three such tokens or the cell is not measured. Flag at 0.60.
+COVER_MINLEN = 2
+COVER_MINCOUNT = 3
+
+
+def his_coverage(hers, his):
+    toks = _AR.findall(_MARKS.sub("", (his or "").lower()))
+    h = [t for t in toks if len(t) >= COVER_MINLEN]
+    if len(h) < COVER_MINCOUNT:
+        return None
+    m = _AR.findall(_MARKS.sub("", (hers or "").lower()))
+    return sum((Counter(h) & Counter(m)).values()) / float(len(h))
+
+
+def coverage(D, lang):
+    """{loc: coverage} over the prose leaves of one file, names excluded."""
+    out = {}
+    if lang not in ("ar", "arz"):
+        return out
+    for sec, loc, hers, his in pairs(D, lang):
+        v = his_coverage(hers, his)
+        if v is not None:
+            out["%s %s" % (sec, loc)] = v
+    return out
