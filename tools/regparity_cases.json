@@ -1,0 +1,151 @@
+{
+ "note": "Labelled regression set for tools/qa_regparity.py, from the reader's rulings on 1993 (cycle 09) at 02:20 on 1 Jan. divergent = the act survives in one register and dies in another; quiet = all three end without an act, which is agreement and must never be reported. The instrument is not wired anywhere until it reproduces all of these labels; a special case needed to pass one is a finding for Main, not code.",
+ "cycle": 9,
+ "file": "en_m09",
+ "cases": [
+  {
+   "decan": 27,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Arabic short (the scan missed it: لم)"
+  },
+  {
+   "decan": 33,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Arabic short"
+  },
+  {
+   "decan": 34,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Arabic short"
+  },
+  {
+   "decan": 28,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Egyptian short"
+  },
+  {
+   "decan": 15,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Egyptian short"
+  },
+  {
+   "decan": 0,
+   "slot": "work",
+   "label": "divergent",
+   "note": "English short"
+  },
+  {
+   "decan": 3,
+   "slot": "love",
+   "label": "divergent",
+   "note": "English short"
+  },
+  {
+   "decan": 7,
+   "slot": "love",
+   "label": "divergent",
+   "note": "English short"
+  },
+  {
+   "decan": 9,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Arabic short"
+  },
+  {
+   "decan": 9,
+   "slot": "love",
+   "label": "divergent",
+   "note": "English short"
+  },
+  {
+   "decan": 12,
+   "slot": "work",
+   "label": "divergent",
+   "note": "three-way"
+  },
+  {
+   "decan": 24,
+   "slot": "work",
+   "label": "divergent",
+   "note": "Egyptian short"
+  },
+  {
+   "decan": 25,
+   "slot": "work",
+   "label": "divergent",
+   "note": "three-way, worst"
+  },
+  {
+   "decan": 27,
+   "slot": "love",
+   "label": "divergent",
+   "note": "Arabic short"
+  },
+  {
+   "decan": 30,
+   "slot": "pressure",
+   "label": "divergent",
+   "note": "Egyptian short"
+  },
+  {
+   "decan": 32,
+   "slot": "pressure",
+   "label": "divergent",
+   "note": "English has an act the Arabic has not"
+  },
+  {
+   "decan": 8,
+   "slot": "work",
+   "label": "quiet",
+   "note": "all three quiet; Arabic read as act (nominal with و)"
+  },
+  {
+   "decan": 15,
+   "slot": "love",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 29,
+   "slot": "love",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 2,
+   "slot": "love",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 11,
+   "slot": "love",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 16,
+   "slot": "work",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 24,
+   "slot": "love",
+   "label": "quiet",
+   "note": "all three quiet"
+  },
+  {
+   "decan": 31,
+   "slot": "work",
+   "label": "quiet",
+   "note": "all three quiet"
+  }
+ ]
+}
