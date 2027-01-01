@@ -5535,3 +5535,19 @@ name strings (by construction), decans.json canonical names (a different 36-name
 ar vs arz (flags 48 of 48, useless), structural fingerprints (1 unique in 36), word-count correlation
 (0.94 across unrelated pairs). What was delivered instead: /downloads/decan-names-by-position.csv, 1,728
 rows, cycle x position x en/ar/arz names, for a reader to scan.
+
+## Correction of record: m49 is 1973, not 1987 (1 Jan 14:26)
+
+The v682 commit message says "en_m49 (1987)". It is 1973: cycleIndex(y) = ((y-4)%60+60)%60, cycles 40-59
+are 1964-1983, so cycle 49 is 1973, confirmed by m50 being 1974. The commit is already pushed and this repo
+never force pushes, so the record is corrected by this commit rather than by an amend: v682 shipped
+en_m49 (1973), decans 13-17 reordered in English to match the Arabic and Egyptian order.
+
+And the reason the fix exists, proved independently after the file was sent: a cycle-48 lane read all 48
+cycles name by name with the image field as a second witness and found no rotated block anywhere outside
+m49. So this was the only order fault in the book; the reorder closes the whole class and nobody needs to
+look for a second one.
+
+Also proved and to be said again when the reorder is reported: her card cannot be rotated against his
+inside a language, because the block is the unit - en_m49 d13 name.m and name.f are both "Waits Out The
+Noise". A whole-object move cannot separate a woman from her decan, which is what makes this fix safe.
