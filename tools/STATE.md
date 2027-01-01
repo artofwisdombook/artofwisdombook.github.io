@@ -5666,3 +5666,24 @@ describe the register, not a fault, and must never be quoted as copies.
 en_m22 (fb8d98a8) is 0 of 936 on all six leaf types and still blocked: one same-decan repeat, d27 chals[2] =
 d27 life.pressure, "somebody walked over your friend and you are still weighing it". Main's own scan at seven
 words found zero, so the two scans disagree on this cell and the cell is real in the file.
+
+## v693 - en_m22 live, the first register in the whole shape (1 Jan 14:52)
+
+Served a4613c76, sw v693. 1008 changed leaves against served, zero off the .f side; six-leaf row 0 of 936
+against his; zero same-decan shared sentences. This is the register the v686 revert took down, rebuilt whole.
+
+GATE CHANGES SHIPPED WITH IT:
+- qa_wholedup.py floors are SPLIT: same decan 3 words (the act is its own sentence and is often 5-6 words),
+  cross decan 7 words (short shared phrases there are the book's vocabulary). Baseline re-derived: 345 carried
+  across 51 registers.
+- qa_leafdice.py: a COPY measure in every language (her Arabic line is his with the gender ending moved - the
+  fault, not the register), with the identical-string count beside the dice count, and a UNIFORMITY number -
+  how many decans sit at the same value, printed at 18 or more. 36 of 36 at 1.00 is a copy; 36 of 36 at 0.40
+  is a register, and a max cannot tell them apart.
+
+I tried to produce the three counter-examples Main asked for (pairs where deleting the gender marking leaves
+two different sentences) and could not: every pair I opened at dice 1.00 in ar_m50 was his sentence with the
+ending moved. So the row fires in Arabic and the Arabic column of the queue list will be the longest part.
+
+OWED: the queue list (carried-debt, uniformity, Arabic columns) and the act rule. The contradiction line is
+behind them - a day, possibly not measurable.
