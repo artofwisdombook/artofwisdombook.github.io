@@ -5578,3 +5578,23 @@ NEXT JOB, not started: the act rule change. detail.life's last sentence may be t
 named; a no-act ending that names nothing still fails; print the silence count per register for work, love
 and pressure separately with the ratio; amend SPEC_SHAPE.md's life row. en_m19 is held until it lands and is
 the first register to test it against. Then the queue list with the pressure/frame/both column.
+
+## v685-v686, the spec fix, and en_m27 held (1 Jan 14:33)
+
+v686 shipped and served: en_m22 (802f352c) and ar_m22 (6e0e9e10), 540 leaves each, nothing off .f, sw v686.
+v685 never shipped: en_m27 failed the gate on six problems.
+
+THE PAGE, ANSWERED BY WALKING IT (v684, Arabic, born 15/7/1966, cycle 42): nothing is skipped. Order -
+opening, second pattern, use, cost, traits, chals, boosts, life (work/love/pressure), step, poll, offer, then
+ask, share, partner, daily, dbridge, bridge. SPEC_SHAPE.md's "skipped by the skip rule at line 800" was
+stale and is now amended (bcc2dfe) with the walked order and a paragraph saying it was stale and believed.
+
+en_m27 HELD, cells: d21 pressure.f 0.67 (recorded 0.27), d17 work.f 0.67 (0.37), d18 work.f 0.62 (0.26),
+d29 work.f 0.61 (0.33), d33 work.f 0.61 (0.24), plus 1 NEW essence repeat of a trait (blocking). The lane
+rewrote the traits and carried the old life cells' opening sentences into the new ones.
+
+NEXT: the act rule (detail.life may end on the act or the omission named; a no-act ending that names
+nothing still fails; print the silence count per register for work, love, pressure separately; amend
+SPEC_SHAPE.md's life row). It unblocks en_m19, ar_m19 (sha 015703a1) and arz_m19. Then the queue list with
+the carried-debt column and the page answer at its top. Also queued: the single ar_m46 "تدفعن" cell, for a
+lane to read rather than sweep.
