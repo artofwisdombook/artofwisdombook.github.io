@@ -4243,3 +4243,16 @@ the trait. Carried over: en_m21 29 at 0.40 / max 0.62 (recorded 38 / 0.62); arz_
 - 2005's full-pass list: the five worst remaining echoes (d7 love 0.62, d12 love 0.57, d14 work 0.57,
   d19 pressure 0.55, d25 pressure 0.55), plus five of six decans that got two cells with the same act twice,
   d32's three refusals in one decan, and d13 work against d24 work one cell twice in adjacent decans.
+
+## Register parity for the act: built, failed its test set, not wired (1 Jan 02:18)
+
+Main's test: five 1993 cells where the act dies in one register (d27 work ar, d33 work ar, d34 work ar,
+d28 work arz, d15 work arz). tools/qa_regparity.py compares the three registers per cell and flags
+disagreement. It flags 4 of the 5 - d27 work is missed because the Arabic negative particle "لم" is not in
+qa_acts.AR_NON - and 19 others of which some are the same class of error in the other direction ("ورقة
+التسليم ما زالت..." is a nominal sentence read as an act).
+
+Verdict: it measures something else, so it goes back and is wired nowhere. What it needs: the Arabic act
+reading built on verb shape (imperative morphology) plus a statement-particle list (لم، لن، قد، كان، سوف،
+إن، أن، ثم، لما) rather than the current particle-only list. That is the same weak half the act-families
+caveat flagged.
