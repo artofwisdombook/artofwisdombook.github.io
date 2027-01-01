@@ -4596,3 +4596,24 @@ Retrospective in that canonical cut, English, at 0.45 / mean of maxima, hers the
 and 16/0.35; 1968 1/0.29 and 18/0.34; 1971 8/0.32 and 9/0.30; 1988 12/0.34 and 25/0.35; 1984 3/0.27 and 9/0.31.
 His column runs 9 to 25 against her 1 to 12 - the shape the reader's convention gave too, so the queue does not
 move either way.
+
+## The Arabic imperative list, merged as a stopgap (1 Jan 03:18)
+
+The writing lane's list is filed at **tools/ARABIC_IMPERATIVES.md**, verbatim, with its three rules, its
+per-cycle history, both lists and its own warning. Its 161 forms are merged into qa_acts.py as
+`AR_IMP_LEX_LANE` (133 of them were not already there) so the two lanes stop growing two lists. **The merged list
+is a stopgap and the fallback is the work.** The labelled set still holds at **24 of 24** after the merge, and the
+unlabelled flags on the v645 bytes are still 2 (d0 love, d35 pressure).
+
+The lane's three rules: strip diacritics first (this tool already does); a first word of لا, ما or مت is a
+prohibition, but لا شيء is a noun phrase (this tool does NOT do this - the known لا gap, 63 cells across ten
+cycles); alef-initial form IV and 2fs present forms used as commands are instructions (this tool does this).
+
+**What the merge does not fix, in the lane's own words:** the list understates the Arabic act count on a new cycle
+by up to ten cells per slot, because there is no rule for a form nobody has seen, and each cycle brings new
+imperatives. That is why it stopped reporting an Arabic number on new cycles and reads the ratio off the aligned
+English instead, with the alignment declared as an assumption that is void if a translator ever touches one
+register alone.
+
+**The morning's job is the fallback, not a longer list:** a rule that decides about an unseen form. The merged
+list, the twenty-four labels and the لا gap are its test set.

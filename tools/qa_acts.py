@@ -215,6 +215,11 @@ def _ar_first(sentence):
     return out
 
 
+# The writing lane's list, merged 1 Jan 03:18 as a STOPGAP (see tools/ARABIC_IMPERATIVES.md). It grows by
+# about ten words a cycle and still understates a new cycle by up to ten cells per slot, because there is no rule
+# for a form nobody has seen. Merging stops the two lanes growing two lists; the fallback is the work.
+AR_IMP_LEX_LANE = set("""ابديي ابطيي ابعتي ابقي اتركي اتركيه اتركيها اتصلي اتفرجي اجبي اجعلي احتضني احضني احفظي احك احكي احكيه احكيها احملي احمليها اختاري اختصري اخرجي اخرجيها اخفضي ادخلي ادفعي ادفعيها ادي اديه اديها اديهم اذهبي ارجعي ارسلي ارفعي ارفعيه اريه اريها اريهم اسالي اساليه اساليها استعمليه اسمعيها اسهري اشكري اشكريهم اضبطي اضحكي اطرحي اطرقي اطفيي اطلبي اعرضي اعطي اعطيه اعطيها اعطيهم اغسلي اغلقي افتحيه افرغي اقريه اقريها اقريي اقرييه اقرييها اقعدي اقفي اقلبيه اكتبيه اكشفي اكملي البسي التقطي امسكي امشي املاي امليي املييها انتظري انظري انقلي اوصليها اوقفي ايتي تفقدي توقفي جففي حطيه حطيها حطيهم خبي خديه خذيه خذيها دعيه دعيها سلمي سميها سيبه شاهديه شيلي شيليها صافحي ضعيه ضعيها طفيه طلعيها ظلي عدي عديهم عديهما علقي فضي قصري قفي قللي قوليلها قوليه قوليها متقوليش مرري نادي نشفي هاتي هنيي ودعي وريه وريهالها وطي وقفي""".split())
+
 AR_NARRATIVE = ("ي", "ت", "ن")
 AR_SKIP_FIRST = set("""التي اللي الذي الذين هو هي هم هما هن انا انت انتم احنا نحن هذا هذه ذلك تلك فيه فيها
 عليه عليها منه منها له لها""".split())
@@ -236,7 +241,7 @@ def has_act_ar(text):
     first = words[i]
     if not first or first in AR_STATEMENT_OPEN or first in AR_SKIP_FIRST:
         return False
-    if first in AR_IMP_LEX:
+    if first in AR_IMP_LEX or first in AR_IMP_LEX_LANE:
         return True
     # THE ALEF AND TAA SHAPES, before the narrative skip: أعطيه، أعيديها، اذهبي، تدفعي
     if first.startswith("ا") and first.endswith(("ي", "يها", "يه", "يك", "وا")):
