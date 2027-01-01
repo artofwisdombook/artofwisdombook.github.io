@@ -5261,3 +5261,20 @@ its first six decans carries a 1.00 pair. **ar_m57 goes at the head of the trait
 On a column this completely mirrored the index certifies almost nothing: 394 of 396 at 0.40 means the column is a
 copy by construction, and the cross at 0.60 is the only instrument that can see a sentence moved rather than
 substituted.
+
+## v666 and v667: the name field closed (1 Jan 12:29)
+
+- **v666** twenty-eight more of her names across six English registers, 38 leaves all in name fields, plus
+  en_m10's casing.
+- **v667** en_m08's nine names, 9 leaves all `name/f` - the last of the pass. His column's five opener faults are
+  carried by the name-keyed fallback rather than surfaced.
+
+**The opener and floor baselines now fall back to the file name** after the sha lookup misses, so a card carries
+its recorded count across a sha change and only a NEW over-cap card blocks. That is what lets a nine-name edit
+ship without a full register repair, and it is the fifth check today to move from blocking on carried debt to
+blocking on new.
+
+**Where the book stands tonight:** four registers the app can serve without apology on the copy - 1999, 2005,
+1990 and 1966, and 1966 is the only one whole in all three languages at once. 2003 at 85 of 108 acts against a
+target of about 72. ar_m57 next in the trait queue at 356 of 396, worse than ar_m50 was. Six registers moved
+today; the thing that matters next week is that five checks now block on new rather than on carried.
