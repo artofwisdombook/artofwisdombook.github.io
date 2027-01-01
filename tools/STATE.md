@@ -4199,3 +4199,19 @@ Gate state at the end of 1 Jan: **lifetrait blocks** (ceiling 0.50 on a changed 
 recorded count, every flagged cell printed beside the trait). **Printing only**: the act ratio, act families,
 lifeprint, love partner. That is one blocking measure and four descriptions, which is about right - every
 threshold added tonight turned out to be a description except the one the reader's nine calibrated.
+
+## 2005 (m21) correction refused by the ceiling (1 Jan 02:11)
+
+- The 23-cell correction arrived and passed every proof: digests en bad11c0c / ar 7b12d6b1 / arz 9d357ee07a70
+  all match, 23 changed leaves per register, all her life cells, 17 decans, zero outside. The lane's base
+  file was the live one.
+- The gate refused: three baseline voids (arz opener card, arz sentdup 1, ar essdup 2 - all at recorded
+  counts) and three lifetrait CEILING problems - en_m21 0.62, arz_m21 0.60, ar_m21 0.50.
+- The rule bites because the ceiling applies to the whole changed file: 2005 improved from 38 cells at 0.40
+  and a 0.625 max to 29 and 0.62, but its pre-existing cells are still above 0.50, so no correction can ship
+  until its full pass.
+- Recommended fix, awaiting Main: store each cell's maximum in the baseline and apply the ceiling to cells
+  that are new or worse, not to cells that were already there. Then a correction ships with its pre-existing
+  debt named and no new 0.50+ echo can enter.
+- Tree: the three m21 files sit uncommitted in app/content awaiting that ruling. Nothing pushed; live is
+  aow-app-v644.
