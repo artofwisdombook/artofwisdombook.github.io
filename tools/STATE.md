@@ -4479,3 +4479,32 @@ the cells she scored.**
 
 One pattern that does survive both cuts: his column scores higher than hers in almost every cycle (1988 25 to
 12, 1968 18 to 1, 2005 24 to 9). Whatever the cut, his English opens on a trait line more often than hers.
+
+### Calibrated against the reader's sixteen (1 Jan 03:00)
+
+The bytes are hers: lifeprints en 73a4c869, ar ba46846e, arz 5d71f940 on the three 1987 files she read, all
+three matching. Her measure is a judgment, not a dice - she reads whether the first sentence names the trait's
+own place with one noun changed - so the two instruments are different and the question is whether this one
+separates her sixteen from the other ninety-two. **It does.**
+
+First sentence, dice against the decan's eleven traits, same column, words of three letters or more:
+
+- her sixteen: 0.46 to 0.71, median 0.57
+- the other ninety-two: median 0.35, maximum 0.56
+
+Sweep: at 0.46, 16 of 16 with 14 extra; at 0.48, 15 of 16 with 5 extra; at 0.52, 14 of 16 with 1 extra; at
+0.57, 10 of 16 with none. The knee is 0.48 to 0.52. **The threshold is Main's to set from that gap; nothing is
+wired and nothing blocks.**
+
+Filtering the function words first makes it worse, not better (14 extra becomes 45); recall instead of dice is
+worse too (25 extra). A symmetric-difference cap kills the positives. The plain dice on the first sentence is
+the cut.
+
+The extras are not obviously wrong: d25 love "The case is still under the bed and nobody has asked about it"
+against "The case stays under the bed with two things in it", and d14 work "The corner table is where the talk
+happens" against "Your flat is where the homework happens" both have the fault's shape. Her sixteen may not be
+exhaustive, and the extras want her eye rather than a label.
+
+**Third his-column observation, recorded under the same rule as the others.** His column opens on a trait line
+more often than hers in almost every cycle (1988 25 against 12, 1968 18 against 1, 2005 24 against 9). Not
+opened, not repaired, not a verdict until it has a labelled set behind it.
