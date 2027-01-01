@@ -4884,10 +4884,12 @@ was c472ef37. Arabic and Egyptian attach the object pronoun to the imperative - 
 قوليلهم، حطيها - and the closed lexicon held only the bare forms, so every cell with an attached pronoun scored as
 no-act and fell into the silence.
 
-**Consequences, in force from here:**
-- Every act count and every silence count produced before this is an undercount in ar and arz. **English is
-  unaffected** - the bug is Arabic morphology only. Do not adjust any threshold to compensate: the numbers were
-  wrong, the gate was not too tight.
+**Consequences, in force from here - corrected (Main, 10:20: the first version of this line was too broad):**
+- **It is not every ar/arz act count that is an undercount. It is every count taken with the reader's qa_acthead
+  before 10:16.** This tool's own Arabic reading already carried all twenty-two pronoun-attached forms as acts, so
+  its Arabic numbers were never affected and nothing measured with it needs re-running. English is unaffected in
+  any case - the bug is Arabic morphology in the reader's instrument only. Do not adjust any threshold to
+  compensate: the numbers were wrong, the gate was not too tight.
 - The declared-silence gate change is built on the NEW head list, and m19's split and silent cells are re-checked
   with it before they go in. With the fix, 26 r3 - previously declared over-band - sits at 9-10 of 36 per slot in
   every register, inside the band. That is how large the artefact was.
@@ -4904,3 +4906,14 @@ count has to be measured by the instrument that will enforce it.
 flagged at 0.40, and the COUNT is the number that blocks. The reader's instrument is a LOWER BOUND on that count
 rather than the gate itself, because it keeps every word but does not lemmatise - anyone reading the doc later
 needs to know which number they are looking at.
+
+## The instrument rule, for the lane doc (1 Jan 10:20)
+
+**The gate's instrument is the deploy lane's own; the reader's is a lower bound on it; and a declared number must
+be produced by the instrument that will enforce it.** That is the sentence that stops the next argument about
+which count is real. Written here in those words.
+
+26 r3 is not coming to the deploy lane: the reader read the twenty-six moved cells and returned not-yet - d13 and
+d18 still carry the same act in work and pressure, d24 is a weaker pair rather than a clean one, and the verb
+spread is say 24 and ask 16 of 81 heads, 49 per cent on two heads against the rulebook's third. It goes back to
+the lane that built it and is not in this queue.
