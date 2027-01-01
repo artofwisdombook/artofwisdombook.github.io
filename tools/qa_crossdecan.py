@@ -50,6 +50,23 @@ def cells_of(dec, kind, g):
             yield ("bridge", text)
 
 
+# A SHARED FRAME IS NOT A LIFT (1 Jan 18:02). The block rule alone flagged m d30 against m d32 on the final
+# en_m06 bytes: three of d30's challenges named d32, at a mean of 0.58, and every one of them was the same
+# construction - "The correctness will be yours and the company will not" against "The decision will be yours and
+# the blame will be yours" - with not one content word in common. A lift carries SUBJECT MATTER across; a shared
+# frame carries a sentence shape, which is the chals-template fault and is caught by its own row. So a block is a
+# lift only when its matched pairs share content words too: the real 11/33 block shares 2 to 6 of them per pair,
+# the d30/d32 frame shares none. Both are printed; only the lift blocks.
+_CONTENT_STOP = set("""will would can could shall should may might must been being does did have has had
+your yours yourself him his she her hers they them their its our this that these those there here which who whom
+whose when where why how and but then than because into over under again more most less least very just nor only
+own same also with without from about""".split())
+
+
+def _content(text, lang):
+    return {w for w in qa_leafdice.words_strict(text, lang) if len(w) >= 4 and w not in _CONTENT_STOP}
+
+
 CUT = 0.45          # low on purpose: the 11/33 pairs are rewritten, and the sixth sits at 0.31
 MIN_CELLS = 3       # one cell can echo; three of one card's cells naming the same decan is a block
 FLAG_MEAN = 0.50    # the mean of a block's best matches: calibrated on en_m06, where the real block reads 0.52
@@ -80,8 +97,43 @@ def blocks(data, lang, cut=CUT, min_cells=MIN_CELLS):
         if len(items) < min_cells:
             continue
         mean = sum(x[0] for x in items) / len(items)
-        out.append((g, kind, i, j, sorted(items, reverse=True), mean))
+        # how much subject matter the block actually carries across
+        shared = []
+        for d, label, t in items:
+            best = 0
+            for other in items:
+                if other[2] is t:
+                    continue
+                n = len(_content(t, lang) & _content(other[2], lang))
+                best = max(best, n)
+            shared.append(best)
+        content = sorted(shared)[len(shared) // 2] if shared else 0
+        out.append((g, kind, i, j, sorted(items, reverse=True), mean, content))
     out.sort(key=lambda r: -r[5])
+    return out
+
+
+def bridge_pairs(data, lang, cut=0.50):
+    """Bridges duplicated across cards. A BLOCK rule needs three cells naming the same decan, so a single
+    duplicated bridge slips through it: on the final en_m06 bytes d10's and d21's bridges were the same sentence
+    ('The quiet had to be booked, and sometimes it was cancelled' against '...booked in advance for years, and
+    sometimes the booking was cancelled') at 0.56, and the row read the file clean because one cell is not a
+    block. A bridge is written once per card and has no legitimate twin, so for bridges a single pair is enough."""
+    out = []
+    for g in ("m", "f"):
+        pool = []
+        for i in range(36):
+            t = ((data.get(str(i)) or {}).get("bridge") or {}).get(g) or ""
+            if t.strip():
+                pool.append((i, qa_leafdice.words_strict(t, lang), t))
+        for x in range(len(pool)):
+            i, wa, ta = pool[x]
+            for y in range(x + 1, len(pool)):
+                j, wb, tb = pool[y]
+                d = qa_copydice.dice(wa, wb)
+                if d >= cut:
+                    out.append((round(float(d), 2), g, i, j, ta, tb))
+    out.sort(reverse=True)
     return out
 
 
@@ -176,11 +228,13 @@ def main():
          "threshold: the sixth pair reads 0.31, under every cut we own." % (args.cut, 3))
     emit("")
     flagged = 0
-    for g, kind, i, j, items, mean in blocks(data, lang, args.cut):
-        mark = "**FLAG** " if mean >= 0.50 else ""
-        if mean >= 0.50:
+    for g, kind, i, j, items, mean, content in blocks(data, lang, args.cut):
+        lift = mean >= 0.50 and content >= 2
+        mark = "**FLAG** " if lift else ""
+        if lift:
             flagged += 1
-        emit("- %s%s d%d -> d%d, %s: %d cell(s), mean %.2f" % (mark, g, i, j, kind, len(items), mean))
+        emit("- %s%s d%d -> d%d, %s: %d cell(s), mean %.2f, %d content word(s) shared" %
+             (mark, g, i, j, kind, len(items), mean, content))
         for d, label, t in items:
             emit("  - %.2f %s: %s" % (d, label, t))
     emit("")

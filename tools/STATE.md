@@ -5931,3 +5931,25 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   its status drops automatically and it stops counting as good until a read records the new sha. The ship is not
   blocked - blocking would stop the partial corrections that reduce harm - but the label does not survive the
   edit. en_m06 prints as "certified on a DECAN READ: 0 - none" while the tree holds bytes nobody has read.
+
+## 1 Jan 18:07 - the sheet-act row, and why it cannot see a borrowed act
+
+- tools/qa_sheetact.py compares every cell against all thirty-six act lines in DECAN_SHEET.md (867c44af) and
+  reports, per decan, how many cells sit nearest a FOREIGN act. IT IS LOUD: 36 to 42 of every card's 54 cells name
+  a foreign act at 0.20 or above, because a life cell about a Tuesday resembles no act at all. Reported, never
+  blocking.
+- AND IT CANNOT SEE THE FAULT THAT ORDERED IT. The 28/09 case: "You moved first at a table where everybody was
+  waiting to see who would" scores 0.08 against d9's act, 0.08 against d32's and d11's - its nearest act is noise.
+  A borrowed act is carried in the card's OWN vocabulary by definition, which is exactly why every word measure
+  reads it clean; the sheet's forbidden list for d28 does not name d9 either, so the sheet would not have caught
+  it. The only instrument that catches a borrowed act is a reader holding the sheet, which is why Main asked the
+  fourth reader for it by name.
+- WHAT THE ROW IS GOOD FOR: a card drifting toward another decan's subject matter shows as a cluster - d28's
+  cells pointed at d1, d10, d12 and d25 at 0.34 to 0.43 - and the per-decan profile is a useful map for a lane
+  about to rewrite one. Keep it as a report.
+- BRIDGE DUPLICATES ACROSS CARDS are now their own row (qa_crossdecan.bridge_pairs, 0.50, blocking): the block
+  rule needs three cells naming the same decan, so a single duplicated bridge slipped through it. On the synth
+  bytes it fires three times at 0.50 to 0.51 (d6/d7, d2/d34 f, d23/d26 m) and the d10/d21 duplicate is gone. Those
+  three read as SHARED SHAPE rather than a duplicated event - a bridge has no legitimate twin, but "came back
+  years later" is a shape two cards can reach honestly, so whether shared shape blocks is Main's call and the row
+  stays blocking until he rules.

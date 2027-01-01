@@ -60,6 +60,12 @@ cycle and do not start a second one until the first is shipped.
    half arrives because it has somewhere to arrive from. This is a mechanism, not a reminder to be careful.
    Cause and symptom belong together: the second half goes missing on the first pass, and when it is missing
    the boost is where it hides.
+   AND AN EVENT IS NOT A CONSEQUENCE (Main, 1 Jan 18:04, from the lane's own closing line): "I wrote an event
+   into every one, but 'adds information' is a reader's judgment and my instruments only see words. If the read
+   finds bridges still costing a paragraph, the likely reason will be that I gave a card an event it does not
+   need rather than a consequence it earns." An event that does not follow from the card is as bad as a
+   restatement, and only a reader can tell them apart. The test is not "is there a new fact" but "does this card
+   produce this fact".
 8. **The bridge is a synthesis, not a concatenation** (Main, 1 Jan 17:42). The bridge is the one place in the
    card that speaks about the reader's PAST rather than their present, and it must be a sentence nobody else in
    the card has said - what the years have been like, in the past tense, in a voice the traits do not use. If a
@@ -172,6 +178,15 @@ means is that nobody has looked. The number of registers actually good is the nu
 read, and the target at the end of the thirty cycles is not "certified" but "certified on a decan read".
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
+
+## The direction of a containment measure hides inside a helper function
+
+Seventh instrument failure of 1 Jan, and the same species as the other six. The lane's essence-against-traits
+measure computed the share of the ESSENCE's words that reappear in the trait; the gate computes the share of the
+TRAIT's words that reappear in the essence. The trait is the copy - that is the ruling - so its zero was an
+inversion, and run the right way round it found the gate's three cells and two more. The symmetric dice before it
+divided by the union and rewarded the fault. Both were correct arithmetic on the wrong question. When a
+containment measure disagrees with the gate, check which way round it is asking before checking the data.
 
 ## The cross-decan row, and why it asks the question it asks
 

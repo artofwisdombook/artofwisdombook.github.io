@@ -1744,14 +1744,29 @@ def main():
             except (OSError, json.JSONDecodeError, ValueError):
                 continue
             _bl = qa_crossdecan.blocks(_dd, _lg)
-            _flag = [b for b in _bl if b[5] >= qa_crossdecan.FLAG_MEAN]
-            print("  %-9s %d block(s) of %d+ cells, %d flagged%s"
-                  % (_nm, len(_bl), qa_crossdecan.MIN_CELLS, len(_flag),
-                     ("  worst: " + ", ".join("%s d%d->d%d %s mean %.2f" % (b[0], b[2], b[3], b[1], b[5])
-                                             for b in _flag[:4])) if _flag else ""))
-            for _g, _kind, _i, _j, _items, _mean in _flag:
-                problems.append("%s: BLOCK LIFT - %s column, %s, d%d against d%d, %d cell(s) at a mean of %.2f - "
-                                "a decan carrying another decan's block" % (_nm, _g, _kind, _i, _j, len(_items), _mean))
+            # A LIFT OR A SHARED FRAME (1 Jan 18:02): a block that shares no content words with the decan it
+            # names is a sentence SHAPE, not subject matter - the chals-template fault, caught by its own row -
+            # and it prints without blocking. Only a block that carries content across blocks.
+            _flag = [b for b in _bl if b[5] >= qa_crossdecan.FLAG_MEAN and b[6] >= 2]
+            _frame = [b for b in _bl if b not in _flag]
+            print("  %-9s %d block(s) of %d+ cells: %d lift(s) blocked, %d shared frame(s) reported%s"
+                  % (_nm, len(_bl), qa_crossdecan.MIN_CELLS, len(_flag), len(_frame),
+                     ("  lifts: " + ", ".join("%s d%d->d%d %s mean %.2f content %d" % (b[0], b[2], b[3], b[1], b[5], b[6])
+                                              for b in _flag[:4])) if _flag else ""))
+            for _g, _kind, _i, _j, _items, _mean, _content in _frame:
+                print("    shared frame, not a lift: %s d%d->d%d %s, %d cell(s) at a mean of %.2f with %d content "
+                      "word(s) shared" % (_g, _i, _j, _kind, len(_items), _mean, _content))
+            # A BRIDGE HAS NO TWIN (1 Jan 18:04). The block rule needs three cells naming the same decan, so one
+            # duplicated bridge slipped through it on the final bytes: d10 and d21 both opened "The quiet had to be
+            # booked, and sometimes it was cancelled" at 0.56, and the file read clean because one cell is not a
+            # block. A bridge is written once per card and has no legitimate twin, so a single pair at 0.50 blocks.
+            for _bd, _bg, _bi, _bj, _bta, _btb in qa_crossdecan.bridge_pairs(_dd, _lg):
+                problems.append("%s: BRIDGE DUPLICATED across cards - %s column d%d and d%d at %.2f: %r against %r"
+                                % (_nm, _bg, _bi, _bj, _bd, _bta[:90], _btb[:90]))
+            for _g, _kind, _i, _j, _items, _mean, _content in _flag:
+                problems.append("%s: BLOCK LIFT - %s column, %s, d%d against d%d, %d cell(s) at a mean of %.2f "
+                                "sharing %d content word(s) - a decan carrying another decan's material"
+                                % (_nm, _g, _kind, _i, _j, len(_items), _mean, _content))
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
           "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
     for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:
