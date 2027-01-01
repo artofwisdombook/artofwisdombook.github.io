@@ -5551,3 +5551,30 @@ look for a second one.
 Also proved and to be said again when the reorder is reported: her card cannot be rotated against his
 inside a language, because the block is the unit - en_m49 d13 name.m and name.f are both "Waits Out The
 Noise". A whole-object move cannot separate a woman from her decan, which is what makes this fix safe.
+
+## v682-v684 shipped; the gate's coverage answered; the act rule is the next job (1 Jan 14:30)
+
+Shipped and served: v682 en_m49 reorder (bfdb3713; the commit message says 1987 and it is 1973 - corrected by
+6e9b8f0, no force push). v683 never shipped: ar_m22 failed the gate. v684 en_m53, the two caught cells
+(7c8261c2, sw v684).
+
+HELD, each on named cells:
+- en_m22: d4 work.f life cell 0.60 vs her own trait, worse than the 0.33 recorded; and d33 traits[3].f
+  passive with the reader as agent, "is needed by you".
+- ar_m22: d31 love.f 0.63 vs traits[9] - the life cell embeds her trait verbatim ("تقولين لنفسك بصوت عالٍ
+  إن هذا ليس شغلك").
+
+THE LIFE-CELL CEILING, as a fact about the gate: runs on ALL THREE slots (work, love, pressure), her column
+only, against her own eleven traits; blocks only when a cell is WORSE than its per-cell record in
+tools/lifetrait_baseline.json (143 files, keys "decan|slot"). Carried cells pass at their record - that is
+why en_m53's seven work cells at 0.60-0.69 did not block, and the register line prints max 0.69 (recorded).
+
+SECTIONS THE GATE READS: chals and boosts yes (copy index, identical cells, frames, join, passive, sentdup);
+essence and step yes (essdup, identical, acts); bridges yes (structure and identical-between-columns);
+themes and chalThemes names only; use and cost live in decans.json and are not seen per cycle; image was a
+presence check and is now DROPPED (2d50bb5) - it is not a rendered field.
+
+NEXT JOB, not started: the act rule change. detail.life's last sentence may be the act OR the omission
+named; a no-act ending that names nothing still fails; print the silence count per register for work, love
+and pressure separately with the ratio; amend SPEC_SHAPE.md's life row. en_m19 is held until it lands and is
+the first register to test it against. Then the queue list with the pressure/frame/both column.
