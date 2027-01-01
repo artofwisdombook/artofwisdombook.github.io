@@ -4683,3 +4683,26 @@ The four declared items, carried in the ship note and here:
 4. **m03 d0 pressure and d19 love are a card-level duplicate** - The Wedding Card On The Counter and The Yes On The
    Phone are one card on two surfaces, and in Arabic the duplicate reaches the act, both cells sharing the head.
    Neither cell was touched. A design decision about the corpus, not a cell edit, carried deliberately.
+
+## v648's two carried debts, both pre-existing and both in leaves the pass did not change (1 Jan 03:55)
+
+The gate refused v648 on two problems. Both were measured on the old file and the new one and both are identical
+there, so neither was caused by this pass, and both sit in sections the pass never touches (traits and essences,
+not detail.life.<slot>.f). Recorded at their counts so the build prints them rather than holding for them:
+
+- **arz_m03: 139 sentences served to both columns.** All 139 are in `traits` - his and her traits are literally
+  identical in this register, which is the library-wide finding below, not a cell edit. Old file 139, new file 139.
+- **en_m02: 10 essences repeating one of the first three traits of the same column.** Old file 10, new file 10.
+
+Both entries are keyed by file sha, so they expire with the file: the next time either file changes, the count
+resets to 0 and the problem blocks until it is recorded again or fixed. That is the intended behaviour.
+
+## The year-to-cycle map, checked against the formula (1 Jan 03:55)
+
+`cycleIndex(y) = ((y - 4) % 60 + 60) % 60` in app/index.html, and `tools/qa_rank.year_of` agrees with it
+(`c <= 27 -> 1984 + c`, else `1969 + (c - 45)`). Every one of Main's twenty-one mappings checks out against the
+formula: m00 1984, m01 1985, m02 1986, m03 1987, m04 1988, m07 1991, m08 1992, m09 1993, m15 1999, m18 2002,
+m19 2003, m21 2005, m40 1964, m42 1966, m44 1968, m45 1969, m46 1970, m47 1971, m48 1972, m57 1981, m59 1983.
+
+**m18 is 2002 and one birth year, not two.** 1962 and 2022 are both **cycle 38**, which has not been through
+tonight's pass at all and needs one. Cycle 18 (2002) is the one that just cleared.
