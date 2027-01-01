@@ -52,12 +52,16 @@ def pairs(D, lang):
 
 
 def measure(D, lang, cut=CUT):
+    """Per leaf type: n, over, same, worst, and the UNIFORMITY number (Main, 1 Jan 14:49) - how many decans
+    sit at the same dice value. A leaf type where all 36 decans read the same value is either a register in
+    perfect order or a column copied wholesale, and a max cannot tell those apart; the modal count can."""
     out = {}
     for sec, loc, hers, his in pairs(D, lang):
         if not hers.strip() or not his.strip():
             continue
         d = qa_copydice.dice(qa_copydice.words(hers, lang), qa_copydice.words(his, lang))
-        row = out.setdefault(sec, {"n": 0, "over": 0, "same": 0, "worst": 0.0, "at": ""})
+        row = out.setdefault(sec, {"n": 0, "over": 0, "same": 0, "worst": 0.0, "at": "", "vals": {}})
+        row["vals"][round(d, 2)] = row["vals"].get(round(d, 2), 0) + 1
         row["n"] += 1
         if d >= cut:
             row["over"] += 1
@@ -105,8 +109,15 @@ def main():
     for over, n, name, got, worst in rows:
         if files and name not in [os.path.basename(f)[:-5] for f in files]:
             continue
-        parts = "  ".join("%s %d/%d (%d same)" % (t, got.get(t, {}).get("over", 0), got.get(t, {}).get("n", 0),
-                                                   got.get(t, {}).get("same", 0)) for t in TYPES)
+        def unif(t):
+            v = got.get(t) or {}
+            vals = v.get("vals") or {}
+            if not vals:
+                return ""
+            val, n = max(vals.items(), key=lambda kv: kv[1])
+            return ", %d at %.2f" % (n, val) if n >= 18 else ""
+        parts = "  ".join("%s %d/%d (%d same%s)" % (t, got.get(t, {}).get("over", 0), got.get(t, {}).get("n", 0),
+                                                    got.get(t, {}).get("same", 0), unif(t)) for t in TYPES)
         print("  %-9s total %3d/%3d  worst %.2f at %s  | %s" % (name, over, n, worst["worst"], worst["at"], parts))
     return 0
 
