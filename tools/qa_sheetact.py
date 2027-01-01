@@ -25,11 +25,17 @@ import common, qa_copydice, qa_leafdice
 
 SHEET = os.path.join(HERE, "DECAN_SHEET.md")
 ACT_RE = re.compile(r"^\*\*The one act\.\*\*\s*(.+)$", re.M)
+# AN OBJECT BELONGS TO ONE DECAN THE SAME WAY AN ACT DOES (Main, 1 Jan 19:53): a card carrying a neighbour's
+# object is the same fault as a card performing a neighbour's act, and it is the cheaper check - the sheet writes
+# one object line per decan, so it is a comparison against one field rather than thirty-six acts.
+OBJ_RE = re.compile(r"^\*\*The object\.\*\*\s*(.+)$", re.M)
+FIELD_RE = {"act": ACT_RE, "object": OBJ_RE}
 HEAD_RE = re.compile(r"^## (\d\d) · ", re.M)
 
 
-def load_acts():
-    """{decan index: act sentence} from the sheet on main."""
+def load_acts(field="act"):
+    """{decan index: the act (or object) line} from the sheet on main."""
+    pat = FIELD_RE.get(field, ACT_RE)
     with open(SHEET, encoding="utf-8") as fh:
         text = fh.read()
     heads = [(m.start(), int(m.group(1))) for m in HEAD_RE.finditer(text)]
@@ -37,7 +43,7 @@ def load_acts():
     for n, (pos, num) in enumerate(heads):
         end = heads[n + 1][0] if n + 1 < len(heads) else len(text)
         block = text[pos:end]
-        m = ACT_RE.search(block)
+        m = pat.search(block)
         if m:
             acts[num] = m.group(1).strip()
     return acts
@@ -71,8 +77,8 @@ def cells(data):
                 yield i, "bridge.%s" % g, t
 
 
-def measure(data, lang, cut=0.0):
-    acts = load_acts()
+def measure(data, lang, cut=0.0, field="act"):
+    acts = load_acts(field)
     W = {d: qa_leafdice.words_strict(a, "en") for d, a in acts.items()}
     rows = []
     for i, label, text in cells(data):
@@ -93,20 +99,22 @@ def main():
     ap.add_argument("register")
     ap.add_argument("--decan", type=int, default=None)
     ap.add_argument("--cut", type=float, default=0.20)
+    ap.add_argument("--field", default="act", choices=("act", "object"))
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
     lang, cyc = args.register.split("_m")
     with open(os.path.join(os.path.dirname(HERE), "app", "content", "%s_m%02d.json" % (lang, int(cyc))),
               encoding="utf-8") as fh:
         data = json.load(fh)
-    acts = load_acts()
-    rows = measure(data, lang, args.cut)
+    acts = load_acts(args.field)
+    rows = measure(data, lang, args.cut, args.field)
     L = []
     L.append("# %s - each cell against all thirty-six act lines in the sheet" % args.register)
     L.append("")
-    L.append("The sheet carries 36 act lines; this asks, for every cell, which decan's act it sits nearest to. A cell "
-             "nearest to ANOTHER decan's act is a borrowed act or a badly written cell. Reported, not blocked: the "
-             "row is loud by construction and a reader separates the two.")
+    L.append("The sheet carries 36 %s lines; this asks, for every cell, which decan's %s it sits nearest to. A cell "
+             "nearest to ANOTHER decan's %s is a borrowed %s or a badly written cell. Reported, not blocked: the row is "
+             "loud by construction and a reader separates the two. An OBJECT belongs to one decan the same way an act "
+             "does, and the object field is the cheaper comparison of the two." % (args.field, args.field, args.field, args.field))
     L.append("")
     per = {}
     # (own decan, nearest foreign decan, score, label, text) - the order matters and a swapped pair here printed
@@ -114,7 +122,7 @@ def main():
     # moment. A dice cannot be 35; that was the only thing wrong with it.
     for i, foreign, score, label, text in rows:
         per.setdefault(i, []).append((foreign, score, label, text))
-    L.append("| decan | its own act is nearest for | cells naming a foreign act | worst foreign |")
+    L.append("| decan | its own %s is nearest for | cells naming a foreign %s | worst foreign |" % (args.field, args.field))
     L.append("|---|---|---|---|")
     total = {}
     for i, label, text in cells(data):
@@ -127,11 +135,11 @@ def main():
     for i in sorted(per):
         if args.decan is not None and i != args.decan:
             continue
-        L.append("## d%d - %d cell(s) nearer another decan's act" % (i, len(per[i])))
+        L.append("## d%d - %d cell(s) nearer another decan's %s" % (i, len(per[i]), args.field))
         L.append("")
         for foreign, score, label, text in sorted(per[i], key=lambda r: -r[1]):
             L.append("- **%.2f -> d%d** (%s) %s" % (score, foreign, label, text))
-            L.append("  - d%d's act: %s" % (foreign, acts.get(foreign, "")))
+            L.append("  - d%d's %s: %s" % (foreign, args.field, acts.get(foreign, "")))
         L.append("")
     text = "\n".join(L) + "\n"
     if args.out:

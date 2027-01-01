@@ -1973,6 +1973,32 @@ def main():
         hold = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hold_baseline.json"))
     except (OSError, json.JSONDecodeError):
         hold = {}
+    # A HOLD DIES WITH THE FILE IT WAS GRANTED ON (1 Jan 19:52). The entry for en_m42 was recorded at 30 problems
+    # against sha 27a3bfc7 - the template year, before the rebuild - and it went on swallowing new problems in a
+    # file that had been rewritten from end to end: the gate found 18 step-into-boost duplicates in the rebuilt file
+    # and showed seven, because the first thirteen were absorbed by a debt named on bytes that no longer exist.
+    # Same rule as the certification: an exemption is keyed to bytes, and a file whose bytes changed has not earned
+    # it. An entry whose sha does not match the file on disk is void and prints as void.
+    if hold:
+        _void = []
+        for _k in sorted(hold):
+            _v = hold[_k]
+            _sha = _v.get("sha") if isinstance(_v, dict) else None
+            if not _sha or "_m" not in _k:
+                continue
+            try:
+                _lg, _cy = _k.split("_m")
+                _now = file_sha(_lg, int(_cy))
+            except (ValueError, KeyError):
+                continue
+            if _now and _now != _sha:
+                _void.append((_k, _sha, _now))
+        for _k, _sha, _now in _void:
+            print("HOLD VOID: %s was held at %d problem(s) measured against sha %s, and this file is %s - the debt "
+                  "was named on bytes that no longer exist, so nothing is held for it"
+                  % (_k, int(hold[_k].get("problems", 0) if isinstance(hold[_k], dict) else hold[_k]), _sha[:12],
+                     _now[:12]))
+            del hold[_k]
     if hold:
         kept = []
         seen = {}
