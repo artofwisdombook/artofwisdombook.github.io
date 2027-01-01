@@ -5438,3 +5438,25 @@ Procedure, in order:
 4. Run the pressure line on the new files (all trait slots) and print cells / open3 / open4 / worst, plus
    the frame numbers per decan and per column.
 5. Gate, ship v676, verify served sha256 against the tree, check sw.js carries v676.
+
+## v676 - m06 (1990) ar and arz rebuilt on the current tree (1 Jan 14:08)
+
+Shipped aow-app-v676, HEAD 0f0fb29. Gate pass, 144 content files, 31 dates; ship verified 309 files.
+Served = tree: ar_m06 ed479c2fec0588d9, arz_m06 425873441fd87a76; sw v676.
+
+The diff that mattered, against the SERVED bytes (fetched before touching anything, ar 8c6b52ae /
+arz 09015f75 at 8efb33a): both files 3168 leaves, path set identical to served, exactly 396 changed
+leaves each, every one /<decan>/detail/traits[N]/f, nothing outside that shape, no male cells, no added or
+removed path. Cross-column copy index traits 206/396 -> 0 (ar) and 120/396 -> 0 (arz) at 0.80, identical
+0/864. Boosts 51/108 (ar) and 29/108 (arz) are unchanged from the served files - the book's own shared
+action lines, not this ship.
+
+Pressure on the shipped files: ar 0 cells / 0 open3 / 0 open4 / worst 0.38; arz 0 / 0 / 0 / 0.29.
+
+Frame numbers, her column, per decan: ar 'قولي لأحد إنك' 7 decans (boosts.f) max 1; arz 'قولي لحد انتي'
+7 decans (boosts.f) max 1; en 'and you will' 29 decans (chals.f), max 5 in one decan - the shipped v662
+English, untouched tonight, and the one frame number here that is still a column-level fault. Queued for
+Main's next look at 1990's English.
+
+Rejected on sight, per Main: 23d477c5 and 31ba57b1 (built on a v623 base, 289 and 288 stale leaves outside
+traits). If they arrive by any route, do not ship them.
