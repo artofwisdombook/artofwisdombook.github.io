@@ -4991,3 +4991,47 @@ for one, and the sha is the only thing that settles it.
 
 **Do not declare 5 and do not declare 23.** The declaration goes in against the revision that ships, measured by
 this instrument, once Main confirms which m19 bytes the reader read.
+
+## 2003 ships as v655, and the declaration measured on the served file (1 Jan 11:03)
+
+The reader's five and my twenty-three were the same register before and after the repair: it read **108 acts,
+0 silent on dc482077**, which is the old 2003 that was live, and this instrument reads **23 silent on e9229f84**,
+which is the new build and differs from it in all 108 cells. No conflict, and the served-vs-tree check closed it.
+
+Shipped v655, HEAD ac56d8d. Served and verified byte for byte: en **e9229f84**, ar **1c312aea**, arz
+**1c7593af**; sw.js carries aow-app-v655. Gate passed with **32 held** at their recorded counts (en_m09 2,
+en_m42 30) - carried, printed, not waived.
+
+**The declaration: 85 acts of 108, 23 situation cells (work 8, love 8, pressure 7), against the 72 target.**
+Measured on the served file with the instrument that enforces it. Improved, not finished, and the ship note says
+both numbers.
+
+**The version number went backwards - v656 (the lane's ar_m51) to v655.** The label in Main's instruction
+predated the lane's ship, and I shipped the label without stopping to check the live constant. Harmless in the
+code (sw.js uses V only as a cache name and deletes every cache that is not V; nothing compares the numbers) but
+the history now reads 656 then 655. Offered Main a re-ship as v657, one constant, no content; not done without
+their word.
+
+## The ar and arz corpus listing: the Arabic instrument is wrong in both directions (1 Jan 11:00)
+
+Every first token of every last sentence of every her cell, 5,184 cells in each register; my re-derivation of
+the decision path agrees with the module on all of them, so the listing is faithful.
+
+**False acts: ar 48, arz 72.**
+- *Particles fused to the next word:* وفي 26 (ar_m08 d0 work), واللي 2, وهي 2, والليل, والباقي. The particle
+  strip only removes a bare و/ف/ثم, so a fused وفي survives, ends in ي, and the feminine shape reads it as an act.
+- *Definite nouns:* الكرسي 5, الصينيه 2, الكراسي 2, الليل, الليله, الدليل, الصواني, الاسيله, العايله, الطواري
+  (16 cells in ar; 20 in arz, adding الميه, العربيه, الحكايه, العيله). **AR_IMP_ALEF (the pattern with the ال
+  exclusion) and AR_ALEF_NOUN are defined at lines 206 and 209 and never referenced** - the alef test in
+  has_act_ar is a bare startswith("ا"), so the article is not excluded anywhere.
+
+**False silents: ar 6** (ابق, ابلعيهن, اذهب, ار, اعطه, اغلق), **arz 8** (اديهوله, اسالهم, املاها, اتبص, اقرا,
+اتباعت, اتدلت). اغلق is absent from both lexicons while اقفل is present: the same shape gap as the say/tell
+boundary.
+
+**The pronoun check, before anything goes on a stop-list: the ال bucket is not all nouns.** البسيه, البسي,
+التقفي, التفتي, القي are imperatives that only look definite because _ar_first folds أ to ا, so ألبسي becomes
+البسي. A blanket "starts with ال is a noun" rule would cost five real acts to buy sixteen false ones. The fix
+must name the noun stems, not the article.
+
+No count moved tonight: the declaration is English. Nothing changed in the instrument pending Main's word.
