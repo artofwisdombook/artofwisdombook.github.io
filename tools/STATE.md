@@ -4215,3 +4215,16 @@ threshold added tonight turned out to be a description except the one the reader
   debt named and no new 0.50+ echo can enter.
 - Tree: the three m21 files sit uncommitted in app/content awaiting that ruling. Nothing pushed; live is
   aow-app-v644.
+
+## The ceiling goes per cell (1 Jan 02:13, Main's approval)
+
+Rule now: the lifetrait ceiling applies to cells that are NEW or WORSE than the maximum recorded for that
+cell at the last ship, never to cells that were already above the line. The baseline stores every cell's
+maximum (seeded from HEAD's bytes, so the record is what is live, not what is pending in the tree). A
+changed file prints its carried-over debt every build: "CARRIED OVER: N cell(s) at 0.40 or above and a max
+of X, both from before this change (recorded N2 and X2) - carried debt, not a pass".
+
+2005's correction under the new rule: one cell blocks - en_m21 d25 work.f, 0.50 against her trait "You count
+what came in before you hear how it went", up from 0.40. The correction's own replacement sentence restated
+the trait. Carried over: en_m21 29 at 0.40 / max 0.62 (recorded 38 / 0.62); arz_m21 8 / 0.60 (recorded 10 /
+0.62); ar_m21 3 / 0.50 (recorded 3 / 0.50). Three baseline voids to re-key when it ships.

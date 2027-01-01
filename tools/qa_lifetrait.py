@@ -46,5 +46,7 @@ def measure(data, lang):
     if not best_all:
         return None
     vals = [b[0] for b in best_all]
+    # per cell, so the ceiling can tell a pre-existing echo from one the change introduced
+    cellmap = {"%d|%s" % (b[1], b[2]): b[0] for b in best_all}
     return {"mean": sum(vals) / len(vals), "over": sum(1 for v in vals if v >= THRESHOLD),
-            "cells": len(vals), "worst": sorted(best_all, reverse=True)[:5]}
+            "cells": len(vals), "worst": sorted(best_all, reverse=True)[:5], "cellmap": cellmap}

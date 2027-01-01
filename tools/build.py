@@ -996,16 +996,40 @@ def main():
         changed = (rec.get("digest") != fp) and not held_here
         top = got["worst"][0][0]
         marks = []
-        if changed and top >= qa_lifetrait.CEILING:
-            problems.append("%s: a life cell at %.2f against her own trait (ceiling %.2f) - %s"
-                            % (name, top, qa_lifetrait.CEILING,
-                               "a file not yet recorded" if not rec else "changed since its last ship"))
+        # THE CEILING IS PER CELL AND APPLIES TO WHAT THE CHANGE DID (Main, 1 Jan 02:12). A file-level
+        # ceiling could only be satisfied by doing a year's full pass, which blocks every correction; and a
+        # correction that removes 23 cells of his text from her column is exactly what has to be shippable.
+        # So: a cell that is NEW or WORSE than the maximum recorded for that cell at the last ship blocks,
+        # whether it is 0.50 or 0.51. A cell that was already above the line is carried debt: it prints,
+        # every time, with the count and the worst cell, and it never passes silently.
+        rec_cells = rec.get("cells") or {}
+        new_or_worse = []
+        for key, val in (got.get("cellmap") or {}).items():
+            if val < qa_lifetrait.CEILING:
+                continue
+            was = rec_cells.get(key)
+            if was is None or val > float(was) + 1e-9:
+                new_or_worse.append((val, key, was))
+        if changed and new_or_worse:
+            for val, key, was in sorted(new_or_worse, reverse=True):
+                decan, slot = key.split("|")
+                problems.append("%s d%s %s.f: a life cell at %.2f against her own trait (ceiling %.2f) - %s"
+                                % (name, decan, slot, val, qa_lifetrait.CEILING,
+                                   "new since its last ship" if was is None
+                                   else "worse than the %.2f recorded there" % float(was)))
             marks.append("CEILING")
         if rec and not held_here and got["over"] > int(rec.get("over40", 0)):
             problems.append("%s: %d cell(s) at %.2f or above against her own traits, up from %d at its last "
                             "ship - a rewrite added echoes" % (name, got["over"], qa_lifetrait.THRESHOLD,
                                                                int(rec.get("over40", 0))))
             marks.append("GROWTH")
+        carried = [k for k, v in (got.get("cellmap") or {}).items() if v >= qa_lifetrait.CEILING]
+        if changed and rec and carried:
+            worst_carried = max(got["cellmap"][k] for k in carried)
+            print("  %-7s CARRIED OVER: %d cell(s) at %.2f or above and a max of %.2f, both from before this "
+                  "change (recorded %d and %.2f) - carried debt, not a pass"
+                  % (name, got["over"], qa_lifetrait.THRESHOLD, top,
+                     int(rec.get("over40", 0)), float(rec.get("max") or 0)))
         print("  %-7s mean %.2f, %d of %d at %.2f or above, max %.2f%s%s"
               % (name, got["mean"], got["over"], got["cells"], qa_lifetrait.THRESHOLD, top,
                  "" if not rec else (" (recorded %d)" % int(rec.get("over40", 0))),
