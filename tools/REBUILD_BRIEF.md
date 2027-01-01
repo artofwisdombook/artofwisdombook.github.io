@@ -179,6 +179,25 @@ read, and the target at the end of the thirty cycles is not "certified" but "cer
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
 
+## Two more instrument lessons, and the one that has no measure at all
+
+NINTH: A PATTERN'S COVERAGE IS A CLAIM ABOUT THE LANGUAGE, AND IT IS ALWAYS NARROWER THAN THE CLAIM THE LANE
+THINKS IT IS MAKING. The lane's passive row matched "given up by you" only when the participle ended in -ed or
+-en, so it caught "explained by you" and missed every irregular - given, taken, kept, made, allowed, said - and
+eight cells sat in his traits through two reports of zero. The pattern now covers any auxiliary plus up to two
+words plus "by you", and it runs on the whole file rather than on the cells just touched. THE TEST IS TO RUN THE
+ROW ON A FILE YOU KNOW IS BAD. The stock-phrase row written the same evening fired 22,745 times on "you know what
+the" and "write down what you" and had to be demoted to a report - a rule is not learned until it catches you.
+
+EIGHTH, AND THE ONLY ONE THAT ENDS IN "THERE IS NO MEASURE FOR THIS": THE BORROWED ACT IS A READER'S QUESTION AND
+IT STAYS IN EVERY READ. On en_m06 decan 28 carried decan 09's act in three cells and not one word was copied from
+09 - "You moved first at a table where everybody was waiting to see who would" scores 0.08 against 09's act,
+because the card's own vocabulary is the vehicle and the act is what the card DOES. No lexical instrument can see
+it, and the sheet does not help either: 28's entry names 27, 29, 30 and 05 and never 09. So every blind read asks,
+by name, whether any card performs an act that belongs to another decan. `qa_sheetact.py` reports which other
+decan a card's cells drift toward - useful as a map of a card losing its own subject matter, and its silence
+proves nothing.
+
 ## The direction of a containment measure hides inside a helper function
 
 Seventh instrument failure of 1 Jan, and the same species as the other six. The lane's essence-against-traits

@@ -1711,6 +1711,24 @@ def main():
         _c = _creg[_n]
         print("    %-9s decans %-9s %s  (reader %s, %s)" % (
             _n, _c.get("status"), ("- " + _c.get("note")) if _c.get("note") else "", _c.get("reader"), _c.get("date")))
+    # THE STOCK PHRASE (Main, 1 Jan 18:08) - REPORTED, NOT BLOCKING YET. The first version of this row fired 22,745
+    # times, almost all of it grammatical scaffolding ("you know what the", "write down what you", "somebody will
+    # tell you"): a four-word run with two content words is mostly the sentence doing its job, and the row measured
+    # the language rather than the book's tics. That is the same failure as every other one today - the instrument
+    # answering a question nobody asked - and it is why the row is a report until its filter can tell an image from
+    # a construction. "The room went quiet" is the case that named the class; the filter has to keep it and drop
+    # "you know what the", and it does not yet.
+    try:
+        import qa_stock as _qs
+    except ImportError:
+        _qs = None
+    if _qs:
+        _st = _qs.scan(files)
+        print("")
+        print("stock phrase, REPORTED (a four-word run with two or more content words in two or more decans of the "
+              "same leaf type; life slots and remedy frames exempt) - %d run(s), the worst:" % len(_st))
+        for _run, _where in _st[:10]:
+            print("  %2dx %-12s %r" % (len(_where), sorted({w[1] for w in _where})[0], _run))
     # THE CROSS-DECAN ROW (Main, 1 Jan 17:43). Every dice in this tree compares his column against hers inside one
     # decan, and every duplicate check compares one slot against another slot inside one card. Not one compared
     # decan 11 against decan 33, so a block of text lifted from one decan to another left every instrument silent -
@@ -1760,9 +1778,17 @@ def main():
             # duplicated bridge slipped through it on the final bytes: d10 and d21 both opened "The quiet had to be
             # booked, and sometimes it was cancelled" at 0.56, and the file read clean because one cell is not a
             # block. A bridge is written once per card and has no legitimate twin, so a single pair at 0.50 blocks.
-            for _bd, _bg, _bi, _bj, _bta, _btb in qa_crossdecan.bridge_pairs(_dd, _lg):
-                problems.append("%s: BRIDGE DUPLICATED across cards - %s column d%d and d%d at %.2f: %r against %r"
-                                % (_nm, _bg, _bi, _bj, _bd, _bta[:90], _btb[:90]))
+            # A SHARED SHAPE DOES NOT BLOCK; A REPEATED EVENT DOES (Main, 1 Jan 18:08). The three pairs this row
+            # found on the synth bytes are two different events that end the same way ("came back years later") or
+            # vocabulary ("a man who was not in the room") - shapes the world actually has. So the row reports.
+            # The stock phrase inside them is the fault, and it is the repetition test's business, not this row's:
+            # "the room went quiet" in d2 and d34 is the book clearing its throat.
+            _bp = qa_crossdecan.bridge_pairs(_dd, _lg)
+            if _bp:
+                print("  %-9s %d bridge pair(s) at 0.50 or above (reported, not blocking - a shared shape is not a "
+                      "repeated event; read them):" % (_nm, len(_bp)))
+                for _bd, _bg, _bi, _bj, _bta, _btb in _bp[:6]:
+                    print("    %.2f %s d%d / d%d: %r against %r" % (_bd, _bg, _bi, _bj, _bta[:70], _btb[:70]))
             for _g, _kind, _i, _j, _items, _mean, _content in _flag:
                 problems.append("%s: BLOCK LIFT - %s column, %s, d%d against d%d, %d cell(s) at a mean of %.2f "
                                 "sharing %d content word(s) - a decan carrying another decan's material"

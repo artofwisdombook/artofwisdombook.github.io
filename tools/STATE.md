@@ -5953,3 +5953,24 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   three read as SHARED SHAPE rather than a duplicated event - a bridge has no legitimate twin, but "came back
   years later" is a shape two cards can reach honestly, so whether shared shape blocks is Main's call and the row
   stays blocking until he rules.
+
+## 1 Jan 18:12 - the gate passes on 19e474b9, and my own stock-phrase row failed its own test
+
+- GATE: PASS on en_m06 19e474b9 (261,347 B). copy cut 0 of 972, 0 opening at four (10 at three), worst 0.59 at
+  life 24.work, and the cut reads the file rather than returning a null (first three tokens "you would rather").
+  lifetrait mean 0.34, 25 of 144 at 0.40, max 0.52 - all under the 0.60 ceiling. Cross-decan: 0 lifts, 2 shared
+  frames (d30->d32 chals at 0.58, d2->d23 traits at 0.50, both with 0 content words shared). Bridge pairs: 2 at
+  0.50-0.51 (f d6/d7, m d23/d26), reported not blocking, and d2/d34's "the room went quiet" is gone. Coverage
+  ratchet 144 at or below record, 0 worse. Passives 0 - the eight irregulars the lane found by running its row on
+  the whole file instead of on the cells it had touched. Certification: en_m06 demoted (certified on d748cf40,
+  tree holds 19e474b9), so the DECAN READ count reads 0 until a read records this sha.
+- MY STOCK-PHRASE ROW FAILED ITS OWN TEST AND IS NOW A REPORT. The first version fired 22,745 times on
+  grammatical scaffolding - "you know what the", "write down what you", "somebody will tell you" - because a
+  four-word run with two content words is mostly the sentence doing its job. A generic-word filter cut it to
+  21,648, which is still the language rather than the book. The case that named the class, "the room went quiet"
+  in d2 and d34, is exactly the kind of thing the row must keep, and no filter built tonight separates it from
+  "you know what the". Reported until one does; STATE says so, because a row that fires 21,648 times is not a row.
+- THE NINTH LESSON, from the lane's passive hole (-ed/-en participles missing every irregular: given, taken,
+  kept, made, allowed, said): A PATTERN'S COVERAGE IS A CLAIM ABOUT THE LANGUAGE, AND IT IS ALWAYS NARROWER THAN
+  THE CLAIM THE LANE THINKS IT IS MAKING. The test is to run it on a file you know is bad - which is what the
+  stock row just failed, in public, one message after I wrote the rule down.
