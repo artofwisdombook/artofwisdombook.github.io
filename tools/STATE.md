@@ -4850,3 +4850,29 @@ boundary and it fails silently in whichever direction it is wrong.
 
 Queue after that: 1992's d2 work (drafted, not applied - see below), the ar reconciliation number, 2010's cycle 26,
 ar_m51 d23/d32.
+
+## v654: 1992's d2 work (1 Jan 09:36)
+
+Shipped and verified live (served sw.js aow-app-v654, en_m08 served sha 53a4be73aebace98). The cell was
+"You stay there for people, and the work moves because of it. When it ends is on no calendar. See who stayed the
+extra hour." and is now **"The rota goes up with no hour beside your name. Put the hour you leave on it before
+the shift starts."** Trait 7 is "Everyone hears that you are there, and no one hears until when" - trait 6 is the
+dropping - so the act makes the hidden fact into something she can do rather than inverting it. Its five opener
+faults and eight cross-column duplicates are his column, identical before and after, recorded at their counts
+keyed by file sha.
+
+## The order inside the gate change: lexicon first (1 Jan 09:36)
+
+Measured m19's silence with the gate's own instrument before touching the gate: **work 8, love 7, pressure 5 -
+twenty of 108, against the reader's 10/8/9 - twenty-seven.** Seven cells read as acts here that the reader reads
+as silent, and the cause is the short English lexicon, not the file. **A declared silence count is only
+meaningful against an instrument that agrees with the reader about what an act is**, so the corpus lexicon pass
+comes first and the declaration second. m19 is out of the tree; its bytes are in /downloads.
+
+**2003 ships as v655**, not v654 - v654 went to the 1992 cell while that message was in flight.
+
+Queue for the next run: (1) the corpus lexicon pass - every first token of every life cell in the library minus
+the known ones, printed as the unknown bucket, added once - and the re-issued digests; (2) the gate change, with
+m19's declared split 10/8/9, the band 25 to 40 per cent, every non-declared cell ending on an act, and every
+silent cell printed with its sentence; (3) 2003 as v655 with Main's six note items; (4) the ar reconciliation
+number (196 against 5); (5) 2010's cycle 26 and ar_m51 d23/d32.
