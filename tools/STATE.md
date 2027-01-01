@@ -5420,3 +5420,21 @@ Provenance of my 68 / 295: commit 1bad220, clean tree, glob app/content/*_m[0-9]
 
 Queue consequence: en_m06 stays, at 0.58 and 29 cells, and it is not the worst - en_m20 0.78 and en_m40
 0.74 are worse and untouched. Still HOLD on fixing any register until Main says go.
+
+## Next: 1990 ar_m06 / arz_m06, diffed against SERVED (1 Jan 14:05)
+
+Main's instruction for when they arrive: diff against the SERVED ar_m06 and arz_m06, not the lane's
+checkpoints and not its tree - its base was old, so a field that changed after its checkout could revert
+silently while every traits.f leaf still looks right. Show that the only differences from the served files
+are /<decan>/detail/traits[N]/f; if anything else moved, stop and report it before shipping. Then ship
+1990 as v676 with the gate and served-bytes verification as usual.
+
+Procedure, in order:
+1. sha256 the three arriving files against the shas Main gives; assert each.
+2. Fetch the SERVED ar_m06 and arz_m06 and the served en_m06 (app/content/*_m06.json) and keep them as
+   the base - not the tree copy, in case the tree has moved since.
+3. Walk both sides to leaf paths; assert identical path sets; list changed paths; every one must match
+   ^/<decan>/detail/traits\[N\]/f$; zero /m cells; report any added or removed path as a stop.
+4. Run the pressure line on the new files (all trait slots) and print cells / open3 / open4 / worst, plus
+   the frame numbers per decan and per column.
+5. Gate, ship v676, verify served sha256 against the tree, check sw.js carries v676.
