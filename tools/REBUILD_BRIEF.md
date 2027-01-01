@@ -139,6 +139,17 @@ The general shape, and it has cost this project more than any single measure: **
 only when you have looked at the whole of it, not at the part you edited.** Strip one channel and the others stay
 open. Check the stripped artifact, not your edit of it.
 
+## What the blind read found, and the two things to watch
+
+The first blind read (en_m06, 36 of 36 against an independent reader) found the failure the next thirty cycles are
+most likely to repeat: **the act's second half goes missing.** Three cards carried it only in a boost - decan 05's
+"she says where she stands" and decan 07's "she says how long the stay is for" sat in the boost rather than in the
+act, and decan 10 gave the need to be watched but never the taking of the last seat. The act is one act with two
+halves - what she does and what it costs or settles - and the second half is the one that gets dropped.
+
+And: **the bridge is not where the act lives.** In all thirty-six cards the bridge decided nothing, because it is
+assembled from the card's own opening traits and can only restate them.
+
 ## Shipping
 
 One handover per cycle: all three registers, one message, three served digests in the report. The
