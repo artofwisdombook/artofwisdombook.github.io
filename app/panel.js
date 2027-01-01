@@ -34,6 +34,14 @@
     }
   };
 
+  /* THE REGISTER THE READER CHOSE, not the language they typed in (Main, 1 Jan 13:37). The app's state.lang is
+     'en', 'ar' or 'arz'; this used to collapse the two Arabic registers into one, so an MSA reader got Egyptian
+     suggested questions and an Egyptian reader got MSA ones. */
+  function L() {
+    var l = S.hook.lang && S.hook.lang();
+    return l === 'en' ? 'en' : (l === 'arz' ? 'arz' : 'ar');
+  }
+
   /* ---------- refusal triggers, checked before any scoring ---------- */
   var REF = {
     en: {
@@ -49,6 +57,12 @@
       outside: ['مرض', 'مريض', 'دكتور', 'دوا', 'دواء', 'عمليه', 'عملية', 'سكر', 'سرطان', 'اكتئاب', 'حامل', 'قضيه', 'قضية', 'محامي', 'قانوني', 'سهم', 'اسهم', 'أسهم', 'بيتكوين', 'بيحبني', 'بيحبني ولا', 'بيكرهني', 'بتفكر فيا', 'الطقس', 'رئيس', 'انتخابات']
     }
   };
+
+  /* The Egyptian register answers with the same triggers as Arabic, and the MSA reader needs the MSA forms of
+     the same sentences - a distress line typed in فصحى missed every Egyptian spelling in the list. */
+  REF.arz = REF.ar;
+  REF.ar.distress = REF.ar.distress.concat(['الانتحار', 'أنهي حياتي', 'انهي حياتي', 'أؤذي نفسي', 'اؤذي نفسي',
+    'أريد أن أموت', 'اريد ان اموت', 'إيذاء نفسي', 'ايذاء نفسي', 'لا أريد العيش', 'لا اريد العيش']);
 
   /* ---------- frames ---------- */
   var FRAMES = {
@@ -90,6 +104,14 @@
       { t: 'conflict', q: 'I have to give someone difficult feedback. How do I do it?' }
     ],
     ar: [
+      { t: 'work', q: 'عملي فقد طعمه. ما أول شيء أغيّره؟' },
+      { t: 'people', q: 'علاقة في حياتي صمتت. هل أتواصل، وكيف؟' },
+      { t: 'decide', q: 'أقف عند قرار وأؤجّله. من أين أبدأ؟' },
+      { t: 'tired', q: 'أنا منهك وكل شيء يبدو أكبر من طاقتي. ما الذي أتركه؟' },
+      { t: 'start', q: 'أبدأ أشياء كثيرة ولا أُكملها. ما الحل؟' },
+      { t: 'conflict', q: 'عليّ أن أقدّم لشخص ملاحظة صعبة. كيف أفعلها دون أن أُفسد الأمر؟' }
+    ],
+    arz: [
       { t: 'work', q: 'شغلي بقى مالوش طعم. أغير إيه الأول؟' },
       { t: 'people', q: 'علاقة في حياتي سكتت. أتواصل، وإزاي؟' },
       { t: 'decide', q: 'أنا واقف عند قرار بستمر أأجله. أبدأ منين؟' },
@@ -217,8 +239,8 @@
   }
 
   function analyse(q) {
-    var lang = S.hook.lang() === 'en' ? 'en' : 'ar';
-    var r = REF[lang] || REF.en;
+    var lang = L();
+    var r = REF[lang] || REF.ar || REF.en;
     var nq = norm(q);
     var cls = null;
     if (hasAny(nq, r.distress)) cls = 'distress';
@@ -340,7 +362,7 @@
   function choose(kind, q, slotIx, prevText) {
     var list = candidates(kind);
     if (!list.length) return null;
-    var lang = S.hook.lang() === 'en' ? 'en' : 'ar';
+    var lang = L();
     var lex = LEX[lang];
     var topicLex = lex[currentTopic] || null;
     var askedRole = roleOf(q, lang);
@@ -397,7 +419,7 @@
        gets an action line, a question that asks why gets the reading's line */
     var wantsAct = (frame === 'decide' || frame === 'how' || frame === 'now');
     var parts = [], seed = hash(norm(q)), prev = '';
-    var lang = S.hook.lang() === 'en' ? 'en' : 'ar';
+    var lang = L();
 
     var primary = choose(slots[0], q, 0, '');
     if (!primary) return parts;
@@ -537,7 +559,7 @@
 
   function chips(seedText) {
     if (!S.hook) return [];
-    var bank = BANK[S.hook.lang() === 'en' ? 'en' : 'ar'];
+    var bank = BANK[L()] || BANK.ar;
     var seed = hash(norm((S.hook.dkey && S.hook.dkey()) || '') + '|' + norm(seedText || ''));
     var byTopic = {};
     bank.forEach(function (b) { if (!byTopic[b.t]) byTopic[b.t] = b.q; });
