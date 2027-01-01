@@ -192,6 +192,9 @@ AR_IMP_ALEF = re.compile(r"^[اأإ](?!ل|ن|و|ي|ا)[\u0621-\u064A]{2,}$")
 AR_ALEF_NOUN = set("""اخت اخ ابن اب ام ابو ابنتي اسم احد ابدا اخر اول انا انت انتم انا اه ايه ايوه اكتر اقل
 الدنيا الناس الوقت الكلام الشغل البيت الحكايه الحكاية""".split())
 AR_POSSESSIVE = ("ك", "ه", "ها", "هم", "نا")
+# nouns that end in ي and are not verbs
+AR_FEM_STOP = set("""التي اللي في علي الي حتي نادي التاني الثاني الباقي معي عندي لي بي شي كي كفي
+ماضي باقي يعني عيني ايدي رجلي تاني كمان بس لما هنا هناك""".split())
 # hollow, defective and doubled imperatives, and the common Egyptian ones: قل قولي خد خدي سيبي بص حطي ورّي
 AR_IMP_LEX = set("""قل قولي قولوا قول خد خدي خذوا خذي خذ سيبي سيب سيبوا بص بصي بصوا شوف شوفي شوفوا حطي حط
 حطوا ورّي وري سمي سمّي ضعي ضع ضعوا اقرئي اقرايه اقرأ اقرأي روحي روح روحوا خلي خليك خليكي تعالي تعالى تعالوا
@@ -199,7 +202,7 @@ AR_IMP_LEX = set("""قل قولي قولوا قول خد خدي خذوا خذي 
 استني استنى اطمني اطمن كملي كمل سامحي سامح فكري فكر قرري قرر حافظي حافظ ابدئي ابدأ نظمي نظم رتبي رتب
 واصلي واصل غيري غير زوري زور كرري كرر ساعدي ساعد اسألي اسأل اسأليه اسأليها ضيفي ضيف اذكري اذكر افتحي افتح
 اقفلي اقفل انزلي انزل اطلعي اطلع اجلسي اجلس قومي قوم نمي نام اربطي اربط فكي فك ارسمي ارسم عدّي عد
-حسبي احسبي احسب شربي اشربي اشرب كلي اكل اكلي نامي خديها سيبيها صححي صحح عدلي عدل صححيه عدليه""".split())
+حسبي احسبي احسب لف لفي لفوا شربي اشربي اشرب كلي اكل اكلي نامي خديها سيبيها صححي صحح عدلي عدل صححيه عدليه""".split())
 
 
 def _ar_first(sentence):
@@ -224,6 +227,20 @@ def has_act_ar(text):
     if not first or first in AR_STATEMENT_OPEN:
         return False
     if first in AR_IMP_LEX:
+        return True
+    # THE FEMININE IMPERATIVE IS A SHAPE, not a list (1 Jan 02:50): قفي، امسكي، اتركي، انقلي، اطلبي، اسألي،
+    # خذي، اسكبي. Diacritics come off first (قفِي, اطلبِيها, امسكِيها), then the object pronoun (ه, ها, هم),
+    # then a word of three letters or more ending in ي is an act - with ت before the ي excluded (بيتي، حكايتي،
+    # بنتي are possessives) and the nouns that end that way stopped. Without this the reading under-reads the
+    # commonest act form in the book: thirteen false divergences on 1993's bytes.
+    def _fem(w):
+        for suf in ("ها", "هم", "ه"):
+            if w.endswith(suf) and len(w) - len(suf) >= 3:
+                w = w[:-len(suf)]
+                break
+        return (w.endswith("ي") and len(w) >= 3 and not w.endswith("تي")
+                and w not in AR_FEM_STOP)
+    if _fem(first):
         return True
     # an imperative carrying an object pronoun is still an imperative: صححيها, خديها, قوليها
     for suf in ("ها", "هم", "ه", "ك", "نا", "ني"):
