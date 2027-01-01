@@ -4274,3 +4274,23 @@ d0 work (English short), d7 love (English short), d9 work (Arabic short), d9 lov
 (three-way), d24 work (Egyptian short), d25 work (three-way, worst - English is nothing but the act, both
 Arabic registers lost it), d30 pressure (Egyptian short), d32 pressure (English has added an act the Arabic
 does not have).
+
+## v646 - 1993's sixteen decans rewritten (1 Jan 02:43)
+
+Seven rounds, the last three on one cell. Her column rewritten across the sixteen decans d3, d6, d8, d10,
+d13, d15, d17, d19, d20, d21, d23, d27, d28, d29, d33, d34 in all three registers. 33 changed leaves in
+English, 35 in each Arabic register, all under detail.life.*.f, zero outside. HEAD aa21645, v646.
+
+- File shas: en df44b567 / ar 9a18cc1e / arz ca8e9718. Lifeprints: en 0d212614 / ar 711521eb / arz 4b5d7a08.
+  The reader read the Arabic and the Egyptian of the final cell, not only the English, and signed these bytes.
+- Gate with the per-cell ceiling live: en 1 cell at 0.40 with a max of 0.40, both Arabic registers 0 at 0.40,
+  no growth against the recorded baseline.
+- CARRIED OVER, live before and after this ship, all outside the sixteen: d0 work (en short), d7 love (en
+  short), d9 work (ar short), d9 love (en short), d12 work (three-way), d24 work (arz short), d25 work
+  (three-way; also the only one-sentence cell in the file), d30 pressure (arz short), d32 pressure (English
+  added an act the Arabic does not have).
+- Declared pairs over 0.40, untouched: d2 work/pressure 0.50, d35 work/love 0.46, d24 work/pressure 0.44,
+  d11 work/love 0.43, d11 work/pressure 0.42.
+- d8/d34 is a card twin (both the woman who admits it to her son), not a cell twin; no cell edit fixes it.
+  d19: three deliveries and no cost - the pressure cell is where the not-being-forgiven belongs on the full
+  pass.
