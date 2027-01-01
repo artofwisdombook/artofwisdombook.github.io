@@ -5908,3 +5908,26 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   en_m25) went through it, which is why nobody noticed. Not wired on my own initiative: making it block would
   refuse a partial correction to any of the 92 failed registers, and whether a partial correction may ship is
   Main's call, not mine.
+
+## 1 Jan 17:50 - the cross-decan row, and what the repaired bytes actually fail on
+
+- THE ROW NOTHING IN THE BOOK HAD (Main, 1 Jan 17:43). Every dice here compares his column against hers inside one
+  decan; every duplicate check compares one slot against another slot inside one card. Nothing compared decan 11
+  against decan 33, so a block lifted from one decan to another left every instrument silent - the lifted text is
+  not a copy of anything it is measured against. `tools/qa_crossdecan.py` asks each cell WHICH OTHER DECAN IT
+  LOOKS MOST LIKE, and flags a decan named by three or more of another card's cells at a mean of 0.50 or above.
+  That question finds all six of the 11/33 challenge pairs where a threshold finds five: the sixth reads 0.31,
+  under every cut we own. Calibration on en_m06: the real block reads 0.82 in his column (one pair at 1.00) and
+  0.52 in hers; the noisiest false block, traits d4 against d3, reads 0.49 - which is why the line is 0.50.
+  The gate runs it on the registers that CHANGED in the tree (2 to 3 s per register, so not a whole-book row) and
+  a flagged block blocks. Keep the property: one measure, two readers.
+- WHAT THE REPAIRED BYTES 79345f60 ACTUALLY FAIL ON, 131 problems, all en_m06: 123 are the BRIDGE AGAINST THE
+  TRAITS (75 hers, 48 his, at dN/bridge against dN/traits[N]) - the largest class in the file and one no lane has
+  touched; 3 are ESSENCE AGAINST HER OWN TRAITS that the lane reported as zero (d28 0.73, d26 0.65, d23 0.63,
+  checked by hand, all real); 1 a new essence repeat; 3 the cross-decan blocks. Everything else the lane claimed
+  holds. THE LESSON: a lane's own measure and the gate's can disagree on the same bytes, and the gate wins often
+  enough that a lane's zero is a claim to re-measure, not a fact to record.
+- THE DEMOTION REPLACES THE CERTIFICATION REFUSAL (Main, 1 Jan 17:42): when a certified register's bytes change,
+  its status drops automatically and it stops counting as good until a read records the new sha. The ship is not
+  blocked - blocking would stop the partial corrections that reduce harm - but the label does not survive the
+  edit. en_m06 prints as "certified on a DECAN READ: 0 - none" while the tree holds bytes nobody has read.

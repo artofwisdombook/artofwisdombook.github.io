@@ -60,7 +60,23 @@ cycle and do not start a second one until the first is shipped.
    half arrives because it has somewhere to arrive from. This is a mechanism, not a reminder to be careful.
    Cause and symptom belong together: the second half goes missing on the first pass, and when it is missing
    the boost is where it hides.
-8. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
+8. **The bridge is a synthesis, not a concatenation** (Main, 1 Jan 17:42). The bridge is the one place in the
+   card that speaks about the reader's PAST rather than their present, and it must be a sentence nobody else in
+   the card has said - what the years have been like, in the past tense, in a voice the traits do not use. If a
+   bridge can be assembled by joining the card's opening traits, it is not a bridge, it is a second list. This is
+   not a style note: on en_m06 the bridge-against-traits row is the LARGEST single class in the file, 123 of 131
+   problems, 75 in her column and 48 in his, almost all at dN/bridge against dN/traits[N]. The blind reader
+   reached the same place from the other side without knowing the row existed: the bridge decided nothing in any
+   of the 36 cards, because it is assembled from the card's own opening traits and can only restate.
+9. **A different scene, not different words** (Main, 1 Jan 17:44, from four cards of en_m42). The first pass at
+   every one of those cards wrote hers as a near-parallel of his and the cut caught it at 0.6 to 0.9 every time.
+   What fixed it was not swapping synonyms but giving her a different place to stand: his page is folded in his
+   hand at the back of the room, hers goes on the back of an envelope and stays on the desk; his leaving the
+   group is a scene somebody never forgave, hers is being at the door while they talk about how it felt. So read
+   the copy row as what it is - THE CUT MEASURES WHETHER THE TWO COLUMNS ARE THE SAME SCENE, and it is right to.
+   Two columns in the same scene with different words is the fault; two columns in different scenes carrying the
+   same act is the target. It is not a wording measure we keep because we have nothing better.
+10. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
    move, the verb is fixed by the act and only what is said and to whom can move. Write those from
    the sheet entry twice before measuring once.
 
