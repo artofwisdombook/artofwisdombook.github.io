@@ -4228,3 +4228,18 @@ of X, both from before this change (recorded N2 and X2) - carried debt, not a pa
 what came in before you hear how it went", up from 0.40. The correction's own replacement sentence restated
 the trait. Carried over: en_m21 29 at 0.40 / max 0.62 (recorded 38 / 0.62); arz_m21 8 / 0.60 (recorded 10 /
 0.62); ar_m21 3 / 0.50 (recorded 3 / 0.50). Three baseline voids to re-key when it ships.
+
+## v645 - 2005's 23 exact copies rewritten (1 Jan 02:14)
+
+- 2005 (cycle 21) had 23 cells where her text was his, character for character - work 9, pressure 10, love
+  4, across 17 decans. All 23 rewritten; zero remain in any register. This is a correction, not the year's
+  pass; 2005 is still an original year and its full pass is where the carried debt gets paid.
+- Proofs: 23 changed leaves per register, all her life cells, zero outside. Served digests en 27867cbf /
+  ar ea2352a0 / arz d11e74e4. HEAD 1035126, v645.
+- The per-cell ceiling stopped the first version of this correction (en_m21 d25 work.f 0.40 -> 0.50) and
+  passed the second (0.24). First ship the rule has let through.
+- Ships with carried debt, printed every build: en 28 cells at 0.40 / max 0.62; arz 8 / 0.60; ar 3 / 0.50,
+  all from before this change. Baseline per-cell maxima moved forward to these bytes.
+- 2005's full-pass list: the five worst remaining echoes (d7 love 0.62, d12 love 0.57, d14 work 0.57,
+  d19 pressure 0.55, d25 pressure 0.55), plus five of six decans that got two cells with the same act twice,
+  d32's three refusals in one decan, and d13 work against d24 work one cell twice in adjacent decans.
