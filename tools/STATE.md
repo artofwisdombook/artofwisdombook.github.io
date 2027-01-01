@@ -4577,3 +4577,22 @@ act, and this rule treats لا as a statement opener, so it reads quiet. **63 ce
 last sentence on لا.** The lane's three forms to cover: alef-initial form IV imperatives (covered), prohibitions
 on لا plus an imperative (NOT covered), and 2fs present forms used as commands (covered). Diacritics are already
 stripped before matching. Fix it when the lane's function comes back, and re-run the twenty-four labels first.
+
+### Reconciled to the digit, and the canonical convention written down (1 Jan 03:02)
+
+Run on /downloads/en_m01-e74bcdd8.json with the lane's own qa_first: mean 0.365, **26 of 108 at 0.45, worst 0.67
+at d20 pressure**. This tool's default cut on the same file: **26, mean 0.365, worst 0.67 at d20 pressure.**
+Identical. The file was the difference all along, not the convention.
+
+**The canonical convention is the one the code runs, not the one described in words.** qa_first calls
+qa_copydice.words, which drops every word of two letters or fewer - "at", "in", "is", "it" - so stopwords are
+NOT kept. The relayed description said stopwords kept, and that description, implemented faithfully, gives 28 on
+the same bytes. **Code beats description.** The cut is: first sentence only (split on . ! ? ؟ then whitespace),
+lowercase, Unicode letters, words of three letters or more, multiset dice, the same decan's eleven traits, the f
+field only, max over the eleven, cut 0.45.
+
+Retrospective in that canonical cut, English, at 0.45 / mean of maxima, hers then his: 1970 3/0.28 and 10/0.28;
+2005 9/0.31 and 24/0.37; 1993 4/0.26 and 14/0.33; 1987 8/0.28 and 18/0.33; 1985 9/0.31 and 9/0.31; 1972 3/0.29
+and 16/0.35; 1968 1/0.29 and 18/0.34; 1971 8/0.32 and 9/0.30; 1988 12/0.34 and 25/0.35; 1984 3/0.27 and 9/0.31.
+His column runs 9 to 25 against her 1 to 12 - the shape the reader's convention gave too, so the queue does not
+move either way.

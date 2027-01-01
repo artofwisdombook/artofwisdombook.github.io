@@ -26,8 +26,9 @@ WATCH = 0.40     # the whole-cell gate's line, kept so the two can be read toget
 
 
 def reader_words(s):
-    """The reader's cut, exactly as the lane relayed it (Main, 03:00): lowercase, every run of Unicode word
-    characters that is not a digit, stopwords kept, multiset dice. "neighbour's" is two tokens."""
+    """The convention as it was RELAYED in words (stopwords kept). Not canonical: the lane's code runs
+    qa_copydice.words, which drops words of two letters or fewer, and that is this tool's default cut.
+    On the same 1985 bytes the two differ by two cells (28 against 26) - the code is the canonical one."""
     return Counter(t for t in re.findall(r"\w+", (s or "").lower()) if not t.isdigit())
 
 
@@ -92,8 +93,9 @@ def main():
     ap.add_argument("--cycles", default="")
     ap.add_argument("--cross", action="store_true")
     ap.add_argument("--reader-cut", action="store_true",
-                    help="stopwords kept, multiset dice - the reader's convention. The 0.48 line was calibrated "
-                         "in the other cut, so do not read one against the other.")
+                    help="DEPRECATED and not the canonical cut: this is the convention as it was relayed in words "
+                         "(stopwords kept), which the lane's code does NOT do. The code drops words of two letters "
+                         "or fewer, which is this tool's default. Kept only so the difference can be shown.")
     a = ap.parse_args()
     if a.cycle is not None:
         data = common.load_content(a.lang, a.cycle)
