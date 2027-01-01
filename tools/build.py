@@ -1538,9 +1538,12 @@ def main():
             kept.append(prob)
         dropped = len(problems) - len(kept)
         if dropped:
+            def _held(k, v):
+                n = v["problems"] if isinstance(v, dict) else v
+                h = v.get("sha") if isinstance(v, dict) else None
+                return "%s %d%s" % (k, n, (" (measured against sha %s)" % h[:12]) if h else "")
             print("read and held: %d problem(s) at their recorded count - %s"
-                  % (dropped, ", ".join("%s %d" % (k, v["problems"] if isinstance(v, dict) else v)
-                                        for k, v in sorted(hold.items()))))
+                  % (dropped, ", ".join(_held(k, v) for k, v in sorted(hold.items()))))
         problems = kept
 
     # ACTS (1 Jan 00:36): the per-cell "last sentence is not an act" rule and its debt baseline are gone.

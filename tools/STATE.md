@@ -4734,3 +4734,19 @@ own words. The date-override readings still win over the year if one exists for 
 Coverage, from the app's own `app/content/complete.json`: **48 cycles served in at least one register, 47 with a
 complete reading in all three.** The one exception is English, which lists 47 - so no year is English-only; there
 is one year served in Arabic and Egyptian but not English, and 47 served in all three.
+
+## Every baseline entry carries the sha it was measured against (1 Jan 04:06, from v651)
+
+Main's ruling after three honest measurements of m18 disagreed: a per-cell maximum without its file sha is a
+number that cannot be reproduced. The 0.48 on d21 love was measured against the last shipped file, and the reader
+on its own copies could reach no higher than 0.33 - both true, neither reproducible by the other.
+
+So from v651 on, **every baseline entry records the file sha it was measured against, alongside the number, and the
+gate prints that sha when a held count fires**: `read and held: ... en_m09 2 (measured against sha <sha>)`. The
+sentdup and essdup baselines are already keyed by sha; `hold_baseline.json` now carries a `sha` per entry and
+build.py prints it.
+
+The night's ships: **v648 1986 and 1987; v650 1991 and 1999; v651 2002 from m18 revision 4.** Five cycles cleared.
+m18's five cells were rewritten rather than restored - the pre-pass texts were his sentences with a noun swapped -
+and they now read 0.214, 0.286, 0.303, 0.207 and 0.154 against her own traits, none near the ceiling. The morning
+opens on 2008's d2 work and 2008's 26.

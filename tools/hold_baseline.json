@@ -2,11 +2,15 @@
  "en_m42": {
   "name": "en_m42 (1966 English)",
   "problems": 30,
-  "debt": "template year: all 36 traits open \"You do not\", all 36 chals \"You will be\", all 36 boosts \"At the end\"; register 26.3/22.5 over the 20 cap; 4 life cells one word apart; 8 reader-agent passives"
+  "debt": "template year: all 36 traits open \"You do not\", all 36 chals \"You will be\", all 36 boosts \"At the end\"; register 26.3/22.5 over the 20 cap; 4 life cells one word apart; 8 reader-agent passives",
+  "sha": "27a3bfc7746ccc274629de40e67c2dd05d474e191be7a93cc2c62223d1239c55",
+  "measured_against": "the file at app/content/en_m42.json when the count was recorded"
  },
  "en_m09": {
   "name": "en_m09 (1993 English)",
   "problems": 2,
-  "debt": "his chals d25 and d26 each open 'You will be' 3 times of 7 (cap 2). The v647 pass changed detail.life.<slot>.f only and never touched chals; carried, not fixed. Remove this entry the moment the chals are repaired, or it will mask a new problem in this file."
+  "debt": "his chals d25 and d26 each open 'You will be' 3 times of 7 (cap 2). The v647 pass changed detail.life.<slot>.f only and never touched chals; carried, not fixed. Remove this entry the moment the chals are repaired, or it will mask a new problem in this file.",
+  "sha": "22bbfc2f85b296395a72c4d0fc8daba5f22d534cc5990827fb8a2c3803c3992d",
+  "measured_against": "the file at app/content/en_m09.json when the count was recorded"
  }
 }
