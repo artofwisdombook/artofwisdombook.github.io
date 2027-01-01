@@ -5840,3 +5840,16 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - SWEEP RE-RUN, threshold 3 -> 4 tokens: opening 20,217 to 14,707 (-5,510, -27%), containment 57,600 to 57,504.
   No register becomes clean purely because the threshold moved - the clean pair is still ar_m45 and arz_m45, and
   both fail the decan anchors. Containment is the load-bearing measure; the opening test is the sharpener.
+
+## Standing policy from Main, 1 Jan 16:20
+
+- SHIP BY CYCLE, NOT BY REGISTER. When a cycle's three registers are done and certified they go in one handover and
+  one ship, with the three served digests in one report. Ninety separate gate round-trips would make the gate the
+  bottleneck instead of the writing.
+- GATE TIME IS MEASURED. Every ship reports the whole cycle from handover to served, not the polling: tonight's
+  register-sized ships ran gate about 35 s, ship about 35 s, CDN 40-90 s, so roughly two to three minutes from copy
+  to a verified served digest. A cycle-sized ship (three registers at once) gets timed properly and reported.
+- LANES DO NOT PUSH. The deploy key lives only in the deploy lane's environment (tools/deploy.sh line 191,
+  STATE.md line 55). Lanes produce and hand over; the key never enters the tree. One writer, many producers.
+- Nothing else in the gate changes tonight: certification, screen, ratchet and copy stay exactly as they are until
+  the pilot lands and a rebuilt register has been seen through them.
