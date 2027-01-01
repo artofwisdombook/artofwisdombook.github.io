@@ -6060,4 +6060,24 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   collision just fixed. It also explains d28's drift toward 05's ground, which its own trap paragraph names. The
   fix is one line in d28 (a remedy about the repair after the stopping rather than the stating), but which one
   moves is a decision about two cards, so it waits for Main.
-- THE SHEET'S SHA IS NOW 91a1e700 (was 867c44af). Anything quoting the old sha is quoting a different document.
+- THE SHEET'S SHA HAS MOVED TWICE TONIGHT: 867c44af -> 91a1e700 (09/15 and the 05 note) -> dc5e2cfc (28's remedy).
+  Anything quoting an older sha is quoting a different document. The current one is dc5e2cfc.
+
+## 1 Jan 19:14 - d28 moves, not d05, and the sheet collision check is a tool now
+
+- D28'S REMEDY CHANGED, D05'S DID NOT (Main, 1 Jan 19:12). The general rule, now at the top of the sheet: WHEN TWO
+  ENTRIES COLLIDE, THE ONE WHOSE TRAP NAMES THE OTHER IS THE ONE THAT MOVES - a trap is the sheet saying "this card
+  drifts into that one", so a remedy that also matches that card is the drift already happening, and fixing the
+  other one fixes the card that is not drifting. d28's remedy is now the repair after the stopping rather than the
+  stating before it: "she stays until it is settled rather than only stopped: the rule the room leaves with, the two
+  of them still speaking on Monday, and the thing that was fought over decided rather than left standing in the
+  doorway." d05 keeps hers, which is the act's second half and not a collision.
+- tools/qa_sheetcollide.py RUNS THE CHECK NOBODY HAD RUN: acts against acts, qualities against qualities, remedies
+  against remedies, objects, traps - pairs with scores, worst first, after every amendment. On the amended sheet the
+  worst remedy pair is 0.43 (d16/d21, different advice), where 05/28 was 0.54 before. A collision in the sheet is a
+  collision in all thirty registers written from it, and it is invisible in any single card - the fault only appears
+  when a reader moves from one card to the next.
+- FLAGGED, NOT TOUCHED: the worst ACT pair is d11 against d13 at 0.62 - "she leaves a good situation and can say
+  exactly what was wrong with it" against "she sends back the nearly good one and makes it again, and can say what
+  was wrong with it". The doing differs (leaving versus remaking) but the second half is the same sentence, and the
+  act is the one field that may not be shared. Needs Main's ruling, not my edit.

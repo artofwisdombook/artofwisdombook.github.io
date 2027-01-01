@@ -10,6 +10,12 @@ The sheet is written once and used thirty times, so it is written for two reader
 speak to each other: the writer who has never read a decan, and the reader who has to judge the
 result without knowing how it was made.
 
+## Two rules for maintaining this sheet
+
+**When two entries collide, the one whose trap names the other is the one that moves.** A trap is this sheet saying "this card drifts into that one"; an act, a quality or a remedy that also matches that card is the drift already happening. Fixing the other one would be fixing the card that is not drifting. (Decans 05 and 28 carried the same remedy in two wordings - she says what she wants before she says what is fair, she says whose side she is on before she says what is fair - and 28's trap names 05, so 28 moved.)
+
+**Run the collision check after every amendment here.** Remedies against remedies, qualities against qualities, acts against acts, printed as pairs with their scores (`python3 tools/qa_sheetcollide.py`). A collision in this sheet is a collision in every one of the thirty registers written from it, and it is invisible in any single card: the fault only appears when a reader moves from one card to another, which is exactly what a reader does.
+
 ## What this sheet is, and what it is not
 
 It is a specification of thirty-six people. It is not copy. Nothing here is written to be
@@ -768,7 +774,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The rule, the line drawn in the room.
 
-**The use and the remedy.** Stopping harm in public, and being reliable in a crisis when someone has to be the one who acts. In the next conflict she says whose side she is on before she says what is fair.
+**The use and the remedy.** Stopping harm in public, and being reliable in a crisis when someone has to be the one who acts. In the next conflict she stays until it is settled rather than only stopped: the rule the room leaves with, the two of them still speaking on Monday, and the thing that was fought over decided rather than left standing in the doorway.
 
 **Its opposite.** 27, The Balancer — it gives up her own position to keep the peace and is furious about it later.
 

@@ -179,6 +179,24 @@ read, and the target at the end of the thirty cycles is not "certified" but "cer
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
 
+## The sheet collision check
+
+The sheet is what thirty registers are written from, so a collision in it is a collision in all thirty - and it is
+invisible in any single card, because it only appears when a reader moves from one card to the next, which is what
+a reader does. Two were found on 1 Jan: decans 09 and 15 both carried a "finish one open thing" remedy, and decans
+05 and 28 carried the same remedy in two wordings ("she says what she wants before she says what is fair" against
+"she says whose side she is on before she says what is fair").
+
+`python3 tools/qa_sheetcollide.py` prints acts against acts, qualities against qualities, remedies against remedies,
+objects and traps, as pairs with scores. RUN IT AFTER EVERY AMENDMENT.
+
+WHEN TWO ENTRIES COLLIDE, THE ONE WHOSE TRAP NAMES THE OTHER IS THE ONE THAT MOVES. A trap is the sheet saying "this
+card drifts into that one"; a remedy that also matches that card is the drift already happening. Fixing the other
+one would be fixing the card that is not drifting.
+
+A shared QUALITY is allowed - only the act may not be shared. A shared quality is reported and left alone; a shared
+act, or a remedy that performs another decan's act, is a fault.
+
 ## The tenth lesson: the instrument does not fail here, the brief does
 
 A gate pass and a clean read together still do not mean the file is right, because THE READER ANSWERS WHAT YOU ASK
