@@ -28,7 +28,8 @@ block, held at a recorded count so it cannot grow).
 | passive with the reader as agent | `detail` lines | **en only** | blocks |
 | bridges | identical between the columns | en, ar, arz | reports only |
 | read and held | files in `tools/hold_baseline.json` | en, ar, arz | blocks above the recorded count |
-| imperative debt | `tools/imperative_baseline.json` | en, ar, arz | reports; blocks above the count |
+| acts (was: imperative debt) | `tools/qa_acts.py`, the per-slot act ratio | en, ar, arz | reports only, neither end blocks |
+| ~~imperative debt~~ | `tools/imperative_baseline.json` | retired 1 Jan | **the file is gone and nothing read it**: its only consumer was the per-cell act rule, replaced by the per-slot ratio in 307b389. Do not re-baseline it - a number no instrument enforces is not debt, it is a claim |
 | TARGET | 3-word runs anywhere in the line, 9 decans, all six sections | en, ar, arz | reports only, never blocks; one line per file, the single worst run |
 
 ## The three coverage facts that cost time tonight
