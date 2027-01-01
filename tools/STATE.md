@@ -5934,7 +5934,7 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 
 ## 1 Jan 18:07 - the sheet-act row, and why it cannot see a borrowed act
 
-- tools/qa_sheetact.py compares every cell against all thirty-six act lines in DECAN_SHEET.md (867c44af) and
+- tools/qa_sheetact.py compares every cell against all thirty-six act lines in DECAN_SHEET.md (now 91a1e700) and
   reports, per decan, how many cells sit nearest a FOREIGN act. IT IS LOUD: 36 to 42 of every card's 54 cells name
   a foreign act at 0.20 or above, because a life cell about a Tuesday resembles no act at all. Reported, never
   blocking.
@@ -6038,3 +6038,26 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   English one into the Arabic: a ratchet set from an English register will not hold an Arabic one at the right
   place, and a baseline that quietly stops meaning anything is worse than one that moves. The COVERAGE baseline
   stays at v699 - a stricter bar the tree meets is worth more than one that records what the tree already does.
+
+## 1 Jan 19:12 - the sheet amended: 09 and 15 no longer share a remedy, and 05 keeps its overlap with 13
+
+- DECANS 09 AND 15 BOTH CARRIED A "FINISH ONE OPEN THING" REMEDY (Main, 1 Jan 19:10, from the lane writing 1966).
+  d09's remedy told the First Mover to finish something already open before starting - which is d15's ACT - so a
+  reader moving from 09 to 15 heard the same advice twice, and that is the sheet's doing, not the register's. Two
+  independent readers had already said the same thing: the en_m06 blind read named 09/15 as its closest pair and
+  said "the sheet itself gives 09 a remedy worded almost identically, so this collision may be the sheet's".
+  AMENDED: d09's remedy is now about the STARTING (take the first step inside the week rather than waiting for the
+  meeting to decide, and say out loud that it has been taken); d15's is about the FINISHING (close one of the twelve
+  before opening the thirteenth, put the smallest to bed before noon, so the day ends with eleven open rather than
+  thirteen). Their acts were already distinct and stay so.
+- d05 KEEPS ITS OVERLAP WITH d13, now written down in the entry so no writer removes it: noticing bad workmanship
+  is 13's quality as much as hers, and the temptation is to strip it to keep the cards apart. Two decans may share
+  a QUALITY; only the act may not be shared, and these acts are opposite - 13 remakes, 05 adjudicates. Removing the
+  overlap would take the noticing out of the Fair Witness and leave her with nothing to be fair about.
+- A THIRD COLLISION FOUND WHILE CHECKING THE SHEET, NOT YET FIXED, NEEDS MAIN'S RULING: d05 and d28 carry the same
+  remedy in different words - d05 "she says what she wants before she says what is fair", d28 "she says whose side
+  she is on before she says what is fair" - the closest remedy pair in the sheet at 0.54, and exactly the class of
+  collision just fixed. It also explains d28's drift toward 05's ground, which its own trap paragraph names. The
+  fix is one line in d28 (a remedy about the repair after the stopping rather than the stating), but which one
+  moves is a decision about two cards, so it waits for Main.
+- THE SHEET'S SHA IS NOW 91a1e700 (was 867c44af). Anything quoting the old sha is quoting a different document.

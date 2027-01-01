@@ -233,6 +233,8 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** People bring her the fight, she finds the sentence both of them can live with, and she goes home with the fight still in her shoulders. She notices when something is badly made and it bothers her more than she admits. She keeps a small distance in her closest relationships, calls it respect, and has never been sure which of them it protects.
 
+**The overlap with 13, and why it stays.** Noticing bad workmanship is 13's quality as much as hers, and a writer will be tempted to remove it from this entry to keep the two apart. Do not. 13 sends the nearly good one back and makes it again; 05 notices, finds the sentence both sides can live with, and never touches the work. Two decans may share a quality - only the ACT may not be shared, and these two acts are opposite: one remakes, the other adjudicates. Removing the overlap would take the noticing out of the Fair Witness and leave her with nothing to be fair about.
+
 **The one act.** She states the other side's case better than they stated it, and then says where she stands.
 
 **The object.** The two accounts, side by side.
@@ -329,7 +331,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The first step already taken: a signed form, a booked slot.
 
-**The use and the remedy.** Getting a thing moving when a room is stuck. Direction is usually right; pace is usually the problem. Before the next start she finishes one thing that is already open, all the way, this week.
+**The use and the remedy.** Getting a thing moving when a room is stuck. Direction is usually right; pace is usually the problem. In the next stalled room she takes the first step inside the week rather than waiting for the meeting to decide, and she says out loud that she has taken it, so nobody has to guess whether the thing has begun.
 
 **Its opposite.** 12, The Steady Accumulator — it adds a small amount every week for years and is unmoved by hurry.
 
@@ -467,7 +469,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The single list, in one place.
 
-**The use and the remedy.** Speed of understanding: she reaches the shape of a new thing faster than anyone in the room. She finishes the smallest open thing this week before starting anything new, before noon.
+**The use and the remedy.** Speed of understanding: she reaches the shape of a new thing faster than anyone in the room. She closes one of the twelve before she opens the thirteenth, and puts the smallest of them to bed before noon, so that the day ends with eleven open rather than thirteen.
 
 **Its opposite.** 01, The Slow Investor — it waits for the price to be right and trusts the waiting as a method.
 
