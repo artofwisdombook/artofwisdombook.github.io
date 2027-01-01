@@ -4443,3 +4443,39 @@ about a third should carry no instruction - has never been applied to his, becau
 been on hers. It may be the design (his cards may all carry a doing) or the same fault at a larger scale, and
 it would explain why the two columns read differently in kind and not only in content. **Unverified.** It
 belongs to the full pass, not to a repair.
+
+## The first-sentence trait measure (1 Jan 02:57) - built, print only, not yet calibrated
+
+1987 came back from the reader on a whole-cell gate reading a mean of 0.19 with no cell at 0.40, while her own
+reading of the FIRST SENTENCE alone put 28 cells at 0.45 or above, worst 0.74. The second sentence dilutes the
+whole-cell mean, so the gate cannot see the fault: the trait line with one noun changed.
+
+`tools/qa_openertrait.py` reads sentence one of each life cell against the eleven traits of the same column in
+the same decan, and prints every cell at 0.40 or above with its number. `--cross` compares against every trait
+line in the cycle instead. **Print only. No threshold is set and nothing blocks.**
+
+Retrospective, shipped and cleared cycles, cells at 0.45 or above of 108 (same decan; her column / his):
+
+| cycle | en | ar | arz |
+|---|---|---|---|
+| 1970 m46 | 3 / 10 | 0 / 6 | 0 / 5 |
+| 2005 m21 | 9 / 24 | 2 / 2 | 2 / 2 |
+| 1993 m09 | 4 / 14 | 0 / 2 | 1 / 5 |
+| 1987 m03 | 8 / 18 | 1 / 9 | 10 / 10 |
+| 1985 m01 | 9 / 9 | 0 / 2 | 0 / 0 |
+| 1972 m48 | 3 / 16 | 1 / 6 | 0 / 7 |
+| 1968 m44 | 1 / 18 | 0 / 6 | 0 / 3 |
+| 1971 m47 | 8 / 9 | 1 / 4 | 0 / 5 |
+| 1988 m04 | 12 / 25 | 1 / 10 | 0 / 12 |
+| 1984 m00 | 3 / 9 | 0 / 3 | 0 / 2 |
+
+**It does not reproduce the reader's 28 anywhere, and that is the finding to settle first.** On the three 1987
+candidate files in /downloads the same-decan measure gives 8 to 18 cells at 0.45 with a maximum of 0.67 to 0.75,
+and the cross-decan cut on the shipped m03 gives 35 at 0.45 with a maximum of 0.67. Her 28 at 0.74 sits between
+the two cuts, and her whole-cell mean of 0.19 matches only the Arabic candidate (0.188, but with 2 cells at
+0.40 where she had none). So either her measure is semantic where this one is a dice of word bags, or she read
+a file that is not in the repo or in /downloads. **Calibrate before any threshold: her file and two or three of
+the cells she scored.**
+
+One pattern that does survive both cuts: his column scores higher than hers in almost every cycle (1988 25 to
+12, 1968 18 to 1, 2005 24 to 9). Whatever the cut, his English opens on a trait line more often than hers.
