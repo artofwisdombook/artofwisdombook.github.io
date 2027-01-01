@@ -18,7 +18,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, qa_copydice
 
 THRESHOLD = 0.40
-CEILING = 0.50
+# THE CEILING IS 0.60, NOT 0.50 (Main, 1 Jan 11:47). Between 0.40 and 0.60 is shared subject matter on a card
+# about one person: gating that would keep a register off the site for being coherent. Above 0.60, every cell
+# Main opened on the en_m06 merge was a sentence lifted whole from the life cell of the same decan - "You meet a
+# tight week with a plan for next year" as both the trait and the first sentence of the pressure cell. So 0.60
+# blocks and 0.40 reports. The 0.40 count is still printed every time, because the mean hides the fault.
+CEILING = 0.60
 SLOTS = ("work", "love", "pressure")
 
 

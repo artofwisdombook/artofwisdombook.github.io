@@ -250,3 +250,16 @@ Recorded beside the NOT-A-GATE entry so nobody goes looking for it in Arabic. Th
 changing anything and found **no bridge of hers carrying a damma-passive verb where his is active**. The fault the
 English lanes are fixing is an English fault, not a book-wide one - the second time today a fault turned out to be
 narrower than the number that found it.
+
+## lifetrait blocks at 0.60, reports at 0.40 (1 Jan 11:47)
+
+Main's ruling, from the en_m06 merge. Between 0.40 and 0.60 is shared subject matter on a card about one person,
+and gating it would keep a register off the site for being coherent. Above 0.60 every cell opened on that file
+was a sentence lifted whole from the life cell of the same decan:
+
+    d23 pressure cell: "You meet a tight week with a plan for next year. Do the small thing first."
+    d23 trait:         "You meet a tight week with a plan for next year."
+
+The tree has zero cells above 0.60; the merged file had 27, nine above 0.70 and two above 0.80 - a regression the
+trait rewrite introduced, not a threshold problem. So the per-cell ceiling is 0.60 and the 0.40 count is still
+printed every time, because the mean hides the fault.
