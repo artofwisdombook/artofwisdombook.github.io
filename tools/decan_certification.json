@@ -1,5 +1,5 @@
 {
- "note": "DECAN CERTIFICATION - the first gate row. A register must carry a reader's certification that its cells are on their own decans before any prose pass is dispatched to it. It cannot be scripted: a register can score clean on every copy measure and still be the wrong card at every position (m45 and arz_m45 were the only registers clean on both copy tests and m45 fails this). Status: certified, failed, or absent (uncertified). Routing (Main, 1 Jan 16:14): a register at 3 or below on the screen is FAILED on the anchor read already done and gets no further read; the clear band gets the six anchors; a full 36-cell read only where the anchors disagree with the screen or a reader is unsure. RE-MARKED 1 Jan 17:28 on Main's ruling: twenty-two registers were certified before the decan row existed, and the finding that started the rebuild was that in 30 of 48 written cycles the decan was never used - so a register certified on copy checks alone is certified on the wrong question. Every certified register now carries a basis and a decan_tested flag. Copy-only is not a pass on the decans; it means nobody has looked. The count of registers actually good is the number that has passed the decan read, which tonight is one (en_m06). A CERTIFICATION IS KEYED TO BYTES (Main, 1 Jan 17:37). A register's certification now records the sha256 of the file it was earned on, and the gate refuses a file whose bytes differ from the recorded sha - fix everything first, then read, then ship, never read first and fix after. What we did on en_m06 was read first and fix after, and it cost a second full read.",
+ "note": "DECAN CERTIFICATION - the first gate row. A register must carry a reader's certification that its cells are on their own decans before any prose pass is dispatched to it. It cannot be scripted: a register can score clean on every copy measure and still be the wrong card at every position (m45 and arz_m45 were the only registers clean on both copy tests and m45 fails this). Status: certified, failed, or absent (uncertified). Routing (Main, 1 Jan 16:14): a register at 3 or below on the screen is FAILED on the anchor read already done and gets no further read; the clear band gets the six anchors; a full 36-cell read only where the anchors disagree with the screen or a reader is unsure. RE-MARKED 1 Jan 17:28 on Main's ruling: twenty-two registers were certified before the decan row existed, and the finding that started the rebuild was that in 30 of 48 written cycles the decan was never used - so a register certified on copy checks alone is certified on the wrong question. Every certified register now carries a basis and a decan_tested flag. Copy-only is not a pass on the decans; it means nobody has looked. The count of registers actually good is the number that has passed the decan read, which tonight is one (en_m06). A CERTIFICATION IS KEYED TO BYTES (Main, 1 Jan 17:37). A register's certification now records the sha256 of the file it was earned on, and the gate refuses a file whose bytes differ from the recorded sha - fix everything first, then read, then ship, never read first and fix after. What we did on en_m06 was read first and fix after, and it cost a second full read. SCOPE IS NOW RECORDED ON EVERY ROW (Main, 1 Jan 20:29): a blind decan read is taken on the card body and the MALE column only, so a row says what it covers and what covers the rest. en_m42 and en_m06 both certified 1 Jan on these bytes at 36 of 36.",
  "registers": {
   "ar_m00": {
    "date": "2026-01-01",
@@ -604,16 +604,17 @@
    "status": "failed"
   },
   "en_m06": {
-   "basis": "decan read - 36 of 36, clean bijection, every decan named once, NO borrowed act, 34 of 36 bridges add rather than restate",
-   "bytes": 261377,
-   "bytes_note": "both halves of this certification are on this one sha: the gate passed on these bytes and the read was made on these bytes, which is the first time in this book that has happened.",
-   "bytes_sha256": "62155060597c422bc60a7718e2542430632ae1f54e699748e233da943ae971fb",
    "date": "2026-01-01",
+   "status": "certified",
    "decan_tested": true,
-   "note": "certified on a decan read. sha256 62155060597c422bc60a7718e2542430632ae1f54e699748e233da943ae971fb, 261,377 bytes. Gate pass on the same sha. Independent blind read on the same sha: 36 of 36, clean bijection, no borrowed act, 34 of 36 bridges add. Read by an agent that had never seen the register, the cards, the sheet or any of the work; decan names, images and opening lines removed; shuffled order; key held by main. Copy cut 0 of 972, 0 opening at four. Known and accepted, not blocking: two bridges restate (19, 23), and one stock-phrase pair remains by ruling.",
-   "reader": "blind decan reader 6 (agent-01MB90DRZVPWBWH9461CZ5QAET), a fresh agent that had never seen the register, the cards, the sheet or any of the work",
-   "source": "decan blind read 36 of 36 against a key held only by Main: decan name and image removed, essence removed, shuffled order, independent reader who had never seen the register, the cards or the sheet",
-   "status": "certified"
+   "bytes": 261929,
+   "bytes_sha256": "2280b64828264ca153e5296b615586f7ccfbd049f34ca95c9c6375aaa132879c",
+   "bytes_note": "supersedes the row on 62155060: that certification was earned on the bytes before tonight's four borrowed-act fixes, and it was demoted the moment the file moved. Both halves are on this sha again - the gate passed on these bytes and the read was made on these bytes.",
+   "reader": "blind decan reader, agent-01MB980P9YAPN5081SFCAVB1DD - a fresh agent that had never seen the register, the cards, the sheet or any of the work",
+   "source": "decan blind read on these bytes against a key held only by Main: decan name, image and essence withheld, order shuffled, MALE column only. Main scored the answers against the keys himself, card by card.",
+   "basis": "36 of 36, card body, MALE column only",
+   "scope": "READ SCOPE: card body, MALE column only. OUTSIDE THE READ: the female column, all essences and all life cells. WHAT COVERS THEM: the gate, and the borrowed-act read of 1 Jan, whose coverage is - every card's three remedy cells and its bridge in both columns read cell by cell against its own act and object; all thirty-six cards' traits read cell by cell in both columns; challenges read cell by cell for the ten cards closest to a neighbour and read once for act verbs for the other twenty-six.",
+   "note": "Certified on a decan read: 36 of 36, blind, card body, MALE column only, on sha256 2280b64828264ca153e5296b615586f7ccfbd049f34ca95c9c6375aaa132879c, 261,929 bytes. Gate pass on the same bytes: copy cut 0 of 972, 0 opening at four (10 at three), worst 0.59 at life 24.work, cross-decan 0 lifts, same two shared frames as before. The reader's hardest call was decan 24 against 25 on a card whose remedies never offer the repair; it went 24 and was right. Tonight's four borrowed-act repairs (25's bridge both columns, 18's boost 2, 09's boost 0, 02's boost 1) were read as scenes: 25's bridge now does 25's act in 25's order, the flaw then what would make it hold, and no longer carries decan 03's four minutes. THE TWO THINGS NO ROW CAN SEE WERE READ BY PEOPLE, NOT MEASURED. Every measure in this gate is a drift map for the borrowed act, the borrowed object, the stock phrase and the mirror; a person reading the sheet is the only thing that has ever found one."
   },
   "en_m08": {
    "date": "2026-01-01",
@@ -722,10 +723,15 @@
   },
   "en_m42": {
    "date": "2026-01-01",
-   "note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
-   "reader": "cycle 48 lane",
-   "source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
-   "status": "failed"
+   "status": "certified",
+   "decan_tested": true,
+   "bytes": 251142,
+   "bytes_sha256": "f96d7f5f42723a399bf492900e8516da44e8d759c479042a80295dd1b5c41f69",
+   "reader": "blind decan reader, agent-01MB980NE2AFJYGC3286DS2JRJ - a fresh agent that had never seen the register, the cards, the sheet or any of the work",
+   "source": "decan blind read on these bytes against a key held only by Main: decan name, image and essence withheld, order shuffled, MALE column only. Main scored the answers against the keys himself, card by card, rather than taking the reader's word.",
+   "basis": "36 of 36, card body, MALE column only",
+   "scope": "READ SCOPE: card body, MALE column only. OUTSIDE THE READ: the female column and all forty-one essence cells. WHAT COVERS THEM: the gate, and the borrowed-act read of the two cells that were condemned and fixed.",
+   "note": "Certified on a decan read: 36 of 36, blind, card body, MALE column only, on sha256 f96d7f5f42723a399bf492900e8516da44e8d759c479042a80295dd1b5c41f69, 251,142 bytes. Gate pass on the same bytes: copy cut 0 of 972, 0 opening at four (22 at three), worst 0.59 at essence 16, cross-decan 0 lifts. The reader's own six doubts all came out right; it hesitated between decan 9 and 15 on one card, took the act over the traits, and was right. This file's blocking cell - his d30 challenge opening three of seven lines 'You will say' - is fixed on these bytes, and the four essences repaired tonight (d6, d24, d30, d34) now end on a consequence in the world rather than on the trait, which moves them from restates to adds. THE TWO THINGS NO ROW CAN SEE WERE READ BY PEOPLE, NOT MEASURED. Every measure in this gate is a drift map for the borrowed act, the borrowed object, the stock phrase and the mirror; a person reading the sheet is the only thing that has ever found one."
   },
   "en_m43": {
    "date": "2026-01-01",

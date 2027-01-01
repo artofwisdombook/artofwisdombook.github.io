@@ -6176,3 +6176,22 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - GATE ON final2 38ea8710 (superseded before it could ship): FAIL on exactly one cell - en_m42 chals m d30, three of
   seven open "You will say" ([0], [2], [4]) against a cap of 2 - everything else clean, copy cut 0 of 972, 0 at
   four. final3 must clear that cell as well as the essences, or it will fail on the same card.
+
+## 1 Jan 20:29 - both registers certified on their own bytes, one deploy
+
+- BOTH BLIND READS ARE IN AT 36 OF 36, scored by Main against the keys himself rather than taken on the readers'
+  word. en_m42 on f96d7f5f, reader agent-01MB980NE2AFJYGC3286DS2JRJ: six doubts, all six right, including a card it
+  hesitated between 9 and 15 on where it took the act over the traits. en_m06 on 2280b648, reader
+  agent-01MB980P9YAPN5081SFCAVB1DD: hardest call decan 24 against 25 on a card whose remedies never offer the repair,
+  went 24 and was right.
+- THE READ IS MALE-ONLY, SO THE ROW STATES SCOPE. Both certification rows now carry what the read covers (card body,
+  male column) and what covers the rest: the gate, plus the borrowed-act read - for en_m42, of the two cells that
+  were condemned and fixed; for en_m06, the 1 Jan read with its coverage written out cell by cell. Both rows also
+  carry the line that the two things no row can see were read by people, not measured.
+- OPEN FINDING, not ours to patch: the en_m06 reader flagged a card as carrying 25's remedies - the borrowed-act
+  family again, inside the register we had just repaired. Main is sending it back to the reader lane to identify the
+  cells. It is a finding and it goes into the work, not into a quiet fix here.
+- GATE ON THE PAIR: pass, 144 content files, 31 dates, nothing regressed. en_m42 0 over of 972, 0 opening at four,
+  worst 0.59 at essence 16; en_m06 same cut numbers, worst 0.59 at life 24.work. Cross-decan 0 lifts on both, 2
+  shared frames each, bridge pairs reported (3 en_m06, 7 en_m42). en_m42's blocking d30 cell is fixed: two "You will
+  say" of seven, at the cap.
