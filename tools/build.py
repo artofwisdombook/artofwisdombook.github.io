@@ -20,6 +20,7 @@ import common
 import qa_join
 import qa_decanframe
 import qa_pressure
+import qa_leafdice
 import qa_wholedup
 import qa_skel
 import qa_text
@@ -1523,18 +1524,30 @@ def main():
     wd_got = qa_wholedup.survey()
     wd_new = 0
     wd_carried = 0
+    wd_cross = 0
     for name in sorted(wd_got):
         for g, dups in sorted(wd_got[name].items()):
             carried = (wd_base.get(name, {}).get(g) or {})
             for s in sorted(dups):
                 if s in carried:
                     wd_carried += 1
+                elif len(qa_wholedup.decans_of(dups[s])) > 1:
+                    wd_cross += 1   # reported, never blocking: a reader only ever sees one decan
                 else:
                     wd_new += 1
                     problems.append("%s %s: the same sentence in two slots - %r at %s"
                                     % (name, g, s[:60], ", ".join(dups[s][:3])))
-    print("whole-file repeats: the same sentence in two slots of one column - %d new (blocking), %d carried"
-          % (wd_new, wd_carried))
+    print("whole-file repeats: the same sentence in two slots of one column - %d new same-decan (blocking), "
+          "%d cross-decan (reported), %d carried" % (wd_new, wd_cross, wd_carried))
+    ld = qa_leafdice.survey()
+    print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
+          "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
+    for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:
+        v = ld[name]
+        print("  %-9s total %3d/%3d  worst %.2f at %s  | %s"
+              % (name, v["over"], v["n"], v["worst"], v["at"],
+                 "  ".join("%s %d/%d" % (t2, v["got"].get(t2, {}).get("over", 0), v["got"].get(t2, {}).get("n", 0))
+                           for t2 in qa_leafdice.TYPES)))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))

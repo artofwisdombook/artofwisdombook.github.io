@@ -63,6 +63,9 @@ def leaves(D, g):
 
 
 def measure(D, g):
+    """{sentence: [locations]}. Callers decide what blocks: a repeat inside one decan is a fault a reader
+    meets; the same sentence in two different decans is a data-quality report, because a reader only ever
+    sees one decan (Main, 1 Jan 14:47)."""
     where = defaultdict(list)
     for loc, text in leaves(D, g):
         for s in sentences(text):
@@ -72,6 +75,10 @@ def measure(D, g):
             where[n].append(loc)
     dups = {s: locs for s, locs in where.items() if len(locs) > 1}
     return dups
+
+
+def decans_of(locs):
+    return {l.split("/")[0] for l in locs}
 
 
 def survey(paths=None):
@@ -105,14 +112,15 @@ def main():
     for name in sorted(got):
         for g, dups in sorted(got[name].items()):
             carried = (base.get(name, {}).get(g) or {})
-            new = [s for s in dups if s not in carried]
+            new = [s for s in dups if s not in carried and len(decans_of(dups[s])) == 1]
             if not new:
                 continue
             total_new += len(new)
             print("%s %s: %d new repeat(s), %d carried" % (name, g, len(new), len(dups) - len(new)))
             for s in sorted(new)[: (len(new) if "--all" in argv else 3)]:
                 print("    %r at %s" % (s[:70], ", ".join(dups[s][:4])))
-    print("whole-file repeats: %d new across %d register(s)" % (total_new, len(got)))
+    print("whole-file repeats: %d new same-decan repeat(s) across %d register(s) (cross-decan repeats are "
+          "reported, never blocking - a reader sees one decan)" % (total_new, len(got)))
     return 1 if total_new else 0
 
 
