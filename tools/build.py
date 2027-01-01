@@ -1546,6 +1546,26 @@ def main():
           "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
           "below it is skipped). Here, at or above the cut counts as over (>=, not >), so exactly 0.600 reads as over."
           % qa_lifetrait.CEILING)
+    # DECAN CERTIFICATION IS THE FIRST ROW (Main, 1 Jan 16:02). Every instrument tonight asked "is this cell the
+    # same as another cell"; none asked "is this the card the reader was promised above it". A register written
+    # from the cycle's animal scores clean on copy and is still the wrong card at every position - m45 and arz_m45
+    # were the only two registers clean on both copy tests and m45 fails this. It cannot be scripted, so it is a
+    # reader certification recorded per register, printed first, and required before any prose pass is dispatched.
+    try:
+        _cert = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "decan_certification.json"))
+        _creg = _cert.get("registers") or {}
+    except (OSError, json.JSONDecodeError, AttributeError):
+        _creg = {}
+    _cok = sorted(n for n, v in _creg.items() if v.get("status") == "certified")
+    _cbad = sorted(n for n, v in _creg.items() if v.get("status") == "failed")
+    _cmiss = sorted("%s_m%02d" % (lang, cyc) for (lang, cyc) in files if "%s_m%02d" % (lang, cyc) not in _creg)
+    print("")
+    print("decan certification (FIRST ROW, reader-certified, cannot be scripted): %d certified, %d failed, "
+          "%d uncertified of %d registers" % (len(_cok), len(_cbad), len(_cmiss), len(files)))
+    print("  certified: %s" % (" ".join(_cok) or "none"))
+    print("  FAILED, written from the cycle's animal: %s" % (" ".join(_cbad) or "none"))
+    print("  UNCERTIFIED, no prose pass may be dispatched to these: %d register(s)%s"
+          % (len(_cmiss), (" - " + " ".join(_cmiss[:12]) + (" ..." if len(_cmiss) > 12 else "")) if _cmiss else ""))
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
           "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
     for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:

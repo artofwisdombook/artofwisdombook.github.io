@@ -202,14 +202,41 @@ def cover_tokens(s, lang):
     return _EN.findall(s)
 
 
-def opening_copy(hers, his, lang):
+FRAME_MIN = 5          # the same three-token opening in five or more cells of one section is that section's frame
+
+
+def frame_openings(D, lang):
+    """The section's own frame, by Main's ruling of 29 Dec 12:40: a life.work / life.love / life.pressure frame
+    repeated across all 36 decans is the section's locative label by design and is not a fault. A register whose
+    pressure cells all open "لما البيت يطلب كتير" is using the frame, not copying a sentence, and an opening test
+    that fires on it would refuse every honest Egyptian register. Built from the file, never typed by hand."""
+    seen = {}
+    for sec, loc, hers, his in pairs(D, lang):
+        for side in (hers, his):
+            t = [x for x in cover_tokens(side, lang) if len(x) >= COVER_MINLEN][:COVER_MINCOUNT]
+            if len(t) == COVER_MINCOUNT:
+                key = (sec, tuple(t))
+                seen[key] = seen.get(key, 0) + 1
+    return {k for k, n in seen.items() if n >= FRAME_MIN}
+
+
+OPEN_BLOCK = 4         # Main, 1 Jan 16:04: a three-token opening is a scene, a four-token opening is a sentence
+OPEN_REPORT = 3        # ...and the three-token number is still reported, because the number that gets dropped is
+                       # the one that was hiding something.
+
+
+def opening_copy(hers, his, lang, frames=None, sec=None, n=OPEN_BLOCK):
     """His first three tokens, in order, at the start of hers - containment is blunt on short cells and this
-    catches the shape directly."""
+    catches the shape directly. The section frame is excluded (see frame_openings)."""
     h = [t for t in cover_tokens(his, lang) if len(t) >= COVER_MINLEN]
-    if len(h) < COVER_MINCOUNT:
+    if len(h) < n:
         return False
     m = cover_tokens(hers, lang)
-    return m[:COVER_MINCOUNT] == h[:COVER_MINCOUNT]
+    if m[:n] != h[:n]:
+        return False
+    if frames and sec is not None and (sec, tuple(h[:n])) in frames:
+        return False
+    return True
 
 
 def his_coverage(hers, his, lang="ar"):
@@ -233,9 +260,11 @@ def coverage(D, lang):
 def coverage_detail(D, lang):
     """{loc: (containment, opening)} for every measured cell of one file."""
     out = {}
+    frames = frame_openings(D, lang)
     for sec, loc, hers, his in pairs(D, lang):
         v = his_coverage(hers, his, lang)
         if v is None:
             continue
-        out["%s %s" % (sec, loc)] = (v, opening_copy(hers, his, lang))
+        out["%s %s" % (sec, loc)] = (v, opening_copy(hers, his, lang, frames, sec, OPEN_BLOCK),
+                                     opening_copy(hers, his, lang, frames, sec, OPEN_REPORT))
     return out
