@@ -458,7 +458,11 @@ def check_block(block, where, lang=None):
     for field in common.DETAIL_FIELDS:
         if field not in d:
             problems.append("%s: detail.%s missing" % (where, field))
-    for field in ("image", "essence", "step"):
+    # detail.image is NOT a rendered field (Main, 1 Jan 14:28): the spec's slots table has no image row,
+    # index.html carries no detail.image reference (its only "image" is a CSS background-image), and nothing
+    # emits class="image". Checking it was gating dead data, so it is dropped here. essence and step stay -
+    # both render and both are read by other checks.
+    for field in ("essence", "step"):
         v = d.get(field) or {}
         if not isinstance(v, dict) or not v.get("m") or not v.get("f"):
             problems.append("%s: detail.%s needs m and f" % (where, field))
