@@ -295,7 +295,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The use and the remedy.** Being the place people come back to, which is worth more than being the place they brag about. She says no to one request this week at the door, kindly, without a reason, and notices that nothing falls in.
 
-**Its opposite.** 32, The Gatekeeper — it decides who comes in and does not explain the decision.
+**Its opposite.** 32, The Gatekeeper — it decides who comes in and does not give a reason.
 
 **The two either side.** 06 The Deep Listener (she asks the second question, and then says what she thinks, once); 08 The Undercurrent (she names the thing under the conversation out loud instead of acting on it quietly). Neither belongs in this card.
 
@@ -438,7 +438,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 15, The Quick Mind — it arrives first and leaves before the staying starts to cost.
 
-**The two either side.** 12 The Steady Accumulator (she does the small thing this week that she did last week, and does not announce it); 14 The Landlord (she says who may use what is hers, once, and does not explain the decision). Neither belongs in this card.
+**The two either side.** 12 The Steady Accumulator (she does the small thing this week that she did last week, and does not announce it); 14 The Landlord (she says who may use what is hers, once, and does not say who else is on the list). Neither belongs in this card.
 
 **The trap.** 24, The Precision Worker — if the card is finding faults rather than the quality of the thing she made.
 
@@ -453,9 +453,12 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She is generous with what is hers and immovable about who gets in, and people learn the difference quickly. She thinks in decades: a bad year does not move her if the asset is sound. She does not explain her decisions to people who are not affected by them, which is read as coldness and is really a boundary.
 
-**The one act.** She says who may use what is hers, once, and does not explain the decision.
+**The one act.** She says who may use what is hers, once, and does not say who else is on the list.
 
 **The object.** The key.
+
+**What the withholding names, and why it is not the same as 32's.** Both this card and 32 withhold the explanation, and that shared ending is where they were written too close together. The kinds are different: 14 withholds a PERMISSION - she does not say who else is on the list, because the list is hers and the keeping of it is the act; 32 withholds a REFUSAL - she does not give a reason at the door, because the reason would turn a decision into an argument. Do not merge the two endings and do not delete either: differentiate what each one is not saying.
+
 
 **The use and the remedy.** Stability over time, and the ownership that outlasts people who were cleverer. She says yes to one thing this month that moves a boundary, and notices the actual cost.
 
@@ -484,7 +487,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 01, The Slow Investor — it waits for the price to be right and trusts the waiting as a method.
 
-**The two either side.** 14 The Landlord (she says who may use what is hers, once, and does not explain the decision); 16 The Charmer (she makes one person in the room feel chosen, in the first ten minutes). Neither belongs in this card.
+**The two either side.** 14 The Landlord (she says who may use what is hers, once, and does not say who else is on the list); 16 The Charmer (she makes one person in the room feel chosen, in the first ten minutes). Neither belongs in this card.
 
 **The trap.** 9, The First Mover — if the card is a stalled room rather than her own unfinished tabs.
 
@@ -852,7 +855,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 04, The Signal Reader — it reads what is hidden without being told.
 
-**The two either side.** 30 The Straight Shooter (she says the true thing before it can be buried, and says why she is saying it); 32 The Gatekeeper (she refuses someone at the door and does not explain the decision). Neither belongs in this card.
+**The two either side.** 30 The Straight Shooter (she says the true thing before it can be buried, and says why she is saying it); 32 The Gatekeeper (she refuses someone at the door and does not give a reason). Neither belongs in this card.
 
 **The trap.** 8, The Undercurrent — if the card is her reading a room rather than someone choosing to tell her. Also 20, The Harbor — if the traits are about absorbing a mood and losing her own read, it is 20's card; 31's traits are about what is handed to her and what she gives back.
 
@@ -867,7 +870,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** Her loyalty to the people inside is absolute and does not require them to be right. She watches how people treat the ones who cannot help them and never forgets what she saw. She keeps a hard line between inside and outside, and people feel it before they understand it.
 
-**The one act.** She refuses someone at the door and does not explain the decision.
+**The one act.** She refuses someone at the door and does not give a reason.
 
 **The object.** The door she keeps.
 
@@ -898,7 +901,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 12, The Steady Accumulator — it adds a small amount every week and is unmoved by hurry.
 
-**The two either side.** 32 The Gatekeeper (she refuses someone at the door and does not explain the decision); 34 The Blunt Messenger (she says the sentence, then stays in the room ten minutes without defending it). Neither belongs in this card.
+**The two either side.** 32 The Gatekeeper (she refuses someone at the door and does not give a reason); 34 The Blunt Messenger (she says the sentence, then stays in the room ten minutes without defending it). Neither belongs in this card.
 
 **The trap.** 3, The Wide-Angle Thinker — if the card is how the pieces fit now rather than years from now.
 
@@ -971,7 +974,7 @@ turns out to be swappable, say so rather than writing around it.
 | 11 | The Open Road | Needs the horizon in sight, and leaves good things to keep it. | she leaves a good situation and can say what it was costing her to stay | the ticket |
 | 12 | The Steady Accumulator | Adds a small amount every week for years, and is unmoved by hurry. | she does the small thing this week that she did last week, and does not announce it | the ledger line added this week |
 | 13 | The Craftsman | Knows a good thing from a nearly good thing at a glance, and cannot unsee the difference. | she sends back the nearly good one and makes it again, and can say what was wrong with it | the tool she keeps clean |
-| 14 | The Landlord | Holds what is hers and decides who comes in, and does not explain. | she says who may use what is hers, once, and does not explain the decision | the key |
+| 14 | The Landlord | Holds what is hers and decides who comes in, and does not explain. | she says who may use what is hers, once, and does not say who else is on the list | the key |
 | 15 | The Quick Mind | Arrives first and enjoys the arrival more than the stay. | she finishes one open thing before she starts the next one | the single list, in one place |
 | 16 | The Charmer | Makes people feel chosen, and does it without deciding to. | she makes one person in the room feel chosen, in the first ten minutes | the seat she chose for someone else |
 | 17 | The Translator | Stands between two people who cannot hear each other, and is the only one tired. | she says the same thing twice, once in each side's words, and then leaves them to hear it | the two versions of one sentence |
@@ -989,7 +992,7 @@ turns out to be swappable, say so rather than writing around it.
 | 29 | The Diplomat | Says the hard thing so the door stays open, sometimes so softly it is missed. | she says the hard thing in words the other person can actually hear | the wrapped sentence, the hard thing with a handle on it |
 | 30 | The Straight Shooter | Says the true thing early, and is rarely thanked for the timing. | she says the true thing before it can be buried, and says why she is saying it | the date nobody wanted said |
 | 31 | The Confessor | People hand her what they have told nobody, and cannot say why. | she receives the thing told to nobody, and gives one of her own back in return | the confession |
-| 32 | The Gatekeeper | Decides who comes in, decides fast, and does not explain. | she refuses someone at the door and does not explain the decision | the door she keeps |
+| 32 | The Gatekeeper | Decides who comes in, decides fast, and does not explain. | she refuses someone at the door and does not give a reason | the door she keeps |
 | 33 | The Long Vision | Lives about five years ahead of the life she is in. | she names the ninety-day piece of the five-year aim, and does its opening week | the drawing of the year that is not here yet |
 | 34 | The Blunt Messenger | Says it before deciding to say it, and the room learns with her. | she says the sentence, then stays in the room ten minutes without defending it | the sentence that got out |
 | 35 | The Teacher | Turns every experience into something she can hand to someone else. | she hands the lesson over and lets the student do it wrong | the notebook she hands over |
@@ -1005,7 +1008,7 @@ turns out to be swappable, say so rather than writing around it.
 | 04 The Signal Reader | 16 The Charmer | it makes people feel chosen and does it without deciding to |
 | 05 The Fair Witness | 23 The Standard-Bearer | it takes the front for a cause that is not hers and pays for it |
 | 06 The Deep Listener | 30 The Straight Shooter | it says the true thing early, to whoever is in the room |
-| 07 The Safe House | 32 The Gatekeeper | it decides who comes in and does not explain the decision |
+| 07 The Safe House | 32 The Gatekeeper | it decides who comes in and does not give a reason |
 | 08 The Undercurrent | 29 The Diplomat | it says the hard thing wrapped so the door stays open |
 | 09 The First Mover | 12 The Steady Accumulator | it adds a small amount every week for years and is unmoved by hurry |
 | 10 The Front Runner | 26 The Restorer | it brings back what everyone else abandoned and does it where nobody is looking |

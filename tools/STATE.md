@@ -6103,3 +6103,22 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   Landlord granting use of what is hers, the one at the door refusing somebody. By the rule the phrase is
   load-bearing on both sides and the KIND differs (a boundary over property against a refusal), so no amendment
   proposed; reported to Main for confirmation.
+
+## 1 Jan 19:16 - d14 and d32 differentiate, and the drift rule for live registers
+
+- D14 AND D32 DIFFERENTIATED (Main, 1 Jan 19:15). Both acts ended "and does not explain the decision", and the kinds
+  are different: 14 withholds a PERMISSION, 32 withholds a REFUSAL. d14 is now "she says who may use what is hers,
+  once, and does not say who else is on the list"; d32 is "she refuses someone at the door and does not give a
+  reason". The 14 entry carries the reason both endings stay, in the same shape as the 05 and 11 notes. Every place
+  in the sheet quoting either act line is updated, including the summary table and the 07/32 trap row. The worst act
+  pair is now 0.50 (24/30, 16/34, 7/24 - shared vocabulary inside different acts), where 14/32 was 0.52 and 11/13
+  was 0.62.
+- THE DRIFT RULE, and it is the one that lets the sheet keep improving without invalidating the book (Main, 19:15):
+  THE SHEET WILL KEEP IMPROVING, AND EVERY LIVE REGISTER WILL DRIFT FROM IT. If drift had to be repaired by reopening
+  certified files, the sheet could never improve without invalidating everything, and we would end with a book that
+  is either frozen or permanently unfinished. SO: a live register is held to the sheet it was CERTIFIED AGAINST,
+  drift is logged with the cell and the reason, and it is corrected on that year's next pass. CERTIFIED FILES ARE
+  OPENED FOR FAULTS, NOT FOR SPEC IMPROVEMENTS.
+- DRIFT LOG, first entry: en_m06 d11 essence (both columns) - "You leave a good situation and you can say exactly
+  what was wrong with it" - the act line now names the COST OF STAYING where the card names the thing's fault.
+  Decan correct, card coherent, NOT a fault. Fix when 1990 is revisited.

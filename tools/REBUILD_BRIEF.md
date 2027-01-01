@@ -317,6 +317,12 @@ pronoun defect, a passive, or a count a lane reports at zero and the gate finds.
 
 A register that is ninety-nine per cent right and honestly documented beats a register that is never finished.
 
+**THE DRIFT RULE.** The sheet will keep improving, and every live register will drift from it. If drift had to be
+repaired by reopening certified files, the sheet could never improve without invalidating everything, and the book
+would be either frozen or permanently unfinished. So a live register is held to the sheet it was CERTIFIED AGAINST;
+drift is logged with the cell and the reason; and it is corrected on that year's next pass. CERTIFIED FILES ARE
+OPENED FOR FAULTS, NOT FOR SPEC IMPROVEMENTS.
+
 One handover per cycle: all three registers, one message, three served digests in the report. The
 gate refuses an uncertified register and refuses any register worse than its baseline on containment
 or on the opening test. Every report line says **improved, not clean**, unless the register is
