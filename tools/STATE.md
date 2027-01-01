@@ -5186,3 +5186,16 @@ will be done by you and nobody will offer."). Not carried: the two cells are the
 needs Main's decision because it may be the measure reading a consistent register as an echo.
 
 ar_m06 not gated yet - it goes first next run.
+
+## Queue, in order (1 Jan 11:50)
+
+1. **New-only blocking** for essdup, sentdup and lifetrait: block on new, print carried, five columns every time.
+2. **The Arabic feminine-form check** - her ar and arz verbs must be feminine: ت...ن not ين, لا + ت...ن, and
+   non-feminine imperatives; print per file, block on new. Same fault as v658's nine in ar_m19, found another way
+   in ar_m50 by the 1990 lane.
+3. **The tokenizer swing** across all ar and arz files, both tokenizers, per file - before any Arabic gate number
+   moves. Main's ar figures are superseded by the stemmed tokenizer; every Arabic number now records which one
+   produced it.
+4. **ar_m06 gated** (sha 8c6b52ae) and **en_m06 held** until the lane fixes its traits and the two cells (d8
+   essence, d32 chals[2] passive).
+5. The four-word scan, then nothing until a lane brings a whole register.

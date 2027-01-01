@@ -263,3 +263,28 @@ was a sentence lifted whole from the life cell of the same decan:
 The tree has zero cells above 0.60; the merged file had 27, nine above 0.70 and two above 0.80 - a regression the
 trait rewrite introduced, not a threshold problem. So the per-cell ceiling is 0.60 and the 0.40 count is still
 printed every time, because the mean hides the fault.
+
+## QUEUED, next two: the new-only block, then the Arabic feminine-form check (1 Jan 11:50)
+
+**Not built. Queued with their rules so they do not depend on anyone's memory.**
+
+### 1. New-only blocking (Main, 11:39) - do this first
+Three releases in a row were held by carried debt while fixing thirteen, four and three real faults: the gate
+was protecting the wrong thing. So for essdup, sentdup and lifetrait: **block on the new count, print the carried
+count**, and print the five columns every time a sha-keyed baseline blocks - old / new / carried / new / fixed.
+A sha-keyed baseline exists to stop debt riding through a rewrite unnoticed, not to stop a rewrite that fixes
+thirteen things because eighteen others were already there. lifetrait's per-cell ceiling is 0.60 as of 11:47.
+
+### 2. Her Arabic verb must be feminine (Main, 11:50) - do this second
+The 1990 lane found it in ar_m50: her column carrying masculine and plural verb forms where the feminine belongs -
+"تتركن العمل يمشي وتسكتين", "لا تتركن" four times, "تترك الورقة في يده" - corrected to تتركين and لا تتركي, seven
+lines. **It is the same fault v658 shipped to fix in ar_m19**, found a different way in a different register,
+which is the pattern: the Arabic was written once and the feminine ending applied unevenly.
+
+The check, in her ar and arz columns: **flag any word that starts with ت and ends in ن but not ين; any لا + ت...ن;
+and any imperative that is not feminine.** Print per file, block on new.
+
+**Take the lane's rule, not a fresh one.** It caught its own classifier counting ترتيب as a verb because it
+starts with ت, and corrected the rule to "starts with ت and ends in ين" before re-reporting. A rule that reads
+right on the list and wrong on the language is the fourth instance today; the lane's correction is the reason to
+trust its numbers over a fresh invention.
