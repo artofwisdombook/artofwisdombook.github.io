@@ -5761,3 +5761,15 @@ trait sentence is ruled a finding rather than a fault.
   "ستمر فرصة لأنك انتظرتِ موسمًا آخر." against his "ستخسر فرصة لأنك انتظرت." - and on reading it is not a copy:
   the verb is the opposite and the object differs. Identical 0. Her against her own traits 0 in every leaf type.
   Life and essence against her own traits 3 of 144 at 0.40 or above, worst 0.47, all below the 0.60 ceiling.
+
+## The boundary, written down (Main, 1 Jan 15:55)
+
+- THE HER-VS-HIS LEAF ROW DOES NOT BLOCK. qa_leafdice prints and never appends a problem; "0 of 972" is a report,
+  not a gate verdict. The gate's only dice ceiling is qa_lifetrait at 0.60, on the STRICT cut since today, and a
+  cell AT the ceiling blocks (build skips anything below it). In the reporting rows, at or above the cut counts as
+  over (>=, not >), so exactly 0.600 reads as over. The build now prints this line above the leaf row.
+- Cuts in force: lifetrait strict; traitcross lenient (blocking); leafdice both, reported; openertrait and usecopy
+  lenient, reported. Two cuts are live in the gate and they are named on every row that uses one.
+- ar_m49 d4 chals[1] reads 0.600 on BOTH cuts (3 shared tokens of 6 hers and 4 his: 2x3/10), so the lane's 0.57 is
+  a third tokenisation, not a boundary difference. The cell is not a copy on reading.
+- en_m53 CLOSED: served at 7c8261c2, out of the bridge block.

@@ -1542,6 +1542,10 @@ def main():
     print("whole-file repeats: the same sentence in two slots of one column - %d new same-decan (blocking), "
           "%d cross-decan (reported), %d carried" % (wd_new, wd_cross, wd_carried))
     ld = qa_leafdice.survey()
+    print("  BOUNDARY, written down because every '0 of N' is read against it: this row does NOT block. The gate's "
+          "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
+          "below it is skipped). Here, at or above the cut counts as over (>=, not >), so exactly 0.600 reads as over."
+          % qa_lifetrait.CEILING)
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
           "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
     for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:

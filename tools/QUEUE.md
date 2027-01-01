@@ -45,8 +45,9 @@ Shipped tonight: 10 registers (m06 m12 m14 m20 m22 m40 m49 m50 m53 m57). Still a
    Main, one question, because whether a plain description counts as the named omission is his to rule.
    m19 English reads act 86, omission 3, neither 19; m20 and m22 read 108 act, 0 other.
 2. **m20 (30/972 en) and m40 (31/972 en).** Near clean, small repairs: essence 6 and 3, bridge 17 and 6.
-3. **The bridge block, 20 registers, 720 leaves** - live first: m49, m50, m53, m57 carry his closing
-   statement to real readers now.
+3. **The bridge block, 20 registers, 720 leaves** - live first: m49, m50, m57 carry his closing statement to
+   real readers now. **m53 is CLOSED** - en_m53 is served at 7c8261c2, verified against origin/main, and it is
+   out of this block so nobody works it twice.
 4. **The six-leaf passes, worst-first:** m27 853, m49 631, m50 491, m57 330, m06 138, m12 100, m53 100,
    m14 69; and m22's Arabic (677 and 636) as its own block, because its English is 0/972 and its Arabic is
    nearly untouched.
