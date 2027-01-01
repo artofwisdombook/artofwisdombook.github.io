@@ -5383,3 +5383,20 @@ Register sets overlap 10 of 12 (mine has en_m20, en_m16; theirs has en_m21, en_m
 cannot reproduce under either scope: all slots 0.58, t6 0.43. My cut is qa_celloverlap's stated one
 (three letters or more count), so a dice in this line means what a dice in the copy index means. Do not
 change the cut to make the numbers agree.
+
+## Pressure queue: the all-trait-slots scope, and a hold (1 Jan 14:02)
+
+Main, 14:02: the ALL-TRAIT-SLOTS scope is the queue, not t6 - 68 registers / 295 cells is the real size,
+and the proof that t6 is too narrow is the cell it misses (shipped m50, ar and arz d1 traits[7], opening
+four words shared with its own pressure cell, dice 0.48 and 0.50). Keep BOTH scopes printed at every
+build: the narrow one watches the thing it covers.
+
+HOLD: do not start fixing any register. The traits lane has en_m06 at 0.72 against my 0.58 all-slots and
+0.43 at t6, and Main has asked it for its tokenisation. If the two cut words differently then 295 is not
+comparable to anything the lane measures and the queue would rest on a number nobody else can reproduce.
+Wait for Main's word on the cut.
+
+The argument to make when it resolves: my cut is not invented for this check, it is qa_celloverlap's
+stated one (harakat stripped, every word of three letters or more counts), so a dice in the pressure line
+means what a dice in the copy index means. That is why the lane should match this cut rather than the
+other way round. Say it plainly if that is the resolution.
