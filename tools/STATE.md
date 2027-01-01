@@ -5107,3 +5107,21 @@ and not one token in the corpus carries the vocalised marker that would make the
 
 The ghost did not cost the year anything. It cost a morning of the sweep, and it would have cost the lane nine
 cells and a wrong brief if nobody had counted.
+
+## v658: ar_m19's ten plural-address cells, served and verified (1 Jan 11:16)
+
+The lane's file (sha 3b9a4825ec2e2e31...) diffed against the tree before copying: **exactly ten leaves**, six
+under detail/traits/*/f and four under detail/chals/*/f, every one of them تتركن to تتركين and nothing else in
+any cell moved. d11 traits[2], d11 chals[2], d12 traits[10], d14 traits[8], d16 traits[10], d16 chals[4], d17
+traits[1], d17 chals[1], d20 traits[1], d20 chals[1]. The tenth, d17 traits[1], is the one the lane found and my
+count did not: "تأخذين الرسالة وتتركن الإهانة خارجها" - the same fault inside a sentence that opens on a singular
+verb.
+
+Each cell already carried a singular verb for the same woman in the same line - تتفقدينه، فتتركين، تعودين،
+ستعودين، تخسر - so the cell was disagreeing with itself and the fix is the form, not the sentence. d10 traits[10]
+"تراهن على نفسك وتدفع الرهان حين تخسر" was swept and left: third person feminine throughout, correct.
+
+Gate passed with the same 32 held. HEAD ad04ee1. Served: sw.js aow-app-v658, ar_m19 3b9a4825, en_m19 unchanged
+at e9229f84 - Arabic only, as sent.
+
+**Second repair today to something shipped the same morning, and both found by reading rather than by a check.**
