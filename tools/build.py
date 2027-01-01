@@ -573,6 +573,14 @@ def main():
                     help="rewrite tools/skel_baseline.json from the current tree; "
                          "run only when the reference is deliberately re-derived")
     args = ap.parse_args()
+    # FIRST LINE OF THE GATE: the commit every number below was measured at (Main, 1 Jan 16:41).
+    try:
+        _head = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=common.ROOT,
+                               capture_output=True, text=True, timeout=15).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        _head = "unknown"
+    print("EVERY NUMBER BELOW WAS MEASURED AT HEAD %s - quote the commit with the count, or the next reader "
+          "compares two numbers from two trees" % _head)
     guard_delivered()
 
     problems = []
@@ -1859,6 +1867,12 @@ def main():
     except (OSError, subprocess.SubprocessError):
         head, dirty = "unknown", ""
     print("gate ran on HEAD %s%s" % (head, dirty))
+    # EVERY COUNT IS A SNAPSHOT OF A COMMIT, NOT A PROPERTY OF THE BOOK (Main, 1 Jan 16:41, from the name lane's
+    # own re-measure: four of its numbers had moved because the tree moved under them while other lanes worked).
+    # So the commit goes above the numbers rather than at the end of them, and a number quoted without it is a
+    # number the next reader will compare against a different tree.
+    print("every number below was measured at HEAD %s - quote the commit with the count, or the next reader "
+          "compares two numbers from two trees" % head)
 
     if problems:
         for p in problems[:60]:
