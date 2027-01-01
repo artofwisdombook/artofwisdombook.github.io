@@ -4256,3 +4256,21 @@ Verdict: it measures something else, so it goes back and is wired nowhere. What 
 reading built on verb shape (imperative morphology) plus a statement-particle list (لم، لن، قد، كان، سوف،
 إن، أن، ثم، لما) rather than the current particle-only list. That is the same weak half the act-families
 caveat flagged.
+
+## Register parity, adjudicated (1 Jan 02:20)
+
+The reader ruled the nineteen unknown flags: eleven real, eight false. With the five known cells the
+instrument is 15 of 23. The eight false are all one kind - the Arabic classifier reading a quiet cell as an
+act, which then looks like a divergence because English correctly reads quiet:
+  d8 work "ورقة التسليم ما زالت في حقيبتك." (nominal, opens on a noun with و)
+  d11 love "أختك لم تتصل منذ." | d16 work "لم يقل لها أحد كلمة..." | d24 love "لم يقل أحد الكلمة..."
+  d29 love "مشوار الجمعة أول مرة تكونان وحدكما." | d31 work "صاحب الدكان لم يسألك..."
+The scan itself compares all three registers (len(set(acts.values())) > 1), so the fix is not a missing
+check - it is the Arabic reading. d27 work (لم) is the same defect. The fix is a positive imperative test
+(imperative shape rather than a particle list), a day's work, and it goes ahead of the scene count.
+
+1993 live repair list from the parity read, nine cells, all outside the sixteen, held under the parity todo:
+d0 work (English short), d7 love (English short), d9 work (Arabic short), d9 love (English short), d12 work
+(three-way), d24 work (Egyptian short), d25 work (three-way, worst - English is nothing but the act, both
+Arabic registers lost it), d30 pressure (Egyptian short), d32 pressure (English has added an act the Arabic
+does not have).
