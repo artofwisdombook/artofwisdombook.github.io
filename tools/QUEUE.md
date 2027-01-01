@@ -58,6 +58,75 @@ Shipped tonight: 10 registers (m06 m12 m14 m20 m22 m40 m49 m50 m53 m57). Still a
 - **m27** - six gate problems with the lane (d21 pressure 0.67, d17/d18/d29/d33 work 0.67/0.62/0.61/0.61, one
   new essence repeat).
 
+## The act split, all 48 English registers (Main's test, 1 Jan 14:57)
+
+A named omission counts when the sentence says WHAT SHE DID NOT DO. A sentence that describes where an
+object is sitting does not. Act and her-not-doing pass; a state description is a finding.
+
+**TOTAL of 5184 life cells: act 4781, named omission 48, her not-doing 24, state 331.**
+
+| register | act | named omission | her not-doing | state |
+| --- | --- | --- | --- | --- |
+| m42 | 73 | 2 | 2 | 31 |
+| m01 | 73 | 6 | 0 | 29 |
+| m18 | 78 | 0 | 1 | 29 |
+| m00 | 75 | 4 | 1 | 28 |
+| m15 | 82 | 0 | 0 | 26 |
+| m04 | 79 | 4 | 0 | 25 |
+| m07 | 84 | 0 | 0 | 24 |
+| m02 | 84 | 3 | 0 | 21 |
+| m44 | 81 | 6 | 0 | 21 |
+| m03 | 78 | 9 | 3 | 18 |
+| m47 | 86 | 3 | 2 | 17 |
+| m48 | 86 | 4 | 2 | 16 |
+| m19 | 86 | 3 | 5 | 14 |
+| m21 | 91 | 0 | 4 | 13 |
+| m09 | 94 | 3 | 3 | 8 |
+| m46 | 100 | 1 | 1 | 6 |
+| m45 | 103 | 0 | 0 | 5 |
+| m05 | 108 | 0 | 0 | 0 |
+| m06 | 108 | 0 | 0 | 0 |
+| m08 | 108 | 0 | 0 | 0 |
+| m10 | 108 | 0 | 0 | 0 |
+| m11 | 108 | 0 | 0 | 0 |
+| m12 | 108 | 0 | 0 | 0 |
+| m13 | 108 | 0 | 0 | 0 |
+| m14 | 108 | 0 | 0 | 0 |
+| m16 | 108 | 0 | 0 | 0 |
+| m17 | 108 | 0 | 0 | 0 |
+| m20 | 108 | 0 | 0 | 0 |
+| m22 | 108 | 0 | 0 | 0 |
+| m23 | 108 | 0 | 0 | 0 |
+| m24 | 108 | 0 | 0 | 0 |
+| m25 | 108 | 0 | 0 | 0 |
+| m26 | 108 | 0 | 0 | 0 |
+| m27 | 108 | 0 | 0 | 0 |
+| m40 | 108 | 0 | 0 | 0 |
+| m41 | 108 | 0 | 0 | 0 |
+| m43 | 108 | 0 | 0 | 0 |
+| m49 | 108 | 0 | 0 | 0 |
+| m50 | 108 | 0 | 0 | 0 |
+| m51 | 108 | 0 | 0 | 0 |
+| m52 | 108 | 0 | 0 | 0 |
+| m53 | 108 | 0 | 0 | 0 |
+| m54 | 108 | 0 | 0 | 0 |
+| m55 | 108 | 0 | 0 | 0 |
+| m56 | 108 | 0 | 0 | 0 |
+| m57 | 108 | 0 | 0 | 0 |
+| m58 | 108 | 0 | 0 | 0 |
+| m59 | 108 | 0 | 0 | 0 |
+
+The state group is concentrated in the old-shape registers: m42 31, m01 29, m18 29, m00 28, m15 26, m04 25,
+m07 24, m02 21, m44 21. Every shape-passed register reads 108 act and nothing else, except **m19: 86 act, 3
+named omission, 5 her not-doing, 14 state** - so m19 is fourteen English life cells, not an eight-leaf job.
+
+## The boosts row: her boosts against her own traits, all 144 files
+
+**834 of 15552 boosts at 0.60 or above against her own traits, and 517 of those 834 do not open on an act.**
+The verdict on a boost is not "rewrite the copy" - it is "is this something she does this week, or a
+statement about her". Boosts are the outlier in every register, because a boost written beside a trait list
+drifts into summarising it. Reported, not blocking; the registers it fires on get it in their own pass.
+
 ## Carried debt
 
 Baselines are sha-keyed: carried debt passes at its recorded value and is printed, never re-recorded as a new

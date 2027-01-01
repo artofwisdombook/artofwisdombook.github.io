@@ -5733,3 +5733,19 @@ trait sentence is ruled a finding rather than a fault.
   leaves and her-against-his, not the life cell against her own trait, nor essence against her own traits.
 - The same-decan check's docstring now carries the punctuation rule in its own words (Main, 14:57): commas, stops,
   dashes, colons and question marks out, whitespace collapsed - a comma is not a difference.
+
+## v694 SHIPPED - arz_m49, the first register clean by every measure
+
+- File sha256 e0e3d0898918e704623f6e14b3cfef8da9e04b9ce2bebf8c4ae0a36baa8ee900, 230806 bytes, from Main.
+  Verified before it went anywhere: her against his 0 of 972 strict (worst 0.59), zero identical; her against her
+  own traits 0 in every leaf type; his column 0 of 972 .m leaves changed; same-decan duplicates 0.
+- Gate pass on HEAD 1db6daf, ship HEAD b6997de, served arz_m49 digest matches e0e3d089 and sw.js reads
+  aow-app-v694 (10 polls, CDN lag 55 s).
+- TWO INSTRUMENT CHANGES SHIPPED WITH IT. qa_lifetrait now measures ESSENCE and every leaf type against her own
+  traits, on the STRICT cut - the lenient cut read arz_m49's boosts at 8 of 108 over 0.60 where strict reads 0,
+  worst 0.77 against 0.59, because Arabic stemming makes two different sentences look like one. The baseline was
+  re-derived on the strict cut across all 144 files, so existing echoes are carried at their record.
+- THE BOOSTS ROW (Main, 14:59): 834 of 15552 boosts at 0.60 or above against her own traits, 517 of those do not
+  open on an act. A boost restating a trait is not a copy fault - it is a boost that is not an act.
+- THE ACT SPLIT, all 48 English registers, published in QUEUE.md: act 4781, named omission 48, her not-doing 24,
+  state 331 of 5184 life cells. m19 is the only shape-passed register with state cells: 14.
