@@ -4750,3 +4750,11 @@ The night's ships: **v648 1986 and 1987; v650 1991 and 1999; v651 2002 from m18 
 m18's five cells were rewritten rather than restored - the pre-pass texts were his sentences with a noun swapped -
 and they now read 0.214, 0.286, 0.303, 0.207 and 0.154 against her own traits, none near the ceiling. The morning
 opens on 2008's d2 work and 2008's 26.
+
+## The morning's two items, with their years worked through the formula (1 Jan 04:08)
+
+**1992's d2 work, and 2010's cycle.** m08 is 1992 - (1992 - 4) % 60 = 8 - and m26 is 2010 - (2010 - 4) % 60 =
+2006 % 60 = 26. My closing line last night said "2008's d2 work and 2008's 26", which was a year typed from memory:
+m28 is 2008 and it is one of the twelve cycles with no content at all. **Three mapping slips tonight, every one of
+them a year typed from memory rather than worked through the formula.** Write the year beside the cycle from
+`((y - 4) % 60 + 60) % 60` and never from recall.
