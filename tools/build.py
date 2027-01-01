@@ -1554,6 +1554,29 @@ def main():
           "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
           "below it is skipped). Here, at or above the cut counts as over (>=, not >), so exactly 0.600 reads as over."
           % qa_lifetrait.CEILING)
+    # THE PRONOUN ROW (Main, 1 Jan 17:22): a pronoun in her column is the fingerprint of a column converted from
+    # his rather than written. It is a string match - no threshold, no tokeniser - and it is the one instance of the
+    # fault that is unambiguous. It reports rather than blocks: across the 48 English registers it fires 4,052 times
+    # and almost all of them are a third person in the scene, so the reader separates the three real defects from
+    # the noise. The name field is excluded (card titles are third person by design).
+    try:
+        import qa_pronoun
+        _pr = []
+        for _p in sorted(glob.glob(common.content_path("en", 0).replace("_m00.json", "_m[0-9][0-9].json"))):
+            _D = common.load(_p)
+            _h = qa_pronoun.measure(_D)
+            if _h:
+                _pr.append((len(_h), os.path.basename(_p)[:-5], _h[0]))
+        _pr.sort(reverse=True)
+        print("")
+        print("pronoun in her column (reporting, not blocking): %d hit(s) across %d English register(s) - almost "
+              "all a third person in the scene, and the reader separates the converted cells from the noise. "
+              "The name field is excluded; card titles are third person by design." % (
+                  sum(n for n, _, _ in _pr), len(_pr)))
+        for _n, _nm, _ex in _pr[:5]:
+            print("  %-9s %3d  e.g. %s: %s" % (_nm, _n, _ex[0], (_ex[2] or "")[:70]))
+    except (ImportError, OSError, json.JSONDecodeError):
+        print("pronoun row: not available in this tree")
     # THE SCREEN BEHIND THE CERTIFICATION ROW (Main, 1 Jan 16:12). The cycle 48 lane's method, wired as the
     # pre-filter: each CELL scored against all 36 decans in its own language, own decan nearest or not. It decides
     # WHO HAS TO BE READ, never whether a register passes - certification stays a reader's judgement with a name

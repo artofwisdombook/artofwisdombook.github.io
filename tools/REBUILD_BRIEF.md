@@ -69,6 +69,16 @@ cycle and do not start a second one until the first is shipped.
   not read the ratchet as permission to stop early.
 - **After any voice pass, re-run the cut.** A voice fix and a vocabulary fix are the same cells:
   making him active pulls him toward her wording.
+- **Pronouns in her column.** `python3 tools/qa_pronoun.py <file>` scans the FEMALE column for she, her, hers,
+  herself, he, him, his, himself. A pronoun there is the fingerprint of a column converted from his rather than
+  written, and it is the one instance of the fault that needs no threshold. It REPORTS and does not block: across
+  the 48 English registers it fires 4,052 times and almost all of them are a third person in the scene ("her
+  brother", "the new assistant ... her second morning"), so read the hits and judge them. The name field is
+  excluded - card titles are third person by design.
+- **The pronoun check does not transfer to Arabic or Egyptian.** The pronoun is inside the verb and the ending is
+  already feminine, so the string match finds nothing whether the column was written or converted. A zero there is
+  not a pass. The Arabic equivalent is the reader's test: the two columns side by side, asking whether the
+  difference is grammatical or real.
 - **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
   against "you would rather be thought slow than be thought easy" scores under 0.60 and passes. Read
   the two columns side by side and decide for yourself; no detector is built and none should be.
