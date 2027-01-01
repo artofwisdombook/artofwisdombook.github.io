@@ -5125,3 +5125,20 @@ Gate passed with the same 32 held. HEAD ad04ee1. Served: sw.js aow-app-v658, ar_
 at e9229f84 - Arabic only, as sent.
 
 **Second repair today to something shipped the same morning, and both found by reading rather than by a check.**
+
+## Queued: the trait cross screen at 0.60 (1 Jan 11:29)
+
+Main's queue item from the 1990 lane's finished en_m06. The trait index is same-slot, so a sentence moved into a
+different slot passes it; the lane's eleven-by-eleven cross at 0.60 caught twenty-two mirrors the index never saw,
+none of them above 0.80. Queued in GATE_COVERAGE.md with the reason, the before-and-after numbers (224/396 at
+0.80 and 388 at 0.40, to 0 at 0.80, 22 at 0.40, highest 0.57) and the measured debt.
+
+Built the print-only measure (`tools/qa_traitcross.py`) and the seed baseline
+(`tools/traitcross_baseline.json`), because a blocking check with no baseline fails 98 of 144 files on the day it
+lands: **617 off-slot pairs at 0.60 across 98 files**, worst ar_m03 62, en_m22 44, en_m14 28, en_m01 27, en_m47
+26, en_m07 21.
+
+**And one number does not reproduce, recorded before anyone builds on it.** On the tree's en_m06 (sha 1702e5e6,
+commit 997efc0) this measure reads 250 at 0.80 and 390 at 0.40 where the lane reported 224 and 388, and 14
+off-slot pairs over 13 lines where it reported twenty-two mirrors. The shape is not in doubt - en_m06's index max
+is 1.00 and the cross flags 373 pairs - but the cut must be reconciled on that file before the check blocks.

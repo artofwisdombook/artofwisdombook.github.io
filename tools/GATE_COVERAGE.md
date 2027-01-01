@@ -182,3 +182,37 @@ served year has one, so nothing has been lost, but the line is not evidence of a
    gate had. `tools/qa_usecopy.py` now reads them at the standard cut, same-index and cross-column, and the
    gate prints the number and blocks nothing. Only cycles 16, 20 and 40 carry either slot today, so the
    line is quiet; it will speak the first time the year pass adds the slots to an old-shape year.
+
+## QUEUED: the trait cross screen at 0.60, blocking (1 Jan 11:29)
+
+**Not built. Queued with its reason and its numbers so whoever builds it knows what it is for.**
+
+**The blind spot it closes.** The trait index compares each of her trait lines with HIS line at the same index.
+A sentence moved into a different slot passes it. The 1990 lane rewrote en_m06's her trait column with the
+agreed method and ran an eleven-by-eleven cross over the decans at 0.60 as the screen. Its report: before, 224
+of 396 same-slot pairs at 0.80 and 388 at 0.40; after, 0 at 0.80, 22 at 0.40, highest pair 0.57. The cross
+caught twenty-two mirrors the index never saw, and **not one of them showed up in the index above 0.80** - so
+the index at 0.80 would have certified that register clean while his phrasing was still standing in her column.
+
+**What to build.** Keep the index at 0.80 exactly as it is, and add the cross as a second, blocking check: her
+eleven trait lines against his eleven in the same decan, all 121 pairs, dice at 0.60, any pair above flagged
+with both indices printed. The measure is the standard one - `qa_copydice.words` (three letters or fewer
+dropped) and `qa_copydice.dice`.
+
+**Do not ship it as a bare block.** `tools/qa_traitcross.py` measures both halves on the current tree, and the
+debt is large: **98 of 144 files carry at least one off-slot mirror at 0.60, 617 pairs in total.** Worst:
+ar_m03 62, en_m22 44, en_m14 28, en_m01 27, en_m47 26, en_m07 21, en_m02 15, en_m24 14, en_m06 14, en_m51 13.
+A blocking check with no baseline fails 98 files on the day it lands, which is the "gate that can only be
+satisfied by a year's full pass" problem again. It has to block above a recorded count, keyed by file sha, the
+way hold_baseline and identical_baseline do, so a file that has not changed carries its debt and a file that
+has changed must not grow it.
+
+**The seed baseline is `tools/traitcross_baseline.json`**, generated from the current tree at 11:29: per file,
+its sha, its off-slot pairs at 0.60, all cross pairs, all cross lines, and the index counts at 0.80 and 0.40.
+
+**One number does not reproduce and must be settled before the check blocks.** On the tree's en_m06 (sha
+1702e5e6, commit 997efc0) this tool reads **250 pairs at 0.80 and 390 at 0.40**, where the lane reported 224 and
+388; and **14 off-slot pairs over 13 her lines** where the lane reported twenty-two mirrors. The shape of the
+finding is not in doubt - en_m06's index max is 1.00 and the cross flags 373 pairs, so the file is a copied
+column and the index cannot see it - but a blocking check whose baseline disagrees with the lane's measure by 26
+pairs will fight the lane on its first file. Reconcile the two cuts on that file, then seed the baseline.
