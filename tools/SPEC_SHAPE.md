@@ -44,7 +44,7 @@ Male cells are not touched in this pass.
 | detail.traits.f | 11 raw traits, three groups of 4/4/3 | 1 sentence each, target 12, never over 20 words |
 | detail.chals.f | 7 challenges, three groups of 2/2/3, each carrying the move that lowers it | 1 sentence each, same ceiling |
 | detail.boosts.f | 3 concrete acts for this week | 1 sentence each |
-| detail.life.work/love/pressure.f | what it looks like in that part of life, then the act | 2 sentences, last one an act |
+| detail.life.work/love/pressure.f | what it looks like in that part of life, then the act or the named omission | 2 sentences, the last one an act or the named omission (Main, 1 Jan: "the life cell may end on the act OR the named omission") |
 | detail.step.f | one thing to do this week | 1 sentence |
 | bridge.f | the closing statement: what this is worth, what it costs, what to do | 3 sentences, never over 20 words each |
 | detail.use.f | what the trait is for and where to point it | 1 paragraph, 50-90 words |

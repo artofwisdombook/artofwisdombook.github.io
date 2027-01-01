@@ -20,7 +20,9 @@ import common
 import qa_join
 import qa_decanframe
 import qa_pressure
+import glob
 import qa_leafdice
+import qa_lifeact
 import qa_wholedup
 import qa_skel
 import qa_text
@@ -1548,6 +1550,20 @@ def main():
               % (name, v["over"], v["n"], v["worst"], v["at"],
                  "  ".join("%s %d/%d" % (t2, v["got"].get(t2, {}).get("over", 0), v["got"].get(t2, {}).get("n", 0))
                            for t2 in qa_leafdice.TYPES)))
+    _ib = {n: qa_leafdice.identical_bridge(json.load(open(os.path.join(CONTENT, n + ".json"), encoding="utf-8")))
+           for n in sorted({os.path.basename(p)[:-5] for p in glob.glob(os.path.join(CONTENT, "*_m[0-9][0-9].json"))})}
+    _ib_bad = {n: v for n, v in _ib.items() if v[0]}
+    print("identical bridge: her closing statement is his, character for character (FAULT, no exemption) - "
+          "%d register(s), %d leaf(s)" % (len(_ib_bad), sum(v[0] for v in _ib_bad.values())))
+    for n in sorted(_ib_bad, key=lambda n: -_ib_bad[n][0])[:8]:
+        print("  %-9s %d of %d decans identical" % (n, _ib_bad[n][0], _ib_bad[n][1]))
+    _la = qa_lifeact.run(sorted(glob.glob(os.path.join(CONTENT, "en_m[0-9][0-9].json"))))
+    _lat = {"act": 0, "omission": 0, "other": 0}
+    for _n, _c, _o in _la[0]:
+        for _k in _lat:
+            _lat[_k] += _c[_k]
+    print("life cells end on an act or the named omission: act %d, named omission %d, neither %d "
+          "(printed, never counted as a pass)" % (_lat["act"], _lat["omission"], _lat["other"]))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))

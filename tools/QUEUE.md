@@ -1,47 +1,65 @@
 # The queue, 1 January - what a reader has now
 
-**Nothing is skipped. The reading is whole.** Every decan renders every leaf: traits, chals, boosts,
-life, step, bridge. A cell that is carried debt is still a cell a reader reads - the queue is about
-what is on the served site, not about what a lane holds in its tree.
+**Nothing is skipped. The reading is whole.** Every decan renders every leaf. A cell that is carried debt
+is still a cell a reader reads: this queue is about what is on the served site at v693, not about what a
+lane holds in its tree.
 
-## The headline: the strict cut, on served, every leaf type
+## The two headlines
 
-Measured on `app/content/<lang>_<register>.json` as served at v693, strict cut (every token of two
-letters or more, no stripping, flag 0.60). `s` counts cells that are the identical string.
+1. **The Arabic half is almost entirely his.** 600 to 890 of 972 leaves in every register, under both cuts.
+   A woman reading her own register in Arabic is reading the man's column with the ending moved.
+2. **The bridge is his verbatim in 20 of 48 registers.** Not "over 0.60": the same string, character for
+   character, in all 36 decans (m54 31, m18 17). 720 leaves. Ruled a copy fault with no exemption (Main,
+   1 Jan 14:53): the bridge is 36 distinct per-decan closing statements, never a shared line.
+
+## The measure
+
+Seven leaf types, **972 leaves per register**: traits 396, chals 252, boosts 108, life 108, step 36, bridge
+36, **essence 36**. Essence was in nobody's count until 14:54 - it is the one-line summary the reader meets
+at the top of the core card, under her name. Strict cut (every token of two letters or more, no stripping,
+flag 0.60). `s` = identical strings, `e` = essence over. Served files at v693.
 
 | register | en | ar | arz | identical bridge |
 | --- | --- | --- | --- | --- |
-| m06 | en 127/936 s1 w1.00 | ar 194/936 s0 w0.88 | arz 152/936 s0 w0.88 | 1/36 |
-| m12 | en 86/936 s0 w0.92 | ar 365/936 s0 w0.93 | arz 376/936 s0 w0.94 | 0/36 |
-| m14 | en 68/936 s0 w0.93 | ar 606/936 s2 w1.00 | arz 567/936 s0 w0.93 | 0/36 |
-| m20 | en 24/936 s0 w0.83 | ar 7/936 s0 w0.72 | arz 8/936 s0 w0.72 | 0/36 |
-| m22 | en 0/936 s0 w0.48 | ar 667/936 s0 w0.95 | arz 620/936 s1 w0.94 | 0/36 |
-| m40 | en 28/936 s0 w0.73 | ar 5/936 s0 w0.64 | arz 3/936 s0 w0.70 | 0/36 |
-| m49 | en 600/936 s36 w1.00 | ar 891/936 s223 w1.00 | arz 867/936 s269 w1.00 | 36/36 |
-| m50 | en 457/936 s36 w1.00 | ar 532/936 s41 w1.00 | arz 520/936 s78 w1.00 | 36/36 |
-| m53 | en 67/936 s37 w1.00 | ar 333/936 s0 w1.00 | arz 443/936 s0 w0.88 | 36/36 |
-| m57 | en 316/936 s36 w1.00 | ar 510/936 s7 w1.00 | arz 504/936 s22 w1.00 | 36/36 |
+| m19 | | 8/972 s0 e3 || 4/972 s0 e0 || 4/972 s0 e0 | | 0/36 |
+| m20 | | 30/972 s0 e6 || 7/972 s0 e0 || 8/972 s0 e0 | | 0/36 |
+| m22 | | 0/972 s0 e0 || 677/972 s0 e10 || 636/972 s1 e16 | | 0/36 |
+| m27 | | 853/972 s3 e22 || 637/972 s0 e7 || 649/972 s0 e26 | | 0/36 |
+| m40 | | 31/972 s0 e3 || 6/972 s0 e1 || 3/972 s0 e0 | | 0/36 |
+| m06 | | 138/972 s1 e11 || 194/972 s0 e0 || 153/972 s0 e1 | | 1/36 |
+| m12 | | 100/972 s0 e14 || 366/972 s0 e1 || 393/972 s0 e17 | | 0/36 |
+| m14 | | 69/972 s0 e1 || 612/972 s2 e6 || 585/972 s0 e18 | | 0/36 |
+| m49 | | 631/972 s36 e31 || 891/972 s223 e0 || 883/972 s269 e16 | | 36/36 |
+| m50 | | 491/972 s36 e34 || 537/972 s41 e5 || 551/972 s78 e31 | | 36/36 |
+| m53 | | 100/972 s37 e33 || 343/972 s0 e10 || 456/972 s0 e13 | | 36/36 |
+| m57 | | 330/972 s36 e14 || 511/972 s7 e1 || 522/972 s22 e18 | | 36/36 |
 
-Shipped tonight: 10 registers (m06, m12, m14, m20, m22, m40, m49, m50, m53, m57). Still at the old shape: 20 of 48 registers with a file.
+Shipped tonight: 10 registers (m06 m12 m14 m20 m22 m40 m49 m50 m53 m57). Still at the old shape: 20 of the
+48 registers with a file - exactly the identical-bridge list: m00, m01, m02, m03, m04, m18, m46, m47, m48, m49, m50, m51, m52, m53, m54, m55, m56, m57, m58, m59.
 
-## The finding under the headline: the bridge is verbatim his in 20 registers
+## The order (Main, 1 Jan 14:53)
 
-In English the closing statement, hers and his, is the SAME STRING in all 36 decans of these registers:
-
-    en_m49 bridge f: There is something in you nobody has seen. You do not talk about it. You give from it when somebody needs.
-    en_m49 bridge m: There is something in you nobody has seen. You do not talk about it. You give from it when somebody needs.
-
-Identical-string counts, English bridge: m00 36/36, m01 36/36, m02 36/36, m03 36/36, m04 36/36, m18 17/36, m46 36/36, m47 36/36, m48 36/36, m49 36/36, m50 36/36, m51 36/36, m52 36/36, m53 36/36, m54 31/36, m55 36/36, m56 36/36, m57 36/36, m58 36/36, m59 36/36.
-Not a copy measure reading high - the same text. The bridge is the last thing a reader reads.
-Registers with a distinct bridge in both columns (m05-m45) are the ones through the shape pass.
+1. **The act rule.** Landed: SPEC_SHAPE's life row now reads "the last one an act or the named omission",
+   and the gate prints act / named omission / neither per register. Measured on all 48 English registers:
+   **act 4781, named omission 48, neither 355** of 5184 life cells. The 355 end on a description - open with
+   Main, one question, because whether a plain description counts as the named omission is his to rule.
+   m19 English reads act 86, omission 3, neither 19; m20 and m22 read 108 act, 0 other.
+2. **m20 (30/972 en) and m40 (31/972 en).** Near clean, small repairs: essence 6 and 3, bridge 17 and 6.
+3. **The bridge block, 20 registers, 720 leaves** - live first: m49, m50, m53, m57 carry his closing
+   statement to real readers now.
+4. **The six-leaf passes, worst-first:** m27 853, m49 631, m50 491, m57 330, m06 138, m12 100, m53 100,
+   m14 69; and m22's Arabic (677 and 636) as its own block, because its English is 0/972 and its Arabic is
+   nearly untouched.
 
 ## Held
 
-- **m19** - act rule not settled (life cell may end on the act or the named omission)
-- **m27** - six gate problems, with the lane
+- **m19** - five leaves in English, four in each Arabic; waits only on the act-rule question above (19 English
+  life cells end on a description).
+- **m27** - six gate problems with the lane (d21 pressure 0.67, d17/d18/d29/d33 work 0.67/0.62/0.61/0.61, one
+  new essence repeat).
 
 ## Carried debt
 
-Baselines are sha-keyed: carried debt passes at its recorded value and is printed, never re-recorded as a
-new maximum. `tools/qa_wholedup.py` carries 345; the other baselines print old/new/carried/fixed per run.
+Baselines are sha-keyed: carried debt passes at its recorded value and is printed, never re-recorded as a new
+maximum. `tools/qa_wholedup.py` carries 345; every other baseline prints old/new/carried/fixed per run.
 

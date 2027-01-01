@@ -49,7 +49,7 @@ def words_strict(line, lang):
 
 CONTENT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "content")
 CUT = 0.60
-TYPES = ("traits", "chals", "boosts", "life", "step", "bridge")
+TYPES = ("traits", "chals", "boosts", "life", "step", "bridge", "essence")
 
 
 def pairs(D, lang):
@@ -64,6 +64,12 @@ def pairs(D, lang):
             node = (det.get("life") or {}).get(slot) or {}
             if isinstance(node, dict):
                 yield ("life", "%s.%s" % (key, slot), node.get("f") or "", node.get("m") or "")
+        # ESSENCE (Main, 1 Jan 14:54): one line per decan, 36 leaves, the summary the reader meets at the top
+        # of the core card directly under her name. It was in nobody's count - not mine, not the lanes', not
+        # Main's - and the row is seven leaf types and 972 leaves per register, not six and 936.
+        ess = det.get("essence") or {}
+        if isinstance(ess, dict):
+            yield ("essence", key, ess.get("f") or "", ess.get("m") or "")
         for field in ("step", "bridge"):
             node = det.get(field) if field == "step" else dec.get("bridge")
             if isinstance(node, dict):
@@ -95,6 +101,25 @@ def measure(D, lang, cut=CUT):
         if d > row["worst"]:
             row["worst"], row["at"] = d, loc
     return out
+
+
+def identical_bridge(D):
+    """THE IDENTICAL BRIDGE IS A FAULT WITH NO EXEMPTION (Main, 1 Jan 14:53). The bridge is not a shared
+    closing line: in served en_m49 it is 36 distinct strings across the 36 decans, so it is a per-decan
+    closing statement, and hers equals his character for character in every one. English does not mark gender
+    in the second person, which is why the line reads perfectly well as hers and was never hers. The queue
+    carries 20 registers and 720 leaves on this."""
+    same = n = 0
+    at = []
+    for key in sorted([k for k in D if str(k).isdigit()], key=int):
+        b = D[key].get("bridge") or {}
+        if not (b.get("f") or "").strip() or not (b.get("m") or "").strip():
+            continue
+        n += 1
+        if b.get("f") == b.get("m"):
+            same += 1
+            at.append(key)
+    return same, n, at
 
 
 def survey():
