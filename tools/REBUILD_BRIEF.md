@@ -48,7 +48,19 @@ cycle and do not start a second one until the first is shipped.
    idea: a repeated sentence shape across cards is not the reader's complaint and is not worth
    fixing, but a repeated IDEA across cards is the entire fault you were hired to repair. Every card
    must carry its own decan's act and its own object, and that is what the sheet is for.
-7. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
+7. **Write the essence LAST** (Main, 1 Jan 17:41, from the lane's third card on en_m42). Write the traits,
+   the challenges, the boosts and the life cells first, then the essence, so the act has somewhere to land. On
+   all three of en_m42's first cards the first pass had the act and dropped its SECOND HALF - the part that
+   says what it costs or what it settles. d0 lost "without apologising for the silence", d1 lost "in front of
+   the person asking", d2 lost "at the moment the cost of silence becomes real". Those are the same three
+   things the blind reader found missing in en_m06, where the second half had migrated into a boost. So the
+   fault is not random and it is not a reading artefact: it is what a first pass does, every time. The
+   mechanism: if you write the act first you write it out of nothing and you write the front half; if you
+   write it after the eleven traits, the traits have already established what the act costs, and the second
+   half arrives because it has somewhere to arrive from. This is a mechanism, not a reminder to be careful.
+   Cause and symptom belong together: the second half goes missing on the first pass, and when it is missing
+   the boost is where it hides.
+8. **The "she says X" decans are where the time goes.** When the act is a sentence rather than a
    move, the verb is fixed by the act and only what is said and to whom can move. Write those from
    the sheet entry twice before measuring once.
 

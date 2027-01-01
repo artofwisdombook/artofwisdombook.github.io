@@ -1639,6 +1639,31 @@ def main():
     _cert_block = [n for n, v in _creg2.items() if v.get("status") != "certified"]
     _cert_ship = [("%s_m%02d" % (lang, cyc)) for (lang, cyc) in sorted(files)
                   if ("%s_m%02d" % (lang, cyc)) in _cert_block]
+    # THE READ IS ON THE BYTES, NOT ON THE REGISTER (Main, 1 Jan 17:37). A certification earned on one set of
+    # sentences does not transfer to another set: the lane closed all four refusal classes on en_m06, and the
+    # chals and half the traits are then new text, so the certified 36-of-36 no longer described the file it was
+    # about to be attached to. So a certification records the sha256 of the file it was earned on, and a file whose
+    # bytes differ from that sha is refused - not because it is bad, but because nobody has read THIS file yet.
+    # The order is therefore fix everything the gate refuses, then the file is final, then the read, then ship.
+    _cert_stale = []
+    for _n, _v in sorted(_creg2.items()):
+        _want = _v.get("bytes_sha256")
+        if _v.get("status") != "certified" or not _want or "_m" not in _n:
+            continue
+        try:
+            _lang, _cyc = _n.split("_m")
+            _now = file_sha(_lang, int(_cyc))
+        except (ValueError, KeyError):
+            continue
+        if not _now or _now == _want:
+            continue
+        _cert_stale.append(_n)
+        problems.append("%s: certification earned on different bytes - recorded %s, this file is %s. The decan "
+                        "read is on the bytes, not on the register: this file has not been read"
+                        % (_n, _want[:12], _now[:12]))
+    print("certification keyed to bytes: %d register(s) certified on a recorded sha, %d of them now holding a "
+          "different file (refused until read on these bytes)" % (len([1 for _v in _creg2.values() if _v.get("bytes_sha256")]),
+                                                                 len(_cert_stale)))
     print("certification refusal: %d register(s) in the tree are not certified; a change to any of them is refused "
           "until a reader certifies it (Main, 16:05: no certification, no ship)" % len(_cert_ship))
     # DECAN CERTIFICATION IS THE FIRST ROW (Main, 1 Jan 16:02). Every instrument tonight asked "is this cell the
@@ -1912,7 +1937,30 @@ def main():
     if problems:
         for p in problems[:60]:
             print("  " + p)
-        print("GATE: FAIL - %d problem(s); nothing may ship from this tree" % len(problems))
+        # THE LIST WAS CUT AT 60 AND THE CUT WAS SILENT (1 Jan 17:41). The gate printed "FAIL - 225 problem(s)" and
+        # then the first sixty, so 165 problems were counted and never shown - including any appended late, such as
+        # the certification row. A count a reader cannot open is a count they have to take on trust, and the whole
+        # point of this gate is that nobody has to. The tail is grouped by signature so the output stays bounded and
+        # every class of problem is at least visible with its size.
+        if len(problems) > 60:
+            import re as _re
+            def _sig(s):
+                s = _re.sub(r"\d+(?:\.\d+)?", "N", s)
+                return _re.sub(r"'[^']*'|\"[^\"]*\"", "X", s)[:110]
+            _groups = collections.Counter(_sig(p) for p in problems[60:])
+            print("  and %d more problem(s) not listed above - grouped by kind, largest first:" % (len(problems) - 60))
+            for _s, _n in _groups.most_common(20):
+                print("    %4d x %s" % (_n, _s))
+            if len(_groups) > 20:
+                print("    ... and %d further kind(s); the whole list is written to /tmp/gate-problems.txt" %
+                      (len(_groups) - 20))
+        try:
+            with open("/tmp/gate-problems.txt", "w", encoding="utf-8") as _fh:
+                _fh.write("\n".join(problems) + "\n")
+        except OSError:
+            pass
+        print("GATE: FAIL - %d problem(s); nothing may ship from this tree (all of them in /tmp/gate-problems.txt)"
+              % len(problems))
         if args.save_base:
             saved = write_base(files, base)
             print("baseline saved: %d files - the reference now includes these problems" % saved)

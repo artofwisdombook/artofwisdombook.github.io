@@ -5886,3 +5886,25 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   good.
 - EN_M06 STAYS UNCOMMITTED IN THE TREE at sha d748cf40 - certified on the decans (36 of 36, blind, key held by
   main), refused on four writing faults. Main: do not revert it; the lane's rewrite goes on top of it.
+
+## 1 Jan 17:42 - the read is on the bytes, and the gate stopped hiding 165 problems
+
+- THE READ IS ON THE BYTES, NOT ON THE REGISTER (Main, 1 Jan 17:37), and it is now enforced rather than written
+  down. A register's certification records `bytes_sha256`, the file it was earned on, and the gate refuses a file
+  whose bytes differ from that sha: not because the file is bad, but because nobody has read THIS file. Order for
+  all thirty cycles: fix everything the gate refuses -> the file is final -> the decan read -> ship. en_m06's
+  certification records d748cf40; the repaired file 79345f60 is a different file and needs its own read, which is
+  exactly what the lane said about its own work.
+- THE GATE WAS CUTTING ITS PROBLEM LIST AT 60 AND SAYING NOTHING. "GATE: FAIL - 225 problem(s)" printed the first
+  sixty and dropped 165, including anything appended late - the certification row among them, which is why a new
+  refusal could be counted and invisible. The tail is now grouped by signature with counts (bounded output, every
+  class visible) and the whole list goes to /tmp/gate-problems.txt. What that exposed on en_m06 immediately: the
+  largest hidden class was not the four we knew - it was 134 rows of THE SAME SENTENCE IN TWO SLOTS, 77 in her
+  column and 57 in his, mostly "at dN/bridge, dN/traits[N]". The bridge is assembled from the card's own opening
+  traits, which is why the blind reader found it decides nothing; at this count it is also the biggest single
+  source of duplicated sentences in a rebuilt file.
+- THE CERTIFICATION REFUSAL IS A PRINT, NOT A BLOCK. `_cert_ship` lists the registers that are not certified and
+  says a change to them is refused; nothing refuses it. Tonight's ships to failed registers (ar_m49, arz_m49,
+  en_m25) went through it, which is why nobody noticed. Not wired on my own initiative: making it block would
+  refuse a partial correction to any of the 92 failed registers, and whether a partial correction may ship is
+  Main's call, not mine.
