@@ -1,11 +1,81 @@
 {
-"note": "DECAN CERTIFICATION - the first gate row. A register must carry a reader's certification that its cells are on their own decans before any prose pass is dispatched to it. It cannot be scripted: a register can score clean on every copy measure and still be the wrong card at every position (m45 and arz_m45 were the only registers clean on both copy tests and m45 fails this). Status: certified, failed, or absent (uncertified).",
+"note": "DECAN CERTIFICATION - the first gate row. A register must carry a reader's certification that its cells are on their own decans before any prose pass is dispatched to it. It cannot be scripted: a register can score clean on every copy measure and still be the wrong card at every position (m45 and arz_m45 were the only registers clean on both copy tests and m45 fails this). Status: certified, failed, or absent (uncertified). Routing (Main, 1 Jan 16:14): a register at 3 or below on the screen is FAILED on the anchor read already done and gets no further read; the clear band gets the six anchors; a full 36-cell read only where the anchors disagree with the screen or a reader is unsure.",
 "registers": {
+"ar_m00": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m01": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m02": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m03": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m04": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m05": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m06": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m07": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m08": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "ar_m09": {
 "date": "2026-01-01",
 "note": "written from the cycle's animal; the decan is missing at most positions",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
+"status": "failed"
+},
+"ar_m10": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
 "status": "failed"
 },
 "ar_m11": {
@@ -22,12 +92,54 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"ar_m13": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m14": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m15": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "ar_m16": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"ar_m17": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m18": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m19": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "ar_m20": {
 "date": "2026-01-01",
@@ -50,12 +162,159 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"ar_m23": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m24": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m25": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m26": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m27": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m28": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m29": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m30": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m31": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m32": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m33": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m34": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m35": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m36": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m37": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m38": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m39": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "ar_m40": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"ar_m41": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m42": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m43": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m44": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "ar_m45": {
 "date": "2026-01-01",
@@ -120,11 +379,123 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "failed"
 },
+"ar_m54": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m55": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m56": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m57": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m58": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"ar_m59": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m00": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m01": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m02": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m03": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m04": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m05": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m06": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m07": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m08": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "arz_m09": {
 "date": "2026-01-01",
 "note": "written from the cycle's animal; the decan is missing at most positions",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
+"status": "failed"
+},
+"arz_m10": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
 "status": "failed"
 },
 "arz_m11": {
@@ -141,12 +512,54 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"arz_m13": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m14": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m15": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "arz_m16": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"arz_m17": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m18": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m19": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "arz_m20": {
 "date": "2026-01-01",
@@ -169,12 +582,159 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"arz_m23": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m24": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m25": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m26": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m27": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m28": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m29": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m30": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m31": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m32": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m33": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m34": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m35": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m36": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m37": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m38": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m39": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "arz_m40": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"arz_m41": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m42": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m43": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m44": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "arz_m45": {
 "date": "2026-01-01",
@@ -239,11 +799,123 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "failed"
 },
+"arz_m54": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m55": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m56": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m57": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m58": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"arz_m59": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m00": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m01": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m02": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m03": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m04": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m05": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m06": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m07": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m08": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "en_m09": {
 "date": "2026-01-01",
 "note": "written from the cycle's animal; the decan is missing at most positions",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
+"status": "failed"
+},
+"en_m10": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
 "status": "failed"
 },
 "en_m11": {
@@ -260,12 +932,54 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"en_m13": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m14": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m15": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "en_m16": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"en_m17": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m18": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m19": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "en_m20": {
 "date": "2026-01-01",
@@ -288,12 +1002,159 @@
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
 },
+"en_m23": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m24": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m25": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m26": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m27": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m28": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m29": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m30": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m31": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m32": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m33": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m34": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m35": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m36": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m37": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m38": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m39": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
 "en_m40": {
 "date": "2026-01-01",
 "note": "",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
 "status": "certified"
+},
+"en_m41": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m42": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m43": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m44": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
 },
 "en_m45": {
 "date": "2026-01-01",
@@ -356,6 +1217,48 @@
 "note": "written from the cycle's animal; the decan is missing at most positions",
 "reader": "Main",
 "source": "six anchors, Main 1 Jan 16:02",
+"status": "failed"
+},
+"en_m54": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m55": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m56": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m57": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m58": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
+"status": "failed"
+},
+"en_m59": {
+"date": "2026-01-01",
+"note": "condemned on the anchor read; no further read - a rebuild against DECAN_SHEET.md, not a diagnosis",
+"reader": "cycle 48 lane",
+"source": "the six-anchor read of all 30 suspect cycles: 0 of 6 except m49 and m53 at 1 of 6, plus the single idea each register carries at all 36 positions",
 "status": "failed"
 }
 }

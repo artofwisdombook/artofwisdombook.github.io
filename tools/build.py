@@ -1561,12 +1561,13 @@ def main():
                 _screen[os.path.basename(_p)[:-5]] = (_first, _rank)
         _susp = sorted(n for n, (f, r) in _screen.items() if f <= 3)
         print("")
-        print("decan screen (the pre-filter, not a verdict): %d register(s) at 3 or below - each goes straight to a "
-              "FULL 36-cell read; %d in the clear band - each still gets the six anchors; nothing is certified on "
-              "the number" % (len(_susp), len(_screen) - len(_susp)))
+        print("decan screen (the pre-filter, not a verdict): %d register(s) at 3 or below - FAILED on the anchor read "
+              "already done, no further read, they are rebuilds against DECAN_SHEET.md; %d in the clear band - each "
+              "gets the six anchors, and a full 36-cell read only where the anchors disagree or a reader is unsure; "
+              "nothing is certified on the number" % (len(_susp), len(_screen) - len(_susp)))
         for _n, (_f, _r) in sorted(_screen.items(), key=lambda kv: -kv[1][1])[:8]:
             print("  %-9s own decan nearest in %2d of 36, mean rank %5.1f  %s"
-                  % (_n, _f, _r, "FULL READ" if _f <= 3 else "six anchors"))
+                  % (_n, _f, _r, "FAILED (anchor read done) - rebuild" if _f <= 3 else "six anchors"))
     except (ImportError, OSError, json.JSONDecodeError, KeyError):
         print("decan screen: not available in this tree (qa_decannear.py or a decans file missing)")
     # THE COVERAGE RATCHET AND THE CERTIFICATION REFUSAL (Main, 1 Jan 16:06 and 16:09). Both are wired here, after
