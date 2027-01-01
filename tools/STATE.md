@@ -5278,3 +5278,32 @@ blocking on new.
 1990 and 1966, and 1966 is the only one whole in all three languages at once. 2003 at 85 of 108 acts against a
 target of about 72. ar_m57 next in the trait queue at 356 of 396, worse than ar_m50 was. Six registers moved
 today; the thing that matters next week is that five checks now block on new rather than on carried.
+
+## v672 - the frame chooses eligible slots (1 Jan 13:47)
+
+Shipped aow-app-v672, HEAD ea73028. Gate pass on that HEAD: 144 content files, 31 dates, nothing
+regressed. panel_lint passes 360 answers on the shipping revision. Served sha256 matches the tree for
+index.html (f93e15be), panel.js (d8360b57) and sw.js (const V='aow-app-v672').
+
+What the panel does now, and why:
+- A decision question (frame decide/how/now) is answered from the specification slots, not the
+  situation slots. `DECIDE_SLOTS` maps work/workmate/people/family/friend/conflict to trait+chal and
+  money/tired/decide to essence+chal. This is the fix for the MSA work answer that returned a tram, a
+  fare and a trip to the exchange: a situation cell can only hand back another situation.
+- The root was one level down: every decision marker in the ar frame list was Egyptian, so
+  "هل أترك الوظيفة؟" never reached the decide frame at all. The MSA markers (هل اترك، هل اتواصل،
+  من اين ابدا، ماذا افعل...) are added in the normalised spelling the matcher sees - norm() strips
+  hamza, so "هل أترك" as written never matches. Egyptian markers untouched.
+- A plain no-line line (`ui.pRefNoLine`, one per register) says the reading does not answer this. It is
+  not the distress line. It fires on one condition: the eligible slots hold nothing to quote. The first
+  version used a lexicon overlap test for "does this line engage the question" and refused the MSA
+  relationship question, which the book can answer - an MSA trait line and an Egyptian question can
+  share no stem and still be about each other. Do not put that test back.
+
+Finding, not fixed: GitHub Pages serves panel.js and index.html with max-age=600, and sw.js only
+bypasses the HTTP cache for navigations. A returning reader can run the previous panel.js for up to ten
+minutes after a deploy. Seen here: the first preview load after the push ran the old panel.js, and the
+answer text alone did not give it away - reading the frame value in the page did.
+
+Preview: /preview/ built from the same tree, screenshotted (work question and relationship question,
+MSA, reader born 15/7/1966), then deleted and polled to 404 in the same run.
