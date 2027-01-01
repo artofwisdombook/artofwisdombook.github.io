@@ -129,7 +129,8 @@ def survey():
         lang = name.split("_")[0]
         D = json.load(open(p, encoding="utf-8"))
         got = measure(D, lang)
-        out[name] = {"got": got, "over": sum(v["over"] for v in got.values()),
+        out[name] = {"got": got, "over": sum(v.get("over_strict", 0) for v in got.values()),
+                     "over_lenient": sum(v["over"] for v in got.values()),
                      "n": sum(v["n"] for v in got.values()),
                      "worst": max((v["worst"] for v in got.values()), default=0.0),
                      "at": max(got.values(), key=lambda v: v["worst"])["at"] if got else ""}

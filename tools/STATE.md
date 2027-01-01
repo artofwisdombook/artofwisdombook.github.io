@@ -5687,3 +5687,28 @@ ending moved. So the row fires in Arabic and the Arabic column of the queue list
 
 OWED: the queue list (carried-debt, uniformity, Arabic columns) and the act rule. The contradiction line is
 behind them - a day, possibly not measurable.
+
+## 1 Jan, later - the strict cut, the queue, the act rule, and arz_m49 refused by the gate
+
+- qa_leafdice.py prints the STRICT cut beside the lenient one: every token of two letters or more, no prefix
+  or suffix stripping, flag 0.60. Main's arz_m49 example was measured on the lane's new file, not served; on
+  served both cuts see the Arabic, and on the worked file the lenient cut read 0 of 252 where strict read 22.
+- The row is SEVEN leaf types, 972 leaves: ESSENCE was in nobody's count and it is the one-line summary under
+  her name. Added to qa_leafdice.pairs and to the gate.
+- The identical bridge is a FAULT WITH NO EXEMPTION (Main's ruling): the bridge is 36 distinct per-decan
+  closing statements, never a shared line. 20 English registers identical in every decan, 720 leaves; the gate
+  prints registers with any identical and registers identical in every decan.
+- The act rule landed: SPEC_SHAPE's life row reads "the last one an act or the named omission"; qa_lifeact.py
+  builds its imperative set from the corpus and the gate prints act / named omission / neither per register.
+  Across the 48 English registers: act 4781, named omission 48, neither 355 of 5184 life cells.
+- tools/QUEUE.md: the seven-type table on served, the two headline lines, and Main's order.
+
+**arz_m49 is STAGED AND NOT SHIPPED.** The lane's file (sha256 213cbc92) measures 0 of 972 on the strict cut in
+every leaf type, zero identical, his column untouched - but the gate refuses it on EIGHT same-decan repeats in
+her column, each pair identical once punctuation is normalised:
+  d32 bridge = d32 traits[0], d9 traits[9] = d9 boosts[1], d35 bridge = d35 traits[0], d31 bridge = d31
+  traits[1], d29 bridge = d29 traits[3], d24 bridge = d24 traits[5], d29 bridge = d29 traits[0], d7 traits[5]
+  = d7 boosts[1].
+The lane reported zero within-decan duplicates. Its count is comma-sensitive; the gate's is not, and a reader
+reads the same sentence twice either way. Waiting on Main: the lane fixes the eight, or the bridge reusing a
+trait sentence is ruled a finding rather than a fault.
