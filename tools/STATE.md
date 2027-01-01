@@ -4660,3 +4660,26 @@ identical text is evidence, not a verdict, and some of it may be the theme names
 
 1987 stays held: the reader read revision 4 and it does not clear - four cells, three of them that pass's own
 footprint, including a card failure on d13 love where the coat left the cell. Its lane has the four.
+
+## v648: 1986 and 1987, with four declared items (1 Jan 03:52)
+
+v648 ships 1986 (m02) and 1987 (m03), both read and cleared by the reader, each 108 changed leaves per register,
+all inside detail.life.<slot>.f. **1985 shipped in v647 with 1993; v648 is 1986 and 1987 and nothing else.**
+The four declared items, carried in the ship note and here:
+
+1. **Construction formula, carried.** The gate prints FORMULA on both cycles in all three registers - m02 state 12
+   of 25 in English, ar 27 of 39, arz 19 of 34; m03 withheld 19 of 31, ar state 21 of 42, arz 30 of 51. These are
+   the declared silences: a decan about not saying the thing ends on the thing not said, and breaking them would
+   buy fake acts. Declared, not cleared.
+
+2. **The construction check is a prompt to look, not a clearance.** m02 d9 love moved from "still in the drafts" to
+   "hidden in the drafts" - one synonym, out of the withheld class, same doing. A truer sentence, so not a fault
+   here, but the check can be gamed by a synonym exactly as the four-word counter was. Print it and read it.
+
+3. **m02 d5 love is the thinnest cell in the file.** "The lamp is lit again and the cup is filled" carries her not
+   stopping as a state of the room rather than as an act, and the accounts are not in it. Not a failure, does not
+   contradict the card, and if 1986 is reopened it is the first cell to look at.
+
+4. **m03 d0 pressure and d19 love are a card-level duplicate** - The Wedding Card On The Counter and The Yes On The
+   Phone are one card on two surfaces, and in Arabic the duplicate reaches the act, both cells sharing the head.
+   Neither cell was touched. A design decision about the corpus, not a cell edit, carried deliberately.
