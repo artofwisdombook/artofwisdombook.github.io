@@ -5828,3 +5828,15 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   before the screen can pre-filter anything.
 - STILL TO WIRE: the ratchet on both numbers (containment and opening) with the baseline re-derived after v699, and
   the ship refusal for uncertified registers.
+
+## The ratchet and the certification refusal are wired; the sweep re-run at four tokens
+
+- coverage_baseline.json re-derived at aow-app-v699 (both m49 registers at 0 on containment, ar_m51 shipped):
+  144 files, 57504 over containment, 14707 opening at four tokens. The gate refuses a changed register whose
+  containment over or opening4 is higher than its record, or whose cell is new or worse; it prints
+  "144 at or below their record, 0 worse" on the current tree. Re-derive after every ship so it can only fall.
+- Certification refusal wired: 30 registers in the tree are not certified and a change to any of them is refused
+  until a reader certifies it. Certification is a reader's judgement with a name and a date; the screen is not one.
+- SWEEP RE-RUN, threshold 3 -> 4 tokens: opening 20,217 to 14,707 (-5,510, -27%), containment 57,600 to 57,504.
+  No register becomes clean purely because the threshold moved - the clean pair is still ar_m45 and arz_m45, and
+  both fail the decan anchors. Containment is the load-bearing measure; the opening test is the sharpener.

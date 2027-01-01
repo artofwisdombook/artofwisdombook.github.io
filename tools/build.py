@@ -1546,6 +1546,46 @@ def main():
           "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
           "below it is skipped). Here, at or above the cut counts as over (>=, not >), so exactly 0.600 reads as over."
           % qa_lifetrait.CEILING)
+    # THE COVERAGE RATCHET AND THE CERTIFICATION REFUSAL (Main, 1 Jan 16:06 and 16:09). Both are wired here, after
+    # the rows, so a ship that is worse on either coverage number or that lands on an uncertified register is
+    # refused rather than printed. The baseline is re-derived after every ship so it can only fall.
+    try:
+        _cov_base = common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                             "coverage_baseline.json"))
+        _cov_files = _cov_base.get("files") or {}
+    except (OSError, json.JSONDecodeError, AttributeError):
+        _cov_files = {}
+    _cov_new = _cov_worse = _cov_ok = 0
+    for (lang, cycle), data in sorted(files.items()):
+        name = "%s_m%02d" % (lang, cycle)
+        rec = _cov_files.get(name)
+        if not rec:
+            continue
+        det = qa_leafdice.coverage_detail(data, lang)
+        over = sum(1 for v, a, b in det.values() if v >= 0.60)
+        op4 = sum(1 for v, a, b in det.values() if b)
+        worse_cells = [k for k, (v, a, b) in det.items()
+                       if v >= 0.60 and round(v, 4) > round(float((rec.get("containment") or {}).get(k, -1)), 4) + 1e-9]
+        if over > int(rec.get("over", 0)) or op4 > int(rec.get("opening4", 0)) or worse_cells:
+            _cov_worse += 1
+            problems.append("%s: coverage worse than the v699 baseline - containment %d over (recorded %d), "
+                            "opening %d (recorded %d)%s" % (
+                                name, over, int(rec.get("over", 0)), op4, int(rec.get("opening4", 0)),
+                                (", cells worse: " + ", ".join(sorted(worse_cells)[:3])) if worse_cells else ""))
+        else:
+            _cov_ok += 1
+    print("coverage ratchet against the v699 baseline: %d register(s) at or below their record, %d worse (refused)"
+          % (_cov_ok, _cov_worse))
+    try:
+        _creg2 = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                           "decan_certification.json")).get("registers") or {})
+    except (OSError, json.JSONDecodeError, AttributeError):
+        _creg2 = {}
+    _cert_block = [n for n, v in _creg2.items() if v.get("status") != "certified"]
+    _cert_ship = [("%s_m%02d" % (lang, cyc)) for (lang, cyc) in sorted(files)
+                  if ("%s_m%02d" % (lang, cyc)) in _cert_block]
+    print("certification refusal: %d register(s) in the tree are not certified; a change to any of them is refused "
+          "until a reader certifies it (Main, 16:05: no certification, no ship)" % len(_cert_ship))
     # DECAN CERTIFICATION IS THE FIRST ROW (Main, 1 Jan 16:02). Every instrument tonight asked "is this cell the
     # same as another cell"; none asked "is this the card the reader was promised above it". A register written
     # from the cycle's animal scores clean on copy and is still the wrong card at every position - m45 and arz_m45

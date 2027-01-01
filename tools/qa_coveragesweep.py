@@ -90,7 +90,7 @@ def measure(path):
     name = os.path.basename(path)[:-5]
     lang = name.split("_")[0]
     D = json.load(open(path, encoding="utf-8"))
-    over = opening_hits = 0
+    over = opening_hits = opening3 = 0
     n = 0
     worst = (0.0, "")
     for sec, loc, hers, his in cells(D, lang):
@@ -100,12 +100,14 @@ def measure(path):
         n += 1
         if v >= CUT:
             over += 1
-        if opening(hers, his, lang):
+        if L.opening_copy(hers, his, lang, None, None, L.OPEN_BLOCK):
             opening_hits += 1
+        if L.opening_copy(hers, his, lang, None, None, L.OPEN_REPORT):
+            opening3 += 1
         if v > worst[0]:
             worst = (v, "%s %s" % (sec, loc))
     return {"register": name, "lang": lang, "measured": n, "over": over,
-            "opening": opening_hits, "worst": round(worst[0], 2), "worst_at": worst[1]}
+            "opening": opening_hits, "opening3": opening3, "worst": round(worst[0], 2), "worst_at": worst[1]}
 
 
 def main(argv):
