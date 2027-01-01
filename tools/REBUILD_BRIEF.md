@@ -126,6 +126,14 @@ cycle and do not start a second one until the first is shipped.
   the dice sees tokens move when nothing moved. In English, paraphrase each into a neutral sentence and compare.
   About one cell per decan comes back as one sentence twice, and those are the cells to rewrite. Same family as the
   mirror: the dice measures tokens, and the reader asks whether the two sentences do the same thing.
+- **The repetition test is not "is this phrase repeated" but "is the repetition carrying meaning"**
+  (Main, 1 Jan 17:50). "This week," and "Before the month ends" opening a boost STAY, because a remedy needs a
+  fixed frame so the reader recognises it as an instruction rather than another description of themselves; the
+  frame is doing work and stripping it would make thirty-three boosts read as statements. "You will be" opening
+  thirty-six challenges GOES, and so does "You would rather be" opening a trait in twenty-three decans, because
+  those carry nothing. A lane that cannot tell the two apart will either leave a tic in or strip a signpost out.
+  The same test decides a lift: a shared opening shape is the chals-template fault even when the acts differ,
+  because the reader hears the shape before they hear the act.
 - **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
   against "you would rather be thought slow than be thought easy" scores under 0.60 and passes. Read
   the two columns side by side and decide for yourself; no detector is built and none should be.
@@ -164,6 +172,28 @@ means is that nobody has looked. The number of registers actually good is the nu
 read, and the target at the end of the thirty cycles is not "certified" but "certified on a decan read".
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
+
+## The cross-decan row, and why it asks the question it asks
+
+Every other dice in this tree compares his column against hers inside one decan, and every duplicate check
+compares one slot against another slot inside one card. NONE OF THEM CROSSES CARDS, so a block of text lifted from
+one decan to another leaves every instrument silent: the lifted text is not a copy of anything it is measured
+against. That is how en_m06 shipped a decan 11 carrying six of decan 33's seven challenges while the register read
+zero over containment.
+
+`tools/qa_crossdecan.py` asks each cell WHICH OTHER DECAN IT LOOKS MOST LIKE, and flags a decan named by three or
+more of another card's cells at a mean of 0.50 or above. Do not replace that question with a higher threshold. A
+copied block's cells do not merely resemble each other - each of them names the same third decan better than it
+names anything else, and that property is what a threshold cannot see. The 11/33 block reads 0.82 in his column
+(one pair at 1.00) and 0.52 in hers, and its sixth pair reads 0.31, under every cut we own: a threshold would have
+found five of six and the silence would have read as a pass. The noisiest false block in the same file reads 0.49,
+which is why the line is 0.50.
+
+**A lane's own instrument is a rehearsal; the gate is the exam.** On the repaired en_m06 the lane reported
+essence-against-traits at zero and the gate found three, all real (d28 0.73, d26 0.65, d23 0.63). When a lane
+reports zero on a row, the gate's number is the number, and the lane reconciles its measure against the gate's on
+those cells before it runs its own rows again. Same lesson as the lane that measured with qa_copydice and told
+itself it was clean: the instrument that flatters you is the one to distrust.
 
 ## The blind test, and the sixth thing to strip
 
