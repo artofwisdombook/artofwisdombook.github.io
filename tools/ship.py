@@ -64,6 +64,35 @@ def main():
 
     manifest = {rel: sha256(os.path.join(ROOT, rel)) for rel in out_files()}
     print("== manifest: %d file(s) ==" % len(manifest))
+    # THE CERTIFICATION IS PRINTED AT THE SHIP STEP (Main, 1 Jan 20:04). The gate demotes a register whose bytes
+    # changed, but a demotion only exists while somebody is looking at the gate: the record on disk still says
+    # "certified", and a certification that quietly stops applying is worse than none because it looks fine. So
+    # every register in this manifest that carries a certification is printed with the two shas beside it, in the
+    # ship report, whether or not anything is wrong. Not blocking - Main's ruling is that the label drops and the
+    # ship goes through - but impossible to ship without seeing.
+    try:
+        _cert = json.load(open(os.path.join(ROOT, "tools", "decan_certification.json"), encoding="utf-8"))
+        _regs = _cert.get("registers") or {}
+    except (OSError, json.JSONDecodeError):
+        _regs = {}
+    _stale = 0
+    for _rel, _sha in sorted(manifest.items()):
+        if not _rel.startswith("app/content/") or not _rel.endswith(".json"):
+            continue
+        _name = os.path.basename(_rel)[:-5]
+        _v = _regs.get(_name) or {}
+        _want = _v.get("bytes_sha256")
+        if not _want:
+            continue
+        if _want == _sha:
+            print("  certified on THESE bytes: %-9s %s" % (_name, _sha[:12]))
+        else:
+            _stale += 1
+            print("  CERTIFICATION IS ON OTHER BYTES: %-9s record %s, shipping %s - nobody has read this file"
+                  % (_name, _want[:12], _sha[:12]))
+    if _stale:
+        print("  %d register(s) ship with a certification earned on different bytes. That is allowed (the label "
+              "drops, the fix ships) and it must be said in the report, not discovered later." % _stale)
     with open(os.path.join(ROOT, "tools", "ship_manifest.json"), "w") as fh:
         json.dump({"version": a.version, "files": manifest}, fh, indent=1, sort_keys=True)
     changed = [ln[3:] for ln in git("status", "--porcelain").stdout.splitlines() if ln.strip()]
