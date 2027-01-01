@@ -411,10 +411,21 @@
     return k || 'pOpenRead';
   }
 
+  /* A DECISION QUESTION IS ANSWERED FROM THE SPECIFICATIONS, NOT FROM THE SITUATION (Main, 1 Jan 13:39).
+     A trait says what is true of her, a challenge says what it costs, a life cell says what happens. Asked
+     whether to leave a job, the situation at work can only hand back another situation - which is what the
+     MSA answer did: a tram, a fare, a trip to the exchange, and nothing about the decision. So when the frame
+     asks for a move, the situation slots give way to the specification slots. */
+  var DECIDE_SLOTS = { work: ['trait', 'chal'], workmate: ['trait', 'chal'], people: ['trait', 'chal'],
+    family: ['trait', 'chal'], friend: ['trait', 'chal'], conflict: ['trait', 'chal'],
+    money: ['essence', 'chal'], tired: ['essence', 'chal'], decide: ['essence', 'chal'] };
+
   function compose(q, a) {
     var shapeTopic = a.shape || a.topic;
     var slots = SHAPES[shapeTopic] || [];
     var frame = a.frame;
+    var wantsActEarly = (frame === 'decide' || frame === 'how' || frame === 'now');
+    if (wantsActEarly && DECIDE_SLOTS[shapeTopic]) slots = DECIDE_SLOTS[shapeTopic];
     /* the frame decides how the answer closes: a question that asks for a move
        gets an action line, a question that asks why gets the reading's line */
     var wantsAct = (frame === 'decide' || frame === 'how' || frame === 'now');
@@ -422,7 +433,15 @@
     var lang = L();
 
     var primary = choose(slots[0], q, 0, '');
-    if (!primary) return parts;
+    /* NO CANDIDATE LINE (Main, 1 Jan 13:39): when the eligible slots hold nothing to quote, the reading does
+       not answer this - say that in the reader's register instead of composing around it. This is not the
+       distress refusal and does not share its line. Tested on whether a line exists, never on a lexicon
+       guess: an Arabic trait line and an Egyptian question can share no stem and still be about each other. */
+    if (!primary) {
+      var noLine = variant('pRefNoLine', seed);
+      if (noLine) return [{ kind: 'conn', text: noLine, noLine: true }];
+      return parts;
+    }
     var dom = DOMAIN_WORDS[lang] && DOMAIN_WORDS[lang][shapeTopic === 'family' || shapeTopic === 'friend' || shapeTopic === 'partner' ? 'people' : shapeTopic];
     var named = (dom || []).some(function (w) { return norm(primary.text).indexOf(norm(w)) !== -1; });
     if (!named && !primary.domain) {
