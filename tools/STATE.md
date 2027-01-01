@@ -5142,3 +5142,25 @@ lands: **617 off-slot pairs at 0.60 across 98 files**, worst ar_m03 62, en_m22 4
 commit 997efc0) this measure reads 250 at 0.80 and 390 at 0.40 where the lane reported 224 and 388, and 14
 off-slot pairs over 13 lines where it reported twenty-two mirrors. The shape is not in doubt - en_m06's index max
 is 1.00 and the cross flags 373 pairs - but the cut must be reconciled on that file before the check blocks.
+
+## The bridge is not dice-gated, and the distribution for the record (1 Jan 11:32)
+
+**No dice check on `bridge`, any cut** - recorded in GATE_COVERAGE with the reason. A bridge is the situation and
+its cost, so identical can be right ("Your hand is on the door before the meeting agrees. Half of it is open. You
+are through." is identical in both columns and correct), and the 0.90-0.999 band is the worse one: en_m05 d0
+changed "The ledger sits in your head" to "The ledger stays in your head where nobody sees it", one clause
+flipped, and it reads as machine output. A dice gate would flag the correct identical pair and pass the machine
+one. The inverse of every other field measured today.
+
+**Main's numbers for the record:** bridge means en 0.742, ar 0.626, arz 0.616; 24 of 48 English registers
+average 0.80 or above. Name: English 29.7% of cells at 0.80 with 9 registers identical, Arabic 0.2%. Essence:
+English 20.5%, Arabic 0.8%. Traits after the lanes' work: English 2.7%, Arabic 13.3%, Egyptian 13.0% - the
+Arabic trait column is now the weakest in the book.
+
+**Reproduced on the tree, with the language's own word filter** (en 0.732 / ar 0.634 / arz 0.593 bridge means;
+bridge identicals 40.4 / 19.3 / 5.2%; name at 0.80 en 29.7% and 9 registers identical; essence en 21.6%). The
+bridge and name numbers agree with Main's to within a point. **The trait numbers do not: the tree reads en 10.6%,
+ar 37.1%, arz 19.7% at 0.80, against Main's 2.7 / 13.3 / 13.0** - the lanes' rewrites are ahead of the tree, so
+Main is measuring delivered files and this is measuring what is served. Both say the same thing louder: the
+Arabic trait column is the weakest, and the gap between the two counts is the work that is finished but not
+shipped.

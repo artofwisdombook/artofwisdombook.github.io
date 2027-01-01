@@ -216,3 +216,18 @@ its sha, its off-slot pairs at 0.60, all cross pairs, all cross lines, and the i
 finding is not in doubt - en_m06's index max is 1.00 and the cross flags 373 pairs, so the file is a copied
 column and the index cannot see it - but a blocking check whose baseline disagrees with the lane's measure by 26
 pairs will fight the lane on its first file. Reconcile the two cuts on that file, then seed the baseline.
+
+## NOT A GATE: dice on the bridge (1 Jan 11:32)
+
+Main measured the bridge across all 144 registers and read the cells. **No dice check on `bridge`, at any cut.**
+The reason is that the bridge is the one field where identical is right and near-identical is wrong, which is the
+inverse of every other field measured today.
+
+- A bridge is the situation and its cost, not a gendered psychology, so the two columns may legitimately carry
+  the same words. "Your hand is on the door before the meeting agrees. Half of it is open. You are through." is
+  identical in both columns and correct.
+- The 0.90-0.999 band is the worse one. en_m05 d0 changed "The ledger sits in your head and nobody sees it" to
+  "The ledger stays in your head where nobody sees it" - one clause flipped, same paragraph, and it reads as
+  machine output. A dice gate would flag the correct identical pair and pass the machine one.
+
+So a bridge check, if one is ever wanted, has to read the cells rather than score them. It stays out of the gate.
