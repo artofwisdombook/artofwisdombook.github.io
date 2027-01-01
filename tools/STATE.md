@@ -5400,3 +5400,23 @@ The argument to make when it resolves: my cut is not invented for this check, it
 stated one (harakat stripped, every word of three letters or more counts), so a dice in the pressure line
 means what a dice in the copy index means. That is why the lane should match this cut rather than the
 other way round. Say it plainly if that is the resolution.
+
+## The en_m06 question settled by file, not by cut (1 Jan 14:05)
+
+Main asked which file the two measures read. Answer, from the served bytes:
+- served app/content/en_m06.json sha256 = 21032037f55d10edc3de2e7c5e1d2d625c25be9a5084452049976af201e8350b,
+  byte-identical to the tree at HEAD 1bad220, and the file shipped at v662 (commit 0cd90bd).
+- On THAT file, all trait slots against own decan life.pressure.f, qa_celloverlap's cut: 29 cells at
+  0.40+, worst d13 traits[4] 0.58, then d16[9] 0.55, d2[5] 0.52, d1[5] 0.50, d13[8] 0.50.
+- The traits lane's HEAD 0.46 is reproducible exactly on the PRE-v662 file: commit 997efc0, sha256
+  1702e5e6d8f7206b, worst 0.46 at d9 traits[10], 4 cells at 0.40+. So its HEAD is behind the shipped
+  file, and its 0.46 describes a file not served since v662.
+- Its working-tree 0.82 at d23 traits[3] is its in-progress fix: on the served file d23[3] is 0.38.
+So the measures agree and only the files differ. That reproduction is the proof; keep it in mind before
+believing any register number that does not name its commit and file set.
+
+Provenance of my 68 / 295: commit 1bad220, clean tree, glob app/content/*_m[0-9][0-9].json = 144 files
+= 48 cycles x 3 languages, every live register, no subset. The lane's 141 is a different set.
+
+Queue consequence: en_m06 stays, at 0.58 and 29 cells, and it is not the worst - en_m20 0.78 and en_m40
+0.74 are worse and untouched. Still HOLD on fixing any register until Main says go.
