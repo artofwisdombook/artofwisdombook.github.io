@@ -27,6 +27,13 @@ about the reader, which is the whole family:
   - THE SYMMETRIC DICE. Scoring the pair divided by the union, so every clause she added - exactly what the lanes
     were taught to add - pushed the score down. His five tokens shared out of ten read 0.40 while his sentence sat
     whole inside her cell. It rewarded the fault.
+  - THE MIRROR. The cut cannot see a sentence with its clauses swapped: his "being called slow does not trouble you; being
+    called easy would" against hers "you would rather be thought slow than be thought easy" is the same sentence
+    mirrored, and it scores under 0.60 so the cut passes it. Found by the pilot lane reading two columns side by
+    side, not by score. NO MIRROR DETECTOR IS BUILT AND NONE SHOULD BE: a clause-swap test fires on every legitimate
+    parallel in the book and would cost a day of tuning. THE READER IS THE INSTRUMENT FOR THIS ONE. What it means
+    for the gate: a rebuilt register must be read against its own other column by a person, and a zero from this
+    cut is not a certificate that the two columns are two writings.
   - words_ar ON LATIN TEXT. The Arabic tokeniser returns nothing for English, so every English cell was filtered out
     before scoring and "0 of 0 over 0.60 (of 972 measured)" read as a pass. The 972 was the cell count.
 """
