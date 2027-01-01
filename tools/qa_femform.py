@@ -85,6 +85,15 @@ def scan(text, lang="ar"):
             n = norm(t)
             if n == "لا":
                 nxt = norm(toks[i + 1])
+                # RULE 4 (Main, 1 Jan 12:11): a prohibition built as لا + ت...ين instead of the feminine jussive
+                # لا + ...ي. "لا تخجلين أن تسألي" and "لا تنتظرين أحدًا" read as indicative where a prohibition
+                # is meant. Rule 2 catches لا + ت...ن and the ي ending hides this one, so it needs its own rule.
+                # Only a DIRECT prohibition. "الناس سيقولون إنك لا تصدقين أحدًا" is reported speech about her,
+                # not a command to her, and a rule that cannot tell the two apart flags half the register.
+                reported = any(w in sentence for w in ("سيقال", "سيقولون", "يقولون", "تقولين إنك"))
+                if (nxt.startswith("ت") and nxt.endswith("ين") and not reported
+                        and (i == 0 or norm(toks[i - 1]) not in ("ان", "انك", "لان", "كان"))):
+                    hits.append(("4 prohibition", nxt, sentence))
                 if (nxt.startswith("ت") and nxt.endswith("ن") and not nxt.endswith(("ين", "ون", "ان"))
                         and nxt not in NOT_A_VERB):
                     hits.append(("2 jussive", nxt, sentence))
@@ -95,6 +104,15 @@ def scan(text, lang="ar"):
             # neutral there - so the rule that catches قول in MSA flags half the Egyptian register by mistake.
             hits.append(("3 imperative", first, sentence))
     return hits
+
+
+def scan_data(D, lang):
+    """[(decan, where, rule, word, sentence)] for one file's her column - what the gate calls."""
+    out = []
+    for dec, where, text in lines(D):
+        for rule, word, sentence in scan(text, lang):
+            out.append((dec, where, rule, word, sentence))
+    return out
 
 
 def main(argv):
