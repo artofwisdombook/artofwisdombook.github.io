@@ -5642,3 +5642,27 @@ OWED, in the order I would do them: (1) the whole-file repeat check across every
 it catches the class that reverted v686; (2) the act rule - half a night; (3) the queue list with the
 carried-debt column - an hour; (4) the contradiction line (essence/bridge against name and traits) - a day,
 possibly not measurable, nearest honest version is a shared-subject test.
+
+## v690-v693 and the leaf-type measurement (1 Jan 14:48)
+
+Shipped: v690 en_m12 (d40590c8), v691 en_m14 (f1287055), both 72 name leaves. v688 ar_decans twelve titles.
+v692 never shipped (en_m22 blocked). v693 never shipped (en_m22 blocked again, one repeat).
+
+TWO NEW GATE LINES, both committed (0a67f62):
+- qa_wholedup.py: the same sentence in two slots of one column. Same-decan repeats BLOCK; cross-decan repeats
+  are reported only (a reader sees one decan). Floor is 7 words: at 4 it fires on the act echoing the act
+  (24 in en_m22 alone), which is the book's design. themes/chalThemes excluded - they are labels, identical in
+  all 36 decans by design. Baseline wholedup_baseline.json: 238 carried repeats, 45 registers.
+- qa_leafdice.py: her leaf against his at the same slot, per leaf type - traits, chals, boosts, life, step,
+  bridge - with counts over 0.60 and the worst pair. Printed for the 12 worst registers at every build.
+
+THE MEASUREMENT THAT MATTERS, and its caveat: 142 of 144 registers have at least one leaf type over 0.60
+against his. In ENGLISH that is a copy measure and it is real: en_m53 step 30/36 and bridge 36/36 (his bridge,
+all 36 decans), en_m57 life 108/108 and bridge 36/36, en_m06 life 88/108 and bridge 36/36, en_m49 bridge 36/36.
+In ARABIC the same row is NOT a copy measure: her line is his line with the gender ending moved by design
+(ar_m50 d0 chals[1] "ستسبقين الناس..." against "ستسبق الناس...", dice 1.00). So the Arabic numbers in this row
+describe the register, not a fault, and must never be quoted as copies.
+
+en_m22 (fb8d98a8) is 0 of 936 on all six leaf types and still blocked: one same-decan repeat, d27 chals[2] =
+d27 life.pressure, "somebody walked over your friend and you are still weighing it". Main's own scan at seven
+words found zero, so the two scans disagree on this cell and the cell is real in the file.
