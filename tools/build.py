@@ -1564,8 +1564,14 @@ def main():
           "%d uncertified of %d registers" % (len(_cok), len(_cbad), len(_cmiss), len(files)))
     print("  certified: %s" % (" ".join(_cok) or "none"))
     print("  FAILED, written from the cycle's animal: %s" % (" ".join(_cbad) or "none"))
-    print("  UNCERTIFIED, no prose pass may be dispatched to these: %d register(s)%s"
+    print("  UNCERTIFIED, no prose pass may be dispatched to these and they do not ship: %d register(s)%s"
           % (len(_cmiss), (" - " + " ".join(_cmiss[:12]) + (" ..." if len(_cmiss) > 12 else "")) if _cmiss else ""))
+    print("  BOTH FACTS ON ONE LINE, because a register can be certified and dirty or uncertified and clean - m45 "
+          "is clean on both copy tests and fails the anchors, and that pair is what stops the next clean-and-wrong ship:")
+    for _n in sorted(_creg, key=lambda n: (0 if _creg[n].get("status") == "failed" else 1, n))[:6]:
+        _c = _creg[_n]
+        print("    %-9s decans %-9s %s  (reader %s, %s)" % (
+            _n, _c.get("status"), ("- " + _c.get("note")) if _c.get("note") else "", _c.get("reader"), _c.get("date")))
     print("her leaf against his, same slot, dice >= %.2f, every leaf type (reporting only): %d register(s) "
           "with any leaf over" % (qa_leafdice.CUT, sum(1 for v in ld.values() if v["over"])))
     for name in sorted(ld, key=lambda n: -ld[n]["over"])[:12]:

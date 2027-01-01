@@ -5799,3 +5799,32 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - The measure agrees with the dice where the dice was right (en_m49 661, en_m27 849, ar_m22 764) and disagrees
   where the dice was fooled (served ar_m49 45, arz_m49 51; en_m22 2, the register rewritten from her own
   description). That is the evidence it discriminates rather than firing on everything.
+
+## v698 / v699 shipped - both m49 registers clean on copy, uncertified on their decans
+
+- v698 ar_m49 (sha256 093780b5, from Main): containment 0 of 969 (was 61 on the gate cut), opening four-token 8,
+  three-token 2, worst 0.57. v699 arz_m49 (sha256 3e858b98): containment 0 of 969 (was 48), opening four-token 11,
+  three-token 2, worst 0.57. Both served digests verified; sw.js reads aow-app-v699. ar_m51 (v696, sha 72f3d1b1)
+  also verified served.
+- EVERY REPORT SAYS BOTH FACTS: clean on copy, uncertified on the decans. m49 is one of the ten registers that fail
+  the anchor read, so this is an improvement to a register that will be re-cut on its cards. The 11 three-token
+  openings in arz_m49 are recorded, not blocking (Main, 16:04: a three-token opening is a scene, a four-token
+  opening is a sentence - block on four, report three).
+
+## The decan certification row is in the gate (Main, 16:02 and 16:05)
+
+- tools/decan_certification.json records, per register, status (certified / failed / uncertified), the reader's name
+  and the date, seeded from Main's six-anchor read: 7 cycles pass (m11, m12, m16, m20, m21, m22, m40) and 10 fail
+  (m09, m45, m46, m47, m48, m49, m50, m51, m52, m53) in all three languages - 21 certified, 30 failed, 93 uncertified.
+- The gate prints it as the FIRST row, before the copy measure, and prints both facts on one line, because a
+  register can be certified and dirty or uncertified and clean - m45 is clean on both copy tests and fails the
+  anchors, and that pair is what stops the next clean-and-wrong ship.
+- THE SCREEN DOES NOT DISCRIMINATE AND IT SAYS SO. tools/qa_decanscreen.py ranks each decan against the centroids of
+  the seven anchor-pass registers and returns the same mean rank (18.50, own decan nearest 3%) for every register,
+  certified and failed alike: seven registers' centroids share the book's whole vocabulary, so the ordering is flat.
+  A screen that returns a constant is worse than none because it looks like a map. Its verdict is therefore
+  "inconclusive - the screen does not separate certified from failed on this corpus", and certification stays the
+  reader's judgement, which is what Main ruled it must be. A reference that does separate them has to be found
+  before the screen can pre-filter anything.
+- STILL TO WIRE: the ratchet on both numbers (containment and opening) with the baseline re-derived after v699, and
+  the ship refusal for uncertified registers.
