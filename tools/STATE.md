@@ -6081,3 +6081,25 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   exactly what was wrong with it" against "she sends back the nearly good one and makes it again, and can say what
   was wrong with it". The doing differs (leaving versus remaking) but the second half is the same sentence, and the
   act is the one field that may not be shared. Needs Main's ruling, not my edit.
+
+## 1 Jan 19:15 - d11 and d13 separate by what the clause names, not by deleting it
+
+- D11 KEEPS THE ACCOUNT, D13 KEEPS THE DIAGNOSIS (Main, 1 Jan 19:14). My proposal was to delete "can say what was
+  wrong with it" from d11; Main refused it and was right: without the account d11 is a temperament ("leaves good
+  things") rather than a decan, and the account is also the half that separates her from 15's boredom. So d11's act
+  now reads "She leaves a good situation and can say, in one sentence to whoever asks, what it was costing her to
+  stay" - the price of staying - and d13 keeps "can say what was wrong with it" - the fault in the object. Same
+  shape, different object of knowledge: one knows what a situation costs, the other knows what a made thing is
+  missing. All four places in the sheet that quoted the old act line are updated, including the two "either side"
+  paragraphs and the summary table.
+- THE GENERAL RULE, now at the top of the sheet beside the trap rule: WHEN TWO ACTS COLLIDE ON A PHRASE, ASK
+  WHETHER THE PHRASE IS LOAD-BEARING FOR BOTH. If it is, differentiate the KIND of thing it names; only delete when
+  the phrase is decoration on one side, because deleting leaves that card thinner and the pair no further apart.
+- CONSEQUENCE FOR THE SHIPPED FILE, recorded rather than hidden: en_m06's d11 essence was written to the OLD act
+  line and says "can say exactly what was wrong with it". The decan is still 11, so the card is not wrong, but its
+  account names the thing's fault rather than the cost of staying - a card to revisit when the year is revisited,
+  not a reason to touch a certified file.
+- THE NEXT PAIR THE CHECK SURFACES: d14 and d32 at 0.52, both ending "and does not explain the decision" - the
+  Landlord granting use of what is hers, the one at the door refusing somebody. By the rule the phrase is
+  load-bearing on both sides and the KIND differs (a boundary over property against a refusal), so no amendment
+  proposed; reported to Main for confirmation.

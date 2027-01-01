@@ -14,6 +14,8 @@ result without knowing how it was made.
 
 **When two entries collide, the one whose trap names the other is the one that moves.** A trap is this sheet saying "this card drifts into that one"; an act, a quality or a remedy that also matches that card is the drift already happening. Fixing the other one would be fixing the card that is not drifting. (Decans 05 and 28 carried the same remedy in two wordings - she says what she wants before she says what is fair, she says whose side she is on before she says what is fair - and 28's trap names 05, so 28 moved.)
 
+**When two acts collide on a phrase, ask whether the phrase is load-bearing for both.** If it is, differentiate the KIND of thing it names rather than deleting it from one: deleting leaves that card thinner and the pair no further apart, because the remaining card still has the phrase and now the other has nothing. Decans 11 and 13 both ended "and can say what was wrong with it" - the account is what makes 11 a decan rather than a temperament, and the diagnosis is what sends 13's work back - so 11 now says what it was COSTING her to stay, and 13 keeps what was wrong with the thing. Only delete when the phrase is decoration on one side.
+
 **Run the collision check after every amendment here.** Remedies against remedies, qualities against qualities, acts against acts, printed as pairs with their scores (`python3 tools/qa_sheetcollide.py`). A collision in this sheet is a collision in every one of the thirty registers written from it, and it is invisible in any single card: the fault only appears when a reader moves from one card to another, which is exactly what a reader does.
 
 ## What this sheet is, and what it is not
@@ -364,7 +366,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 26, The Restorer — it brings back what everyone else abandoned and does it where nobody is looking.
 
-**The two either side.** 09 The First Mover (she starts the thing while the room is still asking whether to start); 11 The Open Road (she leaves a good situation and can say exactly what was wrong with it). Neither belongs in this card.
+**The two either side.** 09 The First Mover (she starts the thing while the room is still asking whether to start); 11 The Open Road (she leaves a good situation and can say what it was costing her to stay). Neither belongs in this card.
 
 **The trap.** 15, The Quick Mind — if the card is boredom and unfinished tabs rather than a scoreboard.
 
@@ -379,9 +381,12 @@ turns out to be swappable, say so rather than writing around it.
 
 **The quality.** She takes the bigger bet and is at peace with the version of herself who loses it. Rules she did not agree to are a physical irritant, even the sensible ones. She will talk about the far idea with anyone who will listen, at length, and forget that they had work.
 
-**The one act.** She leaves a good situation and can say exactly what was wrong with it.
+**The one act.** She leaves a good situation and can say, in one sentence to whoever asks, what it was costing her to stay.
 
 **The object.** The ticket.
+
+**What the account is for, and why it stays.** The second half of this act is not decoration: without it she is a temperament rather than a decan - a person who leaves good things - and it is also the half that separates her from 15's boredom. The Open Road pays for the horizon by having to justify it, and the justification is the cost. So the account names WHAT IT WAS COSTING HER, the price of staying, not what was wrong with the thing: what was wrong with the thing is 13's knowledge, the fault in the object that sends it back to be made again. Same shape, different object of knowledge - one knows what a situation costs, the other knows what a made thing is missing. Do not shave this clause to separate the two cards; separate them by what the clause names.
+
 
 **The use and the remedy.** Going further than the people who stayed, and the appetite that makes a large move possible. She stays with one thing two months past the point where it stops being exciting.
 
@@ -410,7 +415,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **Its opposite.** 09, The First Mover — it starts before the room has decided and pays in aftermath.
 
-**The two either side.** 11 The Open Road (she leaves a good situation and can say exactly what was wrong with it); 13 The Craftsman (she sends back the nearly good one and makes it again, and can say what was wrong with it). Neither belongs in this card.
+**The two either side.** 11 The Open Road (she leaves a good situation and can say what it was costing her to stay); 13 The Craftsman (she sends back the nearly good one and makes it again, and can say what was wrong with it). Neither belongs in this card.
 
 **The trap.** 0, The Quiet Builder — if the card is one unfinished object rather than a weekly practice. Also 01, The Slow Investor — if the object is a price and the traits are about what a thing is worth, it is 01's card; 12's object is the line added this week.
 
@@ -963,7 +968,7 @@ turns out to be swappable, say so rather than writing around it.
 | 08 | The Undercurrent | Reads what a conversation is covering, and is usually right about it. | she names the thing under the conversation out loud instead of acting on it quietly | the unsaid line, written down or said once |
 | 09 | The First Mover | Starts before the room has decided, and pays in aftermath. | she starts the thing while the room is still asking whether to start | the first step already taken: a signed form, a booked slot |
 | 10 | The Front Runner | Runs on being watched, and is flat when nobody is. | she takes the last seat before anyone has chosen, and does not let the room miss it | the scoreboard |
-| 11 | The Open Road | Needs the horizon in sight, and leaves good things to keep it. | she leaves a good situation and can say exactly what was wrong with it | the ticket |
+| 11 | The Open Road | Needs the horizon in sight, and leaves good things to keep it. | she leaves a good situation and can say what it was costing her to stay | the ticket |
 | 12 | The Steady Accumulator | Adds a small amount every week for years, and is unmoved by hurry. | she does the small thing this week that she did last week, and does not announce it | the ledger line added this week |
 | 13 | The Craftsman | Knows a good thing from a nearly good thing at a glance, and cannot unsee the difference. | she sends back the nearly good one and makes it again, and can say what was wrong with it | the tool she keeps clean |
 | 14 | The Landlord | Holds what is hers and decides who comes in, and does not explain. | she says who may use what is hers, once, and does not explain the decision | the key |

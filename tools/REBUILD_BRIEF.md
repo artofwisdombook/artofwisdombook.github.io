@@ -194,6 +194,13 @@ WHEN TWO ENTRIES COLLIDE, THE ONE WHOSE TRAP NAMES THE OTHER IS THE ONE THAT MOV
 card drifts into that one"; a remedy that also matches that card is the drift already happening. Fixing the other
 one would be fixing the card that is not drifting.
 
+WHEN TWO ACTS COLLIDE ON A PHRASE, ASK WHETHER THE PHRASE IS LOAD-BEARING FOR BOTH. If it is, differentiate the
+KIND of thing it names rather than deleting it from one: deleting leaves that card thinner and the pair no further
+apart, because the remaining card still has the phrase and now the other has nothing. Decans 11 and 13 both ended
+"and can say what was wrong with it" - the account is what makes 11 a decan rather than a temperament, and the
+diagnosis is what sends 13's work back - so 11 now says what it was COSTING her to stay, and 13 keeps what was wrong
+with the thing. Only delete when the phrase is decoration on one side.
+
 A shared QUALITY is allowed - only the act may not be shared. A shared quality is reported and left alone; a shared
 act, or a remedy that performs another decan's act, is a fault.
 
