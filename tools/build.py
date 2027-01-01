@@ -18,6 +18,7 @@ import sys
 
 import common
 import qa_join
+import qa_decanframe
 import qa_pressure
 import qa_skel
 import qa_text
@@ -1492,6 +1493,19 @@ def main():
     for cells, o3, o4, worst, name, hits in pres_all[:10]:
         print("  %-9s cells %2d  open3 %2d  open4 %2d  worst %.2f"
               % (name, cells, o3, o4, worst))
+    # worst single decan: the most times one three-word frame repeats inside ONE decan of her column
+    # (Main, 1 Jan 14:09). REPORTING ONLY, flagged at 3 or over. The column count says how many decans
+    # share a run, which is a lane's work; this is the number a reader hears. It would have surfaced
+    # en_m06's chals weeks ago. Every flagged register is printed - that is the point of the line.
+    dfr = qa_decanframe.survey()
+    dfr_over = [r for r in dfr if r["n"] >= qa_decanframe.FLAG]
+    print("worst single decan (reporting only): one three-word frame repeating inside one decan of her "
+          "column - %d of %d register(s) at %d or over, worst %d"
+          % (len(dfr_over), len(dfr), qa_decanframe.FLAG, dfr[0]["n"] if dfr else 0))
+    for r in dfr_over:
+        print("  %-9s %dx %r in d%s %s.f of %d cells | any slot pooled in one decan %dx %r in d%s"
+              % (r["name"], r["n"], r["run"], r["dec"], r["sec"], r["cells"],
+                 r["pooled_n"], r["pooled_run"], r["pooled_dec"]))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))
