@@ -604,14 +604,14 @@
    "status": "failed"
   },
   "en_m06": {
-   "basis": "decan read - 36 of 36 decans named correctly by an independent blind reader against a key held only by main; copy 0 of 972 and opening at four 0 on the same bytes",
-   "bytes": 278846,
-   "bytes_note": "the certification was written against these bytes: the file the reader held was the pre-pronoun-fix cards, and this sha is the post-fix file it was ruled to stand for - read on the pre-fix bytes, shipped post-fix, three pronoun cells differ and none is decan-bearing. A repaired file is a different file and needs its own read (Main, 1 Jan 17:37: the decan read is on the bytes, not on the register).",
-   "bytes_sha256": "d748cf40506c4b6fa8230262aedcd41b3756f394b597870c52f31eb546349235",
+   "basis": "decan read - 36 of 36, clean bijection, every decan named once, NO borrowed act, 34 of 36 bridges add rather than restate",
+   "bytes": 261377,
+   "bytes_note": "both halves of this certification are on this one sha: the gate passed on these bytes and the read was made on these bytes, which is the first time in this book that has happened.",
+   "bytes_sha256": "62155060597c422bc60a7718e2542430632ae1f54e699748e233da943ae971fb",
    "date": "2026-01-01",
    "decan_tested": true,
-   "note": "copy 0 of 972, opening at four 0. SHIP THE FIXED FILE - the three pronoun cells were edited after the cards were built",
-   "reader": "blind decan reader (agent-01MB8XM15W3A1A7M39JCB11BVT)",
+   "note": "certified on a decan read. sha256 62155060597c422bc60a7718e2542430632ae1f54e699748e233da943ae971fb, 261,377 bytes. Gate pass on the same sha. Independent blind read on the same sha: 36 of 36, clean bijection, no borrowed act, 34 of 36 bridges add. Read by an agent that had never seen the register, the cards, the sheet or any of the work; decan names, images and opening lines removed; shuffled order; key held by main. Copy cut 0 of 972, 0 opening at four. Known and accepted, not blocking: two bridges restate (19, 23), and one stock-phrase pair remains by ruling.",
+   "reader": "blind decan reader 6 (agent-01MB90DRZVPWBWH9461CZ5QAET), a fresh agent that had never seen the register, the cards, the sheet or any of the work",
    "source": "decan blind read 36 of 36 against a key held only by Main: decan name and image removed, essence removed, shuffled order, independent reader who had never seen the register, the cards or the sheet",
    "status": "certified"
   },

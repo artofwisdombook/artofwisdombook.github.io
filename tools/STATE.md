@@ -5993,3 +5993,16 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   reader answers what you ask and only what you ask - four reads were asked to name the decan and all four did;
   the fifth was also asked about borrowed acts and found two. Also: THE READ BRIEF HAS A BUDGET - the fourth reader
   died on its output limit and produced nothing, which costs a whole cycle.
+
+## 1 Jan 18:15 - en_m06 CERTIFIED ON A DECAN READ AND SHIPPING AS v701
+
+- THE CERTIFICATION IS ON ONE SHA. en_m06 62155060 (261,377 B): gate pass on these bytes and a blind read on the
+  same bytes - 36 of 36, clean bijection, NO borrowed act, 34 of 36 bridges add. The reader was agent-01MB90DRZVPWBWH9461CZ5QAET,
+  which had never seen the register, the cards, the sheet or any of the work; decan names, images and opening lines
+  removed; shuffled order; key held by main. The row is recorded in tools/decan_certification.json with bytes_sha256
+  and bytes, and the gate now prints "certified on a DECAN READ (the only registers actually good): 1 - en_m06".
+- FIRST TIME IN THIS BOOK THAT BOTH HALVES OF A CERTIFICATION ARE ON ONE SHA. Every earlier certification was
+  earned on a file that had not been read, or read on bytes that were then edited. This one is the shape the
+  standing rule asks for: fix everything, then final, then read, then ship.
+- KNOWN AND ACCEPTED, NOT BLOCKING (Main, 18:14): two bridges restate (d19, d23) and one stock-phrase pair remains
+  by ruling. Both are logged for the next pass on this register, which comes when the year is revisited.
