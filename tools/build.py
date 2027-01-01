@@ -1546,6 +1546,29 @@ def main():
           "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
           "below it is skipped). Here, at or above the cut counts as over (>=, not >), so exactly 0.600 reads as over."
           % qa_lifetrait.CEILING)
+    # THE SCREEN BEHIND THE CERTIFICATION ROW (Main, 1 Jan 16:12). The cycle 48 lane's method, wired as the
+    # pre-filter: each CELL scored against all 36 decans in its own language, own decan nearest or not. It decides
+    # WHO HAS TO BE READ, never whether a register passes - certification stays a reader's judgement with a name
+    # and a date. Routing, exactly as Main ruled: anything the screen puts at 3 or below goes straight to a FULL
+    # 36-cell read; anything in the clear band still gets the six anchors. Nothing is certified on the number.
+    try:
+        import qa_decannear
+        _screen = {}
+        for _lang in ("en", "ar", "arz"):
+            _dec = common.load(os.path.join(common.CONTENT, "%s_decans.json" % _lang))
+            for _p in sorted(glob.glob(os.path.join(common.CONTENT, "%s_m[0-9][0-9].json" % _lang))):
+                _first, _rank = qa_decannear.register(_p, _dec, _lang != "en")
+                _screen[os.path.basename(_p)[:-5]] = (_first, _rank)
+        _susp = sorted(n for n, (f, r) in _screen.items() if f <= 3)
+        print("")
+        print("decan screen (the pre-filter, not a verdict): %d register(s) at 3 or below - each goes straight to a "
+              "FULL 36-cell read; %d in the clear band - each still gets the six anchors; nothing is certified on "
+              "the number" % (len(_susp), len(_screen) - len(_susp)))
+        for _n, (_f, _r) in sorted(_screen.items(), key=lambda kv: -kv[1][1])[:8]:
+            print("  %-9s own decan nearest in %2d of 36, mean rank %5.1f  %s"
+                  % (_n, _f, _r, "FULL READ" if _f <= 3 else "six anchors"))
+    except (ImportError, OSError, json.JSONDecodeError, KeyError):
+        print("decan screen: not available in this tree (qa_decannear.py or a decans file missing)")
     # THE COVERAGE RATCHET AND THE CERTIFICATION REFUSAL (Main, 1 Jan 16:06 and 16:09). Both are wired here, after
     # the rows, so a ship that is worse on either coverage number or that lands on an uncertified register is
     # refused rather than printed. The baseline is re-derived after every ship so it can only fall.
