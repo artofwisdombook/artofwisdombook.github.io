@@ -101,6 +101,17 @@ cycle and do not start a second one until the first is shipped.
 - **The cut cannot see a mirror.** "Being called slow does not trouble you; being called easy would"
   against "you would rather be thought slow than be thought easy" scores under 0.60 and passes. Read
   the two columns side by side and decide for yourself; no detector is built and none should be.
+- **His column has two shape faults, and they are opposite symptoms of one disease.** The first is the
+  share of his trait lines that carry no second person and do not open on a verb (cap 20%): "The bench has
+  been busy for years and nobody has been invited to look." That column is describing a man, not addressing
+  him. The second, found on en_m06 at 18 cells and all in his column, is PASSIVE WITH THE READER AS THE
+  AGENT: "People get introduced by you", "The bill is settled by you in silence", "Cheer has been performed
+  by you", "A larger stake is taken by you". Nothing is addressed to him in the first; nothing is done by him
+  in the second, and the most active decans end up sounding like things that happen to him through somebody
+  else's doing. Both are the same disease, his column becoming a description of a man rather than an address
+  to one, and both are template faults in the sense the chals template is: one construction carried across
+  many cards. Check both after any voice pass, because a voice fix is where the passive gets in - the writer
+  reaches for "is settled by you" to keep him from sounding like he is boasting.
 
 ## The certifying read
 
@@ -114,6 +125,17 @@ anchor read that condemned them, and a rebuild is certified by its own read at t
 read that killed the old file. A register can be certified and dirty, or
 uncertified and clean - m45 is clean on both copy tests and fails the decan anchors, which is the
 case that proves the pair of facts must always be shown together.
+
+**Certified on copy only is not good, and may not be described as good** (Main, 1 Jan 17:32). Twenty-one
+registers carry the word certified from before the decan row existed, on the copy measures alone; they are
+marked `copy only - decan not tested` in `tools/decan_certification.json` and the gate prints them apart from
+the registers certified on a decan read. Copy-only does not block a prose change, because blocking would freeze
+a live register at prose that still contains the faults we already know about, and a gate that prevents a fix
+because the register has not yet had a different test applied is a gate that protects the fault. What copy-only
+means is that nobody has looked. The number of registers actually good is the number that has passed a decan
+read, and the target at the end of the thirty cycles is not "certified" but "certified on a decan read".
+A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
+fails, and it goes back to the lane rather than back to its old status.
 
 ## The blind test, and the sixth thing to strip
 

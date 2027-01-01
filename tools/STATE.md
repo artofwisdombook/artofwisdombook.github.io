@@ -5861,3 +5861,28 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   DECAN_SHEET.md. m25 is not suspect, so a file for m25 is fine.
 - NEXT REAL TEST: when the pilot's six decans are in, all three of m06's registers go through the gate as ONE
   cycle-sized handover. That is the first test of shipping by cycle; time it end to end (handover to served).
+
+## 1 Jan 17:32 - the passive finding, the worklist instrument, and what copy-only means
+
+- THE FOURTH FAULT CLASS ON en_m06, found by the gate and named by Main: PASSIVE WITH THE READER AS THE AGENT,
+  18 cells, every one in his column, one construction - "People get introduced by you", "The bill is settled by
+  you in silence", "Cheer has been performed by you", "A larger stake is taken by you". It is the opposite symptom
+  of the 21.5% register share: that one says nothing is addressed to him, this one says nothing is done by him.
+  Both make his column a description of a man rather than an address to one, and both are templates in the sense
+  the chals template is. The row is `BY_YOU` in build.py, blocking, no baseline. It belongs in the brief with the
+  register share, not on its own, because a writer fixing one introduces the other: making him active is where
+  "is settled by you" comes from.
+- THE WORKLIST IS THE INSTRUMENT FOR A REFUSAL. `tools/qa_laneworklist.py <register>` prints every cell a refusal
+  is made of - the sentence, the trait line it restates, the dice, and what was recorded for that cell at the last
+  ship - and it IMPORTS build.py'S OWN HELPERS AND MEASURES rather than reimplementing them, so the number beside a
+  cell in the worklist is the number that will block it in the gate. A lane cannot rewrite a count. Keep that
+  property in anything else built here: one measure, two readers of it.
+- COPY-ONLY DOES NOT BLOCK, AND COPY-ONLY IS NOT GOOD (Main, 1 Jan 17:32). Blocking a prose change to a register
+  certified before the decan row would freeze it at prose that still contains faults we already know about, so the
+  gate would be protecting the fault. But the count that counts is the decan read: the gate prints "certified on a
+  DECAN READ (the only registers actually good): 1" above the twenty-one copy-only registers, and nothing in a
+  report may describe copy-only as good. A rebuilt register is never re-marked copy-only - if it fails the decan
+  read it goes back to the lane. The end of the thirty cycles is not forty-eight certified, it is twenty actually
+  good.
+- EN_M06 STAYS UNCOMMITTED IN THE TREE at sha d748cf40 - certified on the decans (36 of 36, blind, key held by
+  main), refused on four writing faults. Main: do not revert it; the lane's rewrite goes on top of it.
