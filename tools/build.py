@@ -1086,9 +1086,14 @@ def main():
                     if not count or count <= cap:
                         continue
                     key = "%s_m%02d|%s|%s|%s" % (lang, cycle, g, section, decan)
-                    entry = grand.get(file_sha(lang, cycle)) or {}
+                    # NEW-ONLY (Main, 1 Jan 12:21). This baseline was keyed to file bytes, so a nine-name edit
+                    # dropped five pre-existing his-column faults and stopped the file - a name-only change is
+                    # 37 bytes and five baselines. The lookup now falls back to the file NAME, so a card carries
+                    # its recorded count across a sha change and only a NEW over-cap card blocks.
+                    _nm = "%s_m%02d" % (lang, cycle)
+                    entry = grand.get(file_sha(lang, cycle)) or (grand.get("__by_name__") or {}).get(_nm) or {}
                     was = None
-                    if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                    if entry.get("name") == _nm:
                         was = (entry.get("cards") or {}).get("%s|%s|%s" % (g, section, decan))
                     if isinstance(was, int) and count <= was:
                         grandfathered.append("%s %d/%d %r" % (key, count, len(lines), run))
@@ -1113,9 +1118,11 @@ def main():
                 run, decs = max(owners.items(), key=lambda kv: len(kv[1]))
                 if len(decs) == len(data):
                     key = "floor|%s_m%02d|%s|%s" % (lang, cycle, g, section)
-                    entry = floor_grand.get(file_sha(lang, cycle)) or {}
+                    _nm = "%s_m%02d" % (lang, cycle)
+                    entry = (floor_grand.get(file_sha(lang, cycle))
+                             or (floor_grand.get("__by_name__") or {}).get(_nm) or {})
                     was = None
-                    if entry.get("name") == "%s_m%02d" % (lang, cycle):
+                    if entry.get("name") == _nm:
                         was = (entry.get("floor") or {}).get("%s|%s" % (g, section))
                     if isinstance(was, int) and len(decs) <= was:
                         floor_held.append("%s %d/%d %r" % (key, len(decs), len(data), run))

@@ -76,6 +76,51 @@
    },
    "name": "en_m51"
   },
+  "__by_name__": {
+   "arz_m21": {
+    "cards": {
+     "m|chals|29": 3
+    },
+    "name": "arz_m21"
+   },
+   "en_m08": {
+    "cards": {
+     "m|chals|22": 3,
+     "m|chals|27": 4,
+     "m|chals|34": 3,
+     "m|chals|35": 3,
+     "m|traits|32": 4
+    },
+    "name": "en_m08"
+   },
+   "en_m09": {
+    "cards": {
+     "m|chals|25": 3,
+     "m|chals|26": 3
+    },
+    "name": "en_m09"
+   },
+   "en_m17": {
+    "cards": {
+     "m|chals|34": 3
+    },
+    "name": "en_m17"
+   },
+   "en_m42": {
+    "cards": {
+     "m|chals|15": 3,
+     "m|chals|19": 4,
+     "m|chals|23": 3,
+     "m|chals|25": 3,
+     "m|chals|26": 3,
+     "m|chals|27": 3,
+     "m|chals|29": 3,
+     "m|chals|3": 3,
+     "m|chals|4": 3
+    },
+    "name": "en_m42"
+   }
+  },
   "aacb4e307de4b77537f72422a6bbd787bc7bfef604a920e097c8383206fc284e": {
    "cards": {
     "m|chals|34": 3
@@ -94,6 +139,19 @@
     "m|chals|26": 3
    },
    "name": "en_m09"
+  }
+ },
+ "floor": {
+  "__by_name__": {
+   "en_m42": {
+    "floor": {
+     "f|boosts": 36,
+     "m|boosts": 36,
+     "m|chals": 36,
+     "m|traits": 36
+    },
+    "name": "en_m42"
+   }
   }
  }
 }
