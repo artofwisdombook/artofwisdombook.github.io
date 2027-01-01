@@ -18,6 +18,7 @@ import sys
 
 import common
 import qa_join
+import qa_pressure
 import qa_skel
 import qa_text
 import sentdup
@@ -1477,6 +1478,20 @@ def main():
           % (OPEN_CARD_CAP["traits"], OPEN_CARD_CAP["chals"], len(grandfathered)))
     for line in grandfathered:
         print("  grandfathered: " + line)
+    # pressure echo: her trait cells against her own decan's pressure cell (Main, 1 Jan 13:59).
+    # REPORTING ONLY. A register translated with the pressure cell open can hand a trait the cell's own
+    # opening; the 0.80 copy index looks past it and the frame counts read the column, not the decan.
+    # Two scopes are printed: every trait slot, and her t6 alone. The wider one is the one that catches a
+    # cell at traits[7], which a t6-only line would not print.
+    pres_all = qa_pressure.survey()
+    pres_t6 = qa_pressure.survey(slots=6)
+    print("pressure echo (reporting only): her trait cells against her own decan's life.pressure cell, "
+          "dice >= %.2f - all trait slots: %d register(s), %d cell(s); her t6 alone: %d register(s), %d cell(s)"
+          % (qa_pressure.THRESHOLD, len(pres_all), sum(r[0] for r in pres_all),
+             len(pres_t6), sum(r[0] for r in pres_t6)))
+    for cells, o3, o4, worst, name, hits in pres_all[:10]:
+        print("  %-9s cells %2d  open3 %2d  open4 %2d  worst %.2f"
+              % (name, cells, o3, o4, worst))
     print("dist: life cells one word apart (blocking) %s; two words apart (reported) %d"
           % ("".join(" %s %d%s" % (k, n, "" if w is None else " (recorded %d)" % int(w))
                      for k, n, w in sorted(dist_one)) or " none", dist_two))
