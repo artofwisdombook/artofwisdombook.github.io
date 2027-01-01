@@ -5749,3 +5749,15 @@ trait sentence is ruled a finding rather than a fault.
   open on an act. A boost restating a trait is not a copy fault - it is a boost that is not an act.
 - THE ACT SPLIT, all 48 English registers, published in QUEUE.md: act 4781, named omission 48, her not-doing 24,
   state 331 of 5184 life cells. m19 is the only shape-passed register with state cells: 14.
+
+## v695 SHIPPED - ar_m49 finished on all seven leaf types
+
+- File sha256 81d961ba248a45bec526881765dd70b8268b25be16ebd6df5ebb181c89304fb1, 228992 bytes, from Main.
+  Gate pass, ship HEAD 1f0fe7a, served digest matches and sw.js reads aow-app-v695 (8 polls).
+- READ AGAINST SERVED, not the clone (Main's ask): 934 of 972 .f leaves changed across ALL 36 decans, 25 to 26
+  leaves per decan - traits 396, chals 250, boosts 108, life 108, step 36, bridge 36. Essence unchanged from
+  served (already hers). His column 0 of 972 .m leaves changed. No name or other key changed.
+- My measures on the shipped file: her against his strict 1 of 972 at or above 0.60 - d4 chals[1], hers
+  "ستمر فرصة لأنك انتظرتِ موسمًا آخر." against his "ستخسر فرصة لأنك انتظرت." - and on reading it is not a copy:
+  the verb is the opposite and the object differs. Identical 0. Her against her own traits 0 in every leaf type.
+  Life and essence against her own traits 3 of 144 at 0.40 or above, worst 0.47, all below the 0.60 ceiling.
