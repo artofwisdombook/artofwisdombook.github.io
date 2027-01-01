@@ -5081,3 +5081,29 @@ The English is singular throughout. So v652's seven were seven of sixteen, not s
 with 2003. **Lane content fix, reported to Main, not touched here.**
 
 arz_m19's nine تمن are the noun ثمن, the price, written with ت in Egyptian - read and cleared, not a fault.
+
+## Worked example: a claim nothing in the file could support (1 Jan 11:14)
+
+Every other fault today was an instrument that could not see. This one was the opposite, and it is the first of
+its kind here, so it goes down as the worked example.
+
+**The claim:** 196 occurrences of تتركن across 29 ar files, 116 in her trait column, heaviest 1999 at 26, 2001 at
+21, 2007 at 20, 2005 at 15. **What the tree says:** تتركن appears nine times in the entire corpus, all nine in
+ar_m19; the widest honest reading of the class is 25,145 tokens and 23,980 of them are the feminine singular
+ـين; the nearest cell-level total, 187, has a per-file shape of 7, 3, 1, 1 where the claim had 26, 21, 20, 15;
+and not one token in the corpus carries the vocalised marker that would make the class measurable at all.
+
+**The method, in three steps, for the next claim like it:**
+1. Count the class the way the claim defines it, in every scope that could plausibly be meant - whole file, her
+   column, her trait column. Report the totals side by side. A claim that names a total and a distribution must
+   match both; a total that can be made to look close while the distribution is the opposite is a ghost.
+2. Ask whether the class is measurable in the text as written. Here the discriminator is a fatha or shadda on the
+   ن and the corpus has none of either, so every count is a reading of a bare form. **A class with no marker in
+   the text cannot be counted, only judged** - and a number presented as a count of it is a judgment wearing a
+   number's clothes.
+3. Then look for the real instances of the fault by name. Nine were there, in a file shipped two hours earlier,
+   and the test that proves each one is inside the sentence: a singular verb for the same woman beside the plural
+   form. That test does not need a lexicon, a scope or a definition - it needs the sentence.
+
+The ghost did not cost the year anything. It cost a morning of the sweep, and it would have cost the lane nine
+cells and a wrong brief if nobody had counted.
