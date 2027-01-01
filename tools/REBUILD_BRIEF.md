@@ -179,6 +179,19 @@ read, and the target at the end of the thirty cycles is not "certified" but "cer
 A register that has been through a full rebuild is never re-marked copy-only: if it fails the decan read it
 fails, and it goes back to the lane rather than back to its old status.
 
+## Two floors that look identical and mean opposite things
+
+Every one of a register's boosts opening "Before the month ends," is CORRECT - it is the remedy frame, the signpost
+that tells a reader this is an instruction for this week rather than another description of themselves, and stripping
+it would make every boost read as a statement. The boosts row therefore measures from the first word AFTER the frame:
+frame plus thirty-six different acts is right, frame plus the same construction thirty-six times is the fault.
+
+Every one of a register's challenges opening "You will be" is a FAULT - that phrase carries nothing, it is the book
+clearing its throat. The chals floor is absolute and does not look past the opener.
+
+The test that separates them is the one in the checks: is the repetition carrying meaning? A signpost does; a tic does
+not. A lane that cannot tell them apart will either leave a tic in or strip a signpost out.
+
 ## The sheet collision check
 
 The sheet is what thirty registers are written from, so a collision in it is a collision in all thirty - and it is

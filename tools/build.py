@@ -266,6 +266,18 @@ def file_sha(lang, cycle):
         return ""
 
 
+# A REMEDY NEEDS A FIXED FRAME AND THE FRAME IS NOT A TIC (Main, 1 Jan 19:56, and 17:48 before it). Every one of
+# en_m42's 36 male boosts opens "Before the month ends," and 34 of hers "By the end of the month" - that is the
+# signpost that tells a reader this is an instruction for this week rather than another description of themselves,
+# and stripping it would make every boost read as a statement. So for BOOSTS the opener is measured from the first
+# word AFTER the frame: "Before the month ends," + 36 different acts is correct, "Before the month ends," + the same
+# construction 36 times is the fault. The CHALS floor is the opposite case and stays absolute: "You will be" opening
+# a challenge carries nothing - it is the book clearing its throat, not a signpost. Two floors that look identical
+# in the report and are opposites in meaning.
+REMEDY_FRAME = re.compile(r"^(?:this week|before the month(?: ends| turns| is)?|by the end of(?: the)? month|"
+                          r"by the end of|by sunday|before the next)\b[\s,:;]*", re.I)
+
+
 def opener(line, n=3):
     """The first n words of a line, punctuation and diacritics stripped, or ''."""
     words = [w for w in qa_skel.STRIP.sub(" ", qa_skel.AR_DIAC.sub("", line)).split() if w]
@@ -280,10 +292,10 @@ def card_lines(dec, section, g):
         return []
 
 
-def worst_opener(lines, n=3):
+def worst_opener(lines, n=3, frame=False):
     counts = collections.Counter()
     for line in lines:
-        op = opener(line, n)
+        op = opener(REMEDY_FRAME.sub("", line.strip()) if frame else line, n)
         if op:
             counts[op] += 1
     if not counts:
@@ -1119,7 +1131,7 @@ def main():
             for section, cap in OPEN_CARD_CAP.items():
                 for decan in data:
                     lines = card_lines(data[decan], section, g)
-                    run, count = worst_opener(lines)
+                    run, count = worst_opener(lines, frame=(section == "boosts"))
                     if not count or count <= cap:
                         continue
                     key = "%s_m%02d|%s|%s|%s" % (lang, cycle, g, section, decan)
@@ -1147,7 +1159,7 @@ def main():
                 owners = collections.defaultdict(set)
                 for decan in data:
                     for line in card_lines(data[decan], section, g):
-                        op = opener(line)
+                        op = opener(REMEDY_FRAME.sub("", line.strip()) if section == "boosts" else line)
                         if op:
                             owners[op].add(decan)
                 if not owners:
@@ -2002,11 +2014,13 @@ def main():
     if hold:
         kept = []
         seen = {}
+        suppressed = []
         for prob in problems:
             fname = prob.split(" ")[0].split("|")[0].split(":")[0]
             if fname in hold:
                 seen[fname] = seen.get(fname, 0) + 1
                 if seen[fname] <= int(hold[fname].get("problems", 0) if isinstance(hold[fname], dict) else hold[fname]):
+                    suppressed.append(prob)
                     continue
             kept.append(prob)
         dropped = len(problems) - len(kept)
@@ -2015,8 +2029,18 @@ def main():
                 n = v["problems"] if isinstance(v, dict) else v
                 h = v.get("sha") if isinstance(v, dict) else None
                 return "%s %d%s" % (k, n, (" (measured against sha %s)" % h[:12]) if h else "")
-            print("read and held: %d problem(s) at their recorded count - %s"
+            print("read and held: %d problem(s) suppressed at their recorded count - %s"
                   % (dropped, ", ".join(_held(k, v) for k, v in sorted(hold.items()))))
+            # A GATE THAT SAYS SEVEN WHEN IT MEANS THIRTY-SEVEN IS WORSE THAN NO GATE, BECAUSE IT IS BELIEVED
+            # (Main, 1 Jan 19:54). Every suppressed problem is printed by register and by kind, so the number on
+            # the verdict is never the whole story without the rest of it in the same place.
+            import re as _re
+            def _sig(x):
+                x = _re.sub(r"\d+(?:\.\d+)?", "N", x)
+                return _re.sub(r"'[^']*'|\"[^\"]*\"", "X", x)[:100]
+            per = collections.Counter((x.split(" ")[0].split("|")[0].split(":")[0], _sig(x)) for x in suppressed)
+            for (reg, sig), n in per.most_common(12):
+                print("    %4d suppressed in %-8s %s" % (n, reg, sig))
         problems = kept
 
     # ACTS (1 Jan 00:36): the per-cell "last sentence is not an act" rule and its debt baseline are gone.
@@ -2074,8 +2098,9 @@ def main():
                 _fh.write("\n".join(problems) + "\n")
         except OSError:
             pass
-        print("GATE: FAIL - %d problem(s); nothing may ship from this tree (all of them in /tmp/gate-problems.txt)"
-              % len(problems))
+        print("GATE: FAIL - %d problem(s) shown%s; nothing may ship from this tree (all of them in "
+              "/tmp/gate-problems.txt)"
+              % (len(problems), (", %d suppressed by a hold" % dropped) if 'dropped' in dir() and dropped else ""))
         if args.save_base:
             saved = write_base(files, base)
             print("baseline saved: %d files - the reference now includes these problems" % saved)

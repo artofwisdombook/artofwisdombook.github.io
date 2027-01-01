@@ -6122,3 +6122,25 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
 - DRIFT LOG, first entry: en_m06 d11 essence (both columns) - "You leave a good situation and you can say exactly
   what was wrong with it" - the act line now names the COST OF STAYING where the card names the thing's fault.
   Decan correct, card coherent, NOT a fault. Fix when 1990 is revisited.
+
+## 1 Jan 19:57 - the two floors are opposites, and the family of questions with no measure
+
+- THE BOOSTS FLOOR WAS A FALSE POSITIVE AND THE CHALS FLOOR IS NOT (Main, 1 Jan 19:56). All 36 of en_m42's male
+  boosts open "Before the month ends," and 34 of hers "By the end of the month" - that is the remedy frame, ruled
+  structural at 17:48 because a remedy needs a fixed signpost so the reader recognises an instruction rather than
+  another description of themselves. So the boosts row now measures from the FIRST WORD AFTER THE FRAME: frame + 36
+  different acts is correct, frame + the same construction 36 times is the fault. The chals floor stays absolute:
+  "You will be" opening a challenge carries nothing, it is the book clearing its throat. Two floors that look
+  identical in the report and are opposites in meaning. en_m42 is at 36 problems now, was 37; the chals floor
+  remains, standing in all 36 of his challenges.
+- EVERY ROW'S NUMBER PRINTS WITH WHAT THE HOLD IS SUPPRESSING BESIDE IT (Main, 19:54): the verdict line reads
+  "GATE: FAIL - N problem(s) shown, M suppressed by a hold", and each suppressed problem is listed by register and
+  kind. Tested with a probe entry rather than assumed: a temporary hold of 5 on en_m42 at its current sha printed
+  "5 suppressed in en_m42 chals m dN" and the verdict said "32 shown, 5 suppressed", then the probe was removed.
+- THE FAMILY OF QUESTIONS THAT HAVE NO MEASURE, one list so nobody builds the fifth: THE BORROWED ACT (a card doing
+  another decan's act in its own vocabulary - 0.08 on every word measure), THE MIRROR (two columns saying one thing
+  in different words - the dice passes it), THE STOCK PHRASE (an image the book repeats - 22,745 fires on
+  grammatical scaffolding, nothing separates "the room went quiet" from "you know what the"), and THE BORROWED
+  OBJECT (d10's envelope at 0.19 against d01's object, d06's boost at 0.24 against d19's act - both noise). All four
+  are read by a person or not at all; the rows that exist for them are DRIFT MAPS, not detectors, and their silence
+  proves nothing.
