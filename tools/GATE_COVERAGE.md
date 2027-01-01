@@ -231,3 +231,22 @@ inverse of every other field measured today.
   machine output. A dice gate would flag the correct identical pair and pass the machine one.
 
 So a bridge check, if one is ever wanted, has to read the cells rather than score them. It stays out of the gate.
+
+## The merge hazard: a register worked in two passes reverts itself (1 Jan 11:46)
+
+The 1990 lane finished en_m06 in two passes on two bases - the trait column first, then challenges, essences and
+bridges. The second file still carried the OLD trait column, so shipping it alone would have silently reverted
+the first half of the register: 250 of 396 trait pairs back at 0.80. **No gate can see this.** Both files are
+valid against the tree; the fault is only visible by diffing the two files against each other.
+
+The rule from here: **a register leaves a lane whole**, one file. If two files do arrive, the shipper diffs them
+against each other before merging, not only against the tree. The merge that worked - cells from the later file,
+traits from the earlier - is what shipped as the candidate here, and its numbers (traits 250 to 0, chals 157 to 0,
+essences 34 to 1, bridges unchanged) are the proof the merge was the right one.
+
+## The passive-with-the-reader-as-agent fault is English (1 Jan 11:46)
+
+Recorded beside the NOT-A-GATE entry so nobody goes looking for it in Arabic. The Arabic lane looked before
+changing anything and found **no bridge of hers carrying a damma-passive verb where his is active**. The fault the
+English lanes are fixing is an English fault, not a book-wide one - the second time today a fault turned out to be
+narrower than the number that found it.

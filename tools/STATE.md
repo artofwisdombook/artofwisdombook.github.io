@@ -5164,3 +5164,25 @@ ar 37.1%, arz 19.7% at 0.80, against Main's 2.7 / 13.3 / 13.0** - the lanes' rew
 Main is measuring delivered files and this is measuring what is served. Both say the same thing louder: the
 Arabic trait column is the weakest, and the gap between the two counts is the work that is finished but not
 shipped.
+
+## v659: 1999 and 2005 together, served (1 Jan 11:42)
+
+15 whole and 21 with its cells fixed. Served sw.js aow-app-v659; m15 0049d922 / 7897e6d5 / cc68e3ad, m21
+faf03f90 / 4107dbe3 / 1bdb8465. HEAD 5c0ff11.
+
+**1999 is the first complete register in the book** - clean on the copy, the acts, the density, the persons and
+the construction in all three languages. Essence repeats 11/11/9 to 6/8/4, 13 fixed, 0 new, 18 pre-existing
+carried at the new shas. **2005 is one field fixed, not a finished register:** her life cells clean, and its
+essence, its bridge and both Arabic trait columns still owed; it carries 7 English cells at the 0.50 trait-echo
+ceiling, 1 Arabic and 2 Egyptian, all pre-existing and recorded at their own values.
+
+## en_m06 merged: blocked on three, two of them real (1 Jan 11:46)
+
+Copied, gated, restored. **lifetrait 19 to 83 cells at 0.40 with max 0.82** - her life cells did not change, so
+the growth is entirely the new trait column sitting closer to her life cells than the mirrored one did. **One new
+essence echo** (d8: "You keep your pace when somebody falls behind and wave from the top." against her trait "You
+keep your pace when somebody falls behind you.", 0.875) and **one new passive** (d32 chals[2] f "The carrying
+will be done by you and nobody will offer."). Not carried: the two cells are the lane's, and the 64-cell growth
+needs Main's decision because it may be the measure reading a consistent register as an echo.
+
+ar_m06 not gated yet - it goes first next run.
