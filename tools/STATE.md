@@ -5512,3 +5512,26 @@ What did land in the check:
   you lose; his: two men not speaking, say which version you believe). Next 0.36, 0.34, 0.31, 0.30.
 
 tools/qa_4gram.py is in the tree and committed; the full 144-register table has not been produced yet.
+
+## v680 shipped, the en_m22 push disclosure, and the rotation (1 Jan 14:23)
+
+v680: en_m06 pressure pass alone, gate pass, served = tree (d437d2aa), sw v680. tools/qa_4gram.py now
+states the content-word guard and its reason in the docstring, and prints FLOOR, NOT TOTAL.
+
+MY MISTAKE, recorded: when the gate failed on en_m22 the files were already committed locally, and my next
+push carried that commit to main for about four seconds before I reverted (6e7160d). The served en_m22 was
+0137fd42 before and after and never served the bad file (the Pages build would have taken ~a minute), but
+it did reach the repo. Rule from now on: commit content only after the gate has passed on it, never before.
+
+THE m49 ROTATION, confirmed from the files by name and essence: en [d17, d13, d14, d15, d16] against
+ar/arz [d13..d17]. en d13 "Waits Out The Noise" is ar d17 "الصوت العالي يستنزفها"; en d14 "Hears What The
+Room Misses" is ar d13 "تفهم ما لم يُقل في القعدة"; en d17 "Opens The Well On Purpose" is ar d16
+"تفتح قلبها في وقت تختاره". Within a file both columns are the same card, so she is never rotated against
+him inside a language: the rotation is a file-ordering fault between languages, and it only damages
+cross-language comparison by position.
+
+No mechanical count of rotated cycles is possible from the files: names are translations. Tried and failed -
+name strings (by construction), decans.json canonical names (a different 36-name set), Arabic root overlap
+ar vs arz (flags 48 of 48, useless), structural fingerprints (1 unique in 36), word-count correlation
+(0.94 across unrelated pairs). What was delivered instead: /downloads/decan-names-by-position.csv, 1,728
+rows, cycle x position x en/ar/arz names, for a reader to scan.
