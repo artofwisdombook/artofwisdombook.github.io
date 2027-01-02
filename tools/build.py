@@ -326,7 +326,7 @@ _BY_PART = (r"(?:[a-z]{3,}ed|[a-z]{3,}en|[a-z]{3,}wn|built|sent|kept|held|told|m
             r"worn|beaten|bitten|blown|drawn|flown|grown|thrown|gone)")
 BY_YOU = re.compile(
     r"\b(?:is|are|was|were|be|been|being|am|get|gets|getting|got|gotten)\s+"
-    r"(?:not\s+)?(?:[\w']+ly\s+)?" + _BY_PART + r"\s+by\s+you\b", re.I)
+    r"(?:not\s+)?(?:[\w']+ly\s+)?" + _BY_PART + r"(?:\s+(?:out|up|off|down|away|back|in|over|through|on|round|about))?\s+by\s+you\b", re.I)
 
 
 def write_base(files, base):
