@@ -6269,3 +6269,17 @@ Every lane that writes to a served file does these three things and says so in i
   arcade window, the aerial, the chassis, the tin - are the pre-brief scene shape, in both columns, and it has never
   been rebuilt: last touched 1 Jan 00:57 to 01:19 with cell-level corrections only. It needs a pass in both columns
   together, not a lift repair.
+
+## 2 Jan 05:16 - qa_orphan: the reference with no antecedent inside its cell
+
+- ORDERED BY MAIN (2 Jan 05:16) before any en_m44 rewrite: strip a scene and the pronouns and definite references
+  that belonged to it stay standing, and no dice in the book asks whether a cell makes sense on its own.
+- tools/qa_orphan.py, report-only, two categories. PRONOUN: a pronoun, demonstrative or relative with no noun
+  before it in the same cell. DEFINITE: a definite reference whose noun stem the REGISTER mentions exactly once -
+  the reader is pointed at an object she is shown nowhere else, which is what a stripped scene leaves. That second
+  rule needs no word list: it is register frequency, not a vocabulary. Names are excluded from DEFINITE (a name is
+  a picture by design) and a demonstrative with a noun after it ("this week") is a determiner, not a bare pronoun.
+- First numbers, both columns, every cell type: en_m44 173 in 156 cells (115 definite, 58 pronoun), en_m42 186,
+  en_m06 154, en_m45 52, ar_m44 339, arz_m45 314. It does NOT separate rebuilt registers from un-rebuilt ones -
+  en_m42 is certified and carries more than en_m44 - so it is a drift map for a person to read, not a verdict, the
+  same family as every other borrowed-material row.
