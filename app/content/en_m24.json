@@ -1783,120 +1783,120 @@
  },
  "9": {
   "name": {
-   "m": "The Taxi Firm Off His Own Book",
-   "f": "The Hardware Shop Taken Off Her Book"
+   "m": "Starts the Firm's Year End Before the Owner Agrees",
+   "f": "Starts the Year End Before the Shop Agrees"
   },
   "bridge": {
-   "m": "You take a firm off your own book at the year end and you do not go back for the keys, because a closed account is closed. The work ended at a date and the van stopped coming. The risk is a man who carries four firms and grieves for the ones that go without saying so.",
-   "f": "You take a shop off your own book and you do not go back for the tin. The work ends at a date and the door closes behind it, and you have learned to leave the door shut. The risk is a woman who carries six shops and grieves for the ones that go."
+   "m": "The firm's books are open before the owner has agreed to sell, and the first three entries are in while he is still talking about it. You start before the signature and you never look back at it. What it takes is the hurry: the driver you took on in the spring is still reading the sheet when the year is half done.",
+   "f": "You are in the ledger before the shop has agreed to close, and the first pass is done while the owner is still asking. You do not wait to be asked and you do not check afterwards. What it costs is the pace: the one you meant to bring is still at the counter when the books are half done."
   },
   "detail": {
    "image": {
-    "m": "An account book with a firm's page ruled off at the year end.",
-    "f": "A tin of spare keys on a shelf with a closed shop's name on the tab."
+    "m": "An account book open on the desk with the firm's page not yet ruled off.",
+    "f": "A ledger open on the counter with the year not yet finished."
    },
    "traits": [
     {
-     "m": "The taxi firm goes on the account list at the year end and you take it off your own book.",
-     "f": "The hardware shop comes off her own book at the year end and the tin stays where it is."
+     "m": "You start the firm's year end while the owner is still deciding whether to sell.",
+     "f": "You start the year end in October and the shop is still deciding."
     },
     {
-     "m": "You do not go back for the keys and you do not ring to ask how they are.",
-     "f": "The last set of accounts is done and the file goes in the cabinet shut."
+     "m": "The account is open before anybody has agreed the vans are going.",
+     "f": "You have the books open before anybody has agreed the year is over."
     },
     {
-     "m": "The last service is done and the invoice is the last one.",
-     "f": "You have said goodbye to a shopkeeper at the counter and meant it."
+     "m": "You have the log book in front of you and the first three entries done.",
+     "f": "You are three steps in by the time the owner asks what you are doing."
     },
     {
-     "m": "You have said goodbye to a firm in its own yard and meant it.",
-     "f": "You keep the year end for a business that has stopped trading."
+     "m": "You begin the reconciliation the week the yard stops ringing.",
+     "f": "You open the account and let the arguing happen behind you."
     },
     {
-     "m": "You keep the page ruled off and the file in the cabinet.",
-     "f": "Your name comes off the list and you do not ask to be put back on it."
+     "m": "You are working on the firm's year before the owner has asked for it.",
+     "f": "You do the first pass before the shopkeeper has found the box of receipts."
     },
     {
-     "m": "You have watched a firm go and taken its name off the board.",
-     "f": "You have watched a door shut on a parade and gone to the next one."
+     "m": "You do the first pass while the other man is still talking about it.",
+     "f": "You have never waited to be asked to start a year end."
     },
     {
-     "m": "The last service on a closed account gets the same care as the first.",
-     "f": "You would rather finish a thing properly than keep it alive for the company."
+     "m": "You have never once waited for the year to be agreed before starting it.",
+     "f": "You begin the reconciliation the day the shop stops ordering."
     },
     {
-     "m": "You do the last job as carefully as the first.",
-     "f": "You do the final return and hand it in on the day it is due."
+     "m": "The figures are in your head before the meeting is called.",
+     "f": "You are already in the ledger when the question arrives."
     },
     {
-     "m": "You know when a firm is finished before it stops ringing.",
-     "f": "You have kept the last invoice and not sent it."
+     "m": "You would sooner be three steps in and wrong than still asking.",
+     "f": "You would rather start and be corrected than wait for a meeting."
     },
     {
-     "m": "You would sooner be the one who closed the page than the one who let it lie open.",
-     "f": "You know when a business is over before the owner does."
+     "m": "You can tell which of them is finished before the owner can.",
+     "f": "You know which books cannot wait for the year to be agreed."
     },
     {
-     "m": "You have never once rung a closed account to ask for work.",
-     "f": "You would sooner be the one who closed the book than the one who let it lie open."
+     "m": "You have never asked whether you could start.",
+     "f": "You have stopped waiting for permission you are never going to get."
     }
    ],
    "chals": [
     {
-     "m": "The firm will ask you to keep the account open another month.",
-     "f": "Somebody will ask you to keep the file open a month longer."
+     "m": "The owner will hear from the yard that you have started his year end, and he will not have agreed to it.",
+     "f": "You will start the year end for a shop that has not agreed to close, and your people will hear about it from the owner."
     },
     {
-     "m": "A man will say he may bring the vans back and you will already know.",
-     "f": "You will be told the shop may come back and you will know it will not."
+     "m": "The vans will stop on a day you passed three weeks earlier, and the record will not say who began it.",
+     "f": "The shop will close on a date you have already worked past, and nobody will say who started it."
     },
     {
-     "m": "You will do the last service for nothing because there is nobody else.",
-     "f": "You will do a final year end for nothing because there is nobody else to do it."
+     "m": "The driver you took on in the spring will still be reading the sheet when the yard is half done.",
+     "f": "You will be three steps in and the one you meant to bring with you will still be at the counter."
     },
     {
-     "m": "The keys will stay on the board with a name on the hook nobody asks for.",
-     "f": "The tin will stay on the shelf with a name on it that nobody asks for."
+     "m": "The owner will ask what you have done and the answer will be longer than he wanted.",
+     "f": "Somebody at your own table will ask why you never wait for them, and you will not have an answer."
     },
     {
-     "m": "The taxi firm's woman will ask you for a reference after the account is closed.",
-     "f": "You will be asked for a reference by a client whose books you closed."
+     "m": "The first move will be right and the hurry will be wrong, and the drivers will pay for the hurry.",
+     "f": "The first step will be right and the pace will be wrong, and the people behind you will pay for the pace."
     },
     {
-     "m": "Two firms will go in the same month.",
-     "f": "There will be a week when two of them go at once."
+     "m": "The year end will be done and the year will still be open.",
+     "f": "You will have the books finished before anybody agreed there was a year end to do."
     },
     {
-     "m": "Your wife will ask why the hook still has her name on it.",
-     "f": "Your sister will ask why you still have the tin and you will not have an answer."
+     "m": "One of the drivers will hear from the traffic office that the firm is closing, and he will hear it before you tell him.",
+     "f": "Your mother will hear from somebody else that the shop is closing, and she will hear it from you last."
     }
    ],
    "boosts": [
     {
-     "m": "Today, rule one page off and take the name off the board.",
-     "f": "Today, close one file and put it out of reach."
+     "m": "Today, start the account you have been waiting for a signature on.",
+     "f": "Today, start the one piece of work you have been waiting to be asked about."
     },
     {
-     "m": "Today, hand back one set of keys.",
-     "f": "Today, write the last date on the tab."
+     "m": "Today, take the first step at the yard and say that you have taken it.",
+     "f": "Today, take the first step and say out loud that you have taken it."
     },
     {
-     "m": "By Sunday, note the account you closed and left closed.",
-     "f": "By Sunday, note one thing you finished and did not reopen."
+     "m": "By Sunday, write down what you started before the signature.",
+     "f": "By Sunday, name one thing you began before anybody agreed to it."
     }
    ],
    "life": {
     "work": {
-     "m": "At work the taxi firm's account is on the year end list for the last time and the woman who runs it is in the office with the last invoice. The board has her name on a hook and the keys behind it. Take the keys off the hook, hand them to her, and rule the page off while she is standing there.",
-     "f": "At work the hardware shop goes on the year end list for the last time and the woman who has been there since you were a girl is behind the counter. The final return is in your bag. Take it in, get it signed, and take your name off her list while you are standing there."
+     "m": "The firm's year end is running before the owner has agreed to sell. Say what you have done, once, and let him catch up.",
+     "f": "You have the year end started before the shop agrees to close. Say what you have already done, once, and let the owner catch up."
     },
     "love": {
-     "m": "At home your wife wants the shelf in the shed and the box of your father's tools has been on it since the spring. Take the two tools you will use into the cab and let the rest go to the scrap man.",
-     "f": "At home your father's things are in a box in the hall and your sister wants them sorted. The box has been there since the spring. Do the top layer with her, and put the rest back on the shelf with a date on it."
+     "m": "At home the year end comes in with you. Leave the book in the cab for one evening and let them start something without you.",
+     "f": "At home you begin things for them before they have asked. Wait one day before you start the next one, and tell them you waited."
     },
     "pressure": {
-     "m": "In a bad week two accounts close in the same two weeks and both want a final invoice. The accounts book is open and the tax is due. Write the two final invoices one after the other, post them together, and rule both pages off before you go home.",
-     "f": "In a bad week two shops go in the same two weeks and both want a final return. The cabinet is full and the year end is due. Do the returns one after the other, hand them in together, and shut the cabinet on both."
+     "m": "The worst of it is a year end opened before the owner has signed anything, and the log books still in the van. Do the first pass, then tell him what is already in the book, and let him ask.",
+     "f": "The worst of it is a year end begun before the shop has agreed, and the receipts still in the box. Open the books, do the first pass, and tell the owner what you have started instead of asking what to do."
     }
    },
    "themes": [
@@ -1970,12 +1970,12 @@
     }
    ],
    "essence": {
-    "m": "You end an account cleanly and you do not go back for what you left in it.",
-    "f": "You end a thing cleanly and you do not go back for what you left in it."
+    "m": "You are three steps into the firm's year while the owner is still deciding whether to sell, and you stopped waiting to be asked.",
+    "f": "You are three steps into the year end while the shop is still deciding whether to close, and you stopped waiting to be asked."
    },
    "step": {
-    "m": "This week close one account properly and put the file where you cannot reach it.",
-    "f": "This week close one file properly and put it where you cannot reach it."
+    "m": "This week start one thing you have been waiting to be asked about, and say that you have started it.",
+    "f": "This week start one thing you have been waiting to be asked about, and say that you have started it."
    }
   }
  },
