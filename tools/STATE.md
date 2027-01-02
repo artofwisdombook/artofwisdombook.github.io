@@ -6745,3 +6745,15 @@ fixed. The four were not merely unread - THEY WERE INVISIBLE IN A DIFF ORGANISED
 pass is about ninety per cent mechanical, and the other ten per cent is where the damage is; a diff sorted by
 the rule that produced it hides exactly that ten per cent. Two lists make it visible, and a tooling fix
 survives a tired lane where discipline does not.
+## A register has a name slot and an essence slot, and they come from different sources (2 Jan 2027)
+
+THE NAME IS THE YEAR. THE ESSENCE IS THE DECAN. ar_m42 shipped at v727 with 36 names that were not
+translations of en_m42's 36 - every one had been filled from the decan sheet's act and object, which are the
+birth day's acts, not the year's card - while containment, dialect, duplications, openings, U+FFFD and the
+whole body of every card passed. The rebuild fixed the half that was broken (the essences) and broke the half
+that was working (the names), and no measure here compares a name to its English counterpart.
+
+So the gate now prints a NAME ROW whenever a file differs from HEAD: the 36 names of that register beside the
+English ones, in card order, as a READING and not a check - it decides nothing. It exists so the one slot
+nobody measures is put in front of a reader at the moment the file moves, because a rebuild that fills both
+slots from one source gets exactly one of them wrong and looks clean doing it.

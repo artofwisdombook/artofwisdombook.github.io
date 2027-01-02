@@ -1666,6 +1666,43 @@ def main():
                   % (_n, _f, _r, "FAILED (anchor read done) - rebuild" if _f <= 3 else "six anchors"))
     except (ImportError, OSError, json.JSONDecodeError, KeyError):
         print("decan screen: not available in this tree (qa_decannear.py or a decans file missing)")
+    # THE NAME SLOT IS THE ONE SLOT NO MEASURE READS (Main, 2 Jan 10:04). A register's NAME is the YEAR's
+    # card and its ESSENCE is the DECAN's, and they come from different sources. A rebuild that fills both
+    # from the decan sheet gets the name wrong, and every row in this file reads the body of the card, so
+    # nothing here can see it: ar_m42 shipped at v727 with 36 names that were not translations of the
+    # English while containment, dialect, duplications and openings all passed. So when a file differs from
+    # HEAD, print its 36 names beside the English ones in card order. This is a READING, not a check - it
+    # decides nothing - and it exists so the one slot nobody measures is put in front of a reader when the
+    # file moves.
+    try:
+        for (_l, _c) in sorted(files):
+            if _l == "en":
+                continue
+            _path = common.content_path(_l, _c)
+            _rel = os.path.relpath(_path, common.ROOT)
+            _old = subprocess.run(["git", "show", "HEAD:%s" % _rel], cwd=common.ROOT, capture_output=True,
+                                  text=True, timeout=20)
+            try:
+                _now = open(_path, encoding="utf-8").read()
+            except OSError:
+                continue
+            if _old.returncode != 0 or _old.stdout == _now:
+                continue
+            _en_path = common.content_path("en", _c)
+            if not os.path.exists(_en_path):
+                continue
+            _en = common.load(_en_path)
+            _data = files[(_l, _c)]
+            print("name slot (a READING, not a check): %s_m%02d changed in this tree - its 36 names beside "
+                  "the English ones, in card order. A name is the YEAR's card; an essence is the DECAN's, "
+                  "and they come from different sources" % (_l, _c))
+            for _dk in sorted([k for k in _data if k.isdigit()], key=int):
+                _a = ((_data[_dk].get("name") or {}).get("m") or "")[:70]
+                _e = (((_en.get(_dk) or {}).get("name") or {}).get("m") or "")[:60]
+                print("  d%-2s EN %-60s | %s" % (_dk, _e, _a))
+    except (OSError, subprocess.SubprocessError, ValueError):
+        print("name slot: not available in this tree")
+
     # THE COVERAGE RATCHET AND THE CERTIFICATION REFUSAL (Main, 1 Jan 16:06 and 16:09). Both are wired here, after
     # the rows, so a ship that is worse on either coverage number or that lands on an uncertified register is
     # refused rather than printed. The baseline is re-derived after every ship so it can only fall.
