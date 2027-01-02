@@ -6313,3 +6313,20 @@ Every lane that writes to a served file does these three things and says so in i
 - NEXT: one register end to end - en_m24, all 434 hits, all four classes - and three numbers back to Main: how many
   were real faults once read, how many were legitimate and left alone, and how long it took. The size of the class
   and the cost per register come from those three numbers, not from a raw count.
+
+## 2 Jan 05:29 - the shared-bridge row stops blocking: a gate artefact, not a fault
+
+- SIX BYTE-IDENTICAL BRIDGES READ against the only question that matters - would a woman reading this alone think it
+  was written for somebody else - and not one puts her in a man's place. In every one the male word is a third party
+  in the scene: "Somebody raised his head" (she is the one who left the meeting), "He talked. You learned something"
+  (she asked), "you do not run after him" (he is the one who left), "the money he names" (she weighs it), "One man is
+  talking" (she watches the room), "his voice is worn out" (she hears it). And 855 of the 871 shared decans contain
+  no gendered word at all.
+- A SHARED BRIDGE IS INVISIBLE TO THE READER, who never sees the other column, exactly as a cross-year repeat is
+  invisible to the one reader who gets one year. So the row REPORTS and never blocks (Main, 2 Jan 05:49). The 43
+  registers came off the queue and tools/bridges_baseline.json stays as the record of where they are.
+- THE NIGHT'S GENERAL LESSON, now a rule: EVERY GATE ROW NEEDS A READING BEHIND IT BEFORE IT MAY BLOCK. The rows that
+  block are the ones where there is no legitimate case - a named stranger, a place she has never been. The moment a
+  row can only tell you where to look, it goes in as a report and never as a block. Three measures tonight were wrong
+  in the same direction: the 0.80 copy cut printing zero for weeks, the 72 distinct openings producing passives, and
+  this one.

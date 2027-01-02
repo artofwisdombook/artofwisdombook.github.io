@@ -2006,28 +2006,17 @@ def main():
                 same += 1
         if total and same:
             bridge_same.append(("%s_m%02d" % (lang, cycle), same, total))
-    # A SHARED BRIDGE IS A MISSING CARD, NOT A FAULT IN A CARD (Main, 2 Jan 05:16). Her bridge byte-identical to
-    # his is not a copy that slipped through: it is a register where her second card does not exist yet. 18 registers
-    # share it at 36 of 36 on the 2 Jan bytes and every one is English. The row blocks a NEW shared bridge against
-    # tools/bridges_baseline.json, taken on the served bytes BEFORE this change, and prints the carried count so the
-    # debt cannot go quiet - the same shape as usecost.
-    try:
-        _br_base = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bridges_baseline.json"))
-                    or {}).get("registers") or {}
-    except (OSError, json.JSONDecodeError):
-        _br_base = {}
-    _br_new = _br_carried = 0
-    for _k, _s, _t in sorted(bridge_same):
-        _b = (_br_base.get(_k) or {}).get("same", 0)
-        _br_carried += min(_s, _b)
-        if _s > _b:
-            _br_new += 1
-            problems.append("%s: %d of %d bridges are her bridge written as his, baseline %d - her second card is "
-                            "missing at those decans" % (_k, _s, _t, _b))
-    print("bridges: her bridge byte-identical to his - %d new (blocking), %d carried against the 2 Jan baseline "
-          "(a shared bridge is a missing card, not a copied line)%s"
-          % (_br_new, _br_carried,
-             (" | " + " ".join("%s %d/%d" % (k, s, t) for k, s, t in sorted(bridge_same))) if bridge_same else ""))
+    # A SHARED BRIDGE IS NOT A FAULT AND THIS ROW NO LONGER BLOCKS (Main, 2 Jan 05:49, on the evidence).
+    # Six byte-identical bridges were read against the only question that matters - would a woman reading this alone
+    # think it was written for somebody else - and not one of them puts her in a man's place: in every one the male
+    # word is a third party in the scene (the person who talked, who left, who made the offer) while she is the one
+    # watching, leaving or weighing. And 855 of the 871 shared decans contain no gendered word at all. A shared
+    # bridge is invisible to the reader, who never sees the other column, exactly as a cross-year repeat is
+    # invisible to the one reader who gets one year. So the row REPORTS and never blocks: it lists the shared decans
+    # for a lane to skim during a rebuild. tools/bridges_baseline.json is kept as the record of where they are.
+    print("bridges: her bridge identical to his - REPORTED, never blocking (a shared bridge is invisible to the "
+          "reader; the fault would be a gendered one and six read showed none)%s"
+          % ((" | " + " ".join("%s %d/%d" % (k, s, t) for k, s, t in sorted(bridge_same))) if bridge_same else ""))
     for key, items in sorted(register_items.items()):
         for loc, t in items:
             print("  register: %s %s %s" % (key, loc, t))
