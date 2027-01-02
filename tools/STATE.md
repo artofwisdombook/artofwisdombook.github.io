@@ -6249,3 +6249,23 @@ Every lane that writes to a served file does these three things and says so in i
   paragraph reworked. That is the mirror at paragraph scale, in all three registers at d21 and d29.
 - NEXT: an instrument fix with a baseline taken before it - the row blocks at the cut the cells use, with a per-file
   baseline so the 24 are carried as debt and no new one can appear. Not done yet; Main rules on it.
+
+## 2 Jan 05:10 - usecopy now blocks at 0.60; the cross-decan row gets a census baseline
+
+- USECOPY: the row blocks at the cut the cells use (qa_leafdice.CUT, 0.60, his tokens inside hers, directional)
+  against a per-file baseline taken BEFORE the change, tools/usecopy_baseline.json: 15 files carry the slot, 24 cells
+  over, 19 shared sentences. Carried by file - en_m40 21 over and 13 shared, ar_m40 2 and 2, arz_m40 1 and 2, en_m19
+  0 and 2, the other eleven files zero. The shared-sentence row is permanent: sentences of seven words or more
+  appearing verbatim in both his and her use/cost of the same decan, no threshold. The 0.80 symmetric pairs are still
+  printed and still never block - that number was taken from the cell measure and applied to a paragraph, where it
+  means "identical or nothing".
+- CROSS-DECAN CENSUS, the number nobody had: the row only ever ran on files that changed, so I ran it on all 144
+  content files. 123 lift blocks in 61 of 144 registers. Worst block per register, top of the list: en_m17 0.77,
+  arz_m45 0.77, en_m45 0.73, en_m44 0.72, en_m56 0.71, ar_m15 0.71, ar_m47 0.69, arz_m57 0.69, en_m23 0.69,
+  arz_m10 0.68. Recorded in tools/crossdecan_baseline.json, and the row now carries what is listed there and blocks
+  only what is not. The carried ones are a queue for the content lanes and the count prints on every run.
+- en_m44 (1968) IS AN OLD-SHAPE REGISTER, NOT A DELIBERATE TRADE WORLD: its detail has no use and no cost key, the
+  two fields the brief added, and it is not among the 15 files that carry them. Its objects - the gate, the iron, the
+  arcade window, the aerial, the chassis, the tin - are the pre-brief scene shape, in both columns, and it has never
+  been rebuilt: last touched 1 Jan 00:57 to 01:19 with cell-level corrections only. It needs a pass in both columns
+  together, not a lift repair.

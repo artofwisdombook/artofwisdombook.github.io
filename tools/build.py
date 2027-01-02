@@ -1777,10 +1777,24 @@ def main():
             # A LIFT OR A SHARED FRAME (1 Jan 18:02): a block that shares no content words with the decan it
             # names is a sentence SHAPE, not subject matter - the chals-template fault, caught by its own row -
             # and it prints without blocking. Only a block that carries content across blocks.
-            _flag = [b for b in _bl if b[5] >= qa_crossdecan.FLAG_MEAN and b[6] >= 2]
-            _frame = [b for b in _bl if b not in _flag]
-            print("  %-9s %d block(s) of %d+ cells: %d lift(s) blocked, %d shared frame(s) reported%s"
-                  % (_nm, len(_bl), qa_crossdecan.MIN_CELLS, len(_flag), len(_frame),
+            _allflag = [b for b in _bl if b[5] >= qa_crossdecan.FLAG_MEAN and b[6] >= 2]
+            _frame = [b for b in _bl if b not in _allflag]
+            # CARRIED LIFTS (Main, 2 Jan 05:06). This row only ever ran on files that changed, so the tree had never
+            # been censused: a full sweep on 2 Jan found 123 lift blocks in 61 of 144 registers, worst 0.77. The
+            # baseline records that population (tools/crossdecan_baseline.json). A block already in it is carried and
+            # printed; only a block that is not blocks. The carried ones are a queue for the content lanes, not an
+            # amnesty, and the count is printed on every run so the debt stays visible.
+            try:
+                _xbase = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                   "crossdecan_baseline.json")) or {}).get("registers") or {}
+            except (OSError, json.JSONDecodeError):
+                _xbase = {}
+            _carried_keys = {(c[0], c[1], int(c[2]), int(c[3])) for c in (_xbase.get(_nm) or [])}
+            _carried = [b for b in _allflag if (b[0], b[1], b[2], b[3]) in _carried_keys]
+            _flag = [b for b in _allflag if (b[0], b[1], b[2], b[3]) not in _carried_keys]
+            print("  %-9s %d block(s) of %d+ cells: %d lift(s) blocked, %d carried from the 2 Jan census, "
+                  "%d shared frame(s) reported%s"
+                  % (_nm, len(_bl), qa_crossdecan.MIN_CELLS, len(_flag), len(_carried), len(_frame),
                      ("  lifts: " + ", ".join("%s d%d->d%d %s mean %.2f content %d" % (b[0], b[2], b[3], b[1], b[5], b[6])
                                               for b in _flag[:4])) if _flag else ""))
             for _g, _kind, _i, _j, _items, _mean, _content in _frame:
@@ -1883,21 +1897,52 @@ def main():
     # paragraph with one word moved is invisible. Measured at the standard cut (0.80, multiset dice, the
     # qa_copydice words). Reported as a number, never as a verdict: the slot is three years old and the
     # sweep that would fix a hit has not been scheduled.
+    # BLOCKING AT 0.60 (Main, 2 Jan 05:04). The 0.80 cut was taken from the cell measure and applied to a 65-word
+    # paragraph, where it means "identical or nothing": en_m40 d29 is his paragraph reworked and scores 0.76, so the
+    # row printed zero for weeks over a real fault. The row now blocks at the cut the cells use, and prints the
+    # shared-sentence count beside it - sentences of seven words or more appearing VERBATIM in both his and her
+    # use/cost of the same decan, a number that needs no threshold. Both are carried against a per-file baseline
+    # taken on 2 Jan BEFORE the row changed (tools/usecopy_baseline.json): existing debt passes at its recorded
+    # value, and a file may not exceed it. The 0.80 symmetric pairs are still printed, reported and not blocking.
+    try:
+        _uc_base = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "usecopy_baseline.json"))
+                    or {}).get("registers") or {}
+    except (OSError, json.JSONDecodeError):
+        _uc_base = {}
+    _uc_files = _uc_over = _uc_shared = _uc_over_carried = _uc_shared_carried = _uc_sym = 0
     _uc_rows = []
-    _uc_files = 0
     for (lang, cycle), data in sorted(files.items()):
         if not qa_usecopy.has_slot(data):
             continue
         _uc_files += 1
-        got = qa_usecopy.measure(data, lang)
-        if got["same"] or got["cross"]:
-            _uc_rows.append(("%s_m%02d" % (lang, cycle), len(got["same"]), len(got["cross"]),
-                             max(p["dice"] for p in got["same"] + got["cross"])))
-    print("usecopy: use and cost cells served to both columns at %.2f (reported, not blocking) "
-          "%d pair(s) in %d of %d file(s) carrying the slot%s"
-          % (qa_usecopy.THRESHOLD, sum(r[1] + r[2] for r in _uc_rows), len(_uc_rows), _uc_files,
-             "".join(" %s %d same + %d cross, worst %.2f" % r
-                     for r in sorted(_uc_rows, key=lambda r: -r[3])[:6])))
+        _name = "%s_m%02d" % (lang, cycle)
+        _over = qa_usecopy.cut60(data, lang)
+        _shared = qa_usecopy.shared_sentences(data, lang)
+        _b = _uc_base.get(_name) or {}
+        _b_over, _b_shared = _b.get("over", 0), _b.get("shared", 0)
+        _uc_over += len(_over)
+        _uc_shared += len(_shared)
+        _uc_over_carried += min(len(_over), _b_over)
+        _uc_shared_carried += min(len(_shared), _b_shared)
+        _got = qa_usecopy.measure(data, lang)
+        _uc_sym += len(_got["same"]) + len(_got["cross"])
+        _uc_rows.append((_name, len(_over), _b_over, len(_shared), _b_shared,
+                         max([p["dice"] for p in _got["same"] + _got["cross"]], default=0.0)))
+        if len(_over) > _b_over:
+            _w = max(_over, key=lambda x: x[2]) if _over else ("", 0, 0.0)
+            problems.append("%s: %d use/cost cell(s) over the %.2f cut, baseline %d - worst %s d%s at %.2f"
+                            % (_name, len(_over), qa_leafdice.CUT, _b_over, _w[0], _w[1], _w[2]))
+        if len(_shared) > _b_shared:
+            problems.append("%s: %d sentence(s) of %d+ words served to both columns in use/cost, baseline %d - %r"
+                            % (_name, len(_shared), qa_usecopy.SHARED_MIN_WORDS, _b_shared, _shared[0][2][:80]))
+    print("usecopy: use and cost, BLOCKING at %.2f against the 2 Jan baseline - %d cell(s) over (%d carried), "
+          "%d shared sentence(s) of %d+ words (%d carried), in %d file(s) carrying the slot; at %.2f reported: "
+          "%d pair(s)" % (qa_leafdice.CUT, _uc_over, _uc_over_carried, _uc_shared, qa_usecopy.SHARED_MIN_WORDS,
+                          _uc_shared_carried, _uc_files, qa_usecopy.THRESHOLD, _uc_sym))
+    for _r in sorted(_uc_rows, key=lambda r: (-(r[1] - r[2]), -(r[3] - r[4])))[:6]:
+        if _r[1] or _r[3]:
+            print("    %s: %d over 0.60 (baseline %d), %d shared (baseline %d), worst symmetric %.2f"
+                  % _r)
 
     # BRIDGES (30 Dec): reported, never blocking. A bridge shared by both columns is the signature
     # of the coverage-campaign years, not a cause of anything - the twenty years at 36 of 36 are
