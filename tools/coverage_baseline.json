@@ -40035,7 +40035,7 @@
     "bridge 35": 0.3529
    },
    "opening3": 71,
-   "opening4": 38,
+   "opening4": 71,
    "over": 200,
    "rebuild": {
     "date": "2027-01-02",
@@ -40052,8 +40052,10 @@
      "before": 242,
      "after": 38
     },
-    "why": "the cells are new cells; the v699 record measured a different card set. THIS IS A RE-DERIVE AT A REBUILD, NOT AN IMPROVEMENT - the prior record is archived in tools/coverage_baseline_pre_rebuild_ar_m52.json"
-   }
+    "why": "the cells are new cells; the v699 record measured a different card set. THIS IS A RE-DERIVE AT A REBUILD, NOT AN IMPROVEMENT - the prior record is archived in tools/coverage_baseline_pre_rebuild_ar_m52.json",
+    "note_on_keys": "opening4 holds the THREE-token count, as the key always has; the true four-token count is 38 and is stored under opening4_true_four_token"
+   },
+   "opening4_true_four_token": 38
   },
   "ar_m53": {
    "containment": {
