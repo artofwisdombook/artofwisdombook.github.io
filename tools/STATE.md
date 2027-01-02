@@ -6647,3 +6647,25 @@ carries the field and the scope.
 
 Also measured: exact string equality finds 3,331 identical cells corpus-wide and the normalised row
 finds 3,371 - normalising finds MORE, which is what it should do. The row is not undercounting.
+## The counters pass and the file still fails (2 Jan 2027)
+
+THE COUNTERS PASS AND THE FILE STILL FAILS. On the delivered 1990 pair (ar_m42 sha1 b071f275, arz_m42
+sha1 b5a5a424) the rows came back armirror 15, identical cells 0, lift 0 - every one of them clean - and
+the gate found 41 problems in ar_m42 and 38 in arz_m42. That is not a reason to distrust the counters;
+it is a reason to keep the gate that reads. Tonight that gate and a reader caught a register the
+measures had already passed.
+
+Two fault classes the counters are blind to, because both live inside one card as a slot copying
+another slot, and every measure we have compares one card with another card:
+
+- step and boosts[N] carrying the same sentence. 38 events on 24 cards of ar_m42, 37 on 24 cards of
+  arz_m42. 26 of each sit inside the copied d21-d35 tail and would go with a tail rewrite; 12 of
+  ar_m42's and 11 of arz_m42's sit OUTSIDE it, on nine cards each (d10, d11, d12, d13, d14, d16, d18,
+  d19, d20) - that part is a separate job, and on arz_m42 nothing else is rewriting it.
+- the same opening at the same position across every decan. ar_m42's boosts.m opened all 36 decans
+  with one month-opening clause (the sentence is in the gate output of that run, not repeated here).
+  The absolute floor caught it; no per-card measure would have.
+
+And a delivered file is not the served file. The 292,197-byte ar_m42 was a new card set, not the served
+one - cross-register ratios 0.029 / 0.010 / 0.019 against it - so a clean measure of the served corpus
+says nothing about the build in hand. Measure the bytes you are about to ship.
