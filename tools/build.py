@@ -1669,9 +1669,12 @@ def main():
         _parts = []
         for _label, _w in zip(("cost", "chals"), _rw):
             _cells, _file, _lang, _hits = _w
-            _parts.append("%s %s of %d" % (_label, " ".join(
-                "%s %d" % (l, _lang.get(l, (0, 0))[1]) for l in ("en", "ar", "arz")), len(_cells)))
-        _worst = ", ".join("%s %d" % (w, n) for w, (n, t, l) in
+            _parts.append("%s net %s of %d, verdict %s" % (
+                _label,
+                " ".join("%s %d" % (l, _lang.get(l, (0, 0, 0))[1]) for l in ("en", "ar", "arz")),
+                len(_cells),
+                " ".join("%s %d" % (l, _lang.get(l, (0, 0, 0))[2]) for l in ("en", "ar", "arz"))))
+        _worst = ", ".join("%s %d" % (w, n) for w, (n, t, v, l) in
                            sorted(_rw[1][1].items(), key=lambda kv: (-kv[1][0], kv[0]))[:3] if n)
         print("reaction flag (report, never blocking): %s - worst chals %s"
               % ("; ".join(_parts), _worst))

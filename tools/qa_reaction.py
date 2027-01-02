@@ -43,9 +43,35 @@ def norm(s):
     return _MARKS.sub("", (s or "").lower())
 
 
+SUFFIX = ("\u064a\u0646", "\u0648\u0646", "\u0627\u0646")   # ين ون ان - a subject ending makes it ACTIVE
+
+
 def flags(text, lang):
+    """Every pattern the cell matches. Kept as the wider net: the room reacting, passive or active."""
     t = norm(text)
     return [p for p in SETS[lang] if norm(p) in t]
+
+
+def verdict(text, lang):
+    """The narrower class: a match that is NOT followed by a subject ending, i.e. genuinely passive -
+    "it will be said about her" rather than "they will say it" or "you will count it". Stripping the
+    harakat collapses the passive onto the active imperfect (ستُحسب onto ستحسبين), which is why the
+    suffix test exists (Main, 2 Jan 2027)."""
+    t = norm(text)
+    out = []
+    for p in SETS[lang]:
+        pn = norm(p)
+        start = 0
+        while True:
+            i = t.find(pn, start)
+            if i < 0:
+                break
+            after = t[i + len(pn):i + len(pn) + 3]
+            if not after.startswith(SUFFIX):
+                out.append(p)
+                break
+            start = i + 1
+    return out
 
 
 def cost_cells():
@@ -98,14 +124,18 @@ def walk(cells):
     per_file, per_lang, hits = {}, {}, []
     for where, lang, label, text in cells:
         f = flags(text, lang)
-        per_lang.setdefault(lang, [0, 0])
+        v = verdict(text, lang) if f else []
+        per_lang.setdefault(lang, [0, 0, 0])
         per_lang[lang][0] += 1
-        per_file.setdefault(where, [0, 0, lang])
+        per_file.setdefault(where, [0, 0, 0, lang])
         per_file[where][1] += 1
         if f:
             per_file[where][0] += 1
             per_lang[lang][1] += 1
-            hits.append((where, label, lang, f, text))
+            if v:
+                per_file[where][2] += 1
+                per_lang[lang][2] += 1
+            hits.append((where, label, lang, v or f, text))
     return per_file, per_lang, hits
 
 
@@ -122,12 +152,13 @@ def section(title, cells, per_file, per_lang, hits, show_cells=True):
     print(title)
     print("  %d cell(s) in %d file(s); pattern sets en %d, ar (MSA) %d, arz (Egyptian) %d - never merged"
           % (len(cells), len(per_file), len(EN), len(AR), len(ARZ)))
-    print("  %-12s %-5s %6s %6s" % ("file", "lang", "flag", "of"))
-    for where, (n, total, lang) in sorted(per_file.items(), key=lambda kv: (-kv[1][0], kv[0])):
+    print("  %-12s %-5s %6s %6s %7s" % ("file", "lang", "flag", "of", "verdict"))
+    for where, (n, total, v, lang) in sorted(per_file.items(), key=lambda kv: (-kv[1][0], kv[0])):
         if n:
-            print("  %-12s %-5s %6d %6d" % (where, lang, n, total))
-    print("  " + " | ".join("%s %d of %d" % (l, per_lang.get(l, (0, 0))[1], per_lang.get(l, (0, 0))[0])
-                            for l in ("en", "ar", "arz")))
+            print("  %-12s %-5s %6d %6d %7d" % (where, lang, n, total, v))
+    print("  " + " | ".join("%s net %d, verdict %d, of %d"
+                            % (l, per_lang.get(l, (0, 0, 0))[1], per_lang.get(l, (0, 0, 0))[2],
+                               per_lang.get(l, (0, 0, 0))[0]) for l in ("en", "ar", "arz")))
     if show_cells:
         for where, label, lang, f, text in hits:
             print("    %-12s %-6s %-5s %s" % (where, label, ",".join(f), text[:100]))
@@ -147,7 +178,9 @@ def main():
     eg_over_ar = sum(1 for t in ar_cells if any(norm(p) in norm(t) for p in ARZ))
     print("cross-check, both walks together: the MSA set over arz finds %d of %d; the Egyptian set over ar "
           "finds %d of %d" % (msa_over_arz, len(arz_cells), eg_over_ar, len(ar_cells)))
-    print("TOTAL cost %d of %d, chals %d of %d" % (len(cost[3]), len(cost[0]), len(chals[3]), len(chals[0])))
+    _cv = sum(v[2] for v in cost[2].values()); _hv = sum(v[2] for v in chals[2].values())
+    print("TOTAL wider net: cost %d of %d, chals %d of %d | verdict subclass: cost %d, chals %d"
+          % (len(cost[3]), len(cost[0]), len(chals[3]), len(chals[0]), _cv, _hv))
     return 0
 
 

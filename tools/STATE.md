@@ -6558,3 +6558,25 @@ registers, so the cycle-6 lane's d13 index 7 was in its DRAFT and would have shi
 commit; it was never live. The gap is real - nothing compared a pointer with its target - but a report
 that says "it was live" teaches a bigger lesson than the evidence supports, and a false alarm teaches
 the wrong thing as surely as a missed one.
+
+## Two numbers, not one: the wider reaction net and the verdict subclass (2 Jan 2027)
+
+The reaction flag strips the harakat before it matches, so the passive ستُحسب collapses onto the active
+ستحسبين ("you will count") and ستُحكم onto ستحكمين. That is the same class of fault as the kasra check
+that flagged twenty to find one. The fix is a suffix test: a match followed by ين / ون / ان carries a
+subject ending and is an active form, not a passive one.
+
+Both numbers are reported now, and they answer different questions:
+  THE WIDER NET is an upper bound on how often the room appears in a cell - passive or active,
+  سيتهمونك as well as سيُقال.
+  THE VERDICT SUBCLASS is how often the cell says what will be said about her rather than what it
+  costs her. Only the second one is the cost rule.
+
+They move independently. The 855 -> 818 -> 827 movements tonight are real movements of the upper bound
+and they say nothing about whether the subclass moved. WHEN A NUMBER HAS BEEN QUOTED BEFORE, SAY WHICH
+CLASS IT IS (Main, 2 Jan 2027).
+
+At v719: cost - en net 37 verdict 37, ar net 35 verdict 32, arz net 0 verdict 0, of 216 each. Chals -
+en net 522 verdict 522, ar net 827 verdict 664, arz net 482 verdict 482, of 12,096 each. The 163 cells
+between the Arabic net and the Arabic verdict are the active third-person-plural accusations
+(سيتهمونك، سيطلبون، سيسألونك): a real fault class of their own, and not the verdict class.
