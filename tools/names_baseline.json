@@ -1,0 +1,513 @@
+{
+ "note": "names baseline, taken 2 Jan 2027 on the served bytes BEFORE the row was made blocking (Main, 2 Jan 05:36). Four classes - NAME, PLACE, WEEKDAY, RELATION - per register. There is no legitimate case for a reading to name a person the reader has never met, so the row blocks anything above these counts and the target is zero.",
+ "registers": {
+  "en_m00": {
+   "total": 124,
+   "by_kind": {
+    "WEEKDAY": 94,
+    "RELATION": 30
+   },
+   "by_column": {
+    "m": 39,
+    "f": 85
+   }
+  },
+  "en_m01": {
+   "total": 165,
+   "by_kind": {
+    "RELATION": 57,
+    "WEEKDAY": 108
+   },
+   "by_column": {
+    "f": 128,
+    "m": 37
+   }
+  },
+  "en_m02": {
+   "total": 193,
+   "by_kind": {
+    "RELATION": 86,
+    "WEEKDAY": 107
+   },
+   "by_column": {
+    "f": 153,
+    "m": 40
+   }
+  },
+  "en_m03": {
+   "total": 198,
+   "by_kind": {
+    "RELATION": 103,
+    "WEEKDAY": 95
+   },
+   "by_column": {
+    "f": 158,
+    "m": 40
+   }
+  },
+  "en_m04": {
+   "total": 169,
+   "by_kind": {
+    "RELATION": 41,
+    "WEEKDAY": 128
+   },
+   "by_column": {
+    "f": 127,
+    "m": 42
+   }
+  },
+  "en_m05": {
+   "total": 45,
+   "by_kind": {
+    "WEEKDAY": 43,
+    "RELATION": 2
+   },
+   "by_column": {
+    "f": 23,
+    "m": 22
+   }
+  },
+  "en_m06": {
+   "total": 15,
+   "by_kind": {
+    "WEEKDAY": 2,
+    "RELATION": 13
+   },
+   "by_column": {
+    "f": 9,
+    "m": 6
+   }
+  },
+  "en_m07": {
+   "total": 104,
+   "by_kind": {
+    "RELATION": 69,
+    "WEEKDAY": 35
+   },
+   "by_column": {
+    "f": 90,
+    "m": 14
+   }
+  },
+  "en_m08": {
+   "total": 25,
+   "by_kind": {
+    "RELATION": 25
+   },
+   "by_column": {
+    "m": 13,
+    "f": 12
+   }
+  },
+  "en_m09": {
+   "total": 176,
+   "by_kind": {
+    "RELATION": 154,
+    "WEEKDAY": 22
+   },
+   "by_column": {
+    "m": 66,
+    "f": 110
+   }
+  },
+  "en_m10": {
+   "total": 100,
+   "by_kind": {
+    "RELATION": 100
+   },
+   "by_column": {
+    "m": 53,
+    "f": 47
+   }
+  },
+  "en_m11": {
+   "total": 251,
+   "by_kind": {
+    "WEEKDAY": 70,
+    "RELATION": 159,
+    "NAME": 22
+   },
+   "by_column": {
+    "m": 71,
+    "f": 180
+   }
+  },
+  "en_m12": {
+   "total": 149,
+   "by_kind": {
+    "RELATION": 60,
+    "WEEKDAY": 89
+   },
+   "by_column": {
+    "f": 86,
+    "m": 63
+   }
+  },
+  "en_m13": {
+   "total": 14,
+   "by_kind": {
+    "RELATION": 13,
+    "WEEKDAY": 1
+   },
+   "by_column": {
+    "m": 6,
+    "f": 8
+   }
+  },
+  "en_m14": {
+   "total": 233,
+   "by_kind": {
+    "WEEKDAY": 124,
+    "RELATION": 109
+   },
+   "by_column": {
+    "m": 112,
+    "f": 121
+   }
+  },
+  "en_m15": {
+   "total": 57,
+   "by_kind": {
+    "RELATION": 35,
+    "WEEKDAY": 22
+   },
+   "by_column": {
+    "f": 52,
+    "m": 5
+   }
+  },
+  "en_m16": {
+   "total": 12,
+   "by_kind": {
+    "RELATION": 11,
+    "WEEKDAY": 1
+   },
+   "by_column": {
+    "m": 9,
+    "f": 3
+   }
+  },
+  "en_m17": {
+   "total": 6,
+   "by_kind": {
+    "WEEKDAY": 6
+   },
+   "by_column": {
+    "m": 3,
+    "f": 3
+   }
+  },
+  "en_m18": {
+   "total": 166,
+   "by_kind": {
+    "RELATION": 146,
+    "WEEKDAY": 20
+   },
+   "by_column": {
+    "m": 63,
+    "f": 103
+   }
+  },
+  "en_m19": {
+   "total": 31,
+   "by_kind": {
+    "WEEKDAY": 22,
+    "RELATION": 9
+   },
+   "by_column": {
+    "f": 29,
+    "m": 2
+   }
+  },
+  "en_m20": {
+   "total": 10,
+   "by_kind": {
+    "RELATION": 6,
+    "WEEKDAY": 4
+   },
+   "by_column": {
+    "m": 6,
+    "f": 4
+   }
+  },
+  "en_m21": {
+   "total": 17,
+   "by_kind": {
+    "WEEKDAY": 12,
+    "RELATION": 5
+   },
+   "by_column": {
+    "f": 16,
+    "m": 1
+   }
+  },
+  "en_m22": {
+   "total": 124,
+   "by_kind": {
+    "WEEKDAY": 55,
+    "RELATION": 69
+   },
+   "by_column": {
+    "m": 91,
+    "f": 33
+   }
+  },
+  "en_m23": {
+   "total": 323,
+   "by_kind": {
+    "WEEKDAY": 176,
+    "RELATION": 146,
+    "PLACE": 1
+   },
+   "by_column": {
+    "m": 128,
+    "f": 195
+   }
+  },
+  "en_m24": {
+   "total": 434,
+   "by_kind": {
+    "NAME": 1,
+    "WEEKDAY": 195,
+    "RELATION": 238
+   },
+   "by_column": {
+    "f": 223,
+    "m": 211
+   }
+  },
+  "en_m25": {
+   "total": 361,
+   "by_kind": {
+    "RELATION": 223,
+    "WEEKDAY": 138
+   },
+   "by_column": {
+    "f": 248,
+    "m": 113
+   }
+  },
+  "en_m26": {
+   "total": 14,
+   "by_kind": {
+    "RELATION": 4,
+    "WEEKDAY": 10
+   },
+   "by_column": {
+    "m": 8,
+    "f": 6
+   }
+  },
+  "en_m27": {
+   "total": 22,
+   "by_kind": {
+    "RELATION": 14,
+    "WEEKDAY": 8
+   },
+   "by_column": {
+    "m": 11,
+    "f": 11
+   }
+  },
+  "en_m40": {
+   "total": 4,
+   "by_kind": {
+    "RELATION": 4
+   },
+   "by_column": {
+    "m": 1,
+    "f": 3
+   }
+  },
+  "en_m41": {
+   "total": 218,
+   "by_kind": {
+    "NAME": 107,
+    "WEEKDAY": 39,
+    "RELATION": 72
+   },
+   "by_column": {
+    "f": 189,
+    "m": 29
+   }
+  },
+  "en_m42": {
+   "total": 121,
+   "by_kind": {
+    "RELATION": 98,
+    "WEEKDAY": 23
+   },
+   "by_column": {
+    "f": 90,
+    "m": 31
+   }
+  },
+  "en_m43": {
+   "total": 57,
+   "by_kind": {
+    "WEEKDAY": 38,
+    "RELATION": 17,
+    "PLACE": 2
+   },
+   "by_column": {
+    "f": 44,
+    "m": 13
+   }
+  },
+  "en_m44": {
+   "total": 108,
+   "by_kind": {
+    "PLACE": 1,
+    "WEEKDAY": 15,
+    "NAME": 53,
+    "RELATION": 39
+   },
+   "by_column": {
+    "f": 106,
+    "m": 2
+   }
+  },
+  "en_m45": {
+   "total": 5,
+   "by_kind": {
+    "WEEKDAY": 1,
+    "RELATION": 4
+   },
+   "by_column": {
+    "f": 2,
+    "m": 3
+   }
+  },
+  "en_m46": {
+   "total": 87,
+   "by_kind": {
+    "RELATION": 71,
+    "WEEKDAY": 16
+   },
+   "by_column": {
+    "f": 68,
+    "m": 19
+   }
+  },
+  "en_m47": {
+   "total": 140,
+   "by_kind": {
+    "WEEKDAY": 42,
+    "RELATION": 98
+   },
+   "by_column": {
+    "f": 115,
+    "m": 25
+   }
+  },
+  "en_m48": {
+   "total": 97,
+   "by_kind": {
+    "RELATION": 79,
+    "WEEKDAY": 18
+   },
+   "by_column": {
+    "m": 27,
+    "f": 70
+   }
+  },
+  "en_m49": {
+   "total": 24,
+   "by_kind": {
+    "RELATION": 22,
+    "WEEKDAY": 2
+   },
+   "by_column": {
+    "m": 12,
+    "f": 12
+   }
+  },
+  "en_m50": {
+   "total": 33,
+   "by_kind": {
+    "RELATION": 29,
+    "WEEKDAY": 4
+   },
+   "by_column": {
+    "m": 19,
+    "f": 14
+   }
+  },
+  "en_m51": {
+   "total": 178,
+   "by_kind": {
+    "RELATION": 50,
+    "WEEKDAY": 27,
+    "NAME": 101
+   },
+   "by_column": {
+    "f": 176,
+    "m": 2
+   }
+  },
+  "en_m52": {
+   "total": 8,
+   "by_kind": {
+    "WEEKDAY": 2,
+    "RELATION": 6
+   },
+   "by_column": {
+    "m": 4,
+    "f": 4
+   }
+  },
+  "en_m53": {
+   "total": 138,
+   "by_kind": {
+    "NAME": 24,
+    "WEEKDAY": 28,
+    "RELATION": 86
+   },
+   "by_column": {
+    "f": 135,
+    "m": 3
+   }
+  },
+  "en_m54": {
+   "total": 2,
+   "by_kind": {
+    "WEEKDAY": 2
+   },
+   "by_column": {
+    "f": 2
+   }
+  },
+  "en_m55": {
+   "total": 1,
+   "by_kind": {
+    "WEEKDAY": 1
+   },
+   "by_column": {
+    "f": 1
+   }
+  },
+  "en_m58": {
+   "total": 80,
+   "by_kind": {
+    "WEEKDAY": 74,
+    "RELATION": 6
+   },
+   "by_column": {
+    "m": 39,
+    "f": 41
+   }
+  },
+  "en_m59": {
+   "total": 146,
+   "by_kind": {
+    "WEEKDAY": 89,
+    "RELATION": 44,
+    "NAME": 13
+   },
+   "by_column": {
+    "f": 60,
+    "m": 86
+   }
+  }
+ }
+}
