@@ -6699,3 +6699,23 @@ punctuation, the dice matched, the opener matched, truncation was zero. A scan f
 underneath it - a missing copula in both columns and a tense that slipped in hers alone - were found by a
 reader. The gate now fails on any U+FFFD in any content file, exact and with no baseline, and the row
 states its direction: lower is better, the only good number is zero.
+## A template is a template whether it covers 36 cards or 15 in a row (2 Jan 2027)
+
+The absolute floor asks about ALL cards: it caught ar_m42's boosts.m when 36 of 36 opened with the same
+clause. On the rebuild that followed, d21-d35 boosts[2].m opened with the same anchor in 15 of 15 cards -
+"في آخر الشهر" - and the floor saw nothing, because the floor asks about all and this was a block. That is
+the third time tonight a measure that asks "all" missed "a block": the step-into-boosts copies sat in a run
+of fifteen, and the dialect tail was a run of fifteen as well. ANY RUN OF THE SAME OPENING ACROSS
+CONSECUTIVE DECANS IS THE SAME FAULT, at 36 or at 15, and a run is what a reader sees first.
+
+Also on the rebuild: 21 distinct anchor wordings in boosts[2].m d0-d20, of which 11 anchor on a position
+inside the month, and all 21 share one construction, <anchor> + bare imperative. The words varied and the
+idea clustered. That is the clause-shape habit in a new slot - worth reporting, not worth blocking.
+
+## Two instruments, one file, seven cells (2 Jan 2027)
+
+The per-column dialect scan on the delivered ar_m42 reported zero Egyptian markers in both columns. A second
+scan, with a wider marker list, found SEVEN her cells carrying the Egyptian imperative احكي where MSA is احكِ
+(d4, d11, d21 life.love; d31 step; d31 boosts[0]; d35 boosts[0]; d35 boosts[2]). His column was clean on
+both. Neither instrument was wrong about its own list; the list is the instrument. That is why no single tool
+decides whether a file is ready, and why the seven cells were reported as cells rather than as a count.

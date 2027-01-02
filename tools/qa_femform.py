@@ -32,6 +32,19 @@ TOK = re.compile(r"[\u0621-\u064A\u064B-\u0652]+")
 # A bare command where the feminine adds ي. Deliberately short: only forms the lane named plus the ones its own
 # report showed, because a longer list of guesses is a second instrument with its own errors.
 BARE_IMPERATIVE = set("""اعمل اسأل خذ امش اكتب اسمع""".split())
+# AN ATTACHED OBJECT PRONOUN MAKES A NEGATIVE INDICATIVE, NOT A JUSSIFF (Main, 2 Jan 09:43). "لا تحبّهن" is
+# "women she does not like": the ن the rule sees is the pronoun هن, not the jussive marker, and the sentence is
+# correct. The rule changes, the sentence does not - a writer who bends the Arabic to satisfy an instrument
+# leaves a fault nobody can see. كن is deliberately NOT in the list: "لا تتركن" ends in كن and IS the fault.
+OBJ_SUFFIX = ("هما", "هن", "هم", "ها", "ني", "نا", "ه")
+
+
+def carries_object_pronoun(w):
+    """True when the ending the rule reads is an attached object pronoun, not a jussive marker."""
+    for suf in OBJ_SUFFIX:
+        if w.endswith(suf) and len(w) - len(suf) >= 3 and w.startswith("ت"):
+            return True
+    return False
 # قول is NOT in that list, and تمن is not a verb at all. Both are the trap the lane hit with ترتيب: قول opens
 # seven lines of ar_m16 as a verbal noun ("saying the sentence ... equals money") and تمن is ثمن, the price,
 # written with ت in Egyptian. A first-letter or bare-form test flags them; a reader does not.
@@ -95,7 +108,7 @@ def scan(text, lang="ar"):
                         and (i == 0 or norm(toks[i - 1]) not in ("ان", "انك", "لان", "كان"))):
                     hits.append(("4 prohibition", nxt, sentence))
                 if (nxt.startswith("ت") and nxt.endswith("ن") and not nxt.endswith(("ين", "ون", "ان"))
-                        and nxt not in NOT_A_VERB):
+                        and nxt not in NOT_A_VERB and not carries_object_pronoun(nxt)):
                     hits.append(("2 jussive", nxt, sentence))
                 if lang == "ar" and nxt in BARE_IMPERATIVE:
                     hits.append(("3 imperative", nxt, sentence))
