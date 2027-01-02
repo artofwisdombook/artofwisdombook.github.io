@@ -114,12 +114,27 @@ def main():
     ap.add_argument("--min", type=int, default=2, help="only pairs scoring at least this")
     ap.add_argument("--maxwords", type=int, default=22, help="short cells only; a long cell has to differ")
     ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--file", help="only this register, e.g. en_m00")
+    ap.add_argument("--clean-decans", action="store_true",
+                    help="only decans whose every pair already passes the run measure (run <= 2) - "
+                         "that is where a semantic mirror hides unnoticed")
     a = ap.parse_args()
     rows, seen_verbs, seen_cells = [], 0, 0
-    for p in sorted(glob.glob(os.path.join(CONTENT, "en_m[0-9][0-9].json"))):
+    paths = sorted(glob.glob(os.path.join(CONTENT, "en_m[0-9][0-9].json")))
+    if a.file:
+        paths = [p for p in paths if os.path.basename(p)[:-5] == a.file]
+    for p in paths:
         name = os.path.basename(p)[:-5]
         D = json.load(open(p, encoding="utf-8"))
+        clean = set()
+        if a.clean_decans:
+            worst = {}
+            for dk, slot, hers, his in pairs(D):
+                worst[dk] = max(worst.get(dk, 0), qa_mirror.shared(hers, his, 1)[0])
+            clean = {dk for dk, w in worst.items() if w <= 2}
         for dk, slot, hers, his in pairs(D):
+            if a.clean_decans and dk not in clean:
+                continue
             seen_cells += 1
             lv_h, lv_s = lead_verb(hers), lead_verb(his)
             if lv_h in VERB_FAMILY or lv_s in VERB_FAMILY:
