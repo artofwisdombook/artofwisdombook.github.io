@@ -1659,6 +1659,24 @@ def main():
             _cov_ok += 1
     print("coverage ratchet against the v699 baseline: %d register(s) at or below their record, %d worse (refused)"
           % (_cov_ok, _cov_worse))
+    # THE REACTION FLAG (Main, 2 Jan 2027). A her cost cell that opens on the room's reaction - a saying, an
+    # accusation, a being-understood - instead of what the gift takes from her. It is a WORK LIST and never a
+    # block: the price sometimes carries the room inside it legitimately. It prints here so that every ship
+    # report carries the count before and after, and it decides nothing.
+    try:
+        import qa_reaction
+        _rw = qa_reaction.counts()
+        _parts = []
+        for _label, _w in zip(("cost", "chals"), _rw):
+            _cells, _file, _lang, _hits = _w
+            _parts.append("%s %s of %d" % (_label, " ".join(
+                "%s %d" % (l, _lang.get(l, (0, 0))[1]) for l in ("en", "ar", "arz")), len(_cells)))
+        _worst = ", ".join("%s %d" % (w, n) for w, (n, t, l) in
+                           sorted(_rw[1][1].items(), key=lambda kv: (-kv[1][0], kv[0]))[:3] if n)
+        print("reaction flag (report, never blocking): %s - worst chals %s"
+              % ("; ".join(_parts), _worst))
+    except (ImportError, OSError, json.JSONDecodeError, KeyError, ValueError):
+        print("reaction flag: not available in this tree")
     try:
         _creg2 = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                            "decan_certification.json")).get("registers") or {})

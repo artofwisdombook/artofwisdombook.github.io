@@ -6431,3 +6431,37 @@ Content lanes have no write credentials. A lane that reports a push failure with
 Username for 'https://github.com'" has hit the environment, not a bug: the answer is a format-patch
 against current origin/main applied here with git am, never a retry. The English her 2004 lane's
 m19 patch arrived this way.
+
+## The reaction flag (2 Jan 2027, v714)
+
+A her cost cell that opens on the room's reaction - a saying, an accusation, a being-understood -
+instead of what the gift takes from her. tools/qa_reaction.py, three pattern sets and they are never
+merged: en 6, ar (MSA) 23, arz (Egyptian) 18.
+
+IT IS A WORK LIST, NEVER A GATE. The price sometimes carries the room inside it legitimately, so
+nothing here blocks a ship. It prints in the gate output so that every ship report carries the count
+before and after, and a reader decides.
+
+TWO WALKS, REPORTED SEPARATELY AND NEVER ADDED: the cost field (detail.cost.f, which only fifteen
+registers carry, plus the three decans files - 648 cells) and her challenge cells
+(detail.chals[].f, every register - 36,288 cells). The Arabic lane calls its challenge cells "cost
+cells" and it is right about where the cost material lives: a scan of the cost field alone covers
+fifteen registers out of forty-eight, which is a sample, not a work list.
+
+At v714: cost en 37 of 216, ar 35 of 216, arz 0 of 216. Chals en 522 of 12096, ar 855 of 12096,
+arz 482 of 12096. Worst chals registers: ar_m56 52, ar_m46 49, ar_m48 46, en_m20 46, ar_m00 42,
+ar_m49 42, ar_m55 42, ar_m57 42.
+
+THE TWO SETS ARE NOT INTERCHANGEABLE AND THE CROSS-CHECK CUTS BOTH WAYS: the MSA set finds 97 of the
+12,312 arz cells and the Egyptian set finds 14 of the 12,312 ar cells. Either list alone reports the
+other language clean.
+
+A FLAT TOTAL IS NOT EVIDENCE: 22 cells changed shape in ar_m42 with the containment total unmoved,
+and cycle 00 saw 26 lines with it unmoved. A total that does not move after a source change says the
+total is blind to that fault, not that the change was unnecessary.
+
+AND A BROKEN BASELINE REPORTS PLAUSIBLE FAULTS: a trailing comma left in tools/essdup_baseline.json
+when the en_merge entry came out stopped it parsing, the gate fell back to an empty baseline, and it
+reported 91 "NEW sentence served to both columns" regressions that did not exist. A broken instrument
+that fails loudly is fine; one that reports plausible faults costs a night. Check the parse before
+believing the number.
