@@ -6465,3 +6465,30 @@ when the en_merge entry came out stopped it parsing, the gate fell back to an em
 reported 91 "NEW sentence served to both columns" regressions that did not exist. A broken instrument
 that fails loudly is fine; one that reports plausible faults costs a night. Check the parse before
 believing the number.
+
+## The run measure and the act measure (2 Jan 2027, v716 tools)
+
+A RUN MEASURE ANSWERS "ARE THESE THE SAME WORDS". IT DOES NOT ANSWER "ARE THESE THE SAME ACT". A pair
+with one act in two vocabularies passes every instrument we own and reads as a mirror to a person
+(Main, 2 Jan 2027, after the reader found en_m59 31 traits[0]: her "You cancel a wrong invitation and
+tell them why it is off" against his "You take back a thing you have already given" - one shared word,
+one act, and clean on every measure).
+
+The seven mirror fixes were half right for that reason. The reader's en_m59 proposal would have made a
+pair with two different acts; what shipped is a pair with one act in two vocabularies. Both faults were
+judged by the same measure, which is why avoiding one landed on the other. Do NOT reopen that cell: m59
+is due for a rebuild and both of its sentences are off-decan. The value is in the instrument.
+
+tools/qa_actscreen.py is the partial answer, and it is partial on purpose. It ranks a READING LIST: for
+each pair in a slot it asks whether the two leading verbs fall in one ACT FAMILY and whether the two
+cells name the same OBJECT CLASS, and it prints the pairs whose words overlap least, because that is
+where a semantic mirror hides. It prints its own coverage every run: of 41,472 pairs, 29% have a leading
+verb the family table knows. It found 707 pairs at score 3 (same family and same object) and 2,998 at
+score 2, and it catches the known case - en_m59 31 traits[0] comes out at score 3.
+
+WHAT IT CANNOT DO, SAID PLAINLY: it does not decide. A decan's own act is supposed to appear in both
+columns, so a hit is a question, not a verdict. A pair whose verbs are outside the two tables is
+invisible to it, and that is 71% of the corpus. Arabic and Egyptian need their own tables and have
+none, so this reads English only. There is no instrument here that answers "same act" for the whole
+corpus; that remains a reading job, and a screen that hid this would be reporting confidence it has
+not earned.
