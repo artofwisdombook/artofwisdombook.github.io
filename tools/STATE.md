@@ -6729,3 +6729,11 @@ exactly this reason: a count from a list nobody can read is a count nobody can c
 pair the same night: the gate's list found seven احكي cells in ar_m42, the lane's found eight and then two
 more of the class (تسيب for تترك), so the two lists differ by two cells in one direction and four innocent
 cells in the other.
+## A count over raw bytes is not a count over content (2 Jan 2027)
+
+A stray-whitespace count run over the raw JSON of ar_m42 returned 14,184 - the file's own two-space
+indentation, not a single fault in a cell. The gate's cell-level check is the authority; a raw-text count
+does not know the difference between a format and a fault. THE GRANULARITY IS PART OF THE FIELD, too: the
+same file read as "first two words of boosts[2]" gives 32 distinct openings and as the full opening gives 36
+of 36 distinct, and only the second answers the question anybody was asking - does any two cards open the
+same way. State the unit with the number, or the number answers a different question.
