@@ -66,6 +66,23 @@ for cls, words in {
     for w in words.split():
         OBJECT_CLASS.setdefault(w, set()).add(cls)
 
+# THE SECTION FRAME IS NOT AN ACT. A boosts cell opens "This week," / "By Sunday," / "Today," and those
+# words are the template, not what the person does: they made "take somebody with you" and "carry one piece
+# of news out" look like one act because both said "week". The frame is stripped before anything is compared
+# (the same ruling qa_mirror makes for a section's opening frame, Main 29 Dec 12:40).
+FRAME = re.compile(r"^\s*(?:once\s+)?(?:this\s+(?:week|month|year)|by\s+(?:sunday|monday|tuesday|wednesday|"
+                   r"thursday|friday|saturday)|today|tonight|this\s+week)\s*,?\s*", re.I)
+
+
+def unframe(text):
+    out = (text or "").strip()
+    while True:
+        nxt = FRAME.sub("", out, count=1)
+        if nxt == out:
+            return out
+        out = nxt
+
+
 SLOTS_LIFE = ("work", "love", "pressure")
 LIST_SECTIONS = ("traits", "chals", "boosts")
 
@@ -83,14 +100,14 @@ def lead_verb(text):
 
 def families(text):
     out = set()
-    for w in W.findall((text or "").lower()):
+    for w in W.findall(unframe(text).lower()):
         out |= VERB_FAMILY.get(w, set())
     return out
 
 
 def classes(text):
     out = set()
-    for w in W.findall((text or "").lower()):
+    for w in W.findall(unframe(text).lower()):
         out |= OBJECT_CLASS.get(w, set())
     return out
 
@@ -109,16 +126,57 @@ def pairs(D):
                 yield dk, "life." + sec, got["f"], got["m"]
 
 
+# KNOWN CELLS, so the screen is tested before it is believed (Main, 2 Jan 2027: an instrument that reports a
+# fault where the text is right costs more than one that reports nothing). Each case is a pair and whether it
+# is one act twice. A screen that fails either direction is not ready to run on the corpus.
+SELF_TEST = [
+    ("You cancel a wrong invitation and tell them why it is off.",
+     "You take back a thing you have already given.", True, "one act, two vocabularies, one shared word"),
+    ("A shortcut will cost you the evening.",
+     "A short cut will cost you a day.", True, "one act, spelling apart"),
+    ("The radio stays off in your quiet.",
+     "The silence stays unfilled.", True, "one act"),
+    ("You cancel a wrong invitation and tell them why it is off.",
+     "You would rather carry the cost than the delay.", False, "two acts, nothing shared"),
+    ("This week, take somebody with you through it.",
+     "This week, carry one piece of news out.", False, "two acts under one template"),
+    ("You count the days since you were seen.",
+     "The room enjoys you and does not count you.", False, "two acts that share a verb"),
+]
+
+
+def self_test():
+    bad = 0
+    print("control: known cells, both directions - a screen that fails either is not ready for the corpus")
+    for hers, his, want, why in SELF_TEST:
+        fh, fs = families(hers), families(his)
+        same_fam = fh & fs
+        same_cls = classes(hers) & classes(his)
+        got = bool(same_fam and same_cls)
+        ok = (got == want)
+        bad += 0 if ok else 1
+        print("  %-4s %-58s got %-5s want %-5s  %s" % ("PASS" if ok else "FAIL", why, got, want,
+                                                       ",".join(sorted(same_fam)) + " | " + ",".join(sorted(same_cls))))
+    print("  %d of %d control case(s) behaved" % (len(SELF_TEST) - bad, len(SELF_TEST)))
+    return 1 if bad else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--min", type=int, default=2, help="only pairs scoring at least this")
     ap.add_argument("--maxwords", type=int, default=22, help="short cells only; a long cell has to differ")
     ap.add_argument("--limit", type=int, default=60)
     ap.add_argument("--file", help="only this register, e.g. en_m00")
+    ap.add_argument("--boosts", action="store_true",
+                    help="include the boosts section; off by default because its weekly template ('By Sunday ...') "
+                         "reads as a shared act when only the template is shared (Main, 2 Jan 2027)")
+    ap.add_argument("--self-test", action="store_true", help="run the known-good and known-bad control pairs")
     ap.add_argument("--clean-decans", action="store_true",
                     help="only decans whose every pair already passes the run measure (run <= 2) - "
                          "that is where a semantic mirror hides unnoticed")
     a = ap.parse_args()
+    if a.self_test:
+        return self_test()
     rows, seen_verbs, seen_cells = [], 0, 0
     paths = sorted(glob.glob(os.path.join(CONTENT, "en_m[0-9][0-9].json")))
     if a.file:
@@ -134,6 +192,8 @@ def main():
             clean = {dk for dk, w in worst.items() if w <= 2}
         for dk, slot, hers, his in pairs(D):
             if a.clean_decans and dk not in clean:
+                continue
+            if slot.startswith("boosts") and not a.boosts:
                 continue
             seen_cells += 1
             lv_h, lv_s = lead_verb(hers), lead_verb(his)
@@ -160,7 +220,8 @@ def main():
     print("")
     print("%-5s %-4s %-9s %-4s %-12s %-22s %-14s" % ("score", "run", "file", "dec", "slot", "shared act family", "shared object"))
     for score, run, name, dk, slot, fam, cls, hers, his in rows[:a.limit]:
-        print("%-5d %-4d %-9s %-4s %-12s %-22s %-14s" % (score, run, name, dk, slot, ",".join(fam)[:22], ",".join(cls)[:14]))
+        mark = " (template)" if slot.startswith("boosts") else ""
+        print("%-5d %-4d %-9s %-4s %-12s %-22s %-14s%s" % (score, run, name, dk, slot, ",".join(fam)[:22], ",".join(cls)[:14], mark))
         print("      HER: %s" % hers[:110])
         print("      HIS: %s" % his[:110])
     print("")
