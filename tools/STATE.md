@@ -6580,3 +6580,27 @@ At v719: cost - en net 37 verdict 37, ar net 35 verdict 32, arz net 0 verdict 0,
 en net 522 verdict 522, ar net 827 verdict 664, arz net 482 verdict 482, of 12,096 each. The 163 cells
 between the Arabic net and the Arabic verdict are the active third-person-plural accusations
 (سيتهمونك، سيطلبون، سيسألونك): a real fault class of their own, and not the verdict class.
+
+## A green tick from a check that had no input (2 Jan 2027)
+
+When a file is shipped that the gate was not built for, say which checks ran and which merely had
+nothing to read. On ar_decans.json the coverage ratchet, containment, back-translation, the mirror run
+measure, sentdup and essdup all "passed" because a decans entry has no cards to compare: THEY PASSED
+BECAUSE THEY HAD NOTHING TO READ. A green tick from a check with no input is the most dangerous kind,
+because it looks exactly like a green tick from a check that did its job. The checks that actually
+measured that file were the armirror count, the spelling and vocabulary walks, and the reaction flag's
+cost walk.
+
+## Five years carry their own cost, use, step and essence (2 Jan 2027)
+
+The fallback check found five Arabic registers that do not draw the decans cost: ar_m16, ar_m19,
+ar_m20, ar_m40, ar_m45. They are not an Arabic hand. The same five YEARS - 16, 19, 20, 40, 45 - carry
+their own cost, use, step and essence in all three languages, fifteen registers in total.
+
+They are WRITTEN PER REGISTER, NOT PASTED FROM THE DECANS FILE: in Arabic and Egyptian the mean Dice
+against the decans text is 0.05 to 0.15 with four cells at 0.85 or above across all five; in English it
+is closer (0.19 to 0.48, with en_m40 at five near-copies and en_m19 at two). The five are also not alike
+to each other on cost (0.03 to 0.15), so there is no shared source behind them either.
+
+Consequence: a fix to any decans file never reaches these fifteen. They need their own pass, or their
+own override removed, and that is a decision for whoever owns those years.
