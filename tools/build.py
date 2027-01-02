@@ -659,6 +659,40 @@ def main():
                                             % (lang, cycle, decan, path, side, msg))
     print("truncated cells: %d" % trunc)
 
+    # REPLACEMENT CHARACTERS, read as text (Main, 2 Jan 09:34). A U+FFFD is what a decoder leaves where it
+    # could not read a character, and it ships as a black diamond in the middle of a word. It passes every
+    # other instrument we own: the cell still ends on punctuation, the dice still match, the opener still
+    # matches, truncation is zero. Two of them shipped live in ar_m26 d17 bridge.f on 2 Jan 2027 and were
+    # found by a reading lane, not by this file. Exact, costs nothing, no baseline: the corpus must read 0.
+    # DIRECTION: lower is better; the only good number is zero.
+    fffd = 0
+    for (_l, _c) in sorted(files):
+        _raw = open(common.content_path(_l, _c), encoding="utf-8").read()
+        if "\ufffd" not in _raw:
+            continue
+        _data = files[(_l, _c)]
+        _found = 0
+        for _dk in sorted([k for k in _data if k.isdigit()], key=int):
+            for _top in ("name", "detail", "bridge"):
+                _node = _data[_dk].get(_top)
+                if not isinstance(_node, dict):
+                    continue
+                for _path, _m, _f in _walk_pairs(_node):
+                    for _side, _text in (("m", _m), ("f", _f)):
+                        if _text and "\ufffd" in _text:
+                            _found += _text.count("\ufffd")
+                            fffd += 1
+                            problems.append("%s_m%d d%s %s.%s: %d U+FFFD replacement character(s) - the cell "
+                                            "is broken where it was decoded and no other check can see it"
+                                            % (_l, _c, _dk, _path, _side, _text.count("\ufffd")))
+        if _raw.count("\ufffd") > _found:
+            fffd += 1
+            problems.append("%s_m%d: %d U+FFFD in the file, outside any m/f cell - a broken character "
+                            "anywhere in a served file is a fault"
+                            % (_l, _c, _raw.count("\ufffd") - _found))
+    print("replacement characters (U+FFFD): %d cell(s) broken - lower is better, the only good number is zero"
+          % fffd)
+
     # A YEAR THAT CANNOT BE SEEN IS WORSE THAN A YEAR THAT FAILS (Main, 30 Dec 20:56). Twice tonight a
     # live year was invisible to a list rather than to a check: cycle 41 was missing from common.CYCLES,
     # and then from app/content/complete.json, and both times the gate reported a clean tree while a
@@ -805,7 +839,8 @@ def main():
             if len(items) > 4:
                 problems.append("%s: %d identical cells in %s (baseline allows %d)"
                                 % (name, len(items), field, allow))
-    print("identical cells across every section: %d in %d files (of them %d are decan names)"
+    print("identical cells across every section: %d in %d files (of them %d are decan names) - LOWER IS "
+          "BETTER, baseline tools/identical_baseline.json; a cell that matches her own is the fault"
           % (ident_total, len(files), name_total))
     # THE TITLE DICE (Main, 30 Dec 20:56). Identity cannot see the fault that matters here: "الذي يمشي على
     # خط واحد" and "التي تمشي على خط واحد" differ by one word, so ar_m06 - his title with the pronoun
@@ -1326,7 +1361,8 @@ def main():
     sentdup_items = []
     sentdup_nears = []
     print("")
-    print("sentdup: one sentence served to both columns (blocking on NEW at 1.00, carrying the rest)")
+    print("sentdup: one sentence served to both columns (blocking on NEW at 1.00, carrying the rest) - "
+          "LOWER IS BETTER, baseline tools/sentdup_baseline.json")
     for (lang, cycle), data in files.items():
         if len(data) < 2:
             continue
@@ -1430,7 +1466,8 @@ def main():
     essdup_keys_base = essdup_base.get("keys") or {}
     essdup_over = []
     print("")
-    print("essdup: essence repeating a trait in the same column (blocking on NEW, carrying the rest)")
+    print("essdup: essence repeating a trait in the same column (blocking on NEW, carrying the rest) - "
+          "LOWER IS BETTER, baseline tools/essdup_baseline.json")
     for (lang, cycle), data in files.items():
         if len(data) < 2:
             continue
@@ -1649,15 +1686,23 @@ def main():
         op4 = sum(1 for v, a, b in det.values() if b)
         worse_cells = [k for k, (v, a, b) in det.items()
                        if v >= 0.60 and round(v, 4) > round(float((rec.get("containment") or {}).get(k, -1)), 4) + 1e-9]
+        _improved = sum(1 for k, (v, a, b) in det.items()
+                        if round(v, 4) < round(float((rec.get("containment") or {}).get(k, 2)), 4) - 1e-9)
         if over > int(rec.get("over", 0)) or op4 > int(rec.get("opening4", 0)) or worse_cells:
             _cov_worse += 1
-            problems.append("%s: coverage worse than the v699 baseline - containment %d over (recorded %d), "
-                            "opening %d (recorded %d)%s" % (
+            problems.append("%s: coverage rose on a measure where LOWER IS BETTER (baseline "
+                            "tools/coverage_baseline.json, the v699 record) - cells over 0.60: %d now vs %d "
+                            "recorded; opening at four: %d now vs %d recorded; %d cell(s) ROSE and %d FELL "
+                            "of %d: rose %s" % (
                                 name, over, int(rec.get("over", 0)), op4, int(rec.get("opening4", 0)),
-                                (", cells worse: " + ", ".join(sorted(worse_cells)[:3])) if worse_cells else ""))
+                                len(worse_cells), _improved, len(det),
+                                ", ".join(sorted(worse_cells)[:6])))
         else:
             _cov_ok += 1
-    print("coverage ratchet against the v699 baseline: %d register(s) at or below their record, %d worse (refused)"
+    print("coverage ratchet against tools/coverage_baseline.json (the v699 record): %d register(s) at or "
+          "below their record, %d worse (refused). LOWER IS BETTER on both numbers: cells over containment "
+          "0.60 and opening at four tokens are cells where his sentence survives in hers, so a FALL is the "
+          "improvement and a RISE is the regression"
           % (_cov_ok, _cov_worse))
     # THE REACTION FLAG (Main, 2 Jan 2027). A her cost cell that opens on the room's reaction - a saying, an
     # accusation, a being-understood - instead of what the gift takes from her. It is a WORK LIST and never a
