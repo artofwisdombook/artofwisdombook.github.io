@@ -30,7 +30,11 @@ CONTENT = os.path.join(os.path.dirname(HERE), "app", "content")
 
 # penny and pennies are OUT of the class by Main's ruling (2 Jan 06:14): a penny is an American coin
 # and "They will accuse you of counting pennies" works. pence is British and stays in.
-CURRENCY = re.compile(r"\b(pounds?|piastres?|dollars?|pence|sterling|egp)\b", re.I)
+# THE SYMBOL IS THE CURRENCY TOO (Main, 2 Jan 06:55). Two live cells carried the money in a glyph, so a word
+# list that read "pound, pence, dollar, sterling" reported 0 currency and was wrong about the money. A symbol is
+# a character, not a word, so it is matched as one.
+CURRENCY = re.compile(r"[\u00a3\u0024\u20ac\u00a5\u20b9\u20a4]|\b(pounds?|piastres?|dollars?|pence|sterling|egp|gbp|usd|eur)\b",
+                      re.I)
 
 # A BRITISH MONEY NOUN THAT READS AS AN ORDINARY WORD IN AMERICAN (Main, 2 Jan 06:14). "put one note
 # away" is a banknote until the text is American, and then it is a piece of paper and the act has lost
