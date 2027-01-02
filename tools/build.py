@@ -1752,6 +1752,12 @@ def main():
     except (OSError, json.JSONDecodeError, AttributeError):
         _cov_files = {}
     _cov_new = _cov_worse = _cov_ok = 0
+    _sheet_cache = {}
+    for _lng in ("en", "ar", "arz"):
+        try:
+            _sheet_cache[_lng] = common.load(os.path.join(common.CONTENT, "%s_decans.json" % _lng))
+        except (OSError, ValueError):
+            _sheet_cache[_lng] = {}
     for (lang, cycle), data in sorted(files.items()):
         name = "%s_m%02d" % (lang, cycle)
         rec = _cov_files.get(name)
@@ -1764,6 +1770,40 @@ def main():
                        if v >= 0.60 and round(v, 4) > round(float((rec.get("containment") or {}).get(k, -1)), 4) + 1e-9]
         _improved = sum(1 for k, (v, a, b) in det.items()
                         if round(v, 4) < round(float((rec.get("containment") or {}).get(k, 2)), 4) - 1e-9)
+        # A STEP OR ESSENCE TAKEN FROM THE SHEET IS CORRECT BY DESIGN (Main, 2 Jan 11:12). The sheet is the
+        # source for those two slots, so a card that takes them from it can make the cell "rise" while being
+        # exactly right, and a lane then has to argue its way out of a false positive - which is how a lane
+        # stops trusting the row. So a risen step/essence cell whose text appears in its decan's sheet entry
+        # is counted apart and does not block; anything else that rises still does.
+        _sheet_rise = []
+        if worse_cells:
+            _dec = _sheet_cache.get(lang) or {}
+            _keep = []
+            for _k in worse_cells:
+                _sec, _, _loc = _k.partition(" ")
+                if _sec in ("step", "essence") and _loc.isdigit():
+                    _entry = _dec.get(_loc) or {}
+                    _blob = json.dumps(_entry, ensure_ascii=False)
+                    _card = (data.get(_loc) or {})
+                    _txt = []
+                    if _sec == "step":
+                        _txt = [((_card.get("detail") or {}).get("step") or {}).get(g) or "" for g in ("m", "f")]
+                    else:
+                        _txt = [((_card.get("detail") or {}).get("essence") or {}).get(g) or "" for g in ("m", "f")]
+                    # The register's step is usually a SHORTENED form of the sheet's step, not a copy -
+                    # "This week say the hard thing and then stay ten minutes" against "Say the hard thing
+                    # and then stay in the room for ten minutes without defending it" - so the test is
+                    # whether the cell's own words come from the sheet, not whether the strings are equal.
+                    _ok = False
+                    for _t in _txt:
+                        _words = [w for w in re.findall(r"[A-Za-z']+", (_t or "").lower()) if len(w) >= 3]
+                        if _words and sum(1 for w in _words if w in _blob.lower()) >= 0.8 * len(_words):
+                            _ok = True
+                    if _ok:
+                        _sheet_rise.append(_k)
+                        continue
+                _keep.append(_k)
+            worse_cells = _keep
         if over > int(rec.get("over", 0)) or op4 > int(rec.get("opening4", 0)) or worse_cells:
             _cov_worse += 1
             problems.append("%s: coverage rose on a measure where LOWER IS BETTER (baseline "
@@ -1772,7 +1812,9 @@ def main():
                             "of %d: rose %s" % (
                                 name, over, int(rec.get("over", 0)), op4, int(rec.get("opening4", 0)),
                                 len(worse_cells), _improved, len(det),
-                                ", ".join(sorted(worse_cells)[:6])))
+                                ", ".join(sorted(worse_cells)[:6]))
+                            + ((" [%s taken from the sheet, correct by design and not counted]"
+                                % ", ".join(sorted(_sheet_rise))) if _sheet_rise else ""))
         else:
             _cov_ok += 1
     print("coverage ratchet against tools/coverage_baseline.json (the v699 record): %d register(s) at or "
