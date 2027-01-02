@@ -6719,3 +6719,13 @@ scan, with a wider marker list, found SEVEN her cells carrying the Egyptian impe
 (d4, d11, d21 life.love; d31 step; d31 boosts[0]; d35 boosts[0]; d35 boosts[2]). His column was clean on
 both. Neither instrument was wrong about its own list; the list is the instrument. That is why no single tool
 decides whether a file is ready, and why the seven cells were reported as cells rather than as a count.
+## A marker list is register-specific (2 Jan 2027)
+
+احكي is the right imperative in Egyptian and the wrong one in MSA. arz_m42 carries four احكي cells and every
+one of them is correct; the same list that finds eight faults in an MSA file flags four innocent cells in the
+Egyptian one. So a shared marker list has to be applied per register, and a scan that fires on all three at
+once reports correct Egyptian as broken MSA. The lane's report carries its marker list beside its number for
+exactly this reason: a count from a list nobody can read is a count nobody can check. Measured on the 1990
+pair the same night: the gate's list found seven احكي cells in ar_m42, the lane's found eight and then two
+more of the class (تسيب for تترك), so the two lists differ by two cells in one direction and four innocent
+cells in the other.
