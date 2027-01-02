@@ -1677,6 +1677,27 @@ def main():
               % ("; ".join(_parts), _worst))
     except (ImportError, OSError, json.JSONDecodeError, KeyError, ValueError):
         print("reaction flag: not available in this tree")
+    # THE INDEX CHECK (the cycle-6 lane, 2 Jan 2027). A theme that points at a cell that is not there renders
+    # a blank challenge; a cell no theme points at renders under no heading. Nothing we ran looked at the
+    # reference at all. This one BLOCKS: an out-of-range pointer is not "where to look", it is a fault.
+    try:
+        import qa_index
+        _ifault = []
+        _icards = 0
+        for (lang, cyc), data in sorted(files.items()):
+            for dk, v in (data or {}).items():
+                det = (v or {}).get("detail") or {}
+                if not isinstance(det, dict):
+                    continue
+                _icards += 1
+                for kind, msg in qa_index.check_card(det):
+                    _ifault.append("%s_m%02d d%s %s: %s" % (lang, cyc, dk, kind, msg))
+        print("index check: %d theme reference fault(s) across %d card(s) - RANGE, DUPES, COVERAGE, NAME "
+              "(blocking)" % (len(_ifault), _icards))
+        for _m in _ifault[:8]:
+            problems.append("index: " + _m)
+    except (ImportError, OSError, json.JSONDecodeError, KeyError, ValueError):
+        print("index check: not available in this tree")
     try:
         _creg2 = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                            "decan_certification.json")).get("registers") or {})

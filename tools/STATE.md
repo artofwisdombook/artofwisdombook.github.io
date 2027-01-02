@@ -6521,3 +6521,27 @@ against his. None compares one column of one decan with itself across sections.
 tools/qa_selfcopy.py does, as a report and never a gate (a section may legitimately restate the card's
 own act). At v716: 93 self-copies in 20 of the 144 registers, worst arz_m20 12, en_m58 12, ar_m20 11,
 en_m20 10, en_m04 7, en_m19 6. en_m00 reads zero now that the writer's pass has landed.
+
+## When two decans share an act, the mirror is in the verb (2 Jan 2027)
+
+The gate blocked ar_m56 on a block lift between d12 and d20 in her chals column. The shared content
+words were ستصلحين and شيئًا - the act's own VERB and object, not a stray noun. Both decans repair;
+once the verdicts came out of both columns, four of d12's cells settled onto d20's verb because it is
+the correct verb for what she does. So the rule is not "avoid his words" and it is not "avoid a
+verdict". It is: WHEN TWO DECANS SHARE AN ACT, THE MIRROR IS IN THE VERB, AND CHANGING THE NOUN WILL NOT
+CLEAR IT. Fourth time tonight at a different grain - two cells, two columns, two decans - and now a rule
+with four examples behind it rather than an observation.
+
+## The index check (2 Jan 2027, v717)
+
+A theme that points at a cell that is not there renders a blank challenge; a cell no theme points at
+renders under no heading. The cycle-6 lane found d13's second chalTheme listing index 7 on a card with
+seven challenges numbered 0 to 6, and nothing we ran looked at the reference at all. tools/qa_index.py
+checks RANGE, DUPES, COVERAGE and NAME per card, with a four-case control, and it BLOCKS in build.py
+because an out-of-range pointer is a fault and not a "where to look". It reads 0 faults across 5,184
+cards in the 144 registers, so the lane's fault was in its draft and never in a served register.
+
+THIS IS A DIFFERENT GAP FROM THE SELF-COPY, and both were invisible for the same reason: each sits
+inside a boundary no other check crosses. qa_selfcopy compares one column of one decan with itself
+across sections (93 instances in 20 registers). qa_index compares a theme's pointer against the cells
+it points at. One is a cell repeating itself; the other is a pointer to a cell that does not exist.
