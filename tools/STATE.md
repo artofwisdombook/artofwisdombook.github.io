@@ -6757,3 +6757,15 @@ So the gate now prints a NAME ROW whenever a file differs from HEAD: the 36 name
 English ones, in card order, as a READING and not a check - it decides nothing. It exists so the one slot
 nobody measures is put in front of a reader at the moment the file moves, because a rebuild that fills both
 slots from one source gets exactly one of them wrong and looks clean doing it.
+## The name slot is where the year lives (2 Jan 2027)
+
+THE NAME SLOT IS WHERE THE YEAR LIVES. THE SHEET CARRIES THE DECAN'S ACT. A lane told to write from the
+sheet will fill the name from the wrong source every time, and the check that catches it - put the English
+name beside the Arabic and ask whether one is a translation of the other - is one line and was available the
+whole time. The repair when it happened was surgical and that is the shape to want: 72 cells back to the
+pre-v727 names, 72 cells changed from the rebuild, and NOT ONE cell that was not a name. The body kept every
+improvement and the names went back to what they were.
+
+Two inherited mismatches live in those restored names and are their own small job, not a reason to touch this
+fix: d25 hers (English has her leaving the chair and the cold tea; the Arabic has them left for her - the
+subject flips) and d33 hers (the green dress became green cloth, the same word d12 uses for its cloth).
