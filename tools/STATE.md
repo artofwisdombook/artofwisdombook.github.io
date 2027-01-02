@@ -6195,3 +6195,39 @@ opening test (his first three tokens at the start of hers). Names excluded, 972 
   worst 0.59 at essence 16; en_m06 same cut numbers, worst 0.59 at life 24.work. Cross-decan 0 lifts on both, 2
   shared frames each, bridge pairs reported (3 en_m06, 7 en_m42). en_m42's blocking d30 cell is fixed: two "You will
   say" of seven, at the cap.
+
+## 2 Jan 05:05 - qa_cut reads the life cells; the two cells it does not read are use and cost
+
+- THE LANE'S FINDING IS REFUTED, and its test was the wrong test. qa_cut walks qa_leafdice.pairs(), which yields
+  traits, chals, boosts, life.work, life.love, life.pressure, essence, step and bridge - 27 leaves per decan, 972 per
+  register. On every served file the population prints as traits 396, chals 252, boosts 108, LIFE 108, essence 36,
+  step 36, bridge 36.
+- ITS EXPERIMENT REPRODUCED AND EXPLAINED: the same her life cell copied into five decans of ar_m44 moved nothing -
+  measured 971 before and after, over 27 before and after. That is correct behaviour: this cut compares HIS cell to
+  HERS inside one decan, and five identical HER cells in five decans do not change any of those comparisons. The cut
+  was never a cross-decan duplicate detector. The test that shows life is measured: paste his life.work cell into
+  hers in the same five decans and the over count goes 27 to 32, the five new hits being exactly life 0.work through
+  life 4.work.
+- THE 971 IN ar_m44 IS NOT LIFE: it is chals 30[3], whose his side is "ستعيره فيضيع." - two tokens, under the
+  three-token floor, so the cell is not measured at all.
+- WHAT THE LIST IS ACTUALLY MISSING: detail.use and detail.cost. The card has 30 cells and the cut measures 27, so 72
+  cells per register (36 use + 36 cost) are outside it. In 1985 those cells do not exist in the file; they exist in
+  15 files, the rebuilt ones, and build.py's usecopy row reports them at 0.80 without blocking.
+- THE CROSS-DECAN DUPLICATE HAS ITS OWN INSTRUMENT and it does cover life: qa_wholedup's sections include life.work,
+  life.love and life.pressure. Measured 2 Jan on 1985: zero cross-decan life repeats in all three registers, both
+  columns. Corpus-wide 11 register-columns carry 16 such repeats, so the row fires where the fault exists. A template
+  with the nouns changed is caught by none of these - only by a person reading the column.
+- 1985 (cycle 01) ON THE COPY CUT, for the record: en_m01 143 over 0.60 of 972 with life 0 over and worst life 0.50
+  at d31 work; ar_m01 220 of 954 with life 0 over and worst 0.36 at d15 love; arz_m01 224 of 958 with life 0 over and
+  worst 0.40 at d14 love. Life is the cleanest section in that year on this cut.
+
+## 2 Jan 05:05 - PATCH DISCIPLINE BEFORE ANY WRITE TO A LIVE FILE (from the Arabic lane, adopted everywhere)
+
+Every lane that writes to a served file does these three things and says so in its hand-off, in this order:
+
+1. CLONE SHA EQUAL TO LIVE SHA on every file, checked before anything is written - not the sha of the file you think
+   you copied, the sha of the bytes on disk beside the sha of the served bytes.
+2. A STRUCTURAL DIFF after the write proving that only the intended leaves moved - not a word count, not a spot check,
+   the set of paths that changed and nothing else in it.
+3. A PATCH THAT REPRODUCES THE BYTES - applying the change to a fresh clone of the served file produces the same
+   sha256 as the file being handed over.
