@@ -6545,3 +6545,16 @@ THIS IS A DIFFERENT GAP FROM THE SELF-COPY, and both were invisible for the same
 inside a boundary no other check crosses. qa_selfcopy compares one column of one decan with itself
 across sections (93 instances in 20 registers). qa_index compares a theme's pointer against the cells
 it points at. One is a cell repeating itself; the other is a pointer to a cell that does not exist.
+
+## Seven mechanical gaps, and the one thing they had in common (2 Jan 2027)
+
+Every gap we closed tonight was a boundary no check crossed: source versus total, words versus act,
+column versus itself, pointer versus target, index versus card, block versus cell, and the sheet versus
+the register. Each instrument looked real and each one answered a narrower question than the claim
+written on it. That sentence is worth more than any single tool.
+
+One correction to keep the record honest: the index check reads 0 faults across 5,184 cards in the 144
+registers, so the cycle-6 lane's d13 index 7 was in its DRAFT and would have shipped on the next
+commit; it was never live. The gap is real - nothing compared a pointer with its target - but a report
+that says "it was live" teaches a bigger lesson than the evidence supports, and a false alarm teaches
+the wrong thing as surely as a missed one.
