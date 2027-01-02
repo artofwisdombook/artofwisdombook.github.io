@@ -1278,6 +1278,73 @@ def main():
                         "verb (cap %.0f%%) - the column is describing somebody instead of "
                         "speaking to the reader" % (key, share, REGISTER_CAP))
 
+    # THE PERSON ROW COUNTED TRAITS ONLY, AND NINE LIVE BRIDGES WALKED THROUGH IT (Main, 2 Jan 11:56). Every
+    # card in the app speaks to the reader in the second person; nine male bridges in en_m23 and en_m24 said
+    # "he" and "his" and passed, because a row built to catch exactly that was looking at traits. So every cell
+    # that addresses the reader is now looked at: name, essence, step, bridge and the three life cells, in the
+    # English registers. The test is the OPENING - the first sentence, which is the voice of the cell - and a
+    # cell whose first sentence carries he/his/him with no "you" is the fault. The closing risk clause is
+    # exempt by construction, because it is never the first sentence, and the book's own convention puts a man
+    # there on purpose ("a man whose patience is a bill he pays yearly").
+    _person_faults = []
+    _person_new = []
+    # A CELL IN THE THIRD PERSON IS REPORTED, AND ONLY A NEW ONE ON A CARD THIS TREE TOUCHES BLOCKS. A
+    # corpus-wide count found 1,544 English cells and the lane read ten and withdrew the number - a card about
+    # giving men work says "he" on purpose. The nine that were wrong were NEW cells. So the row reports the
+    # corpus and blocks the change, which is the same rule as every other baseline here.
+    _ptouched = {}
+    try:
+        for _rel in (subprocess.run(["git", "diff", "--name-only", _since, "--", "app/content"],
+                                    cwd=common.ROOT, capture_output=True, text=True, timeout=20).stdout.split()):
+            _m2 = re.match(r"^app/content/(en|ar|arz)_m(\d+)\.json$", _rel)
+            if not _m2:
+                continue
+            _n2 = "%s_m%02d" % (_m2.group(1), int(_m2.group(2)))
+            _h2 = subprocess.run(["git", "show", "%s:%s" % (_since, _rel)], cwd=common.ROOT,
+                                 capture_output=True, text=True, timeout=20)
+            if _h2.returncode != 0:
+                continue
+            try:
+                _o2 = json.loads(_h2.stdout)
+            except ValueError:
+                continue
+            _c2 = files.get((_m2.group(1), int(_m2.group(2)))) or {}
+            _ptouched[_n2] = {str(k) for k in set(list(_o2) + list(_c2))
+                              if (_o2.get(str(k)) or None) != (_c2.get(str(k)) or None)}
+    except (OSError, subprocess.SubprocessError):
+        _ptouched = {}
+    for (lang, cycle), data in sorted(files.items()):
+        if lang != "en":
+            continue
+        _nm = "%s_m%02d" % (lang, cycle)
+        for _dk in sorted([k for k in data if str(k).isdigit()], key=int):
+            _card = data[_dk] or {}
+            _det = _card.get("detail") or {}
+            _cells = [("name", (_card.get("name") or {}).get("m")),
+                      ("essence", (_det.get("essence") or {}).get("m")),
+                      ("step", (_det.get("step") or {}).get("m")),
+                      ("bridge", (_card.get("bridge") or {}).get("m"))]
+            for _slot in ("work", "love", "pressure"):
+                _cells.append(("life." + _slot, ((_det.get("life") or {}).get(_slot) or {}).get("m")))
+            for _where, _text in _cells:
+                if not isinstance(_text, str) or not _text.strip():
+                    continue
+                _first = re.split(r"(?<=[.!?])\s+", _text.strip())[0]
+                if re.search(r"\b(he|his|him)\b", _first, re.I) and not re.search(r"\byou\b", _first, re.I):
+                    _person_faults.append((_nm, _dk, _where, _first[:90]))
+    print("person, reader-addressed cells (name, essence, step, bridge, life - the first sentence is the voice): "
+          "%d cell(s) open in the third person with no 'you'" % len(_person_faults))
+    for _f in _person_faults[:10]:
+        print("   %s d%s %s: %s" % _f)
+    for _f in _person_faults:
+        if _f[1] in _ptouched.get(_f[0], set()):
+            _person_new.append(_f)
+            problems.append("%s d%s %s.m opens in the third person with no 'you': %r - every card speaks to "
+                            "the reader, and this cell is NEW in this tree; the row that counted traits only "
+                            "let nine of these ship" % (_f[0], _f[1], _f[2], _f[3]))
+    print("person, blocking: %d of those are on cards this tree touches - the rest are reported, not blocked "
+          "(a card about giving men work says 'he' on purpose)" % len(_person_new))
+
     # THE PERSON MEASURE, printed on every build (Main, 31 Dec 00:54). This is the register share above,
     # reported rather than only gated: a column that describes somebody instead of speaking to the reader
     # is the fault that hid 1964's English male column from decan 12 to the end of the year, and it was
