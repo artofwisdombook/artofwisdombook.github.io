@@ -6669,3 +6669,33 @@ another slot, and every measure we have compares one card with another card:
 And a delivered file is not the served file. The 292,197-byte ar_m42 was a new card set, not the served
 one - cross-register ratios 0.029 / 0.010 / 0.019 against it - so a clean measure of the served corpus
 says nothing about the build in hand. Measure the bytes you are about to ship.
+## Every measure says its field, its scope and its direction (2 Jan 2027)
+
+A COUNT IS NOT A FINDING UNTIL IT SAYS ITS FIELD, ITS SCOPE AND ITS DIRECTION. Every disagreement of the
+night was one of the three missing, never the arithmetic: the dialect split was right and its scope was
+wrong (per card, not per column); a fall of 398 cells was right and its direction was wrong; a containment
+number was right and its baseline was wrong (the served whole file against the current file). The gate now
+prints the direction and the baseline file on every row that has one, and the coverage row names how many
+cells ROSE and how many FELL beside the total, because a row that reports three regressions and not the 416
+improvements is a row that gets read as its opposite.
+
+## The slot-pair habit, and the writing order that avoids it (2 Jan 2027)
+
+A cell you have just written is the nearest thing to hand, and it gets reused. That is one mechanism behind
+three faults that looked unrelated: the identical cell, the mirrored card and the dialect bleed. Inside one
+card it shows as a sentence in two slots - step into boosts[0], bridge into traits[2], boosts[1] into
+life.work. Measured on the delivered 1990 build: 38 events on 24 cards of ar_m42 and 37 on 24 of arz_m42,
+26 of each inside the copied d21-d35 tail, 12 and 11 outside it on nine cards each (d10-d14, d16, d18,
+d19, d20).
+
+The order that avoids making the fault: write the slots whose content is furthest apart consecutively -
+name, then life, then chals, then traits, then boosts, then bridge, and step last - so that nothing ever
+sits next to its own echo. A fix for the cause, not a screen for the symptom.
+
+## A character nobody decoded is a fault no measure sees (2 Jan 2027)
+
+Two U+FFFD shipped live in ar_m26 d17 bridge.f and sat there through every instrument: the cell ended on
+punctuation, the dice matched, the opener matched, truncation was zero. A scan found it; the two faults
+underneath it - a missing copula in both columns and a tense that slipped in hers alone - were found by a
+reader. The gate now fails on any U+FFFD in any content file, exact and with no baseline, and the row
+states its direction: lower is better, the only good number is zero.
