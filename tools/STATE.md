@@ -6604,3 +6604,22 @@ to each other on cost (0.03 to 0.15), so there is no shared source behind them e
 
 Consequence: a fix to any decans file never reaches these fifteen. They need their own pass, or their
 own override removed, and that is a decision for whoever owns those years.
+
+## Editing a decans file does not affect the years that carry their own card set (2 Jan 2027)
+
+Editing a decans file does not affect the years that carry their own card set: m16, m19, m20, m40, m45.
+Check the register first. Fifteen registers across the three languages carry their own cost, use, step
+and essence and never read the decans file: a decans fix reaches 43 of 48 Arabic registers and silently
+does nothing for those five, in any language.
+
+They are deliberate, not an accident: ar_m16 was built by hand decan by decan from v287 to v311, en_m16
+was built and owned by a lane, and 2000 is listed early as "not started in any language". Hand-built
+registers carry their own card set because there was no decans file in the loop when they were written.
+
+## What one line costs (2 Jan 2027)
+
+app/index.html is 619,830 bytes in 1,946 lines, and ONE LINE IS 524,740 BYTES - 84.7 per cent of the file
+is the window.DATA line. Any edit inside it produces a diff of about 1.49 MB, because the diff carries
+the whole line twice plus context; edits outside it cost about 700 bytes. Six of the last seven commits
+that touched the file paid the full blob. The cost is not growing, it is already at the ceiling, and it
+stays there until DATA moves out of the HTML.
