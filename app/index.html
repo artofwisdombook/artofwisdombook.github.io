@@ -399,6 +399,11 @@ textarea#dailyAns{min-height:64px;margin:0 0 12px}
 
   /* ---------- language ---------- */
   function pickLang() {
+    /* A link may name its language: ?lang=ar. It wins over the stored choice, because a shared link is
+       the sharer's choice of language, and applyLang() stores it so the choice sticks (Main, 2 Jan 2027). */
+    var asked = null;
+    try { asked = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (asked && DATA[asked]) return asked;
     var saved = null;
     try { saved = localStorage.getItem('aow_lang'); } catch (e) {}
     if (saved && DATA[saved]) return saved;
