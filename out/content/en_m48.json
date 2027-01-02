@@ -35,7 +35,7 @@
      "f": "You take in both versions and stay quiet between them."
     },
     {
-     "m": "You move between two places without apologising for either.",
+     "m": "You move between two places without apologizing for either.",
      "f": "You come and go between two rooms without excusing either."
     },
     {
@@ -1783,12 +1783,12 @@
  },
  "9": {
   "name": {
-   "m": "Is Owed A Favour",
-   "f": "Is Owed A Favour"
+   "m": "Is Owed A Favor",
+   "f": "Is Owed A Favor"
   },
   "bridge": {
-   "m": "Every small service turns into a favour. Favours travel back. The account stays open for years.",
-   "f": "Every small service turns into a favour. Favours travel back. The account stays open for years."
+   "m": "Every small service turns into a favor. Favors travel back. The account stays open for years.",
+   "f": "Every small service turns into a favor. Favors travel back. The account stays open for years."
   },
   "detail": {
    "image": {
@@ -1801,7 +1801,7 @@
      "f": "You do small things people remember for years."
     },
     {
-     "m": "The favour you are owed grows without being counted.",
+     "m": "The favor you are owed grows without being counted.",
      "f": "You carry what you are owed without counting it."
     },
     {
@@ -1817,8 +1817,8 @@
      "f": "You remember what was done for you and forget what you did."
     },
     {
-     "m": "You treat a favour as a contract with no paper.",
-     "f": "You keep a favour like an unwritten contract."
+     "m": "You treat a favor as a contract with no paper.",
+     "f": "You keep a favor like an unwritten contract."
     },
     {
      "m": "People like to return a thing to you, and that keeps them near.",
@@ -1837,22 +1837,22 @@
      "f": "You ask for what you need and it costs you nothing."
     },
     {
-     "m": "You keep people within reach through favours.",
-     "f": "Favours keep people near you."
+     "m": "You keep people within reach through favors.",
+     "f": "Favors keep people near you."
     }
    ],
    "chals": [
     {
-     "m": "A favour that is not yours will be counted to you.",
-     "f": "A favour that is not yours will be put on your account."
+     "m": "A favor that is not yours will be counted to you.",
+     "f": "A favor that is not yours will be put on your account."
     },
     {
      "m": "Somebody you helped will think you must carry on.",
      "f": "Whoever you helped will take your help as permanent."
     },
     {
-     "m": "The favour will harden into a debt.",
-     "f": "A favour will set hard into a debt."
+     "m": "The favor will harden into a debt.",
+     "f": "A favor will set hard into a debt."
     },
     {
      "m": "You will find yourself waiting for a return.",
@@ -1877,8 +1877,8 @@
      "f": "Remember a service done for you, down to the detail."
     },
     {
-     "m": "Before you call in a favour check it is there.",
-     "f": "A favour is worth checking before it is called in."
+     "m": "Before you call in a favor check it is there.",
+     "f": "A favor is worth checking before it is called in."
     },
     {
      "m": "At the end of the year go back to the ones who helped.",
@@ -1896,14 +1896,14 @@
     },
     "pressure": {
      "m": "As the hour shortens and people call in what they are owed, the time is thin. The asks come from every side. Sort what you can return from what you cannot.",
-     "f": "Two people ask for the favour you owe and one asks at a bad hour. Next month one name drops off the list for good."
+     "f": "Two people ask for the favor you owe and one asks at a bad hour. Next month one name drops off the list for good."
     }
    },
    "themes": [
     {
      "name": {
-      "m": "The favour",
-      "f": "The favour"
+      "m": "The favor",
+      "f": "The favor"
      },
      "items": [
       0,
@@ -1970,8 +1970,8 @@
     }
    ],
    "essence": {
-    "m": "You are owed favours, and the account stays open for years.",
-    "f": "Favours collect around you, and the account stays open for years."
+    "m": "You are owed favors, and the account stays open for years.",
+    "f": "Favors collect around you, and the account stays open for years."
    },
    "step": {
     "m": "Today thank somebody who helped without being asked.",
@@ -3633,8 +3633,8 @@
      "f": "Each side of the quarrel will count you."
     },
     {
-     "m": "They will say you favour one over another.",
-     "f": "Word will go round that you favour one over another."
+     "m": "They will say you favor one over another.",
+     "f": "Word will go round that you favor one over another."
     },
     {
      "m": "You will hear things you tell nobody.",
@@ -5643,8 +5643,8 @@
      "f": "Say the whole of it, not the safe half."
     },
     {
-     "m": "Once it is out let the answer come without a defence.",
-     "f": "No defence after it; let the answer stand."
+     "m": "Once it is out let the answer come without a defense.",
+     "f": "No defense after it; let the answer stand."
     }
    ],
    "life": {
@@ -6639,7 +6639,7 @@
    ],
    "life": {
     "work": {
-     "m": "You stopped talking in the meetings and the room started deciding without you. The quiet works in your favour. Let the silence stand at the table.",
+     "m": "You stopped talking in the meetings and the room started deciding without you. The quiet works in your favor. Let the silence stand at the table.",
      "f": "Six of you at the table and the talk has run out. Pour the water and say nothing for a minute."
     },
     "love": {
