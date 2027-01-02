@@ -6351,3 +6351,26 @@ Every lane that writes to a served file does these three things and says so in i
 - **Gate at this tree**: pass, 144 registers at or below their v699 record, 0 worse; no problems file written.
   Post-write served counts (53 English files, 134,502 fields): currency 0/0/0, spelling 0/0/0, UK money noun 12.
 - Sheet: /downloads/v707-fields.md. Awaiting Main's ship word; v706 (d3f1a07) is still what is live.
+
+## v708 (2 Jan 2027, SHIPPED 1a5cb8d): the British vocabulary class, and the currency symbol
+
+- **The class is a MEANING table, not a spelling one.** `tools/qa_vocab.py` holds the British words whose
+  American counterpart is a DIFFERENT OBJECT, generates their inflections, counts them on the served files
+  (`--live` fetches with a cache-buster and prints the version string), and prints every hit with its whole
+  cell. Report-only by design: shop 800, term 232, mark 231, tin 203, cupboard 65, tap 55, holiday 39,
+  revision 8, jug, wardrobe - a US reader gets those without translation.
+- **163 fields changed**: pavement 21 -> sidewalk with the m02 d30 name WRITTEN as "The Year On The Same
+  Corner"; lorry 15, petrol 12, in the post 8 + post it 7 -> mail, rubbish 7, motorway 5, biscuit 5,
+  solicitor 2, windscreen 2, chemist 2 -> pharmacist, car park 29 -> parking lot (including the m24 d20 name
+  "Ten Minutes in the Parking Lot"), torch 10, sweets 11 -> candy with the verb moved four times, lay-by,
+  pram, cot, jumper, chemist's. Left alone on purpose: the post office queue, "take the post" (a position),
+  the gatepost, wall plaster, a target posted on a wall.
+- **THE CURRENCY SYMBOL CLASS** (Main, 06:55): the class counted words and two cells carried the money in a
+  glyph, so "0 currency" was true about the words and false about the money. Both cells now read bare - "the
+  shopping is 11", "the new one is 180" - and the symbols (£ $ EUR yen, and the codes) are matched as
+  characters in both qa_bookenglish and qa_vocab. en_m25 is 2009, which the year lane repairs next week: the
+  her-column cell is a bridge, the his-column cell stands.
+- **The four British spellings the pattern rules found** rode with this ship: quarrelling, pencilled twice,
+  grovelling, reorganises in both columns of en_merge.
+- Gate at ship: pass, 144 registers at or below their v699 record, 0 worse. Served digest: aow-app-v708,
+  53 files byte-identical, currency 0 (symbols in), spelling 0, UK money noun 12.
