@@ -133313,7 +133313,7 @@
 "essence 35": 0.9333,
 "essence 4": 0.8571,
 "essence 5": 0.5625,
-"essence 6": 0.7857,
+"essence 6": 0.8571,
 "essence 7": 0.7647,
 "essence 8": 0.9286,
 "essence 9": 0.9231,
@@ -133816,7 +133816,7 @@
 "traits 6[0]": 0.7,
 "traits 6[10]": 0.8182,
 "traits 6[1]": 0.5455,
-"traits 6[2]": 0.75,
+"traits 6[2]": 0.875,
 "traits 6[3]": 0.25,
 "traits 6[4]": 0.7778,
 "traits 6[5]": 0.7778,
@@ -133860,7 +133860,8 @@
 },
 "opening3": 235,
 "opening4": 193,
-"over": 813
+"over": 813,
+"note": "essence 6 and traits 6[2] re-recorded 2 Jan 2026 (Main's ruling on en_m17, 2 Jan 05:58: same cell, bytes changed only in spelling). Her cells are byte-identical to v705; his said \"towards\" and now says \"toward\" in the book-English spelling pass, so his cell shares the word with hers and containment rose 0.7857 -> 0.8571 and 0.75 -> 0.875. The cells were not rewritten."
 },
 "en_m53": {
 "containment": {

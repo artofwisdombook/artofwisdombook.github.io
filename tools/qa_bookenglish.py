@@ -119,8 +119,12 @@ def main():
     ap.add_argument("--fields", action="store_true", help="print the count per field class instead of every hit")
     a = ap.parse_args()
     cols = ("f",) if a.col == "f" else ("m",) if a.col == "m" else ("f", "m")
+    # EVERY English content file a reader downloads, not just the registers: dates.json and rel.json are
+    # fetched directly by index.html (Main, 2 Jan 06:36) and were outside every scan until now.
     paths = ([a.file] if a.file else
-             sorted(glob.glob(os.path.join(CONTENT, "en_m*.json"))) if a.all else [])
+             sorted(glob.glob(os.path.join(CONTENT, "en_*.json"))
+                    + [os.path.join(CONTENT, f) for f in ("dates.json", "rel.json")
+                       if os.path.exists(os.path.join(CONTENT, f))]) if a.all else [])
     if not paths:
         ap.error("give a file or --all")
     tot = {"cur": [0, 0, 0], "brit": [0, 0, 0], "she": [0, 0, 0], "ukm": 0}
