@@ -1,5 +1,10 @@
 # The decan sheet
 
+**This file is a MIRROR of `app/content/en_decans.json`, not the source.** The JSON is what the registers
+are written from and what changes first; this document follows it entry for entry. A check that reads this
+file instead of the JSON is reading a second source of truth, and second sources drift: `tools/qa_sheetcollide.py`
+should be pointed at the JSON. Until it is, every change to the JSON must be mirrored here the same hour.
+
 The target every cycle writes against. Written 1 Jan 2027 for Main, from the decan layer only:
 `app/content/{en,ar,arz}_decans.json`, read in all three languages and nothing else. No year file
 was opened to write this, and no sentence here comes from a cycle's cards. That matters: thirty of
@@ -247,7 +252,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The two accounts, side by side.
 
-**The use and the remedy.** Seeing the true shape of a disagreement, which is a service in a conflict and a defence against being caught in one. In the next disagreement she says what she wants before she says what is fair, even if it comes out clumsy.
+**The use and the remedy.** Seeing the true shape of a disagreement, which is a service in a conflict and a defence against being caught in one. The people close to her do not need a judge; they need to know where she is standing, and a fair summary of both sides will never tell them. She takes one side this month where she actually has one, and says it in the first person, having heard both.
 
 **Its opposite.** 23, The Standard-Bearer — it takes the front for a cause that is not hers and pays for it.
 
@@ -293,7 +298,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The made bed.
 
-**The use and the remedy.** Being the place people come back to, which is worth more than being the place they brag about. She says no to one request this week at the door, kindly, without a reason, and notices that nothing falls in.
+**The use and the remedy.** Being the place people come back to, which is worth more than being the place they brag about. But a house with no clock in it is a corridor. She counts what the people already inside cost her - the spare bed, the lift, the hour she was woken - and asks one of them when they are leaving, and holds them to it. The ones who love her will not mind being asked; the ones who mind were only ever using the room.
 
 **Its opposite.** 32, The Gatekeeper — it decides who comes in and does not give a reason.
 
@@ -339,7 +344,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The first step already taken: a signed form, a booked slot.
 
-**The use and the remedy.** Getting a thing moving when a room is stuck. Direction is usually right; pace is usually the problem. In the next stalled room she takes the first step inside the week rather than waiting for the meeting to decide, and she says out loud that she has taken it, so nobody has to guess whether the thing has begun.
+**The use and the remedy.** Getting a thing moving when a room is stuck. Direction is usually right; pace is usually the problem. Her remedy is on the aftermath, not on finishing: she picks one thing she walked away from and tells the person it cost what happened.
 
 **Its opposite.** 12, The Steady Accumulator — it adds a small amount every week for years and is unmoved by hurry.
 
@@ -506,7 +511,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The seat she chose for someone else.
 
-**The use and the remedy.** Opening doors other people have to knock on, and making a room warm enough that something can happen in it. She says one unpopular thing this week, then stays in the room and does not fix it.
+**The use and the remedy.** Opening doors other people have to knock on, and making a room warm enough that something can happen in it. Her remedy is on being unimpressive: she lets one room be dull this week and does not rescue it. The people who stay for that are the ones she can build a life with.
 
 **Its opposite.** 04, The Signal Reader — it knows how a thing got said before the room does and holds the map.
 
@@ -552,7 +557,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** Her own body in the doorway.
 
-**The use and the remedy.** Courage in the moment of danger, and the willingness to move first when moving costs something. She asks one person this week what they want from her before lifting a finger for them, and lets someone protect her once without correcting how they do it.
+**The use and the remedy.** Courage in the moment of danger, and the willingness to move first when moving costs something. Before she steps in she asks one question: does this person want saving, or do they want company while they handle it. And she lets someone protect her once without correcting how they do it.
 
 **Its opposite.** 05, The Fair Witness — it weighs both sides from outside and does not move.
 
@@ -690,7 +695,7 @@ turns out to be swappable, say so rather than writing around it.
 
 **The object.** The wrong figure she stopped.
 
-**The use and the remedy.** Finding the error early, which is the cheapest form of quality there is and worth money wherever it is charged for. She leaves one small error in place this week and says nothing, then notes whether anyone dies.
+**The use and the remedy.** Finding the error early, which is the cheapest form of quality there is and worth money wherever it is charged for. The error she leaves is somebody else's: she lets one thing she did not make go out wrong this week and says nothing, then notes whether anybody dies.
 
 **Its opposite.** 15, The Quick Mind — it finishes nothing because the next thing arrived first.
 
