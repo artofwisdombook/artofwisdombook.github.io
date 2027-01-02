@@ -6386,3 +6386,24 @@ a read is the right one. Found this way on 2 Jan: en_m21 14 traits[10].f "small 
 "no no". A reported third, en_m42 11 traits[2].m, was NOT live: the served file hashes to 7808a4337869, not
 the 37ddb769 the report cited, and carries no "once once" anywhere. Check a defect report against the served
 bytes before changing anything.
+
+## The phrasal passive, and the measurement a rule change owes (2 Jan 2027, v711-v712)
+
+The passive rule saw "by you" only where nothing stood between the participle and it, so "gets taken in by
+you" was invisible: 0 hits in the 144 registers. A rule that sees the fault has to be measured over the tree
+BEFORE it lands, and the before-count reported with the after-count - a rule change reported only by its
+after-count cannot be audited, because nobody can tell whether it caught one cell or a hundred.
+
+Measured on this tree before the change (whole corpus, every content file): 0 register hits, 12 hits in the
+files the gate never checks - 7 in en_merge.json, 5 in rel.json. After allowing one optional particle
+(out|up|off|down|away|back|in|over|through|on|round|about) before "by you": 6 blocking register hits across 5
+files - en_m06 33 chals[5].m, en_m22 7 life.work.f, en_m23 7 life.work.f, en_m23 23 life.love.f, en_m53 30
+chals[4].m, en_m59 31 traits[0].f. The tree went red on purpose and stayed red until all eleven were rewritten
+active with the reader as subject (those six plus rel.json en.14.f[9], en.25.f[3], en.25.f[5], en.26.f[8],
+en.34.f[1]). v712 ships that: served scan of all 162 content files, 7 hits left, all in en_merge.json.
+
+Two of the eleven first drafts passed the passive rule and failed the coverage ratchet, which is the ratchet
+doing its job: en_m06 33 chals[5].m came out at 0.71 containment against her own column, and en_m59 31
+traits[0].f opened on his first four tokens ("You take back a"). Fixed by rewording, never by re-recording a
+baseline: "You will live ahead in a year not yet here while this one goes past." and "You take a wrong
+invitation back." A cell cannot be fixed by making it a copy of the other column.
