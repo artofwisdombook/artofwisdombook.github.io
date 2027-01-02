@@ -6330,3 +6330,24 @@ Every lane that writes to a served file does these three things and says so in i
   row can only tell you where to look, it goes in as a report and never as a block. Three measures tonight were wrong
   in the same direction: the 0.80 copy cut printing zero for weeks, the 72 distinct openings producing passives, and
   this one.
+
+## v707 (2 Jan 2027, in the tree, NOT shipped): the British class from the vocabulary, two prose cells, the re-record check
+
+- **The class is no longer a word list.** `tools/qa_british.py` walks every string at every depth of the 162
+  files under app/content, takes the 6,971 distinct words of 4+ letters (letters only; the same tokenizer on
+  the 53 served English files gives Main's 6,969 exactly - that is the calibration), and tests them against a
+  214-form US/UK pairing table (210 words, 4 compounds: check book -> checkbook). `--apply` converts raw text,
+  case preserved. `tools/qa_bookenglish.py` now imports that table instead of carrying its own regex, so the
+  gate and the converter cannot disagree about what British means. `/workspace/m41/spelling_pass.py` does too.
+- **v707 changed 30 fields in 17 files**: 29 substitutions in 28 fields (Main's 26-field list plus `dialling`
+  en_m02 24.detail.image.f and `spoilt` en_m22 23.detail.life.love.f, both found by the rule, both on the sheet
+  for him to strike), and two prose cells - en_m06 9.detail.traits[1].m to his sentence, en_merge 0-32.bridge.f
+  rebuilt as a second scene (table, workshop, a thing under a cloth) instead of a reword of his.
+- **`tools/qa_rerecord.py`**: every re-recorded cell in coverage_baseline.json now carries the old pair and the
+  new pair as text; the check applies the spelling map to the old pair and refuses unless map(old) == new on
+  both columns, and refuses a record whose new pair is no longer what the served file says. Calibrated on two
+  negatives (a rewrite hidden in the new pair; an old pair that is not the pair that was converted) - both
+  refused, exit 1. Three re-records read, three pass. It never writes the baseline.
+- **Gate at this tree**: pass, 144 registers at or below their v699 record, 0 worse; no problems file written.
+  Post-write served counts (53 English files, 134,502 fields): currency 0/0/0, spelling 0/0/0, UK money noun 12.
+- Sheet: /downloads/v707-fields.md. Awaiting Main's ship word; v706 (d3f1a07) is still what is live.

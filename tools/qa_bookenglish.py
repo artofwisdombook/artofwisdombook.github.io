@@ -41,15 +41,15 @@ UK_MONEY = re.compile(r"\b(?:one|two|three|four|five|ten|twenty)\s+notes?\b"
                       r"|\bnotes?\b[^.]{0,24}\b(?:wallet|purse)\b"
                       r"|\b(?:quid|tenner|fiver|dosh)\b", re.I)
 
-BRITISH = re.compile(r"""\b(
-    practis(?:e|es|ed|ing)|organis(?:e|es|ed|ing|ation)|recognis(?:e|es|ed|ing)|realis(?:e|es|ed|ing)|apologis(?:e|es|ed|ing)|criticis(?:e|es|ed|ing)|emphasis(?:e|es|ed|ing)
-  | colour\w*|favour(?:s|ed|ing|ite|ites|itism)?|behaviour\w*|flavour\w*|humour\w*|honour\w*|labour\w*|neighbour\w*
-  | rumour\w*|savour\w*|armour\w*|centre\w*|metre\w*|litre\w*|theatre\w*|fibre\w*
-  | licence|defence|offence|pretence|analyse\w*|paralyse\w*
-  | travell\w*|cancell\w*|counsell\w*|modell\w*|signall\w*|fuell\w*|labell\w*
-  | learnt|whilst|amongst|programme\w*|catalogue\w*|dialogue\w*|grey|jewellery
-  | fulfil|enrol|instalment|skilful|wilful|judgement|ageing
-)\b""", re.I | re.X)
+# THE SPELLING CLASS IS THE TABLE, NOT A LIST (Main, 2 Jan 06:41). A regex written by hand can only find
+# the forms its author thought of; four times tonight that was the whole failure. The class is now the
+# app's own vocabulary intersected with the US/UK pairing table in qa_british, so this file and the
+# converter cannot disagree about what British means. The table is printed with every count.
+sys.path.insert(0, HERE)
+from qa_british import TABLE as UK_WORDS, CTABLE as UK_COMPOUNDS  # noqa: E402
+
+SPELL_FORMS = sorted(list(UK_WORDS) + list(UK_COMPOUNDS), key=len, reverse=True)
+BRITISH = re.compile(r"\b(" + "|".join(re.escape(w) for w in SPELL_FORMS) + r")\b", re.I)
 SHE = re.compile(r"\b(she|her|hers|herself)\b", re.I)
 
 
@@ -127,6 +127,8 @@ def main():
                        if os.path.exists(os.path.join(CONTENT, f))]) if a.all else [])
     if not paths:
         ap.error("give a file or --all")
+    print("spelling table: %d British forms (%d single words, %d two-word compounds), imported from "
+          "tools/qa_british.py" % (len(UK_WORDS) + len(UK_COMPOUNDS), len(UK_WORDS), len(UK_COMPOUNDS)))
     tot = {"cur": [0, 0, 0], "brit": [0, 0, 0], "she": [0, 0, 0], "ukm": 0}
     byfield = {}
     for p in paths:

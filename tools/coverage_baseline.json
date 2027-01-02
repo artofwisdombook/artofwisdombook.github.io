@@ -111340,10 +111340,26 @@
 "traits 9[8]": 0.625,
 "traits 9[9]": 0.9
 },
+"note": "chals 1[1] re-recorded 2 Jan 2026 (Main's ruling, 2 Jan 05:58): her cell is the same sentence as at v699 - \"The number is what comes out of you, and the room hears a judgment.\" - and the bytes changed only in spelling. His cell's \"judgement\" became \"judgment\" in the book-English pass, so his cell now shares one more token with hers. The cell was not rewritten, so the baseline is re-recorded rather than the cell fixed.",
 "opening3": 418,
 "opening4": 303,
 "over": 786,
-"note": "chals 1[1] re-recorded 2 Jan 2026 (Main's ruling, 2 Jan 05:58): her cell is the same sentence as at v699 - \"The number is what comes out of you, and the room hears a judgment.\" - and the bytes changed only in spelling. His cell's \"judgement\" became \"judgment\" in the book-English pass, so his cell now shares one more token with hers. The cell was not rewritten, so the baseline is re-recorded rather than the cell fixed."
+"rerecords": [
+{
+"baseline_version": "aow-app-v699",
+"cell": "chals 1[1]",
+"new": {
+"f": "The number is what comes out of you, and the room hears a judgment.",
+"m": "The number goes out and the room hears a judgment."
+},
+"old": {
+"f": "The number is what comes out of you, and the room hears a judgment.",
+"m": "The number goes out and the room hears a judgement."
+},
+"recorded": "2 Jan 2027 (Main's ruling 2 Jan 05:58)",
+"why": "his cell's 'judgement' became 'judgment' in the book-English pass; her cell is the same sentence as at v699, so his cell now shares one more token with hers and containment rose 0.875 -> 0.8889. The cell was not rewritten."
+}
+]
 },
 "en_m18": {
 "containment": {
@@ -133858,10 +133874,40 @@
 "traits 9[8]": 0.7143,
 "traits 9[9]": 1.0
 },
+"note": "essence 6 and traits 6[2] re-recorded 2 Jan 2026 (Main's ruling on en_m17, 2 Jan 05:58: same cell, bytes changed only in spelling). Her cells are byte-identical to v705; his said \"towards\" and now says \"toward\" in the book-English spelling pass, so his cell shares the word with hers and containment rose 0.7857 -> 0.8571 and 0.75 -> 0.875. The cells were not rewritten.",
 "opening3": 235,
 "opening4": 193,
 "over": 813,
-"note": "essence 6 and traits 6[2] re-recorded 2 Jan 2026 (Main's ruling on en_m17, 2 Jan 05:58: same cell, bytes changed only in spelling). Her cells are byte-identical to v705; his said \"towards\" and now says \"toward\" in the book-English spelling pass, so his cell shares the word with hers and containment rose 0.7857 -> 0.8571 and 0.75 -> 0.875. The cells were not rewritten."
+"rerecords": [
+{
+"baseline_version": "aow-app-v699",
+"cell": "essence 6",
+"new": {
+"f": "You can turn a room toward the harder choice, and you know what it costs.",
+"m": "You can move a room toward the harder choice and you know what that costs."
+},
+"old": {
+"f": "You can turn a room toward the harder choice, and you know what it costs.",
+"m": "You can move a room towards the harder choice and you know what that costs."
+},
+"recorded": "2 Jan 2027 (Main's ruling on en_m17, 2 Jan 05:58: same cell, bytes changed only in spelling)",
+"why": "his cell said 'towards' and now says 'toward' in the book-English pass; her cell is byte-identical to v699, so containment rose 0.7857 -> 0.8571."
+},
+{
+"baseline_version": "aow-app-v699",
+"cell": "traits 6[2]",
+"new": {
+"f": "You can push a room toward the choice that is harder.",
+"m": "You can move a room toward the harder choice."
+},
+"old": {
+"f": "You can push a room toward the choice that is harder.",
+"m": "You can move a room towards the harder choice."
+},
+"recorded": "2 Jan 2027 (Main's ruling on en_m17, 2 Jan 05:58: same cell, bytes changed only in spelling)",
+"why": "his cell said 'towards' and now says 'toward' in the book-English pass; her cell is byte-identical to v699, so containment rose 0.75 -> 0.875."
+}
+]
 },
 "en_m53": {
 "containment": {
