@@ -1597,23 +1597,62 @@ def main():
     except (OSError, json.JSONDecodeError):
         wd_base = {}
     wd_got = qa_wholedup.survey()
+    # A CARD BEING WORKED ON IS THE ONE CARD WE CAN MAKE RIGHT AT NO COST (Main, 2 Jan 11:10). New-only
+    # blocking stays, and a CARRIED repeat no longer passes when it sits on a card this tree touches: the
+    # card is open anyway, a reader is most likely looking at it because it just changed, and the lane is
+    # already in the file. Over the her-column job every card gets touched and comes out clean, so this
+    # converges on the whole corpus without freezing it, and it never makes a card worse.
+    wd_touched = {}
+    try:
+        _changed = subprocess.run(["git", "diff", "--name-only", "HEAD", "--", "app/content"],
+                                  cwd=common.ROOT, capture_output=True, text=True, timeout=20).stdout.split()
+        for _rel in _changed:
+            _m = re.match(r"^app/content/(en|ar|arz)_m(\d+)\.json$", _rel)
+            if not _m:
+                continue
+            _name = "%s_m%02d" % (_m.group(1), int(_m.group(2)))
+            _head = subprocess.run(["git", "show", "HEAD:%s" % _rel], cwd=common.ROOT,
+                                   capture_output=True, text=True, timeout=20)
+            if _head.returncode != 0:
+                continue
+            try:
+                _old = json.loads(_head.stdout)
+            except ValueError:
+                continue
+            _now = files.get((_m.group(1), int(_m.group(2)))) or {}
+            wd_touched[_name] = {str(k) for k in set(list(_old) + list(_now))
+                                 if (_old.get(str(k)) or None) != (_now.get(str(k)) or None)}
+    except (OSError, subprocess.SubprocessError):
+        wd_touched = {}
     wd_new = 0
     wd_carried = 0
     wd_cross = 0
+    wd_open = 0
     for name in sorted(wd_got):
         for g, dups in sorted(wd_got[name].items()):
             carried = (wd_base.get(name, {}).get(g) or {})
             for s in sorted(dups):
-                if s in carried:
-                    wd_carried += 1
-                elif len(qa_wholedup.decans_of(dups[s])) > 1:
+                decs = qa_wholedup.decans_of(dups[s])
+                if len(decs) > 1:
                     wd_cross += 1   # reported, never blocking: a reader only ever sees one decan
+                    continue
+                if s in carried:
+                    _open = decs & wd_touched.get(name, set())
+                    if not _open:
+                        wd_carried += 1
+                        continue
+                    wd_open += 1
+                    problems.append("%s %s: the same sentence in two slots on a CARD TOUCHED IN THIS TREE "
+                                    "(carried, not new) - %r at %s. The card is open anyway; fix it in this "
+                                    "patch" % (name, g, s[:60], ", ".join(dups[s][:3])))
                 else:
                     wd_new += 1
                     problems.append("%s %s: the same sentence in two slots - %r at %s"
                                     % (name, g, s[:60], ", ".join(dups[s][:3])))
-    print("whole-file repeats: the same sentence in two slots of one column - %d new same-decan (blocking), "
-          "%d cross-decan (reported), %d carried" % (wd_new, wd_cross, wd_carried))
+    print("whole-file repeats: the same sentence in two slots of one column - LOWER IS BETTER - %d new "
+          "same-decan (blocking), %d carried on a card this tree touches (blocking), %d carried elsewhere "
+          "(baseline tools/wholedup_baseline.json), %d cross-decan (reported only)" % (
+              wd_new, wd_open, wd_carried, wd_cross))
     ld = qa_leafdice.survey()
     print("  BOUNDARY, written down because every '0 of N' is read against it: this row does NOT block. The gate's "
           "only dice ceiling is lifetrait at %.2f, on the STRICT cut, and a cell AT the ceiling blocks (a value "
