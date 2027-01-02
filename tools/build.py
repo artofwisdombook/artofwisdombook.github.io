@@ -1894,6 +1894,69 @@ def main():
                      len(_rw_toward) + len(_rw_opening), len(_rw_toward),
                      ", ".join(sorted(_rw_toward)[:6]) or "none", len(_rw_opening),
                      ", ".join(sorted(_rw_opening)[:6]) or "none"))
+    # THE ACTOR LEAVING THE SENTENCE (Main, 2 Jan 11:25). A register can cut its containment by re-voicing her
+    # column from "she does X" into "X is done", because an impersonal passive cannot share his words - it is
+    # no longer a sentence about a person doing something. ar_m52 bought 484 cells of containment that way in
+    # fifteen of twenty-five cards, and no row in this file would have said so. So the shape is counted per
+    # register, per column, beside the containment number it flatters, and THE RULE IS: if containment fell and
+    # this count ROSE, the patch is refused. Measured the way the read that found it was done: a definite noun
+    # opening followed by a passive verb with the agent dropped, and separately the literal passive with
+    # "by you" (منك), which the standing passive rule already forbids in English.
+    _pas_rows = []
+    _pas_block = []
+    for (_l2, _c2) in sorted(files):
+        if _l2 not in ("ar", "arz"):
+            continue
+        _nm2 = "%s_m%02d" % (_l2, _c2)
+        _now_d = files[(_l2, _c2)]
+        _old_d = {}
+        try:
+            _h = subprocess.run(["git", "show", "%s:app/content/%s.json" % (_since, _nm2)], cwd=common.ROOT,
+                                capture_output=True, text=True, timeout=20)
+            if _h.returncode == 0:
+                _old_d = json.loads(_h.stdout)
+        except (OSError, subprocess.SubprocessError, ValueError):
+            _old_d = {}
+
+        def _pas_shape(DD, g):
+            imp = 0
+            byyou = 0
+            for _dk in [k for k in DD if str(k).isdigit()]:
+                _t = ((((DD[_dk] or {}).get("detail") or {}).get("essence") or {}).get(g) or "").strip()
+                if not _t:
+                    continue
+                _first = _t.split()[0]
+                if _first.startswith("\u0627\u0644") and re.search(r"(^|\s)[\u064a\u062a]\u064f", _t):
+                    imp += 1
+                    if "\u0645\u0646\u0643" in _t:
+                        byyou += 1
+            return imp, byyou
+
+        for _g in ("f", "m"):
+            _n_imp, _n_by = _pas_shape(_now_d, _g)
+            _o_imp, _o_by = _pas_shape(_old_d, _g) if _old_d else (0, 0)
+            _rec2 = _cov_files.get(_nm2) or {}
+            _cov_now = sum(1 for v, a, b in qa_leafdice.coverage_detail(_now_d, _l2).values() if v >= 0.60)
+            _cov_then = int(_rec2.get("over", _cov_now))
+            _pas_rows.append("%s|%s her %d/%d his %d/%d" % (_nm2, _g, _n_imp, _o_imp, _n_by, _o_by))
+            if _g == "f" and _old_d and _n_imp > _o_imp and _cov_now < _cov_then:
+                # TWO NUMBERS, NO CAUSE. They moved together; why is not this row's to say. A row that hands
+                # over a theory dressed as a finding is how a good rebuild gets thrown away (Main, 2 Jan 11:27).
+                _pas_block.append("%s: HER column went from %d to %d impersonal passive essences while "
+                                  "containment went from %d to %d cells over 0.60. Both numbers moved and THE "
+                                  "CAUSE IS NOT ESTABLISHED HERE - a passive cannot share his words, but a "
+                                  "rebuild with the actor in the sentence can also cut containment, and ar_m52 "
+                                  "did exactly that after its passives were repaired. So this is refused as an "
+                                  "unexplained move, not as a proven cause: the lane says what the passives are "
+                                  "doing in these cards, or gives the actor back" % (
+                                      _nm2, _o_imp, _n_imp, _cov_then, _cov_now))
+    _pas_risen = [r for r in _pas_rows if r.split()[2] != "her"]
+    print("impersonal passives (Arabic registers): %d register-column pair(s) counted, %d refused as an "
+          "unexplained move - LOWER IS BETTER; a containment FALL beside a passive RISE is reported with both "
+          "numbers and no cause"
+          % (len(_pas_rows), len(_pas_block)))
+    for _b in _pas_block:
+        problems.append(_b)
     print("coverage ratchet against tools/coverage_baseline.json (the v699 record): %d register(s) at or "
           "below their record, %d worse (refused). LOWER IS BETTER on both numbers: cells over containment "
           "0.60 and opening at four tokens are cells where his sentence survives in hers, so a FALL is the "
