@@ -6623,3 +6623,13 @@ is the window.DATA line. Any edit inside it produces a diff of about 1.49 MB, be
 the whole line twice plus context; edits outside it cost about 700 bytes. Six of the last seven commits
 that touched the file paid the full blob. The cost is not growing, it is already at the ceiling, and it
 stays there until DATA moves out of the HTML.
+
+## A version bump is not bookkeeping (2 Jan 2027)
+
+A one-line app fix pushed without bumping `app/sw.js` is live on the server and invisible to the
+readers who need it most: a phone that already cached the old page keeps serving the old page.
+Bumping to a number *below* the live one is the same failure from the other side - readers with the
+newer service worker are handed the older page. So: read `app/sw.js` from the tree AND from the
+served app before choosing the next number, and never assume the tree is the live version. On
+2 Jan 2027 a task agent's tree was 90 versions behind (v628 against v716) and a patch built on it
+would have applied cleanly and reverted ninety versions of content.
