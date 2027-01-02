@@ -6296,3 +6296,20 @@ Every lane that writes to a served file does these three things and says so in i
 - BY BUCKET: of the 37 pre-brief rebuilt registers, 15 share the bridge at 36 of 36 (41 per cent); of the 4
   current-brief registers, 0; of the 20 never-rebuilt, 0. So the shared bridge is not a property of old registers -
   it is a property of ENGLISH REBUILDS in two blocks, m00-m04 and m46-m59.
+
+## 2 Jan 05:23 - names in the gate, relations reported: two statuses, on purpose
+
+- qa_names.py finds four classes in a served reading: NAME (a person), PLACE (a town), WEEKDAY ("on Thursdays"),
+  RELATION ("your sister"). Found from the live app, not from a measure - a woman's 1968 card told her to go and tell
+  Kamal. Totals on the 2 Jan bytes, English, name field excluded, both columns: RELATION 2,652, WEEKDAY 2,008, NAME
+  321, PLACE 4. 3,395 of the 4,985 are in her column. Worst registers by total: en_m24 434, en_m25 361, en_m23 323,
+  en_m11 251, en_m14 233, en_m41 218.
+- TWO STATUSES (Main, 2 Jan 05:38). NAMES AND PLACES BLOCK, at zero new against tools/names_baseline.json - there is
+  no legitimate case for a reading to name a person the reader has never met. RELATIONS AND WEEKDAYS REPORT ONLY: a
+  relation is sometimes the card's own work, and a number that cannot tell a legitimate relation from an assumed one
+  must not be able to fail a register.
+- Gate line now: "names: BLOCKING at zero new - named people and places 325 (blocking), 325 carried; relations and
+  weekdays 4660 REPORTED ONLY".
+- NEXT: one register end to end - en_m24, all 434 hits, all four classes - and three numbers back to Main: how many
+  were real faults once read, how many were legitimate and left alone, and how long it took. The size of the class
+  and the cost per register come from those three numbers, not from a raw count.

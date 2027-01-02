@@ -1944,6 +1944,50 @@ def main():
             print("    %s: %d over 0.60 (baseline %d), %d shared (baseline %d), worst symmetric %.2f"
                   % _r)
 
+    # NAMES AND PLACES (2 Jan 05:36, Main): a named person or a town in a reading is a stranger in the room, and
+    # there is no legitimate case for it, so the answer is not a threshold but ZERO. Found from the live app, not
+    # from a measure - a woman's 1968 card told her to go and tell Kamal. Blocking above tools/names_baseline.json,
+    # taken on the served bytes BEFORE the row existed.
+    # RELATIONS AND WEEKDAYS ARE A DIFFERENT STATUS ON PURPOSE (Main, 2 Jan 05:38): a relation is sometimes the
+    # card's own work and a cell that needs a second person may say "the person who was there"; a week can be named
+    # without a weekday and usually should be, but not always. A number that cannot tell a legitimate relation from
+    # an assumed one must not be able to fail a register, so those two classes REPORT and never block.
+    try:
+        import qa_names
+        _nm_base = (common.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "names_baseline.json"))
+                    or {}).get("registers") or {}
+        _nm_new = _nm_carried = _nm_gate_total = _nm_report_total = 0
+        _nm_rows = []
+        for (_lang, _cy), _data in sorted(files.items()):
+            if _lang != "en":
+                continue
+            _n = "%s_m%02d" % (_lang, _cy)
+            _hits = qa_names.scan(_data, _lang)
+            if not _hits:
+                continue
+            _kinds = collections.Counter(h[0] for h in _hits)
+            _gate_hits = _kinds.get("NAME", 0) + _kinds.get("PLACE", 0)
+            _report_hits = _kinds.get("RELATION", 0) + _kinds.get("WEEKDAY", 0)
+            _base_kinds = ((_nm_base.get(_n) or {}).get("by_kind") or {})
+            _b = _base_kinds.get("NAME", 0) + _base_kinds.get("PLACE", 0)
+            _nm_gate_total += _gate_hits
+            _nm_report_total += _report_hits
+            _nm_carried += min(_gate_hits, _b)
+            if _gate_hits or _report_hits:
+                _nm_rows.append((_n, _gate_hits, _b, _report_hits))
+            if _gate_hits > _b:
+                _nm_new += 1
+                _first = [h for h in _hits if h[0] in ("NAME", "PLACE")][0]
+                problems.append("%s: %d name/place hit(s), baseline %d - first: %r"
+                                % (_n, _gate_hits, _b, _first[5][:70]))
+        print("names: BLOCKING at zero new - named people and places %d (blocking), %d carried against the 2 Jan "
+              "baseline; relations and weekdays %d REPORTED ONLY (a relation is sometimes the card's work, so that "
+              "number must not be able to fail a register)%s"
+              % (_nm_gate_total, _nm_carried, _nm_report_total,
+                 (" | " + " ".join("%s %d/%d +%d reported" % r for r in sorted(_nm_rows, key=lambda r: -(r[1] + r[3]))[:8])) if _nm_rows else ""))
+    except ImportError:
+        print("names: qa_names not importable - row skipped")
+
     # BRIDGES (30 Dec): reported, never blocking. A bridge shared by both columns is the signature
     # of the coverage-campaign years, not a cause of anything - the twenty years at 36 of 36 are
     # exactly 1969-1988 and every modern year differs. Counted here so it stops being rediscovered.
