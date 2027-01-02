@@ -6374,3 +6374,15 @@ Every lane that writes to a served file does these three things and says so in i
   grovelling, reorganises in both columns of en_merge.
 - Gate at ship: pass, 144 registers at or below their v699 record, 0 worse. Served digest: aow-app-v708,
   53 files byte-identical, currency 0 (symbols in), spelling 0, UK money noun 12.
+
+## The doubled word (2 Jan 2027, v710)
+
+A doubled word is invisible to every measure we run: the spelling class, the vocabulary class, the currency
+class and the coverage dice all walked these files and none of them can see it, because "once once" is two
+real words. The only instrument that finds it is a read. So the read happens and the pattern does not:
+a pattern over the 53 English files gives 32 hits, and most are legitimate - "tell you you are", "the will
+will come", the Arabic emphatics (طوبة طوبة, خطوة خطوة) - which is why a pattern here is a bad instrument and
+a read is the right one. Found this way on 2 Jan: en_m21 14 traits[10].f "small small", en_m23 7 chals[1].f
+"no no". A reported third, en_m42 11 traits[2].m, was NOT live: the served file hashes to 7808a4337869, not
+the 37ddb769 the report cited, and carries no "once once" anywhere. Check a defect report against the served
+bytes before changing anything.
