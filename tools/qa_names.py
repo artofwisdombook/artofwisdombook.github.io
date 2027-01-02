@@ -77,6 +77,8 @@ def scan(data, lang, words=None):
                     continue
                 if base in ALLOW or base in words or base in MONTHS or base in DAYS:
                     continue
+                if base.endswith("s") and (base[:-1] in MONTHS or base[:-3] + "y" in MONTHS):
+                    continue      # "eleven Januaries" is a month, not a person
                 kind = "PLACE" if base in PLACES else "NAME"
                 hits.append((kind, t, decan, g, field, text.strip()))
     return hits
