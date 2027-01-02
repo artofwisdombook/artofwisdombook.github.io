@@ -6510,3 +6510,14 @@ three cells at a mean of 0.59 and 0.57 sharing two content words - a decan carry
 material. A block lift is a block, not a report: the patch goes back to its lane and the tree stays
 green. The reaction flag did move the way the lane said (chals ar 855 -> 797), so the pass is real
 work; it is the cross-decan lift that has to be answered first.
+
+## The self-copy: one column of one decan repeating itself (2 Jan 2027, v716 tools)
+
+en_m00's his boosts[0] was verbatim his own traits[3]. Every duplicate check we own sits on a boundary
+this fault is inside of: qa_dups compares his against hers inside a decan and a line against other
+decans inside a file, qa_dup compares a draft against a reference year, qa_actscreen compares her cell
+against his. None compares one column of one decan with itself across sections.
+
+tools/qa_selfcopy.py does, as a report and never a gate (a section may legitimately restate the card's
+own act). At v716: 93 self-copies in 20 of the 144 registers, worst arz_m20 12, en_m58 12, ar_m20 11,
+en_m20 10, en_m04 7, en_m19 6. en_m00 reads zero now that the writer's pass has landed.
