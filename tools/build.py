@@ -1813,7 +1813,13 @@ def main():
             continue
         det = qa_leafdice.coverage_detail(data, lang)
         over = sum(1 for v, a, b in det.values() if v >= 0.60)
-        op4 = sum(1 for v, a, b in det.values() if b)
+        # THE LABEL WAS WRONG AND THE LANE CAUGHT IT (Main, 2 Jan 11:28). det carries two opening numbers: a is
+        # the four-token run (OPEN_BLOCK) and b is the three-token run (OPEN_REPORT), and this row read b while
+        # calling it four. The lane's cut said four = 0 and three = 10 on the same file and both were right.
+        # So the two are now separate: op4 is the true four-token count, op3 the three-token one the baseline
+        # has always recorded, and the row says which is which.
+        op4 = sum(1 for v, a, b in det.values() if a)
+        op3 = sum(1 for v, a, b in det.values() if b)
         worse_cells = [k for k, (v, a, b) in det.items()
                        if v >= 0.60 and round(v, 4) > round(float((rec.get("containment") or {}).get(k, -1)), 4) + 1e-9]
         # A REWRITTEN CARD IS RATCHETED ON THE REGISTER TOTAL, NOT CELL BY CELL (Main, 2 Jan 11:16). When a
@@ -1873,13 +1879,15 @@ def main():
                     continue
                 _keep2.append(_k)
             worse_cells = _keep2
-        if over > int(rec.get("over", 0)) or op4 > int(rec.get("opening4", 0)) or worse_cells:
+        if over > int(rec.get("over", 0)) or op3 > int(rec.get("opening4", 0)) or worse_cells:
             _cov_worse += 1
             problems.append("%s: coverage rose on a measure where LOWER IS BETTER (baseline "
                             "tools/coverage_baseline.json, the v699 record) - cells over 0.60: %d now vs %d "
-                            "recorded; opening at four: %d now vs %d recorded; %d cell(s) ROSE and %d FELL "
+                            "recorded; opening at THREE tokens: %d now vs %d recorded (the baseline's "
+                            "opening4 key holds the three-token count - it was mislabelled four until 2 Jan "
+                            "11:28); opening at four: %d now; %d cell(s) ROSE and %d FELL "
                             "of %d: rose %s" % (
-                                name, over, int(rec.get("over", 0)), op4, int(rec.get("opening4", 0)),
+                                name, over, int(rec.get("over", 0)), op3, int(rec.get("opening4", 0)), op4,
                                 len(worse_cells), _improved, len(det),
                                 ", ".join(sorted(worse_cells)[:6]))
                             + ((" [%s taken from the sheet, correct by design and not counted]"
