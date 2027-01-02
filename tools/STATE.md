@@ -6231,3 +6231,21 @@ Every lane that writes to a served file does these three things and says so in i
    the set of paths that changed and nothing else in it.
 3. A PATCH THAT REPRODUCES THE BYTES - applying the change to a fresh clone of the served file produces the same
    sha256 as the file being handed over.
+
+## 2 Jan 05:10 - use and cost measured: NOT clean, and one register carries all of it
+
+- SCOPE: 15 files carry detail.use and detail.cost (the rebuilt ones). 72 cells per file, 1,080 in total.
+- AT THE CUT THE BOOK USES FOR CELLS (0.60, his coverage inside hers): 24 of the 1,080 over. en_m40 21, ar_m40 2,
+  arz_m40 1. Every other register 0. The worst is en_m40 use d29 at 0.77, then d21 at 0.73 and d34 at 0.72.
+- AT THE USECOPY ROW'S OWN THRESHOLD (0.80, symmetric multiset dice): 0 same-index, 0 cross, in all 15 files. The row
+  has not been reporting a clean book, it has been reporting a threshold a paragraph cannot reach: en_m40 d29 is his
+  paragraph reworked, and it scores 0.76 symmetric. Nothing that is not a word-for-word copy reaches 0.80 at
+  paragraph length.
+- VERBATIM SENTENCES SHARED BETWEEN HIS AND HER USE/COST PARAGRAPHS (7 words or more): en_m40 13 sentences across
+  10 decans, ar_m40 2, arz_m40 2, en_m19 2. Nothing in the other 11 files. The identical-cell check compares whole
+  cells for equality, so a shared sentence inside two different paragraphs is invisible to it.
+- WHAT IT LOOKS LIKE, en_m40 d29: his use ends "You are so good at the version everyone can live with that you end up
+  with a settlement nobody wanted." and hers ends with the same sentence word for word, with the middle of the
+  paragraph reworked. That is the mirror at paragraph scale, in all three registers at d21 and d29.
+- NEXT: an instrument fix with a baseline taken before it - the row blocks at the cut the cells use, with a per-file
+  baseline so the 24 are carried as debt and no new one can appear. Not done yet; Main rules on it.
