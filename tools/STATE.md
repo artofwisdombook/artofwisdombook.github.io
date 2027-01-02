@@ -6633,3 +6633,17 @@ newer service worker are handed the older page. So: read `app/sw.js` from the tr
 served app before choosing the next number, and never assume the tree is the live version. On
 2 Jan 2027 a task agent's tree was 90 versions behind (v628 against v716) and a patch built on it
 would have applied cleanly and reverted ninety versions of content.
+
+## Every count goes out with its field and its scope (2 Jan 2027)
+
+EVERY COUNT GOES OUT WITH ITS FIELD AND ITS SCOPE BESIDE IT. "76 identical cells in ar_m52, traits 65 /
+chals 6 / bridge 5" is a number. "76" is a rumour.
+
+The same fault arrived three times in one night: 818 and 827 were the wider reaction net and the verdict
+subclass; 3,371 identical cells were all fields while the gate's 7 was the chals field of one file; and
+ar_m52's 76 was read as 7 by the gate (chals only) and as 36 by a lane (a narrower range again). Three
+true numbers, three scopes, and the person reading them cannot tell which is which unless the sentence
+carries the field and the scope.
+
+Also measured: exact string equality finds 3,331 identical cells corpus-wide and the normalised row
+finds 3,371 - normalising finds MORE, which is what it should do. The row is not undercounting.
