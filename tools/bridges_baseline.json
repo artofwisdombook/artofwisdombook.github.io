@@ -1,0 +1,181 @@
+{
+ "note": "shared-bridge baseline, taken 2 Jan 2027 on the served bytes BEFORE the row was made blocking (Main, 2 Jan 05:16), measured the way the row measures it - common.norm, not byte equality. A register whose her bridge is his is not a register with a fault in it, it is a register where her second card does not exist yet. 18 English registers share it at 36 of 36. Carried; a NEW shared bridge blocks.",
+ "registers": {
+  "ar_m00": {
+   "same": 1,
+   "total": 36
+  },
+  "ar_m04": {
+   "same": 2,
+   "total": 36
+  },
+  "ar_m47": {
+   "same": 9,
+   "total": 36
+  },
+  "ar_m48": {
+   "same": 28,
+   "total": 36
+  },
+  "ar_m50": {
+   "same": 7,
+   "total": 36
+  },
+  "ar_m51": {
+   "same": 4,
+   "total": 36
+  },
+  "ar_m52": {
+   "same": 5,
+   "total": 36
+  },
+  "ar_m55": {
+   "same": 1,
+   "total": 36
+  },
+  "ar_m56": {
+   "same": 16,
+   "total": 36
+  },
+  "ar_m57": {
+   "same": 2,
+   "total": 36
+  },
+  "ar_m58": {
+   "same": 4,
+   "total": 36
+  },
+  "ar_m59": {
+   "same": 12,
+   "total": 36
+  },
+  "arz_m03": {
+   "same": 1,
+   "total": 36
+  },
+  "arz_m04": {
+   "same": 2,
+   "total": 36
+  },
+  "arz_m47": {
+   "same": 5,
+   "total": 36
+  },
+  "arz_m48": {
+   "same": 28,
+   "total": 36
+  },
+  "arz_m50": {
+   "same": 6,
+   "total": 36
+  },
+  "arz_m51": {
+   "same": 4,
+   "total": 36
+  },
+  "arz_m52": {
+   "same": 2,
+   "total": 36
+  },
+  "arz_m55": {
+   "same": 7,
+   "total": 36
+  },
+  "arz_m56": {
+   "same": 14,
+   "total": 36
+  },
+  "arz_m57": {
+   "same": 1,
+   "total": 36
+  },
+  "arz_m58": {
+   "same": 2,
+   "total": 36
+  },
+  "arz_m59": {
+   "same": 12,
+   "total": 36
+  },
+  "en_m00": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m01": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m02": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m03": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m04": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m18": {
+   "same": 17,
+   "total": 36
+  },
+  "en_m46": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m47": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m48": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m49": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m50": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m51": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m52": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m53": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m54": {
+   "same": 31,
+   "total": 36
+  },
+  "en_m55": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m56": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m57": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m58": {
+   "same": 36,
+   "total": 36
+  },
+  "en_m59": {
+   "same": 36,
+   "total": 36
+  }
+ }
+}

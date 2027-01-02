@@ -6283,3 +6283,16 @@ Every lane that writes to a served file does these three things and says so in i
   en_m06 154, en_m45 52, ar_m44 339, arz_m45 314. It does NOT separate rebuilt registers from un-rebuilt ones -
   en_m42 is certified and carries more than en_m44 - so it is a drift map for a person to read, not a verdict, the
   same family as every other borrowed-material row.
+
+## 2 Jan 05:18 - shared bridges: a missing card, now carried and blocking on new
+
+- THE ROW WAS PRINTING AND NOBODY WAS READING IT. 18 registers have her bridge byte-identical to his at all 36
+  decans and every one is English: en_m00 to m04, en_m46 to m53, en_m55 to m59. en_m54 is 31 of 36, en_m18 17 of 36.
+  A shared bridge is not a copied line inside a card - it is a register where her second card does not exist yet.
+- tools/bridges_baseline.json taken on the served bytes BEFORE the row changed, measured the way the row measures it
+  (common.norm, not byte equality - the first pass at this baseline used byte equality and reported four false new
+  ones): 44 registers carry some shared bridge, 871 decans in total, 18 of them at 36 of 36. The row now blocks a NEW
+  shared bridge and prints the carried count on every run.
+- BY BUCKET: of the 37 pre-brief rebuilt registers, 15 share the bridge at 36 of 36 (41 per cent); of the 4
+  current-brief registers, 0; of the 20 never-rebuilt, 0. So the shared bridge is not a property of old registers -
+  it is a property of ENGLISH REBUILDS in two blocks, m00-m04 and m46-m59.
