@@ -1,7 +1,7 @@
 {
  "files": {
   "app/content/ar_animals.json": "43a98c340982d1580fa88ce6093eb885e124923c7e128f33152e15acfe269c55",
-  "app/content/ar_decans.json": "b1466cd005632ca7e553dae5ae52d36af398bdc5a3c0d6478b6021afd16e7f5e",
+  "app/content/ar_decans.json": "cc84a4c8439d46a1dfe58cf8fb20b56008ee79e9b0e00ab75c2c9931da113cec",
   "app/content/ar_m00.json": "57e398b04cb601da0da376060f565ab912babeadc4c86316838fb9e851dd35f2",
   "app/content/ar_m01.json": "dd210951827be6e0a7716487eb955c8675480d812903bd34423f222006773974",
   "app/content/ar_m02.json": "14d13b709ac2475f2c022397c333cf22f3eadcb8e4fdde15c7b4fe2b51f8254a",
@@ -52,7 +52,7 @@
   "app/content/ar_m59.json": "28337701f88287c473f8ce9494669d514d8b42e62e20457169c64ca26cb54095",
   "app/content/ar_merge.json": "cca7334522fe334b05a669cf1b54bb07cd20601d9116df2e858afe4007a6c04c",
   "app/content/arz_animals.json": "0e68d7ca01482378a4ddef51057ae9b93df1189562c806622de06fc2c778e017",
-  "app/content/arz_decans.json": "b04de5430e1ebcf35c89e0e2a5442369098ec54b98e00e1a911980adeb44ed49",
+  "app/content/arz_decans.json": "879e2ad3e8e72859ddbb6b788145973f4f3ac09fa18cc04d7c559a5acf999f2b",
   "app/content/arz_m00.json": "da058339d03037278838c668ed6817336ce89a1235698b1be46016c254fad9ed",
   "app/content/arz_m01.json": "341c009a066cbdb45e9e327a8842dd95ffdf7e9c79f97f27620e33bdb4c508d6",
   "app/content/arz_m02.json": "1206809b42c73ffd2f9014df6dc64cd20f2ded09038f8f64da7248e822ec3a4d",
@@ -112,7 +112,7 @@
   "app/content/en_m03.json": "46a4b2ca846c398806d1cded48800eddcf5fb82e269642232caeb96e2013f614",
   "app/content/en_m04.json": "e9fb79ce09dcdbc784c78cadb6e453b8a729aef1125193618a18553894b9ca79",
   "app/content/en_m05.json": "798f59f992e7762dd344f4425bd84608766b6fb4598641a7dc0f9b03d58382c5",
-  "app/content/en_m06.json": "a34a816e850f10adce53befebed36fef9a494a0527c2beb4ab75bc99ace1efdb",
+  "app/content/en_m06.json": "36299f7243e7de9c25a317bacd1539cf58d814ece31885dd54bb2ecb8b44a2cc",
   "app/content/en_m07.json": "d781864b66a7f88d5541f51c4ae3a76c68d026fb68977fe16442a88a6b98a5f5",
   "app/content/en_m08.json": "f0410d7ef0a698e7d0700be09d3141177e47fbc992562336fb16aadef16df7d9",
   "app/content/en_m09.json": "f2f1fd8261927089124c71d2ebfbc6c141d643de33757f4adc33ac8a594549c9",
@@ -162,7 +162,7 @@
   "app/content/library_decans_en.json": "04a3950dbd596d1c4011dd16cbc3a27969948e76c04cc8958b929dfb0059f026",
   "app/content/rel.json": "c15156b54a117c05993d9240c9a39301af400d7edb045687f9b729433c9fa3d1",
   "app/index.html": "8332aaf9469b627764e426844c04ee969b05426c6d457d1ac5295fdd35db4e5e",
-  "app/sw.js": "48419721a07364424fc95d8afd340eb16e08d9cc7bfba15bc7e18a28c465a577",
+  "app/sw.js": "b9b36a11c45699805d6cf7e97f028a95714a2885c74fd69340aefd686a115a25",
   "out/content/ar_m0.json": "57e398b04cb601da0da376060f565ab912babeadc4c86316838fb9e851dd35f2",
   "out/content/ar_m1.json": "dd210951827be6e0a7716487eb955c8675480d812903bd34423f222006773974",
   "out/content/ar_m10.json": "c2d4e73cbf48559f6573e55e6daea9922d120a3fcbce59df987bc62695d56609",
@@ -304,10 +304,10 @@
   "out/content/en_m57.json": "c7609a359fc530c0cbc78b9489c1a110b325e5036fae3fbd4df4a5ec1a0eddd6",
   "out/content/en_m58.json": "86552da41850fcacdf7f005e5f2ea745efd95a00fc1ed50856ecac5dff52579a",
   "out/content/en_m59.json": "9588e96528c3eaf1cf1da12275055b6d63318d1bc6f20027cd640e9336aed875",
-  "out/content/en_m6.json": "a34a816e850f10adce53befebed36fef9a494a0527c2beb4ab75bc99ace1efdb",
+  "out/content/en_m6.json": "36299f7243e7de9c25a317bacd1539cf58d814ece31885dd54bb2ecb8b44a2cc",
   "out/content/en_m7.json": "d781864b66a7f88d5541f51c4ae3a76c68d026fb68977fe16442a88a6b98a5f5",
   "out/content/en_m8.json": "f0410d7ef0a698e7d0700be09d3141177e47fbc992562336fb16aadef16df7d9",
   "out/content/en_m9.json": "f2f1fd8261927089124c71d2ebfbc6c141d643de33757f4adc33ac8a594549c9"
  },
- "version": "aow-app-v738"
+ "version": "aow-app-v739"
 }
