@@ -85,7 +85,7 @@
      "f": "The borrowing will cover what you lent."
     },
     {
-     "m": "A slow queue will find you.",
+     "m": "A slow line will find you.",
      "f": "Learning to look before you answer will be slow."
     }
    ],
@@ -1388,7 +1388,7 @@
  "7": {
   "name": {
    "m": "Breaking The Line",
-   "f": "The Front Of The Clinic Queue"
+   "f": "At The Front Of The Clinic Line"
   },
   "bridge": {
    "m": "The line is the thing you cannot stand. Waiting feels like a waste. You find the gap. Somebody behind you says nothing.",
@@ -1396,12 +1396,12 @@
   },
   "detail": {
    "image": {
-    "m": "A man at the front of a queue he did not join.",
-    "f": "A woman at the front of a queue, half turned."
+    "m": "A man at the front of a line he did not join.",
+    "f": "A woman at the front of a line, half turned."
    },
    "traits": [
     {
-     "m": "You look for the gap in the queue.",
+     "m": "You look for the gap in the line.",
      "f": "You go to the front at the clinic."
     },
     {
@@ -1410,7 +1410,7 @@
     },
     {
      "m": "You are already at the front.",
-     "f": "You go to the desk before the queue moves."
+     "f": "You go to the desk before the line moves."
     },
     {
      "m": "You take the shorter way.",
@@ -1441,8 +1441,8 @@
      "f": "First at the desk and it costs you something."
     },
     {
-     "m": "You leave before the queue moves.",
-     "f": "You are gone before the queue turns the corner."
+     "m": "You leave before the line moves.",
+     "f": "You are gone before the line turns the corner."
     }
    ],
    "chals": [
@@ -1467,11 +1467,11 @@
      "f": "The explaining at the desk will fall to you."
     },
     {
-     "m": "A queue will teach you patience.",
+     "m": "A line will teach you patience.",
      "f": "That line will show you what an hour of the shop costs."
     },
     {
-     "m": "The queue will give you a place at the back.",
+     "m": "The line will give you a place at the back.",
      "f": "You will get to the shop after the first customer."
     }
    ],
@@ -1482,7 +1482,7 @@
     },
     {
      "m": "This week, stand in one slow line.",
-     "f": "This week, take the slowest queue in the bank."
+     "f": "This week, take the slowest line in the bank."
     },
     {
      "m": "By Sunday, keep your place and stay.",
@@ -1491,7 +1491,7 @@
    ],
    "life": {
     "work": {
-     "m": "The queue for approval is long. The side door is open. Stay in the queue today.",
+     "m": "The line for approval is long. The side door is open. Stay in the line today.",
      "f": "The bank has one window open and the line reaches the door. Stand in it and let the morning go."
     },
     "love": {
@@ -1499,7 +1499,7 @@
      "f": "Your friend is slow at the till and there is a bus to catch. Stay at the till with her and take the later bus."
     },
     "pressure": {
-     "m": "The line gets slower and you get faster. The queue has not moved in ten minutes. Wait where you are.",
+     "m": "The line gets slower and you get faster. It has not moved in ten minutes. Wait where you are.",
      "f": "Twenty minutes and the desk has not called a number. Sit back down and count the numbers still ahead of you."
     }
    },
@@ -1575,7 +1575,7 @@
    ],
    "essence": {
     "m": "The line is what breaks you, and waiting is what you are running from.",
-    "f": "The queue at the clinic is where you learn to wait, and waiting is what you were avoiding."
+    "f": "The line at the clinic is where you learn to wait, and waiting is what you were avoiding."
    },
    "step": {
     "m": "Wait your turn once today.",
@@ -1802,7 +1802,7 @@
     },
     {
      "m": "The repair starts in the same minute.",
-     "f": "The first one is in your bin within the hour."
+     "f": "The first one is in your trash within the hour."
     },
     {
      "m": "You would rather fix than defend.",
@@ -2774,7 +2774,7 @@
  "14": {
   "name": {
    "m": "The Stop That Saves Him",
-   "f": "The Trolley Left In The Aisle"
+   "f": "The Cart Left In The Aisle"
   },
   "bridge": {
    "m": "You stop in the middle of the run. The stop looks like weakness. Something is saved in that minute. You keep what you would have lost.",
@@ -2788,7 +2788,7 @@
    "traits": [
     {
      "m": "You can stop in the middle.",
-     "f": "You put the trolley down mid-aisle and walk out."
+     "f": "You put the cart down mid-aisle and walk out."
     },
     {
      "m": "The pause is a decision, not a failure.",
@@ -2878,7 +2878,7 @@
    "life": {
     "work": {
      "m": "In the office the project reached the point where more work makes it worse. The last two changes made it worse. Stop the build and check it.",
-     "f": "It is eleven and the shop has been full since seven. Stand in the back room for a minute and let the queue wait."
+     "f": "It is eleven and the shop has been full since seven. Stand in the back room for a minute and let the line wait."
     },
     "love": {
      "m": "At the table the talk was going badly. Nobody has said the true thing yet. Let the silence work.",
@@ -6002,7 +6002,7 @@
    "chals": [
     {
      "m": "Somebody will think you are behind.",
-     "f": "The route will be closed for roadworks."
+     "f": "The route will be closed for construction."
     },
     {
      "m": "Boredom will come with the slowness.",
@@ -6442,7 +6442,7 @@
    "life": {
     "work": {
      "m": "The report came late. Somebody is waiting. Say sorry before the question.",
-     "f": "The queue is listening and the ticket says one thing and she says another. Give her the difference and let the ticket be the end of it."
+     "f": "The line is listening and the ticket says one thing and she says another. Give her the difference and let the ticket be the end of it."
     },
     "love": {
      "m": "A word came out wrong at home. The other one is waiting for it. Apologize first.",

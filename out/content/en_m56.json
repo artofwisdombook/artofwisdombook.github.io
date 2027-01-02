@@ -110,7 +110,7 @@
     },
     "love": {
      "m": "Something broke at home and somebody says throw it out. There are good parts inside. Look at the parts first.",
-     "f": "Something broke at home and somebody says throw it out. There are good parts inside. Hold the good pieces back from the bin."
+     "f": "Something broke at home and somebody says throw it out. There are good parts inside. Hold the good pieces back from the trash."
     },
     "pressure": {
      "m": "When the machine stops everybody looks at everybody. Somebody says buy a new one. Open the cover first.",
@@ -3988,7 +3988,7 @@
     },
     {
      "m": "Throwing away is your last answer.",
-     "f": "The bin is your final resort."
+     "f": "The trash can is your final resort."
     },
     {
      "m": "You buy a part instead of the whole thing.",
@@ -4012,11 +4012,11 @@
     },
     {
      "m": "You ask the age before you throw.",
-     "f": "You ask how old it is before the bin."
+     "f": "You ask how old it is before the trash."
     },
     {
      "m": "You teach somebody to mend instead of throwing.",
-     "f": "You show somebody the repair before the bin."
+     "f": "You show somebody the repair before the trash."
     }
    ],
    "chals": [
@@ -4033,7 +4033,7 @@
      "f": "You will mend a thing that is not worth it."
     },
     {
-     "m": "Whatever people bin will follow you home.",
+     "m": "Whatever people get rid of will follow you home.",
      "f": "What people throw out will end up on your bench."
     },
     {
@@ -4052,11 +4052,11 @@
    "boosts": [
     {
      "m": "After the call repair something that was going out.",
-     "f": "After the call, save something from the bin."
+     "f": "After the call, save something from the trash."
     },
     {
      "m": "Before throwing ask how old it is.",
-     "f": "Before the bin, ask its age."
+     "f": "Before the trash, ask its age."
     },
     {
      "m": "Instead of new buy the part.",

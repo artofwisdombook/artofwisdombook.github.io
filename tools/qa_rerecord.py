@@ -30,7 +30,13 @@ CONTENT = os.path.join(ROOT, "app", "content")
 BASELINE = os.path.join(HERE, "coverage_baseline.json")
 
 sys.path.insert(0, HERE)
-from qa_british import convert, TABLE, CTABLE  # noqa: E402
+from qa_british import convert as spell_convert, TABLE, CTABLE  # noqa: E402
+from qa_vocab import convert as vocab_convert  # noqa: E402
+
+
+def convert(text):
+    """The spelling map, then the meaning map. A rise from either pass is provable; a rewrite is not."""
+    return vocab_convert(spell_convert(text))
 
 
 def cell_pair(doc, cell):
@@ -38,6 +44,9 @@ def cell_pair(doc, cell):
     parts = cell.split()
     field = parts[0]
     tail = parts[1] if len(parts) > 1 else ""
+    sub = None
+    if "." in tail:
+        tail, sub = tail.split(".", 1)
     if "[" in tail:
         decan, idx = tail.split("[")
         idx = int(idx.rstrip("]"))
@@ -46,7 +55,12 @@ def cell_pair(doc, cell):
     node = doc.get(decan)
     if node is None:
         return None, "decan %r not in file" % decan
-    node = node.get("detail", {}).get(field)
+    if field == "bridge":
+        node = node.get("bridge") or {}
+    else:
+        node = node.get("detail", {}).get(field)
+    if sub and isinstance(node, dict):
+        node = node.get(sub)
     if node is None:
         return None, "field %r not in decan %r" % (field, decan)
     if idx is not None:

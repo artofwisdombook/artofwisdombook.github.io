@@ -96062,7 +96062,7 @@
 "chals 7[2]": 0.5,
 "chals 7[3]": 0.1667,
 "chals 7[4]": 0.7143,
-"chals 7[5]": 0.4,
+"chals 7[5]": 0.6,
 "chals 7[6]": 0.4444,
 "chals 8[0]": 0.3333,
 "chals 8[1]": 0.125,
@@ -96111,7 +96111,7 @@
 "essence 4": 0.4167,
 "essence 5": 0.3846,
 "essence 6": 0.1538,
-"essence 7": 0.5714,
+"essence 7": 0.6429,
 "essence 8": 0.3333,
 "essence 9": 0.6667,
 "life 0.love": 0.3158,
@@ -96657,7 +96657,37 @@
 },
 "opening3": 39,
 "opening4": 48,
-"over": 87
+"over": 89,
+"rerecords": [
+{
+"baseline_version": "aow-app-v699",
+"cell": "chals 7[5]",
+"new": {
+"f": "That line will show you what an hour of the shop costs.",
+"m": "A line will teach you patience."
+},
+"old": {
+"f": "That line will show you what an hour of the shop costs.",
+"m": "A queue will teach you patience."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "his cell said 'A queue will teach you patience.' and now says 'A line'; her cell is unchanged, so the cell now shares the word 'line' with his. Containment 0.40 -> 0.60."
+},
+{
+"baseline_version": "aow-app-v699",
+"cell": "essence 7",
+"new": {
+"f": "The line at the clinic is where you learn to wait, and waiting is what you were avoiding.",
+"m": "The line is what breaks you, and waiting is what you are running from."
+},
+"old": {
+"f": "The queue at the clinic is where you learn to wait, and waiting is what you were avoiding.",
+"m": "The line is what breaks you, and waiting is what you are running from."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "her cell's 'queue' became 'line' in the vocabulary pass and his already said 'The line is what breaks you'; containment 0.5714 -> 0.643."
+}
+]
 },
 "en_m03": {
 "containment": {
@@ -117367,7 +117397,7 @@
 "bridge 26": 0.6515,
 "bridge 27": 0.8727,
 "bridge 28": 0.8788,
-"bridge 29": 0.9841,
+"bridge 29": 0.9846,
 "bridge 3": 0.4182,
 "bridge 30": 0.9206,
 "bridge 31": 0.7547,
@@ -117529,7 +117559,7 @@
 "chals 28[5]": 0.6923,
 "chals 28[6]": 0.4444,
 "chals 29[0]": 0.6875,
-"chals 29[1]": 0.6364,
+"chals 29[1]": 0.6667,
 "chals 29[2]": 0.5833,
 "chals 29[3]": 0.8235,
 "chals 29[4]": 0.4167,
@@ -117775,7 +117805,7 @@
 "life 8.pressure": 0.3571,
 "life 8.work": 0.3036,
 "life 9.love": 0.5581,
-"life 9.pressure": 0.6087,
+"life 9.pressure": 0.617,
 "life 9.work": 0.5323,
 "step 0": 0.3333,
 "step 1": 0.6154,
@@ -118044,7 +118074,7 @@
 "traits 28[7]": 0.4545,
 "traits 28[8]": 0.7,
 "traits 28[9]": 0.6875,
-"traits 29[0]": 0.5833,
+"traits 29[0]": 0.6154,
 "traits 29[10]": 0.5,
 "traits 29[1]": 0.3636,
 "traits 29[2]": 0.5385,
@@ -118212,7 +118242,65 @@
 },
 "opening3": 99,
 "opening4": 61,
-"over": 222
+"over": 223,
+"rerecords": [
+{
+"baseline_version": "aow-app-v699",
+"cell": "bridge 29",
+"new": {
+"f": "You say the right thing two weeks after the meeting, when it can no longer be acted on, and it is still the right thing. Your timing is the fault and the thought is not, and you have watched the same two weeks go by more than once. The risk is a woman who is always arriving with the answer just after the door has shut.",
+"m": "You say the right thing two weeks after the meeting, when it can no longer be acted on, and it is still the right thing. Your timing is the fault and the thought is not, and you have watched the same two weeks go by more than once. The risk is a man who is always arriving with the answer just after the door has shut."
+},
+"old": {
+"f": "You say the right thing a fortnight after the meeting, when it can no longer be acted on, and it is still the right thing. Your timing is the fault and the thought is not, and you have watched the same fortnight go by more than once. The risk is a woman who is always arriving with the answer just after the door has shut.",
+"m": "You say the right thing a fortnight after the meeting, when it can no longer be acted on, and it is still the right thing. Your timing is the fault and the thought is not, and you have watched the same fortnight go by more than once. The risk is a man who is always arriving with the answer just after the door has shut."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "a vocabulary word changed in this pass; containment 0.9841 -> 0.985."
+},
+{
+"baseline_version": "aow-app-v699",
+"cell": "chals 29[1]",
+"new": {
+"f": "You will say it two weeks later and be told it is too late.",
+"m": "The sentence will be said two weeks later and called too late."
+},
+"old": {
+"f": "You will say it a fortnight later and be told it is too late.",
+"m": "The sentence will be said a fortnight later and called too late."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "a vocabulary word changed in this pass."
+},
+{
+"baseline_version": "aow-app-v699",
+"cell": "life 9.pressure",
+"new": {
+"f": "In a bad week two shops go in the same two weeks and both want a final return. The cabinet is full and the year end is due. Do the returns one after the other, hand them in together, and shut the cabinet on both.",
+"m": "In a bad week two accounts close in the same two weeks and both want a final invoice. The accounts book is open and the tax is due. Write the two final invoices one after the other, post them together, and rule both pages off before you go home."
+},
+"old": {
+"f": "In a bad week two shops go in the same fortnight and both want a final return. The cabinet is full and the year end is due. Do the returns one after the other, hand them in together, and shut the cabinet on both.",
+"m": "In a bad week two accounts close in the same fortnight and both want a final invoice. The accounts book is open and the tax is due. Write the two final invoices one after the other, post them together, and rule both pages off before you go home."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "a vocabulary word changed in this pass."
+},
+{
+"baseline_version": "aow-app-v699",
+"cell": "traits 29[0]",
+"new": {
+"f": "What she thinks about the bank arrives two weeks after the meeting.",
+"m": "What you think about the dealer got said two weeks after the meeting."
+},
+"old": {
+"f": "What she thinks about the bank arrives a fortnight after the meeting.",
+"m": "What you think about the dealer got said a fortnight after the meeting."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "her 'a fortnight' became 'two weeks' and his cell already said 'two weeks after the meeting', so the two cells now share the phrase. Containment 0.5833 -> 0.615."
+}
+]
 },
 "en_m25": {
 "containment": {
@@ -134957,7 +135045,7 @@
 "boosts 29[1]": 0.1429,
 "boosts 29[2]": 0.125,
 "boosts 2[0]": 0.125,
-"boosts 2[1]": 0.5,
+"boosts 2[1]": 0.6,
 "boosts 2[2]": 0.1111,
 "boosts 30[0]": 0.1111,
 "boosts 30[1]": 0.3333,
@@ -135865,7 +135953,23 @@
 },
 "opening3": 162,
 "opening4": 117,
-"over": 267
+"over": 268,
+"rerecords": [
+{
+"baseline_version": "aow-app-v699",
+"cell": "boosts 2[1]",
+"new": {
+"f": "Count the exits before you join the line.",
+"m": "Before you join the line look at the way out."
+},
+"old": {
+"f": "Count the exits before you join the line.",
+"m": "Before you join the queue look at the way out."
+},
+"recorded": "2 Jan 2027 (the vocabulary pass)",
+"why": "a vocabulary word changed in this pass."
+}
+]
 },
 "en_m55": {
 "containment": {

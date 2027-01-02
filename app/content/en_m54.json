@@ -401,17 +401,17 @@
    "f": "Stays Standing In The Crowd"
   },
   "bridge": {
-   "m": "The queue is long and everybody pushes. You stand in your place.",
-   "f": "The queue is long and everybody pushes. You stand in your place."
+   "m": "The line is long and everybody pushes. You stand in your place.",
+   "f": "The line is long and everybody pushes. You stand in your place."
   },
   "detail": {
    "image": {
     "m": "A man standing in a crowd while people pass.",
-    "f": "A woman waiting in a long queue."
+    "f": "A woman waiting in a long line."
    },
    "traits": [
     {
-     "m": "You keep your place while the queue shoves.",
+     "m": "You keep your place while the line shoves.",
      "f": "The edge, where the crowd is thinnest, is where you stand."
     },
     {
@@ -424,7 +424,7 @@
     },
     {
      "m": "You see who is coming from far off.",
-     "f": "You watch the doors open before the queue sees it."
+     "f": "You watch the doors open before the line sees it."
     },
     {
      "m": "You fix your foot to the floor.",
@@ -491,18 +491,18 @@
      "f": "Let one person go ahead of you today."
     },
     {
-     "m": "Before you join the queue look at the way out.",
+     "m": "Before you join the line look at the way out.",
      "f": "Count the exits before you join the line."
     },
     {
-     "m": "In the queue leave a gap in front of you.",
+     "m": "In the line leave a gap in front of you.",
      "f": "Stand where the crowd is thinnest."
     }
    ],
    "life": {
     "work": {
-     "m": "At work the queue is long and everybody pushes. Somebody is standing his ground. Leave a gap in front of you.",
-     "f": "At work the queue is long and everybody pushes. Somebody is standing their ground. Note who never gets to the front, and say their name at the meeting."
+     "m": "At work the line is long and everybody pushes. Somebody is standing his ground. Leave a gap in front of you.",
+     "f": "At work the line is long and everybody pushes. Somebody is standing their ground. Note who never gets to the front, and say their name at the meeting."
     },
     "love": {
      "m": "At home everybody wants something at the same time. Somebody is holding his place and waiting. Wait your turn without talking.",
@@ -1410,7 +1410,7 @@
     },
     {
      "m": "You take nothing by mistake.",
-     "f": "You put it back on the trolley where you found it."
+     "f": "You put it back on the cart where you found it."
     },
     {
      "m": "The box stays put until he comes.",
@@ -1662,7 +1662,7 @@
     },
     {
      "m": "The road back will be closed.",
-     "f": "The road back will be blocked by roadworks."
+     "f": "The road back will be blocked by construction."
     },
     {
      "m": "You arrive and the room is empty.",
@@ -2024,7 +2024,7 @@
     },
     {
      "m": "You leave the slow ones to their pace.",
-     "f": "You know which queue moves fastest."
+     "f": "You know which line moves fastest."
     },
     {
      "m": "You learn the road from the ones ahead.",
@@ -2050,7 +2050,7 @@
     },
     {
      "m": "A man you pass on the way will mind it.",
-     "f": "Slow will be the queue you chose."
+     "f": "Slow will be the line you chose."
     },
     {
      "m": "You will be tired before the day ends.",
@@ -2980,7 +2980,7 @@
   },
   "detail": {
    "image": {
-    "m": "A man turning to look at the back of a queue.",
+    "m": "A man turning to look at the back of a line.",
     "f": "A woman glancing over her shoulder."
    },
    "traits": [
@@ -4974,7 +4974,7 @@
     },
     {
      "m": "You say I will take it.",
-     "f": "You ask for the trolley at the door."
+     "f": "You ask for the cart at the door."
     },
     {
      "m": "You divide the load with nobody.",
@@ -5046,7 +5046,7 @@
     },
     {
      "m": "Before you lift ask for a hand.",
-     "f": "Ask for the trolley at the door."
+     "f": "Ask for the cart at the door."
     },
     {
      "m": "Halfway put it down and rest.",
@@ -5056,7 +5056,7 @@
    "life": {
     "work": {
      "m": "At work a large load sits on one man. Everybody walks beside him. Divide the load with everybody.",
-     "f": "At work a large load sits on one person. Everybody walks beside them. Ask for the trolley before you lift."
+     "f": "At work a large load sits on one person. Everybody walks beside them. Ask for the cart before you lift."
     },
     "love": {
      "m": "At home there is too much on one person. The rest are standing. Put half the load on somebody else.",

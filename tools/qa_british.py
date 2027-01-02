@@ -60,6 +60,12 @@ IRREGULAR = [
     # fence and a hundred others into faults, so this one is listed rather than generated.
     ("licence", "license"), ("licences", "licenses"), ("defence", "defense"), ("defences", "defenses"),
     ("offence", "offense"), ("offences", "offenses"), ("pretence", "pretense"), ("pretences", "pretences"),
+    # forms no pattern reaches: -ment, -wards, -st, and the -ce/-se verbs (practise is a verb, practice a noun)
+    ("judgement", "judgment"), ("judgements", "judgments"),
+    ("towards", "toward"), ("whilst", "while"), ("amongst", "among"),
+    ("practise", "practice"), ("practises", "practices"), ("practised", "practiced"),
+    ("practising", "practicing"),
+    ("enquiry", "inquiry"), ("enquiries", "inquiries"), ("sceptre", "scepter"),
     # the -re nouns whose -re is not the suffix (timbre, oeuvre) are guarded out of the rule and listed here
     # where they are genuine: none. Kept as a note so the next reader knows the guard was deliberate.
     # two-word forms: two American words that are British only together

@@ -38,6 +38,14 @@ BASE_URL = "https://artofwisdombook.github.io/app"
 # that happen to be British (flat, lift, queue, autumn) are deliberately absent: a substitution wrecks them.
 MEANING = {
     "pavement": "sidewalk",
+    "fortnight": "two weeks",
+    "queue": "line",
+    "trolley": "cart",
+    "bin": "trash can",
+    "bonnet": "hood",
+    "roadworks": "construction",
+    "trousers": "pants",
+    "letterbox": "mail slot",
     "lorry": "truck",
     "petrol": "gas",
     "rubbish": "trash",
@@ -69,6 +77,7 @@ MEANING = {
 
 # Multiword forms that are British idiom rather than a head word. Each one is a phrase to count on its own.
 PHRASES = {
+    "a fortnight": "two weeks",
     "in the post": "in the mail",
     "by post": "by mail",
     "in post": "in the mail",
@@ -82,9 +91,10 @@ PHRASES = {
     "zebra crossing": "crosswalk",
 }
 
-# Words Main ruled OUT of the class by name, kept here so the count prints them as excluded rather than
+# Words Main ruled OUT of the class by name (queue came back IN on 2 Jan 07:00: every cell he read meant a line
+# of people), kept here so the count prints them as excluded rather than
 # silently missing. A number nobody can find is worse than a number that says why it is not counted.
-EXCLUDED = {"flat", "lift", "queue", "autumn"}
+EXCLUDED = {"flat", "lift", "autumn"}
 # REPORT ONLY, not fixes: the American counterpart is the same object or the word is understood in the US.
 # These are counted and shown so the number is visible, but no cell is touched on the strength of the count.
 REPORT_ONLY = {"jug", "tin", "tap", "cupboard", "shop", "term", "mark", "holiday", "revision", "wardrobe",
@@ -111,6 +121,28 @@ def inflections(head):
     if head.endswith("s"):
         forms.add(head)
     return forms
+
+
+def convert(text):
+    """The meaning map applied to a string: inflected head words and phrases, case preserved.
+
+    Used by the re-record check to prove that a containment rise came from this pass and not from a rewrite."""
+    def cased(src, repl):
+        if src.isupper() and len(src) > 1:
+            return repl.upper()
+        return repl[0].upper() + repl[1:] if src[0].isupper() else repl
+    out = text
+    for phrase, repl in sorted(PHRASES.items(), key=lambda kv: -len(kv[0])):
+        out = re.sub(r"\b" + re.escape(phrase) + r"\b", lambda m: cased(m.group(0), repl), out, flags=re.I)
+    forms = {}
+    for head in MEANING:
+        if head in EXCLUDED:
+            continue
+        for f in inflections(head):
+            forms[f] = MEANING[head]
+    for form, repl in sorted(forms.items(), key=lambda kv: -len(kv[0])):
+        out = re.sub(r"\b" + re.escape(form) + r"\b", lambda m: cased(m.group(0), repl), out, flags=re.I)
+    return out
 
 
 def walk_strings(obj, path=""):
