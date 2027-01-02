@@ -1,32 +1,27 @@
 # -*- coding: utf-8 -*-
-"""qa_bookenglish - the register reads in the book's English, in BOTH columns.
+"""qa_bookenglish - the register reads in the book's English, in EVERY field of the file.
 
 THREE CLASSES, all checkable against the book itself, so none of them has a legitimate case:
 
-  CURRENCY   pound, piastre, dollar, penny, sterling. The book names no currency at all
-             (pound 0, piastre 0, dollar 0, penny 0). ENGLISH ONLY - the Arabic registers
-             keep جنيه and قرش, because that is their money and stripping it makes them read
-             translated (Main, 2 Jan 06:20).
-  SPELLING   the book is American: practice 21, practise 0, organize, recognize. British forms
-             are faults in the English registers.
-  READER-SHE  the card addresses her as "you" everywhere except the bridge, which is third
-             person on purpose. So inside a cell (everything except the bridge):
-               - a she/her that means somebody else in the scene  -> fine
-               - a she/her that a reader could take for herself  -> AMBIGUOUS, gets named
-               - a she/her that plainly means the reader         -> LEAK
-             This script lists every she/her inside a cell for a human read; it does not decide.
+  CURRENCY   pound, piastre, dollar, pence, sterling. The book names no currency at all. ENGLISH
+             ONLY - the Arabic registers keep جنيه and قرش, because that is their money and
+             stripping it makes them read translated (Main, 2 Jan 06:20).
+  SPELLING   the book is American: practice 21, practise 0, organize, recognize.
+  READER-SHE  a she/her inside a cell that a reader could take for herself. Listed for a human read;
+             this script does not decide.
 
-WHY IT NOW WALKS BOTH COLUMNS (Main, 2 Jan 06:14). This script read her column only - every
-cell it yielded took the "f" string - and printed one number per register. The number was true
-about half the file, and it was the number certifying a ship: "currency 0" while his column still
-carried five, "You remember every pound that left your hand", "over four pounds", "to the piastre".
-A count that covers part of a file has to say which part, or it is a count of nothing. So every
-cell is read in both columns, every line prints f and m separately, and the total prints both and
-their sum.
+WHY IT WALKS THE WHOLE FILE (Main, 2 Jan 06:30). The second version walked "the cells" - detail.essence,
+detail.step, traits, chals, boosts, life, theme names - and printed one number per register. That number
+was true about the fields it walked and false about the file: v704 shipped with seven currency words still
+in it, six in the BRIDGE field and one in a detail.use cell, because neither field was on the list. A field
+list is a scope, and a scope that is not the file has to be printed or it is a lie.
 
-  python3 tools/qa_bookenglish.py app/content/en_m41.json      # one register
-  python3 tools/qa_bookenglish.py --all                        # every English register
-  python3 tools/qa_bookenglish.py --all --col m                # his column only
+So: every string at every depth, the field path printed beside every hit, and a count per field class so
+the next reader sees the class before the count.
+
+  python3 tools/qa_bookenglish.py --all                 # every English register, every field
+  python3 tools/qa_bookenglish.py --all --col m         # his column only
+  python3 tools/qa_bookenglish.py app/content/en_m41.json
 """
 import argparse, glob, json, os, re, sys
 
@@ -39,13 +34,8 @@ CURRENCY = re.compile(r"\b(pounds?|piastres?|dollars?|pence|sterling|egp)\b", re
 
 # A BRITISH MONEY NOUN THAT READS AS AN ORDINARY WORD IN AMERICAN (Main, 2 Jan 06:14). "put one note
 # away" is a banknote until the text is American, and then it is a piece of paper and the act has lost
-# the thing it was holding. A currency list will never see these, so they get their own class.
-#
-# THE FIRST VERSION OF THIS CLASS COUNTED EVERY "note" IN THE TREE - three hundred of them, most of
-# them the verb ("note what the drive costs") or written notes ("the delivery notes"). That is the same
-# fault as the column: a class that counts something that is not the thing. So the shape is narrow and
-# it is the shape a banknote actually takes - a counted note ("one note", "two notes"), "in notes",
-# a note in a wallet or a purse, and the four unambiguous slang nouns.
+# the thing it was holding. A currency list will never see these, so they get their own class - and it
+# is a REPORT, not a count: a banknote and a memo look the same to a regex.
 UK_MONEY = re.compile(r"\b(?:one|two|three|four|five|ten|twenty)\s+notes?\b"
                       r"|\bin notes\b"
                       r"|\bnotes?\b[^.]{0,24}\b(?:wallet|purse)\b"
@@ -60,103 +50,112 @@ BRITISH = re.compile(r"""\b(
   | learnt|whilst|amongst|programme\w*|catalogue\w*|dialogue\w*|grey|jewellery
   | fulfil|enrol|instalment|skilful|wilful|judgement|ageing
 )\b""", re.I | re.X)
-
 SHE = re.compile(r"\b(she|her|hers|herself)\b", re.I)
 
 
-def cells(data, cols=("f", "m")):
-    """(decan, field, column, text) for every cell of a register, both columns, bridge excluded."""
-    for decan, cell in data.items():
-        if not isinstance(cell, dict) or "detail" not in cell:
-            continue
-        det = cell["detail"]
-        for f in ("essence", "step"):
-            v = det.get(f)
-            if isinstance(v, dict):
-                for g in cols:
-                    if isinstance(v.get(g), str):
-                        yield decan, f, g, v[g]
-        for f in ("traits", "chals", "boosts"):
-            for i, item in enumerate(det.get(f) or []):
-                if isinstance(item, dict):
-                    for g in cols:
-                        if isinstance(item.get(g), str):
-                            yield decan, "%s[%d]" % (f, i), g, item[g]
-        life = det.get("life")
-        if isinstance(life, dict):
-            for f in ("work", "love", "pressure"):
-                v = life.get(f)
-                if isinstance(v, dict):
-                    for g in cols:
-                        if isinstance(v.get(g), str):
-                            yield decan, "life." + f, g, v[g]
-        for f in ("themes", "chalThemes"):
-            for item in det.get(f) or []:
-                nm = item.get("name") if isinstance(item, dict) else None
-                if isinstance(nm, dict):
-                    for g in cols:
-                        if isinstance(nm.get(g), str):
-                            yield decan, "theme", g, nm[g]
+def walk_strings(obj, path=""):
+    """(path, text) for EVERY string in the file, at every depth."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from walk_strings(v, "%s.%s" % (path, k) if path else str(k))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from walk_strings(v, "%s[%d]" % (path, i))
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def column_of(path):
+    """'f' or 'm' when the last path segment is one, else '' - printed so a class is visible."""
+    last = path.rsplit(".", 1)[-1].split("[")[0]
+    return last if last in ("f", "m") else ""
 
 
 def scan(path, cols=("f", "m")):
     data = json.load(open(path, encoding="utf-8"))
     cur, brit, she, ukm = [], [], [], []
-    for decan, field, col, text in cells(data, cols):
+    for field, text in walk_strings(data):
+        col = column_of(field)
+        if cols and col and col not in cols:
+            continue
+        if col == "" and len(cols) == 1:
+            # a field with no column is shared by both readers; count it once, only when both are read
+            continue
         if CURRENCY.search(text):
-            cur.append((decan, field, col, text))
+            cur.append((field, col, text))
         if UK_MONEY.search(text):
-            ukm.append((decan, field, col, text))
+            ukm.append((field, col, text))
         if BRITISH.search(text):
-            brit.append((decan, field, col, text))
+            brit.append((field, col, text))
         if SHE.search(text):
-            she.append((decan, field, col, text))
+            she.append((field, col, text))
     return cur, brit, she, ukm
 
 
 def split(rows):
-    f = [r for r in rows if r[2] == "f"]
-    m = [r for r in rows if r[2] == "m"]
-    return f, m
+    return [r for r in rows if r[1] == "f"], [r for r in rows if r[1] == "m"], [r for r in rows if r[1] == ""]
+
+
+def field_class(field):
+    """The field a hit lives in, with the decan and the slot index stripped, so classes are visible."""
+    parts = field.split(".")
+    keep = []
+    for p in parts:
+        if p.split("[")[0].isdigit():
+            keep.append("*")
+        elif re.match(r"^(traits|chals|boosts|themes|chalThemes)\[\d+\]$", p):
+            keep.append(re.sub(r"\[\d+\]", "[*]", p))
+        else:
+            keep.append(p)
+    return ".".join(keep)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("file", nargs="?")
     ap.add_argument("--all", action="store_true")
-    ap.add_argument("--she", action="store_true", help="list every she/her inside a cell for a read")
-    ap.add_argument("--col", choices=["f", "m", "both"], default="both",
-                    help="which column(s) to read - default both, and the total says what it read")
+    ap.add_argument("--she", action="store_true", help="list every she/her inside a field for a read")
+    ap.add_argument("--col", choices=["f", "m", "both"], default="both")
+    ap.add_argument("--fields", action="store_true", help="print the count per field class instead of every hit")
     a = ap.parse_args()
     cols = ("f",) if a.col == "f" else ("m",) if a.col == "m" else ("f", "m")
     paths = ([a.file] if a.file else
              sorted(glob.glob(os.path.join(CONTENT, "en_m*.json"))) if a.all else [])
     if not paths:
         ap.error("give a file or --all")
-    tot = {"cur": [0, 0], "brit": [0, 0], "she": [0, 0], "ukm": 0}
+    tot = {"cur": [0, 0, 0], "brit": [0, 0, 0], "she": [0, 0, 0], "ukm": 0}
+    byfield = {}
     for p in paths:
         cur, brit, she, ukm = scan(p, cols)
         name = os.path.basename(p)
-        cf, cm = split(cur)
-        bf, bm = split(brit)
-        sf, sm = split(she)
-        print("%-14s currency: his %3d, hers %3d | non-book spelling: his %3d, hers %3d | "
-              "she/her in a cell: his %3d, hers %3d | UK money noun to read: %3d"
-              % (name, len(cm), len(cf), len(bm), len(bf), len(sm), len(sf), len(ukm)))
+        cf, cm, cs = split(cur)
+        bf, bm, bs = split(brit)
+        sf, sm, ss = split(she)
+        print("%-14s currency his %3d hers %3d shared %3d | spelling his %3d hers %3d shared %3d | "
+              "she/her his %3d hers %3d | UK money noun %3d"
+              % (name, len(cm), len(cf), len(cs), len(bm), len(bf), len(bs), len(sm), len(sf), len(ukm)))
         for label, rows in (("CUR", cur), ("SPELL", brit), ("UKM", ukm)) + ((("SHE", she),) if a.she else ()):
-            for decan, field, col, text in rows:
-                print("    %-5s %s d%-2s %-12s %s" % (label, col, decan, field, text[:110]))
-        tot["cur"][0] += len(cf); tot["cur"][1] += len(cm)
-        tot["brit"][0] += len(bf); tot["brit"][1] += len(bm)
-        tot["she"][0] += len(sf); tot["she"][1] += len(sm)
+            for field, col, text in rows:
+                if label in ("CUR", "SPELL"):
+                    fc = field_class(field)
+                    byfield.setdefault((label, fc), 0)
+                    byfield[(label, fc)] += 1
+                if not a.fields:
+                    print("    %-5s %-6s %-40s %s" % (label, col or "-", field, text[:100]))
+        tot["cur"][0] += len(cf); tot["cur"][1] += len(cm); tot["cur"][2] += len(cs)
+        tot["brit"][0] += len(bf); tot["brit"][1] += len(bm); tot["brit"][2] += len(bs)
+        tot["she"][0] += len(sf); tot["she"][1] += len(sm); tot["she"][2] += len(ss)
         tot["ukm"] += len(ukm)
     if len(paths) > 1:
-        print("TOTAL over %d register(s), column(s) read: %s" % (len(paths), "+".join(cols)))
-        print("  currency           his %4d, hers %4d" % (tot["cur"][1], tot["cur"][0]))
-        print("  non-book spelling  his %4d, hers %4d" % (tot["brit"][1], tot["brit"][0]))
-        print("  she/her in a cell  his %4d, hers %4d" % (tot["she"][1], tot["she"][0]))
-        print("  UK money noun, to read not to count: %4d (a banknote and a memo look the same to a regex)"
-              % tot["ukm"])
+        print("TOTAL over %d register(s), column(s) read: %s, EVERY field of the file" % (len(paths), "+".join(cols)))
+        print("  currency           his %4d, hers %4d, shared %4d" % tuple(tot["cur"][1::-1] if False else (tot["cur"][1], tot["cur"][0], tot["cur"][2])))
+        print("  non-book spelling  his %4d, hers %4d, shared %4d" % (tot["brit"][1], tot["brit"][0], tot["brit"][2]))
+        print("  she/her in a cell  his %4d, hers %4d, shared %4d" % (tot["she"][1], tot["she"][0], tot["she"][2]))
+        print("  UK money noun, to read not to count: %4d" % tot["ukm"])
+        if byfield:
+            print("BY FIELD CLASS (so the next reader sees the class before the count):")
+            for (label, fc), n in sorted(byfield.items(), key=lambda kv: -kv[1]):
+                print("  %-5s %-40s %d" % (label, fc, n))
 
 
 if __name__ == "__main__":
