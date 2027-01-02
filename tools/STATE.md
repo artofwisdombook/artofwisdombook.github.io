@@ -6737,3 +6737,11 @@ does not know the difference between a format and a fault. THE GRANULARITY IS PA
 same file read as "first two words of boosts[2]" gives 32 distinct openings and as the full opening gives 36
 of 36 distinct, and only the second answers the question anybody was asking - does any two cards open the
 same way. State the unit with the number, or the number answers a different question.
+## A mechanical pass emits two lists (2 Jan 2027)
+
+A sweep that changes strings by rule and strings by hand must emit TWO lists, and only the second one gets
+read. Measured on two registers the same night: 78 changed strings, 70 spelling, 8 substantive, 4 good and 4
+fixed. The four were not merely unread - THEY WERE INVISIBLE IN A DIFF ORGANISED BY SPELLING. A mechanical
+pass is about ninety per cent mechanical, and the other ten per cent is where the damage is; a diff sorted by
+the rule that produced it hides exactly that ten per cent. Two lists make it visible, and a tooling fix
+survives a tired lane where discipline does not.
