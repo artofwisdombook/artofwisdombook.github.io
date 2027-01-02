@@ -1320,8 +1320,12 @@ def main():
         for _dk in sorted([k for k in data if str(k).isdigit()], key=int):
             _card = data[_dk] or {}
             _det = _card.get("detail") or {}
-            _cells = [("name", (_card.get("name") or {}).get("m")),
-                      ("essence", (_det.get("essence") or {}).get("m")),
+            # THE NAME SLOT IS EXCLUDED ON PURPOSE. A card title NAMES the reader - "The One Who Says It",
+            # "Hands On the Job He Has Just Done" - and the her column is third person too, so a title that
+            # says "he" is the house style, not the fault. The row reads the cells that SPEAK to the reader:
+            # essence, step, bridge and the three life cells. (Found by this row flagging eleven m24 titles
+            # the moment it was widened, all of them correct.)
+            _cells = [("essence", (_det.get("essence") or {}).get("m")),
                       ("step", (_det.get("step") or {}).get("m")),
                       ("bridge", (_card.get("bridge") or {}).get("m"))]
             for _slot in ("work", "love", "pressure"):
