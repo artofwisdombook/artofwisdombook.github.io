@@ -63,8 +63,6 @@ def main():
     rows = []
     for p in sorted(glob.glob('app/content/en_m*.json')):
         name = os.path.basename(p)[:-5]
-        if name == 'en_merge':
-            continue
         r = measure(p)
         r['name'] = name
         r['year'] = year_of(name)
