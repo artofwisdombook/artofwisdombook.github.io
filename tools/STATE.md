@@ -6492,3 +6492,21 @@ invisible to it, and that is 71% of the corpus. Arabic and Egyptian need their o
 none, so this reads English only. There is no instrument here that answers "same act" for the whole
 corpus; that remains a reading job, and a screen that hid this would be reporting confidence it has
 not earned.
+
+## After a pass that rewrites one column, re-run the cut against the state before the pass (2 Jan 2027)
+
+The Arabic lane's male pass on ar_m56 first took the register's containment cut from 806 to 816 - ten
+cells newly over the ceiling - because nine rewrites reused her vocabulary. It found them with the
+cut's own tokeniser and reworded all nine. That is a rewrite making a register worse and being caught
+by the measure it was written against, and it is the fourth time tonight. So: after any pass that
+rewrites one column, re-run the cut and compare against the state BEFORE the pass, never against the
+served version. The served version tells you what shipped; it cannot tell you what your pass just did.
+
+## The gate refused an Arabic patch for a block lift (2 Jan 2027, v716 tree)
+
+reaction-ar_m56 and reaction-ar_m46 applied cleanly and matched their declared shas, and the gate then
+refused the tree: two BLOCK LIFT problems, ar_m56 f column chals, d12 against d20 and d20 against d12,
+three cells at a mean of 0.59 and 0.57 sharing two content words - a decan carrying another decan's
+material. A block lift is a block, not a report: the patch goes back to its lane and the tree stays
+green. The reaction flag did move the way the lane said (chals ar 855 -> 797), so the pass is real
+work; it is the cross-decan lift that has to be answered first.
