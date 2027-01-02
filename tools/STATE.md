@@ -6407,3 +6407,27 @@ doing its job: en_m06 33 chals[5].m came out at 0.71 containment against her own
 traits[0].f opened on his first four tokens ("You take back a"). Fixed by rewording, never by re-recording a
 baseline: "You will live ahead in a year not yet here while this one goes past." and "You take a wrong
 invitation back." A cell cannot be fixed by making it a copy of the other column.
+
+## The mirror rule (2 Jan 2027, v713)
+
+AFTER ANY REWRITE OF ONE COLUMN, DIFF THAT CELL AGAINST THE OTHER COLUMN OF THE SAME SLOT, NOT
+AGAINST ITS OWN PREVIOUS VERSION (Main, 2 Jan 2027). The coverage ratchet measures a fix against
+itself; a mirror lives between her cell and his, and a fix never touches his. That is why the eleven
+passive fixes passed every gate and still left seven mirrors in the corpus.
+
+The measure is the LONGEST SHARED WORD RUN between the two cells, not the meaning: a pair sharing a
+decan will always share meaning. Count it after the rewrite; a run longer than before means the fix
+made the mirror. tools/qa_mirror.py prints it per cell, worst first. It is a report, never a block.
+
+The seven, before -> after: en_m06 33 chals[5].m 3 -> 2, en_m59 31 traits[0].f 2 -> 1, rel en.14.f[9]
+7 -> 2, rel en.25.f[3] 7 -> 3, rel en.25.f[5] 3 -> 1, rel en.26.f[8] 10 -> 4, rel en.34.f[1] 5 -> 1.
+Where the reader's replacement lost its decan's act it was not used: en_m59 31 traits[0].f keeps the
+Confessor's act ("You cancel a wrong invitation and tell them why it is off") rather than the
+reader's return-the-thing proposal, which belonged to no decan here.
+
+## Only the app lane can push (2 Jan 2027)
+
+Content lanes have no write credentials. A lane that reports a push failure with "could not read
+Username for 'https://github.com'" has hit the environment, not a bug: the answer is a format-patch
+against current origin/main applied here with git am, never a retry. The English her 2004 lane's
+m19 patch arrived this way.
