@@ -613,6 +613,15 @@ def main():
 
     problems = []
     files = {}
+    # WHAT THIS TREE CHANGES, measured against the LAST SHIP and not against HEAD: patches arrive as commits,
+    # so "diff HEAD" reads zero on a tree full of new cards, and the touched-card rule and the rewritten-card
+    # ratchet both went quiet that way once. The last commit that touched app/sw.js is the last ship, because
+    # every ship bumps the version constant there.
+    try:
+        _since = subprocess.run(["git", "log", "-1", "--format=%H", "--", "app/sw.js"], cwd=common.ROOT,
+                                capture_output=True, text=True, timeout=15).stdout.strip() or "HEAD"
+    except (OSError, subprocess.SubprocessError):
+        _since = "HEAD"
     # A cycle may exist in one register before the others (1967 is English only): a missing file is a
     # problem only when complete.json claims that register is served. Everything else is a year the app
     # does not offer yet, and the reconciliation guard below reports the disagreement either way.
@@ -1604,14 +1613,14 @@ def main():
     # converges on the whole corpus without freezing it, and it never makes a card worse.
     wd_touched = {}
     try:
-        _changed = subprocess.run(["git", "diff", "--name-only", "HEAD", "--", "app/content"],
+        _changed = subprocess.run(["git", "diff", "--name-only", _since, "--", "app/content"],
                                   cwd=common.ROOT, capture_output=True, text=True, timeout=20).stdout.split()
         for _rel in _changed:
             _m = re.match(r"^app/content/(en|ar|arz)_m(\d+)\.json$", _rel)
             if not _m:
                 continue
             _name = "%s_m%02d" % (_m.group(1), int(_m.group(2)))
-            _head = subprocess.run(["git", "show", "HEAD:%s" % _rel], cwd=common.ROOT,
+            _head = subprocess.run(["git", "show", "%s:%s" % (_since, _rel)], cwd=common.ROOT,
                                    capture_output=True, text=True, timeout=20)
             if _head.returncode != 0:
                 continue
@@ -1755,13 +1764,13 @@ def main():
     # Which cards this tree REWRITES rather than edits: half or more of a card's leaves changed against HEAD.
     _rewritten = {}
     try:
-        for _rel in (subprocess.run(["git", "diff", "--name-only", "HEAD", "--", "app/content"],
+        for _rel in (subprocess.run(["git", "diff", "--name-only", _since, "--", "app/content"],
                                     cwd=common.ROOT, capture_output=True, text=True, timeout=20).stdout.split()):
             _m = re.match(r"^app/content/(en|ar|arz)_m(\d+)\.json$", _rel)
             if not _m:
                 continue
             _nm = "%s_m%02d" % (_m.group(1), int(_m.group(2)))
-            _head = subprocess.run(["git", "show", "HEAD:%s" % _rel], cwd=common.ROOT,
+            _head = subprocess.run(["git", "show", "%s:%s" % (_since, _rel)], cwd=common.ROOT,
                                    capture_output=True, text=True, timeout=20)
             if _head.returncode != 0:
                 continue
