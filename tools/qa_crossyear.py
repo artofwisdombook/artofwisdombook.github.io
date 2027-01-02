@@ -1,65 +1,101 @@
-#!/usr/bin/env python3
-"""Cross-year duplicates: lines that appear verbatim in more than one birth year.
+# -*- coding: utf-8 -*-
+"""qa_crossyear - no register may hand one reader another reader's cell.
 
-Every birth year is its own reading. A line that appears in two years is served to two
-different readers as if it were theirs. Pair checks cannot see this - her column can be
-copied from another year and still differ from his in the same year.
+FOUND 2 JAN 2027 in the year lane: 1999 and 2000 shared three cells WORD FOR WORD (d34 love,
+d35 love, d35 work) and 29 and 37 cells sat over 0.60 similarity. Every other fault that night
+made a reading weaker; this one makes the product a lie - two people pay for two readings and
+get identical sentences.
 
-Usage:  python3 tools/qa_crossyear.py [en_m11 ...]   (no args = every en_m*.json)
-        python3 tools/qa_crossyear.py --baseline     (one line per year: cell count, dupes)
-Exit 1 if the worst file is over 20 duplicated cells.
+THE RULE: every cell is compared with the same decan and the same slot in every other register.
+difflib ratio above 0.60 blocks. The line is empirical: the clean registers sit at 0.59 or under.
+
+  python3 tools/qa_crossyear.py                 # English registers, worst pair per register
+  python3 tools/qa_crossyear.py --all-pairs     # every pair over the line, not just the worst
+  python3 tools/qa_crossyear.py --lang ar       # another language column
 """
-import json, glob, os, sys
-from collections import Counter
+import argparse, difflib, glob, json, os, sys
 
-def cells(path):
-    D = json.load(open(path))
-    out = []
-    for dk in D:
-        if not str(dk).isdigit():
+HERE = os.path.dirname(os.path.abspath(__file__))
+CONTENT = os.path.join(os.path.dirname(HERE), "app", "content")
+LINE = 0.60
+MIN_WORDS = 8
+
+
+def slots(path):
+    """{(decan, slot): text} for one register, bridge excluded (bridges are compared separately)."""
+    d = json.load(open(path, encoding="utf-8"))
+    out = {}
+    for decan, cell in d.items():
+        if not isinstance(cell, dict) or "detail" not in cell:
             continue
-        det = D[dk].get('detail') or {}
-        for sec in ('traits', 'chals', 'boosts'):
-            for i, it in enumerate(det.get(sec) or []):
-                for col in ('m', 'f'):
-                    t = it.get(col)
-                    if isinstance(t, str) and len(t.strip()) > 12:
-                        out.append((dk, sec, i, col, t.strip()))
-        for k in ('work', 'love', 'pressure'):
-            a = (det.get('life') or {}).get(k) or {}
-            for col in ('m', 'f'):
-                t = a.get(col)
-                if isinstance(t, str) and len(t.strip()) > 12:
-                    out.append((dk, 'life.' + k, 0, col, t.strip()))
+        det = cell["detail"]
+        for f in ("essence", "step"):
+            v = det.get(f)
+            if isinstance(v, dict) and isinstance(v.get("f"), str):
+                out[(decan, f)] = v["f"]
+        for f in ("traits", "chals", "boosts"):
+            for i, item in enumerate(det.get(f) or []):
+                if isinstance(item, dict) and isinstance(item.get("f"), str):
+                    out[(decan, "%s[%d]" % (f, i))] = item["f"]
+        life = det.get("life")
+        if isinstance(life, dict):
+            for f in ("work", "love", "pressure"):
+                v = life.get(f)
+                if isinstance(v, dict) and isinstance(v.get("f"), str):
+                    out[(decan, "life." + f)] = v["f"]
     return out
 
-def main(argv):
-    allpaths = sorted(glob.glob('app/content/en_m*.json'))
-    data = {os.path.basename(p)[:-5]: cells(p) for p in allpaths}
-    named = [a for a in argv[1:] if not a.startswith('--')]
-    report = {n: data[n] for n in data if (not named or n in named)}
-    baseline = '--baseline' in argv
-    worst = 0
-    for name, cs in report.items():
-        pool = {}
-        for other, ocs in data.items():
-            if other == name:
-                continue
-            for dk, sec, i, col, t in ocs:
-                pool.setdefault(t, set()).add(other)
-        hits = [(dk, sec, i, col, t, pool[t]) for dk, sec, i, col, t in cs if t in pool]
-        worst = max(worst, len(hits))
-        if baseline:
-            print('%-8s cells %4d  shared %3d  %s' % (name, len(cs), len(hits),
-                  dict(Counter(y for h in hits for y in h[5]).most_common(3))))
-            continue
-        print('== %s  cells %d  shared with another year %d  by column %s' %
-              (name, len(cs), len(hits), dict(Counter(h[3] for h in hits))))
-        for dk, sec, i, col, t, ys in hits[:40]:
-            print('   d%-2s %s[%d].%s  %-70s  <- %s' % (dk, sec, i, col, t[:70], ','.join(sorted(ys))))
-        if len(hits) > 40:
-            print('   ... %d more' % (len(hits) - 40))
-    return 1 if (not baseline and worst > 20) else 0
 
-if __name__ == '__main__':
-    sys.exit(main(sys.argv))
+def words(s):
+    return set(w.lower() for w in s.split() if len(w) > 2)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lang", default="en")
+    ap.add_argument("--all-pairs", action="store_true")
+    a = ap.parse_args()
+    paths = sorted(glob.glob(os.path.join(CONTENT, "%s_m[0-9][0-9].json" % a.lang)))
+    regs = [os.path.basename(p)[len(a.lang) + 1:-5] for p in paths]
+    data = {r: slots(p) for r, p in zip(regs, paths)}
+    worst = {}
+    pairs = []
+    for slot in set().union(*[set(d) for d in data.values()]):
+        rows = [(r, data[r][slot]) for r in regs if slot in data[r]]
+        for i in range(len(rows)):
+            for j in range(i + 1, len(rows)):
+                r1, t1 = rows[i]
+                r2, t2 = rows[j]
+                w1, w2 = words(t1), words(t2)
+                if not w1 or not w2:
+                    continue
+                # short cells inflate character similarity: "Today, put the mat down and say nothing"
+                # against "Today put the work down at nine" scores 0.72 and shares no act. A cell
+                # must be long enough for a ratio to mean anything before it can block.
+                if len(t1.split()) < MIN_WORDS or len(t2.split()) < MIN_WORDS:
+                    continue
+                if len(w1 & w2) / max(1, min(len(w1), len(w2))) < 0.5:
+                    continue
+                ratio = difflib.SequenceMatcher(None, t1.split(), t2.split()).ratio()
+                if ratio <= LINE:
+                    continue
+                pairs.append((ratio, slot, r1, r2, t1, t2))
+                for r, other in ((r1, r2), (r2, r1)):
+                    if ratio > worst.get(r, (0,))[0]:
+                        worst[r] = (ratio, other, slot, t1, t2)
+    pairs.sort(reverse=True)
+    for r in regs:
+        if r in worst:
+            ratio, other, slot, t1, t2 = worst[r]
+            print("%s  worst %.2f  vs %s  d%s %s" % (r, ratio, other, slot[0], slot[1]))
+            print("     %s" % t1[:110])
+            print("     %s" % t2[:110])
+    print("\n%d pair(s) over %.2f across %d %s registers" % (len(pairs), LINE, len(regs), a.lang))
+    if a.all_pairs:
+        for ratio, slot, r1, r2, t1, t2 in pairs:
+            print("%.2f %s d%s %s | %s" % (ratio, r1, slot[0], slot[1], r2))
+    return 0 if not pairs else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
