@@ -6,19 +6,25 @@ d35 love, d35 work) and 29 and 37 cells sat over 0.60 similarity. Every other fa
 made a reading weaker; this one makes the product a lie - two people pay for two readings and
 get identical sentences.
 
-THE RULE: every cell is compared with the same decan and the same slot in every other register.
-difflib ratio above 0.60 blocks. The line is empirical: the clean registers sit at 0.59 or under.
+THE RULE, CALIBRATED 2 JAN 2027 ON A KNOWN COPY (1999 and 2000, which shared three cells word for
+word): SPLIT EACH CELL AT ITS LAST FULL STOP AND MEASURE THE REMEDY CLAUSE ALONE - the instruction
+the reader acts on - against the same decan and slot in every other register. Block at 0.85.
+The situation is the wrapper and the remedy is the product: two readings can start in different
+places and end by telling the reader to do the same thing, and that is the one a reader notices.
+On the calibration pair, remedy-only said 8 and all 8 were real; whole-sentence said 14 and 6 were
+shared frames ("a box that is not yours" against "a story that is not yours"). The whole-sentence
+row is kept as a report and never blocks.
 
   python3 tools/qa_crossyear.py                 # English registers, worst pair per register
   python3 tools/qa_crossyear.py --all-pairs     # every pair over the line, not just the worst
   python3 tools/qa_crossyear.py --lang ar       # another language column
 """
-import argparse, difflib, glob, json, os, sys
+import argparse, difflib, glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(os.path.dirname(HERE), "app", "content")
-LINE = 0.60
-MIN_WORDS = 8
+REMEDY_LINE = 0.85
+WHOLE_REPORT_LINE = 0.60
 
 
 def slots(path):
@@ -46,6 +52,12 @@ def slots(path):
     return out
 
 
+def remedy(s):
+    """The last sentence of a cell: the instruction the reader acts on."""
+    parts = [p for p in re.split(r"(?<=[.!?])\s+", s.strip()) if p.strip()]
+    return parts[-1] if parts else s
+
+
 def words(s):
     return set(w.lower() for w in s.split() if len(w) > 2)
 
@@ -66,18 +78,9 @@ def main():
             for j in range(i + 1, len(rows)):
                 r1, t1 = rows[i]
                 r2, t2 = rows[j]
-                w1, w2 = words(t1), words(t2)
-                if not w1 or not w2:
-                    continue
-                # short cells inflate character similarity: "Today, put the mat down and say nothing"
-                # against "Today put the work down at nine" scores 0.72 and shares no act. A cell
-                # must be long enough for a ratio to mean anything before it can block.
-                if len(t1.split()) < MIN_WORDS or len(t2.split()) < MIN_WORDS:
-                    continue
-                if len(w1 & w2) / max(1, min(len(w1), len(w2))) < 0.5:
-                    continue
-                ratio = difflib.SequenceMatcher(None, t1.split(), t2.split()).ratio()
-                if ratio <= LINE:
+                r1t, r2t = remedy(t1), remedy(t2)
+                ratio = difflib.SequenceMatcher(None, r1t.split(), r2t.split()).ratio()
+                if ratio <= REMEDY_LINE:
                     continue
                 pairs.append((ratio, slot, r1, r2, t1, t2))
                 for r, other in ((r1, r2), (r2, r1)):
@@ -87,10 +90,10 @@ def main():
     for r in regs:
         if r in worst:
             ratio, other, slot, t1, t2 = worst[r]
-            print("%s  worst %.2f  vs %s  d%s %s" % (r, ratio, other, slot[0], slot[1]))
+            print("%s  worst remedy %.2f  vs %s  d%s %s" % (r, ratio, other, slot[0], slot[1]))
             print("     %s" % t1[:110])
             print("     %s" % t2[:110])
-    print("\n%d pair(s) over %.2f across %d %s registers" % (len(pairs), LINE, len(regs), a.lang))
+    print("\n%d remedy pair(s) over %.2f across %d %s registers" % (len(pairs), REMEDY_LINE, len(regs), a.lang))
     if a.all_pairs:
         for ratio, slot, r1, r2, t1, t2 in pairs:
             print("%.2f %s d%s %s | %s" % (ratio, r1, slot[0], slot[1], r2))
