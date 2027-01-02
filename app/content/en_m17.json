@@ -214,7 +214,7 @@
    "traits": [
     {
      "m": "You know the cost of a thing and you say it to the pound.",
-     "f": "You know the cost of a thing and give it to the pound."
+     "f": "You know the cost of a thing and give it exactly."
     },
     {
      "m": "You say the right price out loud when the room is still guessing.",
@@ -263,7 +263,7 @@
      "f": "You put a price on a person the way you price an object."
     },
     {
-     "m": "The number goes out and the room hears a judgement.",
+     "m": "The number goes out and the room hears a judgment.",
      "f": "The number is what comes out of you, and the room hears a judgment."
     },
     {
@@ -2816,7 +2816,7 @@
     },
     {
      "m": "You charge what you said you would charge.",
-     "f": "The amount you named is what you take, and not a pound more."
+     "f": "The amount you named is what you take, and not a coin more."
     },
     {
      "m": "You say when a term is not fair instead of signing it.",
@@ -3789,8 +3789,8 @@
      "f": "You can give the date and the hour when it matters."
     },
     {
-     "m": "You keep the record of a favour as carefully as a debt.",
-     "f": "You keep a favour on the record as carefully as a debt."
+     "m": "You keep the record of a favor as carefully as a debt.",
+     "f": "You keep a favor on the record as carefully as a debt."
     },
     {
      "m": "You do not change the account when the mood changes.",
@@ -4190,7 +4190,7 @@
     },
     {
      "m": "You rehearse the one bar that is wrong.",
-     "f": "You practise the one bar that is wrong."
+     "f": "You practice the one bar that is wrong."
     },
     {
      "m": "You give the same care to the part nobody claps for.",
@@ -4357,11 +4357,11 @@
  },
  "22": {
   "name": {
-   "m": "The One Who Names the Price of a Favour",
+   "m": "The One Who Names the Price of a Favor",
    "f": "The One Who Says What Help Costs"
   },
   "bridge": {
-   "m": "You know what a favour costs and you say the price before it is taken. The number is honest and it keeps both sides free. The risk is that a kindness with a price on it stops feeling like kindness.",
+   "m": "You know what a favor costs and you say the price before it is taken. The number is honest and it keeps both sides free. The risk is that a kindness with a price on it stops feeling like kindness.",
    "f": "You know what help costs and you name the cost before anyone accepts it. The figure is honest and it keeps both sides clean. The risk is that a priced kindness stops feeling like one."
   },
   "detail": {
@@ -4371,8 +4371,8 @@
    },
    "traits": [
     {
-     "m": "You say what a favour will cost before you do it.",
-     "f": "You name what a favour costs before doing it."
+     "m": "You say what a favor will cost before you do it.",
+     "f": "You name what a favor costs before doing it."
     },
     {
      "m": "You would rather name a high price than owe a quiet one.",
@@ -4387,8 +4387,8 @@
      "f": "You say when something is free and you mean it."
     },
     {
-     "m": "You notice the favour that is really a loan.",
-     "f": "You spot a favour that is really a loan."
+     "m": "You notice the favor that is really a loan.",
+     "f": "You spot a favor that is really a loan."
     },
     {
      "m": "You pay what you promised on the day you promised it.",
@@ -4447,8 +4447,8 @@
    ],
    "boosts": [
     {
-     "m": "Name the cost of one favour this week before you do it.",
-     "f": "Name the cost of one favour this week before doing it."
+     "m": "Name the cost of one favor this week before you do it.",
+     "f": "Name the cost of one favor this week before doing it."
     },
     {
      "m": "Say one thing is free and ask for nothing after it.",
@@ -4461,15 +4461,15 @@
    ],
    "life": {
     "work": {
-     "m": "On the job your time has a figure. Say the figure without apologising for it.",
+     "m": "On the job your time has a figure. Say the figure without apologizing for it.",
      "f": "On the job your time has a figure. Say what you would do for free, and say what you will not."
     },
     "love": {
-     "m": "The favours are not counted and you count them. Say what you need instead of tallying.",
-     "f": "The favours are not counted and you count them. Do one favour and write nothing down."
+     "m": "The favors are not counted and you count them. Say what you need instead of tallying.",
+     "f": "The favors are not counted and you count them. Do one favor and write nothing down."
     },
     "pressure": {
-     "m": "You go back to the ledger. Say the one favour that matters and cancel the rest.",
+     "m": "You go back to the ledger. Say the one favor that matters and cancel the rest.",
      "f": "You go back to the ledger. Ask what they are keeping count of."
     }
    },
@@ -4544,7 +4544,7 @@
     }
    ],
    "essence": {
-    "m": "You name the exact price of a favour and both sides stay free.",
+    "m": "You name the exact price of a favor and both sides stay free.",
     "f": "You name the exact cost of help and nobody ends up owned."
    },
    "step": {
