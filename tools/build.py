@@ -571,6 +571,22 @@ def load_hold_baseline():
         return {}
 
 
+def held_on_bytes(lang, cycle):
+    """A hold suppresses a check only while the file still hashes to the sha it was recorded against.
+
+    Main's ruling, 2 Jan 06:12: every hold is keyed to bytes. Two rows read the hold map BY NAME, so a
+    hold kept suppressing long after the bytes it described were gone - en_m42's entry hid a real fault
+    (her d33 life.work cell at 0.63 against her own trait) that surfaced the moment the entry came out.
+    The same rule as the certification and the rest of the hold machinery: an exemption is earned on
+    bytes and dies with them.
+    """
+    ent = (load_hold_baseline() or {}).get("%s_m%02d" % (lang, cycle))
+    if not isinstance(ent, dict):
+        return False
+    sha = ent.get("sha")
+    return bool(sha) and sha == file_sha(lang, cycle)
+
+
 def load_title_baseline():
     try:
         return common.load(TITLE_BASE)
@@ -679,7 +695,7 @@ def main():
     # or is deliberately held; it is not legitimate for a year with all 36 decans and nothing held against
     # it. So: 36 decans and not in complete.json FAILS unless the file is named in tools/hold_baseline.json
     # with a recorded count - held on purpose, with a reason.
-    held_files = set(load_hold_baseline())
+    held_files = {"%s_m%02d" % (l, c) for (l, c) in on_disk if held_on_bytes(l, c)}
     unserved = sorted(on_disk - in_complete)
     invisible = []
     for (l, c) in unserved:
@@ -1039,7 +1055,7 @@ def main():
         rec = lt_base.get(name) or {}
         # A year read and held is not blockable by a build either - its debt is already recorded and a
         # build cannot rewrite it. Same reason the act ratio skips held years.
-        held_here = name in set(load_hold_baseline())
+        held_here = held_on_bytes(lang, cycle)
         changed = (rec.get("digest") != fp) and not held_here
         top = got["worst"][0][0]
         marks = []
