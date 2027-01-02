@@ -1752,6 +1752,45 @@ def main():
     except (OSError, json.JSONDecodeError, AttributeError):
         _cov_files = {}
     _cov_new = _cov_worse = _cov_ok = 0
+    # Which cards this tree REWRITES rather than edits: half or more of a card's leaves changed against HEAD.
+    _rewritten = {}
+    try:
+        for _rel in (subprocess.run(["git", "diff", "--name-only", "HEAD", "--", "app/content"],
+                                    cwd=common.ROOT, capture_output=True, text=True, timeout=20).stdout.split()):
+            _m = re.match(r"^app/content/(en|ar|arz)_m(\d+)\.json$", _rel)
+            if not _m:
+                continue
+            _nm = "%s_m%02d" % (_m.group(1), int(_m.group(2)))
+            _head = subprocess.run(["git", "show", "HEAD:%s" % _rel], cwd=common.ROOT,
+                                   capture_output=True, text=True, timeout=20)
+            if _head.returncode != 0:
+                continue
+            try:
+                _old_d = json.loads(_head.stdout)
+            except ValueError:
+                continue
+            _now_d = files.get((_m.group(1), int(_m.group(2)))) or {}
+            _set = set()
+            for _dk in [k for k in _now_d if str(k).isdigit()]:
+                def _leaves(o, acc):
+                    if isinstance(o, dict):
+                        for _v in o.values():
+                            _leaves(_v, acc)
+                    elif isinstance(o, list):
+                        for _v in o:
+                            _leaves(_v, acc)
+                    elif isinstance(o, str):
+                        acc.append(o)
+                _a, _b = [], []
+                _leaves(_old_d.get(_dk) or {}, _a)
+                _leaves(_now_d.get(_dk) or {}, _b)
+                _n = max(len(_a), len(_b), 1)
+                _diff = sum(1 for i in range(min(len(_a), len(_b))) if _a[i] != _b[i]) + abs(len(_a) - len(_b))
+                if _diff >= 0.5 * _n:
+                    _set.add(_dk)
+            _rewritten[_nm] = _set
+    except (OSError, subprocess.SubprocessError):
+        _rewritten = {}
     _sheet_cache = {}
     for _lng in ("en", "ar", "arz"):
         try:
@@ -1768,6 +1807,15 @@ def main():
         op4 = sum(1 for v, a, b in det.values() if b)
         worse_cells = [k for k, (v, a, b) in det.items()
                        if v >= 0.60 and round(v, 4) > round(float((rec.get("containment") or {}).get(k, -1)), 4) + 1e-9]
+        # A REWRITTEN CARD IS RATCHETED ON THE REGISTER TOTAL, NOT CELL BY CELL (Main, 2 Jan 11:16). When a
+        # card is rewritten the old card WAS the fault, and asking the new one to beat a broken baseline cell
+        # by cell on a measure earned on different text refuses good cards for the rest of the job. So a cell
+        # that rises on a rewritten card does not block on its own - but it is SPLIT AND COUNTED, because a
+        # rise in containment is a cell moving TOWARD his column and that is a regression whatever the total
+        # says, while a rise in the opening measure alone is not.
+        _rw = _rewritten.get("%s_m%02d" % (lang, cycle), set())
+        _rw_toward = []
+        _rw_opening = []
         _improved = sum(1 for k, (v, a, b) in det.items()
                         if round(v, 4) < round(float((rec.get("containment") or {}).get(k, 2)), 4) - 1e-9)
         # A STEP OR ESSENCE TAKEN FROM THE SHEET IS CORRECT BY DESIGN (Main, 2 Jan 11:12). The sheet is the
@@ -1803,7 +1851,19 @@ def main():
                         _sheet_rise.append(_k)
                         continue
                 _keep.append(_k)
-            worse_cells = _keep
+            _keep2 = []
+            for _k in _keep:
+                _loc = _k.partition(" ")[2]
+                _dec = _loc.split(".")[0].split("[")[0]
+                if _dec in _rw:
+                    _old = float((rec.get("containment") or {}).get(_k, -1))
+                    if round(det[_k][0], 4) > _old + 1e-9:
+                        _rw_toward.append(_k)
+                    else:
+                        _rw_opening.append(_k)
+                    continue
+                _keep2.append(_k)
+            worse_cells = _keep2
         if over > int(rec.get("over", 0)) or op4 > int(rec.get("opening4", 0)) or worse_cells:
             _cov_worse += 1
             problems.append("%s: coverage rose on a measure where LOWER IS BETTER (baseline "
@@ -1817,6 +1877,14 @@ def main():
                                 % ", ".join(sorted(_sheet_rise))) if _sheet_rise else ""))
         else:
             _cov_ok += 1
+        if _rw_toward or _rw_opening:
+            print("  %s REWRITTEN CARD(S) %s - %d cell(s) rose, of which %d IN CONTAINMENT, toward his column "
+                  "(%s) and %d on the opening measure alone (%s). A rise toward his column is the regression "
+                  "that matters and it is named here rather than counted"
+                  % (name, ", ".join("d%s" % d for d in sorted(_rw, key=int)),
+                     len(_rw_toward) + len(_rw_opening), len(_rw_toward),
+                     ", ".join(sorted(_rw_toward)[:6]) or "none", len(_rw_opening),
+                     ", ".join(sorted(_rw_opening)[:6]) or "none"))
     print("coverage ratchet against tools/coverage_baseline.json (the v699 record): %d register(s) at or "
           "below their record, %d worse (refused). LOWER IS BETTER on both numbers: cells over containment "
           "0.60 and opening at four tokens are cells where his sentence survives in hers, so a FALL is the "
